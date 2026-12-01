@@ -87,7 +87,8 @@ export default function AdminEmailsPage() {
 
   useEffect(() => { load(); }, [load]);
 
-  const todaySent = Object.values(today).reduce((s, t) => s + t.sent, 0);
+  // Brevo sends (kind "brevo_…") are listed but do not count towards Resend's 100.
+  const todaySent = Object.entries(today).reduce((s, [k, t]) => (k.startsWith("brevo_") ? s : s + t.sent), 0);
   const todayFailed = Object.values(today).reduce((s, t) => s + t.failed, 0);
   const budgetPct = Math.min(100, Math.round((budget.used / budget.limit) * 100));
 

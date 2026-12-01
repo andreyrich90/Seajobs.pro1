@@ -48,6 +48,7 @@ export default function AdminVerificationsPage() {
   const [busy, setBusy] = useState<string | null>(null);
   const [reasons, setReasons] = useState<Record<string, string>>({});
   const [inviteResult, setInviteResult] = useState<string | null>(null);
+  const [campaignResult, setCampaignResult] = useState<string | null>(null);
 
   async function load() {
     setLoading(true);
@@ -102,6 +103,27 @@ export default function AdminVerificationsPage() {
     }
   }
 
+  // The SeaJobs Partner letter through Brevo (lib/partnerCampaign.ts): count
+  // first, then confirm with the number, then send.
+  async function campaign() {
+    setBusy("campaign");
+    setCampaignResult(null);
+    try {
+      const dry = await call("POST", { action: "campaign" });
+      if (!dry.toSend) {
+        setCampaignResult(`Некому отправлять: компаний без статуса — ${dry.targets}, письмо уже получили — ${dry.alreadySent}.`);
+        return;
+      }
+      if (!confirm(`Отправить письмо «Become a SeaJobs Partner» с news@ через Brevo: ${dry.toSend} компаниям? (Уже получили: ${dry.alreadySent}.)`)) return;
+      const j = await call("POST", { action: "campaign", send: true });
+      setCampaignResult(`Отправлено: ${j.mailed}${j.failed ? `, ошибок: ${j.failed}` : ""}. Осталось: ${j.left}.${j.stopped ? ` Остановлено: ${j.stopped}.` : ""}`);
+    } catch (e) {
+      setCampaignResult(`Ошибка: ${e instanceof Error ? e.message : "error"}`);
+    } finally {
+      setBusy(null);
+    }
+  }
+
   const pending = items.filter((i) => i.status === "pending");
   const done = items.filter((i) => i.status !== "pending");
 
@@ -146,6 +168,19 @@ export default function AdminVerificationsPage() {
           <Send size={15} /> {busy === "invite" ? "Отправляем…" : "Отправить приглашения"}
         </button>
         {inviteResult && <p className="mt-3 text-sm text-foam">{inviteResult}</p>}
+      </div>
+
+      <div className="rounded-2xl border border-white/10 bg-card p-5">
+        <p className="font-semibold text-white">Письмо от news@ (Brevo)</p>
+        <p className="mt-1 text-sm text-mist">
+          Английское письмо «Become a SeaJobs Partner» — всем компаниям с аккаунтом (и с профилем, и без) без статуса партнёра и без заявки на проверке.
+          Идёт через Brevo, лимит Resend не тратит. Ответы приходят на partners@. Повторно никому не пишем; до 150 писем за нажатие.
+        </p>
+        <button onClick={() => void campaign()} disabled={busy === "campaign"}
+          className="mt-3 flex min-h-[40px] items-center gap-2 rounded-xl border border-brass/50 px-4 text-sm font-bold text-brassInk disabled:opacity-50">
+          <Send size={15} /> {busy === "campaign" ? "Отправляем…" : "Отправить письмо через Brevo"}
+        </button>
+        {campaignResult && <p className="mt-3 text-sm text-foam">{campaignResult}</p>}
       </div>
 
       <section>
