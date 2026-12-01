@@ -184,6 +184,11 @@ export default function Footer() {
           <p className="text-xs text-mist">© {new Date().getUTCFullYear()} SeaJobs.pro. {t.footer_rights}</p>
           <p className="text-xs text-mist">{t.footer_built}</p>
         </div>
+        {/* What the site is, in one line on every page: an information service,
+            not an employment agency (see /terms, sections 2–5). */}
+        {t.footer_disclaimer && (
+          <p className="mt-4 text-center text-xs leading-relaxed text-mist sm:text-left">{t.footer_disclaimer}</p>
+        )}
       </div>
     </footer>
   );
