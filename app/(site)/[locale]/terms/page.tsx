@@ -8,210 +8,270 @@ import type { Lang } from "@/lib/langs";
 const TRANSLATIONS = {
   ro: {
     title: "Termeni și condiții",
-    updated: "Ultima actualizare: 17 noiembrie 2026",
+    updated: "Ultima actualizare: 1 decembrie 2026",
     sections: [
       {
         title: "1. Acceptarea termenilor",
         body: "Prin accesarea sau utilizarea SeaJobs.pro, sunteți de acord să respectați acești Termeni și condiții. Dacă nu sunteți de acord cu acești termeni, vă rugăm să nu utilizați platforma. Acești termeni se aplică tuturor vizitatorilor, marinarilor și companiilor care utilizează platforma.",
       },
       {
-        title: "2. Utilizarea platformei",
-        body: "SeaJobs.pro oferă o piață digitală care conectează marinarii cu agențiile de crewing. Puteți utiliza platforma pentru a vă crea un profil, a aplica la posturi vacante și a comunica cu potențiali angajatori. Sunteți de acord să nu utilizați platforma în mod abuziv, să nu publicați informații false și să nu vă implicați în activități frauduloase.",
+        title: "2. Ce este SeaJobs.pro",
+        body: "SeaJobs.pro este un serviciu informativ online despre piața muncii din domeniul maritim. Publicăm posturi vacante plasate de companii sau colectate din surse publice (de exemplu, canalele și site-urile publice ale agențiilor de crewing) și oferim instrumente: profil și generator de CV, căutare de posturi, contactele agențiilor, aplicare prin portal, mesaje și alerte de posturi. SeaJobs.pro nu este agenție de ocupare a forței de muncă, serviciu de recrutare și plasare a navigatorilor, agenție de crewing sau angajator. Nu selectăm și nu plasăm navigatori, nu negociem în numele nimănui și nu suntem parte la niciun contract de muncă sau contract de angajare încheiat între un navigator și o companie.",
       },
       {
-        title: "3. Conturile utilizatorilor",
+        title: "3. Nu garantăm angajarea",
+        body: "Nu garantăm angajarea, un contract, un interviu, un răspuns din partea unei companii sau anumite condiții de muncă (salariu, navă, data îmbarcării, durata contractului). Decizia de angajare și condițiile ei aparțin exclusiv companiei sau armatorului. Utilizarea platformei, inclusiv a serviciilor plătite, nu creează pentru SeaJobs.pro nicio obligație de a vă găsi un loc de muncă sau de a găsi echipaj pentru o companie.",
+      },
+      {
+        title: "4. Posturi vacante și informații despre companii",
+        body: "Posturile, salariile și datele companiilor provin de la companii sau din surse publice și sunt afișate așa cum au fost primite. Nu verificăm fiecare post și nu putem garanta că este exact, complet, încă disponibil sau legal. Înainte de a semna ceva, verificați singur compania și condițiile. Marcajul „Partener SeaJobs” înseamnă că, la momentul verificării, am văzut licența sau documentele de înregistrare ale companiei; nu este o garanție a conduitei ei sau a vreunui post al ei.",
+      },
+      {
+        title: "5. Servicii plătite",
+        body: "SeaJobs.pro vinde servicii informative și tehnice: un abonament care deschide aplicarea prin portal, contactele agențiilor și fișierele CV, precum și pregătirea și trimiterea unui CV. Plata este pentru accesul la aceste instrumente și pentru lucrul cu documentele. Nu este o taxă pentru angajare sau plasare și nu garantează un contract. Ce include fiecare serviciu plătit și prețul lui sunt afișate pe pagina lui înainte de plată. SeaJobs.pro nu cere niciodată navigatorilor bani pentru un loc de muncă, un contract, un loc la bord, vizita medicală, certificate sau vize. Dacă cineva vă cere bani pentru un loc de muncă, este o fraudă: întrerupeți orice contact și scrieți-ne la partners@seajobs.pro.",
+      },
+      {
+        title: "6. Conturile utilizatorilor",
         body: "Sunteți responsabil pentru păstrarea confidențialității datelor de acces ale contului dumneavoastră. Sunteți de acord să furnizați informații corecte, actuale și complete la înregistrare și să vă mențineți profilul actualizat. SeaJobs.pro își rezervă dreptul de a suspenda sau închide conturile care încalcă acești termeni.",
       },
       {
-        title: "4. Profilurile marinarilor",
+        title: "7. Profilurile marinarilor",
         body: "Când vă creați un profil de marinar, anumite informații pot fi vizibile companiilor de crewing înregistrate. Dumneavoastră controlați ce informații includeți în profil. SeaJobs.pro nu este responsabil pentru modul în care companiile utilizează informațiile afișate în profilul dumneavoastră public.",
       },
       {
-        title: "5. Conturile companiilor",
-        body: "Companiile trebuie să furnizeze informații corecte despre activitatea lor. Publicarea de anunțuri de angajare frauduloase sau colectarea de date personale în alte scopuri decât recrutarea legitimă este strict interzisă și poate duce la închiderea definitivă a contului.",
+        title: "8. Conturile companiilor",
+        body: "Companiile trebuie să furnizeze informații corecte despre activitatea lor. Publicarea de anunțuri de angajare frauduloase sau colectarea de date personale în alte scopuri decât recrutarea legitimă este strict interzisă și poate duce la închiderea definitivă a contului. Fiecare companie răspunde singură de posturile sale, de deținerea licențelor necesare activității sale și de respectarea MLC 2006 și a legislației locale, inclusiv a regulii că navigatorilor nu li se percep taxe pentru recrutare.",
       },
       {
-        title: "6. Proprietate intelectuală",
+        title: "9. Proprietate intelectuală",
         body: "Întregul conținut de pe SeaJobs.pro, inclusiv logo-urile, designul și textele, este proprietatea SeaJobs.pro și este protejat de legislația aplicabilă privind proprietatea intelectuală. Nu puteți reproduce sau distribui niciun conținut fără permisiunea scrisă prealabilă.",
       },
       {
-        title: "7. Limitarea răspunderii",
-        body: "SeaJobs.pro acționează ca platformă intermediară și nu este responsabil pentru deciziile de angajare ale companiilor sau pentru acuratețea anunțurilor. Nu garantăm obținerea unui loc de muncă și nu răspundem pentru niciun prejudiciu rezultat din utilizarea platformei.",
+        title: "10. Limitarea răspunderii",
+        body: "Platforma este oferită „ca atare” și „în măsura disponibilității”. În limitele permise de lege, SeaJobs.pro nu răspunde pentru: deciziile și acțiunile companiilor, armatorilor și altor utilizatori; exactitatea posturilor și a informațiilor furnizate de terți; rezultatul oricărei aplicări; înțelegerile, plățile și litigiile dintre utilizatori și companii, inclusiv fraudele comise de terți; întreruperile serviciului. Nimic din acești termeni nu limitează răspunderea care nu poate fi limitată conform legii aplicabile.",
       },
       {
-        title: "8. Modificarea termenilor",
+        title: "11. Modificarea termenilor",
         body: "Ne rezervăm dreptul de a modifica acești Termeni și condiții în orice moment. Modificările intră în vigoare imediat după publicare. Continuarea utilizării platformei după modificări constituie acceptarea termenilor actualizați.",
       },
       {
-        title: "9. Date personale",
+        title: "12. Date personale",
         body: "Datele personale sunt prelucrate conform Politicii noastre de confidențialitate. Operatorul este proprietarul site-ului SeaJobs.pro, persoană fizică; contact: partners@seajobs.pro. La înregistrare îți confirmi consimțământul pentru prelucrarea datelor, iar marinarul este de acord și ca agențiile de crewing să-i vadă profilul și CV-ul. O companie care primește date ale marinarilor prin SeaJobs.pro — profiluri, CV-uri, contacte — răspunde de ele: le poate folosi doar pentru recrutarea echipajului, nu le poate transmite terților sau adăuga în liste de e-mail și trebuie să le șteargă când nu mai sunt necesare pentru recrutare. Încălcarea este motiv de închidere a contului.",
       },
     ],
   },
   en: {
     title: "Terms of Service",
-    updated: "Last updated: 17 November 2026",
+    updated: "Last updated: 1 December 2026",
     sections: [
       {
         title: "1. Acceptance of Terms",
         body: "By accessing or using SeaJobs.pro, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use the platform. These terms apply to all visitors, seafarers, and company users of the platform.",
       },
       {
-        title: "2. Platform Use",
-        body: "SeaJobs.pro provides a digital marketplace connecting seafarers with crewing agencies. You may use the platform to create a profile, apply for vacancies, and communicate with potential employers. You agree not to misuse the platform, post false information, or engage in any fraudulent activity.",
+        title: "2. What SeaJobs.pro is",
+        body: "SeaJobs.pro is an online information service about the maritime job market. We publish vacancies posted by companies or collected from public sources (for example, crewing agencies' public channels and websites) and provide tools: a profile and CV builder, vacancy search, agencies' contacts, applying through the portal, messages and job alerts. SeaJobs.pro is not an employment agency, a recruitment and placement service, a crewing agency or an employer. We do not select or place seafarers, do not negotiate on anyone's behalf and are not a party to any employment contract or seafarer employment agreement between a seafarer and a company.",
       },
       {
-        title: "3. User Accounts",
+        title: "3. No guarantee of employment",
+        body: "We do not guarantee employment, a contract, an interview, a reply from a company or any particular terms of work (salary, vessel, joining date, contract length). Whether to hire, and on what terms, is decided only by the company or the shipowner. Using the platform, including its paid services, creates no obligation for SeaJobs.pro to find you a job or to find crew for a company.",
+      },
+      {
+        title: "4. Vacancies and company information",
+        body: "Vacancies, salaries and company details come from the companies themselves or from public sources and are shown as received. We do not check every vacancy and cannot guarantee that it is accurate, complete, still open or lawful. Before you sign anything, check the company and the terms yourself. The “SeaJobs Partner” mark means that at the time of the check we saw the company's licence or registration documents; it is not a guarantee of the company's conduct or of any of its vacancies.",
+      },
+      {
+        title: "5. Paid services",
+        body: "SeaJobs.pro sells information and technical services: a subscription that opens applying through the portal, agencies' contacts and CV files, and the preparation and mailing of a CV. The payment is for access to these tools and for document work. It is not a fee for employment or placement, and it does not guarantee a contract. What each paid service includes, and its price, are shown on its page before payment. SeaJobs.pro never charges seafarers for a job, a contract, a place on board, a medical, certificates or visas. If anyone asks you to pay for a job, it is fraud: stop all contact and tell us at partners@seajobs.pro.",
+      },
+      {
+        title: "6. User Accounts",
         body: "You are responsible for maintaining the confidentiality of your account credentials. You agree to provide accurate, current, and complete information during registration and to keep your profile updated. SeaJobs.pro reserves the right to suspend or terminate accounts that violate these terms.",
       },
       {
-        title: "4. Seafarer Profiles",
+        title: "7. Seafarer Profiles",
         body: "When you create a seafarer profile, certain information may be visible to registered crewing companies. You control what information you include in your profile. SeaJobs.pro is not responsible for how companies use information displayed on your public profile.",
       },
       {
-        title: "5. Company Accounts",
-        body: "Companies must provide accurate information about their business. Posting fraudulent job listings or collecting personal data for purposes other than legitimate recruitment is strictly prohibited and may result in permanent account termination.",
+        title: "8. Company Accounts",
+        body: "Companies must provide accurate information about their business. Posting fraudulent job listings or collecting personal data for purposes other than legitimate recruitment is strictly prohibited and may result in permanent account termination. Each company is solely responsible for its vacancies, for holding the licences its activity requires and for complying with the MLC 2006 and local law, including the rule that seafarers are not charged for recruitment.",
       },
       {
-        title: "6. Intellectual Property",
+        title: "9. Intellectual Property",
         body: "All content on SeaJobs.pro, including logos, designs, and text, is the property of SeaJobs.pro and protected by applicable intellectual property laws. You may not reproduce or distribute any content without prior written permission.",
       },
       {
-        title: "7. Limitation of Liability",
-        body: "SeaJobs.pro acts as an intermediary platform and is not responsible for the hiring decisions of companies or the accuracy of job listings. We do not guarantee employment outcomes and are not liable for any damages arising from your use of the platform.",
+        title: "10. Limitation of liability",
+        body: "The platform is provided “as is” and “as available”. To the extent permitted by law, SeaJobs.pro is not liable for: the decisions and actions of companies, shipowners and other users; the accuracy of vacancies and information provided by third parties; the outcome of any application; any arrangements, payments or disputes between users and companies, including fraud committed by third parties; or interruptions of the service. Nothing in these terms limits liability that cannot be limited under applicable law.",
       },
       {
-        title: "8. Changes to Terms",
+        title: "11. Changes to Terms",
         body: "We reserve the right to modify these Terms of Service at any time. Changes will be effective immediately upon posting. Continued use of the platform after changes constitutes acceptance of the updated terms.",
       },
       {
-        title: "9. Personal Data",
+        title: "12. Personal Data",
         body: "Personal data is processed under our Privacy Policy. The controller is the owner of the website SeaJobs.pro, a private individual; contact: partners@seajobs.pro. On registration you confirm your consent to the processing of your data, and a seafarer also agrees that crewing companies see their profile and CV. A company that receives seafarers' data through SeaJobs.pro — profiles, CVs, contacts — becomes responsible for it: it may use the data only to recruit crew, must not pass it to third parties or add it to mailing lists, and must delete it when it is no longer needed for recruitment. A breach is grounds for closing the account.",
       },
     ],
   },
   ua: {
     title: "Умови використання",
-    updated: "Оновлено: 17 листопада 2026",
+    updated: "Оновлено: 1 грудня 2026",
     sections: [
       {
         title: "1. Прийняття умов",
         body: "Користуючись платформою SeaJobs.pro, ви погоджуєтесь з цими Умовами використання. Якщо ви не згодні з цими умовами, будь ласка, не використовуйте платформу. Ці умови застосовуються до всіх відвідувачів, моряків і компаній-користувачів платформи.",
       },
       {
-        title: "2. Використання платформи",
-        body: "SeaJobs.pro надає цифровий майданчик для з'єднання моряків із крюїнговими агенціями. Ви можете використовувати платформу для створення профілю, подачі заявок на вакансії та спілкування з потенційними роботодавцями. Ви погоджуєтесь не зловживати платформою, не розміщувати неправдиву інформацію та не вдаватись до шахрайської діяльності.",
+        title: "2. Що таке SeaJobs.pro",
+        body: "SeaJobs.pro — інформаційний онлайн-сервіс про ринок праці в морській галузі. Ми публікуємо вакансії, які розміщують компанії або які зібрані з відкритих джерел (наприклад, публічних каналів і сайтів крюїнгових агенцій), і надаємо інструменти: профіль і конструктор CV, пошук вакансій, контакти агенцій, відгук через портал, повідомлення та сповіщення про вакансії. SeaJobs.pro не є кадровим агентством, службою найму та працевлаштування моряків, крюїнговою компанією чи роботодавцем. Ми не підбираємо і не працевлаштовуємо моряків, не ведемо переговорів від чийогось імені й не є стороною трудового договору чи контракту, який моряк укладає з компанією.",
       },
       {
-        title: "3. Облікові записи",
+        title: "3. Ми не гарантуємо працевлаштування",
+        body: "Ми не гарантуємо працевлаштування, контракт, співбесіду, відповідь компанії чи будь-які умови роботи (зарплату, судно, дату посадки, тривалість контракту). Рішення про найм та його умови ухвалює лише компанія або судновласник. Використання платформи, зокрема платних послуг, не створює для SeaJobs.pro обов'язку знайти вам роботу чи знайти екіпаж для компанії.",
+      },
+      {
+        title: "4. Вакансії та відомості про компанії",
+        body: "Вакансії, зарплати та відомості про компанії надходять від самих компаній або з відкритих джерел і показуються в тому вигляді, в якому отримані. Ми не перевіряємо кожну вакансію і не можемо гарантувати, що вона точна, повна, ще відкрита чи законна. Перш ніж щось підписувати, перевірте компанію та умови самостійно. Позначка «Партнер SeaJobs» означає, що на момент перевірки ми бачили ліцензію або реєстраційні документи компанії; це не гарантія її добросовісності чи будь-якої її вакансії.",
+      },
+      {
+        title: "5. Платні послуги",
+        body: "SeaJobs.pro продає інформаційні та технічні послуги: підписку, яка відкриває відгук через портал, контакти агенцій і файли CV, а також підготовку й розсилку CV. Оплата вноситься за доступ до цих інструментів і за роботу з документами. Це не плата за працевлаштування чи посередництво в наймі, і вона не гарантує контракт. Що входить до кожної платної послуги та її ціну вказано на її сторінці до оплати. SeaJobs.pro ніколи не бере з моряків грошей за роботу, контракт, місце на судні, медкомісію, сертифікати чи візи. Якщо хтось просить у вас гроші за роботу — це шахрайство: припиніть спілкування та повідомте нам на partners@seajobs.pro.",
+      },
+      {
+        title: "6. Облікові записи",
         body: "Ви несете відповідальність за збереження конфіденційності даних вашого облікового запису. Ви погоджуєтесь надавати точну, актуальну та повну інформацію під час реєстрації та підтримувати профіль в актуальному стані. SeaJobs.pro залишає за собою право призупинити або видалити облікові записи, що порушують ці умови.",
       },
       {
-        title: "4. Профілі моряків",
+        title: "7. Профілі моряків",
         body: "Під час створення профілю моряка певна інформація може бути видима зареєстрованим крюїнговим компаніям. Ви контролюєте, яку інформацію включати до свого профілю. SeaJobs.pro не несе відповідальності за те, як компанії використовують інформацію з вашого публічного профілю.",
       },
       {
-        title: "5. Акаунти компаній",
-        body: "Компанії зобов'язані надавати достовірну інформацію про свій бізнес. Публікація фіктивних вакансій або збір персональних даних для цілей, відмінних від законного найму, суворо заборонені та можуть призвести до постійного видалення акаунту.",
+        title: "8. Акаунти компаній",
+        body: "Компанії зобов'язані надавати достовірну інформацію про свій бізнес. Публікація фіктивних вакансій або збір персональних даних для цілей, відмінних від законного найму, суворо заборонені та можуть призвести до постійного видалення акаунту. Кожна компанія самостійно відповідає за свої вакансії, за наявність ліцензій, потрібних для її діяльності, і за дотримання MLC 2006 та місцевого законодавства, зокрема правила, що моряки не платять за працевлаштування.",
       },
       {
-        title: "6. Інтелектуальна власність",
+        title: "9. Інтелектуальна власність",
         body: "Весь контент на SeaJobs.pro, включаючи логотипи, дизайн та тексти, є власністю SeaJobs.pro і захищений відповідним законодавством про інтелектуальну власність. Ви не можете відтворювати або поширювати будь-який контент без попереднього письмового дозволу.",
       },
       {
-        title: "7. Обмеження відповідальності",
-        body: "SeaJobs.pro діє як посередницька платформа і не несе відповідальності за рішення компаній щодо найму або точність вакансій. Ми не гарантуємо працевлаштування та не несемо відповідальності за будь-які збитки, що виникли внаслідок використання платформи.",
+        title: "10. Обмеження відповідальності",
+        body: "Платформа надається «як є» і «в міру доступності». У межах, що допускає закон, SeaJobs.pro не відповідає: за рішення та дії компаній, судновласників та інших користувачів; за точність вакансій і відомостей, наданих третіми особами; за результат будь-якого відгуку; за домовленості, платежі та спори між користувачами й компаніями, зокрема за шахрайство третіх осіб; за перерви в роботі сервісу. Ніщо в цих умовах не обмежує відповідальність, яку не можна обмежити за чинним законом.",
       },
       {
-        title: "8. Зміни умов",
+        title: "11. Зміни умов",
         body: "Ми залишаємо за собою право вносити зміни до цих Умов використання в будь-який час. Зміни набирають чинності одразу після публікації. Продовження використання платформи після змін означає прийняття оновлених умов.",
       },
       {
-        title: "9. Персональні дані",
+        title: "12. Персональні дані",
         body: "Персональні дані обробляються відповідно до нашої Політики конфіденційності. Володілець — власник сайту SeaJobs.pro, приватна особа; контакт: partners@seajobs.pro. Під час реєстрації ви підтверджуєте згоду на обробку своїх даних, а моряк також погоджується, що крюїнгові компанії бачать його профіль і CV. Компанія, яка отримує дані моряків через SeaJobs.pro — профілі, CV, контакти, — несе за них відповідальність: вона може використовувати їх лише для підбору екіпажу, не повинна передавати їх третім особам чи додавати до розсилок і має видалити їх, коли вони більше не потрібні для підбору. Порушення є підставою для закриття акаунта.",
       },
     ],
   },
   pl: {
     title: "Regulamin",
-    updated: "Ostatnia aktualizacja: 17 listopada 2026",
+    updated: "Ostatnia aktualizacja: 1 grudnia 2026",
     sections: [
       {
         title: "1. Akceptacja warunków",
         body: "Korzystając z SeaJobs.pro, wyrażasz zgodę na niniejszy Regulamin. Jeśli nie zgadzasz się z tymi warunkami, prosimy o nieużywanie platformy. Warunki dotyczą wszystkich odwiedzających, marynarzy i firm korzystających z platformy.",
       },
       {
-        title: "2. Korzystanie z platformy",
-        body: "SeaJobs.pro udostępnia cyfrowy rynek łączący marynarzy z agencjami crewingowymi. Możesz korzystać z platformy, aby tworzyć profil, aplikować na oferty pracy i komunikować się z potencjalnymi pracodawcami. Zgadzasz się nie nadużywać platformy, nie zamieszczać fałszywych informacji ani nie angażować się w żadne oszukańcze działania.",
+        title: "2. Czym jest SeaJobs.pro",
+        body: "SeaJobs.pro to internetowy serwis informacyjny o rynku pracy w branży morskiej. Publikujemy oferty pracy zamieszczane przez firmy lub zebrane z publicznych źródeł (na przykład publicznych kanałów i stron agencji crewingowych) oraz udostępniamy narzędzia: profil i kreator CV, wyszukiwarkę ofert, kontakty agencji, aplikowanie przez portal, wiadomości i powiadomienia o ofertach. SeaJobs.pro nie jest agencją zatrudnienia, agencją pośrednictwa pracy ani rekrutacji marynarzy, agencją crewingową ani pracodawcą. Nie wybieramy ani nie zatrudniamy marynarzy, nie prowadzimy negocjacji w niczyim imieniu i nie jesteśmy stroną umowy o pracę ani kontraktu, który marynarz zawiera z firmą.",
       },
       {
-        title: "3. Konta użytkowników",
+        title: "3. Nie gwarantujemy zatrudnienia",
+        body: "Nie gwarantujemy zatrudnienia, kontraktu, rozmowy kwalifikacyjnej, odpowiedzi firmy ani żadnych warunków pracy (wynagrodzenia, statku, daty zaokrętowania, długości kontraktu). O zatrudnieniu i jego warunkach decyduje wyłącznie firma lub armator. Korzystanie z platformy, w tym z usług płatnych, nie tworzy po stronie SeaJobs.pro obowiązku znalezienia Ci pracy ani znalezienia załogi dla firmy.",
+      },
+      {
+        title: "4. Oferty pracy i informacje o firmach",
+        body: "Oferty, wynagrodzenia i dane firm pochodzą od samych firm lub z publicznych źródeł i są pokazywane w takiej postaci, w jakiej je otrzymaliśmy. Nie sprawdzamy każdej oferty i nie możemy zagwarantować, że jest dokładna, kompletna, nadal aktualna lub zgodna z prawem. Zanim cokolwiek podpiszesz, sprawdź firmę i warunki samodzielnie. Oznaczenie „Partner SeaJobs” oznacza, że w chwili weryfikacji widzieliśmy licencję lub dokumenty rejestrowe firmy; nie jest to gwarancja jej rzetelności ani żadnej z jej ofert.",
+      },
+      {
+        title: "5. Usługi płatne",
+        body: "SeaJobs.pro sprzedaje usługi informacyjne i techniczne: subskrypcję, która otwiera aplikowanie przez portal, kontakty agencji i pliki CV, oraz przygotowanie i wysyłkę CV. Opłata jest za dostęp do tych narzędzi i za pracę z dokumentami. Nie jest to opłata za zatrudnienie ani pośrednictwo pracy i nie gwarantuje kontraktu. Co obejmuje każda usługa płatna i jej cena są podane na jej stronie przed zapłatą. SeaJobs.pro nigdy nie pobiera od marynarzy pieniędzy za pracę, kontrakt, miejsce na statku, badania lekarskie, certyfikaty ani wizy. Jeśli ktoś żąda od Ciebie pieniędzy za pracę — to oszustwo: zerwij kontakt i napisz do nas na partners@seajobs.pro.",
+      },
+      {
+        title: "6. Konta użytkowników",
         body: "Jesteś odpowiedzialny za zachowanie poufności danych logowania. Zgadzasz się podawać dokładne, aktualne i kompletne informacje podczas rejestracji oraz aktualizować swój profil. SeaJobs.pro zastrzega sobie prawo do zawieszenia lub usunięcia kont naruszających niniejszy regulamin.",
       },
       {
-        title: "4. Profile marynarzy",
+        title: "7. Profile marynarzy",
         body: "Po utworzeniu profilu marynarza pewne informacje mogą być widoczne dla zarejestrowanych firm crewingowych. Kontrolujesz, jakie informacje umieszczasz w swoim profilu. SeaJobs.pro nie ponosi odpowiedzialności za sposób, w jaki firmy wykorzystują informacje z Twojego publicznego profilu.",
       },
       {
-        title: "5. Konta firm",
-        body: "Firmy muszą podawać rzetelne informacje o swojej działalności. Zamieszczanie fałszywych ogłoszeń o pracę lub zbieranie danych osobowych w celach innych niż legalna rekrutacja jest surowo zabronione i może skutkować trwałym usunięciem konta.",
+        title: "8. Konta firm",
+        body: "Firmy muszą podawać rzetelne informacje o swojej działalności. Zamieszczanie fałszywych ogłoszeń o pracę lub zbieranie danych osobowych w celach innych niż legalna rekrutacja jest surowo zabronione i może skutkować trwałym usunięciem konta. Każda firma samodzielnie odpowiada za swoje oferty, za posiadanie licencji wymaganych w jej działalności oraz za przestrzeganie MLC 2006 i prawa lokalnego, w tym zasady, że marynarze nie płacą za rekrutację.",
       },
       {
-        title: "6. Własność intelektualna",
+        title: "9. Własność intelektualna",
         body: "Wszelkie treści na SeaJobs.pro, w tym logo, projekty i teksty, są własnością SeaJobs.pro i chronione przepisami prawa własności intelektualnej. Nie możesz reprodukować ani rozpowszechniać żadnych treści bez uprzedniej pisemnej zgody.",
       },
       {
-        title: "7. Ograniczenie odpowiedzialności",
-        body: "SeaJobs.pro działa jako platforma pośrednicząca i nie ponosi odpowiedzialności za decyzje rekrutacyjne firm ani za dokładność ogłoszeń o pracę. Nie gwarantujemy znalezienia zatrudnienia i nie ponosimy odpowiedzialności za jakiekolwiek szkody wynikające z korzystania z platformy.",
+        title: "10. Ograniczenie odpowiedzialności",
+        body: "Platforma jest udostępniana „tak, jak jest” i „w miarę dostępności”. W zakresie dozwolonym przez prawo SeaJobs.pro nie odpowiada za: decyzje i działania firm, armatorów i innych użytkowników; dokładność ofert i informacji przekazanych przez osoby trzecie; wynik jakiejkolwiek aplikacji; ustalenia, płatności i spory między użytkownikami a firmami, w tym oszustwa popełnione przez osoby trzecie; przerwy w działaniu serwisu. Nic w niniejszym regulaminie nie ogranicza odpowiedzialności, której nie można ograniczyć na mocy obowiązującego prawa.",
       },
       {
-        title: "8. Zmiany warunków",
+        title: "11. Zmiany warunków",
         body: "Zastrzegamy sobie prawo do modyfikacji niniejszego Regulaminu w dowolnym momencie. Zmiany wchodzą w życie natychmiast po opublikowaniu. Dalsze korzystanie z platformy po wprowadzeniu zmian oznacza akceptację zaktualizowanych warunków.",
       },
       {
-        title: "9. Dane osobowe",
+        title: "12. Dane osobowe",
         body: "Dane osobowe są przetwarzane zgodnie z naszą Polityką prywatności. Administratorem jest właściciel serwisu SeaJobs.pro, osoba prywatna; kontakt: partners@seajobs.pro. Przy rejestracji potwierdzasz zgodę na przetwarzanie swoich danych, a marynarz zgadza się również, aby firmy crewingowe widziały jego profil i CV. Firma, która otrzymuje dane marynarzy przez SeaJobs.pro — profile, CV, kontakty — odpowiada za nie: może je wykorzystywać wyłącznie do rekrutacji załogi, nie może przekazywać ich osobom trzecim ani dodawać do list mailingowych i musi je usunąć, gdy przestaną być potrzebne do rekrutacji. Naruszenie jest podstawą do zamknięcia konta.",
       },
     ],
   },
   ru: {
     title: "Условия использования",
-    updated: "Обновлено: 17 ноября 2026",
+    updated: "Обновлено: 1 декабря 2026",
     sections: [
       {
         title: "1. Принятие условий",
         body: "Используя платформу SeaJobs.pro, вы соглашаетесь с настоящими Условиями использования. Если вы не согласны с этими условиями, пожалуйста, не используйте платформу. Условия распространяются на всех посетителей, моряков и компании-пользователи платформы.",
       },
       {
-        title: "2. Использование платформы",
-        body: "SeaJobs.pro предоставляет цифровую площадку для связи моряков с крюинговыми агентствами. Вы можете использовать платформу для создания профиля, подачи заявок на вакансии и общения с потенциальными работодателями. Вы обязуетесь не злоупотреблять платформой, не размещать ложную информацию и не совершать мошеннических действий.",
+        title: "2. Что такое SeaJobs.pro",
+        body: "SeaJobs.pro — информационный онлайн-сервис о рынке труда в морской отрасли. Мы публикуем вакансии, которые размещают компании или которые собраны из открытых источников (например, публичных каналов и сайтов крюинговых агентств), и даём инструменты: профиль и конструктор CV, поиск вакансий, контакты агентств, отклик через портал, сообщения и уведомления о вакансиях. SeaJobs.pro не является кадровым агентством, службой найма и трудоустройства моряков, крюинговой компанией или работодателем. Мы не подбираем и не трудоустраиваем моряков, не ведём переговоры от чьего-либо имени и не являемся стороной трудового договора или контракта, который моряк заключает с компанией.",
       },
       {
-        title: "3. Учётные записи",
+        title: "3. Мы не гарантируем трудоустройство",
+        body: "Мы не гарантируем трудоустройство, контракт, собеседование, ответ компании или какие-либо условия работы (зарплату, судно, дату посадки, длительность контракта). Решение о найме и его условиях принимает только компания или судовладелец. Использование платформы, в том числе платных услуг, не создаёт у SeaJobs.pro обязанности найти вам работу или найти экипаж для компании.",
+      },
+      {
+        title: "4. Вакансии и сведения о компаниях",
+        body: "Вакансии, зарплаты и сведения о компаниях поступают от самих компаний или из открытых источников и показываются в том виде, в каком получены. Мы не проверяем каждую вакансию и не можем гарантировать, что она точна, полна, ещё открыта или законна. Прежде чем что-либо подписывать, проверьте компанию и условия самостоятельно. Отметка «Партнёр SeaJobs» означает, что на момент проверки мы видели лицензию или регистрационные документы компании; это не гарантия её добросовестности или какой-либо её вакансии.",
+      },
+      {
+        title: "5. Платные услуги",
+        body: "SeaJobs.pro продаёт информационные и технические услуги: подписку, которая открывает отклик через портал, контакты агентств и файлы CV, а также подготовку и рассылку CV. Оплата вносится за доступ к этим инструментам и за работу с документами. Это не плата за трудоустройство или посредничество в найме, и она не гарантирует контракт. Что входит в каждую платную услугу и её цена указаны на её странице до оплаты. SeaJobs.pro никогда не берёт с моряков денег за работу, контракт, место на судне, медкомиссию, сертификаты или визы. Если кто-то просит у вас деньги за работу — это мошенничество: прекратите общение и сообщите нам на partners@seajobs.pro.",
+      },
+      {
+        title: "6. Учётные записи",
         body: "Вы несёте ответственность за сохранность данных вашей учётной записи. Вы обязуетесь предоставлять точную, актуальную и полную информацию при регистрации и поддерживать профиль в актуальном состоянии. SeaJobs.pro оставляет за собой право приостановить или удалить аккаунты, нарушающие настоящие условия.",
       },
       {
-        title: "4. Профили моряков",
+        title: "7. Профили моряков",
         body: "При создании профиля моряка определённая информация может быть видна зарегистрированным крюинговым компаниям. Вы контролируете, какую информацию включать в профиль. SeaJobs.pro не несёт ответственности за то, как компании используют информацию из вашего публичного профиля.",
       },
       {
-        title: "5. Аккаунты компаний",
-        body: "Компании обязаны предоставлять достоверную информацию о своём бизнесе. Публикация фиктивных вакансий или сбор персональных данных для целей, отличных от законного найма, строго запрещены и могут привести к постоянному удалению аккаунта.",
+        title: "8. Аккаунты компаний",
+        body: "Компании обязаны предоставлять достоверную информацию о своём бизнесе. Публикация фиктивных вакансий или сбор персональных данных для целей, отличных от законного найма, строго запрещены и могут привести к постоянному удалению аккаунта. Каждая компания самостоятельно отвечает за свои вакансии, за наличие лицензий, необходимых для её деятельности, и за соблюдение MLC 2006 и местного законодательства, в том числе правила, что моряки не платят за трудоустройство.",
       },
       {
-        title: "6. Интеллектуальная собственность",
+        title: "9. Интеллектуальная собственность",
         body: "Весь контент на SeaJobs.pro, включая логотипы, дизайн и тексты, является собственностью SeaJobs.pro и защищён законодательством об интеллектуальной собственности. Воспроизведение или распространение любого контента без предварительного письменного разрешения запрещено.",
       },
       {
-        title: "7. Ограничение ответственности",
-        body: "SeaJobs.pro выступает в роли платформы-посредника и не несёт ответственности за решения компаний о найме или точность вакансий. Мы не гарантируем трудоустройство и не несём ответственности за ущерб, возникший в результате использования платформы.",
+        title: "10. Ограничение ответственности",
+        body: "Платформа предоставляется «как есть» и «по мере доступности». В пределах, допускаемых законом, SeaJobs.pro не отвечает: за решения и действия компаний, судовладельцев и других пользователей; за точность вакансий и сведений, предоставленных третьими лицами; за результат любого отклика; за договорённости, платежи и споры между пользователями и компаниями, в том числе за мошенничество третьих лиц; за перерывы в работе сервиса. Ничто в этих условиях не ограничивает ответственность, которую нельзя ограничить по применимому закону.",
       },
       {
-        title: "8. Изменение условий",
+        title: "11. Изменение условий",
         body: "Мы оставляем за собой право вносить изменения в настоящие Условия использования в любое время. Изменения вступают в силу немедленно после публикации. Продолжение использования платформы после изменений означает принятие обновлённых условий.",
       },
       {
-        title: "9. Персональные данные",
+        title: "12. Персональные данные",
         body: "Персональные данные обрабатываются согласно нашей Политике конфиденциальности. Оператор — владелец сайта SeaJobs.pro, частное лицо; контакт: partners@seajobs.pro. При регистрации вы подтверждаете согласие на обработку своих данных, а моряк также соглашается, что крюинговые компании видят его профиль и CV. Компания, получающая данные моряков через SeaJobs.pro — профили, CV, контакты, — несёт за них ответственность: она может использовать их только для подбора экипажа, не должна передавать их третьим лицам или добавлять в рассылки и должна удалить их, когда они больше не нужны для подбора. Нарушение — основание для закрытия аккаунта.",
       },
     ],

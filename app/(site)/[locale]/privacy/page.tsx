@@ -18,8 +18,8 @@ type Policy = { title: string; updated: string; intro: string; sections: { title
 const TRANSLATIONS: Record<Lang, Policy> = {
   en: {
     title: "Privacy Policy",
-    updated: "Last updated: 17 November 2026",
-    intro: "This policy explains what personal data SeaJobs.pro collects, why, who receives it, how long it is kept and what rights you have. It applies to seafarers, crewing companies and visitors of the site.",
+    updated: "Last updated: 1 December 2026",
+    intro: "This policy explains what personal data SeaJobs.pro collects, why, who receives it, how long it is kept and what rights you have. It applies to seafarers, crewing companies and visitors of the site. SeaJobs.pro is an information service, not an employment or recruitment agency: we do not hire or place seafarers and are not a party to any employment contract. When you apply to a vacancy or a company opens your profile, that company receives your data as a separate controller and is responsible for how it uses it.",
     sections: [
       {
         title: "1. Who is responsible for your data",
@@ -77,8 +77,8 @@ const TRANSLATIONS: Record<Lang, Policy> = {
   },
   ru: {
     title: "Политика конфиденциальности",
-    updated: "Обновлено: 17 ноября 2026",
-    intro: "Эта политика объясняет, какие персональные данные собирает SeaJobs.pro, зачем, кто их получает, сколько они хранятся и какие у вас права. Она касается моряков, крюинговых компаний и посетителей сайта.",
+    updated: "Обновлено: 1 декабря 2026",
+    intro: "Эта политика объясняет, какие персональные данные собирает SeaJobs.pro, зачем, кто их получает, сколько они хранятся и какие у вас права. Она касается моряков, крюинговых компаний и посетителей сайта. SeaJobs.pro — информационный сервис, а не кадровое агентство и не служба найма: мы не нанимаем и не трудоустраиваем моряков и не являемся стороной трудового договора. Когда вы откликаетесь на вакансию или компания открывает ваш профиль, эта компания получает ваши данные как самостоятельный оператор и сама отвечает за то, как их использует.",
     sections: [
       {
         title: "1. Кто отвечает за ваши данные",
@@ -136,8 +136,8 @@ const TRANSLATIONS: Record<Lang, Policy> = {
   },
   ua: {
     title: "Політика конфіденційності",
-    updated: "Оновлено: 17 листопада 2026",
-    intro: "Ця політика пояснює, які персональні дані збирає SeaJobs.pro, навіщо, хто їх отримує, скільки вони зберігаються та які у вас права. Вона стосується моряків, крюїнгових компаній і відвідувачів сайту.",
+    updated: "Оновлено: 1 грудня 2026",
+    intro: "Ця політика пояснює, які персональні дані збирає SeaJobs.pro, навіщо, хто їх отримує, скільки вони зберігаються та які у вас права. Вона стосується моряків, крюїнгових компаній і відвідувачів сайту. SeaJobs.pro — інформаційний сервіс, а не кадрове агентство й не служба найму: ми не наймаємо і не працевлаштовуємо моряків і не є стороною трудового договору. Коли ви відгукуєтеся на вакансію або компанія відкриває ваш профіль, ця компанія отримує ваші дані як самостійний володілець і сама відповідає за те, як їх використовує.",
     sections: [
       {
         title: "1. Хто відповідає за ваші дані",
@@ -195,8 +195,8 @@ const TRANSLATIONS: Record<Lang, Policy> = {
   },
   pl: {
     title: "Polityka prywatności",
-    updated: "Ostatnia aktualizacja: 17 listopada 2026",
-    intro: "Ta polityka wyjaśnia, jakie dane osobowe zbiera SeaJobs.pro, w jakim celu, kto je otrzymuje, jak długo są przechowywane i jakie masz prawa. Dotyczy marynarzy, firm crewingowych i odwiedzających serwis.",
+    updated: "Ostatnia aktualizacja: 1 grudnia 2026",
+    intro: "Ta polityka wyjaśnia, jakie dane osobowe zbiera SeaJobs.pro, w jakim celu, kto je otrzymuje, jak długo są przechowywane i jakie masz prawa. Dotyczy marynarzy, firm crewingowych i odwiedzających serwis. SeaJobs.pro jest serwisem informacyjnym, a nie agencją zatrudnienia ani rekrutacji: nie zatrudniamy marynarzy, nie pośredniczymy w ich zatrudnieniu i nie jesteśmy stroną umowy o pracę. Gdy aplikujesz na ofertę lub firma otwiera Twój profil, ta firma otrzymuje Twoje dane jako odrębny administrator i sama odpowiada za sposób ich wykorzystania.",
     sections: [
       {
         title: "1. Kto odpowiada za Twoje dane",
@@ -254,8 +254,8 @@ const TRANSLATIONS: Record<Lang, Policy> = {
   },
   ro: {
     title: "Politica de confidențialitate",
-    updated: "Ultima actualizare: 17 noiembrie 2026",
-    intro: "Această politică explică ce date personale colectează SeaJobs.pro, de ce, cine le primește, cât timp sunt păstrate și ce drepturi ai. Se aplică marinarilor, agențiilor de crewing și vizitatorilor site-ului.",
+    updated: "Ultima actualizare: 1 decembrie 2026",
+    intro: "Această politică explică ce date personale colectează SeaJobs.pro, de ce, cine le primește, cât timp sunt păstrate și ce drepturi ai. Se aplică marinarilor, agențiilor de crewing și vizitatorilor site-ului. SeaJobs.pro este un serviciu informativ, nu o agenție de ocupare sau de recrutare: nu angajăm și nu plasăm navigatori și nu suntem parte la niciun contract de muncă. Când aplici la un post sau o companie îți deschide profilul, acea companie primește datele tale ca operator separat și răspunde singură de modul în care le folosește.",
     sections: [
       {
         title: "1. Cine răspunde de datele tale",
