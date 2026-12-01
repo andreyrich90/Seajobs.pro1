@@ -70,6 +70,7 @@ Schema:
 
 Rules (apply to every vacancy object):
 - "rank" must be one of: ${RANK_GROUPS.flatMap((g) => g.ranks).join(", ")}. Pick the closest match, or null if none fits.
+- Crewing agencies write ranks as crew-system codes. Read them as: MST / MSTR / CPT = Master (NOT a seaman or "Matros"), C/O or CO = Chief Officer, 2/O, 3/O = 2nd, 3rd Officer, C/E or CE = Chief Engineer, 2/E, 3/E, 4/E = 2nd, 3rd, 4th Engineer, ETO / EL = ETO, AB = Able Seaman, OS = Ordinary Seaman, BSN = Bosun. Keep the source's code in the title next to the full name ("Master (MST) — Chemical Tanker"), never a translation of your own. Check the rank against the pay: a monthly wage over 8,000 USD belongs to a senior officer, never to AB, OS or a rating — if they disagree, re-read the rank.
 - "title" = a short job title, e.g. "Chief Officer — Oil Tanker".
 - "vesselType": ALWAYS extract when any hint exists — check the dedicated vessel-type field, the job title (e.g. "3rd Eng || LPG || Yara" → "LPG Carrier"), the vessel description or its specs. Normalise to a standard English name: "Bulk Carrier", "Container Ship", "Oil Tanker", "Chemical Tanker", "LPG Carrier", "LNG Carrier", "General Cargo", "Car Carrier (PCTC)", "Ro-Ro", "AHTS", "PSV", "OSV", "Tug", "Dredger", "Cruise Ship", "Ferry (RoPax)", "Fishing Vessel", etc. Use null ONLY when the source gives no clue at all.
 - "salaryFrom"/"salaryTo" = plain numbers as quoted in the source, no currency symbols. If only one figure is given, set both to it. Do NOT convert between periods — report the number as written.
