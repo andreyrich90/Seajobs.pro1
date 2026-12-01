@@ -5,9 +5,11 @@ import {
   NOTIF_PARTNER_APPROVED, NOTIF_PARTNER_INVITE, NOTIF_PARTNER_REJECTED,
   companyLang, partnerDecisionEmail, partnerInviteEmail,
 } from "@/lib/partners";
+import { brevoConfigured, brevoSend } from "@/lib/brevo";
+import { BREVO_KIND_PREFIX, PARTNER_CAMPAIGN_KIND, partnerCampaignEmail } from "@/lib/partnerCampaign";
 
 export const runtime = "nodejs";
-export const maxDuration = 120;
+export const maxDuration = 300;
 
 // The admin side of SeaJobs Partners (/admin/verifications).
 //
@@ -26,9 +28,21 @@ export const maxDuration = 120;
 //                                  all (Resend's 100 a day are shared with the
 //                                  CVs seafarers send). Run it again on another
 //                                  day for the rest; nobody is mailed twice.
+//   POST {action:"campaign", send} — the SeaJobs Partner letter
+//                                  (lib/partnerCampaign.ts) through Brevo from
+//                                  the news@ sender, to every company account,
+//                                  with or without a filled-in profile, that is
+//                                  neither a partner nor waiting. Without
+//                                  `send: true` it only counts. Logged in
+//                                  email_log as PARTNER_CAMPAIGN_KIND, so a
+//                                  second press mails only those not reached;
+//                                  at most CAMPAIGN_MAX a press (Brevo's free
+//                                  300 a day are shared with the seafarer
+//                                  digest).
 
 const DAILY_TOTAL_CEILING = 80;
 const SIGNED_URL_TTL_SECONDS = 600;
+const CAMPAIGN_MAX = 150;
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Db = SupabaseClient<any, any, any>;
@@ -184,7 +198,7 @@ export async function POST(req: Request) {
 
     // The e-mail, within today's room and to nobody twice.
     const since = new Date(); since.setUTCHours(0, 0, 0, 0);
-    const { count: sentToday } = await db.from("email_log").select("id", { count: "exact", head: true }).eq("ok", true).gte("created_at", since.toISOString());
+    const { count: sentToday } = await db.from("email_log").select("id", { count: "exact", head: true }).eq("ok", true).not("kind", "like", `${BREVO_KIND_PREFIX}%`).gte("created_at", since.toISOString());
     const room = Math.max(0, Math.min(limit, DAILY_TOTAL_CEILING - (sentToday ?? 0)));
     const { data: already } = await db.from("email_log").select("to_email").eq("kind", "partner_invite").eq("ok", true);
     const mailedSet = new Set((already ?? []).map((r) => String(r.to_email).toLowerCase()));
@@ -200,6 +214,66 @@ export async function POST(req: Request) {
       else { failed++; if (r.quota) break; }
     }
     return NextResponse.json({ ok: true, targets: targets.length, notified: toNotify.length, mailed, failed, left, room });
+  }
+
+  if (action === "campaign") {
+    const send = body?.send === true;
+    if (send && !brevoConfigured()) return NextResponse.json({ ok: false, error: "BREVO_API_KEY is not set" }, { status: 503 });
+
+    // Every company account, with a `companies` row or not.
+    const { data: profiles, error: pErr } = await db.from("profiles").select("id").eq("role", "company").eq("is_blocked", false);
+    if (pErr) return NextResponse.json({ ok: false, error: pErr.message }, { status: 500 });
+    const ids = new Set((profiles ?? []).map((p) => p.id as string));
+    const { data: verifiedRows } = await db.from("companies").select("id").eq("is_verified", true);
+    for (const v of verifiedRows ?? []) ids.delete(v.id as string);
+    const { data: subs } = await db.from("company_verifications").select("company_id, status");
+    for (const sub of subs ?? []) if (sub.status !== "rejected") ids.delete(sub.company_id as string);
+
+    // Their e-mails, a page of auth users at a time.
+    const emails: string[] = [];
+    const seen = new Set<string>();
+    for (let page = 1; page <= 50; page++) {
+      const { data, error } = await db.auth.admin.listUsers({ page, perPage: 1000 });
+      if (error) return NextResponse.json({ ok: false, error: error.message }, { status: 500 });
+      for (const u of data.users) {
+        const e = u.email?.trim().toLowerCase();
+        if (e && ids.has(u.id) && !seen.has(e)) { seen.add(e); emails.push(e); }
+      }
+      if (data.users.length < 1000) break;
+    }
+
+    const { data: already } = await db.from("email_log").select("to_email").eq("kind", PARTNER_CAMPAIGN_KIND).eq("ok", true);
+    const done = new Set((already ?? []).map((r) => String(r.to_email).toLowerCase()));
+    const queue = emails.filter((e) => !done.has(e));
+    if (!send) return NextResponse.json({ ok: true, targets: emails.length, alreadySent: emails.length - queue.length, toSend: Math.min(queue.length, CAMPAIGN_MAX) });
+
+    // The figures in the letter, read once for the whole run.
+    const since30 = new Date(Date.now() - 30 * 86_400_000).toISOString();
+    const [{ count: joined, error: jErr }, { count: live, error: lErr }] = await Promise.all([
+      db.from("profiles").select("id", { count: "exact", head: true }).eq("role", "seafarer").gte("created_at", since30),
+      db.from("vacancies").select("id", { count: "exact", head: true }).eq("is_active", true),
+    ]);
+    const m = partnerCampaignEmail({ newSeafarers30d: jErr ? null : joined, liveVacancies: lErr ? null : live });
+
+    let mailed = 0, failed = 0, stopped: string | null = null;
+    for (const email of queue.slice(0, CAMPAIGN_MAX)) {
+      const r = await brevoSend({
+        to: { email },
+        subject: m.subject,
+        html: m.html,
+        tags: ["partner-campaign"],
+        headers: { "List-Unsubscribe": "<mailto:partners@seajobs.pro?subject=unsubscribe>" },
+      });
+      await db.from("email_log").insert({
+        to_email: email, kind: PARTNER_CAMPAIGN_KIND, ok: r.ok,
+        error: r.ok ? null : `HTTP ${r.status} ${typeof r.body === "string" ? r.body : JSON.stringify(r.body)}`.slice(0, 500),
+      });
+      if (r.ok) { mailed++; continue; }
+      failed++;
+      // Key, plan or rate refused: every next call would fail the same way.
+      if ([401, 402, 403, 429].includes(r.status)) { stopped = `Brevo HTTP ${r.status}`; break; }
+    }
+    return NextResponse.json({ ok: true, targets: emails.length, mailed, failed, left: queue.length - mailed - failed, stopped });
   }
 
   return NextResponse.json({ ok: false, error: "bad_action" }, { status: 400 });

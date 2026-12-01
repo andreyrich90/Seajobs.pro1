@@ -150,6 +150,7 @@ export async function GET(req: Request) {
     .from("email_log")
     .select("id", { count: "exact", head: true })
     .eq("ok", true)
+    .not("kind", "like", "brevo_%") // Brevo sends do not use Resend's quota
     .gte("created_at", since.toISOString());
   const used = sentToday ?? 0;
   const room = Math.max(0, DAILY_TOTAL_CEILING - used);

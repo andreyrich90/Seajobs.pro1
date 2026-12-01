@@ -29,6 +29,8 @@ export type PartnerCopy = {
   errTooBig: string;
   errType: string;
   errFailed: string;
+  needProfile: string;
+  needProfileCta: string;
   sent: string;
 };
 
@@ -64,6 +66,8 @@ export const PARTNER_COPY: Record<string, PartnerCopy> = {
     errTooBig: "The files are larger than 4 MB in total. Send a smaller PDF or a photo instead.",
     errType: "Only JPG, PNG, WebP or PDF files.",
     errFailed: "Could not send. Please try again.",
+    needProfile: "First fill in your company profile — the company name and contacts. Then come back here to upload the documents.",
+    needProfileCta: "Fill in the company profile",
     sent: "Thank you — the documents have been sent for review.",
   },
   ru: {
@@ -97,6 +101,8 @@ export const PARTNER_COPY: Record<string, PartnerCopy> = {
     errTooBig: "Файлы больше 4 МБ в сумме. Пришлите PDF поменьше или фото.",
     errType: "Только файлы JPG, PNG, WebP или PDF.",
     errFailed: "Не удалось отправить. Попробуйте ещё раз.",
+    needProfile: "Сначала заполните профиль компании — название и контакты. Потом вернитесь сюда и загрузите документы.",
+    needProfileCta: "Заполнить профиль компании",
     sent: "Спасибо — документы отправлены на проверку.",
   },
   ua: {
@@ -130,6 +136,8 @@ export const PARTNER_COPY: Record<string, PartnerCopy> = {
     errTooBig: "Файли більші за 4 МБ разом. Надішліть менший PDF або фото.",
     errType: "Лише файли JPG, PNG, WebP або PDF.",
     errFailed: "Не вдалося надіслати. Спробуйте ще раз.",
+    needProfile: "Спершу заповніть профіль компанії — назву й контакти. Потім поверніться сюди й завантажте документи.",
+    needProfileCta: "Заповнити профіль компанії",
     sent: "Дякуємо — документи надіслано на перевірку.",
   },
   pl: {
@@ -163,6 +171,8 @@ export const PARTNER_COPY: Record<string, PartnerCopy> = {
     errTooBig: "Pliki mają łącznie ponad 4 MB. Wyślij mniejszy PDF albo zdjęcie.",
     errType: "Tylko pliki JPG, PNG, WebP lub PDF.",
     errFailed: "Nie udało się wysłać. Spróbuj ponownie.",
+    needProfile: "Najpierw uzupełnij profil firmy — nazwę i dane kontaktowe. Potem wróć tutaj i prześlij dokumenty.",
+    needProfileCta: "Uzupełnij profil firmy",
     sent: "Dziękujemy — dokumenty zostały wysłane do weryfikacji.",
   },
   ro: {
@@ -196,6 +206,8 @@ export const PARTNER_COPY: Record<string, PartnerCopy> = {
     errTooBig: "Fișierele depășesc 4 MB în total. Trimiteți un PDF mai mic sau o fotografie.",
     errType: "Doar fișiere JPG, PNG, WebP sau PDF.",
     errFailed: "Nu s-a putut trimite. Încercați din nou.",
+    needProfile: "Mai întâi completați profilul firmei — numele și datele de contact. Apoi reveniți aici pentru a încărca documentele.",
+    needProfileCta: "Completați profilul firmei",
     sent: "Mulțumim — documentele au fost trimise spre verificare.",
   },
 };

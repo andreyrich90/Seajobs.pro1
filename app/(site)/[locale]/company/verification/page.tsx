@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { ShieldCheck, Clock, AlertTriangle, Upload, FileText, X } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
 import { useLang } from "@/components/LangProvider";
+import { Link } from "@/i18n/navigation";
 import { partnerCopy, PARTNER_MAX_BYTES, PARTNER_MAX_FILES, PARTNER_TYPES } from "@/lib/partnerCopy";
 
 // /company/verification — a crewing company asks to become a SeaJobs Partner
@@ -43,11 +44,15 @@ export default function CompanyVerificationPage() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [sent, setSent] = useState(false);
+  // An account with the company role but no `companies` row yet: the route
+  // answers NOT_COMPANY, so the form would only fail. Send them to the profile.
+  const [noProfile, setNoProfile] = useState(false);
 
   async function load() {
     const { data: { session } } = await supabase.auth.getSession();
     if (!session) return;
     const res = await fetch("/api/company/verification", { headers: { Authorization: `Bearer ${session.access_token}` } }).catch(() => null);
+    setNoProfile(res?.status === 403);
     if (res?.ok) {
       const j = await res.json();
       setVerified(!!j.verified);
@@ -99,7 +104,7 @@ export default function CompanyVerificationPage() {
     }
   }
 
-  const showForm = loaded && !verified && last?.status !== "pending";
+  const showForm = loaded && !noProfile && !verified && last?.status !== "pending";
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-8 md:px-8">
@@ -125,6 +130,13 @@ export default function CompanyVerificationPage() {
             {last.admin_note && <p className="mt-1">{c.reason} {last.admin_note}</p>}
             <p className="mt-1">{c.resubmit}</p>
           </div>
+        </div>
+      )}
+
+      {loaded && noProfile && (
+        <div className="mt-5 flex flex-col items-start gap-3 rounded-2xl border border-brass/40 bg-brass/10 p-5 text-sm text-foam">
+          <p className="flex items-start gap-3"><AlertTriangle size={18} className="mt-0.5 shrink-0 text-brassInk" /> {c.needProfile}</p>
+          <Link href="/company/profile" className="rounded-xl bg-gradient-to-br from-brass to-brass2 px-4 py-2.5 text-sm font-bold text-[#061523]">{c.needProfileCta}</Link>
         </div>
       )}
 

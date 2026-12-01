@@ -140,6 +140,7 @@ export async function emailQuotaExhausted(): Promise<boolean> {
       .from("email_log")
       .select("id", { count: "exact", head: true })
       .eq("ok", true)
+      .not("kind", "like", "brevo_%") // Brevo sends (lib/partnerCampaign.ts) are not Resend's
       .gte("created_at", since.toISOString());
     if (error) return false;
     if ((count ?? 0) >= DAILY_EMAIL_LIMIT) return true;
