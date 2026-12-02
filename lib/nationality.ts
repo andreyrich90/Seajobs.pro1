@@ -127,6 +127,14 @@ const COUNTRIES: Record<string, Country> = {
   TW: { code: "TW", name: "Taiwan", flag: "🇹🇼" },
   TH: { code: "TH", name: "Thailand", flag: "🇹🇭" },
   TT: { code: "TT", name: "Trinidad and Tobago", flag: "🇹🇹" },
+  // Added for the crewing companies' addresses on /admin/users, December 2026.
+  AE: { code: "AE", name: "United Arab Emirates", flag: "🇦🇪" },
+  QA: { code: "QA", name: "Qatar", flag: "🇶🇦" },
+  MT: { code: "MT", name: "Malta", flag: "🇲🇹" },
+  GA: { code: "GA", name: "Gabon", flag: "🇬🇦" },
+  SG: { code: "SG", name: "Singapore", flag: "🇸🇬" },
+  CA: { code: "CA", name: "Canada", flag: "🇨🇦" },
+  JP: { code: "JP", name: "Japan", flag: "🇯🇵" },
 };
 
 // Every spelling that resolves to a country: the English name, the local name,
@@ -178,7 +186,7 @@ const ALIASES: Record<string, string[]> = {
   ZA: ["south africa", "south african", "zaf", "za", "южная африка", "юар"],
   BR: ["brazil", "brazilian", "bra", "br", "brasil", "бразилия"],
   AR: ["argentina", "argentinian", "arg", "ar", "аргентина"],
-  US: ["united states", "usa", "american", "us", "u.s.a.", "united states of america", "сша", "америка"],
+  US: ["united states", "usa", "american", "us", "u.s.a.", "united states of america", "america", "сша", "америка"],
   // Names and adjectives only for these: their ISO codes ("sa", "me", "co"…)
   // are ordinary words or other countries' initials far more often.
   TZ: ["tanzania", "tanzanian", "танзания"],
@@ -200,7 +208,7 @@ const ALIASES: Record<string, string[]> = {
   SY: ["syria", "syrian", "сирия", "syrian arab republic", "s a r"],
   JO: ["jordan", "jordanian", "иордания"],
   LB: ["lebanon", "lebanese", "ливан"],
-  SA: ["saudi", "saudi arabia", "saudi arabian", "саудовская аравия"],
+  SA: ["saudi", "saudi arabia", "saudi arabian", "ksa", "саудовская аравия"],
   YE: ["yemen", "yemeni", "йемен"],
   OM: ["oman", "omani", "оман"],
   MY: ["malaysia", "malaysian", "малайзия"],
@@ -242,6 +250,13 @@ const ALIASES: Record<string, string[]> = {
   TW: ["taiwan", "taiwanese", "тайвань"],
   TH: ["thailand", "thai", "таиланд", "тайланд"],
   TT: ["trinidad", "trinidadian", "tobago", "tobagonian", "тринидад"],
+  AE: ["uae", "united arab emirates", "emirates", "emirati", "оаэ", "эмираты"],
+  QA: ["qatar", "qatari", "катар"],
+  MT: ["malta", "maltese", "мальта"],
+  GA: ["gabon", "gabonese", "габон"],
+  SG: ["singapore", "singaporean", "сингапур"],
+  CA: ["canada", "canadian", "канада"],
+  JP: ["japan", "japanese", "япония"],
 };
 
 const LOOKUP = new Map<string, string>();

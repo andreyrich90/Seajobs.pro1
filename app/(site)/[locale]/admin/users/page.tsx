@@ -7,6 +7,8 @@ import { ShieldOff, ShieldCheck, Trash2, Search, Anchor, Building2, MessageCircl
 import { useRouter } from "@/i18n/navigation";
 import { supabase } from "@/lib/supabase/client";
 import { pageAll, MAX_USER_ROWS, type Page } from "@/lib/pageAll";
+import { normalizeNationality, countryOf } from "@/lib/nationality";
+import { companyCountry } from "@/lib/companyCountry";
 
 type UserRow = {
   id: string;
@@ -19,6 +21,10 @@ type UserRow = {
   is_verified?: boolean;
   logo_url?: string | null;
   rank?: string | null;
+  // A seafarer's nationality, or a company's country from its address or
+  // e-mail domain. `flag` is a white flag when the text could not be placed;
+  // `name` is then the text as written.
+  country?: { flag: string; name: string } | null;
 };
 
 function formatDate(d: string) {
@@ -48,8 +54,8 @@ export default function AdminUsersPage() {
       const token = sessionData.session?.access_token;
 
       let profiles: { id: string; role: "seafarer" | "company"; is_blocked: boolean; is_admin: boolean; created_at: string }[];
-      let seafarers: { id: string; first_name: string | null; last_name: string | null; rank: string | null }[];
-      let companies: { id: string; name: string | null; is_verified: boolean | null; logo_url: string | null }[];
+      let seafarers: { id: string; first_name: string | null; last_name: string | null; rank: string | null; nationality: string | null }[];
+      let companies: { id: string; name: string | null; is_verified: boolean | null; logo_url: string | null; location: string | null }[];
       let emailRes: { emails?: Record<string, string> };
       try {
         [profiles, seafarers, companies, emailRes] = await Promise.all([
@@ -63,11 +69,11 @@ export default function AdminUsersPage() {
             MAX_USER_ROWS,
           ),
           pageAll((a, b) =>
-            supabase.from("seafarers").select("id, first_name, last_name, rank").order("id").range(a, b) as unknown as Page<(typeof seafarers)[number]>,
+            supabase.from("seafarers").select("id, first_name, last_name, rank, nationality").order("id").range(a, b) as unknown as Page<(typeof seafarers)[number]>,
             MAX_USER_ROWS,
           ),
           pageAll((a, b) =>
-            supabase.from("companies").select("id, name, is_verified, logo_url").order("id").range(a, b) as unknown as Page<(typeof companies)[number]>,
+            supabase.from("companies").select("id, name, is_verified, logo_url, location").order("id").range(a, b) as unknown as Page<(typeof companies)[number]>,
             MAX_USER_ROWS,
           ),
           // Emails live in auth.users — fetched via an admin-only server route.
@@ -85,19 +91,25 @@ export default function AdminUsersPage() {
 
       const sfMap: Record<string, string> = {};
       const rankMap: Record<string, string | null> = {};
+      const sfCountry: Record<string, UserRow["country"]> = {};
       for (const s of seafarers) {
         sfMap[s.id] = [s.first_name, s.last_name].filter(Boolean).join(" ") || "(no name)";
         rankMap[s.id] = s.rank ?? null;
+        const raw = (s.nationality ?? "").trim();
+        const code = normalizeNationality(raw);
+        sfCountry[s.id] = code ? { flag: countryOf(code).flag, name: countryOf(code).name } : raw ? { flag: "🏳️", name: raw } : null;
       }
-      const coMap: Record<string, { name: string; is_verified: boolean; logo_url: string | null }> = {};
+      const emailMap: Record<string, string> = emailRes?.emails ?? {};
+      const coMap: Record<string, { name: string; is_verified: boolean; logo_url: string | null; country: UserRow["country"] }> = {};
       for (const c of companies) {
+        const place = companyCountry(c.location, emailMap[c.id]);
         coMap[c.id] = {
           name: c.name ?? "(no name)",
           is_verified: c.is_verified ?? false,
           logo_url: c.logo_url ?? null,
+          country: place ? { flag: place.flag, name: place.name } : null,
         };
       }
-      const emailMap: Record<string, string> = emailRes?.emails ?? {};
 
       setUsers(profiles.map((p) => ({
         ...p,
@@ -106,6 +118,7 @@ export default function AdminUsersPage() {
         is_verified: p.role === "company" ? (coMap[p.id]?.is_verified ?? false) : undefined,
         logo_url: p.role === "company" ? (coMap[p.id]?.logo_url ?? null) : undefined,
         rank: p.role === "seafarer" ? (rankMap[p.id] ?? null) : undefined,
+        country: p.role === "seafarer" ? (sfCountry[p.id] ?? null) : (coMap[p.id]?.country ?? null),
       })));
       setLoading(false);
     }
@@ -185,7 +198,7 @@ export default function AdminUsersPage() {
     if (rankFilter && (u.role !== "seafarer" || (u.rank ?? "") !== rankFilter)) return false;
     if (query) {
       const q = query.toLowerCase();
-      if (!u.name.toLowerCase().includes(q) && !u.id.includes(query) && !(u.email ?? "").toLowerCase().includes(q) && !(u.rank ?? "").toLowerCase().includes(q)) return false;
+      if (!u.name.toLowerCase().includes(q) && !u.id.includes(query) && !(u.email ?? "").toLowerCase().includes(q) && !(u.rank ?? "").toLowerCase().includes(q) && !(u.country?.name ?? "").toLowerCase().includes(q)) return false;
     }
     return true;
   });
@@ -244,7 +257,7 @@ export default function AdminUsersPage() {
           <Search size={15} className="absolute left-3 top-1/2 -translate-y-1/2 text-mist" />
           <input
             type="text" value={query} onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search by name or email..."
+            placeholder="Name, email or country..."
             className="rounded-xl border border-white/10 bg-card pl-9 pr-4 py-2.5 text-sm text-white outline-none focus:border-brass w-56"
           />
         </div>
@@ -316,6 +329,14 @@ export default function AdminUsersPage() {
                       )}
                       <div>
                         <div className="flex items-center gap-1.5">
+                          {/* Where they are from: a seafarer's nationality, a
+                              company's country from its address. Hover for the
+                              name; a white flag means the text was not placed. */}
+                          {u.country && (
+                            <span title={u.country.name} aria-label={u.country.name} className="shrink-0 text-base leading-none">
+                              {u.country.flag}
+                            </span>
+                          )}
                           <p className="font-semibold text-white">{u.name}</p>
                           {u.role === "company" && u.is_verified && (
                             <span title="Verified company" className="inline-flex">
