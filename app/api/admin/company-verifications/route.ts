@@ -8,6 +8,7 @@ import {
 import { brevoConfigured, brevoSend } from "@/lib/brevo";
 import { BREVO_KIND_PREFIX, PARTNER_CAMPAIGN_KIND, partnerCampaignEmail } from "@/lib/partnerCampaign";
 import { purgeCompanyPages } from "@/lib/purgeCompany";
+import { PARTNER_RULES_KIND, partnerRulesEmail } from "@/lib/partnerRules";
 
 export const runtime = "nodejs";
 export const maxDuration = 300;
@@ -24,6 +25,10 @@ export const maxDuration = 300;
 //                                  in the bell and by e-mail.
 //                                  Also drops the cached home page, company page
 //                                  and vacancy pages (lib/purgeCompany.ts).
+//   POST {action:"rules", id, send} — the "how the Partners block works"
+//                                  letter (lib/partnerRules.ts) to one approved
+//                                  partner from news@ via Brevo; without `send`
+//                                  it only reports who and what.
 //   POST {action:"purge", companyId} — the same cache drop alone, for the
 //                                  Verified switch on /admin/users.
 //   POST {action:"invite", limit}— the invitation: a bell notification for
@@ -189,6 +194,36 @@ export async function POST(req: Request) {
     if (!/^[0-9a-f-]{36}$/i.test(companyId)) return NextResponse.json({ ok: false, error: "bad_input" }, { status: 400 });
     const purged = await purgeCompanyPages(db, companyId);
     return NextResponse.json({ ok: true, purged });
+  }
+
+  // "How your vacancies get into the Partners block" (lib/partnerRules.ts) to
+  // one approved partner, through Brevo from news@. Without `send` it only
+  // answers who would get it and whether it already went; the admin page
+  // confirms with that before sending.
+  if (action === "rules") {
+    const id = String(body?.id ?? "");
+    const { data: row } = await db.from("company_verifications").select("company_id, status").eq("id", id).maybeSingle();
+    if (!row) return NextResponse.json({ ok: false, error: "not_found" }, { status: 404 });
+    if (row.status !== "approved") return NextResponse.json({ ok: false, error: "NOT_PARTNER" }, { status: 400 });
+    const email = await emailOf(db, row.company_id);
+    if (!email) return NextResponse.json({ ok: false, error: "NO_EMAIL" }, { status: 400 });
+    const [{ data: co }, { data: vacs, error: vErr }, { data: prev }] = await Promise.all([
+      db.from("companies").select("name").eq("id", row.company_id).maybeSingle(),
+      db.from("vacancies").select("title, created_at, joining_date").eq("company_id", row.company_id).eq("is_active", true).order("created_at", { ascending: false }).limit(50),
+      db.from("email_log").select("created_at").eq("kind", PARTNER_RULES_KIND).eq("to_email", email).eq("ok", true).order("created_at", { ascending: false }).limit(1),
+    ]);
+    if (vErr) return NextResponse.json({ ok: false, error: vErr.message }, { status: 500 });
+    const m = partnerRulesEmail({ companyName: co?.name ?? null, vacancies: (vacs ?? []) as { title: string; created_at: string; joining_date: string | null }[] });
+    const info = { email, company: co?.name ?? null, live: (vacs ?? []).length, fresh: m.fresh, stale: m.stale, lastSent: prev?.[0]?.created_at ?? null };
+    if (body?.send !== true) return NextResponse.json({ ok: true, ...info });
+    if (!brevoConfigured()) return NextResponse.json({ ok: false, error: "BREVO_API_KEY is not set" }, { status: 503 });
+    const r = await brevoSend({ to: { email, name: co?.name ?? undefined }, subject: m.subject, html: m.html, tags: ["partner-rules"] });
+    await db.from("email_log").insert({
+      to_email: email, kind: PARTNER_RULES_KIND, ok: r.ok,
+      error: r.ok ? null : `HTTP ${r.status} ${typeof r.body === "string" ? r.body : JSON.stringify(r.body)}`.slice(0, 500),
+    });
+    if (!r.ok) return NextResponse.json({ ok: false, error: `Brevo HTTP ${r.status}` }, { status: 502 });
+    return NextResponse.json({ ok: true, sent: true, ...info });
   }
 
   if (action === "invite") {
