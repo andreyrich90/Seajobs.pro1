@@ -8,7 +8,7 @@ import type { Lang } from "@/lib/langs";
 const TRANSLATIONS = {
   ro: {
     title: "Termeni și condiții",
-    updated: "Ultima actualizare: 1 decembrie 2026",
+    updated: "Ultima actualizare: 3 decembrie 2026",
     sections: [
       {
         title: "1. Acceptarea termenilor",
@@ -28,7 +28,7 @@ const TRANSLATIONS = {
       },
       {
         title: "5. Servicii plătite",
-        body: "SeaJobs.pro vinde servicii informative și tehnice: un abonament care deschide aplicarea prin portal, contactele agențiilor și fișierele CV, precum și pregătirea și trimiterea unui CV. Plata este pentru accesul la aceste instrumente și pentru lucrul cu documentele. Nu este o taxă pentru angajare sau plasare și nu garantează un contract. Ce include fiecare serviciu plătit și prețul lui sunt afișate pe pagina lui înainte de plată. SeaJobs.pro nu cere niciodată navigatorilor bani pentru un loc de muncă, un contract, un loc la bord, vizita medicală, certificate sau vize. Dacă cineva vă cere bani pentru un loc de muncă, este o fraudă: întrerupeți orice contact și scrieți-ne la partners@seajobs.pro.",
+        body: "SeaJobs.pro vinde servicii informative și tehnice: un abonament care deschide aplicarea prin portal, contactele agențiilor și fișierele CV. Plata este pentru accesul la aceste instrumente și pentru lucrul cu documentele. Nu este o taxă pentru angajare sau plasare și nu garantează un contract. Ce include fiecare serviciu plătit și prețul lui sunt afișate pe pagina lui înainte de plată. SeaJobs.pro nu cere niciodată navigatorilor bani pentru un loc de muncă, un contract, un loc la bord, vizita medicală, certificate sau vize. Dacă cineva vă cere bani pentru un loc de muncă, este o fraudă: întrerupeți orice contact și scrieți-ne la partners@seajobs.pro.",
       },
       {
         title: "6. Conturile utilizatorilor",
@@ -62,7 +62,7 @@ const TRANSLATIONS = {
   },
   en: {
     title: "Terms of Service",
-    updated: "Last updated: 1 December 2026",
+    updated: "Last updated: 3 December 2026",
     sections: [
       {
         title: "1. Acceptance of Terms",
@@ -82,7 +82,7 @@ const TRANSLATIONS = {
       },
       {
         title: "5. Paid services",
-        body: "SeaJobs.pro sells information and technical services: a subscription that opens applying through the portal, agencies' contacts and CV files, and the preparation and mailing of a CV. The payment is for access to these tools and for document work. It is not a fee for employment or placement, and it does not guarantee a contract. What each paid service includes, and its price, are shown on its page before payment. SeaJobs.pro never charges seafarers for a job, a contract, a place on board, a medical, certificates or visas. If anyone asks you to pay for a job, it is fraud: stop all contact and tell us at partners@seajobs.pro.",
+        body: "SeaJobs.pro sells information and technical services: a subscription that opens applying through the portal, agencies' contacts and CV files. The payment is for access to these tools and for document work. It is not a fee for employment or placement, and it does not guarantee a contract. What each paid service includes, and its price, are shown on its page before payment. SeaJobs.pro never charges seafarers for a job, a contract, a place on board, a medical, certificates or visas. If anyone asks you to pay for a job, it is fraud: stop all contact and tell us at partners@seajobs.pro.",
       },
       {
         title: "6. User Accounts",
@@ -116,7 +116,7 @@ const TRANSLATIONS = {
   },
   ua: {
     title: "Умови використання",
-    updated: "Оновлено: 1 грудня 2026",
+    updated: "Оновлено: 3 грудня 2026",
     sections: [
       {
         title: "1. Прийняття умов",
@@ -136,7 +136,7 @@ const TRANSLATIONS = {
       },
       {
         title: "5. Платні послуги",
-        body: "SeaJobs.pro продає інформаційні та технічні послуги: підписку, яка відкриває відгук через портал, контакти агенцій і файли CV, а також підготовку й розсилку CV. Оплата вноситься за доступ до цих інструментів і за роботу з документами. Це не плата за працевлаштування чи посередництво в наймі, і вона не гарантує контракт. Що входить до кожної платної послуги та її ціну вказано на її сторінці до оплати. SeaJobs.pro ніколи не бере з моряків грошей за роботу, контракт, місце на судні, медкомісію, сертифікати чи візи. Якщо хтось просить у вас гроші за роботу — це шахрайство: припиніть спілкування та повідомте нам на partners@seajobs.pro.",
+        body: "SeaJobs.pro продає інформаційні та технічні послуги: підписку, яка відкриває відгук через портал, контакти агенцій і файли CV. Оплата вноситься за доступ до цих інструментів і за роботу з документами. Це не плата за працевлаштування чи посередництво в наймі, і вона не гарантує контракт. Що входить до кожної платної послуги та її ціну вказано на її сторінці до оплати. SeaJobs.pro ніколи не бере з моряків грошей за роботу, контракт, місце на судні, медкомісію, сертифікати чи візи. Якщо хтось просить у вас гроші за роботу — це шахрайство: припиніть спілкування та повідомте нам на partners@seajobs.pro.",
       },
       {
         title: "6. Облікові записи",
@@ -170,7 +170,7 @@ const TRANSLATIONS = {
   },
   pl: {
     title: "Regulamin",
-    updated: "Ostatnia aktualizacja: 1 grudnia 2026",
+    updated: "Ostatnia aktualizacja: 3 grudnia 2026",
     sections: [
       {
         title: "1. Akceptacja warunków",
@@ -190,7 +190,7 @@ const TRANSLATIONS = {
       },
       {
         title: "5. Usługi płatne",
-        body: "SeaJobs.pro sprzedaje usługi informacyjne i techniczne: subskrypcję, która otwiera aplikowanie przez portal, kontakty agencji i pliki CV, oraz przygotowanie i wysyłkę CV. Opłata jest za dostęp do tych narzędzi i za pracę z dokumentami. Nie jest to opłata za zatrudnienie ani pośrednictwo pracy i nie gwarantuje kontraktu. Co obejmuje każda usługa płatna i jej cena są podane na jej stronie przed zapłatą. SeaJobs.pro nigdy nie pobiera od marynarzy pieniędzy za pracę, kontrakt, miejsce na statku, badania lekarskie, certyfikaty ani wizy. Jeśli ktoś żąda od Ciebie pieniędzy za pracę — to oszustwo: zerwij kontakt i napisz do nas na partners@seajobs.pro.",
+        body: "SeaJobs.pro sprzedaje usługi informacyjne i techniczne: subskrypcję, która otwiera aplikowanie przez portal, kontakty agencji i pliki CV. Opłata jest za dostęp do tych narzędzi i za pracę z dokumentami. Nie jest to opłata za zatrudnienie ani pośrednictwo pracy i nie gwarantuje kontraktu. Co obejmuje każda usługa płatna i jej cena są podane na jej stronie przed zapłatą. SeaJobs.pro nigdy nie pobiera od marynarzy pieniędzy za pracę, kontrakt, miejsce na statku, badania lekarskie, certyfikaty ani wizy. Jeśli ktoś żąda od Ciebie pieniędzy za pracę — to oszustwo: zerwij kontakt i napisz do nas na partners@seajobs.pro.",
       },
       {
         title: "6. Konta użytkowników",
@@ -224,7 +224,7 @@ const TRANSLATIONS = {
   },
   ru: {
     title: "Условия использования",
-    updated: "Обновлено: 1 декабря 2026",
+    updated: "Обновлено: 3 декабря 2026",
     sections: [
       {
         title: "1. Принятие условий",
@@ -244,7 +244,7 @@ const TRANSLATIONS = {
       },
       {
         title: "5. Платные услуги",
-        body: "SeaJobs.pro продаёт информационные и технические услуги: подписку, которая открывает отклик через портал, контакты агентств и файлы CV, а также подготовку и рассылку CV. Оплата вносится за доступ к этим инструментам и за работу с документами. Это не плата за трудоустройство или посредничество в найме, и она не гарантирует контракт. Что входит в каждую платную услугу и её цена указаны на её странице до оплаты. SeaJobs.pro никогда не берёт с моряков денег за работу, контракт, место на судне, медкомиссию, сертификаты или визы. Если кто-то просит у вас деньги за работу — это мошенничество: прекратите общение и сообщите нам на partners@seajobs.pro.",
+        body: "SeaJobs.pro продаёт информационные и технические услуги: подписку, которая открывает отклик через портал, контакты агентств и файлы CV. Оплата вносится за доступ к этим инструментам и за работу с документами. Это не плата за трудоустройство или посредничество в найме, и она не гарантирует контракт. Что входит в каждую платную услугу и её цена указаны на её странице до оплаты. SeaJobs.pro никогда не берёт с моряков денег за работу, контракт, место на судне, медкомиссию, сертификаты или визы. Если кто-то просит у вас деньги за работу — это мошенничество: прекратите общение и сообщите нам на partners@seajobs.pro.",
       },
       {
         title: "6. Учётные записи",

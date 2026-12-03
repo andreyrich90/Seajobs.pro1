@@ -7,7 +7,7 @@ import { usePathname } from "next/navigation";
 import {
   Anchor, Globe, ChevronDown, ChevronRight, LogIn, Briefcase, MessageSquare,
   Newspaper, LayoutDashboard, Menu, X, ShieldCheck, UserPlus, Sun, Moon,
-  Ship, Wind, Sailboat, Waves, Fish, BookOpen, TrendingUp, Mail, FileText, Library } from "lucide-react";
+  Ship, Wind, Sailboat, Waves, Fish, BookOpen, TrendingUp, FileText, Library } from "lucide-react";
 import { LANGS } from "@/lib/langs";
 import { GUIDES_UI, HANDBOOK_UI } from "@/lib/guidesUi";
 import { useLang } from "@/components/LangProvider";
@@ -113,32 +113,14 @@ export default function Header() {
     <header className="sticky top-0 z-50 px-3 pt-3 sm:px-4">
       <div className="mx-auto max-w-7xl rounded-2xl border border-white/15 bg-deep/70 shadow-2xl backdrop-blur-xl">
 
-        {/* Tier 1 — utility strip (desktop only, no counters).
-            The CV link was briefly shown here on phones too, so it would not sit
-            two taps deep in the drawer. Taken back out by request: a phone has
-            the drawer entry, and a second permanent bar above the logo cost 29px
-            of every screen for a link most readers are not looking for. */}
+        {/* Tier 1 — utility strip (desktop only, no counters): the tagline and
+            the language picker. It carried the CV-distribution link until that
+            service closed (December 2026). */}
         <div className="hidden items-center gap-4 border-b border-white/10 px-5 py-1.5 text-xs text-mist xl:flex">
           <span className="inline-flex items-center gap-2">
             <span className="h-1.5 w-1.5 rounded-full bg-teal shadow-[0_0_0_3px_rgba(45,212,191,0.22)]" />
             {hdr.tagline}
           </span>
-
-          {/* The paid CV distribution. It lives up here rather than in the menu
-              below because that row has no width left: adding an icon+label item
-              costs 115–136px depending on the language, and at 1280 with a
-              signed-in admin the menu already runs within ~40px of the buttons
-              on the right — measured, it overlapped them by 14–95px. This strip
-              is empty from the tagline to the language picker, so the link costs
-              nothing and still shows on every page. Brass, because it is an
-              offer, not chrome. */}
-          <span className="h-3 w-px bg-white/15" />
-          <Link
-            href="/cv-distribution"
-            className="inline-flex items-center gap-1.5 whitespace-nowrap font-semibold text-brassInk transition hover:text-brass2"
-          >
-            <Mail size={13} /> {t.nav_cv_blast}
-          </Link>
 
           <div className="ml-auto flex items-center gap-4">
             {/* Language */}
@@ -348,12 +330,8 @@ export default function Header() {
                 <Library size={18} /> {(HANDBOOK_UI[lang] ?? HANDBOOK_UI.en).h1}
               </Link>
               {/* The utility strip is desktop-only, so this is where a phone
-                  reaches the CV distribution and the employers page. "About" is
-                  in the footer. The CV page is already in `nav` above. */}
-              <Link href="/cv-distribution"
-                className="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-semibold text-brassInk transition hover:bg-white/5">
-                <Mail size={18} /> {t.nav_cv_blast}
-              </Link>
+                  reaches the employers page. "About" is in the footer. The CV
+                  page is already in `nav` above. */}
               <Link href="/for-companies"
                 className="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-semibold text-foam transition hover:bg-white/5 hover:text-brassInk">
                 <Briefcase size={18} /> {t.footer_for_companies}

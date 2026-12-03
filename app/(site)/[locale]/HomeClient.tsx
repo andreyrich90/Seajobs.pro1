@@ -3,7 +3,7 @@
 import { useState, useRef, useEffect, useLayoutEffect } from "react";
 import Image from "next/image";
 import { Link, useRouter } from "@/i18n/navigation";
-import { Search, Compass, ArrowRight, ChevronRight, ChevronLeft, ShieldCheck, Building2, Calendar, Tag, Clock, TrendingUp, Star, FileText, Send } from "lucide-react";
+import { Search, Compass, ArrowRight, ChevronRight, ChevronLeft, ShieldCheck, Building2, Calendar, Tag, Clock, TrendingUp, Star, FileText } from "lucide-react";
 import Header from "@/components/Header";
 import { useT } from "@/components/DictProvider";
 import Footer from "@/components/Footer";
@@ -299,7 +299,7 @@ export default function HomeClient({
             )}
           </div>
 
-          {/* Right column — the two things a seafarer can do here besides apply.
+          {/* Right column — the CV builder, the thing a seafarer can do here besides apply.
               Desktop only, like the salary widget it replaced: the hero has to
               stay short on a phone, and both pages are in the menu anyway.
               The salary comparison did not disappear — it keeps its own page and
@@ -310,7 +310,6 @@ export default function HomeClient({
             <div className="flex flex-col gap-4">
               {([
                 { t: tiles.cv, href: "/maritime-cv", icon: FileText, accent: true },
-                { t: tiles.blast, href: "/cv-distribution", icon: Send, accent: false },
               ] as const).map(({ t: tile, href, icon: Icon, accent }) => (
                 <Link
                   key={href}

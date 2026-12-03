@@ -12,8 +12,8 @@ import { withSubPrice } from "@/lib/subscription";
  * ("скачать анкету моряка", "seafarer CV template Word") and the article
  * links here.
  *
- * Copy lives here rather than in lib/i18n.ts for the reason lib/cvBlast.ts
- * does: a few hundred strings for one route would ride in every reader's
+ * Copy lives here rather than in lib/i18n.ts because
+ * a few hundred strings for one route would ride in every reader's
  * dictionary on every page. The page is a Server Component and passes one
  * language down.
  *
