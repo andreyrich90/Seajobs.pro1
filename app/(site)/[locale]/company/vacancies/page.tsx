@@ -385,9 +385,13 @@ export default function VacanciesPage() {
     };
 
     if (editingId) {
+      // A company that updates a live vacancy brings it back to the top of the
+      // board (owner's rule, 3 December 2026): the board sorts by created_at,
+      // as the publish queue does when it releases a vacancy. It also restarts
+      // the two-week floor of the nightly close-expired-vacancies sweep.
       const { data, error: updateError } = await supabase
         .from("vacancies")
-        .update(payload)
+        .update(form.is_active ? { ...payload, created_at: new Date().toISOString() } : payload)
         .eq("id", editingId)
         .select(VACANCY_COLUMNS)
         .single();
