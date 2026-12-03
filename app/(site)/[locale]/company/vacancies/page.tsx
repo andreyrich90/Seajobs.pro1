@@ -138,12 +138,47 @@ const DESC_UI: Record<string, { hint: string; error: string }> = {
 // a seafarer plans around it first. "ASAP" fills in today. The database
 // trigger `vacancy_requires_joining_date` holds the same line for a hand-made
 // REST call; imported vacancies are not affected.
-const JOIN_UI: Record<string, { asap: string; error: string; hint: string }> = {
-  en: { asap: "ASAP — today", error: "Set the joining date — a vacancy cannot be published without it. If the seafarer is needed right away, press “ASAP — today”.", hint: "Required. Seafarers look at this first." },
-  ru: { asap: "ASAP — сегодня", error: "Укажите дату посадки — без неё вакансию нельзя опубликовать. Если моряк нужен срочно, нажмите «ASAP — сегодня».", hint: "Обязательно. Моряки смотрят на неё в первую очередь." },
-  ua: { asap: "ASAP — сьогодні", error: "Вкажіть дату посадки — без неї вакансію не можна опублікувати. Якщо моряк потрібен терміново, натисніть «ASAP — сьогодні».", hint: "Обов’язково. Моряки дивляться на неї насамперед." },
-  pl: { asap: "ASAP — dziś", error: "Podaj datę zaokrętowania — bez niej oferty nie można opublikować. Jeśli marynarz jest potrzebny od razu, kliknij „ASAP — dziś”.", hint: "Wymagane. Marynarze patrzą na nią w pierwszej kolejności." },
-  ro: { asap: "ASAP — azi", error: "Completează data îmbarcării — fără ea anunțul nu poate fi publicat. Dacă marinarul e necesar imediat, apasă „ASAP — azi”.", hint: "Obligatoriu. Marinarii se uită întâi la ea." },
+const JOIN_UI: Record<string, { asap: string; error: string; hint: string; autoNote: string; closes: string; renew: string }> = {
+  en: {
+    asap: "ASAP — today",
+    error: "Set the joining date — a vacancy cannot be published without it. If the seafarer is needed right away, press “ASAP — today”.",
+    hint: "Required. Seafarers look at this first.",
+    autoNote: "The vacancy is taken off the board automatically 2 weeks after the joining date. To keep it running, open it, set a new date (or “ASAP — today”) and save — it stays up for another 2 weeks from the new date.",
+    closes: "Auto-closes ≈ ",
+    renew: "This vacancy was taken off the board because its joining date passed. Set a new date (or press “ASAP — today”) and save — it will run for another 2 weeks from that date.",
+  },
+  ru: {
+    asap: "ASAP — сегодня",
+    error: "Укажите дату посадки — без неё вакансию нельзя опубликовать. Если моряк нужен срочно, нажмите «ASAP — сегодня».",
+    hint: "Обязательно. Моряки смотрят на неё в первую очередь.",
+    autoNote: "Вакансия автоматически снимется с публикации через 2 недели после даты посадки. Чтобы продлить — откройте её, поставьте новую дату (или «ASAP — сегодня») и сохраните: она снова будет действовать ещё 2 недели от новой даты.",
+    closes: "Автоснятие ≈ ",
+    renew: "Вакансия была снята, потому что дата посадки прошла. Поставьте новую дату (или нажмите «ASAP — сегодня») и сохраните — она будет действовать ещё 2 недели от этой даты.",
+  },
+  ua: {
+    asap: "ASAP — сьогодні",
+    error: "Вкажіть дату посадки — без неї вакансію не можна опублікувати. Якщо моряк потрібен терміново, натисніть «ASAP — сьогодні».",
+    hint: "Обов’язково. Моряки дивляться на неї насамперед.",
+    autoNote: "Вакансія автоматично зніметься з публікації через 2 тижні після дати посадки. Щоб продовжити — відкрийте її, поставте нову дату (або «ASAP — сьогодні») і збережіть: вона знову діятиме ще 2 тижні від нової дати.",
+    closes: "Автозняття ≈ ",
+    renew: "Вакансію знято, бо дата посадки минула. Поставте нову дату (або натисніть «ASAP — сьогодні») і збережіть — вона діятиме ще 2 тижні від цієї дати.",
+  },
+  pl: {
+    asap: "ASAP — dziś",
+    error: "Podaj datę zaokrętowania — bez niej oferty nie można opublikować. Jeśli marynarz jest potrzebny od razu, kliknij „ASAP — dziś”.",
+    hint: "Wymagane. Marynarze patrzą na nią w pierwszej kolejności.",
+    autoNote: "Oferta zostanie automatycznie zdjęta 2 tygodnie po dacie zaokrętowania. Aby ją przedłużyć, otwórz ją, ustaw nową datę (lub „ASAP — dziś”) i zapisz — będzie widoczna przez kolejne 2 tygodnie od nowej daty.",
+    closes: "Automatyczne zdjęcie ≈ ",
+    renew: "Oferta została zdjęta, bo minęła data zaokrętowania. Ustaw nową datę (lub kliknij „ASAP — dziś”) i zapisz — będzie aktywna przez kolejne 2 tygodnie od tej daty.",
+  },
+  ro: {
+    asap: "ASAP — azi",
+    error: "Completează data îmbarcării — fără ea anunțul nu poate fi publicat. Dacă marinarul e necesar imediat, apasă „ASAP — azi”.",
+    hint: "Obligatoriu. Marinarii se uită întâi la ea.",
+    autoNote: "Anunțul se retrage automat la 2 săptămâni după data îmbarcării. Ca să-l prelungești, deschide-l, pune o dată nouă (sau „ASAP — azi”) și salvează — rămâne activ încă 2 săptămâni de la noua dată.",
+    closes: "Retragere automată ≈ ",
+    renew: "Anunțul a fost retras pentru că data îmbarcării a trecut. Pune o dată nouă (sau apasă „ASAP — azi”) și salvează — va fi activ încă 2 săptămâni de la acea dată.",
+  },
 };
 
 /** Today as YYYY-MM-DD in the browser's own calendar, for the date input. */
@@ -170,6 +205,19 @@ const EMPTY_FORM: VacancyForm = {
   crew_preference: [],
   is_active: true,
 };
+
+/**
+ * When the nightly close-expired-vacancies run will take this vacancy down:
+ * the first night when its joining date is more than 14 days old and it was
+ * posted more than 14 days ago. Approximate (the run is at 01:00 UTC).
+ */
+function autoCloseDate(joining: string | null, created: string | null): string | null {
+  if (!joining) return null;
+  const j = Date.parse(`${joining}T00:00:00Z`) + 15 * 864e5;
+  const c = created ? Date.parse(created) + 15 * 864e5 : 0;
+  const at = Math.max(j, c);
+  return Number.isFinite(at) ? new Date(at).toISOString().slice(0, 10) : null;
+}
 
 function formatDate(dateStr: string | null): string {
   if (!dateStr) return "—";
@@ -385,11 +433,12 @@ export default function VacanciesPage() {
   }
 
   async function toggleActive(v: Vacancy) {
-    // Switching on a vacancy that has no joining date: open it to add one.
-    if (!v.is_active && !v.joining_date) {
+    // Switching on a vacancy with no joining date, or one whose date has
+    // passed (the nightly run would take it down again): open it to set one.
+    if (!v.is_active && (!v.joining_date || v.joining_date < todayLocal())) {
       openEdit(v);
       setForm((f) => ({ ...f, is_active: true }));
-      setError(join.error);
+      setError(v.joining_date ? join.renew : join.error);
       return;
     }
     const { data, error: toggleError } = await supabase
@@ -576,6 +625,7 @@ export default function VacanciesPage() {
                 </button>
               </div>
               <p className="text-xs text-mist">{join.hint}</p>
+              <p className="text-xs leading-relaxed text-mist">{join.autoNote}</p>
             </div>
 
             {/* Valid through (application deadline) */}
@@ -740,6 +790,11 @@ export default function VacanciesPage() {
                     )}
                     {v.joining_date && (
                       <p className="text-xs text-mist mt-0.5">{t.va_joining_label}{formatDate(v.joining_date)}</p>
+                    )}
+                    {v.is_active && autoCloseDate(v.joining_date, v.created_at) && (
+                      <p className="text-xs text-mist mt-0.5" title={join.autoNote}>
+                        {join.closes}{formatDate(autoCloseDate(v.joining_date, v.created_at))}
+                      </p>
                     )}
                   </div>
                 </div>
