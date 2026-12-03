@@ -80,7 +80,7 @@ const en: CvMakerCopy = {
     {
       title: "Download and send",
       body:
-        "PDF, image and Word come with a subscription from {price} for 3 months, with no limit on downloads while it runs — rebuild the file every time your profile changes. The same subscription sends your CV to agencies through the portal.",
+        "PDF, image and Word come with a subscription from {price} for 3 months, with no limit on downloads while it runs — rebuild the file every time your profile changes. With the same subscription you send your CV to agencies through the portal yourself.",
     },
   ],
 
@@ -106,7 +106,7 @@ const en: CvMakerCopy = {
       body: [
         "PDF is what you attach to an application: it looks the same everywhere and cannot be altered on the way. The image version exists for Telegram and WhatsApp, where a picture is read and an attachment is not.",
         "Word is the one you can change. Crewing departments ask for it by name — some paste your details into their own form, some want the objective rewritten for a specific vessel. From a PDF you cannot do either; you would be retyping your own CV.",
-        "All three come with the subscription, from {price} for 3 months. Add a certificate next month, change your readiness date, and rebuild the file as many times as you like while it runs. Applying through the portal, which comes with the same subscription, needs none of them: the site sends your CV to the agency itself.",
+        "All three come with the subscription, from {price} for 3 months. Add a certificate next month, change your readiness date, and rebuild the file as many times as you like while it runs. Applying through the portal, which comes with the same subscription, needs none of them: you send your CV to the agency yourself, in one click.",
       ],
     },
     {
@@ -138,7 +138,7 @@ const en: CvMakerCopy = {
   faq: [
     {
       q: "Do I have to pay to get a CV?",
-      a: "Making the CV is free. Applying through the portal — the site sends it to the agency for you — and downloading it yourself as PDF, image or Word come with a subscription from {price} for 3 months.",
+      a: "Making the CV is free. Applying through the portal — you send it to the agency yourself, in one click — and downloading it yourself as PDF, image or Word come with a subscription from {price} for 3 months.",
     },
     {
       q: "Can I edit the Word file afterwards?",
@@ -199,7 +199,7 @@ const ru: CvMakerCopy = {
     {
       title: "Скачайте и отправьте",
       body:
-        "PDF, картинка и Word — по подписке от {price} за 3 месяца, скачивать можно сколько угодно, пока она действует; пересобирайте файл при каждом изменении профиля. Та же подписка отправляет ваше CV в крюинги через портал.",
+        "PDF, картинка и Word — по подписке от {price} за 3 месяца, скачивать можно сколько угодно, пока она действует; пересобирайте файл при каждом изменении профиля. С той же подпиской вы сами отправляете CV в крюинги через портал.",
     },
   ],
 
@@ -225,7 +225,7 @@ const ru: CvMakerCopy = {
       body: [
         "PDF — то, что прикладывают к отклику: он выглядит одинаково везде и не меняется по дороге. Картинка нужна для Telegram и WhatsApp, где изображение смотрят, а вложение — нет.",
         "Word — тот, который можно менять. Крюинги просят его прямо: кто-то переносит ваши данные в свою форму, кто-то хочет переписанный objective под конкретное судно. Из PDF ни того, ни другого не сделать — придётся перепечатывать собственную анкету.",
-        "Все три формата входят в подписку — от {price} за 3 месяца. Добавили сертификат через месяц, поменяли дату готовности — пересобирайте файл сколько нужно, пока подписка действует. Для отклика через портал — он входит в ту же подписку — ни один из них не нужен: сайт сам отправит ваше CV в крюинг.",
+        "Все три формата входят в подписку — от {price} за 3 месяца. Добавили сертификат через месяц, поменяли дату готовности — пересобирайте файл сколько нужно, пока подписка действует. Для отклика через портал — он входит в ту же подписку — ни один из них не нужен: вы сами отправите CV в крюинг в один клик.",
       ],
     },
     {
@@ -257,7 +257,7 @@ const ru: CvMakerCopy = {
   faq: [
     {
       q: "За анкету обязательно платить?",
-      a: "Собрать анкету — бесплатно. Отклик через портал (сайт сам отправит её в крюинг) и скачивание в PDF, картинкой или Word — по подписке от {price} за 3 месяца.",
+      a: "Собрать анкету — бесплатно. Отклик через портал (вы сами отправляете её в крюинг в один клик) и скачивание в PDF, картинкой или Word — по подписке от {price} за 3 месяца.",
     },
     {
       q: "Word потом правится?",
@@ -318,7 +318,7 @@ const ua: CvMakerCopy = {
     {
       title: "Завантажте й надішліть",
       body:
-        "PDF, зображення й Word — за підпискою від {price} за 3 місяці, завантажувати можна скільки завгодно, поки вона діє; перезбирайте файл щоразу, коли змінюється профіль. Та сама підписка надсилає ваше CV у крюїнги через портал.",
+        "PDF, зображення й Word — за підпискою від {price} за 3 місяці, завантажувати можна скільки завгодно, поки вона діє; перезбирайте файл щоразу, коли змінюється профіль. З тією самою підпискою ви самі надсилаєте CV у крюїнги через портал.",
     },
   ],
 
@@ -344,7 +344,7 @@ const ua: CvMakerCopy = {
       body: [
         "PDF — те, що додають до відгуку: він виглядає однаково всюди й не змінюється дорогою. Зображення потрібне для Telegram і WhatsApp, де картинку дивляться, а вкладення — ні.",
         "Word — той, який можна змінювати. Крюїнги просять його прямо: хтось переносить ваші дані у власну форму, хтось хоче переписаний objective під конкретне судно. З PDF ні того, ні іншого не зробити — доведеться передруковувати власну анкету.",
-        "Усі три формати входять у підписку — від {price} за 3 місяці. Додали сертифікат за місяць, змінили дату готовності — перезбирайте файл скільки треба, поки підписка діє. Для відгуку через портал — він входить у ту саму підписку — жоден із них не потрібен: сайт сам надішле ваше CV у крюїнг.",
+        "Усі три формати входять у підписку — від {price} за 3 місяці. Додали сертифікат за місяць, змінили дату готовності — перезбирайте файл скільки треба, поки підписка діє. Для відгуку через портал — він входить у ту саму підписку — жоден із них не потрібен: ви самі надішлете CV у крюїнг в один клік.",
       ],
     },
     {
@@ -374,7 +374,7 @@ const ua: CvMakerCopy = {
 
   faqTitle: "Що питають моряки",
   faq: [
-    { q: "За анкету обов'язково платити?", a: "Зібрати анкету — безкоштовно. Відгук через портал (сайт сам надішле її у крюїнг) і завантаження в PDF, зображенням або Word — за підпискою від {price} за 3 місяці." },
+    { q: "За анкету обов'язково платити?", a: "Зібрати анкету — безкоштовно. Відгук через портал (ви самі надсилаєте її у крюїнг в один клік) і завантаження в PDF, зображенням або Word — за підпискою від {price} за 3 місяці." },
     { q: "Word потім правиться?", a: "У цьому й сенс. Він відкривається у Word, Google Docs, LibreOffice чи Pages, і змінювати можна кожен рядок: дописати сертифікат, переписати objective під агентство, прибрати рейс." },
     { q: "Оплатив — за скільки зможу завантажити?", a: "За секунди. Сторінка підписки розблокується сама, а на сторінці CV з'являться кнопки завантаження. Якщо щось піде не так — напишіть нам, відкриємо вручну." },
     { q: "Платити за кожен файл?", a: "Ні. Поки підписка діє, перезбирайте й завантажуйте документ скільки завгодно — в усіх форматах і шаблонах флоту." },
@@ -408,7 +408,7 @@ const pl: CvMakerCopy = {
   steps: [
     { title: "Wypełnij profil — albo wgraj CV, które masz", body: "Jeśli masz już CV w PDF lub Wordzie, wgraj je, a pola wypełnią się same: imię, stopień, certyfikaty, statki, daty. Sprawdzasz odczytane i poprawiasz pominięte — to minuty, nie wieczór przepisywania." },
     { title: "Wybierz wygląd", body: "Cztery układy, od klasycznej kartki po nowoczesną kartę. Treść jest ta sama; zmienia się to, na czym oko managera crewingu zatrzyma się najpierw." },
-    { title: "Pobierz i wyślij", body: "PDF, obraz i Word są w subskrypcji od {price} za 3 miesiące, bez limitu pobrań, póki trwa — składaj plik od nowa przy każdej zmianie profilu. Ta sama subskrypcja wysyła Twoje CV do agencji przez portal." },
+    { title: "Pobierz i wyślij", body: "PDF, obraz i Word są w subskrypcji od {price} za 3 miesiące, bez limitu pobrań, póki trwa — składaj plik od nowa przy każdej zmianie profilu. Z tą samą subskrypcją sam wysyłasz CV do agencji przez portal." },
   ],
 
   sections: [
@@ -433,7 +433,7 @@ const pl: CvMakerCopy = {
       body: [
         "PDF załączasz do aplikacji: wygląda wszędzie tak samo i nie zmieni się po drodze. Obraz jest do Telegrama i WhatsAppa, gdzie zdjęcie się ogląda, a załącznika nie.",
         "Word to ten, który można zmieniać. Crewingi proszą o niego wprost: jedni przenoszą dane do własnego formularza, inni chcą przepisanego objective pod konkretny statek. Z PDF nie zrobisz ani jednego, ani drugiego — przepisywałbyś własne CV.",
-        "Wszystkie trzy formaty są w subskrypcji — od {price} za 3 miesiące. Dodasz certyfikat za miesiąc, zmienisz datę gotowości — składaj plik ile chcesz, póki trwa. Do aplikowania przez portal — jest w tej samej subskrypcji — żaden nie jest potrzebny: strona sama wyśle Twoje CV do agencji.",
+        "Wszystkie trzy formaty są w subskrypcji — od {price} za 3 miesiące. Dodasz certyfikat za miesiąc, zmienisz datę gotowości — składaj plik ile chcesz, póki trwa. Do aplikowania przez portal — jest w tej samej subskrypcji — żaden nie jest potrzebny: sam wyślesz CV do agencji jednym kliknięciem.",
       ],
     },
     {
@@ -463,7 +463,7 @@ const pl: CvMakerCopy = {
 
   faqTitle: "O co pytają marynarze",
   faq: [
-    { q: "Czy za CV trzeba płacić?", a: "Zrobienie CV jest darmowe. Aplikowanie przez portal (strona sama wyśle je do agencji) i pobranie jako PDF, obraz lub Word są w subskrypcji od {price} za 3 miesiące." },
+    { q: "Czy za CV trzeba płacić?", a: "Zrobienie CV jest darmowe. Aplikowanie przez portal (sam wysyłasz je do agencji jednym kliknięciem) i pobranie jako PDF, obraz lub Word są w subskrypcji od {price} za 3 miesiące." },
     { q: "Czy Worda da się potem edytować?", a: "O to w tym chodzi. Otwiera się w Wordzie, Google Docs, LibreOffice czy Pages i można zmienić każdą linię: dopisać certyfikat, przepisać objective pod agencję, usunąć rejs." },
     { q: "Zapłaciłem — kiedy pobiorę?", a: "W kilka sekund. Strona subskrypcji odblokuje się sama, a na stronie CV pojawią się przyciski pobierania. Jeśli coś pójdzie nie tak — napisz, otworzymy ręcznie." },
     { q: "Czy płacę za każdy plik?", a: "Nie. Póki subskrypcja trwa, składaj i pobieraj dokument ile chcesz — we wszystkich formatach i szablonach floty." },
@@ -497,7 +497,7 @@ const ro: CvMakerCopy = {
   steps: [
     { title: "Completează profilul — sau încarcă CV-ul pe care îl ai", body: "Dacă ai deja un CV în PDF sau Word, încarcă-l și câmpurile se completează singure: nume, rang, certificate, nave, date. Verifici ce s-a citit și corectezi ce s-a pierdut — minute, nu o seară de retastat." },
     { title: "Alege cum arată", body: "Patru machete, de la o foaie clasică la o fișă modernă. Conținutul este același; se schimbă doar ce vede întâi ochiul managerului de crewing." },
-    { title: "Descarcă și trimite", body: "PDF-ul, imaginea și Word-ul vin cu abonamentul de la {price} pentru 3 luni, fără limită de descărcări cât timp e activ — reconstruiește fișierul ori de câte ori se schimbă profilul. Același abonament trimite CV-ul tău agențiilor prin portal." },
+    { title: "Descarcă și trimite", body: "PDF-ul, imaginea și Word-ul vin cu abonamentul de la {price} pentru 3 luni, fără limită de descărcări cât timp e activ — reconstruiește fișierul ori de câte ori se schimbă profilul. Cu același abonament îți trimiți singur CV-ul agențiilor prin portal." },
   ],
 
   sections: [
@@ -522,7 +522,7 @@ const ro: CvMakerCopy = {
       body: [
         "PDF-ul este ce atașezi la o aplicație: arată la fel peste tot și nu se modifică pe drum. Imaginea există pentru Telegram și WhatsApp, unde o poză se citește, iar un atașament nu.",
         "Word-ul este cel pe care îl poți schimba. Agențiile îl cer pe nume: unii îți mută datele în formularul lor, alții vor obiectivul rescris pentru o navă anume. Dintr-un PDF nu faci niciuna — ai retasta propriul CV.",
-        "Toate trei vin cu abonamentul — de la {price} pentru 3 luni. Adaugi un certificat luna viitoare, schimbi data disponibilității — reconstruiești fișierul de câte ori vrei cât timp e activ. Pentru aplicarea prin portal — inclusă în același abonament — nu ai nevoie de niciunul: site-ul trimite singur CV-ul tău agenției.",
+        "Toate trei vin cu abonamentul — de la {price} pentru 3 luni. Adaugi un certificat luna viitoare, schimbi data disponibilității — reconstruiești fișierul de câte ori vrei cât timp e activ. Pentru aplicarea prin portal — inclusă în același abonament — nu ai nevoie de niciunul: îți trimiți singur CV-ul agenției, cu un clic.",
       ],
     },
     {
@@ -552,7 +552,7 @@ const ro: CvMakerCopy = {
 
   faqTitle: "Ce întreabă marinarii",
   faq: [
-    { q: "Trebuie neapărat să plătesc pentru CV?", a: "Crearea CV-ului este gratuită. Aplicarea prin portal (site-ul îl trimite agenției pentru tine) și descărcarea ca PDF, imagine sau Word vin cu abonamentul de la {price} pentru 3 luni." },
+    { q: "Trebuie neapărat să plătesc pentru CV?", a: "Crearea CV-ului este gratuită. Aplicarea prin portal (îl trimiți singur agenției, cu un clic) și descărcarea ca PDF, imagine sau Word vin cu abonamentul de la {price} pentru 3 luni." },
     { q: "Pot edita Word-ul după aceea?", a: "Exact pentru asta există. Se deschide în Word, Google Docs, LibreOffice sau Pages și poți schimba fiecare rând: adaugi un certificat, rescrii obiectivul pentru o agenție, scoți un voiaj." },
     { q: "Am plătit — în cât timp îl descarc?", a: "În câteva secunde. Pagina abonamentului se deblochează singură, iar pe pagina CV apar butoanele de descărcare. Dacă ceva nu merge, scrie-ne și o deschidem manual." },
     { q: "Plătesc pentru fiecare fișier?", a: "Nu. Cât timp abonamentul e activ, reconstruiești și descarci documentul de câte ori vrei — în toate formatele și șabloanele de flotă." },

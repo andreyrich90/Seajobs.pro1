@@ -136,7 +136,7 @@ const en: MaritimeCvCopy = {
 
   notTitle: "We never charge for a job",
   notBody:
-    "Nothing here is charged for a contract, a berth, a medical, certificates or visas. Registration, searching vacancies and building the CV are free. What the subscription pays for is the portal's tools: applying through the portal, agencies' direct contacts and the CV files. If someone asks you for money for the job itself, it is not us, and it is not legal. SeaJobs.pro is an information service, not an employment agency: we do not hire, do not place seafarers and do not guarantee a job.",
+    "Nothing here is charged for a contract, a berth, a medical, certificates or visas. Registration, searching vacancies and building the CV are free. What the subscription pays for is the portal's tools: applying through the portal, agencies' direct contacts and the CV files. If someone asks you for money for the job itself, it is not us, and it is not legal. SeaJobs.pro is an information service, not an employment agency: we do not hire, do not place seafarers and do not guarantee a job. Payment does not depend on whether you are hired and is not a reward for employment.",
 
   closingTitle: "Your next contract starts with the CV",
   closingCta: "Upload my CV",
@@ -205,7 +205,7 @@ const ru: MaritimeCvCopy = {
 
   notTitle: "Мы никогда не берём денег за работу",
   notBody:
-    "Здесь не берут денег за контракт, место на судне, медкомиссию, сертификаты или визы. Регистрация, поиск вакансий и сборка анкеты бесплатны. Подписка — это оплата инструментов портала: отклика через портал, прямых контактов крюингов и файлов CV. Если кто-то просит у вас деньги за саму работу — это не мы, и это незаконно. SeaJobs.pro — информационный сервис, а не кадровое агентство: мы не нанимаем, не трудоустраиваем и не гарантируем работу.",
+    "Здесь не берут денег за контракт, место на судне, медкомиссию, сертификаты или визы. Регистрация, поиск вакансий и сборка анкеты бесплатны. Подписка — это оплата инструментов портала: отклика через портал, прямых контактов крюингов и файлов CV. Если кто-то просит у вас деньги за саму работу — это не мы, и это незаконно. SeaJobs.pro — информационный сервис, а не кадровое агентство: мы не нанимаем, не трудоустраиваем и не гарантируем работу. Оплата не зависит от факта трудоустройства и не является вознаграждением за трудоустройство.",
 
   closingTitle: "Следующий контракт начинается с анкеты",
   closingCta: "Загрузить резюме",
@@ -274,7 +274,7 @@ const ua: MaritimeCvCopy = {
 
   notTitle: "Ми ніколи не беремо грошей за роботу",
   notBody:
-    "Тут не беруть грошей за контракт, місце на судні, медкомісію, сертифікати чи візи. Реєстрація, пошук вакансій і збірка анкети безкоштовні. Підписка — це оплата інструментів порталу: відгуку через портал, прямих контактів крюїнгів і файлів CV. Якщо хтось просить у вас гроші за саму роботу — це не ми, і це незаконно. SeaJobs.pro — інформаційний сервіс, а не кадрове агентство: ми не наймаємо, не працевлаштовуємо і не гарантуємо роботу.",
+    "Тут не беруть грошей за контракт, місце на судні, медкомісію, сертифікати чи візи. Реєстрація, пошук вакансій і збірка анкети безкоштовні. Підписка — це оплата інструментів порталу: відгуку через портал, прямих контактів крюїнгів і файлів CV. Якщо хтось просить у вас гроші за саму роботу — це не ми, і це незаконно. SeaJobs.pro — інформаційний сервіс, а не кадрове агентство: ми не наймаємо, не працевлаштовуємо і не гарантуємо роботу. Оплата не залежить від факту працевлаштування і не є винагородою за працевлаштування.",
 
   closingTitle: "Наступний контракт починається з анкети",
   closingCta: "Завантажити резюме",
@@ -343,7 +343,7 @@ const pl: MaritimeCvCopy = {
 
   notTitle: "Nigdy nie bierzemy pieniędzy za pracę",
   notBody:
-    "Nie pobieramy opłat za kontrakt, miejsce na statku, badania, certyfikaty ani wizy. Rejestracja, szukanie ofert i tworzenie CV są darmowe. Subskrypcja to opłata za narzędzia portalu: aplikowanie przez portal, bezpośrednie kontakty agencji i pliki CV. Jeśli ktoś żąda od Ciebie pieniędzy za samą pracę — to nie my i jest to nielegalne. SeaJobs.pro to serwis informacyjny, a nie agencja zatrudnienia: nie zatrudniamy, nie pośredniczymy w zatrudnieniu i nie gwarantujemy pracy.",
+    "Nie pobieramy opłat za kontrakt, miejsce na statku, badania, certyfikaty ani wizy. Rejestracja, szukanie ofert i tworzenie CV są darmowe. Subskrypcja to opłata za narzędzia portalu: aplikowanie przez portal, bezpośrednie kontakty agencji i pliki CV. Jeśli ktoś żąda od Ciebie pieniędzy za samą pracę — to nie my i jest to nielegalne. SeaJobs.pro to serwis informacyjny, a nie agencja zatrudnienia: nie zatrudniamy, nie pośredniczymy w zatrudnieniu i nie gwarantujemy pracy. Opłata nie zależy od zatrudnienia i nie jest wynagrodzeniem za zatrudnienie.",
 
   closingTitle: "Kolejny kontrakt zaczyna się od CV",
   closingCta: "Wgraj moje CV",
@@ -412,7 +412,7 @@ const ro: MaritimeCvCopy = {
 
   notTitle: "Nu cerem niciodată bani pentru un loc de muncă",
   notBody:
-    "Nu cerem bani pentru un contract, un post pe navă, medical, certificate sau vize. Înregistrarea, căutarea posturilor și crearea CV-ului sunt gratuite. Abonamentul plătește uneltele portalului: aplicarea prin portal, contactele directe ale agențiilor și fișierele CV. Dacă cineva îți cere bani pentru munca în sine — nu suntem noi și nu este legal. SeaJobs.pro este un serviciu informativ, nu o agenție de ocupare: nu angajăm, nu plasăm navigatori și nu garantăm un loc de muncă.",
+    "Nu cerem bani pentru un contract, un post pe navă, medical, certificate sau vize. Înregistrarea, căutarea posturilor și crearea CV-ului sunt gratuite. Abonamentul plătește uneltele portalului: aplicarea prin portal, contactele directe ale agențiilor și fișierele CV. Dacă cineva îți cere bani pentru munca în sine — nu suntem noi și nu este legal. SeaJobs.pro este un serviciu informativ, nu o agenție de ocupare: nu angajăm, nu plasăm navigatori și nu garantăm un loc de muncă. Plata nu depinde de angajare și nu este o remunerație pentru angajare.",
 
   closingTitle: "Următorul contract începe cu CV-ul",
   closingCta: "Încarcă CV-ul meu",

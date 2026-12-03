@@ -33,5 +33,5 @@ Fresh vacancies are posted daily across the merchant fleet (bulk carriers, conta
 ## Contact
 
 - Site: https://seajobs.pro
-- SeaJobs.pro is an information service, not an employment, recruitment or placement agency: it does not hire or place seafarers, is not a party to any employment contract and does not guarantee employment. Hiring decisions are made by the companies. Terms: https://seajobs.pro/terms
+- SeaJobs.pro is an information service, not an employment, recruitment or placement agency: it does not hire or place seafarers, does not recruit or search for work for individual users, does not send users' CVs to employers (users send them themselves with the site's tools), does not represent users, is not a party to any employment contract and does not guarantee employment. Vacancy information is for reference only; payment does not depend on employment and is not a reward for it. Hiring decisions are made by the companies. Terms: https://seajobs.pro/terms
 - Searching vacancies, building a CV and 3 contact views a week (with applying) are free for seafarers; a subscription removes the limit and adds CV downloads. Crewing companies register at https://seajobs.pro/auth/register?role=company
