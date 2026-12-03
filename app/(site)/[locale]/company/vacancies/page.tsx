@@ -138,13 +138,15 @@ const DESC_UI: Record<string, { hint: string; error: string }> = {
 // a seafarer plans around it first. "ASAP" fills in today. The database
 // trigger `vacancy_requires_joining_date` holds the same line for a hand-made
 // REST call; imported vacancies are not affected.
-const JOIN_UI: Record<string, { asap: string; error: string; hint: string; autoNote: string; closes: string; renew: string }> = {
+const JOIN_UI: Record<string, { asap: string; error: string; hint: string; autoNote: string; closes: string; renew: string; bumpYes: string; bumpNo: string }> = {
   en: {
     asap: "ASAP — today",
     error: "Set the joining date — a vacancy cannot be published without it. If the seafarer is needed right away, press “ASAP — today”.",
     hint: "Required. Seafarers look at this first.",
     autoNote: "The vacancy is taken off the board automatically 2 weeks after the joining date. To keep it running, open it, set a new date (or “ASAP — today”) and save — it stays up for another 2 weeks from the new date.",
     closes: "Auto-closes ≈ ",
+    bumpYes: "Saving brings this vacancy to the top of the board. A vacancy can be raised once a day.",
+    bumpNo: "Saved changes will not move this vacancy up: a vacancy can be raised once a day. Next time: {at}.",
     renew: "This vacancy was taken off the board because its joining date passed. Set a new date (or press “ASAP — today”) and save — it will run for another 2 weeks from that date.",
   },
   ru: {
@@ -153,6 +155,8 @@ const JOIN_UI: Record<string, { asap: string; error: string; hint: string; autoN
     hint: "Обязательно. Моряки смотрят на неё в первую очередь.",
     autoNote: "Вакансия автоматически снимется с публикации через 2 недели после даты посадки. Чтобы продлить — откройте её, поставьте новую дату (или «ASAP — сегодня») и сохраните: она снова будет действовать ещё 2 недели от новой даты.",
     closes: "Автоснятие ≈ ",
+    bumpYes: "При сохранении вакансия поднимется наверх ленты. Поднимать вакансию можно раз в сутки.",
+    bumpNo: "Изменения сохранятся, но наверх вакансия не поднимется: поднимать можно раз в сутки. Следующий раз: {at}.",
     renew: "Вакансия была снята, потому что дата посадки прошла. Поставьте новую дату (или нажмите «ASAP — сегодня») и сохраните — она будет действовать ещё 2 недели от этой даты.",
   },
   ua: {
@@ -161,6 +165,8 @@ const JOIN_UI: Record<string, { asap: string; error: string; hint: string; autoN
     hint: "Обов’язково. Моряки дивляться на неї насамперед.",
     autoNote: "Вакансія автоматично зніметься з публікації через 2 тижні після дати посадки. Щоб продовжити — відкрийте її, поставте нову дату (або «ASAP — сьогодні») і збережіть: вона знову діятиме ще 2 тижні від нової дати.",
     closes: "Автозняття ≈ ",
+    bumpYes: "Після збереження вакансія підніметься на початок стрічки. Піднімати вакансію можна раз на добу.",
+    bumpNo: "Зміни збережуться, але вакансія не підніметься: піднімати можна раз на добу. Наступного разу: {at}.",
     renew: "Вакансію знято, бо дата посадки минула. Поставте нову дату (або натисніть «ASAP — сьогодні») і збережіть — вона діятиме ще 2 тижні від цієї дати.",
   },
   pl: {
@@ -169,6 +175,8 @@ const JOIN_UI: Record<string, { asap: string; error: string; hint: string; autoN
     hint: "Wymagane. Marynarze patrzą na nią w pierwszej kolejności.",
     autoNote: "Oferta zostanie automatycznie zdjęta 2 tygodnie po dacie zaokrętowania. Aby ją przedłużyć, otwórz ją, ustaw nową datę (lub „ASAP — dziś”) i zapisz — będzie widoczna przez kolejne 2 tygodnie od nowej daty.",
     closes: "Automatyczne zdjęcie ≈ ",
+    bumpYes: "Po zapisaniu oferta trafi na górę listy. Ofertę można podbić raz na dobę.",
+    bumpNo: "Zmiany zostaną zapisane, ale oferta nie trafi na górę: podbić można raz na dobę. Następnym razem: {at}.",
     renew: "Oferta została zdjęta, bo minęła data zaokrętowania. Ustaw nową datę (lub kliknij „ASAP — dziś”) i zapisz — będzie aktywna przez kolejne 2 tygodnie od tej daty.",
   },
   ro: {
@@ -177,6 +185,8 @@ const JOIN_UI: Record<string, { asap: string; error: string; hint: string; autoN
     hint: "Obligatoriu. Marinarii se uită întâi la ea.",
     autoNote: "Anunțul se retrage automat la 2 săptămâni după data îmbarcării. Ca să-l prelungești, deschide-l, pune o dată nouă (sau „ASAP — azi”) și salvează — rămâne activ încă 2 săptămâni de la noua dată.",
     closes: "Retragere automată ≈ ",
+    bumpYes: "La salvare, anunțul urcă în capul listei. Un anunț poate fi ridicat o dată pe zi.",
+    bumpNo: "Modificările se salvează, dar anunțul nu urcă: poate fi ridicat o dată pe zi. Data viitoare: {at}.",
     renew: "Anunțul a fost retras pentru că data îmbarcării a trecut. Pune o dată nouă (sau apasă „ASAP — azi”) și salvează — va fi activ încă 2 săptămâni de la acea dată.",
   },
 };
@@ -205,6 +215,13 @@ const EMPTY_FORM: VacancyForm = {
   crew_preference: [],
   is_active: true,
 };
+
+/** A company may raise a vacancy once a day (trigger vacancy_bump_guard). */
+const BUMP_EVERY_MS = 24 * 3600 * 1000;
+function nextBumpAt(created: string | null | undefined): number {
+  const c = created ? Date.parse(created) : NaN;
+  return Number.isFinite(c) ? c + BUMP_EVERY_MS : 0;
+}
 
 /**
  * When the nightly close-expired-vacancies run will take this vacancy down:
@@ -388,10 +405,14 @@ export default function VacanciesPage() {
       // A company that updates a live vacancy brings it back to the top of the
       // board (owner's rule, 3 December 2026): the board sorts by created_at,
       // as the publish queue does when it releases a vacancy. It also restarts
-      // the two-week floor of the nightly close-expired-vacancies sweep.
+      // the two-week floor of the nightly close-expired-vacancies sweep. Once a
+      // day at most: the trigger vacancy_bump_guard keeps the old created_at
+      // otherwise, and the form says so before saving.
+      const editing = vacancies.find((v) => v.id === editingId);
+      const bump = form.is_active && Date.now() >= nextBumpAt(editing?.created_at);
       const { data, error: updateError } = await supabase
         .from("vacancies")
-        .update(form.is_active ? { ...payload, created_at: new Date().toISOString() } : payload)
+        .update(bump ? { ...payload, created_at: new Date().toISOString() } : payload)
         .eq("id", editingId)
         .select(VACANCY_COLUMNS)
         .single();
@@ -630,6 +651,14 @@ export default function VacanciesPage() {
               </div>
               <p className="text-xs text-mist">{join.hint}</p>
               <p className="text-xs leading-relaxed text-mist">{join.autoNote}</p>
+              {editingId && form.is_active && (() => {
+                const at = nextBumpAt(vacancies.find((v) => v.id === editingId)?.created_at);
+                return Date.now() >= at
+                  ? <p className="text-xs leading-relaxed text-teal">{join.bumpYes}</p>
+                  : <p className="text-xs leading-relaxed text-brassInk">
+                      {join.bumpNo.replace("{at}", new Date(at).toLocaleString(lang === "ua" ? "uk" : lang, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }))}
+                    </p>;
+              })()}
             </div>
 
             {/* Valid through (application deadline) */}
