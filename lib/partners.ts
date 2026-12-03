@@ -9,7 +9,7 @@ import { emailShell } from "@/lib/emailShell";
 // PARTNER_BLOCK_DAYS, logo or not. The block is hidden while there are none.
 // This file holds the server side: the e-mails and the bell texts.
 
-export const PARTNER_BLOCK_MAX = 9;
+export const PARTNER_BLOCK_MAX = 20;
 export const PARTNER_BLOCK_DAYS = 30;
 
 export const NOTIF_PARTNER_INVITE = "partner_invite";
