@@ -7,6 +7,7 @@ import {
 } from "@/lib/partners";
 import { brevoConfigured, brevoSend } from "@/lib/brevo";
 import { BREVO_KIND_PREFIX, PARTNER_CAMPAIGN_KIND, partnerCampaignEmail } from "@/lib/partnerCampaign";
+import { purgeCompanyPages } from "@/lib/purgeCompany";
 
 export const runtime = "nodejs";
 export const maxDuration = 300;
@@ -21,6 +22,10 @@ export const maxDuration = 300;
 //                                — settles a submission, sets
 //                                  companies.is_verified, and tells the company
 //                                  in the bell and by e-mail.
+//                                  Also drops the cached home page, company page
+//                                  and vacancy pages (lib/purgeCompany.ts).
+//   POST {action:"purge", companyId} — the same cache drop alone, for the
+//                                  Verified switch on /admin/users.
 //   POST {action:"invite", limit}— the invitation: a bell notification for
 //                                  every company account not yet a partner or
 //                                  waiting, and an e-mail to at most `limit` of
@@ -150,6 +155,9 @@ export async function POST(req: Request) {
     if (error) return NextResponse.json({ ok: false, error: error.message }, { status: 500 });
     const { error: coError } = await db.from("companies").update({ is_verified: approve }).eq("id", row.company_id);
     if (coError) return NextResponse.json({ ok: false, error: coError.message }, { status: 500 });
+    // The Partners block on the home page and the badge on the company's page
+    // and vacancies show the change at once instead of in 15 minutes / a day.
+    await purgeCompanyPages(db, row.company_id);
 
     // Tell the company. Best-effort: the decision above is what counts.
     const { data: co } = await db.from("companies").select("location").eq("id", row.company_id).maybeSingle();
@@ -172,6 +180,15 @@ export async function POST(req: Request) {
       mailed = r.ok;
     }
     return NextResponse.json({ ok: true, mailed });
+  }
+
+  // The Verified switch on /admin/users writes companies.is_verified from the
+  // browser; it calls this afterwards so the cached pages follow at once.
+  if (action === "purge") {
+    const companyId = String(body?.companyId ?? "");
+    if (!/^[0-9a-f-]{36}$/i.test(companyId)) return NextResponse.json({ ok: false, error: "bad_input" }, { status: 400 });
+    const purged = await purgeCompanyPages(db, companyId);
+    return NextResponse.json({ ok: true, purged });
   }
 
   if (action === "invite") {
