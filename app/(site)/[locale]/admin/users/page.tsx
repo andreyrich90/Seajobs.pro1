@@ -132,7 +132,18 @@ export default function AdminUsersPage() {
       .from("companies")
       .update({ is_verified: newVal })
       .eq("id", user.id);
-    if (!error) setUsers((prev) => prev.map((u) => u.id === user.id ? { ...u, is_verified: newVal } : u));
+    if (error) return;
+    setUsers((prev) => prev.map((u) => u.id === user.id ? { ...u, is_verified: newVal } : u));
+    // Refresh the cached pages the badge shows on (home Partners block, the
+    // company's page and vacancies). Fire and forget: they catch up anyway.
+    const { data: { session } } = await supabase.auth.getSession();
+    if (session) {
+      void fetch("/api/admin/company-verifications", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${session.access_token}` },
+        body: JSON.stringify({ action: "purge", companyId: user.id }),
+      }).catch(() => {});
+    }
   }
 
   async function toggleBlock(user: UserRow) {
