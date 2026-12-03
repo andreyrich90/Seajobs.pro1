@@ -134,6 +134,24 @@ const DESC_UI: Record<string, { hint: string; error: string }> = {
   },
 };
 
+// The joining date is required to publish (owner's rule, 3 December 2026):
+// a seafarer plans around it first. "ASAP" fills in today. The database
+// trigger `vacancy_requires_joining_date` holds the same line for a hand-made
+// REST call; imported vacancies are not affected.
+const JOIN_UI: Record<string, { asap: string; error: string; hint: string }> = {
+  en: { asap: "ASAP — today", error: "Set the joining date — a vacancy cannot be published without it. If the seafarer is needed right away, press “ASAP — today”.", hint: "Required. Seafarers look at this first." },
+  ru: { asap: "ASAP — сегодня", error: "Укажите дату посадки — без неё вакансию нельзя опубликовать. Если моряк нужен срочно, нажмите «ASAP — сегодня».", hint: "Обязательно. Моряки смотрят на неё в первую очередь." },
+  ua: { asap: "ASAP — сьогодні", error: "Вкажіть дату посадки — без неї вакансію не можна опублікувати. Якщо моряк потрібен терміново, натисніть «ASAP — сьогодні».", hint: "Обов’язково. Моряки дивляться на неї насамперед." },
+  pl: { asap: "ASAP — dziś", error: "Podaj datę zaokrętowania — bez niej oferty nie można opublikować. Jeśli marynarz jest potrzebny od razu, kliknij „ASAP — dziś”.", hint: "Wymagane. Marynarze patrzą na nią w pierwszej kolejności." },
+  ro: { asap: "ASAP — azi", error: "Completează data îmbarcării — fără ea anunțul nu poate fi publicat. Dacă marinarul e necesar imediat, apasă „ASAP — azi”.", hint: "Obligatoriu. Marinarii se uită întâi la ea." },
+};
+
+/** Today as YYYY-MM-DD in the browser's own calendar, for the date input. */
+function todayLocal(): string {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
 const EMPTY_FORM: VacancyForm = {
   title: "",
   rank: "",
@@ -163,6 +181,7 @@ export default function VacanciesPage() {
   const t = useT();
   const gate = GATE_UI[lang] ?? GATE_UI.en;
   const crew = CREW_UI[lang] ?? CREW_UI.en;
+  const join = JOIN_UI[lang] ?? JOIN_UI.en;
 
   // The database trigger rejects a publish when the company profile is
   // incomplete; turn its error code into the same wording as the banner.
@@ -170,6 +189,7 @@ export default function VacanciesPage() {
     if (!message) return null;
     if (message.includes("company_name_required")) return `${gate.title}: ${gate.needName}`;
     if (message.includes("company_contact_required")) return `${gate.title}: ${gate.needContact}`;
+    if (message.includes("vacancy_joining_date_required")) return join.error;
     return null;
   }
   const [vacancies, setVacancies] = useState<Vacancy[]>([]);
@@ -288,6 +308,7 @@ export default function VacanciesPage() {
     e.preventDefault();
     if (!userId) return;
     if (!form.title.trim()) { setError(t.va_title_required); return; }
+    if (form.is_active && !form.joining_date) { setError(join.error); return; }
     if (meaningfulDescLength(form.description) < 40) {
       setError((DESC_UI[lang] ?? DESC_UI.en).error);
       return;
@@ -364,6 +385,13 @@ export default function VacanciesPage() {
   }
 
   async function toggleActive(v: Vacancy) {
+    // Switching on a vacancy that has no joining date: open it to add one.
+    if (!v.is_active && !v.joining_date) {
+      openEdit(v);
+      setForm((f) => ({ ...f, is_active: true }));
+      setError(join.error);
+      return;
+    }
     const { data, error: toggleError } = await supabase
       .from("vacancies")
       .update({ is_active: !v.is_active })
@@ -529,13 +557,25 @@ export default function VacanciesPage() {
 
             {/* Joining date */}
             <div className="flex flex-col gap-1.5">
-              <label className="text-sm font-semibold text-foam">{t.va_joining}</label>
-              <input
-                type="date" value={form.joining_date}
-                onChange={(e) => handleChange("joining_date", e.target.value)}
-                disabled={submitting}
-                className="rounded-xl border border-white/10 bg-navy2 px-4 py-3 text-sm text-white outline-none focus:border-brass disabled:opacity-50"
-              />
+              <label className="text-sm font-semibold text-foam">{t.va_joining} <span className="text-coral">*</span></label>
+              <div className="flex gap-2">
+                <input
+                  type="date" value={form.joining_date}
+                  onChange={(e) => handleChange("joining_date", e.target.value)}
+                  disabled={submitting}
+                  required={form.is_active}
+                  className="min-w-0 flex-1 rounded-xl border border-white/10 bg-navy2 px-4 py-3 text-sm text-white outline-none focus:border-brass disabled:opacity-50"
+                />
+                <button
+                  type="button"
+                  onClick={() => handleChange("joining_date", todayLocal())}
+                  disabled={submitting}
+                  className="shrink-0 rounded-xl border border-brass/30 bg-brass/10 px-3 py-2 text-xs font-bold text-brassInk transition hover:bg-brass/20 disabled:opacity-50"
+                >
+                  {join.asap}
+                </button>
+              </div>
+              <p className="text-xs text-mist">{join.hint}</p>
             </div>
 
             {/* Valid through (application deadline) */}
