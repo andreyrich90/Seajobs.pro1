@@ -55,6 +55,11 @@ export async function POST(req: Request) {
     for (const locale of routing.locales) paths.add(`/${locale}/jobs/${slug}`);
     paths.add(`/jobs/${slug}`);
   }
+  // The home page lists the newest vacancies; an edit can move one to the top
+  // (a company's update renews created_at) or take it off, so it follows now
+  // instead of within its 15-minute refresh.
+  paths.add("/");
+  for (const locale of routing.locales) paths.add(`/${locale}`);
   for (const p of paths) revalidatePath(p);
   return NextResponse.json({ ok: true, purged: paths.size });
 }
