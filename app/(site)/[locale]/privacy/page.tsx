@@ -18,7 +18,7 @@ type Policy = { title: string; updated: string; intro: string; sections: { title
 const TRANSLATIONS: Record<Lang, Policy> = {
   en: {
     title: "Privacy Policy",
-    updated: "Last updated: 1 December 2026",
+    updated: "Last updated: 3 December 2026",
     intro: "This policy explains what personal data SeaJobs.pro collects, why, who receives it, how long it is kept and what rights you have. It applies to seafarers, crewing companies and visitors of the site. SeaJobs.pro is an information service, not an employment or recruitment agency: we do not hire or place seafarers and are not a party to any employment contract. When you apply to a vacancy or a company opens your profile, that company receives your data as a separate controller and is responsible for how it uses it.",
     sections: [
       {
@@ -35,7 +35,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "4. Who receives your data",
-        body: "Crewing companies registered on SeaJobs.pro see seafarer profiles in the search (unless you hide your profile) and receive your CV when you apply through the site. When you apply from your own mailbox, you send the letter and the CV yourself. If you order CV distribution, your CV is sent to the crewing agencies of the package you chose. Service providers process data on our behalf: Supabase (database, sign-in, file storage), Vercel (hosting), Resend (e-mail delivery), Anthropic (AI reading of an uploaded CV to fill in the profile, and translation of texts), Google (sign-in with Google, Google Analytics), Telegram (notifications if you connect our bot; CV-distribution orders are handled in the site team's Telegram chat), Buy Me a Coffee (payments) and Brevo (the weekly vacancy digest and news by e-mail, only if you asked for them).",
+        body: "Crewing companies registered on SeaJobs.pro see seafarer profiles in the search (unless you hide your profile) and receive your CV when you apply through the site. When you apply from your own mailbox, you send the letter and the CV yourself. Service providers process data on our behalf: Supabase (database, sign-in, file storage), Vercel (hosting), Resend (e-mail delivery), Anthropic (AI reading of an uploaded CV to fill in the profile, and translation of texts), Google (sign-in with Google, Google Analytics), Telegram (notifications if you connect our bot), Buy Me a Coffee (payments) and Brevo (the weekly vacancy digest and news by e-mail, only if you asked for them).",
       },
       {
         title: "5. Transfers outside Ukraine and the EU",
@@ -59,7 +59,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "10. Security",
-        body: "Data travels over encrypted connections (HTTPS). Access rules in the database let each user read only what they are allowed to: passport numbers, dates of birth, visas and document scans are not shown in public profiles or the search — a company receives them only in the CV you send it when you apply. Private files, such as CVs for distribution, sit in closed storage and are opened by the site team through short-lived links.",
+        body: "Data travels over encrypted connections (HTTPS). Access rules in the database let each user read only what they are allowed to: passport numbers, dates of birth, visas and document scans are not shown in public profiles or the search — a company receives them only in the CV you send it when you apply. Private files, such as the documents crewing companies upload for verification, sit in closed storage and are opened by the site team through short-lived links.",
       },
       {
         title: "11. Children",
@@ -77,7 +77,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
   },
   ru: {
     title: "Политика конфиденциальности",
-    updated: "Обновлено: 1 декабря 2026",
+    updated: "Обновлено: 3 декабря 2026",
     intro: "Эта политика объясняет, какие персональные данные собирает SeaJobs.pro, зачем, кто их получает, сколько они хранятся и какие у вас права. Она касается моряков, крюинговых компаний и посетителей сайта. SeaJobs.pro — информационный сервис, а не кадровое агентство и не служба найма: мы не нанимаем и не трудоустраиваем моряков и не являемся стороной трудового договора. Когда вы откликаетесь на вакансию или компания открывает ваш профиль, эта компания получает ваши данные как самостоятельный оператор и сама отвечает за то, как их использует.",
     sections: [
       {
@@ -94,7 +94,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "4. Кто получает ваши данные",
-        body: "Крюинговые компании, зарегистрированные на SeaJobs.pro, видят профили моряков в поиске (если вы не скрыли профиль) и получают ваше CV, когда вы откликаетесь через сайт. Когда вы откликаетесь со своей почты, письмо и CV вы отправляете сами. Если вы заказали рассылку CV, ваше CV отправляется крюинговым агентствам выбранного пакета. Данные по нашему поручению обрабатывают сервисы: Supabase (база данных, вход, хранение файлов), Vercel (хостинг), Resend (доставка писем), Anthropic (чтение загруженного CV с помощью ИИ для заполнения профиля и перевод текстов), Google (вход через Google, Google Analytics), Telegram (уведомления, если вы подключили бота; заказы рассылки CV обрабатываются в Telegram-чате команды сайта), Buy Me a Coffee (оплаты) и Brevo (еженедельная подборка вакансий и новости на почту — только если вы на них подписались).",
+        body: "Крюинговые компании, зарегистрированные на SeaJobs.pro, видят профили моряков в поиске (если вы не скрыли профиль) и получают ваше CV, когда вы откликаетесь через сайт. Когда вы откликаетесь со своей почты, письмо и CV вы отправляете сами. Данные по нашему поручению обрабатывают сервисы: Supabase (база данных, вход, хранение файлов), Vercel (хостинг), Resend (доставка писем), Anthropic (чтение загруженного CV с помощью ИИ для заполнения профиля и перевод текстов), Google (вход через Google, Google Analytics), Telegram (уведомления, если вы подключили бота), Buy Me a Coffee (оплаты) и Brevo (еженедельная подборка вакансий и новости на почту — только если вы на них подписались).",
       },
       {
         title: "5. Передача данных за пределы Украины и ЕС",
@@ -118,7 +118,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "10. Безопасность",
-        body: "Данные передаются по зашифрованному соединению (HTTPS). Правила доступа в базе данных позволяют каждому пользователю читать только то, что ему положено: номера паспортов, даты рождения, визы и сканы документов не показываются в публичных профилях и в поиске — компания получает их только в CV, которое вы отправляете ей при отклике. Закрытые файлы, например CV для рассылки, лежат в закрытом хранилище, и команда сайта открывает их по ссылкам с коротким сроком действия.",
+        body: "Данные передаются по зашифрованному соединению (HTTPS). Правила доступа в базе данных позволяют каждому пользователю читать только то, что ему положено: номера паспортов, даты рождения, визы и сканы документов не показываются в публичных профилях и в поиске — компания получает их только в CV, которое вы отправляете ей при отклике. Закрытые файлы, например документы, которые крюинговые компании загружают для проверки, лежат в закрытом хранилище, и команда сайта открывает их по ссылкам с коротким сроком действия.",
       },
       {
         title: "11. Дети",
@@ -136,7 +136,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
   },
   ua: {
     title: "Політика конфіденційності",
-    updated: "Оновлено: 1 грудня 2026",
+    updated: "Оновлено: 3 грудня 2026",
     intro: "Ця політика пояснює, які персональні дані збирає SeaJobs.pro, навіщо, хто їх отримує, скільки вони зберігаються та які у вас права. Вона стосується моряків, крюїнгових компаній і відвідувачів сайту. SeaJobs.pro — інформаційний сервіс, а не кадрове агентство й не служба найму: ми не наймаємо і не працевлаштовуємо моряків і не є стороною трудового договору. Коли ви відгукуєтеся на вакансію або компанія відкриває ваш профіль, ця компанія отримує ваші дані як самостійний володілець і сама відповідає за те, як їх використовує.",
     sections: [
       {
@@ -153,7 +153,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "4. Хто отримує ваші дані",
-        body: "Крюїнгові компанії, зареєстровані на SeaJobs.pro, бачать профілі моряків у пошуку (якщо ви не приховали профіль) і отримують ваше CV, коли ви відгукуєтеся через сайт. Коли ви відгукуєтеся зі своєї пошти, лист і CV ви надсилаєте самі. Якщо ви замовили розсилку CV, ваше CV надсилається крюїнговим агентствам обраного пакета. Дані за нашим дорученням обробляють сервіси: Supabase (база даних, вхід, зберігання файлів), Vercel (хостинг), Resend (доставка листів), Anthropic (читання завантаженого CV за допомогою ШІ для заповнення профілю та переклад текстів), Google (вхід через Google, Google Analytics), Telegram (сповіщення, якщо ви підключили бота; замовлення розсилки CV обробляються в Telegram-чаті команди сайту), Buy Me a Coffee (оплати) і Brevo (щотижнева добірка вакансій і новини на пошту — лише якщо ви на них підписалися).",
+        body: "Крюїнгові компанії, зареєстровані на SeaJobs.pro, бачать профілі моряків у пошуку (якщо ви не приховали профіль) і отримують ваше CV, коли ви відгукуєтеся через сайт. Коли ви відгукуєтеся зі своєї пошти, лист і CV ви надсилаєте самі. Дані за нашим дорученням обробляють сервіси: Supabase (база даних, вхід, зберігання файлів), Vercel (хостинг), Resend (доставка листів), Anthropic (читання завантаженого CV за допомогою ШІ для заповнення профілю та переклад текстів), Google (вхід через Google, Google Analytics), Telegram (сповіщення, якщо ви підключили бота), Buy Me a Coffee (оплати) і Brevo (щотижнева добірка вакансій і новини на пошту — лише якщо ви на них підписалися).",
       },
       {
         title: "5. Передача даних за межі України та ЄС",
@@ -177,7 +177,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "10. Безпека",
-        body: "Дані передаються зашифрованим з'єднанням (HTTPS). Правила доступу в базі даних дозволяють кожному користувачеві читати лише те, що йому належить: номери паспортів, дати народження, візи та скани документів не показуються в публічних профілях і в пошуку — компанія отримує їх лише в CV, яке ви надсилаєте їй під час відгуку. Закриті файли, наприклад CV для розсилки, лежать у закритому сховищі, і команда сайту відкриває їх за посиланнями з коротким строком дії.",
+        body: "Дані передаються зашифрованим з'єднанням (HTTPS). Правила доступу в базі даних дозволяють кожному користувачеві читати лише те, що йому належить: номери паспортів, дати народження, візи та скани документів не показуються в публічних профілях і в пошуку — компанія отримує їх лише в CV, яке ви надсилаєте їй під час відгуку. Закриті файли, наприклад документи, які крюїнгові компанії завантажують для перевірки, лежать у закритому сховищі, і команда сайту відкриває їх за посиланнями з коротким строком дії.",
       },
       {
         title: "11. Діти",
@@ -195,7 +195,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
   },
   pl: {
     title: "Polityka prywatności",
-    updated: "Ostatnia aktualizacja: 1 grudnia 2026",
+    updated: "Ostatnia aktualizacja: 3 grudnia 2026",
     intro: "Ta polityka wyjaśnia, jakie dane osobowe zbiera SeaJobs.pro, w jakim celu, kto je otrzymuje, jak długo są przechowywane i jakie masz prawa. Dotyczy marynarzy, firm crewingowych i odwiedzających serwis. SeaJobs.pro jest serwisem informacyjnym, a nie agencją zatrudnienia ani rekrutacji: nie zatrudniamy marynarzy, nie pośredniczymy w ich zatrudnieniu i nie jesteśmy stroną umowy o pracę. Gdy aplikujesz na ofertę lub firma otwiera Twój profil, ta firma otrzymuje Twoje dane jako odrębny administrator i sama odpowiada za sposób ich wykorzystania.",
     sections: [
       {
@@ -212,7 +212,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "4. Kto otrzymuje Twoje dane",
-        body: "Firmy crewingowe zarejestrowane w SeaJobs.pro widzą profile marynarzy w wyszukiwarce (chyba że ukryjesz profil) i otrzymują Twoje CV, gdy aplikujesz przez serwis. Gdy aplikujesz ze swojej skrzynki, list i CV wysyłasz sam. Jeśli zamówisz rozsyłkę CV, Twoje CV trafia do agencji crewingowych z wybranego pakietu. Dane w naszym imieniu przetwarzają: Supabase (baza danych, logowanie, przechowywanie plików), Vercel (hosting), Resend (dostarczanie e-maili), Anthropic (odczyt przesłanego CV przez AI w celu wypełnienia profilu oraz tłumaczenie tekstów), Google (logowanie przez Google, Google Analytics), Telegram (powiadomienia, jeśli połączysz bota; zamówienia rozsyłki CV są obsługiwane na czacie zespołu serwisu w Telegramie), Buy Me a Coffee (płatności) i Brevo (cotygodniowy przegląd ofert i wiadomości e-mailem — tylko jeśli się na nie zapisałeś).",
+        body: "Firmy crewingowe zarejestrowane w SeaJobs.pro widzą profile marynarzy w wyszukiwarce (chyba że ukryjesz profil) i otrzymują Twoje CV, gdy aplikujesz przez serwis. Gdy aplikujesz ze swojej skrzynki, list i CV wysyłasz sam. Dane w naszym imieniu przetwarzają: Supabase (baza danych, logowanie, przechowywanie plików), Vercel (hosting), Resend (dostarczanie e-maili), Anthropic (odczyt przesłanego CV przez AI w celu wypełnienia profilu oraz tłumaczenie tekstów), Google (logowanie przez Google, Google Analytics), Telegram (powiadomienia, jeśli połączysz bota), Buy Me a Coffee (płatności) i Brevo (cotygodniowy przegląd ofert i wiadomości e-mailem — tylko jeśli się na nie zapisałeś).",
       },
       {
         title: "5. Przekazywanie danych poza Ukrainę i UE",
@@ -236,7 +236,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "10. Bezpieczeństwo",
-        body: "Dane są przesyłane szyfrowanym połączeniem (HTTPS). Reguły dostępu w bazie danych pozwalają każdemu użytkownikowi czytać tylko to, co mu przysługuje: numery paszportów, daty urodzenia, wizy i skany dokumentów nie są pokazywane w publicznych profilach ani w wyszukiwarce — firma otrzymuje je tylko w CV, które wysyłasz jej, aplikując. Pliki prywatne, np. CV do rozsyłki, leżą w zamkniętym magazynie, a zespół serwisu otwiera je przez linki o krótkiej ważności.",
+        body: "Dane są przesyłane szyfrowanym połączeniem (HTTPS). Reguły dostępu w bazie danych pozwalają każdemu użytkownikowi czytać tylko to, co mu przysługuje: numery paszportów, daty urodzenia, wizy i skany dokumentów nie są pokazywane w publicznych profilach ani w wyszukiwarce — firma otrzymuje je tylko w CV, które wysyłasz jej, aplikując. Pliki prywatne, np. dokumenty przesyłane przez firmy crewingowe do weryfikacji, leżą w zamkniętym magazynie, a zespół serwisu otwiera je przez linki o krótkiej ważności.",
       },
       {
         title: "11. Dzieci",
@@ -254,7 +254,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
   },
   ro: {
     title: "Politica de confidențialitate",
-    updated: "Ultima actualizare: 1 decembrie 2026",
+    updated: "Ultima actualizare: 3 decembrie 2026",
     intro: "Această politică explică ce date personale colectează SeaJobs.pro, de ce, cine le primește, cât timp sunt păstrate și ce drepturi ai. Se aplică marinarilor, agențiilor de crewing și vizitatorilor site-ului. SeaJobs.pro este un serviciu informativ, nu o agenție de ocupare sau de recrutare: nu angajăm și nu plasăm navigatori și nu suntem parte la niciun contract de muncă. Când aplici la un post sau o companie îți deschide profilul, acea companie primește datele tale ca operator separat și răspunde singură de modul în care le folosește.",
     sections: [
       {
@@ -271,7 +271,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "4. Cine primește datele tale",
-        body: "Agențiile de crewing înregistrate pe SeaJobs.pro văd profilurile marinarilor în căutare (dacă nu ți-ai ascuns profilul) și primesc CV-ul tău când aplici prin site. Când aplici din propria căsuță de e-mail, trimiți tu scrisoarea și CV-ul. Dacă comanzi distribuirea CV-ului, acesta este trimis agențiilor de crewing din pachetul ales. Datele sunt prelucrate în numele nostru de: Supabase (bază de date, autentificare, stocare fișiere), Vercel (găzduire), Resend (livrare e-mail), Anthropic (citirea cu AI a CV-ului încărcat pentru completarea profilului și traducerea textelor), Google (autentificare cu Google, Google Analytics), Telegram (notificări, dacă conectezi botul; comenzile de distribuire a CV-ului sunt gestionate în chatul Telegram al echipei site-ului), Buy Me a Coffee (plăți) și Brevo (selecția săptămânală de posturi și noutăți pe e-mail — doar dacă te-ai abonat).",
+        body: "Agențiile de crewing înregistrate pe SeaJobs.pro văd profilurile marinarilor în căutare (dacă nu ți-ai ascuns profilul) și primesc CV-ul tău când aplici prin site. Când aplici din propria căsuță de e-mail, trimiți tu scrisoarea și CV-ul. Datele sunt prelucrate în numele nostru de: Supabase (bază de date, autentificare, stocare fișiere), Vercel (găzduire), Resend (livrare e-mail), Anthropic (citirea cu AI a CV-ului încărcat pentru completarea profilului și traducerea textelor), Google (autentificare cu Google, Google Analytics), Telegram (notificări, dacă conectezi botul), Buy Me a Coffee (plăți) și Brevo (selecția săptămânală de posturi și noutăți pe e-mail — doar dacă te-ai abonat).",
       },
       {
         title: "5. Transferuri în afara Ucrainei și a UE",
@@ -295,7 +295,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "10. Securitate",
-        body: "Datele circulă prin conexiuni criptate (HTTPS). Regulile de acces din baza de date permit fiecărui utilizator să citească doar ce i se cuvine: numerele de pașaport, datele nașterii, vizele și scanările documentelor nu apar în profilurile publice sau în căutare — o companie le primește doar în CV-ul pe care i-l trimiți când aplici. Fișierele private, de exemplu CV-urile pentru distribuire, stau într-o stocare închisă, iar echipa site-ului le deschide prin linkuri valabile scurt timp.",
+        body: "Datele circulă prin conexiuni criptate (HTTPS). Regulile de acces din baza de date permit fiecărui utilizator să citească doar ce i se cuvine: numerele de pașaport, datele nașterii, vizele și scanările documentelor nu apar în profilurile publice sau în căutare — o companie le primește doar în CV-ul pe care i-l trimiți când aplici. Fișierele private, de exemplu documentele încărcate de agențiile de crewing pentru verificare, stau într-o stocare închisă, iar echipa site-ului le deschide prin linkuri valabile scurt timp.",
       },
       {
         title: "11. Copii",

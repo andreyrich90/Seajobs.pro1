@@ -49,14 +49,6 @@ export default function Footer() {
     ro: "Cum aplici",
   } as Record<string, string>)[lang] ?? "How to apply";
 
-  const cvBlastLabel = ({
-    en: "CV distribution",
-    ru: "Рассылка резюме",
-    ua: "Розсилка резюме",
-    pl: "Wysyłka CV",
-    ro: "Distribuire CV",
-  } as Record<string, string>)[lang] ?? "CV distribution";
-
   const PLATFORM = [
     { label: t.footer_vacancies, href: "/jobs" },
     { label: t.footer_forum, href: "/forum" },
@@ -65,7 +57,6 @@ export default function Footer() {
     { label: (HANDBOOK_UI[lang] ?? HANDBOOK_UI.en).h1, href: "/handbook" },
     { label: howToApplyLabel, href: "/how-to-apply" },
     { label: t.nav_cv_builder, href: "/maritime-cv" },
-    { label: cvBlastLabel, href: "/cv-distribution" },
   ];
 
   const contactLabel = ({ en: "Contact", ru: "Контакты", ua: "Контакти", pl: "Kontakt", ro: "Contact" } as Record<string, string>)[lang] ?? "Contact";

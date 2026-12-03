@@ -5,8 +5,8 @@ import { withSubPrice } from "@/lib/subscription";
  * The public page about making a seafarer's CV on the site — the free builder
  * and the paid Word export.
  *
- * Copy lives here rather than in `lib/i18n.ts` for the reason `lib/cvBlast.ts`
- * does: a few hundred strings for one route would otherwise ride along in every
+ * Copy lives here rather than in `lib/i18n.ts` because
+ * a few hundred strings for one route would otherwise ride along in every
  * reader's dictionary on every page. `page.tsx` is a Server Component, picks
  * one language and hands it down, so one language reaches the browser.
  *
@@ -586,33 +586,28 @@ export function cvMakerCopy(lang: Lang): CvMakerCopy {
   return withSubPrice(CV_MAKER_COPY[lang] ?? CV_MAKER_COPY.en, lang);
 }
 
-/** The two service tiles the home page shows in place of the salary widget. */
+/** The service tile the home page shows in place of the salary widget. */
 export type ServiceTile = { eyebrow: string; title: string; body: string; cta: string };
 
-export const HOME_SERVICE_TILES: Record<Lang, { cv: ServiceTile; blast: ServiceTile; salaries: string }> = {
+export const HOME_SERVICE_TILES: Record<Lang, { cv: ServiceTile; salaries: string }> = {
   en: {
     cv: { eyebrow: "Free to build", title: "Make your CV", body: "Fill in the profile once — the CV builds itself. PDF and Word with a subscription.", cta: "Build my CV" },
-    blast: { eyebrow: "Paid service", title: "CV distribution", body: "We send your CV to crewing agencies by fleet and rank, from our own address.", cta: "See the packages" },
     salaries: "Salaries by rank and fleet",
   },
   ru: {
     cv: { eyebrow: "Собрать бесплатно", title: "Собрать анкету", body: "Заполните профиль один раз — CV соберётся само. PDF и Word — по подписке.", cta: "Собрать анкету" },
-    blast: { eyebrow: "Платная услуга", title: "Рассылка анкет", body: "Отправим ваше CV крюинговым агентствам по флоту и рангу, с нашего адреса.", cta: "Смотреть пакеты" },
     salaries: "Зарплаты по рангам и флотам",
   },
   ua: {
     cv: { eyebrow: "Зібрати безкоштовно", title: "Зібрати анкету", body: "Заповніть профіль один раз — CV збереться само. PDF і Word — за підпискою.", cta: "Зібрати анкету" },
-    blast: { eyebrow: "Платна послуга", title: "Розсилка анкет", body: "Надішлемо ваше CV крюїнговим агентствам за флотом і рангом, з нашої адреси.", cta: "Дивитись пакети" },
     salaries: "Зарплати за рангами та флотами",
   },
   pl: {
     cv: { eyebrow: "Budowa za darmo", title: "Zrób CV", body: "Wypełnij profil raz — CV zbuduje się samo. PDF i Word w subskrypcji.", cta: "Zrób moje CV" },
-    blast: { eyebrow: "Usługa płatna", title: "Wysyłka CV", body: "Wyślemy Twoje CV do agencji crewingowych według floty i stopnia, z naszego adresu.", cta: "Zobacz pakiety" },
     salaries: "Zarobki według stopnia i floty",
   },
   ro: {
     cv: { eyebrow: "Creare gratuită", title: "Creează CV-ul", body: "Completezi profilul o dată — CV-ul se construiește singur. PDF și Word cu abonament.", cta: "Creează CV-ul" },
-    blast: { eyebrow: "Serviciu plătit", title: "Distribuție CV", body: "Trimitem CV-ul tău agențiilor de crewing, pe flotă și rang, de la adresa noastră.", cta: "Vezi pachetele" },
     salaries: "Salarii după rang și flotă",
   },
 };

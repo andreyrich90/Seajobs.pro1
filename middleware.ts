@@ -12,7 +12,7 @@ export const config = {
     // Google reads and the homepage social card. `cv/` is the tokenised CV
     // page (app/(plain)/cv/[token]), which has no locale: matched, it was
     // rewritten to /en/cv/<token> and every link a seafarer mailed answered 404.
-    // The slash matters — /cv-distribution and /cv-builder are localized pages.
+    // The slash matters — /cv-builder is a localized page.
     "/((?!api|auth|cv/|_next|_vercel|icon|apple-icon|opengraph-image|twitter-image|.*\\..*).*)",
   ],
 };

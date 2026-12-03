@@ -22,7 +22,7 @@
  * shows this number, the checkout charges whatever BMC was told, and a reader
  * who sees $5 and is charged $9 is right to be angry.
  *
- * **Dollars only**, like /cv-distribution: the checkout charges in dollars, so
+ * **Dollars only**, like the CV distribution was: the checkout charges in dollars, so
  * quoting euro would be a figure nobody is ever billed.
  */
 export const CV_WORD = {
