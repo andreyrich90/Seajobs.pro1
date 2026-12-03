@@ -113,17 +113,14 @@ export default function Header() {
     <header className="sticky top-0 z-50 px-3 pt-3 sm:px-4">
       <div className="mx-auto max-w-7xl rounded-2xl border border-white/15 bg-deep/70 shadow-2xl backdrop-blur-xl">
 
-        {/* Tier 1 — utility strip (desktop only, no counters).
-            The CV link was briefly shown here on phones too, so it would not sit
-            two taps deep in the drawer. Taken back out by request: a phone has
-            the drawer entry, and a second permanent bar above the logo cost 29px
-            of every screen for a link most readers are not looking for. */}
+        {/* Tier 1 — utility strip (desktop only, no counters): the tagline and
+            the language picker. It carried the CV-distribution link until that
+            service closed (December 2026). */}
         <div className="hidden items-center gap-4 border-b border-white/10 px-5 py-1.5 text-xs text-mist xl:flex">
           <span className="inline-flex items-center gap-2">
             <span className="h-1.5 w-1.5 rounded-full bg-teal shadow-[0_0_0_3px_rgba(45,212,191,0.22)]" />
             {hdr.tagline}
           </span>
-
 
           <div className="ml-auto flex items-center gap-4">
             {/* Language */}
