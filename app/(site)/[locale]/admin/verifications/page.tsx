@@ -124,6 +124,24 @@ export default function AdminVerificationsPage() {
     }
   }
 
+  // The "how the Partners block works" letter to one approved partner
+  // (lib/partnerRules.ts), from news@ through Brevo: ask what it would say,
+  // confirm, send.
+  async function sendRules(id: string) {
+    setBusy(id);
+    try {
+      const dry = await call("POST", { action: "rules", id });
+      const was = dry.lastSent ? `\nУже отправляли: ${fmt(dry.lastSent)}.` : "";
+      if (!confirm(`Отправить письмо «как попасть в блок партнёров» с news@ на ${dry.email}?\nАктивных вакансий: ${dry.live}, в блок попадают: ${dry.fresh}, нужно обновить: ${dry.stale}.${was}`)) return;
+      await call("POST", { action: "rules", id, send: true });
+      alert(`Письмо отправлено на ${dry.email}.`);
+    } catch (e) {
+      alert(`Ошибка: ${e instanceof Error ? e.message : "error"}`);
+    } finally {
+      setBusy(null);
+    }
+  }
+
   const pending = items.filter((i) => i.status === "pending");
   const done = items.filter((i) => i.status !== "pending");
 
@@ -260,6 +278,11 @@ export default function AdminVerificationsPage() {
                           const why = prompt("Снять статус партнёра? Напишите причину — компания её увидит.");
                           if (why) { setReasons((r) => ({ ...r, [it.id]: why })); void (async () => { setBusy(it.id); try { await call("POST", { action: "decide", id: it.id, decision: "reject", note: why }); await load(); } finally { setBusy(null); } })(); }
                         }} className="text-xs text-coral hover:underline">Снять статус</button>
+                      ) : null}
+                      {it.status === "approved" ? (
+                        <button onClick={() => void sendRules(it.id)} disabled={busy === it.id}
+                          title="Письмо от news@ (Brevo): какие вакансии попадают в блок партнёров и как их обновить"
+                          className="ml-3 text-xs text-brassInk hover:underline disabled:opacity-50">Письмо: правила блока</button>
                       ) : (
                         <button onClick={() => void decide(it.id, "approve")} className="text-xs text-teal hover:underline">Подтвердить</button>
                       )}
