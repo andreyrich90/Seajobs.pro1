@@ -18,7 +18,7 @@ type Result = {
   sender?: string;
   attributes?: string[];
   optedIn?: number;
-  synced?: { ok: number; failed: number };
+  synced?: { ok: number; failed: number; skipped?: number; left?: number };
   webhookUrl?: string;
 };
 
@@ -57,7 +57,7 @@ export default function BrevoPanel() {
         </button>
         <button onClick={() => void run(true)} disabled={busy}
           className="flex min-h-[40px] items-center gap-2 rounded-xl bg-gradient-to-br from-brass to-brass2 px-4 text-sm font-bold text-[#061523] disabled:opacity-50">
-          <Send size={15} /> {busy ? "Работаю… (до минуты)" : "Проверить и перенести подписчиков"}
+          <Send size={15} /> {busy ? "Работаю… (до 2 минут)" : "Проверить и перенести подписчиков"}
         </button>
       </div>
 
@@ -71,8 +71,12 @@ export default function BrevoPanel() {
           {res.optedIn !== undefined && <p><span className="text-mist">Подписано моряков:</span> <span className="text-foam">{res.optedIn}</span></p>}
           {res.synced && (
             <p><span className="text-mist">Перенесено в Brevo:</span> <span className="text-teal">{res.synced.ok}</span>
-              {res.synced.failed ? <span className="text-coral"> · ошибок {res.synced.failed}</span> : null}</p>
+              {res.synced.failed ? <span className="text-coral"> · ошибок {res.synced.failed}</span> : null}
+              {res.synced.skipped ? <span className="text-mist"> · уже были в Brevo: {res.synced.skipped}</span> : null}</p>
           )}
+          {res.synced?.left ? (
+            <p className="text-brassInk">Осталось перенести: {res.synced.left} — нажмите кнопку ещё раз.</p>
+          ) : null}
           {res.webhookUrl && (
             <div className="mt-3 rounded-xl border border-white/10 bg-navy2 p-3">
               <p className="text-xs text-mist">Адрес вебхука для Brevo (Settings → Webhooks → Marketing; события Unsubscribed, Marked as spam, Hard bounce):</p>
