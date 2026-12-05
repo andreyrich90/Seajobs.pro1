@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { createClient } from "@supabase/supabase-js";
 import { brevoCheck, brevoConfigured, brevoEnsureAttributes, brevoUpsertContact } from "@/lib/brevo";
 import { optedIn, webhookToken } from "@/lib/marketing";
+import { pageAll, type Page } from "@/lib/pageAll";
 
 export const runtime = "nodejs";
 export const maxDuration = 120;
@@ -10,8 +11,15 @@ export const maxDuration = 120;
 // admin; /api/brevo/setup?secret=<CRON_SECRET> works too. After setting the
 // env vars (lib/brevo.ts) it reports the key, the plan, the list and the
 // sender, creates the RANK and LANG contact attributes, and counts who has
-// said yes. `&sync=1` also pushes every opted-in seafarer to the list — for
-// the first run, and after the list was changed in Brevo.
+// said yes. `&sync=1` also pushes opted-in seafarers to the list: only the
+// ones not yet on it (no `marketing_digest.synced_at`), since `setMarketing()`
+// already adds everyone who says yes; `&sync=all` pushes them all again, for
+// after the list was changed in Brevo. One contact is three round trips, so
+// the loop stops at SYNC_BUDGET_MS and reports `left` — press again for the
+// rest. Pushing all 489 in one go ran past maxDuration and answered 504
+// (5 December 2026).
+
+const SYNC_BUDGET_MS = 90_000;
 
 export async function GET(req: Request) {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
@@ -40,10 +48,24 @@ export async function GET(req: Request) {
 
   const [check, attributes, yes] = await Promise.all([brevoCheck(), brevoEnsureAttributes(), optedIn(db)]);
 
-  let synced: { ok: number; failed: number } | undefined;
-  if (q.get("sync") === "1") {
-    synced = { ok: 0, failed: 0 };
-    for (const [userId, lang] of yes) {
+  let synced: { ok: number; failed: number; skipped: number; left: number } | undefined;
+  const mode = q.get("sync");
+  if (mode === "1" || mode === "all") {
+    const started = Date.now();
+    synced = { ok: 0, failed: 0, skipped: 0, left: 0 };
+    const done = new Set<string>();
+    if (mode === "1") {
+      // Paged: PostgREST answers at most 1000 rows a request (lib/pageAll.ts).
+      const rows = await pageAll<{ user_id: string }>((from, to) =>
+        db.from("marketing_digest").select("user_id").not("synced_at", "is", null).order("user_id").range(from, to) as unknown as Page<{ user_id: string }>,
+      );
+      for (const r of rows) done.add(r.user_id);
+    }
+    const queue = [...yes].filter(([userId]) => !done.has(userId));
+    synced.skipped = yes.size - queue.length;
+    for (let i = 0; i < queue.length; i++) {
+      if (Date.now() - started > SYNC_BUDGET_MS) { synced.left = queue.length - i; break; }
+      const [userId, lang] = queue[i];
       const { data: u } = await db.auth.admin.getUserById(userId);
       const email = u?.user?.email;
       if (!email) { synced.failed++; continue; }
