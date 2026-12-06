@@ -140,7 +140,20 @@ export default function AdminSubscriptionsPage() {
   const now = Date.now();
   const active = new Set(rows.filter((r) => r.paid_until && new Date(r.paid_until).getTime() > now).map((r) => r.seafarer_id)).size;
   const paid = rows.filter((r) => r.paid_at);
-  const revenue = paid.reduce((s, r) => s + (r.paid_ref?.startsWith("manual:") ? 0 : Number(r.paid_amount ?? 0)), 0);
+  const money = (r: Row) => (r.paid_ref?.startsWith("manual:") ? 0 : Number(r.paid_amount ?? 0));
+  const revenue = paid.reduce((s, r) => s + money(r), 0);
+  // Income by calendar month on the Kyiv clock (where the business is run),
+  // counted the same way as the total: manual grants carry no money.
+  const kyivMonth = (t: string | number) => new Date(t).toLocaleDateString("en-CA", { timeZone: "Europe/Kyiv" }).slice(0, 7);
+  const thisMonth = kyivMonth(now);
+  const [ty, tm] = thisMonth.split("-").map(Number);
+  const lastMonth = tm === 1 ? `${ty - 1}-12` : `${ty}-${String(tm - 1).padStart(2, "0")}`;
+  const monthName = (ym: string) => new Date(`${ym}-15T12:00:00Z`).toLocaleDateString("ru-RU", { month: "long", timeZone: "UTC" });
+  const inMonth = (ym: string) => paid.filter((r) => r.paid_at && kyivMonth(r.paid_at) === ym);
+  const thisRows = inMonth(thisMonth);
+  const lastRows = inMonth(lastMonth);
+  const thisRevenue = thisRows.reduce((s, r) => s + money(r), 0);
+  const lastRevenue = lastRows.reduce((s, r) => s + money(r), 0);
 
   return (
     <div className="p-5 sm:p-8">
@@ -169,6 +182,12 @@ export default function AdminSubscriptionsPage() {
         </span>
         <span className="rounded-xl border border-brass/20 bg-brass/10 px-4 py-2 text-brassInk">
           Получено: <b>${revenue.toFixed(2)}</b>
+        </span>
+        <span className="rounded-xl border border-brass/20 bg-brass/10 px-4 py-2 text-brassInk" title="По киевскому времени; ручные выдачи не считаются">
+          За {monthName(thisMonth)}: <b>${thisRevenue.toFixed(2)}</b> <span className="text-mist">· {thisRows.length} оплат</span>
+        </span>
+        <span className="rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-mist" title="По киевскому времени; ручные выдачи не считаются">
+          За {monthName(lastMonth)}: <b className="text-white">${lastRevenue.toFixed(2)}</b> · {lastRows.length} оплат
         </span>
         <span className="rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-mist">
           Ждут оплаты: <b className="text-white">{rows.filter((r) => r.status === "pending").length}</b>
