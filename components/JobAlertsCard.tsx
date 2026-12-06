@@ -1,11 +1,13 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Bell, Check, Plus, Radio, Send, X } from "lucide-react";
+import { Bell, Check, Plus, Radio, Send, Ship, X } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
 import { useLang } from "@/components/LangProvider";
 import { useT } from "@/components/DictProvider";
 import RankFilter from "@/components/RankFilter";
+import VesselFilter from "@/components/VesselFilter";
+import { itemName, vesselItem } from "@/lib/vesselFilter";
 
 // Job alerts on the seafarer dashboard: which positions they follow, and where
 // the alert is delivered.
@@ -30,6 +32,8 @@ export default function JobAlertsCard({
   const t = useT();
 
   const [ranks, setRanks] = useState<string[]>([]);
+  // Vessel types (job_alert_vessels, keys of lib/vesselFilter.ts); none = any.
+  const [vessels, setVessels] = useState<string[]>([]);
   const [linked, setLinked] = useState(false);
   const [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState(false);
@@ -41,11 +45,13 @@ export default function JobAlertsCard({
 
   useEffect(() => {
     async function load() {
-      const [alertsRes, tgRes] = await Promise.all([
+      const [alertsRes, tgRes, vesselsRes] = await Promise.all([
         supabase.from("job_alerts").select("rank").eq("seafarer_id", seafarerId),
         supabase.from("seafarer_telegram").select("chat_id").eq("seafarer_id", seafarerId).maybeSingle(),
+        supabase.from("job_alert_vessels").select("vessel_key").eq("seafarer_id", seafarerId),
       ]);
       setRanks(((alertsRes.data ?? []) as { rank: string }[]).map((r) => r.rank));
+      setVessels(((vesselsRes.data ?? []) as { vessel_key: string }[]).map((r) => r.vessel_key));
       setLinked(!!tgRes.data?.chat_id);
       setLoading(false);
     }
@@ -70,6 +76,26 @@ export default function JobAlertsCard({
       }
     },
     [ranks, seafarerId],
+  );
+
+  /** Same for vessel types: insert what's new, delete what's gone. */
+  const saveVessels = useCallback(
+    async (next: string[]) => {
+      const added = next.filter((k) => !vessels.includes(k));
+      const removed = vessels.filter((k) => !next.includes(k));
+      setVessels(next);
+      if (added.length) {
+        await supabase
+          .from("job_alert_vessels")
+          .upsert(added.map((vessel_key) => ({ seafarer_id: seafarerId, vessel_key })), {
+            onConflict: "seafarer_id,vessel_key",
+          });
+      }
+      if (removed.length) {
+        await supabase.from("job_alert_vessels").delete().eq("seafarer_id", seafarerId).in("vessel_key", removed);
+      }
+    },
+    [vessels, seafarerId],
   );
 
   function watchForLink() {
@@ -218,6 +244,38 @@ export default function JobAlertsCard({
             </button>
           )}
         </div>
+
+        {/* ── Which vessel types ────────────────────────────────────────── */}
+        <div className="mb-3 mt-6 flex items-center gap-2">
+          <Ship size={14} className="shrink-0 text-brassInk" />
+          <p className="text-xs font-semibold uppercase tracking-wider text-mist">{t.dash_alerts_vessels}</p>
+        </div>
+        {vessels.length > 0 ? (
+          <div className="mb-4 flex flex-wrap gap-2">
+            {vessels.map((k) => {
+              const item = vesselItem(k);
+              const name = item ? itemName(item, lang) : k;
+              return (
+                <span
+                  key={k}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-teal/25 bg-teal/10 py-1 pl-3 pr-1.5 text-sm font-semibold text-teal"
+                >
+                  {name}
+                  <button
+                    onClick={() => saveVessels(vessels.filter((x) => x !== k))}
+                    aria-label={`${t.dash_alerts_remove} ${name}`}
+                    className="grid h-6 w-6 cursor-pointer place-items-center rounded-full text-teal/70 transition hover:bg-teal/20 hover:text-teal"
+                  >
+                    <X size={13} />
+                  </button>
+                </span>
+              );
+            })}
+          </div>
+        ) : (
+          <p className="mb-4 text-sm text-mist">{t.dash_alerts_vessels_any}</p>
+        )}
+        <VesselFilter value={vessels} onApply={saveVessels} label={t.dash_alerts_vessel_add} align="left" className="inline-block" />
 
         <p className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1 border-t border-white/10 pt-3 text-xs text-mist">
           <Radio size={12} className="shrink-0" />

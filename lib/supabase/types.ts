@@ -972,6 +972,24 @@ export interface Database {
         };
         Relationships: [];
       };
+      job_alert_vessels: {
+        Row: {
+          seafarer_id: string;
+          vessel_key: string;
+          created_at: string;
+        };
+        Insert: {
+          seafarer_id: string;
+          vessel_key: string;
+          created_at?: string;
+        };
+        Update: {
+          seafarer_id?: string;
+          vessel_key?: string;
+          created_at?: string;
+        };
+        Relationships: [];
+      };
       conversations: {
         Row: {
           id: string;

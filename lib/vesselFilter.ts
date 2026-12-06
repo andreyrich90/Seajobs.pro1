@@ -87,6 +87,33 @@ export function vesselFilterMatches(selectedKeys: string[], haystack: string): b
   return selectedKeys.some((key) => (ITEM_KEYWORDS[key] ?? []).some((k) => s.includes(k)));
 }
 
+/** The vessel item keys a vacancy's vessel_type + title names, if any. */
+export function vesselKeysIn(haystack: string): string[] {
+  const s = haystack.toLowerCase();
+  return Object.keys(ITEM_KEYWORDS).filter((key) => ITEM_KEYWORDS[key].some((k) => s.includes(k)));
+}
+
+/**
+ * Job alerts by vessel type (job_alert_vessels). No preference = any vessel.
+ * With preferences, a vacancy passes when it names one of them — or names no
+ * vessel type at all: plenty of postings never say the ship, and an alert
+ * that silently drops them would cost the seafarer more than an extra message.
+ */
+export function alertVesselOk(prefs: string[], haystack: string): boolean {
+  if (!prefs.length) return true;
+  const found = vesselKeysIn(haystack);
+  return !found.length || prefs.some((k) => found.includes(k));
+}
+
+/** The item behind a key, for showing a saved preference by name. */
+export function vesselItem(key: string): VesselItem | undefined {
+  for (const c of VESSEL_CATEGORIES) {
+    const i = c.items.find((x) => x.key === key);
+    if (i) return i;
+  }
+  return undefined;
+}
+
 export function itemName(item: VesselItem, lang: Lang): string {
   return item.names[lang] ?? item.names.en ?? item.key;
 }

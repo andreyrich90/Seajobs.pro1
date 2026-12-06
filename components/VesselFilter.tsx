@@ -17,10 +17,16 @@ export default function VesselFilter({
   value,
   onApply,
   className = "",
+  label: labelOverride,
+  align = "auto",
 }: {
   value: string[];
   onApply: (keys: string[]) => void;
   className?: string;
+  /** Replaces the "Vessel: N" label (the dashboard's "Add a vessel type"). */
+  label?: string;
+  /** "left" keeps the panel on the trigger's left edge (see RankFilter). */
+  align?: "auto" | "left";
 }) {
   const { lang } = useLang();
   const u = (k: string) => UI[k][lang] ?? UI[k].en;
@@ -39,7 +45,7 @@ export default function VesselFilter({
   const toggle = (key: string) =>
     setDraft((d) => (d.includes(key) ? d.filter((k) => k !== key) : [...d, key]));
 
-  const label = value.length === 0 ? u("all") : `${u("sel")}: ${value.length}`;
+  const label = labelOverride ?? (value.length === 0 ? u("all") : `${u("sel")}: ${value.length}`);
 
   return (
     <div className={`relative ${className}`}>
@@ -65,7 +71,7 @@ export default function VesselFilter({
           <div
             ref={panel}
             style={shift ? { transform: `translateX(${shift}px)` } : undefined}
-            className="absolute left-0 z-40 mt-2 w-[min(92vw,640px)] max-w-[calc(100vw-1.5rem)] rounded-2xl border border-white/10 bg-card p-3 shadow-2xl sm:left-auto sm:right-0"
+            className={`absolute left-0 z-40 mt-2 w-[min(92vw,640px)] max-w-[calc(100vw-1.5rem)] rounded-2xl border border-white/10 bg-card p-3 shadow-2xl ${align === "left" ? "" : "sm:left-auto sm:right-0"}`}
           >
             {/* Category tabs */}
             <div className="mb-3 flex flex-wrap gap-1.5">
