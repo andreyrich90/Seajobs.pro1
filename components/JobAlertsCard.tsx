@@ -208,7 +208,7 @@ export default function JobAlertsCard({
         )}
 
         <div className="flex flex-wrap items-center gap-2">
-          <RankFilter value={ranks} onApply={saveRanks} label={t.dash_alerts_add} />
+          <RankFilter value={ranks} onApply={saveRanks} label={t.dash_alerts_add} align="left" />
           {canSuggest && (
             <button
               onClick={() => saveRanks([...ranks, suggestion!])}

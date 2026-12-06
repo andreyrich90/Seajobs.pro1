@@ -38,6 +38,7 @@ export default function RankFilter({
   onApply,
   className = "",
   label: labelOverride,
+  align = "auto",
 }: {
   value: string[];
   onApply: (ranks: string[]) => void;
@@ -46,6 +47,12 @@ export default function RankFilter({
       *add* a subscription, where a count reads as noise beside the chips that
       already list every rank. */
   label?: string;
+  /** "left" keeps the panel anchored to the trigger's left edge at every width.
+      The seafarer dashboard needs it: the trigger sits at the left of a card
+      beside the cabinet's sidebar, and the default right anchoring from `sm`
+      up opened the panel leftwards, under the sidebar, so half of it could
+      not be reached on a laptop (December 2026). */
+  align?: "auto" | "left";
 }) {
   const { lang } = useLang();
   const u = (k: string) => UI[k][lang] ?? UI[k].en;
@@ -90,7 +97,7 @@ export default function RankFilter({
           <div
             ref={panel}
             style={shift ? { transform: `translateX(${shift}px)` } : undefined}
-            className="absolute left-0 z-40 mt-2 w-[min(92vw,640px)] max-w-[calc(100vw-1.5rem)] rounded-2xl border border-white/10 bg-card p-3 shadow-2xl sm:left-auto sm:right-0"
+            className={`absolute left-0 z-40 mt-2 w-[min(92vw,640px)] max-w-[calc(100vw-1.5rem)] rounded-2xl border border-white/10 bg-card p-3 shadow-2xl ${align === "left" ? "" : "sm:left-auto sm:right-0"}`}
           >
             {/* Department tabs */}
             <div className="mb-3 flex flex-wrap gap-1.5">
