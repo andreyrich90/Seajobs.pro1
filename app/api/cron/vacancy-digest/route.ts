@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { createClient } from "@supabase/supabase-js";
 import { brevoConfigured, brevoSend, digestDailyCap } from "@/lib/brevo";
 import { alertMatchesVacancy } from "@/lib/jobAlerts";
+import { alertVesselOk } from "@/lib/vesselFilter";
 import { optedIn, unsubscribeUrl } from "@/lib/marketing";
 import { digestCopy, type DigestCopy } from "@/lib/marketingCopy";
 import { emailShell, type EmailRow } from "@/lib/emailShell";
@@ -115,12 +116,17 @@ export async function GET(req: Request) {
   const batch = due.slice(0, budget * 2);
   const ranks = new Map<string, string[]>();
   const names = new Map<string, string | null>();
+  const vesselPrefs = new Map<string, string[]>();
   for (let i = 0; i < batch.length; i += 100) {
     const ids = batch.slice(i, i + 100);
-    const [{ data: sfs }, { data: alerts }] = await Promise.all([
+    const [{ data: sfs }, { data: alerts }, { data: vessels }] = await Promise.all([
       db.from("seafarers").select("id, first_name, rank").in("id", ids),
       db.from("job_alerts").select("seafarer_id, rank").in("seafarer_id", ids),
+      db.from("job_alert_vessels").select("seafarer_id, vessel_key").in("seafarer_id", ids),
     ]);
+    for (const v of (vessels ?? []) as { seafarer_id: string; vessel_key: string }[]) {
+      vesselPrefs.set(v.seafarer_id, [...(vesselPrefs.get(v.seafarer_id) ?? []), v.vessel_key]);
+    }
     for (const s of sfs ?? []) {
       names.set(s.id, s.first_name ?? null);
       if (s.rank) ranks.set(s.id, [s.rank]);
@@ -144,7 +150,9 @@ export async function GET(req: Request) {
     // Vacancies that state a salary first (the owner's choice: the figure is
     // what a seafarer opens the e-mail for), each group newest first.
     const matched = userRanks.length
-      ? vacancies.filter((v) => userRanks.some((r) => alertMatchesVacancy(r, v.rank, v.title)))
+      ? vacancies.filter((v) =>
+          userRanks.some((r) => alertMatchesVacancy(r, v.rank, v.title)) &&
+          alertVesselOk(vesselPrefs.get(userId) ?? [], `${v.vessel_type ?? ""} ${v.title}`))
       : [];
     const paid = (v: Vac) => !!(v.salary_from || v.salary_to);
     const own = [...matched.filter(paid), ...matched.filter((v) => !paid(v))].slice(0, MAX_ITEMS);

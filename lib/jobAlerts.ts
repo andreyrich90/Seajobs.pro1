@@ -1,4 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { alertVesselOk } from "@/lib/vesselFilter";
 import { sendEmail, sentTodayCount } from "@/lib/email";
 import { alertMessage, botLang, telegramConfigured, tgSend, TG_COPY, vacancyUrl, type TgVacancy } from "@/lib/telegramBot";
 
@@ -152,12 +153,30 @@ export async function dispatchJobAlerts(admin: Admin, vacancyId: string): Promis
     // they would get the same vacancy twice: two in-app notifications, two
     // Telegram messages, two emails off a budget of fifty a day.
     const seen = new Set<string>();
-    const matched = alerts.filter((a) => {
+    let matched = alerts.filter((a) => {
       if (seen.has(a.seafarer_id)) return false;
       if (!alertMatchesVacancy(a.rank, vacancy.rank, vacancy.title)) return false;
       seen.add(a.seafarer_id);
       return true;
     });
+    if (matched.length === 0) return empty;
+
+    // Vessel types (job_alert_vessels): a seafarer who chose some gets only
+    // vacancies on those ships, or ones that name no ship. A missing table
+    // reads as "no preference", so nothing is lost before the migration.
+    const vesselText = `${vacancy.vessel_type ?? ""} ${vacancy.title}`;
+    const prefs = new Map<string, string[]>();
+    const ids = matched.map((a) => a.seafarer_id);
+    for (let i = 0; i < ids.length; i += 200) {
+      const { data: rows } = await admin
+        .from("job_alert_vessels")
+        .select("seafarer_id, vessel_key")
+        .in("seafarer_id", ids.slice(i, i + 200));
+      for (const r of (rows ?? []) as { seafarer_id: string; vessel_key: string }[]) {
+        prefs.set(r.seafarer_id, [...(prefs.get(r.seafarer_id) ?? []), r.vessel_key]);
+      }
+    }
+    matched = matched.filter((a) => alertVesselOk(prefs.get(a.seafarer_id) ?? [], vesselText));
     if (matched.length === 0) return empty;
 
     const companyName =
