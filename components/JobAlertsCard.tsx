@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Bell, Check, Plus, Radio, Send, Ship, X } from "lucide-react";
+import { Bell, Check, Globe, Info, Plus, Radio, Send, Ship, X } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
 import { useLang } from "@/components/LangProvider";
 import { useT } from "@/components/DictProvider";
@@ -249,9 +249,21 @@ export default function JobAlertsCard({
         <div className="mb-3 mt-6 flex items-center gap-2">
           <Ship size={14} className="shrink-0 text-brassInk" />
           <p className="text-xs font-semibold uppercase tracking-wider text-mist">{t.dash_alerts_vessels}</p>
+          <span className="rounded-full border border-white/15 px-2 py-0.5 text-[11px] font-semibold text-mist">{t.dash_alerts_vessels_opt}</span>
+        </div>
+
+        {/* How the choice works — vessel types are optional, and saying so up
+            front keeps a seafarer from thinking they must pick one. */}
+        <div className="mb-4 rounded-xl border border-teal/20 bg-teal/5 p-3.5">
+          <ul className="flex flex-col gap-2 text-sm leading-relaxed text-foam">
+            <li className="flex gap-2.5"><Globe size={16} className="mt-0.5 shrink-0 text-teal" />{t.dash_alerts_vessels_i1}</li>
+            <li className="flex gap-2.5"><Ship size={16} className="mt-0.5 shrink-0 text-teal" />{t.dash_alerts_vessels_i2}</li>
+            <li className="flex gap-2.5"><Info size={16} className="mt-0.5 shrink-0 text-mist" /><span className="text-mist">{t.dash_alerts_vessels_i3}</span></li>
+          </ul>
         </div>
         {vessels.length > 0 ? (
-          <div className="mb-4 flex flex-wrap gap-2">
+          <div className="mb-4 flex flex-wrap items-center gap-2">
+            <span className="text-xs font-semibold text-mist">{t.dash_alerts_vessels_some}:</span>
             {vessels.map((k) => {
               const item = vesselItem(k);
               const name = item ? itemName(item, lang) : k;
@@ -273,7 +285,9 @@ export default function JobAlertsCard({
             })}
           </div>
         ) : (
-          <p className="mb-4 text-sm text-mist">{t.dash_alerts_vessels_any}</p>
+          <p className="mb-4 inline-flex items-center gap-1.5 rounded-full border border-teal/25 bg-teal/10 px-3 py-1 text-sm font-semibold text-teal">
+            <Check size={14} /> {t.dash_alerts_vessels_any}
+          </p>
         )}
         <VesselFilter value={vessels} onApply={saveVessels} label={t.dash_alerts_vessel_add} align="left" className="inline-block" />
 
