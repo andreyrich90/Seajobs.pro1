@@ -49,6 +49,7 @@ export default function AdminVerificationsPage() {
   const [reasons, setReasons] = useState<Record<string, string>>({});
   const [inviteResult, setInviteResult] = useState<string | null>(null);
   const [campaignResult, setCampaignResult] = useState<string | null>(null);
+  const [outreachResult, setOutreachResult] = useState<string | null>(null);
 
   async function load() {
     setLoading(true);
@@ -119,6 +120,29 @@ export default function AdminVerificationsPage() {
       setCampaignResult(`Отправлено: ${j.mailed}${j.failed ? `, ошибок: ${j.failed}` : ""}. Осталось: ${j.left}.${j.stopped ? ` Остановлено: ${j.stopped}.` : ""}`);
     } catch (e) {
       setCampaignResult(`Ошибка: ${e instanceof Error ? e.message : "error"}`);
+    } finally {
+      setBusy(null);
+    }
+  }
+
+  // The invitation to crewing e-mails from imported vacancies that have no
+  // account (lib/partnerOutreach.ts): count first, confirm with the number and
+  // with what already went today, then send one batch.
+  async function outreach() {
+    setBusy("outreach");
+    setOutreachResult(null);
+    try {
+      const dry = await call("POST", { action: "outreach" });
+      if (!dry.toSend) {
+        setOutreachResult(`Некому отправлять: все адреса уже получили приглашение (отправлено всего: ${dry.sentAll}).`);
+        return;
+      }
+      const today = dry.sentToday ? `\n\nВнимание: за последние 24 часа уже отправлено ${dry.sentToday}. Лучше одна партия в день.` : "";
+      if (!confirm(`Отправить приглашение «SeaJobs Partners» с news@ через Brevo: ${dry.toSend} адресам? Всего осталось: ${dry.left}, уже отправлено: ${dry.sentAll}.${today}`)) return;
+      const j = await call("POST", { action: "outreach", send: true });
+      setOutreachResult(`Отправлено: ${j.mailed}${j.failed ? `, ошибок: ${j.failed}` : ""}. Осталось: ${j.left}${j.left ? " — следующая партия завтра" : ""}.${j.stopped ? ` Остановлено: ${j.stopped}.` : ""}`);
+    } catch (e) {
+      setOutreachResult(`Ошибка: ${e instanceof Error ? e.message : "error"}`);
     } finally {
       setBusy(null);
     }
@@ -199,6 +223,20 @@ export default function AdminVerificationsPage() {
           <Send size={15} /> {busy === "campaign" ? "Отправляем…" : "Отправить письмо через Brevo"}
         </button>
         {campaignResult && <p className="mt-3 text-sm text-foam">{campaignResult}</p>}
+      </div>
+
+      <div className="rounded-2xl border border-white/10 bg-card p-5">
+        <p className="font-semibold text-white">Приглашение крюингам без аккаунта (news@, Brevo)</p>
+        <p className="mt-1 text-sm text-mist">
+          Английское приглашение стать SeaJobs Partner — на e-mail крюингов из собранных вакансий, у которых нет аккаунта на сайте
+          (и нет аккаунта на том же домене). Цифры сайта в письме считаются в момент отправки. До 110 писем за нажатие —
+          нажимайте раз в день, пока не останется 0. Повторно никому не пишем; ответы приходят на partners@.
+        </p>
+        <button onClick={() => void outreach()} disabled={busy === "outreach"}
+          className="mt-3 flex min-h-[40px] items-center gap-2 rounded-xl border border-brass/50 px-4 text-sm font-bold text-brassInk disabled:opacity-50">
+          <Send size={15} /> {busy === "outreach" ? "Отправляем…" : "Отправить партию приглашений"}
+        </button>
+        {outreachResult && <p className="mt-3 text-sm text-foam">{outreachResult}</p>}
       </div>
 
       <section>

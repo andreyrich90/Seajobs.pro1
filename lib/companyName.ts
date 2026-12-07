@@ -7,7 +7,7 @@ import { emailList } from "@/lib/emailList";
 
 // Free/public mailbox providers — a vacancy posted from one of these tells us
 // nothing about the agency, so we don't turn the provider into a company name.
-const FREE_PROVIDERS = new Set([
+export const FREE_PROVIDERS = new Set([
   "gmail.com", "googlemail.com", "yahoo.com", "yahoo.co.uk", "ymail.com",
   "hotmail.com", "outlook.com", "live.com", "msn.com", "icloud.com", "me.com",
   "aol.com", "gmx.com", "gmx.net", "proton.me", "protonmail.com", "pm.me",
