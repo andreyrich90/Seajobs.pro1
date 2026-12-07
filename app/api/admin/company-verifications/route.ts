@@ -9,6 +9,8 @@ import { brevoConfigured, brevoSend } from "@/lib/brevo";
 import { BREVO_KIND_PREFIX, PARTNER_CAMPAIGN_KIND, partnerCampaignEmail } from "@/lib/partnerCampaign";
 import { purgeCompanyPages } from "@/lib/purgeCompany";
 import { PARTNER_RULES_KIND, partnerRulesEmail } from "@/lib/partnerRules";
+import { PARTNER_OUTREACH_KIND, partnerOutreachEmail } from "@/lib/partnerOutreach";
+import { outreachFigures, outreachRecipients } from "@/lib/partnerOutreachTargets";
 
 export const runtime = "nodejs";
 export const maxDuration = 300;
@@ -49,10 +51,20 @@ export const maxDuration = 300;
 //                                  at most CAMPAIGN_MAX a press (Brevo's free
 //                                  300 a day are shared with the seafarer
 //                                  digest).
+//   POST {action:"outreach", send} — the SeaJobs Partner invitation
+//                                  (lib/partnerOutreach.ts) through Brevo from
+//                                  news@ to crewing e-mails printed in imported
+//                                  vacancies that have no account
+//                                  (lib/partnerOutreachTargets.ts). Without
+//                                  `send` it only counts. At most OUTREACH_MAX
+//                                  a press — one press a day spreads the list
+//                                  over about four days. Logged as
+//                                  PARTNER_OUTREACH_KIND.
 
 const DAILY_TOTAL_CEILING = 80;
 const SIGNED_URL_TTL_SECONDS = 600;
 const CAMPAIGN_MAX = 150;
+const OUTREACH_MAX = 110;
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Db = SupabaseClient<any, any, any>;
@@ -326,6 +338,41 @@ export async function POST(req: Request) {
       if ([401, 402, 403, 429].includes(r.status)) { stopped = `Brevo HTTP ${r.status}`; break; }
     }
     return NextResponse.json({ ok: true, targets: emails.length, mailed, failed, left: queue.length - mailed - failed, stopped });
+  }
+
+  if (action === "outreach") {
+    const send = body?.send === true;
+    if (send && !brevoConfigured()) return NextResponse.json({ ok: false, error: "BREVO_API_KEY is not set" }, { status: 503 });
+
+    let queue: string[];
+    try { queue = await outreachRecipients(db); }
+    catch (e) { return NextResponse.json({ ok: false, error: e instanceof Error ? e.message : "read failed" }, { status: 500 }); }
+    const since = new Date(Date.now() - 864e5).toISOString();
+    const { count: sentToday } = await db.from("email_log").select("id", { count: "exact", head: true })
+      .eq("kind", PARTNER_OUTREACH_KIND).eq("ok", true).gte("created_at", since);
+    const { count: sentAll } = await db.from("email_log").select("id", { count: "exact", head: true })
+      .eq("kind", PARTNER_OUTREACH_KIND).eq("ok", true);
+    if (!send) return NextResponse.json({ ok: true, left: queue.length, toSend: Math.min(queue.length, OUTREACH_MAX), sentToday: sentToday ?? 0, sentAll: sentAll ?? 0 });
+
+    const m = partnerOutreachEmail(await outreachFigures(db));
+    let mailed = 0, failed = 0, stopped: string | null = null;
+    for (const email of queue.slice(0, OUTREACH_MAX)) {
+      const r = await brevoSend({
+        to: { email },
+        subject: m.subject,
+        html: m.html,
+        tags: ["partner-outreach"],
+        headers: { "List-Unsubscribe": "<mailto:partners@seajobs.pro?subject=unsubscribe>" },
+      });
+      await db.from("email_log").insert({
+        to_email: email, kind: PARTNER_OUTREACH_KIND, ok: r.ok,
+        error: r.ok ? null : `HTTP ${r.status} ${typeof r.body === "string" ? r.body : JSON.stringify(r.body)}`.slice(0, 500),
+      });
+      if (r.ok) { mailed++; continue; }
+      failed++;
+      if ([401, 402, 403, 429].includes(r.status)) { stopped = `Brevo HTTP ${r.status}`; break; }
+    }
+    return NextResponse.json({ ok: true, mailed, failed, left: queue.length - mailed, stopped });
   }
 
   return NextResponse.json({ ok: false, error: "bad_action" }, { status: 400 });
