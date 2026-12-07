@@ -1,33 +1,33 @@
-// The invitation to crewing agencies that have no account on SeaJobs.pro but
-// whose vacancies are on the board — imported from their public Telegram
-// channels or screenshots, with their crewing e-mail in `vacancies.contact_email`.
+// The invitation to become a SeaJobs Partner, for crewing agencies that have no
+// account on SeaJobs.pro — the application e-mails printed in the vacancies the
+// collector and the screenshot importer brought in (`vacancies.contact_email`).
 // English, from the Brevo sender (news@seajobs.pro), replies to
 // partners@seajobs.pro. Sent in daily batches from /admin/verifications
 // (api/admin/company-verifications, action "outreach"); every send is logged in
 // `email_log` under PARTNER_OUTREACH_KIND, so nobody gets it twice.
 //
-// Personal: it quotes what the board did for that address — how many of its
-// vacancies were published, how often they were opened, and how many seafarers
-// pressed "Apply". Applications to imported vacancies go from the seafarer's own
-// mailbox, so we know the button was pressed, not that the letter was sent: the
-// wording says exactly that. Small numbers are left out rather than shown.
-//
-// This address never asked for our mail, so the letter says where we found it
-// and offers both ways out: "unsubscribe", or taking their vacancies down.
+// One letter for everybody, by the owner's choice: an invitation, not a report
+// on the agency's own vacancies. The figures describe the site and are read at
+// send time as floors, so the letter never claims more than is true that day:
+//   - live vacancies (rounded down to 100),
+//   - vacancy views a day: the views of vacancies posted in the last 7 days,
+//     divided by 7 — older vacancies are opened too, so the real figure is higher,
+//   - new seafarers a day: the average of the last 7 full Kyiv days (to 10).
+// The size of the seafarer base itself is never quoted (the owner's wish).
+// A figure that cannot be read, or is too small to be worth printing, is left out.
 
 export const PARTNER_OUTREACH_KIND = "brevo_partner_outreach";
+export const PARTNER_OUTREACH_SUBJECT = "Invitation to SeaJobs Partners — a fast-growing maritime job board, free for crewing agencies";
 
-export type OutreachStats = {
-  vacancies: number;      // imported vacancies carrying this address, ever
-  live: number;           // of them, live today
-  views: number;          // their views_count, summed
-  applies: number;        // applications rows on them
-  since: string | null;   // ISO date of the first one
+export type OutreachFigures = {
+  liveVacancies: number | null;
+  liveCompanies: number | null;
+  vacancyViewsPerDay: number | null;
+  newSeafarersPerDay: number | null;
 };
 
-const floor100 = (n: number) => Math.floor(n / 100) * 100;
 const fmt = (n: number) => n.toLocaleString("en-US");
-const month = (iso: string) => new Date(iso).toLocaleDateString("en-GB", { timeZone: "UTC", month: "long", year: "numeric" });
+const floorTo = (n: number, step: number) => Math.floor(n / step) * step;
 
 function row(icon: string, title: string, body: string): string {
   return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:14px;"><tr>
@@ -37,36 +37,40 @@ function row(icon: string, title: string, body: string): string {
 </tr></table>`;
 }
 
-export function partnerOutreachEmail(s: OutreachStats, site: { liveVacancies: number | null }): { subject: string; html: string } {
-  const showViews = s.views >= 50;
-  const showApplies = s.applies >= 3;
-  const live = site.liveVacancies && site.liveVacancies >= 100 ? floor100(site.liveVacancies) : null;
+function step(n: number, title: string, body: string): string {
+  return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:10px;"><tr>
+<td width="34" valign="top"><div style="width:26px;height:26px;border-radius:13px;background:#f2b134;color:#0d1f33;font-weight:bold;font-size:14px;text-align:center;line-height:26px;">${n}</div></td>
+<td valign="top"><div style="font-size:15px;font-weight:bold;color:#0d1f33;margin-bottom:2px;">${title}</div>
+<div style="font-size:14px;line-height:1.5;color:#3d4b5c;">${body}</div></td>
+</tr></table>`;
+}
 
-  const subject = showApplies
-    ? `${fmt(s.applies)} seafarers pressed “Apply” on your vacancies at SeaJobs.pro`
-    : showViews
-      ? `Your vacancies on SeaJobs.pro were opened ${fmt(s.views)} times`
-      : "Your vacancies are on SeaJobs.pro — take them over for free";
+export function partnerOutreachEmail(f: OutreachFigures): { subject: string; html: string } {
+  const live = f.liveVacancies && f.liveVacancies >= 100 ? floorTo(f.liveVacancies, 100) : null;
+  const companies = f.liveCompanies && f.liveCompanies >= 100 ? floorTo(f.liveCompanies, 50) : null;
+  const views = f.vacancyViewsPerDay && f.vacancyViewsPerDay >= 100 ? floorTo(f.vacancyViewsPerDay, 100) : null;
+  const joins = f.newSeafarersPerDay && f.newSeafarersPerDay >= 10 ? floorTo(f.newSeafarersPerDay, 10) : null;
 
   const cells = [
-    [fmt(s.vacancies), s.vacancies === 1 ? "vacancy published" : "vacancies published"],
-    showViews ? [fmt(s.views), "times opened by seafarers"] : null,
-    showApplies ? [fmt(s.applies), "seafarers pressed “Apply”"] : null,
+    live ? [`${fmt(live)}+`, "live vacancies"] : null,
+    views ? [`${fmt(views)}+`, "vacancy views every day"] : null,
+    joins ? [`${fmt(joins)}+`, "new seafarers join every day"] : null,
   ].filter(Boolean) as [string, string][];
 
-  const strip = `<tr><td style="padding:20px 32px 0 32px;">
-<div style="font-size:13px;font-weight:bold;letter-spacing:1px;color:#b08d1b;text-transform:uppercase;margin-bottom:10px;">Your vacancies on SeaJobs.pro${s.since ? ` since ${month(s.since)}` : ""}</div>
+  const strip = cells.length
+    ? `<tr><td style="padding:22px 32px 0 32px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#0d1f33;border-radius:10px;"><tr>
-${cells.map(([n, l]) => `<td align="center" style="padding:16px 6px;"><div style="font-size:24px;font-weight:bold;color:#f2b134;">${n}</div><div style="font-size:12px;color:#aebccb;margin-top:4px;">${l}</div></td>`).join("")}
+${cells.map(([n, l]) => `<td align="center" width="${Math.floor(100 / cells.length)}%" style="padding:18px 6px;"><div style="font-size:26px;font-weight:bold;color:#f2b134;">${n}</div><div style="font-size:12px;color:#aebccb;margin-top:4px;line-height:1.4;">${l}</div></td>`).join("")}
 </tr></table>
-${showApplies ? `<div style="font-size:12px;line-height:1.5;color:#6b7785;margin-top:8px;">Seafarers apply to these vacancies by e-mail, straight to your address — you did not need an account on SeaJobs.pro for that.</div>` : ""}
-</td></tr>`;
+${companies ? `<div style="font-size:13px;line-height:1.5;color:#6b7785;margin-top:8px;text-align:center;">Vacancies from ${fmt(companies)}+ crewing companies are on the board today.</div>` : ""}
+</td></tr>`
+    : "";
 
   const html = `<!DOCTYPE html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
 <body style="margin:0;padding:0;background-color:#f0f2f5;font-family:Arial,Helvetica,sans-serif;">
-<div style="display:none;max-height:0;overflow:hidden;">Seafarers already find your vacancies on SeaJobs.pro. Register for free to post them yourself and get the SeaJobs Partner ✓.</div>
+<div style="display:none;max-height:0;overflow:hidden;">A fast-growing maritime job board, free for crewing agencies. We would be glad to see you among SeaJobs Partners.</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f0f2f5;padding:24px 0;">
 <tr><td align="center">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#ffffff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(13,31,51,.12);">
@@ -74,31 +78,36 @@ ${showApplies ? `<div style="font-size:12px;line-height:1.5;color:#6b7785;margin
 <div style="font-size:26px;font-weight:bold;color:#ffffff;letter-spacing:.5px;">Sea<span style="color:#f2b134;">Jobs</span>.pro</div>
 <div style="color:#7fd1c8;font-size:13px;margin-top:6px;">Jobs at sea with Europe's crewing agencies</div>
 </td></tr>
-<tr><td style="padding:32px 32px 8px 32px;">
+<tr><td style="padding:32px 32px 4px 32px;">
 <p style="margin:0 0 14px 0;font-size:15px;line-height:1.6;color:#3d4b5c;">Dear crewing team,</p>
-<h1 style="margin:0 0 12px 0;font-size:22px;line-height:1.3;color:#0d1f33;">Seafarers already find your vacancies on SeaJobs.pro</h1>
-<p style="margin:0 0 12px 0;font-size:15px;line-height:1.6;color:#3d4b5c;">SeaJobs.pro is a free job board for seafarers${live ? ` with more than ${fmt(live)} live vacancies` : ""}. We collect openings that crewing agencies publish in their public channels, so seafarers can find them in one place — and yours are among them, with your e-mail for applications.</p>
-<p style="margin:0;font-size:15px;line-height:1.6;color:#3d4b5c;">Here is what they have done so far:</p>
+<h1 style="margin:0 0 12px 0;font-size:23px;line-height:1.3;color:#0d1f33;">We would be glad to see your agency among SeaJobs Partners</h1>
+<p style="margin:0;font-size:15px;line-height:1.6;color:#3d4b5c;"><b>SeaJobs.pro</b> is a fast-growing job board that connects seafarers with crewing agencies in Europe and worldwide. It grows every day:</p>
 </td></tr>
 ${strip}
-<tr><td style="padding:24px 32px 4px 32px;">
-<div style="font-size:13px;font-weight:bold;letter-spacing:1px;color:#b08d1b;text-transform:uppercase;margin-bottom:14px;">With a free company account you can</div>
-${row("📝", "Post vacancies yourself, in 2 minutes", "Exactly as you want them worded, with salary, joining date and your contacts — and keep them up to date. Update a vacancy and it goes back to the top.")}
-${row("📥", "Receive applications in your account", "CVs come into your company dashboard, where you can sort candidates and message them.")}
-${row("🔎", "Search the seafarer database", "Filter by rank, vessel type and experience, and write to candidates first.")}
-${row("✅", "Become a SeaJobs Partner", "Upload your licence and get the ✓ badge on every vacancy, plus a place in the Partners block at the top of the home page and the job board.")}
-<div style="font-size:14px;line-height:1.5;color:#3d4b5c;margin:4px 0 0 0;">All of it is <b>free</b> for crewing agencies.</div>
+<tr><td style="padding:26px 32px 4px 32px;">
+<div style="font-size:13px;font-weight:bold;letter-spacing:1px;color:#b08d1b;text-transform:uppercase;margin-bottom:14px;">What SeaJobs Partners get</div>
+${row("⬆️", "A place at the top of the site", "Partners' newest vacancies open the home page and the job board in the “SeaJobs Partners” block — the first thing seafarers see.")}
+${row("✅", "The ✓ badge on every vacancy", "It tells seafarers that your licence and company documents were checked. Serious candidates look for it before they send a CV.")}
+${row("📥", "Applications and candidates in one place", "Post a vacancy in 2 minutes, receive CVs in your company account, search seafarers by rank and vessel type, and message them directly.")}
+${row("🆓", "Free for crewing agencies", "Posting vacancies, receiving applications, searching seafarers and the Partner status cost nothing.")}
 </td></tr>
-<tr><td style="padding:24px 32px 8px 32px;text-align:center;">
-<a href="https://seajobs.pro/auth/register?role=company&amp;utm_source=brevo&amp;utm_campaign=partner_outreach" style="display:inline-block;background:#f2b134;color:#0d1f33;font-size:16px;font-weight:bold;text-decoration:none;padding:14px 40px;border-radius:8px;">Register your agency for free</a>
-<p style="margin:12px 0 0 0;font-size:13px;color:#6b7785;">Then open <b>“SeaJobs Partner”</b> in the menu to get the ✓.</p>
+<tr><td style="padding:10px 32px 4px 32px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f7f3e6;border:1px solid #ecdfb6;border-radius:10px;"><tr><td style="padding:18px 20px 10px 20px;">
+<div style="font-size:13px;font-weight:bold;letter-spacing:1px;color:#b08d1b;text-transform:uppercase;margin-bottom:14px;">How to join — about 5 minutes</div>
+${step(1, "Register your agency", "Create a free company account and fill in your company profile.")}
+${step(2, "Open “SeaJobs Partner” in the menu", "Upload your crewing / manning licence, MLC 2006 (RPS) certificate or company registration extract — up to 3 files.")}
+${step(3, "We check and confirm", "Within 2 working days, by e-mail. Your documents are never published — only the SeaJobs team sees them.")}
+</td></tr></table>
 </td></tr>
-<tr><td style="padding:16px 32px 26px 32px;">
-<p style="margin:0 0 12px 0;font-size:14px;line-height:1.6;color:#3d4b5c;">If you would rather we did not show your vacancies, just reply and we will take them down.</p>
-<p style="margin:0;font-size:14px;line-height:1.6;color:#3d4b5c;">Kind regards,<br><b style="color:#0d1f33;">The SeaJobs.pro team</b></p>
+<tr><td style="padding:26px 32px 8px 32px;text-align:center;">
+<a href="https://seajobs.pro/auth/register?role=company&amp;utm_source=brevo&amp;utm_campaign=partner_outreach" style="display:inline-block;background:#f2b134;color:#0d1f33;font-size:16px;font-weight:bold;text-decoration:none;padding:15px 40px;border-radius:8px;">Register and become a Partner</a>
+<p style="margin:12px 0 0 0;font-size:13px;color:#6b7785;">Have a look first: <a href="https://seajobs.pro/jobs?utm_source=brevo&amp;utm_campaign=partner_outreach" style="color:#0e6f68;font-weight:bold;">seajobs.pro/jobs</a></p>
+</td></tr>
+<tr><td style="padding:18px 32px 26px 32px;">
+<p style="margin:0;font-size:14px;line-height:1.6;color:#3d4b5c;">Questions? Just reply to this e-mail — we will be happy to help.<br>Kind regards,<br><b style="color:#0d1f33;">The SeaJobs.pro team</b></p>
 </td></tr>
 <tr><td style="background:#0d1f33;padding:20px 32px;text-align:center;">
-<p style="margin:0;font-size:12px;color:#aebccb;line-height:1.6;">We write to you once, because this address is given for applications in your vacancies.<br>Don't want e-mails from us? Reply “unsubscribe” and we will not write again.<br>
+<p style="margin:0;font-size:12px;color:#aebccb;line-height:1.6;">You get this one-time invitation because this address is published for crew applications.<br>Don't want e-mails from us? Reply “unsubscribe” and we will not write again.<br>
 <a href="mailto:partners@seajobs.pro" style="color:#7fd1c8;text-decoration:none;">partners@seajobs.pro</a> &nbsp;•&nbsp;
 <a href="https://seajobs.pro" style="color:#7fd1c8;text-decoration:none;">seajobs.pro</a></p>
 </td></tr>
@@ -106,5 +115,5 @@ ${row("✅", "Become a SeaJobs Partner", "Upload your licence and get the ✓ ba
 </td></tr></table>
 </body></html>`;
 
-  return { subject, html };
+  return { subject: PARTNER_OUTREACH_SUBJECT, html };
 }
