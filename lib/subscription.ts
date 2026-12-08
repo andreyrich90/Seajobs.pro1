@@ -78,6 +78,17 @@ export function isOfferPlanId(v: unknown): v is OfferPlanId {
 }
 
 /**
+ * A plan's price in a currency. Hryvnias follow monobank's EUR/UAH rate when
+ * one is known (lib/fxRate.ts: the euro price times the rate, rounded up to a
+ * whole hryvnia); the fixed UAH figure above is only the fallback. Euro and
+ * dollars are the figures written here.
+ */
+export function planPrice(price: Record<Currency, number>, currency: Currency, eurUah?: number | null): number {
+  if (currency === "UAH" && eurUah && eurUah > 0) return Math.ceil(price.EUR * eurUah);
+  return price[currency];
+}
+
+/**
  * The Buy Me a Coffee products sold before monobank (3, 6 and 12 months at
  * $5, $8 and $12). No longer offered; kept so api/billing/buymeacoffee still
  * recognises a late payment or a refund for one, and so isForeignProduct()

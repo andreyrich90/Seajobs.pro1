@@ -15,6 +15,8 @@ export type SubCopy = {
   /** The currency switch. */
   currency: string;
   uahHint: string;
+  /** Under the switch when paying in hryvnias. `{rate}`, `{date}`. */
+  rateNote: string;
   /** Checkout can't be opened now (no token, or the bank refused). */
   unavailable: string;
   /** The bank refused this currency: pay in another one. */
@@ -55,6 +57,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
     plan: { "1m": "1 month", "3m": "3 months", "6m": "6 months", "12m": "12 months" },
     currency: "Currency",
     uahHint: "for Ukrainian cards",
+    rateNote: "At monobank's rate: €1 = {rate} UAH (updated {date}, checked weekly).",
     unavailable: "Payment is temporarily unavailable. Please try again in a few minutes or write to partners@seajobs.pro.",
     ccyOff: "Payment in this currency is not available yet — please choose another currency.",
     offerTitle: "Your old prices — until {date}",
@@ -89,6 +92,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
     plan: { "1m": "1 месяц", "3m": "3 месяца", "6m": "6 месяцев", "12m": "12 месяцев" },
     currency: "Валюта",
     uahHint: "для украинских карт",
+    rateNote: "По курсу monobank: 1 € = {rate} грн (обновлено {date}, проверяем раз в неделю).",
     unavailable: "Оплата временно недоступна. Попробуйте через несколько минут или напишите на partners@seajobs.pro.",
     ccyOff: "Оплата в этой валюте пока недоступна — выберите другую валюту.",
     offerTitle: "Ваши старые цены — до {date}",
@@ -123,6 +127,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
     plan: { "1m": "1 місяць", "3m": "3 місяці", "6m": "6 місяців", "12m": "12 місяців" },
     currency: "Валюта",
     uahHint: "для українських карток",
+    rateNote: "За курсом monobank: 1 € = {rate} грн (оновлено {date}, перевіряємо щотижня).",
     unavailable: "Оплата тимчасово недоступна. Спробуйте за кілька хвилин або напишіть на partners@seajobs.pro.",
     ccyOff: "Оплата в цій валюті поки недоступна — оберіть іншу валюту.",
     offerTitle: "Ваші старі ціни — до {date}",
@@ -157,6 +162,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
     plan: { "1m": "1 miesiąc", "3m": "3 miesiące", "6m": "6 miesięcy", "12m": "12 miesięcy" },
     currency: "Waluta",
     uahHint: "dla kart ukraińskich",
+    rateNote: "Po kursie monobank: 1 € = {rate} UAH (aktualizacja {date}, sprawdzamy co tydzień).",
     unavailable: "Płatność jest chwilowo niedostępna. Spróbuj za kilka minut lub napisz na partners@seajobs.pro.",
     ccyOff: "Płatność w tej walucie nie jest jeszcze dostępna — wybierz inną walutę.",
     offerTitle: "Twoje stare ceny — do {date}",
@@ -191,6 +197,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
     plan: { "1m": "1 lună", "3m": "3 luni", "6m": "6 luni", "12m": "12 luni" },
     currency: "Moneda",
     uahHint: "pentru carduri ucrainene",
+    rateNote: "La cursul monobank: 1 € = {rate} UAH (actualizat {date}, verificat săptămânal).",
     unavailable: "Plata este temporar indisponibilă. Încearcă din nou peste câteva minute sau scrie la partners@seajobs.pro.",
     ccyOff: "Plata în această monedă nu este încă disponibilă — alege altă monedă.",
     offerTitle: "Prețurile tale vechi — până pe {date}",

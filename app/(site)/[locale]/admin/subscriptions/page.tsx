@@ -57,6 +57,7 @@ export default function AdminSubscriptionsPage() {
   const [busy, setBusy] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [grantEmail, setGrantEmail] = useState("");
+  const [fx, setFx] = useState<{ rate: number; fetched_at: string } | null>(null);
   const [grantPlan, setGrantPlan] = useState<PlanId>("3m");
   const [notice, setNotice] = useState<string | null>(null);
 
@@ -109,6 +110,13 @@ export default function AdminSubscriptionsPage() {
   }
 
   useEffect(() => { void load(); }, []);
+
+  // monobank's EUR/UAH behind the hryvnia prices (public table fx_rates).
+  async function loadFx() {
+    const { data } = await supabase.from("fx_rates" as never).select("rate, fetched_at").eq("pair", "EUR/UAH").maybeSingle();
+    setFx((data as { rate: number; fetched_at: string } | null) ?? null);
+  }
+  useEffect(() => { void loadFx(); }, []);
 
   async function call(payload: Record<string, unknown>, key: string) {
     setBusy(key);
@@ -176,6 +184,20 @@ export default function AdminSubscriptionsPage() {
           <p className="mt-1 text-sm text-mist">
             Подписка моряков: {PLAN_IDS.map((p) => `${SUB_PLANS[p].months} мес. — ${subPrice(p)}`).join(" · ")}.{" "}
             {SUB_SELLING ? "Оплата через monobank (EUR, USD, UAH)." : "Продажа выключена."}
+          </p>
+          <p className="mt-1 flex flex-wrap items-center gap-2 text-sm text-mist">
+            Курс monobank EUR/UAH: <b className="text-white">{fx ? Number(fx.rate).toFixed(2) : "—"}</b>
+            {fx && <span>(обновлён {when(fx.fetched_at)}; гривны = цена в евро × курс, вверх до целой; сверяем каждый понедельник)</span>}
+            <button
+              onClick={async () => {
+                if (await call({ action: "fx" }, "fx")) setNotice("Курс обновлён.");
+                await loadFx();
+              }}
+              disabled={busy === "fx"}
+              className="rounded-lg border border-white/10 px-2 py-0.5 text-xs font-semibold text-brassInk disabled:opacity-50"
+            >
+              {busy === "fx" ? "…" : "Обновить курс сейчас"}
+            </button>
           </p>
         </div>
         <button

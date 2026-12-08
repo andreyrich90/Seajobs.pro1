@@ -7,7 +7,7 @@ import { supabase } from "@/lib/supabase/client";
 import { useLang } from "@/components/LangProvider";
 import {
   CURRENCIES, DEFAULT_CURRENCY, OFFER_PLANS, OFFER_PLAN_IDS, PLAN_IDS, SUB_PLANS, SUB_SELLING,
-  formatMoney, isCurrency, subLock, type AnyPlanId, type Currency,
+  formatMoney, isCurrency, planPrice, subLock, type AnyPlanId, type Currency,
 } from "@/lib/subscription";
 import type { FreeState } from "@/lib/freeUnlocks";
 import { subCopy } from "@/lib/subscriptionCopy";
@@ -36,6 +36,8 @@ const WAIT_MS = 15 * 60_000;
 type Status = {
   active: boolean; activeUntil: string | null; email: string | null; free: FreeState | null;
   offer: { expiresAt: string } | null; payable: boolean;
+  /** monobank's EUR/UAH; the hryvnia prices follow it. */
+  eurUah: { rate: number; at: string } | null;
 };
 const CCY_KEY = "seajobs:sub-ccy";
 
@@ -63,7 +65,7 @@ export default function SubscriptionPage() {
       if (!j.ok) return null;
       const s: Status = {
         active: !!j.active, activeUntil: j.activeUntil ?? null, email: j.email ?? null, free: j.free ?? null,
-        offer: j.offer ?? null, payable: j.payable !== false,
+        offer: j.offer ?? null, payable: j.payable !== false, eurUah: j.eurUah ?? null,
       };
       setStatus(s);
       return s;
@@ -236,6 +238,14 @@ export default function SubscriptionPage() {
         ))}
       </div>
 
+      {currency === "UAH" && status?.eurUah && (
+        <p className="mt-2 max-w-3xl text-xs text-mist">
+          {c.rateNote
+            .replace("{rate}", status.eurUah.rate.toFixed(2).replace(".", lang === "en" ? "." : ","))
+            .replace("{date}", fmtDate(status.eurUah.at))}
+        </p>
+      )}
+
       {(error || (status && !status.payable)) && (
         <p className="mt-4 max-w-3xl rounded-2xl border border-coral/40 bg-coral/10 px-5 py-3 text-sm text-foam">{error ?? c.unavailable}</p>
       )}
@@ -246,7 +256,7 @@ export default function SubscriptionPage() {
           const { months, price } = status?.offer
             ? OFFER_PLANS[plan as keyof typeof OFFER_PLANS]
             : SUB_PLANS[plan as keyof typeof SUB_PLANS];
-          const amount = price[currency];
+          const amount = planPrice(price, currency, status?.eurUah?.rate);
           // Hryvnias per month in whole units; euro and dollars to the cent.
           const perMonth = currency === "UAH" ? Math.round(amount / months) : Math.round((amount / months) * 100) / 100;
           const best = plan === "12m";
