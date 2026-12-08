@@ -1,8 +1,9 @@
 import { NextResponse } from "next/server";
 import { createClient } from "@supabase/supabase-js";
 import {
-  CCY_CODE, DEFAULT_CURRENCY, OFFER_PLANS, SUB_PLANS, isCurrency, isOfferPlanId, isPlanId, type Currency,
+  CCY_CODE, DEFAULT_CURRENCY, OFFER_PLANS, SUB_PLANS, isCurrency, isOfferPlanId, isPlanId, planPrice, type Currency,
 } from "@/lib/subscription";
+import { currentEurUah } from "@/lib/fxRate";
 import { hasCvAccess, subscriptionUntil } from "@/lib/subscriptionAccess";
 import { freeState } from "@/lib/freeUnlocks";
 import { createInvoice, monoConfigured } from "@/lib/monobank";
@@ -95,7 +96,9 @@ export async function GET(req: Request) {
     }
   }
 
-  const [until, cvAccess, offer] = await Promise.all([subscriptionUntil(db, user.id), hasCvAccess(db, user.id), activeOffer(db, user.id)]);
+  const [until, cvAccess, offer, fx] = await Promise.all([
+    subscriptionUntil(db, user.id), hasCvAccess(db, user.id), activeOffer(db, user.id), currentEurUah(db),
+  ]);
   const active = !!until && until.getTime() > Date.now();
   return NextResponse.json(
     {
@@ -107,6 +110,8 @@ export async function GET(req: Request) {
       free: active ? null : await freeState(db, user.id),
       offer: offer ? { expiresAt: offer } : null,
       payable: monoConfigured(),
+      // monobank's EUR/UAH, which the hryvnia prices are computed from.
+      eurUah: fx ? { rate: fx.rate, at: fx.fetchedAt } : null,
     },
     { headers: NO_STORE },
   );
@@ -141,15 +146,16 @@ export async function POST(req: Request) {
   // Which price table: the old one only while this seafarer's offer runs —
   // decided here, whatever the browser claims.
   const offer = body?.offer === true && !!(await activeOffer(db, user.id));
+  const fx = currency === "UAH" ? await currentEurUah(db) : null;
   let plan: string, months: number, price: number;
   if (offer && isOfferPlanId(body?.plan)) {
     plan = body!.plan as string;
     ({ months } = OFFER_PLANS[body!.plan as keyof typeof OFFER_PLANS]);
-    price = OFFER_PLANS[body!.plan as keyof typeof OFFER_PLANS].price[currency];
+    price = planPrice(OFFER_PLANS[body!.plan as keyof typeof OFFER_PLANS].price, currency, fx?.rate);
   } else if (isPlanId(body?.plan)) {
     plan = body!.plan as string;
     ({ months } = SUB_PLANS[body!.plan as keyof typeof SUB_PLANS]);
-    price = SUB_PLANS[body!.plan as keyof typeof SUB_PLANS].price[currency];
+    price = planPrice(SUB_PLANS[body!.plan as keyof typeof SUB_PLANS].price, currency, fx?.rate);
   } else {
     return NextResponse.json({ ok: false, error: "bad_plan" }, { status: 400 });
   }

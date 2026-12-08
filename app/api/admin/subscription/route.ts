@@ -6,6 +6,7 @@ import { brevoConfigured, brevoSend } from "@/lib/brevo";
 import { OFFER_LANGS, SUB_OFFER_KIND, subOfferEmail } from "@/lib/subOfferEmail";
 import { normalizeNationality } from "@/lib/nationality";
 import { monoConfigured } from "@/lib/monobank";
+import { refreshEurUah } from "@/lib/fxRate";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
@@ -19,6 +20,8 @@ export const maxDuration = 60;
 //   { action: "close", id }            — take a paid one back (a refund).
 //   { action: "grant", email, plan }   — a window for a seafarer who paid
 //                                        without ever opening a checkout here.
+//   { action: "fx" }                   — fetch monobank's EUR/UAH now
+//                                        (otherwise weekly, api/cron/fx-rate).
 //   { action: "offer", send }          — the old-price week: every seafarer
 //                                        with a Buy Me a Coffee checkout left
 //                                        unpaid and nothing ever paid (by
@@ -104,6 +107,12 @@ export async function POST(req: NextRequest) {
     });
     if (error) return NextResponse.json({ ok: false, error: error.message }, { status: 500 });
     return NextResponse.json({ ok: true, until: w.until.toISOString() });
+  }
+
+  // Fetch monobank's EUR/UAH now rather than waiting for Monday's cron.
+  if (body?.action === "fx") {
+    const r = await refreshEurUah(db);
+    return NextResponse.json({ ok: r.refreshed, rate: r.stored?.rate ?? null, previous: r.previous, error: r.refreshed ? undefined : "monobank did not answer" });
   }
 
   if (body?.action === "offer") {
