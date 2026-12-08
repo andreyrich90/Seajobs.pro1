@@ -21,7 +21,8 @@ export const maxDuration = 60;
 //                                        without ever opening a checkout here.
 //   { action: "offer", send }          — the old-price week: every seafarer
 //                                        with a Buy Me a Coffee checkout left
-//                                        unpaid and nothing ever paid gets a
+//                                        unpaid and nothing ever paid (by
+//                                        account or by e-mail) gets a
 //                                        subscription_offers row (OFFER_DAYS
 //                                        from now) and the letter
 //                                        (lib/subOfferEmail.ts) from news@ via
@@ -114,10 +115,22 @@ export async function POST(req: NextRequest) {
     const { data: offered, error: oErr } = await db.from("subscription_offers").select("seafarer_id");
     if (oErr) return NextResponse.json({ ok: false, error: oErr.message }, { status: 500 });
     const skip = new Set([...(paidRows ?? []), ...(offered ?? [])].map((r) => r.seafarer_id as string));
+    // Anyone who paid us anything from that address is a customer, not someone
+    // who gave up: a paid subscription row under another account, any payment
+    // event, or the old Word export.
+    const [{ data: paidMail }, { data: evMail }, { data: wordMail }] = await Promise.all([
+      db.from("seafarer_subscriptions").select("email").not("paid_at", "is", null),
+      db.from("payment_events").select("email").not("email", "is", null),
+      db.from("cv_word_purchases").select("email").not("paid_at", "is", null),
+    ]);
+    const paidEmails = new Set(
+      [...(paidMail ?? []), ...(evMail ?? []), ...(wordMail ?? [])].map((r) => String(r.email ?? "").trim().toLowerCase()).filter(Boolean),
+    );
     const targets = new Map<string, string>();
     for (const r of pend ?? []) {
       const id = r.seafarer_id as string;
-      if (!skip.has(id) && !targets.has(id)) targets.set(id, String(r.email).toLowerCase());
+      const email = String(r.email).trim().toLowerCase();
+      if (!skip.has(id) && !paidEmails.has(email) && !targets.has(id)) targets.set(id, email);
     }
     if (!send) return NextResponse.json({ ok: true, targets: targets.size, alreadyOffered: offered?.length ?? 0, ready: monoConfigured() && brevoConfigured() });
     if (!monoConfigured()) return NextResponse.json({ ok: false, error: "MONO_TOKEN is not set" }, { status: 503 });
