@@ -247,7 +247,8 @@ export default function SubscriptionPage() {
             ? OFFER_PLANS[plan as keyof typeof OFFER_PLANS]
             : SUB_PLANS[plan as keyof typeof SUB_PLANS];
           const amount = price[currency];
-          const perMonth = Math.round((amount / months) * 100) / 100;
+          // Hryvnias per month in whole units; euro and dollars to the cent.
+          const perMonth = currency === "UAH" ? Math.round(amount / months) : Math.round((amount / months) * 100) / 100;
           const best = plan === "12m";
           return (
             <div
@@ -262,13 +263,15 @@ export default function SubscriptionPage() {
               <p className="text-sm font-semibold text-mist">{c.plan[plan]}</p>
               <p className="mt-1 font-display text-3xl font-bold text-brassInk">{formatMoney(amount, currency, lang)}</p>
               {months > 1 && <p className="mt-1 text-xs text-mist">{c.perMonth.replace("{price}", formatMoney(perMonth, currency, lang))}</p>}
-              <button
-                onClick={() => void buy(plan)}
-                disabled={!status?.payable || busy !== null || waiting}
-                className="mt-4 rounded-xl bg-gradient-to-br from-brass to-brass2 px-4 py-2.5 text-sm font-bold text-[#061523] transition hover:-translate-y-0.5 disabled:translate-y-0 disabled:opacity-50"
-              >
-                {busy === plan ? "…" : status?.active ? `${c.extend} ${c.plan[plan]}` : c.buy}
-              </button>
+              <div className="mt-auto pt-4">
+                <button
+                  onClick={() => void buy(plan)}
+                  disabled={!status?.payable || busy !== null || waiting}
+                  className="w-full rounded-xl bg-gradient-to-br from-brass to-brass2 px-4 py-2.5 text-sm font-bold text-[#061523] transition hover:-translate-y-0.5 disabled:translate-y-0 disabled:opacity-50"
+                >
+                  {busy === plan ? "…" : status?.active ? `${c.extend} ${c.plan[plan]}` : c.buy}
+                </button>
+              </div>
             </div>
           );
         })}
