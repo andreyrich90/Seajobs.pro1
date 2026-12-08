@@ -25,6 +25,9 @@ type Db = SupabaseClient<any, any, any>;
 
 export const MONO_PROVIDER = "monobank";
 
+/** The fewest hryvnias per euro or dollar a converted payment may bring. */
+const MIN_UAH_PER_UNIT = 30;
+
 type Row = {
   id: string;
   seafarer_id: string;
@@ -77,10 +80,21 @@ export async function settleMonoInvoice(db: Db, invoiceId: string): Promise<Sett
   // Did the bank charge what we asked for? The amount is ours (set when the
   // invoice was opened), so a difference means something is wrong, and the
   // subscription is not opened on it.
+  //
+  // One difference is normal: a euro or dollar invoice paid with a hryvnia
+  // card comes back from monobank converted — `ccy` 980 and the amount in
+  // kopiykas at the bank's own rate (the first real payment, 8 December 2026:
+  // a €5 invoice settled as 244.05 UAH, 5 × 48.81). Such a payment is accepted
+  // when the hryvnias are at least MIN_UAH_PER_UNIT per euro or dollar asked —
+  // a floor no real rate comes near, so only a wrong invoice fails it.
   const expected = row && row.price !== null && isCurrency(row.currency)
     ? { amount: Math.round(Number(row.price) * 100), ccy: CCY_CODE[row.currency] }
     : null;
-  const fits = !!expected && expected.amount === inv.amount && expected.ccy === inv.ccy;
+  const converted = !!expected && expected.ccy !== CCY_CODE.UAH && inv.ccy === CCY_CODE.UAH;
+  const fits = !!expected && (
+    (expected.amount === inv.amount && expected.ccy === inv.ccy) ||
+    (converted && inv.amount >= expected.amount * MIN_UAH_PER_UNIT)
+  );
 
   const { error: evErr } = await db.from("payment_events").insert({
     provider: MONO_PROVIDER,
@@ -151,7 +165,7 @@ export async function settleMonoInvoice(db: Db, invoiceId: string): Promise<Sett
 
   await notify([
     `⭐ <b>ПІДПИСКА — ${row.months} міс.</b>${row.offer ? " (стара ціна)" : ""}`, "",
-    `Сума: ${sum} · monobank`, `✉️ ${esc(row.email)}`, ...about, card,
+    `Сума: ${sum}${converted && row.price !== null ? ` (рахунок ${row.price} ${esc(row.currency ?? "")}, сплачено в гривнях)` : ""} · monobank`, `✉️ ${esc(row.email)}`, ...about, card,
     `Доступ до: ${kyiv(w.until)}`, "", "Відкрито автоматично, робити нічого не треба.",
   ]);
   return { ok: true, status, action: "opened", until: w.until.toISOString() };
