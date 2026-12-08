@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@supabase/supabase-js";
 import { esc, adminChatIds, subscriptionChatIds, tgSendAdmins, tgSendAdminsDocument, SITE } from "@/lib/telegramBot";
-import { parseSubSource } from "@/lib/subscriptionSource";
+import { subscriberLines } from "@/lib/subscriberLines";
 import { sendEmail } from "@/lib/email";
 import { REPLY_TO } from "@/lib/outreach";
 import { servicePaidEmail } from "@/lib/servicePaidEmail";
@@ -9,7 +9,7 @@ import { contactLines, parseContact } from "@/lib/serviceContact";
 import { chooseWordMatch, classify, extraIdFromUrl, extraIds, isForeignProduct, readEvent, readState, refineKind, verifySignature, type WordMatchRow } from "@/lib/bmcWebhook";
 import { BLAST_PACKAGES } from "@/lib/cvBlast";
 import { CV_WORD, CV_WORD_EXTRA_ID } from "@/lib/cvWord";
-import { PLAN_IDS, SUB_PLANS, planExtraId, planForExtraIds, windowFor, type PlanId } from "@/lib/subscription";
+import { LEGACY_BMC_PLANS, planExtraId, planForExtraIds, windowFor, type LegacyPlanId } from "@/lib/subscription";
 import { subscriptionUntil } from "@/lib/subscriptionAccess";
 
 export const runtime = "nodejs";
@@ -74,7 +74,7 @@ export async function POST(req: NextRequest) {
   const ours = [
     ...BLAST_PACKAGES.map((p) => extraIdFromUrl(p.payUrl)),
     CV_WORD_EXTRA_ID,
-    ...PLAN_IDS.map(planExtraId),
+    ...(Object.keys(LEGACY_BMC_PLANS) as LegacyPlanId[]).map(planExtraId),
   ].filter((id): id is number => id !== null);
   if (isForeignProduct(extraIds(body), ours)) {
     return NextResponse.json({ ok: true, ignored: "not a SeaJobs product" });
@@ -412,34 +412,6 @@ async function matchWordPurchase(
 
 type SubRow = { id: string; email: string; seafarer_id: string; months: number };
 
-/**
- * "👤 Name — Rank" and "🔗 Звідки: <vacancy>" for a subscription notice. The
- * source column may not exist yet (20261104000000_subscription_source.sql), so
- * it is read on its own and its absence only drops that line.
- */
-async function subscriberLines(db: Db, row: SubRow): Promise<string[]> {
-  const out: string[] = [];
-  try {
-    const [{ data: sf }, { data: src }] = await Promise.all([
-      db.from("seafarers").select("first_name, last_name, rank").eq("id", row.seafarer_id).maybeSingle(),
-      db.from("seafarer_subscriptions").select("source").eq("id", row.id).maybeSingle(),
-    ]);
-    const name = [sf?.first_name, sf?.last_name].filter(Boolean).join(" ");
-    if (name || sf?.rank) out.push(`👤 ${esc(name || "без імені")}${sf?.rank ? ` — <b>${esc(sf.rank)}</b>` : ""}`);
-    const source = parseSubSource((src as { source?: string | null } | null)?.source);
-    if (source?.kind === "vacancy") {
-      const { data: v } = await db.from("vacancies").select("title").eq("id", source.id).maybeSingle();
-      out.push(`🔗 Звідки: <a href="${SITE}${esc(source.path)}">${esc(v?.title ?? "вакансія")}</a>`);
-    } else if (source?.kind === "cv") {
-      out.push("🔗 Звідки: сторінка CV");
-    } else if (source) {
-      out.push(`🔗 Звідки: ${esc(source.path)}`);
-    }
-  } catch (e) {
-    console.error("[bmc] subscriber lines", e instanceof Error ? e.message : e);
-  }
-  return out;
-}
 
 /**
  * A payment whose body names a subscription plan: find the checkout it closes,
@@ -454,7 +426,7 @@ async function subscriberLines(db: Db, row: SubRow): Promise<string[]> {
 async function handleSubscription(
   db: Db,
   p: {
-    plan: PlanId;
+    plan: LegacyPlanId;
     kind: "paid" | "refund";
     email: string | null;
     amount: number | null;
@@ -471,6 +443,7 @@ async function handleSubscription(
       .from("seafarer_subscriptions")
       .select(cols)
       .eq("plan", p.plan)
+      .eq("provider", "buymeacoffee")
       .eq("email", p.email)
       .order("created_at", { ascending: false })
       .limit(1);
@@ -483,6 +456,7 @@ async function handleSubscription(
     .from("seafarer_subscriptions")
     .select(cols)
     .eq("plan", p.plan)
+    .eq("provider", "buymeacoffee")
     .eq("status", "pending")
     .gte("created_at", since)
     .limit(2);
@@ -491,7 +465,7 @@ async function handleSubscription(
   const hit = chooseWordMatch<SubRow>({
     kind: p.kind,
     amount: p.amount,
-    price: SUB_PLANS[p.plan].usd,
+    price: LEGACY_BMC_PLANS[p.plan].usd,
     // The body named the plan, so the amount is not evidence of anything.
     isWordProduct: true,
     byEmail,
@@ -537,7 +511,7 @@ async function handleSubscription(
     if (error) console.error("[bmc] subscription refund", error.message);
   }
 
-  const months = SUB_PLANS[p.plan].months;
+  const months = LEGACY_BMC_PLANS[p.plan].months;
   const sum = p.amount !== null ? `${p.amount} ${esc(p.currency ?? "")}`.trim() : "—";
   const who = `✉️ ${esc(row?.email ?? p.email ?? "пошта не вказана")}`;
   // Who bought, by rank, and where the checkout started — for a matched row

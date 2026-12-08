@@ -5,7 +5,7 @@ export const dynamic = "force-dynamic";
 import { useEffect, useState } from "react";
 import { Check, X, RefreshCw, Plus } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
-import { PLAN_IDS, SUB_PLANS, SUB_SELLING, subPrice, type PlanId } from "@/lib/subscription";
+import { PLAN_IDS, SUB_PLANS, SUB_SELLING, subPrice, type AnyPlanId, type PlanId } from "@/lib/subscription";
 import { parseSubSource } from "@/lib/subscriptionSource";
 import { countryOf, normalizeNationality } from "@/lib/nationality";
 import { Link } from "@/i18n/navigation";
@@ -21,7 +21,9 @@ import { Link } from "@/i18n/navigation";
 type Row = {
   id: string;
   seafarer_id: string;
-  plan: PlanId;
+  plan: AnyPlanId;
+  provider?: string | null;
+  offer?: boolean | null;
   months: number;
   email: string;
   status: string;
@@ -140,8 +142,19 @@ export default function AdminSubscriptionsPage() {
   const now = Date.now();
   const active = new Set(rows.filter((r) => r.paid_until && new Date(r.paid_until).getTime() > now).map((r) => r.seafarer_id)).size;
   const paid = rows.filter((r) => r.paid_at);
-  const money = (r: Row) => (r.paid_ref?.startsWith("manual:") ? 0 : Number(r.paid_amount ?? 0));
-  const revenue = paid.reduce((s, r) => s + money(r), 0);
+  // Money comes in several currencies since monobank (EUR, USD, UAH), so it
+  // is summed per currency and never added across them.
+  const sums = (list: Row[]) => {
+    const m: Record<string, number> = {};
+    for (const r of list) {
+      if (r.paid_ref?.startsWith("manual:") || r.paid_amount === null) continue;
+      const cur = (r.paid_currency || "USD").toUpperCase();
+      m[cur] = (m[cur] ?? 0) + Number(r.paid_amount);
+    }
+    const parts = Object.entries(m).sort((a, b) => b[1] - a[1]).map(([c, v]) => `${v.toFixed(2)} ${c}`);
+    return parts.length ? parts.join(" · ") : "0";
+  };
+  const revenue = sums(paid);
   // Income by calendar month on the Kyiv clock (where the business is run),
   // counted the same way as the total: manual grants carry no money.
   const kyivMonth = (t: string | number) => new Date(t).toLocaleDateString("en-CA", { timeZone: "Europe/Kyiv" }).slice(0, 7);
@@ -152,8 +165,8 @@ export default function AdminSubscriptionsPage() {
   const inMonth = (ym: string) => paid.filter((r) => r.paid_at && kyivMonth(r.paid_at) === ym);
   const thisRows = inMonth(thisMonth);
   const lastRows = inMonth(lastMonth);
-  const thisRevenue = thisRows.reduce((s, r) => s + money(r), 0);
-  const lastRevenue = lastRows.reduce((s, r) => s + money(r), 0);
+  const thisRevenue = sums(thisRows);
+  const lastRevenue = sums(lastRows);
 
   return (
     <div className="p-5 sm:p-8">
@@ -162,7 +175,7 @@ export default function AdminSubscriptionsPage() {
           <h1 className="font-display text-2xl font-semibold text-white">Subscriptions</h1>
           <p className="mt-1 text-sm text-mist">
             Подписка моряков: {PLAN_IDS.map((p) => `${SUB_PLANS[p].months} мес. — ${subPrice(p)}`).join(" · ")}.{" "}
-            {SUB_SELLING ? "Продажа включена." : "Ссылки на оплату не заданы — продажа выключена."}
+            {SUB_SELLING ? "Оплата через monobank (EUR, USD, UAH)." : "Продажа выключена."}
           </p>
         </div>
         <button
@@ -181,17 +194,56 @@ export default function AdminSubscriptionsPage() {
           Оплат: <b className="text-white">{paid.length}</b>
         </span>
         <span className="rounded-xl border border-brass/20 bg-brass/10 px-4 py-2 text-brassInk">
-          Получено: <b>${revenue.toFixed(2)}</b>
+          Получено: <b>{revenue}</b>
         </span>
         <span className="rounded-xl border border-brass/20 bg-brass/10 px-4 py-2 text-brassInk" title="По киевскому времени; ручные выдачи не считаются">
-          За {monthName(thisMonth)}: <b>${thisRevenue.toFixed(2)}</b> <span className="text-mist">· {thisRows.length} оплат</span>
+          За {monthName(thisMonth)}: <b>{thisRevenue}</b> <span className="text-mist">· {thisRows.length} оплат</span>
         </span>
         <span className="rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-mist" title="По киевскому времени; ручные выдачи не считаются">
-          За {monthName(lastMonth)}: <b className="text-white">${lastRevenue.toFixed(2)}</b> · {lastRows.length} оплат
+          За {monthName(lastMonth)}: <b className="text-white">{lastRevenue}</b> · {lastRows.length} оплат
         </span>
         <span className="rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-mist">
           Ждут оплаты: <b className="text-white">{rows.filter((r) => r.status === "pending").length}</b>
         </span>
+      </div>
+
+      {/* The old-price week for those who left a Buy Me a Coffee checkout unpaid. */}
+      <div className="mb-5 flex flex-wrap items-center gap-3 rounded-2xl border border-brass/30 bg-brass/5 p-4">
+        <div className="min-w-[16rem] flex-1">
+          <p className="text-sm font-semibold text-foam">Старые цены на неделю — тем, кто начал оплату и не оплатил</p>
+          <p className="mt-0.5 text-xs text-mist">
+            Письмо с news@ (Brevo) на языке моряка: 3 мес. €5, 6 мес. €8, 12 мес. €12 до конца недели, потом обычные цены.
+            На странице подписки у них 7 дней будут старые тарифы. Отправлять после того, как оплата через monobank заработала. Повторно никому не пишем.
+          </p>
+        </div>
+        <button
+          onClick={async () => {
+            setBusy("offer");
+            try {
+              const { data: { session } } = await supabase.auth.getSession();
+              if (!session) return;
+              const post = (send: boolean) => fetch("/api/admin/subscription", {
+                method: "POST",
+                headers: { "Content-Type": "application/json", Authorization: `Bearer ${session.access_token}` },
+                body: JSON.stringify({ action: "offer", send }),
+              }).then((r) => r.json());
+              const dry = await post(false);
+              if (!dry.ok) { setError(`Ошибка: ${dry.error}`); return; }
+              if (!dry.targets) { setNotice(`Некому отправлять (уже получили: ${dry.alreadyOffered}).`); return; }
+              if (!dry.ready) { setError("Сначала нужен MONO_TOKEN и Brevo в Vercel — иначе кнопка в письме не сработает."); return; }
+              if (!confirm(`Отправить письмо со старыми ценами (7 дней) ${dry.targets} морякам?`)) return;
+              const j = await post(true);
+              if (!j.ok) { setError(`Ошибка: ${j.error}`); return; }
+              setNotice(`Отправлено: ${j.mailed}${j.failed ? `, ошибок: ${j.failed}` : ""}. Старые цены действуют до ${when(j.expiresAt, false)}.${j.stopped ? ` Остановлено: ${j.stopped}.` : ""}`);
+            } finally {
+              setBusy(null);
+            }
+          }}
+          disabled={busy === "offer"}
+          className="rounded-xl border border-brass/50 px-4 py-2 text-sm font-bold text-brassInk disabled:opacity-50"
+        >
+          {busy === "offer" ? "Отправляем…" : "Отправить письмо"}
+        </button>
       </div>
 
       {/* For a seafarer who paid without opening a checkout here. */}
@@ -282,7 +334,8 @@ export default function AdminSubscriptionsPage() {
                       </span>
                       <p className="mt-1 text-xs text-mist">
                         {r.paid_amount !== null ? `${r.paid_amount} ${r.paid_currency ?? ""} · ` : ""}
-                        {r.paid_ref?.startsWith("manual:") ? "вручную" : "платёж от BMC"}
+                        {r.paid_ref?.startsWith("manual:") ? "вручную" : r.provider === "monobank" ? "monobank" : "платёж от BMC"}
+                        {r.offer ? " · старая цена" : ""}
                       </p>
                     </>
                   ) : r.status === "refunded" ? (

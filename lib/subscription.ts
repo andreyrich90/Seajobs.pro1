@@ -7,8 +7,8 @@
  *
  *   - **Free for everyone signed in:** searching, the profile, and building
  *     and editing the CV.
- *   - **With a subscription:** applying through the portal (the site sends the
- *     CV to the agency), a vacancy's e-mail and phone, the "write from my own
+ *   - **With a subscription:** applying through the portal (the seafarer sends
+ *     their CV in one click), a vacancy's e-mail and phone, the "write from my own
  *     mailbox" route, a company's contact people, and the CV files (PDF, image,
  *     Word in every fleet template).
  *
@@ -17,29 +17,79 @@
  * the site's own "never pay for a job" notice). While it is on sale the
  * vacancy pages stop claiming `directApply` to Google, since applying needs it.
  *
- * Same one-field shape as `lib/cvBlast.ts` and `lib/cvWord.ts`: a plan sells
- * once its Buy Me a Coffee extra is pasted into `payUrl`, and **the price here
- * must match the product the link points at** — the button shows this number,
- * the checkout charges whatever BMC was told. Dollars only, for the same reason
- * as everywhere else on the site: the checkout charges in dollars.
+ * Paid through monobank acquiring (lib/monobank.ts) since December 2026: the
+ * site opens an invoice in the currency the seafarer picked — euro by default,
+ * dollars, or hryvnias for Ukrainian cards — at the price written here, and
+ * the bank's webhook settles it by the invoice id. Nothing is matched by
+ * e-mail or by time any more. The amounts are ours, not the provider's, so the
+ * figure on the button is the figure charged.
  *
  * One payment, no auto-renewal. Paying again before the window ends adds the
  * months on top of it (see `windowFor`), so renewing early loses nothing.
  */
 
-export type PlanId = "3m" | "6m" | "12m";
+/** The plans on sale. */
+export type PlanId = "1m" | "3m" | "12m";
+/** Every plan a stored row may name: "6m" was sold through Buy Me a Coffee until December 2026. */
+export type AnyPlanId = PlanId | "6m";
 
-export const PLAN_IDS: PlanId[] = ["3m", "6m", "12m"];
+export const PLAN_IDS: PlanId[] = ["1m", "3m", "12m"];
 
-export const SUB_PLANS: Record<PlanId, { months: 3 | 6 | 12; usd: number; payUrl: string | null }> = {
+export type Currency = "EUR" | "USD" | "UAH";
+/** In the order the page offers them; the first is the default. */
+export const CURRENCIES: Currency[] = ["EUR", "USD", "UAH"];
+/** ISO 4217 numeric codes, as monobank's `ccy` takes them. */
+export const CCY_CODE: Record<Currency, number> = { EUR: 978, USD: 840, UAH: 980 };
+export const DEFAULT_CURRENCY: Currency = "EUR";
+
+export function isCurrency(v: unknown): v is Currency {
+  return v === "EUR" || v === "USD" || v === "UAH";
+}
+
+/** Whole units; the invoice is in cents (`price * 100`). */
+export const SUB_PLANS: Record<PlanId, { months: 1 | 3 | 12; price: Record<Currency, number> }> = {
+  "1m": { months: 1, price: { EUR: 5, USD: 5, UAH: 230 } },
+  "3m": { months: 3, price: { EUR: 8, USD: 8, UAH: 370 } },
+  "12m": { months: 12, price: { EUR: 12, USD: 12, UAH: 550 } },
+};
+
+export function isPlanId(v: unknown): v is PlanId {
+  return v === "1m" || v === "3m" || v === "12m";
+}
+
+/**
+ * The old prices, for one week: a seafarer who opened a checkout before the
+ * switch to monobank and never paid is sent a reminder (api/admin/subscription,
+ * action "offer"), and until `subscription_offers.expires_at` the page offers
+ * these plans instead of SUB_PLANS. The server decides which table applies —
+ * the browser only says which plan.
+ */
+export type OfferPlanId = "3m" | "6m" | "12m";
+export const OFFER_PLAN_IDS: OfferPlanId[] = ["3m", "6m", "12m"];
+export const OFFER_PLANS: Record<OfferPlanId, { months: 3 | 6 | 12; price: Record<Currency, number> }> = {
+  "3m": { months: 3, price: { EUR: 5, USD: 5, UAH: 230 } },
+  "6m": { months: 6, price: { EUR: 8, USD: 8, UAH: 370 } },
+  "12m": { months: 12, price: { EUR: 12, USD: 12, UAH: 550 } },
+};
+export const OFFER_DAYS = 7;
+
+export function isOfferPlanId(v: unknown): v is OfferPlanId {
+  return v === "3m" || v === "6m" || v === "12m";
+}
+
+/**
+ * The Buy Me a Coffee products sold before monobank (3, 6 and 12 months at
+ * $5, $8 and $12). No longer offered; kept so api/billing/buymeacoffee still
+ * recognises a late payment or a refund for one, and so isForeignProduct()
+ * does not take them for the Romana app's. Hide them in Buy Me a Coffee.
+ */
+export const LEGACY_BMC_PLANS: Record<"3m" | "6m" | "12m", { months: 3 | 6 | 12; usd: number; payUrl: string }> = {
   "3m": { months: 3, usd: 5, payUrl: "https://buymeacoffee.com/seajobs.pro/e/591416" },
   "6m": { months: 6, usd: 8, payUrl: "https://buymeacoffee.com/seajobs.pro/e/591418" },
   "12m": { months: 12, usd: 12, payUrl: "https://buymeacoffee.com/seajobs.pro/e/591420" },
 };
-
-export function isPlanId(v: unknown): v is PlanId {
-  return v === "3m" || v === "6m" || v === "12m";
-}
+export type LegacyPlanId = keyof typeof LEGACY_BMC_PLANS;
+const LEGACY_IDS = Object.keys(LEGACY_BMC_PLANS) as LegacyPlanId[];
 
 /**
  * The free tier: vacancies a seafarer without a subscription may open each
@@ -48,8 +98,12 @@ export function isPlanId(v: unknown): v is PlanId {
  */
 export const FREE_UNLOCKS_PER_WEEK = 3;
 
-/** Any plan on sale. Until then the page says subscriptions open soon. */
-export const SUB_SELLING = PLAN_IDS.some((p) => SUB_PLANS[p].payUrl);
+/**
+ * The subscription is on sale, so the locks are on (lib/subscriptionAccess.ts
+ * opens everything while this is false). Whether a checkout can be opened at
+ * this moment is a separate, server-side question: `monoConfigured()`.
+ */
+export const SUB_SELLING = true;
 
 /**
  * The provider's own id for a plan, read off its checkout link — the number
@@ -57,8 +111,8 @@ export const SUB_SELLING = PLAN_IDS.some((p) => SUB_PLANS[p].payUrl);
  * rather than written twice, as for the Word export: a link and an id that
  * disagree would be a bug nobody notices until a payment lands on nothing.
  */
-export function planExtraId(plan: PlanId): number | null {
-  const m = /\/e\/(\d+)/.exec(SUB_PLANS[plan].payUrl ?? "");
+export function planExtraId(plan: LegacyPlanId): number | null {
+  const m = /\/e\/(\d+)/.exec(LEGACY_BMC_PLANS[plan].payUrl);
   return m ? Number(m[1]) : null;
 }
 
@@ -70,9 +124,9 @@ export function planExtraId(plan: PlanId): number | null {
  * only ever recognised by its id, never guessed from the amount, because $5,
  * $8 and $12 sit right beside the Word export's price.
  */
-export function planForExtraIds(ids: number[]): PlanId | null | undefined {
+export function planForExtraIds(ids: number[]): LegacyPlanId | null | undefined {
   if (ids.length === 0) return undefined;
-  for (const p of PLAN_IDS) {
+  for (const p of LEGACY_IDS) {
     const id = planExtraId(p);
     if (id !== null && ids.includes(id)) return p;
   }
@@ -98,22 +152,30 @@ export function windowFor(now: Date, currentUntil: Date | null, months: number):
 }
 
 /**
- * A plan's price as a reader sees it: "$5", or "5 $" where the language writes
- * the symbol after the number. Whole dollars print without decimals — a
- * subscription at "$5.00" reads like a receipt, not an offer.
+ * An amount as a reader sees it: "€5", "$5", or "5 €" / "5 $" where the
+ * language writes the symbol after the number; hryvnias as "230 грн" in
+ * Ukrainian and Russian, "230 UAH" elsewhere. Whole amounts print without
+ * decimals — "€5.00" reads like a receipt, not an offer.
  */
-export function subPrice(plan: PlanId, lang?: string): string {
-  const usd = SUB_PLANS[plan].usd;
-  const n = Number.isInteger(usd) ? String(usd) : usd.toFixed(2).replace(".", lang === "pl" || lang === "ro" ? "," : ".");
-  return lang === "pl" || lang === "ro" ? `${n} $` : `$${n}`;
+export function formatMoney(amount: number, currency: Currency, lang?: string): string {
+  const after = lang === "pl" || lang === "ro";
+  const n = Number.isInteger(amount) ? String(amount) : amount.toFixed(2).replace(".", after || lang === "ru" || lang === "ua" ? "," : ".");
+  if (currency === "UAH") return lang === "ru" || lang === "ua" ? `${n} грн` : `${n} UAH`;
+  const sym = currency === "EUR" ? "€" : "$";
+  return after ? `${n} ${sym}` : `${sym}${n}`;
+}
+
+/** A plan's price in a currency (euro unless said otherwise). */
+export function subPrice(plan: PlanId, lang?: string, currency: Currency = DEFAULT_CURRENCY): string {
+  return formatMoney(SUB_PLANS[plan].price[currency], currency, lang);
 }
 
 /** The cheapest plan's price — what "from {price}" quotes. */
-export const SUB_FROM: PlanId = "3m";
+export const SUB_FROM: PlanId = "1m";
 
 /**
  * Fill every `{price}` in a copy object — strings, arrays, nested objects —
- * with the cheapest plan's price as `lang` writes it. The CV pages carry the
+ * with the cheapest plan's price in euro, as `lang` writes it. The CV pages carry the
  * token, never the figure, so a price change cannot leave one of them behind.
  */
 export function withSubPrice<T>(node: T, lang?: string): T {

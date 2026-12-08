@@ -11,8 +11,8 @@ import { SUB_SELLING } from "@/lib/subscription";
 // which is the safe way round; nothing that was free before needs a table.
 //
 // And nothing is locked before a plan is on sale (`SUB_SELLING`): a lock with
-// no way to buy the key would only take away what used to be free. Pasting
-// the first checkout link into SUB_PLANS is what switches the locks on.
+// no way to buy the key would only take away what used to be free. It is
+// `true` since the monobank checkout (December 2026).
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Db = SupabaseClient<any, any, any>;
