@@ -2,9 +2,11 @@
 //
 // monobank's public rates (GET https://api.monobank.ua/bank/currency, no
 // token, cached by the bank for at least five minutes) give EUR/UAH as a buy
-// and a sell rate. We take the higher of the two — what a customer pays the
-// bank for a euro — so paying in hryvnias never costs less than paying the
-// euro price, and round the hryvnia price up to a whole hryvnia.
+// and a sell rate. We take the **buy** rate: it is the one monobank itself
+// uses when a euro invoice is paid with a hryvnia card (8 December 2026: a €5
+// invoice settled as 244.05 UAH = 5 × 48.81, the buy rate that morning), so a
+// seafarer pays the same whichever currency they pick. The hryvnia price is
+// rounded up to a whole hryvnia.
 //
 // The rate is stored in `fx_rates` and refreshed weekly by api/cron/fx-rate,
 // and lazily by api/subscription when it is more than FX_MAX_AGE_DAYS old. If
@@ -39,9 +41,11 @@ export async function fetchMonoEurUah(): Promise<{ rate: number; buy: number | n
     if (!row) return null;
     const buy = typeof row.rateBuy === "number" ? row.rateBuy : null;
     const sell = typeof row.rateSell === "number" ? row.rateSell : null;
-    const candidates = [buy, sell, typeof row.rateCross === "number" ? row.rateCross : null].filter((n): n is number => !!n && n > 0);
-    if (!candidates.length) return null;
-    const rate = Math.max(...candidates);
+    const cross = typeof row.rateCross === "number" ? row.rateCross : null;
+    // The buy rate, as monobank converts invoices; the cross rate or the sell
+    // rate only when the bank left it out.
+    const rate = [buy, cross, sell].find((n): n is number => !!n && n > 0);
+    if (!rate) return null;
     // A euro is worth tens of hryvnias; anything far outside that is a bad read.
     if (rate < 20 || rate > 200) return null;
     return { rate, buy, sell, date: row.date ? new Date(row.date * 1000).toISOString() : null };

@@ -17,6 +17,7 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { invoiceStatus, type MonoInvoice } from "@/lib/monobank";
 import { CCY_CODE, isCurrency, windowFor } from "@/lib/subscription";
 import { subscriptionUntil } from "@/lib/subscriptionAccess";
+import { storedEurUah } from "@/lib/fxRate";
 import { subscriberLines } from "@/lib/subscriberLines";
 import { esc, SITE, subscriptionChatIds, tgSendAdmins } from "@/lib/telegramBot";
 
@@ -24,6 +25,11 @@ import { esc, SITE, subscriptionChatIds, tgSendAdmins } from "@/lib/telegramBot"
 type Db = SupabaseClient<any, any, any>;
 
 export const MONO_PROVIDER = "monobank";
+
+/** The fewest hryvnias per euro or dollar a converted payment may bring. */
+const MIN_UAH_PER_UNIT = 30;
+/** How far below our stored EUR/UAH a converted euro payment may come (15%). */
+const FX_TOLERANCE = 0.15;
 
 type Row = {
   id: string;
@@ -77,10 +83,29 @@ export async function settleMonoInvoice(db: Db, invoiceId: string): Promise<Sett
   // Did the bank charge what we asked for? The amount is ours (set when the
   // invoice was opened), so a difference means something is wrong, and the
   // subscription is not opened on it.
+  //
+  // One difference is normal: monobank credits this merchant in hryvnias, so a
+  // euro or dollar invoice comes back converted — `ccy` 980 and the amount in
+  // kopiykas at the bank's rate of the moment, whatever card paid it (the
+  // first real payment, 8 December 2026: €5 from a Romanian euro card,
+  // credited as 244.05 UAH = 5 × 48.81). Such a payment is accepted when the
+  // hryvnias reach the price at our stored EUR/UAH rate less FX_TOLERANCE —
+  // room for the rate to move between Monday's check and the payment — and
+  // never less than MIN_UAH_PER_UNIT per euro or dollar. Dollars have no
+  // stored rate and use that floor alone. More than expected always fits.
   const expected = row && row.price !== null && isCurrency(row.currency)
     ? { amount: Math.round(Number(row.price) * 100), ccy: CCY_CODE[row.currency] }
     : null;
-  const fits = !!expected && expected.amount === inv.amount && expected.ccy === inv.ccy;
+  const converted = !!expected && expected.ccy !== CCY_CODE.UAH && inv.ccy === CCY_CODE.UAH;
+  let perUnit = MIN_UAH_PER_UNIT;
+  if (converted && row?.currency === "EUR") {
+    const fx = await storedEurUah(db);
+    if (fx) perUnit = Math.max(MIN_UAH_PER_UNIT, fx.rate * (1 - FX_TOLERANCE));
+  }
+  const fits = !!expected && (
+    (expected.amount === inv.amount && expected.ccy === inv.ccy) ||
+    (converted && inv.amount >= Math.floor(expected.amount * perUnit))
+  );
 
   const { error: evErr } = await db.from("payment_events").insert({
     provider: MONO_PROVIDER,
@@ -151,7 +176,7 @@ export async function settleMonoInvoice(db: Db, invoiceId: string): Promise<Sett
 
   await notify([
     `⭐ <b>ПІДПИСКА — ${row.months} міс.</b>${row.offer ? " (стара ціна)" : ""}`, "",
-    `Сума: ${sum} · monobank`, `✉️ ${esc(row.email)}`, ...about, card,
+    `Сума: ${sum}${converted && row.price !== null ? ` (рахунок ${row.price} ${esc(row.currency ?? "")}, сплачено в гривнях)` : ""} · monobank`, `✉️ ${esc(row.email)}`, ...about, card,
     `Доступ до: ${kyiv(w.until)}`, "", "Відкрито автоматично, робити нічого не треба.",
   ]);
   return { ok: true, status, action: "opened", until: w.until.toISOString() };
