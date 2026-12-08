@@ -126,3 +126,27 @@ export async function verifyMonoSign(raw: string, signB64: string | null): Promi
 
 /** Test seam: the verification itself, with a given PEM. */
 export const _verifyWith = verifyWith;
+
+export type MonoStatementItem = {
+  invoiceId: string;
+  status: string;              // hold | processing | success | failure
+  maskedPan?: string;
+  date?: string | null;        // RFC-3339
+  amount: number;              // minor units
+  ccy: number;
+  profitAmount?: number;       // what the bank credits after its fee, minor units
+  reference?: string;          // our seafarer_subscriptions.id
+  destination?: string;
+  cancelList?: { amount: number; ccy: number; date?: string | null }[];
+};
+
+/**
+ * The acquiring statement (GET /api/merchant/statement) between two instants:
+ * every payment with the amount the bank credits after its fee. It does not
+ * say when the money reaches the merchant's account — the bank pays out
+ * separately, usually the next working day.
+ */
+export async function merchantStatement(from: Date, to: Date) {
+  const q = `from=${Math.floor(from.getTime() / 1000)}&to=${Math.floor(to.getTime() / 1000)}`;
+  return call<{ list: MonoStatementItem[] }>(`/api/merchant/statement?${q}`);
+}

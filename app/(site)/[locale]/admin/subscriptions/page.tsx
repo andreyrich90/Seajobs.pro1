@@ -9,6 +9,7 @@ import { PLAN_IDS, SUB_PLANS, SUB_SELLING, subPrice, type AnyPlanId, type PlanId
 import { parseSubSource } from "@/lib/subscriptionSource";
 import { countryOf, normalizeNationality } from "@/lib/nationality";
 import { Link } from "@/i18n/navigation";
+import MonoStatement from "./MonoStatement";
 
 // Seafarer subscriptions, and the one lever a person has over them.
 //
@@ -228,6 +229,9 @@ export default function AdminSubscriptionsPage() {
           Ждут оплаты: <b className="text-white">{rows.filter((r) => r.status === "pending").length}</b>
         </span>
       </div>
+
+      {/* monobank's acquiring statement: what the bank credits after its fee. */}
+      <MonoStatement />
 
       {/* The old-price week for those who left a Buy Me a Coffee checkout unpaid. */}
       <div className="mb-5 flex flex-wrap items-center gap-3 rounded-2xl border border-brass/30 bg-brass/5 p-4">

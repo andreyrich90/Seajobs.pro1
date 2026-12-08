@@ -5,7 +5,7 @@ import { subscriptionUntil } from "@/lib/subscriptionAccess";
 import { brevoConfigured, brevoSend } from "@/lib/brevo";
 import { OFFER_LANGS, SUB_OFFER_KIND, subOfferEmail } from "@/lib/subOfferEmail";
 import { normalizeNationality } from "@/lib/nationality";
-import { monoConfigured } from "@/lib/monobank";
+import { merchantStatement, monoConfigured } from "@/lib/monobank";
 import { refreshEurUah } from "@/lib/fxRate";
 
 export const runtime = "nodejs";
@@ -20,6 +20,10 @@ export const maxDuration = 60;
 //   { action: "close", id }            — take a paid one back (a refund).
 //   { action: "grant", email, plan }   — a window for a seafarer who paid
 //                                        without ever opening a checkout here.
+//   { action: "statement", days }      — monobank's acquiring statement for
+//                                        the last `days` (1–31, default 31):
+//                                        each payment, what the bank credits
+//                                        after its fee, and who paid.
 //   { action: "fx" }                   — fetch monobank's EUR/UAH now
 //                                        (otherwise weekly, api/cron/fx-rate).
 //   { action: "offer", send }          — the old-price week: every seafarer
@@ -107,6 +111,48 @@ export async function POST(req: NextRequest) {
     });
     if (error) return NextResponse.json({ ok: false, error: error.message }, { status: 500 });
     return NextResponse.json({ ok: true, until: w.until.toISOString() });
+  }
+
+  if (body?.action === "statement") {
+    if (!monoConfigured()) return NextResponse.json({ ok: false, error: "MONO_TOKEN is not set" }, { status: 503 });
+    const days = Math.min(31, Math.max(1, Number((body as { days?: number }).days) || 31));
+    const to = new Date();
+    const from = new Date(to.getTime() - days * 86_400_000);
+    const r = await merchantStatement(from, to);
+    if (!r.ok) return NextResponse.json({ ok: false, error: r.status === 429 ? "monobank: too many requests, try in a minute" : r.error }, { status: 502 });
+    const list = r.data?.list ?? [];
+    // Who paid: the invoice's reference is our row id.
+    const refs = list.map((i) => i.reference).filter((x): x is string => !!x && /^[0-9a-f-]{36}$/i.test(x));
+    const { data: rows } = refs.length
+      ? await db.from("seafarer_subscriptions").select("id, email, months, currency, price, offer").in("id", refs)
+      : { data: [] };
+    const byId = new Map((rows ?? []).map((x) => [x.id as string, x]));
+    const items = list.map((i) => {
+      const row = i.reference ? byId.get(i.reference) : undefined;
+      const refunded = (i.cancelList ?? []).reduce((s2, c) => s2 + (c.amount ?? 0), 0);
+      return {
+        invoiceId: i.invoiceId, status: i.status, date: i.date ?? null, card: i.maskedPan ?? null,
+        amount: i.amount / 100, ccy: i.ccy,
+        profit: typeof i.profitAmount === "number" ? i.profitAmount / 100 : null,
+        refunded: refunded / 100,
+        email: (row?.email as string | undefined) ?? null,
+        months: (row?.months as number | undefined) ?? null,
+        asked: row?.price != null ? `${row.price} ${row.currency ?? ""}`.trim() : null,
+        offer: !!row?.offer,
+      };
+    });
+    const ok = items.filter((i) => i.status === "success");
+    const sum = (f: (i: (typeof items)[number]) => number) => Math.round(ok.reduce((s2, i) => s2 + f(i), 0) * 100) / 100;
+    return NextResponse.json({
+      ok: true, days, items,
+      totals: {
+        payments: ok.length,
+        amount: sum((i) => i.amount),
+        profit: sum((i) => i.profit ?? i.amount),
+        fee: sum((i) => (i.profit === null ? 0 : i.amount - i.profit)),
+        refunded: sum((i) => i.refunded),
+      },
+    });
   }
 
   // Fetch monobank's EUR/UAH now rather than waiting for Monday's cron.
