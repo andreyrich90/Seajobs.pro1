@@ -18,7 +18,7 @@ type Policy = { title: string; updated: string; intro: string; sections: { title
 const TRANSLATIONS: Record<Lang, Policy> = {
   en: {
     title: "Privacy Policy",
-    updated: "Last updated: 3 December 2026",
+    updated: "Last updated: 8 December 2026",
     intro: "This policy explains what personal data SeaJobs.pro collects, why, who receives it, how long it is kept and what rights you have. It applies to seafarers, crewing companies and visitors of the site. SeaJobs.pro is an information service, not an employment or recruitment agency: we do not hire or place seafarers and are not a party to any employment contract. When you apply to a vacancy or a company opens your profile, that company receives your data as a separate controller and is responsible for how it uses it.",
     sections: [
       {
@@ -27,7 +27,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "2. What we collect",
-        body: "Account: e-mail, role, and a password (kept by our sign-in provider in hashed form), or your name and e-mail from Google if you sign in with Google. Seafarer profile and CV, as far as you fill them in: name, photo, date and place of birth, nationality, contact details, rank, passport and seaman's book details, visas, medical certificate dates, certificates and their scans, diplomas, sea service, languages and uploaded CV files. Company profile: company name, contacts, contact persons, logo and vacancies, and the licence or registration documents a company uploads to become a SeaJobs Partner (seen only by the site team, never published). Activity: applications, messages between companies and seafarers, forum posts and comments, notifications, saved vacancies and job alerts, and your Telegram account id if you connect our bot. Payments: the name, e-mail and amount Buy Me a Coffee passes to us when you pay; we never see card details. Technical data: IP address, browser and device data, and pages visited. Consent records: which boxes you ticked, when, from which IP address and in which language.",
+        body: "Account: e-mail, role, and a password (kept by our sign-in provider in hashed form), or your name and e-mail from Google if you sign in with Google. Seafarer profile and CV, as far as you fill them in: name, photo, date and place of birth, nationality, contact details, rank, passport and seaman's book details, visas, medical certificate dates, certificates and their scans, diplomas, sea service, languages and uploaded CV files. Company profile: company name, contacts, contact persons, logo and vacancies, and the licence or registration documents a company uploads to become a SeaJobs Partner (seen only by the site team, never published). Activity: applications, messages between companies and seafarers, forum posts and comments, notifications, saved vacancies and job alerts, and your Telegram account id if you connect our bot. Payments: the amount, currency, status and masked card number monobank (JSC Universal Bank) passes to us for a subscription, and the name, e-mail and amount Buy Me a Coffee passed for earlier payments; we never see full card details. Technical data: IP address, browser and device data, and pages visited. Consent records: which boxes you ticked, when, from which IP address and in which language.",
       },
       {
         title: "3. Why we use it and on what basis",
@@ -35,7 +35,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "4. Who receives your data",
-        body: "Crewing companies registered on SeaJobs.pro see seafarer profiles in the search (unless you hide your profile) and receive your CV when you apply through the site. When you apply from your own mailbox, you send the letter and the CV yourself. Service providers process data on our behalf: Supabase (database, sign-in, file storage), Vercel (hosting), Resend (e-mail delivery), Anthropic (AI reading of an uploaded CV to fill in the profile, and translation of texts), Google (sign-in with Google, Google Analytics), Telegram (notifications if you connect our bot), Buy Me a Coffee (payments) and Brevo (the weekly vacancy digest and news by e-mail, only if you asked for them).",
+        body: "Crewing companies registered on SeaJobs.pro see seafarer profiles in the search (unless you hide your profile) and receive your CV when you apply through the site. When you apply from your own mailbox, you send the letter and the CV yourself. Service providers process data on our behalf: Supabase (database, sign-in, file storage), Vercel (hosting), Resend (e-mail delivery), Anthropic (AI reading of an uploaded CV to fill in the profile, and translation of texts), Google (sign-in with Google, Google Analytics), Telegram (notifications if you connect our bot), monobank / JSC Universal Bank (payments, Ukraine), Buy Me a Coffee (earlier payments) and Brevo (the weekly vacancy digest and news by e-mail, only if you asked for them).",
       },
       {
         title: "5. Transfers outside Ukraine and the EU",
@@ -77,7 +77,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
   },
   ru: {
     title: "Политика конфиденциальности",
-    updated: "Обновлено: 3 декабря 2026",
+    updated: "Обновлено: 8 декабря 2026",
     intro: "Эта политика объясняет, какие персональные данные собирает SeaJobs.pro, зачем, кто их получает, сколько они хранятся и какие у вас права. Она касается моряков, крюинговых компаний и посетителей сайта. SeaJobs.pro — информационный сервис, а не кадровое агентство и не служба найма: мы не нанимаем и не трудоустраиваем моряков и не являемся стороной трудового договора. Когда вы откликаетесь на вакансию или компания открывает ваш профиль, эта компания получает ваши данные как самостоятельный оператор и сама отвечает за то, как их использует.",
     sections: [
       {
@@ -86,7 +86,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "2. Какие данные мы собираем",
-        body: "Аккаунт: e-mail, роль и пароль (хранится у провайдера входа в зашифрованном виде) или имя и e-mail из Google, если вы входите через Google. Профиль и CV моряка — в той мере, в какой вы их заполняете: имя, фото, дата и место рождения, гражданство, контакты, должность, данные паспорта и мореходной книжки, визы, даты медицинской справки, сертификаты и их сканы, дипломы, морской стаж, языки и загруженные файлы CV. Профиль компании: название, контакты, контактные лица, логотип и вакансии, а также лицензия или регистрационные документы, которые компания загружает, чтобы стать Партнёром SeaJobs (их видит только команда сайта, они не публикуются). Активность: отклики, переписка компаний и моряков, сообщения и комментарии на форуме, уведомления, сохранённые вакансии и подписки, а также id вашего аккаунта Telegram, если вы подключили нашего бота. Оплаты: имя, e-mail и сумма, которые передаёт нам Buy Me a Coffee; данных карты мы не видим. Технические данные: IP-адрес, данные браузера и устройства, просмотренные страницы. Записи о согласии: какие галочки вы отметили, когда, с какого IP-адреса и на каком языке.",
+        body: "Аккаунт: e-mail, роль и пароль (хранится у провайдера входа в зашифрованном виде) или имя и e-mail из Google, если вы входите через Google. Профиль и CV моряка — в той мере, в какой вы их заполняете: имя, фото, дата и место рождения, гражданство, контакты, должность, данные паспорта и мореходной книжки, визы, даты медицинской справки, сертификаты и их сканы, дипломы, морской стаж, языки и загруженные файлы CV. Профиль компании: название, контакты, контактные лица, логотип и вакансии, а также лицензия или регистрационные документы, которые компания загружает, чтобы стать Партнёром SeaJobs (их видит только команда сайта, они не публикуются). Активность: отклики, переписка компаний и моряков, сообщения и комментарии на форуме, уведомления, сохранённые вакансии и подписки, а также id вашего аккаунта Telegram, если вы подключили нашего бота. Оплаты: сумма, валюта, статус и маскированный номер карты, которые передаёт нам monobank (АО «Универсал Банк») при оплате подписки, а по прежним оплатам — имя, e-mail и сумма от Buy Me a Coffee; полных данных карты мы не видим. Технические данные: IP-адрес, данные браузера и устройства, просмотренные страницы. Записи о согласии: какие галочки вы отметили, когда, с какого IP-адреса и на каком языке.",
       },
       {
         title: "3. Зачем мы их используем и на каком основании",
@@ -94,7 +94,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "4. Кто получает ваши данные",
-        body: "Крюинговые компании, зарегистрированные на SeaJobs.pro, видят профили моряков в поиске (если вы не скрыли профиль) и получают ваше CV, когда вы откликаетесь через сайт. Когда вы откликаетесь со своей почты, письмо и CV вы отправляете сами. Данные по нашему поручению обрабатывают сервисы: Supabase (база данных, вход, хранение файлов), Vercel (хостинг), Resend (доставка писем), Anthropic (чтение загруженного CV с помощью ИИ для заполнения профиля и перевод текстов), Google (вход через Google, Google Analytics), Telegram (уведомления, если вы подключили бота), Buy Me a Coffee (оплаты) и Brevo (еженедельная подборка вакансий и новости на почту — только если вы на них подписались).",
+        body: "Крюинговые компании, зарегистрированные на SeaJobs.pro, видят профили моряков в поиске (если вы не скрыли профиль) и получают ваше CV, когда вы откликаетесь через сайт. Когда вы откликаетесь со своей почты, письмо и CV вы отправляете сами. Данные по нашему поручению обрабатывают сервисы: Supabase (база данных, вход, хранение файлов), Vercel (хостинг), Resend (доставка писем), Anthropic (чтение загруженного CV с помощью ИИ для заполнения профиля и перевод текстов), Google (вход через Google, Google Analytics), Telegram (уведомления, если вы подключили бота), monobank / АО «Универсал Банк» (оплаты, Украина), Buy Me a Coffee (прежние оплаты) и Brevo (еженедельная подборка вакансий и новости на почту — только если вы на них подписались).",
       },
       {
         title: "5. Передача данных за пределы Украины и ЕС",
@@ -136,7 +136,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
   },
   ua: {
     title: "Політика конфіденційності",
-    updated: "Оновлено: 3 грудня 2026",
+    updated: "Оновлено: 8 грудня 2026",
     intro: "Ця політика пояснює, які персональні дані збирає SeaJobs.pro, навіщо, хто їх отримує, скільки вони зберігаються та які у вас права. Вона стосується моряків, крюїнгових компаній і відвідувачів сайту. SeaJobs.pro — інформаційний сервіс, а не кадрове агентство й не служба найму: ми не наймаємо і не працевлаштовуємо моряків і не є стороною трудового договору. Коли ви відгукуєтеся на вакансію або компанія відкриває ваш профіль, ця компанія отримує ваші дані як самостійний володілець і сама відповідає за те, як їх використовує.",
     sections: [
       {
@@ -145,7 +145,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "2. Які дані ми збираємо",
-        body: "Акаунт: e-mail, роль і пароль (зберігається у провайдера входу в зашифрованому вигляді) або ім'я та e-mail з Google, якщо ви входите через Google. Профіль і CV моряка — тією мірою, якою ви їх заповнюєте: ім'я, фото, дата і місце народження, громадянство, контакти, посада, дані паспорта та посвідчення моряка, візи, дати медичної довідки, сертифікати та їх скани, дипломи, морський стаж, мови та завантажені файли CV. Профіль компанії: назва, контакти, контактні особи, логотип і вакансії, а також ліцензія або реєстраційні документи, які компанія завантажує, щоб стати Партнером SeaJobs (їх бачить лише команда сайту, вони не публікуються). Активність: відгуки, листування компаній і моряків, повідомлення та коментарі на форумі, сповіщення, збережені вакансії та підписки, а також id вашого акаунта Telegram, якщо ви підключили нашого бота. Оплати: ім'я, e-mail і сума, які передає нам Buy Me a Coffee; даних картки ми не бачимо. Технічні дані: IP-адреса, дані браузера і пристрою, переглянуті сторінки. Записи про згоду: які галочки ви позначили, коли, з якої IP-адреси та якою мовою.",
+        body: "Акаунт: e-mail, роль і пароль (зберігається у провайдера входу в зашифрованому вигляді) або ім'я та e-mail з Google, якщо ви входите через Google. Профіль і CV моряка — тією мірою, якою ви їх заповнюєте: ім'я, фото, дата і місце народження, громадянство, контакти, посада, дані паспорта та посвідчення моряка, візи, дати медичної довідки, сертифікати та їх скани, дипломи, морський стаж, мови та завантажені файли CV. Профіль компанії: назва, контакти, контактні особи, логотип і вакансії, а також ліцензія або реєстраційні документи, які компанія завантажує, щоб стати Партнером SeaJobs (їх бачить лише команда сайту, вони не публікуються). Активність: відгуки, листування компаній і моряків, повідомлення та коментарі на форумі, сповіщення, збережені вакансії та підписки, а також id вашого акаунта Telegram, якщо ви підключили нашого бота. Оплати: сума, валюта, статус і маскований номер картки, які передає нам monobank (АТ «Універсал Банк») під час оплати підписки, а за попередніми оплатами — ім'я, e-mail і сума від Buy Me a Coffee; повних даних картки ми не бачимо. Технічні дані: IP-адреса, дані браузера і пристрою, переглянуті сторінки. Записи про згоду: які галочки ви позначили, коли, з якої IP-адреси та якою мовою.",
       },
       {
         title: "3. Навіщо ми їх використовуємо і на якій підставі",
@@ -153,7 +153,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "4. Хто отримує ваші дані",
-        body: "Крюїнгові компанії, зареєстровані на SeaJobs.pro, бачать профілі моряків у пошуку (якщо ви не приховали профіль) і отримують ваше CV, коли ви відгукуєтеся через сайт. Коли ви відгукуєтеся зі своєї пошти, лист і CV ви надсилаєте самі. Дані за нашим дорученням обробляють сервіси: Supabase (база даних, вхід, зберігання файлів), Vercel (хостинг), Resend (доставка листів), Anthropic (читання завантаженого CV за допомогою ШІ для заповнення профілю та переклад текстів), Google (вхід через Google, Google Analytics), Telegram (сповіщення, якщо ви підключили бота), Buy Me a Coffee (оплати) і Brevo (щотижнева добірка вакансій і новини на пошту — лише якщо ви на них підписалися).",
+        body: "Крюїнгові компанії, зареєстровані на SeaJobs.pro, бачать профілі моряків у пошуку (якщо ви не приховали профіль) і отримують ваше CV, коли ви відгукуєтеся через сайт. Коли ви відгукуєтеся зі своєї пошти, лист і CV ви надсилаєте самі. Дані за нашим дорученням обробляють сервіси: Supabase (база даних, вхід, зберігання файлів), Vercel (хостинг), Resend (доставка листів), Anthropic (читання завантаженого CV за допомогою ШІ для заповнення профілю та переклад текстів), Google (вхід через Google, Google Analytics), Telegram (сповіщення, якщо ви підключили бота), monobank / АТ «Універсал Банк» (оплати, Україна), Buy Me a Coffee (попередні оплати) і Brevo (щотижнева добірка вакансій і новини на пошту — лише якщо ви на них підписалися).",
       },
       {
         title: "5. Передача даних за межі України та ЄС",
@@ -195,7 +195,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
   },
   pl: {
     title: "Polityka prywatności",
-    updated: "Ostatnia aktualizacja: 3 grudnia 2026",
+    updated: "Ostatnia aktualizacja: 8 grudnia 2026",
     intro: "Ta polityka wyjaśnia, jakie dane osobowe zbiera SeaJobs.pro, w jakim celu, kto je otrzymuje, jak długo są przechowywane i jakie masz prawa. Dotyczy marynarzy, firm crewingowych i odwiedzających serwis. SeaJobs.pro jest serwisem informacyjnym, a nie agencją zatrudnienia ani rekrutacji: nie zatrudniamy marynarzy, nie pośredniczymy w ich zatrudnieniu i nie jesteśmy stroną umowy o pracę. Gdy aplikujesz na ofertę lub firma otwiera Twój profil, ta firma otrzymuje Twoje dane jako odrębny administrator i sama odpowiada za sposób ich wykorzystania.",
     sections: [
       {
@@ -204,7 +204,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "2. Jakie dane zbieramy",
-        body: "Konto: e-mail, rola i hasło (przechowywane przez dostawcę logowania w postaci zaszyfrowanej) albo imię i e-mail z Google, jeśli logujesz się przez Google. Profil i CV marynarza — w zakresie, w jakim je wypełnisz: imię i nazwisko, zdjęcie, data i miejsce urodzenia, obywatelstwo, dane kontaktowe, stanowisko, dane paszportu i książeczki żeglarskiej, wizy, daty świadectwa zdrowia, certyfikaty i ich skany, dyplomy, staż morski, języki oraz przesłane pliki CV. Profil firmy: nazwa, kontakty, osoby kontaktowe, logo i oferty pracy, a także licencja lub dokumenty rejestrowe, które firma przesyła, aby zostać Partnerem SeaJobs (widzi je tylko zespół serwisu, nie są publikowane). Aktywność: aplikacje, wiadomości między firmami a marynarzami, posty i komentarze na forum, powiadomienia, zapisane oferty i alerty oraz id Twojego konta Telegram, jeśli połączysz naszego bota. Płatności: imię, e-mail i kwota, które przekazuje nam Buy Me a Coffee; nie widzimy danych karty. Dane techniczne: adres IP, dane przeglądarki i urządzenia, odwiedzone strony. Zapisy zgód: które pola zaznaczyłeś, kiedy, z jakiego adresu IP i w jakim języku.",
+        body: "Konto: e-mail, rola i hasło (przechowywane przez dostawcę logowania w postaci zaszyfrowanej) albo imię i e-mail z Google, jeśli logujesz się przez Google. Profil i CV marynarza — w zakresie, w jakim je wypełnisz: imię i nazwisko, zdjęcie, data i miejsce urodzenia, obywatelstwo, dane kontaktowe, stanowisko, dane paszportu i książeczki żeglarskiej, wizy, daty świadectwa zdrowia, certyfikaty i ich skany, dyplomy, staż morski, języki oraz przesłane pliki CV. Profil firmy: nazwa, kontakty, osoby kontaktowe, logo i oferty pracy, a także licencja lub dokumenty rejestrowe, które firma przesyła, aby zostać Partnerem SeaJobs (widzi je tylko zespół serwisu, nie są publikowane). Aktywność: aplikacje, wiadomości między firmami a marynarzami, posty i komentarze na forum, powiadomienia, zapisane oferty i alerty oraz id Twojego konta Telegram, jeśli połączysz naszego bota. Płatności: kwota, waluta, status i zamaskowany numer karty, które przekazuje nam monobank (JSC Universal Bank) przy opłacie subskrypcji, a przy wcześniejszych płatnościach imię, e-mail i kwota od Buy Me a Coffee; nie widzimy pełnych danych karty. Dane techniczne: adres IP, dane przeglądarki i urządzenia, odwiedzone strony. Zapisy zgód: które pola zaznaczyłeś, kiedy, z jakiego adresu IP i w jakim języku.",
       },
       {
         title: "3. Cel i podstawa przetwarzania",
@@ -212,7 +212,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "4. Kto otrzymuje Twoje dane",
-        body: "Firmy crewingowe zarejestrowane w SeaJobs.pro widzą profile marynarzy w wyszukiwarce (chyba że ukryjesz profil) i otrzymują Twoje CV, gdy aplikujesz przez serwis. Gdy aplikujesz ze swojej skrzynki, list i CV wysyłasz sam. Dane w naszym imieniu przetwarzają: Supabase (baza danych, logowanie, przechowywanie plików), Vercel (hosting), Resend (dostarczanie e-maili), Anthropic (odczyt przesłanego CV przez AI w celu wypełnienia profilu oraz tłumaczenie tekstów), Google (logowanie przez Google, Google Analytics), Telegram (powiadomienia, jeśli połączysz bota), Buy Me a Coffee (płatności) i Brevo (cotygodniowy przegląd ofert i wiadomości e-mailem — tylko jeśli się na nie zapisałeś).",
+        body: "Firmy crewingowe zarejestrowane w SeaJobs.pro widzą profile marynarzy w wyszukiwarce (chyba że ukryjesz profil) i otrzymują Twoje CV, gdy aplikujesz przez serwis. Gdy aplikujesz ze swojej skrzynki, list i CV wysyłasz sam. Dane w naszym imieniu przetwarzają: Supabase (baza danych, logowanie, przechowywanie plików), Vercel (hosting), Resend (dostarczanie e-maili), Anthropic (odczyt przesłanego CV przez AI w celu wypełnienia profilu oraz tłumaczenie tekstów), Google (logowanie przez Google, Google Analytics), Telegram (powiadomienia, jeśli połączysz bota), monobank / JSC Universal Bank (płatności, Ukraina), Buy Me a Coffee (wcześniejsze płatności) i Brevo (cotygodniowy przegląd ofert i wiadomości e-mailem — tylko jeśli się na nie zapisałeś).",
       },
       {
         title: "5. Przekazywanie danych poza Ukrainę i UE",
@@ -254,7 +254,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
   },
   ro: {
     title: "Politica de confidențialitate",
-    updated: "Ultima actualizare: 3 decembrie 2026",
+    updated: "Ultima actualizare: 8 decembrie 2026",
     intro: "Această politică explică ce date personale colectează SeaJobs.pro, de ce, cine le primește, cât timp sunt păstrate și ce drepturi ai. Se aplică marinarilor, agențiilor de crewing și vizitatorilor site-ului. SeaJobs.pro este un serviciu informativ, nu o agenție de ocupare sau de recrutare: nu angajăm și nu plasăm navigatori și nu suntem parte la niciun contract de muncă. Când aplici la un post sau o companie îți deschide profilul, acea companie primește datele tale ca operator separat și răspunde singură de modul în care le folosește.",
     sections: [
       {
@@ -263,7 +263,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "2. Ce date colectăm",
-        body: "Cont: e-mail, rol și parolă (păstrată criptat de furnizorul de autentificare) sau numele și e-mailul din Google, dacă te conectezi cu Google. Profilul și CV-ul marinarului, în măsura în care le completezi: nume, fotografie, data și locul nașterii, cetățenie, date de contact, funcție, datele pașaportului și ale carnetului de marinar, vize, datele certificatului medical, certificate și scanările lor, diplome, stagiu pe mare, limbi și fișiere CV încărcate. Profilul companiei: denumire, contacte, persoane de contact, logo și posturi, precum și licența sau documentele de înregistrare pe care o firmă le încarcă pentru a deveni Partener SeaJobs (le vede doar echipa site-ului, nu sunt publicate). Activitate: aplicări, mesaje între companii și marinari, postări și comentarii pe forum, notificări, posturi salvate și alerte, precum și id-ul contului tău Telegram, dacă conectezi botul nostru. Plăți: numele, e-mailul și suma pe care ni le transmite Buy Me a Coffee; nu vedem datele cardului. Date tehnice: adresa IP, datele browserului și ale dispozitivului, paginile vizitate. Evidența consimțământului: ce căsuțe ai bifat, când, de pe ce adresă IP și în ce limbă.",
+        body: "Cont: e-mail, rol și parolă (păstrată criptat de furnizorul de autentificare) sau numele și e-mailul din Google, dacă te conectezi cu Google. Profilul și CV-ul marinarului, în măsura în care le completezi: nume, fotografie, data și locul nașterii, cetățenie, date de contact, funcție, datele pașaportului și ale carnetului de marinar, vize, datele certificatului medical, certificate și scanările lor, diplome, stagiu pe mare, limbi și fișiere CV încărcate. Profilul companiei: denumire, contacte, persoane de contact, logo și posturi, precum și licența sau documentele de înregistrare pe care o firmă le încarcă pentru a deveni Partener SeaJobs (le vede doar echipa site-ului, nu sunt publicate). Activitate: aplicări, mesaje între companii și marinari, postări și comentarii pe forum, notificări, posturi salvate și alerte, precum și id-ul contului tău Telegram, dacă conectezi botul nostru. Plăți: suma, moneda, starea și numărul mascat al cardului pe care ni le transmite monobank (JSC Universal Bank) la plata abonamentului, iar pentru plățile anterioare numele, e-mailul și suma de la Buy Me a Coffee; nu vedem datele complete ale cardului. Date tehnice: adresa IP, datele browserului și ale dispozitivului, paginile vizitate. Evidența consimțământului: ce căsuțe ai bifat, când, de pe ce adresă IP și în ce limbă.",
       },
       {
         title: "3. De ce le folosim și pe ce temei",
@@ -271,7 +271,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "4. Cine primește datele tale",
-        body: "Agențiile de crewing înregistrate pe SeaJobs.pro văd profilurile marinarilor în căutare (dacă nu ți-ai ascuns profilul) și primesc CV-ul tău când aplici prin site. Când aplici din propria căsuță de e-mail, trimiți tu scrisoarea și CV-ul. Datele sunt prelucrate în numele nostru de: Supabase (bază de date, autentificare, stocare fișiere), Vercel (găzduire), Resend (livrare e-mail), Anthropic (citirea cu AI a CV-ului încărcat pentru completarea profilului și traducerea textelor), Google (autentificare cu Google, Google Analytics), Telegram (notificări, dacă conectezi botul), Buy Me a Coffee (plăți) și Brevo (selecția săptămânală de posturi și noutăți pe e-mail — doar dacă te-ai abonat).",
+        body: "Agențiile de crewing înregistrate pe SeaJobs.pro văd profilurile marinarilor în căutare (dacă nu ți-ai ascuns profilul) și primesc CV-ul tău când aplici prin site. Când aplici din propria căsuță de e-mail, trimiți tu scrisoarea și CV-ul. Datele sunt prelucrate în numele nostru de: Supabase (bază de date, autentificare, stocare fișiere), Vercel (găzduire), Resend (livrare e-mail), Anthropic (citirea cu AI a CV-ului încărcat pentru completarea profilului și traducerea textelor), Google (autentificare cu Google, Google Analytics), Telegram (notificări, dacă conectezi botul), monobank / JSC Universal Bank (plăți, Ucraina), Buy Me a Coffee (plăți anterioare) și Brevo (selecția săptămânală de posturi și noutăți pe e-mail — doar dacă te-ai abonat).",
       },
       {
         title: "5. Transferuri în afara Ucrainei și a UE",

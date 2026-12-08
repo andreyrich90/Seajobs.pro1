@@ -4,14 +4,24 @@
 // vacancy, company and CV pages for their lock lines, and this map — about 10 KB
 // — would otherwise ride along on every vacancy anybody opens.
 
-import { FREE_UNLOCKS_PER_WEEK, type PlanId } from "@/lib/subscription";
+import { FREE_UNLOCKS_PER_WEEK, type AnyPlanId } from "@/lib/subscription";
 
 export type SubCopy = {
   title: string;
   lede: string;
   perks: string[];
   free: string;
-  plan: Record<PlanId, string>;
+  plan: Record<AnyPlanId, string>;
+  /** The currency switch. */
+  currency: string;
+  uahHint: string;
+  /** Checkout can't be opened now (no token, or the bank refused). */
+  unavailable: string;
+  /** The bank refused this currency: pay in another one. */
+  ccyOff: string;
+  /** The old-price week. `{date}` is its last day. */
+  offerTitle: string;
+  offerBody: string;
   /** `{price}` is that plan's price per month, rounded. */
   perMonth: string;
   best: string;
@@ -24,7 +34,6 @@ export type SubCopy = {
   trouble: string;
   soon: string;
   noRenew: string;
-  /** `{email}` is the account's address. */
   payNote: string;
   legal: string;
   back: string;
@@ -43,7 +52,14 @@ export const SUB_COPY: Record<string, SubCopy> = {
       "Your CV as PDF, image and editable Word, in every fleet template",
     ],
     free: "Free without a subscription: vacancies, your profile, building and editing your CV, and {free} contact views a week, with applying.",
-    plan: { "3m": "3 months", "6m": "6 months", "12m": "12 months" },
+    plan: { "1m": "1 month", "3m": "3 months", "6m": "6 months", "12m": "12 months" },
+    currency: "Currency",
+    uahHint: "for Ukrainian cards",
+    unavailable: "Payment is temporarily unavailable. Please try again in a few minutes or write to partners@seajobs.pro.",
+    ccyOff: "Payment in this currency is not available yet — please choose another currency.",
+    offerTitle: "Your old prices — until {date}",
+    offerBody: "You started a payment earlier, so for one week the old plans are kept for you: 3 months for the price of one, 6 months and a year. After {date} the regular prices apply.",
+
     perMonth: "≈ {price} a month",
     best: "Best value",
     buy: "Subscribe",
@@ -54,7 +70,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
     trouble: "Paid and still locked? Write to partners@seajobs.pro — we will open it by hand.",
     soon: "Subscriptions open in a few days.",
     noRenew: "One payment, no auto-renewal. Paying again before it ends adds the months on top.",
-    payNote: "Pay with {email}, the address of this account — that is how the payment finds you.",
+    payNote: "You pay on monobank's secure page — by card, Apple Pay or Google Pay. The subscription opens by itself once the payment goes through.",
     legal: "We never take money for a contract, a place on board, a medical, certificates or visas. The subscription pays for the portal's tools — applying through the portal, contacts and CV files — and does not guarantee a contract. SeaJobs.pro is an information service, not an employment agency: we do not hire, do not place seafarers and do not guarantee a job. Payment does not depend on whether you are hired and is not a reward for employment.",
     back: "Back to the vacancy",
     backCv: "Back to my CV",
@@ -70,7 +86,14 @@ export const SUB_COPY: Record<string, SubCopy> = {
       "Ваше CV в PDF, картинкой и редактируемым Word во всех шаблонах флота",
     ],
     free: "Бесплатно и без подписки: вакансии, профиль, сборка и редактирование CV и {free} просмотра контактов в неделю с откликом.",
-    plan: { "3m": "3 месяца", "6m": "6 месяцев", "12m": "12 месяцев" },
+    plan: { "1m": "1 месяц", "3m": "3 месяца", "6m": "6 месяцев", "12m": "12 месяцев" },
+    currency: "Валюта",
+    uahHint: "для украинских карт",
+    unavailable: "Оплата временно недоступна. Попробуйте через несколько минут или напишите на partners@seajobs.pro.",
+    ccyOff: "Оплата в этой валюте пока недоступна — выберите другую валюту.",
+    offerTitle: "Ваши старые цены — до {date}",
+    offerBody: "Вы уже начинали оплату, поэтому на одну неделю мы сохранили для вас старые тарифы: 3 месяца по цене одного, полгода и год. После {date} действуют обычные цены.",
+
     perMonth: "≈ {price} в месяц",
     best: "Выгоднее всего",
     buy: "Оформить",
@@ -81,7 +104,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
     trouble: "Оплатили, а доступа нет? Напишите на partners@seajobs.pro — откроем вручную.",
     soon: "Подписка откроется через несколько дней.",
     noRenew: "Один платёж, без автопродления. Если оплатить ещё раз до окончания, месяцы добавятся сверху.",
-    payNote: "Оплачивайте с почты {email} — это адрес этого аккаунта, по нему оплата находит вас.",
+    payNote: "Оплата на защищённой странице monobank — картой, Apple Pay или Google Pay. Подписка откроется сама, как только платёж пройдёт.",
     legal: "Мы никогда не берём денег за контракт, место на судне, медкомиссию, сертификаты или визы. Подписка — это оплата инструментов портала: отклика через портал, контактов и файлов CV. Контракт она не гарантирует. SeaJobs.pro — информационный сервис, а не кадровое агентство: мы не нанимаем, не трудоустраиваем и не гарантируем работу. Оплата не зависит от факта трудоустройства и не является вознаграждением за трудоустройство.",
     back: "Вернуться к вакансии",
     backCv: "Вернуться к моему CV",
@@ -97,7 +120,14 @@ export const SUB_COPY: Record<string, SubCopy> = {
       "Ваше CV у PDF, картинкою та редагованим Word у всіх шаблонах флоту",
     ],
     free: "Безкоштовно і без підписки: вакансії, профіль, збірка й редагування CV та {free} перегляди контактів на тиждень з відгуком.",
-    plan: { "3m": "3 місяці", "6m": "6 місяців", "12m": "12 місяців" },
+    plan: { "1m": "1 місяць", "3m": "3 місяці", "6m": "6 місяців", "12m": "12 місяців" },
+    currency: "Валюта",
+    uahHint: "для українських карток",
+    unavailable: "Оплата тимчасово недоступна. Спробуйте за кілька хвилин або напишіть на partners@seajobs.pro.",
+    ccyOff: "Оплата в цій валюті поки недоступна — оберіть іншу валюту.",
+    offerTitle: "Ваші старі ціни — до {date}",
+    offerBody: "Ви вже починали оплату, тому на один тиждень ми зберегли для вас старі тарифи: 3 місяці за ціною одного, пів року і рік. Після {date} діють звичайні ціни.",
+
     perMonth: "≈ {price} на місяць",
     best: "Найвигідніше",
     buy: "Оформити",
@@ -108,7 +138,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
     trouble: "Оплатили, а доступу немає? Напишіть на partners@seajobs.pro — відкриємо вручну.",
     soon: "Підписка відкриється за кілька днів.",
     noRenew: "Один платіж, без автопродовження. Якщо оплатити ще раз до кінця, місяці додадуться зверху.",
-    payNote: "Оплачуйте з пошти {email} — це адреса цього акаунта, за нею оплата знаходить вас.",
+    payNote: "Оплата на захищеній сторінці monobank — карткою, Apple Pay або Google Pay. Підписка відкриється сама, щойно платіж пройде.",
     legal: "Ми ніколи не беремо грошей за контракт, місце на судні, медкомісію, сертифікати чи візи. Підписка — це оплата інструментів порталу: відгуку через портал, контактів і файлів CV. Контракт вона не гарантує. SeaJobs.pro — інформаційний сервіс, а не кадрове агентство: ми не наймаємо, не працевлаштовуємо і не гарантуємо роботу. Оплата не залежить від факту працевлаштування і не є винагородою за працевлаштування.",
     back: "Повернутися до вакансії",
     backCv: "Повернутися до мого CV",
@@ -124,7 +154,14 @@ export const SUB_COPY: Record<string, SubCopy> = {
       "Twoje CV jako PDF, obraz i edytowalny Word, we wszystkich szablonach floty",
     ],
     free: "Za darmo, bez subskrypcji: oferty, profil, tworzenie i edycja CV oraz {free} odsłony kontaktów tygodniowo z aplikowaniem.",
-    plan: { "3m": "3 miesiące", "6m": "6 miesięcy", "12m": "12 miesięcy" },
+    plan: { "1m": "1 miesiąc", "3m": "3 miesiące", "6m": "6 miesięcy", "12m": "12 miesięcy" },
+    currency: "Waluta",
+    uahHint: "dla kart ukraińskich",
+    unavailable: "Płatność jest chwilowo niedostępna. Spróbuj za kilka minut lub napisz na partners@seajobs.pro.",
+    ccyOff: "Płatność w tej walucie nie jest jeszcze dostępna — wybierz inną walutę.",
+    offerTitle: "Twoje stare ceny — do {date}",
+    offerBody: "Zacząłeś już wcześniej płatność, więc przez tydzień zachowujemy dla Ciebie stare plany: 3 miesiące w cenie jednego, pół roku i rok. Po {date} obowiązują zwykłe ceny.",
+
     perMonth: "≈ {price} miesięcznie",
     best: "Najkorzystniej",
     buy: "Wykup",
@@ -135,7 +172,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
     trouble: "Zapłacone, a nadal zablokowane? Napisz na partners@seajobs.pro — otworzymy ręcznie.",
     soon: "Subskrypcja ruszy za kilka dni.",
     noRenew: "Jedna płatność, bez automatycznego odnawiania. Zapłata przed końcem dodaje miesiące na wierzch.",
-    payNote: "Płać z adresu {email} — to adres tego konta, po nim płatność Cię znajduje.",
+    payNote: "Płacisz na bezpiecznej stronie monobank — kartą, Apple Pay lub Google Pay. Subskrypcja otworzy się sama, gdy płatność przejdzie.",
     legal: "Nigdy nie bierzemy pieniędzy za kontrakt, miejsce na statku, badania, certyfikaty ani wizy. Subskrypcja to opłata za narzędzia portalu — aplikowanie przez portal, kontakty i pliki CV — i nie gwarantuje kontraktu. SeaJobs.pro to serwis informacyjny, a nie agencja zatrudnienia: nie zatrudniamy, nie pośredniczymy w zatrudnieniu i nie gwarantujemy pracy. Opłata nie zależy od zatrudnienia i nie jest wynagrodzeniem za zatrudnienie.",
     back: "Wróć do oferty",
     backCv: "Wróć do mojego CV",
@@ -151,7 +188,14 @@ export const SUB_COPY: Record<string, SubCopy> = {
       "CV-ul tău ca PDF, imagine și Word editabil, în toate șabloanele de flotă",
     ],
     free: "Gratuit, fără abonament: posturile, profilul, crearea și editarea CV-ului și {free} vizualizări de contacte pe săptămână, cu aplicare.",
-    plan: { "3m": "3 luni", "6m": "6 luni", "12m": "12 luni" },
+    plan: { "1m": "1 lună", "3m": "3 luni", "6m": "6 luni", "12m": "12 luni" },
+    currency: "Moneda",
+    uahHint: "pentru carduri ucrainene",
+    unavailable: "Plata este temporar indisponibilă. Încearcă din nou peste câteva minute sau scrie la partners@seajobs.pro.",
+    ccyOff: "Plata în această monedă nu este încă disponibilă — alege altă monedă.",
+    offerTitle: "Prețurile tale vechi — până pe {date}",
+    offerBody: "Ai început deja o plată, așa că timp de o săptămână păstrăm pentru tine planurile vechi: 3 luni la prețul uneia, jumătate de an și un an. După {date} se aplică prețurile obișnuite.",
+
     perMonth: "≈ {price} pe lună",
     best: "Cel mai avantajos",
     buy: "Abonează-te",
@@ -162,7 +206,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
     trouble: "Ai plătit și tot e blocat? Scrie la partners@seajobs.pro — îl deschidem manual.",
     soon: "Abonamentul se deschide în câteva zile.",
     noRenew: "O singură plată, fără reînnoire automată. Dacă plătești din nou înainte de final, lunile se adaugă peste.",
-    payNote: "Plătește de pe {email}, adresa acestui cont — după ea te găsește plata.",
+    payNote: "Plătești pe pagina securizată monobank — cu cardul, Apple Pay sau Google Pay. Abonamentul se deschide singur imediat ce plata trece.",
     legal: "Nu luăm niciodată bani pentru un contract, un loc la bord, vizita medicală, certificate sau vize. Abonamentul plătește uneltele portalului — aplicarea prin portal, contacte și fișiere CV — și nu garantează un contract. SeaJobs.pro este un serviciu informativ, nu o agenție de ocupare: nu angajăm, nu plasăm navigatori și nu garantăm un loc de muncă. Plata nu depinde de angajare și nu este o remunerație pentru angajare.",
     back: "Înapoi la post",
     backCv: "Înapoi la CV-ul meu",

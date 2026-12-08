@@ -565,7 +565,7 @@ export interface Database {
         Row: {
           id: string;
           seafarer_id: string;
-          plan: "3m" | "6m" | "12m";
+          plan: "1m" | "3m" | "6m" | "12m";
           months: number;
           price_usd: number;
           email: string;
@@ -583,7 +583,7 @@ export interface Database {
         Insert: {
           id?: string;
           seafarer_id: string;
-          plan: "3m" | "6m" | "12m";
+          plan: "1m" | "3m" | "6m" | "12m";
           months: number;
           price_usd: number;
           email: string;

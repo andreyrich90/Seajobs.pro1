@@ -1,8 +1,13 @@
 import { NextResponse } from "next/server";
 import { createClient } from "@supabase/supabase-js";
-import { SUB_PLANS, isPlanId } from "@/lib/subscription";
+import {
+  CCY_CODE, DEFAULT_CURRENCY, OFFER_PLANS, SUB_PLANS, isCurrency, isOfferPlanId, isPlanId, type Currency,
+} from "@/lib/subscription";
 import { hasCvAccess, subscriptionUntil } from "@/lib/subscriptionAccess";
 import { freeState } from "@/lib/freeUnlocks";
+import { createInvoice, monoConfigured } from "@/lib/monobank";
+import { MONO_PROVIDER, settleMonoInvoice } from "@/lib/monoSettle";
+import { SITE } from "@/lib/telegramBot";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -10,11 +15,19 @@ export const dynamic = "force-dynamic";
 // The seafarer subscription, from the seafarer's side.
 //
 //   GET  → where the caller stands: active until when, whether the CV files
-//          are open (a subscription, or a Word export bought before it), and
-//          without a subscription, the free tier's week (lib/freeUnlocks.ts).
-//   POST → start a checkout for one plan: writes a pending row and returns the
-//          plan's checkout link. The payment webhook (api/billing/buymeacoffee)
-//          is what marks it paid — nothing here can.
+//          are open (a subscription, or a Word export bought before it),
+//          without a subscription the free tier's week (lib/freeUnlocks.ts),
+//          an old-price offer still running (subscription_offers), and whether
+//          a checkout can be opened now (`payable`: MONO_TOKEN is set).
+//          With ?check=1 it first asks monobank about the caller's newest open
+//          invoice and settles it (lib/monoSettle.ts) — the page polls this
+//          after a payment, so a late or lost webhook does not leave a paid
+//          seafarer locked.
+//   POST {plan, currency, offer, back, locale} → open a checkout: a pending
+//          row, then a monobank invoice for that row at the price the server
+//          reads from SUB_PLANS (or OFFER_PLANS while the caller's offer runs),
+//          and the invoice's payment page. Only the bank's answer, through
+//          settleMonoInvoice, marks it paid — nothing here can.
 //
 // The caller is re-derived from the bearer token, as everywhere.
 
@@ -30,13 +43,6 @@ function cleanSource(back: unknown): string | null {
   const path = back.trim().split(/[?#]/)[0];
   if (!path.startsWith("/") || path.startsWith("//") || path.length > 300) return null;
   return path;
-}
-
-/** The `source` column arrives with 20261104000000_subscription_source.sql;
- *  until it is run, a write that names it is retried without it, so a
- *  checkout never fails over a statistic. */
-function missingColumn(err: { code?: string; message?: string } | null): boolean {
-  return !!err && (err.code === "42703" || err.code === "PGRST204" || /source/.test(err.message ?? ""));
 }
 
 function admin() {
@@ -55,12 +61,41 @@ async function caller(req: Request) {
   return { db, user };
 }
 
+/** The end of the caller's old-price week, if it is still running. A missing
+ *  table (migration not run) reads as no offer. */
+async function activeOffer(db: NonNullable<ReturnType<typeof admin>>, seafarerId: string): Promise<string | null> {
+  const { data, error } = await db.from("subscription_offers").select("expires_at").eq("seafarer_id", seafarerId).maybeSingle();
+  if (error || !data) return null;
+  return new Date(data.expires_at as string).getTime() > Date.now() ? (data.expires_at as string) : null;
+}
+
+const LOCALES = new Set(["ru", "ua", "pl", "ro"]);
+
 export async function GET(req: Request) {
   const { db, user } = await caller(req);
   if (!db) return NextResponse.json({ ok: false, error: "Server not configured" }, { status: 503, headers: NO_STORE });
   if (!user) return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401, headers: NO_STORE });
 
-  const [until, cvAccess] = await Promise.all([subscriptionUntil(db, user.id), hasCvAccess(db, user.id)]);
+  if (new URL(req.url).searchParams.get("check") === "1" && monoConfigured()) {
+    const since = new Date(Date.now() - 2 * 86_400_000).toISOString();
+    const { data: open } = await db
+      .from("seafarer_subscriptions")
+      .select("invoice_id")
+      .eq("seafarer_id", user.id)
+      .eq("provider", MONO_PROVIDER)
+      .eq("status", "pending")
+      .not("invoice_id", "is", null)
+      .gte("created_at", since)
+      .order("created_at", { ascending: false })
+      .limit(1);
+    const invoiceId = open?.[0]?.invoice_id as string | undefined;
+    if (invoiceId) {
+      const r = await settleMonoInvoice(db, invoiceId);
+      if (!r.ok) console.error("[subscription] check", r.error);
+    }
+  }
+
+  const [until, cvAccess, offer] = await Promise.all([subscriptionUntil(db, user.id), hasCvAccess(db, user.id), activeOffer(db, user.id)]);
   const active = !!until && until.getTime() > Date.now();
   return NextResponse.json(
     {
@@ -70,6 +105,8 @@ export async function GET(req: Request) {
       cvAccess,
       email: user.email ?? null,
       free: active ? null : await freeState(db, user.id),
+      offer: offer ? { expiresAt: offer } : null,
+      payable: monoConfigured(),
     },
     { headers: NO_STORE },
   );
@@ -79,13 +116,13 @@ export async function POST(req: Request) {
   const { db, user } = await caller(req);
   if (!db) return NextResponse.json({ ok: false, error: "Server not configured" }, { status: 503 });
   if (!user) return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401 });
+  if (!monoConfigured()) return NextResponse.json({ ok: false, error: "PAYMENTS_UNAVAILABLE" }, { status: 503 });
 
-  const body = (await req.json().catch(() => null)) as { plan?: string; back?: string } | null;
-  const plan = body?.plan;
+  const body = (await req.json().catch(() => null)) as
+    | { plan?: string; currency?: string; offer?: boolean; back?: string; locale?: string }
+    | null;
   const source = cleanSource(body?.back);
-  if (!isPlanId(plan)) return NextResponse.json({ ok: false, error: "bad_plan" }, { status: 400 });
-  const { months, usd, payUrl } = SUB_PLANS[plan];
-  if (!payUrl) return NextResponse.json({ ok: false, error: "NOT_ON_SALE" }, { status: 409 });
+  const currency: Currency = isCurrency(body?.currency) ? body!.currency as Currency : DEFAULT_CURRENCY;
 
   // Seafarers only: the row hangs off seafarers.id, and a company has nothing
   // here to buy.
@@ -95,35 +132,56 @@ export async function POST(req: Request) {
   const email = user.email?.trim().toLowerCase() ?? null;
   if (!email) return NextResponse.json({ ok: false, error: "No e-mail on the account" }, { status: 400 });
 
-  // One open checkout per seafarer and plan. Reused rather than duplicated —
-  // two pending rows and the webhook marks the newer, leaving the older to
-  // look like an abandoned checkout for ever — but its time is moved to now,
-  // because the time is what matches a payment made from another mailbox.
-  const now = new Date().toISOString();
-  const { data: open } = await db
-    .from("seafarer_subscriptions")
-    .select("id")
-    .eq("seafarer_id", user.id)
-    .eq("plan", plan)
-    .is("paid_at", null)
-    .eq("status", "pending")
-    .order("created_at", { ascending: false })
-    .limit(1);
-  if (open?.length) {
-    const base = { created_at: now, email, price_usd: usd };
-    const { error: upErr } = await db.from("seafarer_subscriptions").update({ ...base, source }).eq("id", open[0].id);
-    if (missingColumn(upErr)) await db.from("seafarer_subscriptions").update(base).eq("id", open[0].id);
-    return NextResponse.json({ ok: true, id: open[0].id, payUrl });
+  // A few checkouts an hour is plenty; more is a script opening invoices.
+  const hourAgo = new Date(Date.now() - 3_600_000).toISOString();
+  const { count: recent } = await db.from("seafarer_subscriptions").select("id", { count: "exact", head: true })
+    .eq("seafarer_id", user.id).eq("provider", MONO_PROVIDER).gte("created_at", hourAgo);
+  if ((recent ?? 0) >= 10) return NextResponse.json({ ok: false, error: "TOO_MANY" }, { status: 429 });
+
+  // Which price table: the old one only while this seafarer's offer runs —
+  // decided here, whatever the browser claims.
+  const offer = body?.offer === true && !!(await activeOffer(db, user.id));
+  let plan: string, months: number, price: number;
+  if (offer && isOfferPlanId(body?.plan)) {
+    plan = body!.plan as string;
+    ({ months } = OFFER_PLANS[body!.plan as keyof typeof OFFER_PLANS]);
+    price = OFFER_PLANS[body!.plan as keyof typeof OFFER_PLANS].price[currency];
+  } else if (isPlanId(body?.plan)) {
+    plan = body!.plan as string;
+    ({ months } = SUB_PLANS[body!.plan as keyof typeof SUB_PLANS]);
+    price = SUB_PLANS[body!.plan as keyof typeof SUB_PLANS].price[currency];
+  } else {
+    return NextResponse.json({ ok: false, error: "bad_plan" }, { status: 400 });
   }
 
-  const row = { seafarer_id: user.id, plan, months, price_usd: usd, email, status: "pending" };
-  let { data, error } = await db.from("seafarer_subscriptions").insert({ ...row, source }).select("id").single();
-  if (missingColumn(error)) {
-    ({ data, error } = await db.from("seafarer_subscriptions").insert(row).select("id").single());
-  }
-  if (error) {
-    console.error("[subscription] create", error.message);
+  const row = {
+    seafarer_id: user.id, plan, months, email, status: "pending",
+    provider: MONO_PROVIDER, currency, price, price_usd: currency === "USD" ? price : null,
+    offer, source,
+  };
+  const { data, error } = await db.from("seafarer_subscriptions").insert(row).select("id").single();
+  if (error || !data) {
+    console.error("[subscription] create", error?.message);
     return NextResponse.json({ ok: false, error: "Could not start the checkout" }, { status: 500 });
   }
-  return NextResponse.json({ ok: true, id: data!.id, payUrl });
+
+  const locale = typeof body?.locale === "string" && LOCALES.has(body.locale) ? `/${body.locale}` : "";
+  const label = `SeaJobs.pro subscription, ${months} ${months === 1 ? "month" : "months"}`;
+  const inv = await createInvoice({
+    amount: Math.round(price * 100),
+    ccy: CCY_CODE[currency],
+    reference: data.id,
+    destination: label,
+    redirectUrl: `${SITE}${locale}/seafarer/subscription?paid=1${source ? `&back=${encodeURIComponent(source)}` : ""}`,
+    webHookUrl: `${SITE}/api/billing/monobank`,
+  });
+  if (!inv.ok) {
+    // An invoice that was never opened leaves nothing to pay: drop the row.
+    await db.from("seafarer_subscriptions").delete().eq("id", data.id);
+    console.error("[subscription] mono invoice", currency, inv.status, inv.error);
+    const code = inv.status === 400 && currency !== "UAH" ? "CURRENCY_UNAVAILABLE" : "PAYMENTS_UNAVAILABLE";
+    return NextResponse.json({ ok: false, error: code, detail: inv.error }, { status: 502 });
+  }
+  await db.from("seafarer_subscriptions").update({ invoice_id: inv.data.invoiceId }).eq("id", data.id);
+  return NextResponse.json({ ok: true, id: data.id, payUrl: inv.data.pageUrl });
 }

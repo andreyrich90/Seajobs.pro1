@@ -137,7 +137,7 @@ export default async function CvBuilderPage({
           >
             {c.ctaPrimary} <ArrowRight size={15} />
           </Link>
-          <p className="sr-only">{SUB_PLANS[SUB_FROM].usd.toFixed(2)} USD</p>
+          <p className="sr-only">{SUB_PLANS[SUB_FROM].price.EUR.toFixed(2)} EUR</p>
         </section>
 
         {/* FAQ — mirrored into the JSON-LD above */}
