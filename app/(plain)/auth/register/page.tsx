@@ -415,8 +415,8 @@ export default function RegisterPage() {
                       <label className="flex flex-col gap-1.5 text-sm font-semibold text-foam">{oc.contact} *
                         <input className={coInput} value={co.contact} onChange={setCoField("contact")} placeholder={oc.contactPh} maxLength={120} required disabled={loading} />
                       </label>
-                      <fieldset className="flex flex-col gap-3 rounded-xl border border-white/10 bg-navy2/60 p-4">
-                        <legend className="px-1 text-sm font-semibold text-foam">{oc.oneOfTitle} *</legend>
+                      <div role="group" aria-labelledby="co-one-of" className="flex flex-col gap-3 rounded-xl border border-white/10 bg-navy2/60 p-4">
+                        <p id="co-one-of" className="text-sm font-semibold leading-snug text-foam">{oc.oneOfTitle} *</p>
                         <label className="flex flex-col gap-1.5 text-xs font-semibold text-mist">{oc.website}
                           <input className={coInput} value={co.website} onChange={setCoField("website")} placeholder="https://" maxLength={200} disabled={loading} />
                         </label>
@@ -426,7 +426,7 @@ export default function RegisterPage() {
                         <label className="flex flex-col gap-1.5 text-xs font-semibold text-mist">{oc.social}
                           <input className={coInput} value={co.social} onChange={setCoField("social")} placeholder="https://linkedin.com/company/…" maxLength={200} disabled={loading} />
                         </label>
-                      </fieldset>
+                      </div>
                       <label className="flex flex-col gap-1.5 text-sm font-semibold text-foam">{oc.about} *
                         <textarea className={`${coInput} min-h-[96px]`} value={co.about} onChange={setCoField("about")} placeholder={oc.aboutPh} maxLength={2000} required disabled={loading} />
                       </label>
