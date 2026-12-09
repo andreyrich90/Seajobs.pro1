@@ -19,6 +19,7 @@ import type { HomeReach } from "@/lib/homeReach";
 import { heroReachLine } from "@/lib/heroReachCopy";
 import type { SignupPulse as Pulse } from "@/lib/signupPulse";
 import type { SalaryStats } from "@/lib/salaryStats";
+import HomeSalaries from "@/components/HomeSalaries";
 import { FAQ_SEAFARERS } from "@/lib/faq";
 import { NEWS } from "@/lib/data";
 import { useLang } from "@/components/LangProvider";
@@ -299,13 +300,12 @@ export default function HomeClient({
             )}
           </div>
 
-          {/* Right column — the CV builder, the thing a seafarer can do here besides apply.
-              Desktop only, like the salary widget it replaced: the hero has to
-              stay short on a phone, and both pages are in the menu anyway.
-              The salary comparison did not disappear — it keeps its own page and
-              is linked from under the tiles, because /salaries is a landing page
-              Google crawls and dropping every link to it would cost more than
-              the space it took. */}
+          {/* Right column — the CV builder, the thing a seafarer can do here besides apply,
+              and under it a compact salary block (HomeSalaries: one typical range
+              per rank, from the stats the page already embeds) that links to the
+              full rank × fleet table on /salaries, a landing page Google crawls.
+              Desktop only: the hero has to stay short on a phone, and both pages
+              are in the menu anyway. */}
           <div className="relative hidden min-w-0 lg:block">
             <div className="flex flex-col gap-4">
               {([
@@ -339,15 +339,7 @@ export default function HomeClient({
               ))}
 
               {salaryStats.hasData && (
-                <Link
-                  href="/salaries"
-                  className="flex items-center justify-between gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-semibold text-mist transition hover:border-brass/40 hover:text-brassInk"
-                >
-                  <span className="flex items-center gap-2">
-                    <TrendingUp size={15} /> {tiles.salaries}
-                  </span>
-                  <ArrowRight size={15} />
-                </Link>
+                <HomeSalaries stats={salaryStats} lang={lang} moreLabel={tiles.salaries} />
               )}
             </div>
           </div>
