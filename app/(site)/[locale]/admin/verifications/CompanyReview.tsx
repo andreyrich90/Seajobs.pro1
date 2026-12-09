@@ -3,10 +3,11 @@
 import { useCallback, useEffect, useState } from "react";
 import { Building2, Check, X, Mail, Trash2 } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
+import { isFreeMail } from "@/lib/freeMail";
 
-// "Новые компании" on /admin/verifications: companies on a free mailbox wait
-// here after the onboarding form (api/admin/company-access). Approving opens
-// seafarer search and messages; the company hears it in the bell and by mail.
+// "Новые компании" on /admin/verifications: every new company waits here
+// after the onboarding form (api/admin/company-access). Approving opens
+// publishing and seafarer search; the company hears it in the bell and by mail.
 // Below: empty company accounts — a reminder first, deletion only after 30
 // days and a week after the reminder.
 
@@ -102,8 +103,8 @@ export default function CompanyReview() {
         <Building2 size={16} className="text-brassInk" /> Новые компании на проверке ({pending.length})
       </h2>
       <p className="mt-1 text-sm text-mist">
-        Компании с бесплатной почтой (Gmail, Ukr.net…) после анкеты ждут здесь. Пока не одобрены, они могут только готовить
-        вакансии (неактивные) — публикация, поиск моряков и переписка откроются после «Одобрить». Компании с корпоративной почтой одобряются сами.
+        Каждая новая компания после анкеты ждёт здесь. Пока не одобрена, она может только готовить
+        вакансии (неактивные) — публикация и поиск моряков откроются после «Одобрить».
       </p>
 
       {msg && <p className="mt-3 text-sm text-foam">{msg}</p>}
@@ -117,7 +118,7 @@ export default function CompanyReview() {
               <span className="text-xs text-mist">{when(c.onboarded_at)}</span>
             </div>
             <div className="mt-2 grid gap-1 text-sm text-foam sm:grid-cols-2">
-              <span>✉️ {c.email ?? "—"}</span>
+              <span>✉️ {c.email ?? "—"}{isFreeMail(c.email) && <span className="ml-2 rounded bg-coral/15 px-1.5 py-0.5 text-xs text-coral">публичная почта</span>}</span>
               <span>📞 {c.phones?.[0] ?? "—"}</span>
               <span>👤 {c.contact_person ?? "—"}</span>
               {c.registry_no && <span>📄 {c.registry_no}</span>}

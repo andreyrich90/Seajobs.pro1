@@ -12,9 +12,9 @@ import { onboardingCopy } from "@/lib/companyOnboardingCopy";
 //   CompanyOnboarding — the form a company fills before its cabinet opens
 //     (api/company/onboarding), with "I'm a seafarer" for someone who picked
 //     the wrong role (api/account/switch-role).
-//   ReviewNotice — a company on a free mailbox waits for an admin; seafarer
-//     search and messages stay closed until then. The database enforces the
-//     messages (20261209000000_company_onboarding.sql); this is the words.
+//   ReviewNotice — a new company waits for an admin; publishing
+//     and seafarer search stay closed until then. The database enforces the
+//     publishing (20261209000000_company_onboarding.sql); this is the words.
 
 export type Draft = {
   name: string; country: string; phone: string; contact: string;

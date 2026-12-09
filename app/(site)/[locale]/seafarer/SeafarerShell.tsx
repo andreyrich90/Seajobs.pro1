@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { useRouter as useNextRouter } from "next/navigation";
 import { Link, usePathname } from "@/i18n/navigation";
 import {
-  Anchor, LayoutDashboard, User, Award, Ship, FileText, LogOut, Menu, X, Globe, Send, Bookmark, MessageCircle, Search, Star, ShieldCheck,
+  Anchor, LayoutDashboard, User, Award, Ship, FileText, LogOut, Menu, X, Globe, Send, Bookmark, Search, Star, ShieldCheck,
 } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
 import { useLang } from "@/components/LangProvider";
@@ -22,7 +22,6 @@ const NAV_KEYS = [
   { key: "cab_cv",           href: "/seafarer/cv",           icon: FileText },
   { key: "cab_applications", href: "/seafarer/applications", icon: Send },
   { key: "cab_subscription", href: "/seafarer/subscription", icon: Star },
-  { key: "cab_messages",     href: "/seafarer/messages",     icon: MessageCircle },
   { key: "cab_saved",        href: "/seafarer/saved",        icon: Bookmark },
 ];
 

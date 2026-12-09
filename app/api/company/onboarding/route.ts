@@ -12,10 +12,11 @@ export const dynamic = "force-dynamic";
 //          cabinet shows: the form, the "under review" notice, or nothing.
 //   POST → the onboarding form. Saved with the service role, because the
 //          review fields are closed to the browser (guard_company_access).
-//          A company on its own domain is approved at once; one on a free
-//          mailbox (lib/freeMail.ts) is pending — no publishing, seafarer
-//          search or messages until approved — and the admin chats are told.
-//          A company already approved stays approved when it re-submits.
+//          Every new company is pending (the owner's rule, 9 December 2026):
+//          no publishing and no seafarer search until an admin approves it,
+//          and the admin chats are told. A free mailbox (lib/freeMail.ts) is
+//          only flagged in that message. A company already approved stays
+//          approved when it re-submits.
 //
 // The caller is re-derived from the bearer token.
 
@@ -84,9 +85,9 @@ export async function POST(req: Request) {
   const { data: existing } = await sb.from("companies")
     .select("phones, crew_managers, access_status, onboarded_at").eq("id", user.id).maybeSingle();
   const free = isFreeMail(user.email);
-  // Approved stays approved (grandfathered or decided by an admin); a new row
-  // can only be pending here, since the browser cannot set the field.
-  const status = existing?.access_status === "approved" ? "approved" : free ? "pending" : "approved";
+  // Approved stays approved (grandfathered or decided by an admin); everyone
+  // else waits for an admin, whatever their mailbox.
+  const status = existing?.access_status === "approved" ? "approved" : "pending";
   const phones = [f.phone, ...((existing?.phones as string[] | null) ?? []).filter((p) => p.trim() && p.trim() !== f.phone)];
   const managers = (existing?.crew_managers as unknown[] | null)?.length
     ? existing!.crew_managers
@@ -119,10 +120,10 @@ export async function POST(req: Request) {
       await tgSendAdmins([
         "🏢 <b>Нова компанія на перевірці</b>", "",
         `<b>${esc(f.name)}</b> — ${esc(f.country)}`,
-        `✉️ ${esc(user.email ?? "")}`, `📞 ${esc(f.phone)}`, `👤 ${esc(f.contact)}`,
+        `✉️ ${esc(user.email ?? "")}${free ? " (публічна пошта)" : ""}`, `📞 ${esc(f.phone)}`, `👤 ${esc(f.contact)}`,
         line("🌐 Сайт", f.website), line("📄 Реєстр/ліцензія", f.registry), line("🔗 Сторінка", f.social), "",
         esc(f.about.slice(0, 500)), "",
-        "Поки не схвалите, компанія може лише готувати вакансії (неактивні): публікація, пошук моряків і листування закриті.",
+        "Поки не схвалите, компанія може лише готувати вакансії (неактивні): публікація й пошук моряків закриті.",
       ].filter((l) => l !== null).join("\n"), { buttonText: "Перевірити в адмінці", buttonUrl: `${SITE}/admin/verifications#companies` });
     } catch (e) {
       console.error("[onboarding] telegram", e instanceof Error ? e.message : e);

@@ -138,7 +138,7 @@ const DESC_UI: Record<string, { hint: string; error: string }> = {
 // a seafarer plans around it first. "ASAP" fills in today. The database
 // trigger `vacancy_requires_joining_date` holds the same line for a hand-made
 // REST call; imported vacancies are not affected.
-// While a company on a free mailbox is under review (companies.access_status,
+// While a company is under review (companies.access_status,
 // 20261209000000_company_onboarding.sql) it may write vacancies but not
 // publish them; the database refuses an active one with company_review_pending.
 const REVIEW_UI: Record<string, string> = {

@@ -9,10 +9,11 @@
 --      opens. api/company/onboarding writes it with the service role and sets
 --      onboarded_at.
 --   2. A company on a free mailbox is 'pending' until an admin approves it: it
---      may write vacancies but not publish them (they stay inactive), may not
---      start a conversation or send a message (the triggers below), and the
---      cabinet hides the seafarer search. A company on its own domain is
---      'approved' at once.
+--      may write vacancies but not publish them (they stay inactive, the
+--      trigger below), and the cabinet hides the seafarer search. A company
+--      on its own domain is 'approved' at once.
+--   3. The company-seafarer chat is retired: nobody but the service role
+--      may add a conversation or a message (trg_chat_closed).
 --
 -- Existing companies with a name are grandfathered: approved and onboarded.
 -- Idempotent and ASCII only.
@@ -91,55 +92,43 @@ as $$
      and not exists (select 1 from companies c where c.id = uid and c.access_status = 'approved');
 $$;
 
--- A company under review may not open a conversation...
-create or replace function public.block_unapproved_company_conversation()
-returns trigger
-language plpgsql
-security definer
-set search_path = public
-as $$
-begin
-  if coalesce(auth.role(), '') = 'service_role' or coalesce(public.is_admin(), false) then
-    return new;
-  end if;
-  if new.company_id = (select auth.uid()) and public.company_not_approved(new.company_id) then
-    raise exception 'company_review_pending' using errcode = 'P0001';
-  end if;
-  return new;
-end;
-$$;
-
+-- The company-seafarer chat is retired (9 December 2026, the owner's
+-- decision): its pages are gone, so nobody opens a conversation or writes a
+-- message any more. The tables and their 15 old messages stay; only the
+-- service role may add a row. The review triggers this file first carried on
+-- these tables are dropped in favour of this one.
 drop trigger if exists trg_block_unapproved_company_conversation on public.conversations;
-create trigger trg_block_unapproved_company_conversation
-  before insert on public.conversations
-  for each row execute function public.block_unapproved_company_conversation();
+drop trigger if exists trg_block_unapproved_company_message on public.chat_messages;
+drop function if exists public.block_unapproved_company_conversation();
+drop function if exists public.block_unapproved_company_message();
 
--- ...nor send a message in one. Seafarers are untouched.
-create or replace function public.block_unapproved_company_message()
+create or replace function public.chat_closed()
 returns trigger
 language plpgsql
 security definer
 set search_path = public
 as $$
 begin
-  if coalesce(auth.role(), '') = 'service_role' or coalesce(public.is_admin(), false) then
+  if coalesce(auth.role(), '') = 'service_role' then
     return new;
   end if;
-  if public.company_not_approved(new.sender_id) then
-    raise exception 'company_review_pending' using errcode = 'P0001';
-  end if;
-  return new;
+  raise exception 'chat_closed' using errcode = 'P0001';
 end;
 $$;
 
-drop trigger if exists trg_block_unapproved_company_message on public.chat_messages;
-create trigger trg_block_unapproved_company_message
-  before insert on public.chat_messages
-  for each row execute function public.block_unapproved_company_message();
+drop trigger if exists trg_chat_closed on public.conversations;
+create trigger trg_chat_closed
+  before insert on public.conversations
+  for each row execute function public.chat_closed();
 
--- ...nor publish a vacancy: one it writes stays inactive until it is
--- approved. Only the company's own account is stopped; imports (no company
--- account behind them), the service role and admins pass.
+drop trigger if exists trg_chat_closed on public.chat_messages;
+create trigger trg_chat_closed
+  before insert on public.chat_messages
+  for each row execute function public.chat_closed();
+
+-- A company under review may not publish a vacancy: one it writes stays
+-- inactive until it is approved. Only the company's own account is stopped;
+-- imports (no company account behind them), the service role and admins pass.
 create or replace function public.block_unapproved_company_vacancy()
 returns trigger
 language plpgsql
@@ -165,5 +154,6 @@ create trigger trg_block_unapproved_company_vacancy
   for each row execute function public.block_unapproved_company_vacancy();
 
 revoke execute on function public.company_not_approved(uuid) from anon;
+revoke execute on function public.chat_closed() from anon, authenticated;
 
 notify pgrst, 'reload schema';

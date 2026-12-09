@@ -1,6 +1,6 @@
-// Is this a free public mailbox (Gmail, Ukr.net, Yahoo…)? A company that signs
-// up with one is reviewed by an admin before it may search seafarers or write
-// to them (see api/company/onboarding); a company on its own domain is not.
+// Is this a free public mailbox (Gmail, Ukr.net, Yahoo…)? Every new company is
+// reviewed by an admin (api/company/onboarding); a free mailbox is only a flag
+// the admin sees in the Telegram notice and on /admin/verifications.
 //
 // FREE_PROVIDERS (lib/companyName.ts) is the shared core; the rest are the
 // regional providers crewing companies and seafarers actually use, and the

@@ -122,7 +122,7 @@ const C: Record<Lang, Copy> = {
     afterSub: "Nothing disappears into a void — every application stays visible to you.",
     afterPoints: [
       { t: "Track the status", d: "Every application is in your dashboard. For companies with an account you see pending, viewed, accepted or rejected and get a notification when it changes; a letter from your own mailbox stays in your list, and the agency answers to your e-mail." },
-      { t: "Answer messages", d: "Companies with an account can write to you through the platform; agencies you wrote to from your mailbox reply to your e-mail directly. Either way the answer comes to you, not to a middleman." },
+      { t: "Keep an eye on your e-mail and phone", d: "Companies with an account contact you by the phone or e-mail in your CV; agencies you wrote to from your mailbox reply to your e-mail directly. Either way the answer comes to you, not to a middleman." },
       { t: "Keep the profile fresh", d: "Renew a certificate, finish a contract, change your readiness date — update it once and every future application carries the new version." },
     ],
 
@@ -193,7 +193,7 @@ const C: Record<Lang, Copy> = {
     afterSub: "Ничего не пропадает в пустоту — каждый отклик остаётся у вас перед глазами.",
     afterPoints: [
       { t: "Следите за статусом", d: "Все отклики — в вашем кабинете. У компаний с кабинетом видно: ожидает, просмотрен, принят или отклонён, и при изменении приходит уведомление; письмо со своей почты остаётся в вашем списке, а крюинг отвечает вам на e-mail." },
-      { t: "Отвечайте на сообщения", d: "Компании с кабинетом пишут вам через портал; крюинги, которым вы написали со своей почты, отвечают вам на e-mail. В обоих случаях ответ приходит вам, а не посреднику." },
+      { t: "Следите за почтой и телефоном", d: "Компании с кабинетом связываются с вами по телефону или e-mail из вашего CV; крюинги, которым вы написали со своей почты, отвечают вам на e-mail. В обоих случаях ответ приходит вам, а не посреднику." },
       { t: "Держите профиль актуальным", d: "Продлили сертификат, закончили контракт, изменилась дата готовности — обновите один раз, и все будущие отклики уйдут уже с новой версией." },
     ],
 
@@ -264,7 +264,7 @@ const C: Record<Lang, Copy> = {
     afterSub: "Ніщо не зникає в порожнечу — кожен відгук лишається у вас перед очима.",
     afterPoints: [
       { t: "Стежте за статусом", d: "Усі відгуки — у вашому кабінеті. У компаній з кабінетом видно: очікує, переглянуто, прийнято чи відхилено, а при зміні надходить сповіщення; лист зі своєї пошти залишається у вашому списку, а крюїнг відповідає вам на e-mail." },
-      { t: "Відповідайте на повідомлення", d: "Компанії з кабінетом пишуть вам через портал; крюїнги, яким ви написали зі своєї пошти, відповідають вам на e-mail. В обох випадках відповідь приходить вам, а не посереднику." },
+      { t: "Стежте за поштою й телефоном", d: "Компанії з кабінетом зв’язуються з вами за телефоном або e-mail із вашого CV; крюїнги, яким ви написали зі своєї пошти, відповідають вам на e-mail. В обох випадках відповідь приходить вам, а не посереднику." },
       { t: "Тримайте профіль актуальним", d: "Продовжили сертифікат, завершили контракт, змінилася дата готовності — оновіть один раз, і всі майбутні відгуки підуть уже з новою версією." },
     ],
 
@@ -335,7 +335,7 @@ const C: Record<Lang, Copy> = {
     afterSub: "Nic nie znika w próżni — każda aplikacja pozostaje widoczna dla Ciebie.",
     afterPoints: [
       { t: "Śledź status", d: "Wszystkie aplikacje są w Twoim panelu. U firm z kontem widać: oczekuje, wyświetlona, przyjęta lub odrzucona, a przy zmianie przychodzi powiadomienie; list z własnej poczty zostaje na Twojej liście, a agencja odpowiada na Twój e-mail." },
-      { t: "Odpowiadaj na wiadomości", d: "Firmy z kontem piszą do Ciebie przez portal; agencje, do których napisałeś ze swojej poczty, odpowiadają na Twój e-mail. W obu przypadkach odpowiedź trafia do Ciebie, a nie do pośrednika." },
+      { t: "Pilnuj poczty i telefonu", d: "Firmy z kontem kontaktują się z Tobą telefonicznie lub e-mailem z Twojego CV; agencje, do których napisałeś ze swojej poczty, odpowiadają na Twój e-mail. W obu przypadkach odpowiedź trafia do Ciebie, a nie do pośrednika." },
       { t: "Utrzymuj profil aktualny", d: "Przedłużyłeś certyfikat, skończyłeś kontrakt, zmieniła się data gotowości — zaktualizuj raz, a wszystkie przyszłe aplikacje pójdą już z nową wersją." },
     ],
 
@@ -406,7 +406,7 @@ const C: Record<Lang, Copy> = {
     afterSub: "Nimic nu dispare în gol — fiecare aplicare rămâne vizibilă pentru tine.",
     afterPoints: [
       { t: "Urmărește statusul", d: "Toate aplicările sunt în contul tău. La companiile cu cont vezi: în așteptare, văzută, acceptată sau respinsă și primești o notificare la schimbare; o scrisoare de pe e-mailul tău rămâne în lista ta, iar agenția îți răspunde pe e-mail." },
-      { t: "Răspunde la mesaje", d: "Companiile cu cont îți scriu prin platformă; agențiile cărora le-ai scris de pe e-mail îți răspund pe e-mail. În ambele cazuri răspunsul vine la tine, nu la un intermediar." },
+      { t: "Urmărește e-mailul și telefonul", d: "Companiile cu cont te contactează la telefonul sau e-mailul din CV; agențiile cărora le-ai scris de pe e-mail îți răspund pe e-mail. În ambele cazuri răspunsul vine la tine, nu la un intermediar." },
       { t: "Ține profilul actualizat", d: "Ai reînnoit un certificat, ai terminat un contract, ți s-a schimbat data disponibilității — actualizează o dată și toate aplicările viitoare pleacă cu noua versiune." },
     ],
 

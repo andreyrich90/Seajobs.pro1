@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { useRouter as useNextRouter } from "next/navigation";
 import { Link, usePathname } from "@/i18n/navigation";
-import { Anchor, LayoutDashboard, Building2, Briefcase, LogOut, Menu, X, Globe, Users, MessageCircle, ShieldCheck } from "lucide-react";
+import { Anchor, LayoutDashboard, Building2, Briefcase, LogOut, Menu, X, Globe, Users, ShieldCheck } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
 import { useLang } from "@/components/LangProvider";
 import { useT } from "@/components/DictProvider";
@@ -18,7 +18,6 @@ const NAV_KEYS = [
   { key: "cab_company_profile", href: "/company/profile",      icon: Building2 },
   { key: "cab_vacancies",       href: "/company/vacancies",    icon: Briefcase },
   { key: "cab_applicants",      href: "/company/applications", icon: Users },
-  { key: "cab_messages",        href: "/company/messages",     icon: MessageCircle },
   { key: "cab_partner",         href: "/company/verification", icon: ShieldCheck },
 ];
 
@@ -92,9 +91,9 @@ export default function CompanyShell({ children }: { children: React.ReactNode }
   if (gate && !gate.onboarded) {
     return <CompanyOnboarding lang={lang} draft={gate.draft} onDone={() => void loadGate()} onLogout={() => void handleLogout()} />;
   }
-  // Under review (free mailbox) or rejected: seafarer search and messages closed.
+  // Under review or rejected: seafarer search closed.
   const locked = !!gate && gate.status !== "approved";
-  const lockedPage = locked && (pathname.startsWith("/company/seafarers") || pathname.startsWith("/company/messages"));
+  const lockedPage = locked && pathname.startsWith("/company/seafarers");
 
   const sidebar = (
     <aside className="flex h-full w-64 flex-col bg-deep border-r border-white/10">

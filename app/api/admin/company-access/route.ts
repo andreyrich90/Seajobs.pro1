@@ -12,8 +12,8 @@ export const maxDuration = 120;
 
 // New companies, from the admin's side (/admin/verifications, "Новые компании").
 //
-//   GET                             — companies waiting for review (free
-//                                     mailbox, onboarding filled), and the
+//   GET                             — companies waiting for review (every
+//                                     new one, onboarding filled), and the
 //                                     count of empty company accounts.
 //   POST {action:"decide", id, decision:"approve"|"reject", note}
 //                                   — sets companies.access_status, tells the
@@ -158,7 +158,7 @@ export async function POST(req: Request) {
       user_id: id,
       type: approve ? "company_access_approved" : "company_access_rejected",
       title: approve ? "Your company is approved" : "We could not confirm your company",
-      body: approve ? "Publishing vacancies, seafarer search and messages are open." : note ? `Reason: ${note}` : null,
+      body: approve ? "Publishing vacancies and seafarer search are open." : note ? `Reason: ${note}` : null,
       link: approve ? "/company/dashboard" : "/company/profile",
     });
     let mailed = false;

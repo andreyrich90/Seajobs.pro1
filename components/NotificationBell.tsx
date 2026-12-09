@@ -66,7 +66,7 @@ function localize(n: Notification, lang: Lang): { title: string; body: string | 
   }
   if (n.type === "company_access_approved" && lang !== "en") {
     const title = { ua: "Вашу компанію схвалено", pl: "Twoja firma została zatwierdzona", ru: "Ваша компания одобрена", ro: "Compania ta a fost aprobată" }[lang];
-    const b = { ua: "Публікацію вакансій, пошук моряків і листування відкрито.", pl: "Publikacja ofert, wyszukiwarka marynarzy i wiadomości są otwarte.", ru: "Публикация вакансий, поиск моряков и переписка открыты.", ro: "Publicarea posturilor, căutarea de marinari și mesajele sunt deschise." }[lang];
+    const b = { ua: "Публікацію вакансій і пошук моряків відкрито.", pl: "Publikacja ofert i wyszukiwarka marynarzy są otwarte.", ru: "Публикация вакансий и поиск моряков открыты.", ro: "Publicarea posturilor și căutarea de marinari sunt deschise." }[lang];
     return { title, body: b };
   }
   if (n.type === "company_access_rejected" && lang !== "en") {
@@ -84,13 +84,6 @@ function localize(n: Notification, lang: Lang): { title: string; body: string | 
   const body = n.body ?? "";
 
   const quoted = body.match(/"([^"]+)"/)?.[1] ?? "";
-
-  if (n.type === "new_message") {
-    const who = body.replace(/ sent you a message$/, "");
-    const title = { ua: "Нове повідомлення", pl: "Nowa wiadomość", ru: "Новое сообщение", ro: "Mesaj nou" }[lang];
-    const b = { ua: `${who} надіслав вам повідомлення`, pl: `${who} wysłał Ci wiadomość`, ru: `${who} отправил вам сообщение`, ro: `${who} ți-a trimis un mesaj` }[lang];
-    return { title, body: b };
-  }
 
   if (n.type === "application_received") {
     const who = body.match(/^(.+?) applied for/)?.[1] ?? "";
@@ -139,6 +132,9 @@ export default function NotificationBell({ placement = "down-right" }: { placeme
     const { data } = await supabase
       .from("notifications")
       .select("id, type, title, body, link, is_read, created_at")
+      // Chat notifications from before the chat was removed point at pages
+      // that no longer exist.
+      .neq("type", "new_message")
       .order("created_at", { ascending: false })
       .limit(20);
 
