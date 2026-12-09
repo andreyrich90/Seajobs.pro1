@@ -40,7 +40,7 @@ const getSalaryData = unstable_cache(
     const rows = data as unknown as StatVacancy[];
     return { stats: computeSalaryStats(rows), index: computeSalaryIndex(rows) };
   },
-  ["salary-stats-v2"],
+  ["salary-stats-v3"],
   { revalidate: 900, tags: ["salary-stats"] }
 );
 

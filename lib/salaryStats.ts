@@ -209,10 +209,19 @@ export type StatVacancy = {
 
 export type Cell = { from: number; to: number; count: number } | null;
 export type StatRow = { slug: string; names: Record<Lang, string>; cells: Record<string, Cell> };
+/**
+ * One rank across every monthly-paid fleet, for the home page's salary block:
+ * the lowest, the median and the highest figure among the live postings, EUR
+ * per month. Unlike the table's cells, nothing is averaged, so the highest
+ * real offer (an LNG Master at $24,850) shows as it is.
+ */
+export type RankSummary = { slug: string; names: Record<Lang, string>; min: number; median: number; max: number; count: number };
+
 export type SalaryStats = {
   vessels: VesselCol[];
   officers: StatRow[];
   ratings: StatRow[];
+  summary?: { officers: RankSummary[]; ratings: RankSummary[] };
   currency: string;
   hasData: boolean;
 };
@@ -493,6 +502,50 @@ export function computeSalaryIndex(all: StatVacancy[]): SalaryIndex {
   return { rows: buildRows(RANK_LANDINGS, usable, CONTEXT_VESSELS) };
 }
 
+// The home page's per-rank summary. Day-rate fleets (offshore and the like)
+// and day-rate postings are left out: their 30-day equivalent is pay while
+// onboard on an equal-time rotation, not a monthly wage. Each posting counts
+// once, whatever fleets it names; its figures pass the rank's band, so a typo
+// or an unconverted currency (277,078 RUB as a Chief Officer's wage) is not
+// the "highest salary". The median is over each posting's midpoint.
+const MIN_SUMMARY_SAMPLE = 3;
+
+function summarise(ranks: RankLanding[], vacancies: StatVacancy[]): RankSummary[] {
+  const out: RankSummary[] = [];
+  for (const r of ranks) {
+    const band = bandFor(r.slug);
+    const lows: number[] = [], highs: number[] = [], mids: number[] = [];
+    for (const v of vacancies) {
+      if (v.salary_period === "day") continue;
+      if (vesselKeysOf(v).some((k) => DAY_RATE_FLEETS.has(k))) continue;
+      // A barge is not a ship: "Barge Master" on a power-generation barge at
+      // $30,000 is a plant manager's pay, and a jack-up barge's $1,540 is a
+      // day rate stored as monthly. Either would become a Master's extreme.
+      if (/barge/i.test(`${v.rank ?? ""} ${v.vessel_type ?? ""} ${v.title ?? ""}`)) continue;
+      if (!rankMatches(v.rank, r)) continue;
+      const pts: number[] = [];
+      for (const raw of [v.salary_from, v.salary_to]) {
+        if (raw == null) continue;
+        const x = toEur(monthlyEquivalent(raw, v.salary_period), v.currency);
+        if (x >= band.min && x <= band.max) pts.push(x);
+      }
+      if (!pts.length) continue;
+      const lo = Math.min(...pts), hi = Math.max(...pts);
+      lows.push(lo); highs.push(hi); mids.push((lo + hi) / 2);
+    }
+    if (mids.length < MIN_SUMMARY_SAMPLE) continue;
+    mids.sort((a, b) => a - b);
+    const m = mids.length >> 1;
+    const median = mids.length % 2 ? mids[m] : (mids[m - 1] + mids[m]) / 2;
+    out.push({
+      slug: r.slug, names: r.names,
+      min: round(Math.min(...lows)), median: round(median), max: round(Math.max(...highs)),
+      count: mids.length,
+    });
+  }
+  return out;
+}
+
 /** Average from/to salaries per rank × vessel, normalised to EUR/month. */
 export function computeSalaryStats(all: StatVacancy[]): SalaryStats {
   // Any vacancy with a salary counts — every currency is converted to EUR.
@@ -502,5 +555,9 @@ export function computeSalaryStats(all: StatVacancy[]): SalaryStats {
   const hasData =
     officers.some((r) => Object.values(r.cells).some(Boolean)) ||
     ratings.some((r) => Object.values(r.cells).some(Boolean));
-  return { vessels: SALARY_VESSELS, officers, ratings, currency: "EUR", hasData };
+  const summary = {
+    officers: summarise(pickRanks(OFFICER_SLUGS), usable),
+    ratings: summarise(pickRanks(RATING_SLUGS), usable),
+  };
+  return { vessels: SALARY_VESSELS, officers, ratings, summary, currency: "EUR", hasData };
 }
