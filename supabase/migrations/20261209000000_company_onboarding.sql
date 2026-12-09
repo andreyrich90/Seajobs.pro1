@@ -8,10 +8,9 @@
 --      website / registry number / social page, about) before its cabinet
 --      opens. api/company/onboarding writes it with the service role and sets
 --      onboarded_at.
---   2. A company on a free mailbox is 'pending' until an admin approves it: it
---      may write vacancies but not publish them (they stay inactive, the
---      trigger below), and the cabinet hides the seafarer search. A company
---      on its own domain is 'approved' at once.
+--   2. Every new company is 'pending' until an admin approves it: it may
+--      write vacancies but not publish them (they stay inactive, the trigger
+--      below), and the cabinet hides the seafarer search.
 --   3. The company-seafarer chat is retired: nobody but the service role
 --      may add a conversation or a message (trg_chat_closed).
 --
