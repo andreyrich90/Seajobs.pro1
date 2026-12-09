@@ -10,6 +10,8 @@ export const dynamic = "force-dynamic";
 //
 //   GET  → { onboarded, status, note } for the caller's company — what the
 //          cabinet shows: the form, the "under review" notice, or nothing.
+//          On the first visit it saves the details a company typed on the
+//          register page (user_metadata.company), as POST would.
 //   POST → the onboarding form. Saved with the service role, because the
 //          review fields are closed to the browser (guard_company_access).
 //          Every new company is pending (the owner's rule, 9 December 2026):
@@ -47,9 +49,18 @@ export async function GET(req: Request) {
   if (!sb) return NextResponse.json({ ok: false, error: "Server not configured" }, { status: 503, headers: NO_STORE });
   if (!user) return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401, headers: NO_STORE });
   if (role !== "company") return NextResponse.json({ ok: true, company: false }, { headers: NO_STORE });
-  const { data } = await sb.from("companies")
-    .select("name, location, phones, contact_person, website, registry_no, social_url, description, onboarded_at, access_status, access_note")
-    .eq("id", user.id).maybeSingle();
+  const pick = "name, location, phones, contact_person, website, registry_no, social_url, description, onboarded_at, access_status, access_note";
+  let { data } = await sb.from("companies").select(pick).eq("id", user.id).maybeSingle();
+  // A company that registered with e-mail and password typed its details on
+  // the register page; they wait in the account's metadata until there is a
+  // session. Saved here on the first visit, so the form is not asked twice.
+  const fromSignup = (user.user_metadata as Record<string, unknown> | undefined)?.company;
+  if (!data?.onboarded_at && fromSignup && typeof fromSignup === "object") {
+    const f = readForm(fromSignup as Record<string, unknown>);
+    if (!formError(f) && !("error" in await saveForm(sb, user, f))) {
+      ({ data } = await sb.from("companies").select(pick).eq("id", user.id).maybeSingle());
+    }
+  }
   return NextResponse.json({
     ok: true,
     company: true,
@@ -61,27 +72,32 @@ export async function GET(req: Request) {
       name: data.name ?? "", country: data.location ?? "", phone: (data.phones as string[] | null)?.[0] ?? "",
       contact: data.contact_person ?? "", website: data.website ?? "", registry: data.registry_no ?? "",
       social: data.social_url ?? "", about: data.description ?? "",
-    } : null,
+    } : fromSignup && typeof fromSignup === "object" ? readForm(fromSignup as Record<string, unknown>) : null,
   }, { headers: NO_STORE });
 }
 
-export async function POST(req: Request) {
-  const { sb, user, role } = await caller(req);
-  if (!sb) return NextResponse.json({ ok: false, error: "Server not configured" }, { status: 503 });
-  if (!user) return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401 });
-  if (role !== "company") return NextResponse.json({ ok: false, error: "NOT_COMPANY" }, { status: 403 });
+type Form = { name: string; country: string; phone: string; contact: string; website: string; registry: string; social: string; about: string };
+type Db = NonNullable<ReturnType<typeof db>>;
+type User = { id: string; email?: string | null };
 
-  const b = (await req.json().catch(() => null)) as Record<string, unknown> | null;
-  const f = {
+function readForm(b: Record<string, unknown> | null | undefined): Form {
+  return {
     name: clean(b?.name, 120), country: clean(b?.country, 120), phone: clean(b?.phone, 40),
     contact: clean(b?.contact, 120), website: clean(b?.website, 200), registry: clean(b?.registry, 80),
     social: clean(b?.social, 200), about: clean(b?.about, 2000),
   };
-  if (f.name.length < 2 || !f.country || !f.contact) return NextResponse.json({ ok: false, error: "REQUIRED" }, { status: 400 });
-  if ((f.phone.match(/\d/g) ?? []).length < 7) return NextResponse.json({ ok: false, error: "PHONE" }, { status: 400 });
-  if (f.about.length < 20) return NextResponse.json({ ok: false, error: "ABOUT" }, { status: 400 });
-  if (!f.website && !f.registry && !f.social) return NextResponse.json({ ok: false, error: "ONE_OF" }, { status: 400 });
+}
 
+/** The same rules as the form in CompanyGate and on the register page. */
+function formError(f: Form): string | null {
+  if (f.name.length < 2 || !f.country || !f.contact) return "REQUIRED";
+  if ((f.phone.match(/\d/g) ?? []).length < 7) return "PHONE";
+  if (f.about.length < 20) return "ABOUT";
+  if (!f.website && !f.registry && !f.social) return "ONE_OF";
+  return null;
+}
+
+async function saveForm(sb: Db, user: User, f: Form): Promise<{ status: string } | { error: string }> {
   const { data: existing } = await sb.from("companies")
     .select("phones, crew_managers, access_status, onboarded_at").eq("id", user.id).maybeSingle();
   const free = isFreeMail(user.email);
@@ -110,7 +126,7 @@ export async function POST(req: Request) {
   });
   if (error) {
     console.error("[onboarding]", error.message);
-    return NextResponse.json({ ok: false, error: "SAVE_FAILED" }, { status: 500 });
+    return { error: "SAVE_FAILED" };
   }
 
   // A new company the admin has to look at: tell the admin chats. Best-effort.
@@ -129,5 +145,20 @@ export async function POST(req: Request) {
       console.error("[onboarding] telegram", e instanceof Error ? e.message : e);
     }
   }
-  return NextResponse.json({ ok: true, status });
+  return { status };
+}
+
+export async function POST(req: Request) {
+  const { sb, user, role } = await caller(req);
+  if (!sb) return NextResponse.json({ ok: false, error: "Server not configured" }, { status: 503 });
+  if (!user) return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401 });
+  if (role !== "company") return NextResponse.json({ ok: false, error: "NOT_COMPANY" }, { status: 403 });
+
+  const b = (await req.json().catch(() => null)) as Record<string, unknown> | null;
+  const f = readForm(b);
+  const bad = formError(f);
+  if (bad) return NextResponse.json({ ok: false, error: bad }, { status: 400 });
+  const r = await saveForm(sb, user, f);
+  if ("error" in r) return NextResponse.json({ ok: false, error: r.error }, { status: 500 });
+  return NextResponse.json({ ok: true, status: r.status });
 }

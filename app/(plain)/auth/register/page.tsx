@@ -14,6 +14,15 @@ import { LANGS } from "@/lib/langs";
 import { CONSENT_KINDS, OPTIONAL_KINDS, savePendingConsent } from "@/lib/consent";
 import { consentCopy } from "@/lib/consentCopy";
 import ConsentText from "@/components/ConsentText";
+import { onboardingCopy } from "@/lib/companyOnboardingCopy";
+
+// A company gives its details on this page (the owner's rule, 9 December
+// 2026): they ride in the sign-up's user_metadata.company and
+// api/company/onboarding saves them on the first cabinet visit, so the company
+// goes straight to review. The checks match that route's formError().
+type CompanyForm = { name: string; country: string; phone: string; contact: string; website: string; registry: string; social: string; about: string };
+const EMPTY_COMPANY: CompanyForm = { name: "", country: "", phone: "", contact: "", website: "", registry: "", social: "", about: "" };
+const coInput = "w-full rounded-xl border border-white/10 bg-navy2 px-4 py-3 text-sm text-white outline-none focus:border-brass disabled:opacity-50";
 
 async function signUpWithGoogle(role?: string) {
   if (role) localStorage.setItem("oauth_role", role);
@@ -30,6 +39,21 @@ export default function RegisterPage() {
   const { lang, setLang } = useLang();
   const t = AUTH_T[lang];
   const cc = consentCopy(lang);
+  const oc = onboardingCopy(lang);
+  const [co, setCo] = useState<CompanyForm>(EMPTY_COMPANY);
+  const setCoField = (k: keyof CompanyForm) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    setCo((x) => ({ ...x, [k]: e.target.value }));
+    setError(null);
+  };
+
+  function companyError(): string | null {
+    const f = Object.fromEntries(Object.entries(co).map(([k, v]) => [k, v.trim()])) as CompanyForm;
+    if (f.name.length < 2 || !f.country || !f.contact) return oc.errRequired;
+    if ((f.phone.match(/\d/g) ?? []).length < 7) return oc.errPhone;
+    if (f.about.length < 20) return oc.errAbout;
+    if (!f.website && !f.registry && !f.social) return oc.errOneOf;
+    return null;
+  }
   const [step, setStep] = useState<1 | 2>(1);
   const [role, setRole] = useState<Role | null>(null);
   const [email, setEmail] = useState("");
@@ -83,6 +107,11 @@ export default function RegisterPage() {
       return;
     }
 
+    if (role === "company") {
+      const bad = companyError();
+      if (bad) { setError(bad); return; }
+    }
+
     if (!consentOk()) return;
 
     if (password !== confirmPassword) {
@@ -105,6 +134,9 @@ export default function RegisterPage() {
           // If email confirmation is on, the confirmation link routes through
           // the OAuth callback, which creates the profile from oauth_role.
           emailRedirectTo: `${window.location.origin}/auth/callback`,
+          ...(role === "company"
+            ? { data: { company: Object.fromEntries(Object.entries(co).map(([k, v]) => [k, v.trim()])) } }
+            : {}),
         },
       });
 
@@ -338,7 +370,8 @@ export default function RegisterPage() {
                   ))}
                 </div>
 
-                {/* Google first — sign up in one tap, or fill the form below. */}
+                {/* Google first for seafarers — companies register with e-mail and their details. */}
+                {role === "seafarer" && (<>
                 <button
                   onClick={() => { setError(null); if (consentOk()) void signUpWithGoogle(role ?? undefined); }}
                   disabled={loading}
@@ -359,7 +392,47 @@ export default function RegisterPage() {
                   <div className="h-px flex-1 bg-white/10" />
                 </div>
 
+                </>)}
+
                 <form onSubmit={handleSubmit} className="flex flex-col gap-5">
+                  {role === "company" && (
+                    <div className="flex flex-col gap-4">
+                      <div>
+                        <h2 className="font-display text-lg font-semibold text-white">{oc.title}</h2>
+                        <p className="mt-1 text-xs leading-relaxed text-mist">{oc.lede}</p>
+                      </div>
+                      <label className="flex flex-col gap-1.5 text-sm font-semibold text-foam">{oc.name} *
+                        <input className={coInput} value={co.name} onChange={setCoField("name")} maxLength={120} required disabled={loading} />
+                      </label>
+                      <div className="grid gap-4 sm:grid-cols-2">
+                        <label className="flex flex-col gap-1.5 text-sm font-semibold text-foam">{oc.country} *
+                          <input className={coInput} value={co.country} onChange={setCoField("country")} placeholder={oc.countryPh} maxLength={120} required disabled={loading} />
+                        </label>
+                        <label className="flex flex-col gap-1.5 text-sm font-semibold text-foam">{oc.phone} *
+                          <input className={coInput} value={co.phone} onChange={setCoField("phone")} placeholder="+380 …" inputMode="tel" maxLength={40} required disabled={loading} />
+                        </label>
+                      </div>
+                      <label className="flex flex-col gap-1.5 text-sm font-semibold text-foam">{oc.contact} *
+                        <input className={coInput} value={co.contact} onChange={setCoField("contact")} placeholder={oc.contactPh} maxLength={120} required disabled={loading} />
+                      </label>
+                      <fieldset className="flex flex-col gap-3 rounded-xl border border-white/10 bg-navy2/60 p-4">
+                        <legend className="px-1 text-sm font-semibold text-foam">{oc.oneOfTitle} *</legend>
+                        <label className="flex flex-col gap-1.5 text-xs font-semibold text-mist">{oc.website}
+                          <input className={coInput} value={co.website} onChange={setCoField("website")} placeholder="https://" maxLength={200} disabled={loading} />
+                        </label>
+                        <label className="flex flex-col gap-1.5 text-xs font-semibold text-mist">{oc.registry}
+                          <input className={coInput} value={co.registry} onChange={setCoField("registry")} maxLength={80} disabled={loading} />
+                        </label>
+                        <label className="flex flex-col gap-1.5 text-xs font-semibold text-mist">{oc.social}
+                          <input className={coInput} value={co.social} onChange={setCoField("social")} placeholder="https://linkedin.com/company/…" maxLength={200} disabled={loading} />
+                        </label>
+                      </fieldset>
+                      <label className="flex flex-col gap-1.5 text-sm font-semibold text-foam">{oc.about} *
+                        <textarea className={`${coInput} min-h-[96px]`} value={co.about} onChange={setCoField("about")} placeholder={oc.aboutPh} maxLength={2000} required disabled={loading} />
+                      </label>
+                      <div className="h-px bg-white/10" />
+                    </div>
+                  )}
                   <div className="flex flex-col gap-1.5">
                     <label className="text-sm font-semibold text-foam">{t.email_address}</label>
                     <input

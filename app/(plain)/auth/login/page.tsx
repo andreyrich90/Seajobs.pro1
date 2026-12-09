@@ -142,7 +142,9 @@ function LoginContent() {
               </div>
             )}
 
-            {/* Google */}
+            {/* Google — seafarers only. Companies register with e-mail and their details;
+                the few company accounts made with Google earlier keep a small link below. */}
+            {role === "seafarer" && (<>
             <button
               onClick={handleGoogle}
               disabled={googleLoading}
@@ -162,6 +164,8 @@ function LoginContent() {
               <span className="text-xs text-mist">{t.or}</span>
               <div className="h-px flex-1 bg-white/10" />
             </div>
+
+            </>)}
 
             <form onSubmit={handleSubmit} className="flex flex-col gap-4">
               <div className="flex flex-col gap-1.5">
@@ -198,9 +202,18 @@ function LoginContent() {
               </button>
             </form>
 
+            {role === "company" && (
+              <p className="mt-5 text-center text-xs text-mist">
+                {t.co_google_old}{" "}
+                <button type="button" onClick={handleGoogle} disabled={googleLoading} className="font-semibold text-foam underline-offset-2 hover:underline disabled:opacity-50">
+                  {googleLoading ? t.redirecting : t.co_google_btn}
+                </button>
+              </p>
+            )}
+
             <p className="mt-5 text-center text-sm text-mist">
               {t.no_account}{" "}
-              <Link href="/auth/register" className="font-semibold text-brassInk hover:underline">{t.create_one}</Link>
+              <Link href={role === "company" ? "/auth/register?role=company" : "/auth/register"} className="font-semibold text-brassInk hover:underline">{t.create_one}</Link>
             </p>
           </div>
         </div>

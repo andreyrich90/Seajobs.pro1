@@ -99,7 +99,14 @@ export default function AuthCallbackPage() {
 
         // No profile yet (first OAuth sign-in). Apply a pending role chosen on
         // the register screen, otherwise ask the user to pick one.
-        const pendingRole = localStorage.getItem("oauth_role") as Role | null;
+        // A company that registered with its details carries them in the
+        // account's metadata, so the role survives a confirmation link opened
+        // on another device, where localStorage is empty.
+        let pendingRole = localStorage.getItem("oauth_role") as Role | null;
+        if (pendingRole !== "seafarer" && pendingRole !== "company") {
+          const { data: { user } } = await supabase.auth.getUser();
+          if (user?.user_metadata?.company) pendingRole = "company";
+        }
         if (pendingRole === "seafarer" || pendingRole === "company") {
           localStorage.removeItem("oauth_role");
           setUserId(uid);
