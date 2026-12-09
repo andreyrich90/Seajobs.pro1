@@ -164,11 +164,11 @@ export const FAQ_COMPANIES: FaqItem[] = [
       ro: "Putem căuta singuri în baza de marinari?",
     },
     a: {
-      en: "Yes. The company dashboard includes a seafarer search with filters by rank, and you can contact candidates directly through the built-in chat.",
-      ru: "Да. В кабинете компании есть поиск моряков с фильтрами по должности, а связаться с кандидатом можно напрямую во встроенном чате.",
-      ua: "Так. У кабінеті компанії є пошук моряків із фільтрами за посадою, а зв'язатися з кандидатом можна напряму у вбудованому чаті.",
-      pl: "Tak. Panel firmy zawiera wyszukiwarkę marynarzy z filtrami według stanowiska, a z kandydatem skontaktujesz się bezpośrednio przez wbudowany czat.",
-      ro: "Da. Panoul companiei include o căutare de marinari cu filtre după funcție, iar candidații pot fi contactați direct prin chatul integrat.",
+      en: "Yes. The company dashboard includes a seafarer search with filters by rank, and you can open each seafarer's profile and CV.",
+      ru: "Да. В кабинете компании есть поиск моряков с фильтрами по должности, и можно открыть профиль и CV каждого моряка.",
+      ua: "Так. У кабінеті компанії є пошук моряків із фільтрами за посадою, і можна відкрити профіль і CV кожного моряка.",
+      pl: "Tak. Panel firmy zawiera wyszukiwarkę marynarzy z filtrami według stanowiska, a profil i CV każdego marynarza możesz otworzyć.",
+      ro: "Da. Panoul companiei include o căutare de marinari cu filtre după funcție, iar profilul și CV-ul fiecărui marinar pot fi deschise.",
     },
   },
   {

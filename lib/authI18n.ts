@@ -248,3 +248,68 @@ Object.assign(AUTH_T.ro, {
   rp_invalid: "Acest link de resetare a parolei este invalid sau a expirat. Solicită unul nou.",
   rp_request_new: "Solicită un link nou",
 });
+
+// The role question after a first Google sign-in (app/(plain)/auth/callback),
+// and the company card's wording: most empty company accounts were seafarers
+// who picked the wrong card (December 2026), so the seafarer answer comes first
+// and the company one asks once more. These override earlier keys of the same name.
+Object.assign(AUTH_T.en, {
+  "cb_title": "One last step",
+  "cb_sub": "How will you use SeaJobs.pro?",
+  "cb_seafarer": "I'm a seafarer",
+  "cb_seafarer_desc": "I'm looking for work at sea: vacancies, CV, certificates.",
+  "cb_company": "I hire crew — crewing agency or shipowner",
+  "cb_confirm_title": "Registering a company?",
+  "cb_confirm_body": "Company accounts are for crewing agencies and shipowners that hire seafarers. If you are looking for work at sea, choose Seafarer.",
+  "cb_yes": "Yes, I represent a company",
+  "cb_no": "No, I'm a seafarer",
+  "card_company_desc": "For crewing agencies and shipowners that hire crew. Looking for work? Choose Seafarer."
+});
+Object.assign(AUTH_T.ru, {
+  "cb_title": "Последний шаг",
+  "cb_sub": "Как вы будете пользоваться SeaJobs.pro?",
+  "cb_seafarer": "Я моряк",
+  "cb_seafarer_desc": "Ищу работу в море: вакансии, CV, сертификаты.",
+  "cb_company": "Я нанимаю экипаж — крюинг или судовладелец",
+  "cb_confirm_title": "Регистрируете компанию?",
+  "cb_confirm_body": "Аккаунт компании — для крюинговых агентств и судовладельцев, которые нанимают моряков. Если вы ищете работу в море, выберите «Моряк».",
+  "cb_yes": "Да, я представляю компанию",
+  "cb_no": "Нет, я моряк",
+  "card_company_desc": "Для крюинговых агентств и судовладельцев, которые нанимают экипаж. Ищете работу? Выберите «Моряк»."
+});
+Object.assign(AUTH_T.ua, {
+  "cb_title": "Останній крок",
+  "cb_sub": "Як ви користуватиметесь SeaJobs.pro?",
+  "cb_seafarer": "Я моряк",
+  "cb_seafarer_desc": "Шукаю роботу в морі: вакансії, CV, сертифікати.",
+  "cb_company": "Я наймаю екіпаж — крюїнг або судновласник",
+  "cb_confirm_title": "Реєструєте компанію?",
+  "cb_confirm_body": "Акаунт компанії — для крюїнгових агентств і судновласників, які наймають моряків. Якщо ви шукаєте роботу в морі, оберіть «Моряк».",
+  "cb_yes": "Так, я представляю компанію",
+  "cb_no": "Ні, я моряк",
+  "card_company_desc": "Для крюїнгових агентств і судновласників, які наймають екіпаж. Шукаєте роботу? Оберіть «Моряк»."
+});
+Object.assign(AUTH_T.pl, {
+  "cb_title": "Ostatni krok",
+  "cb_sub": "Jak będziesz korzystać z SeaJobs.pro?",
+  "cb_seafarer": "Jestem marynarzem",
+  "cb_seafarer_desc": "Szukam pracy na morzu: oferty, CV, certyfikaty.",
+  "cb_company": "Zatrudniam załogę — agencja crewingowa lub armator",
+  "cb_confirm_title": "Rejestrujesz firmę?",
+  "cb_confirm_body": "Konto firmy jest dla agencji crewingowych i armatorów zatrudniających marynarzy. Jeśli szukasz pracy na morzu, wybierz „Marynarz”.",
+  "cb_yes": "Tak, reprezentuję firmę",
+  "cb_no": "Nie, jestem marynarzem",
+  "card_company_desc": "Dla agencji crewingowych i armatorów zatrudniających załogę. Szukasz pracy? Wybierz „Marynarz”."
+});
+Object.assign(AUTH_T.ro, {
+  "cb_title": "Ultimul pas",
+  "cb_sub": "Cum vei folosi SeaJobs.pro?",
+  "cb_seafarer": "Sunt marinar",
+  "cb_seafarer_desc": "Caut de lucru pe mare: posturi, CV, certificate.",
+  "cb_company": "Angajez echipaj — agenție de crewing sau armator",
+  "cb_confirm_title": "Înregistrezi o companie?",
+  "cb_confirm_body": "Contul de companie este pentru agențiile de crewing și armatorii care angajează marinari. Dacă cauți de lucru pe mare, alege „Marinar”.",
+  "cb_yes": "Da, reprezint o companie",
+  "cb_no": "Nu, sunt marinar",
+  "card_company_desc": "Pentru agențiile de crewing și armatorii care angajează echipaj. Cauți de lucru? Alege „Marinar”."
+});

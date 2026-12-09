@@ -2,9 +2,8 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
-import { useRouter } from "@/i18n/navigation";
 import {
-  X, Phone, Mail, MapPin, Ship, Award, FileText, MessageCircle, Loader2, Globe, GraduationCap,
+  X, Phone, Mail, MapPin, Ship, Award, FileText, Loader2, Globe, GraduationCap,
 } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
 import { useLang } from "@/components/LangProvider";
@@ -27,7 +26,6 @@ const L: Record<string, Record<string, string>> = {
   languages:  { ua: "Мови", pl: "Języki", ru: "Языки", en: "Languages", ro: "Limbi" },
   about:      { ua: "Про себе", pl: "O sobie", ru: "О себе", en: "About", ro: "Despre" },
   available:  { ua: "Готовий з", pl: "Dostępny od", ru: "Готов с", en: "Available from", ro: "Disponibil din" },
-  message:    { ua: "Написати", pl: "Napisz", ru: "Написать", en: "Message", ro: "Scrie" },
   loading:    { ua: "Завантаження…", pl: "Ładowanie…", ru: "Загрузка…", en: "Loading…", ro: "Se încarcă…" },
   noData:     { ua: "CV недоступне", pl: "CV niedostępne", ru: "CV недоступно", en: "CV unavailable", ro: "CV indisponibil" },
   present:    { ua: "Зараз", pl: "Obecnie", ru: "Сейчас", en: "Present", ro: "Prezent" },
@@ -48,12 +46,10 @@ export default function ApplicantCvModal({
   onClose: () => void;
 }) {
   const { lang } = useLang();
-  const router = useRouter();
   const tx = (k: string) => L[k]?.[lang] ?? L[k]?.en ?? k;
 
   const [data, setData] = useState<Payload | null>(null);
   const [loading, setLoading] = useState(true);
-  const [starting, setStarting] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -72,37 +68,6 @@ export default function ApplicantCvModal({
     })();
     return () => { active = false; };
   }, [seafarerId]);
-
-  async function startChat() {
-    setStarting(true);
-    try {
-      const { data: { session } } = await supabase.auth.getSession();
-      if (!session) return;
-      const companyId = session.user.id;
-
-      // Reuse an existing conversation if one already exists.
-      const { data: existing } = await supabase
-        .from("conversations")
-        .select("id")
-        .eq("company_id", companyId)
-        .eq("seafarer_id", seafarerId)
-        .maybeSingle();
-
-      let convoId = existing?.id;
-      if (!convoId) {
-        const { data: created, error } = await supabase
-          .from("conversations")
-          .insert({ company_id: companyId, seafarer_id: seafarerId })
-          .select("id")
-          .single();
-        if (error || !created) { setStarting(false); return; }
-        convoId = created.id;
-      }
-      router.push(`/company/messages?c=${convoId}`);
-    } finally {
-      setStarting(false);
-    }
-  }
 
   const s = data?.seafarer;
   const docs: [string, string | null, string | null][] = s
@@ -139,14 +104,6 @@ export default function ApplicantCvModal({
             </div>
           </div>
           <div className="flex shrink-0 items-center gap-2">
-            <button
-              onClick={startChat}
-              disabled={starting || !data}
-              className="flex items-center gap-1.5 rounded-xl border border-brass/30 bg-brass/10 px-3 py-2 text-sm font-semibold text-brassInk transition hover:bg-brass/20 disabled:opacity-50"
-            >
-              {starting ? <Loader2 size={15} className="animate-spin" /> : <MessageCircle size={15} />}
-              {tx("message")}
-            </button>
             <button onClick={onClose} aria-label="Close" className="grid h-9 w-9 place-items-center rounded-xl text-mist transition hover:bg-white/10 hover:text-white">
               <X size={18} />
             </button>

@@ -269,6 +269,13 @@ export interface Database {
           updated_at: string | null;
           is_verified: boolean;
           referral_code: string | null;
+          registry_no?: string | null;
+          social_url?: string | null;
+          contact_person?: string | null;
+          onboarded_at?: string | null;
+          access_status?: "pending" | "approved" | "rejected";
+          access_note?: string | null;
+          access_decided_at?: string | null;
         };
         Insert: {
           id: string;

@@ -71,7 +71,7 @@ export const T: Record<Lang, Dict> = {
     cab_saved: "Posturi salvate",
     nav_cv_builder: "Creează CV",
     cab_subscription: "Abonament",
-    cab_messages: "Mesaje",
+   
     cab_notifications: "Notificări",
     cab_privacy: "Confidențialitate și cont",
     cab_logout: "Ieșire",
@@ -565,7 +565,7 @@ export const T: Record<Lang, Dict> = {
     cab_experience: "Досвід роботи", cab_cv: "Моє резюме", cab_applications: "Мої відгуки",
     nav_cv_builder: "Зібрати CV",
     cab_subscription: "Підписка",
-    cab_saved: "Збережені", cab_messages: "Повідомлення", cab_notifications: "Сповіщення", cab_privacy: "Приватність і акаунт", cab_logout: "Вийти", cab_loading: "Завантаження…",
+    cab_saved: "Збережені", cab_notifications: "Сповіщення", cab_privacy: "Приватність і акаунт", cab_logout: "Вийти", cab_loading: "Завантаження…",
     // Cabinet — company
     cab_vacancies: "Вакансії", cab_company_profile: "Профіль компанії", cab_applicants: "Відгуки", cab_partner: "Партнер SeaJobs", cab_seafarers: "База моряків",
     // Common
@@ -657,7 +657,7 @@ export const T: Record<Lang, Dict> = {
     cab_experience: "Doświadczenie", cab_cv: "Moje CV", cab_applications: "Moje aplikacje",
     nav_cv_builder: "Zrób CV",
     cab_subscription: "Subskrypcja",
-    cab_saved: "Zapisane", cab_messages: "Wiadomości", cab_notifications: "Powiadomienia", cab_privacy: "Prywatność i konto", cab_logout: "Wyloguj", cab_loading: "Ładowanie…",
+    cab_saved: "Zapisane", cab_notifications: "Powiadomienia", cab_privacy: "Prywatność i konto", cab_logout: "Wyloguj", cab_loading: "Ładowanie…",
     // Cabinet — company
     cab_vacancies: "Oferty", cab_company_profile: "Profil firmy", cab_applicants: "Aplikacje", cab_partner: "Partner SeaJobs", cab_seafarers: "Baza marynarzy",
     // Common
@@ -749,7 +749,7 @@ export const T: Record<Lang, Dict> = {
     cab_experience: "Опыт работы", cab_cv: "Моё резюме", cab_applications: "Мои отклики",
     nav_cv_builder: "Собрать CV",
     cab_subscription: "Подписка",
-    cab_saved: "Сохранённые", cab_messages: "Сообщения", cab_notifications: "Уведомления", cab_privacy: "Приватность и аккаунт", cab_logout: "Выйти", cab_loading: "Загрузка…",
+    cab_saved: "Сохранённые", cab_notifications: "Уведомления", cab_privacy: "Приватность и аккаунт", cab_logout: "Выйти", cab_loading: "Загрузка…",
     // Cabinet — company
     cab_vacancies: "Вакансии", cab_company_profile: "Профиль компании", cab_applicants: "Отклики", cab_partner: "Партнёр SeaJobs", cab_seafarers: "База моряков",
     // Common
@@ -841,7 +841,7 @@ export const T: Record<Lang, Dict> = {
     cab_experience: "Sea Experience", cab_cv: "My CV", cab_applications: "Applications",
     nav_cv_builder: "Make a CV",
     cab_subscription: "Subscription",
-    cab_saved: "Saved Jobs", cab_messages: "Messages", cab_notifications: "Notifications", cab_privacy: "Privacy & account", cab_logout: "Logout", cab_loading: "Loading…",
+    cab_saved: "Saved Jobs", cab_notifications: "Notifications", cab_privacy: "Privacy & account", cab_logout: "Logout", cab_loading: "Loading…",
     // Cabinet — company
     cab_vacancies: "Vacancies", cab_company_profile: "Company Profile", cab_applicants: "Applications", cab_partner: "SeaJobs Partner", cab_seafarers: "Seafarers",
     // Common

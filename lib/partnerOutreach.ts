@@ -88,7 +88,7 @@ ${strip}
 <div style="font-size:13px;font-weight:bold;letter-spacing:1px;color:#b08d1b;text-transform:uppercase;margin-bottom:14px;">What SeaJobs Partners get</div>
 ${row("⬆️", "A place at the top of the site", "Partners' newest vacancies open the home page and the job board in the “SeaJobs Partners” block — the first thing seafarers see.")}
 ${row("✅", "The ✓ badge on every vacancy", "It tells seafarers that your licence and company documents were checked. Serious candidates look for it before they send a CV.")}
-${row("📥", "Applications and candidates in one place", "Post a vacancy in 2 minutes, receive CVs in your company account, search seafarers by rank and vessel type, and message them directly.")}
+${row("📥", "Applications and candidates in one place", "Post a vacancy in 2 minutes, receive CVs in your company account, and search seafarers by rank and vessel type.")}
 ${row("🆓", "Free for crewing agencies", "Posting vacancies, receiving applications, searching seafarers and the Partner status cost nothing.")}
 </td></tr>
 <tr><td style="padding:10px 32px 4px 32px;">

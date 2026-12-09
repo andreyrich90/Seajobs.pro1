@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { ShieldCheck, Clock, X, Check, FileText, Send, RefreshCw } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
+import CompanyReview from "./CompanyReview";
 
 // /admin/verifications — SeaJobs Partners (lib/partners.ts).
 // Opens each company's documents (ten-minute signed links), approves or
@@ -238,6 +239,9 @@ export default function AdminVerificationsPage() {
         </button>
         {outreachResult && <p className="mt-3 text-sm text-foam">{outreachResult}</p>}
       </div>
+
+      {/* New companies on a free mailbox, waiting for review. */}
+      <CompanyReview />
 
       <section>
         <h2 className="mb-3 flex items-center gap-2 font-semibold text-white"><Clock size={16} className="text-brassInk" /> На проверке ({pending.length})</h2>

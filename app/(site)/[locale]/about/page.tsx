@@ -4,7 +4,7 @@ import Header from "@/components/Header";
 import { useT } from "@/components/DictProvider";
 import Footer from "@/components/Footer";
 import {
-  Anchor, Ship, Users, Globe, FileText, Search, Send, MessageSquare,
+  Anchor, Ship, Users, Globe, FileText, Search, Send, Bell,
   ShieldCheck, ShieldAlert, BadgeCheck, Wallet, Lock, Languages, Compass, CheckCircle2,
 } from "lucide-react";
 import { type Lang } from "@/lib/langs";
@@ -33,14 +33,14 @@ const AB: Record<Lang, AboutCopy> = {
       { t: "Build your profile & CV", d: "Add your rank, sea service, certificates, documents and readiness date once. Upload an existing CV and we structure it for you." },
       { t: "Search real vacancies", d: "Filter by rank, vessel type and fleet — from bulk carriers and tankers to offshore, cruise and tugs. Salaries are shown up front, never “negotiable”." },
       { t: "Apply and track", d: "Apply in one click. Your full CV — certificates, sea service and documents — goes straight to the crewing manager, and you follow every application’s status." },
-      { t: "Get contacted directly", d: "Verified crewing agencies message you through the platform. No middlemen between you and the ship." },
+      { t: "Get vacancy alerts", d: "Set an alert for your rank and connect Telegram — a new vacancy reaches you the moment it is posted." },
     ],
     forCompanies: "For crewing agencies",
     companySteps: [
       { t: "Register for free", d: "Create a company account and get a verified badge. Posting vacancies on SeaJobs.pro is free." },
       { t: "Post a vacancy in 2 minutes", d: "Publish a position with rank, vessel, salary and joining date. Every vacancy is automatically indexed for Google for Jobs." },
       { t: "Receive matching applicants", d: "Seafarers apply with a complete, structured CV, so you assess certificates and sea time at a glance." },
-      { t: "Review and message", d: "Open each applicant’s CV, save shortlists and chat with candidates directly inside your dashboard." },
+      { t: "Review applicants", d: "Open each applicant’s CV in your dashboard, mark their status and contact the candidate by the phone or e-mail in the CV." },
     ],
     serveTitle: "Who we serve",
     serveIntro: "SeaJobs.pro covers the whole merchant and specialised fleet, and every rank on board — from Master and Chief Engineer to ratings, cadets and catering crew.",
@@ -81,14 +81,14 @@ const AB: Record<Lang, AboutCopy> = {
       { t: "Заполните профиль и CV", d: "Один раз укажите ранг, морской стаж, сертификаты, документы и дату готовности. Загрузите готовое CV — мы разберём его на поля." },
       { t: "Ищите реальные вакансии", d: "Фильтруйте по рангу, типу судна и флоту — от балкеров и танкеров до офшора, круизов и буксиров. Зарплата указана сразу, без «договорная»." },
       { t: "Откликайтесь и отслеживайте", d: "Отклик в один клик. Ваше полное CV — сертификаты, стаж и документы — уходит напрямую крюинг-менеджеру, а вы видите статус каждого отклика." },
-      { t: "Общайтесь напрямую", d: "Проверенные крюинги пишут вам через платформу. Никаких посредников между вами и судном." },
+      { t: "Получайте оповещения", d: "Настройте оповещение по своему рангу и подключите Telegram — новая вакансия придёт сразу, как её опубликуют." },
     ],
     forCompanies: "Для крюинговых агентств",
     companySteps: [
       { t: "Бесплатная регистрация", d: "Создайте аккаунт компании и получите бейдж проверенной. Размещение вакансий на SeaJobs.pro бесплатно." },
       { t: "Вакансия за 2 минуты", d: "Опубликуйте позицию с рангом, судном, зарплатой и датой посадки. Каждая вакансия автоматически индексируется в Google for Jobs." },
       { t: "Получайте подходящих кандидатов", d: "Моряки откликаются полным структурированным CV — вы сразу видите сертификаты и стаж." },
-      { t: "Смотрите и пишите", d: "Открывайте CV каждого кандидата, сохраняйте шорт-листы и общайтесь прямо в кабинете." },
+      { t: "Разбирайте отклики", d: "Открывайте CV каждого кандидата в кабинете, отмечайте статус и связывайтесь с ним по телефону или e-mail из CV." },
     ],
     serveTitle: "Кого мы обслуживаем",
     serveIntro: "SeaJobs.pro охватывает весь торговый и специализированный флот и все должности на борту — от капитана и старшего механика до рядового состава, кадетов и кейтеринга.",
@@ -129,14 +129,14 @@ const AB: Record<Lang, AboutCopy> = {
       { t: "Заповніть профіль і CV", d: "Один раз вкажіть ранг, морський стаж, сертифікати, документи й дату готовності. Завантажте готове CV — ми розберемо його на поля." },
       { t: "Шукайте реальні вакансії", d: "Фільтруйте за рангом, типом судна й флотом — від балкерів і танкерів до офшору, круїзів і буксирів. Зарплата вказана одразу, без «договірна»." },
       { t: "Відгукуйтесь і відстежуйте", d: "Відгук в один клік. Ваше повне CV — сертифікати, стаж і документи — йде напряму крюїнг-менеджеру, а ви бачите статус кожного відгуку." },
-      { t: "Спілкуйтесь напряму", d: "Перевірені крюїнги пишуть вам через платформу. Жодних посередників між вами й судном." },
+      { t: "Отримуйте сповіщення", d: "Налаштуйте сповіщення за своїм рангом і підключіть Telegram — нова вакансія прийде одразу, щойно її опублікують." },
     ],
     forCompanies: "Для крюїнгових агенцій",
     companySteps: [
       { t: "Безкоштовна реєстрація", d: "Створіть акаунт компанії й отримайте бейдж перевіреної. Розміщення вакансій на SeaJobs.pro безкоштовне." },
       { t: "Вакансія за 2 хвилини", d: "Опублікуйте позицію з рангом, судном, зарплатою й датою посадки. Кожна вакансія автоматично індексується в Google for Jobs." },
       { t: "Отримуйте влучних кандидатів", d: "Моряки відгукуються повним структурованим CV — ви одразу бачите сертифікати й стаж." },
-      { t: "Переглядайте й пишіть", d: "Відкривайте CV кожного кандидата, зберігайте шорт-листи й спілкуйтесь просто в кабінеті." },
+      { t: "Розбирайте відгуки", d: "Відкривайте CV кожного кандидата в кабінеті, позначайте статус і зв’язуйтеся з ним за телефоном або e-mail із CV." },
     ],
     serveTitle: "Кого ми обслуговуємо",
     serveIntro: "SeaJobs.pro охоплює весь торговий і спеціалізований флот та всі посади на борту — від капітана й старшого механіка до рядового складу, кадетів і кейтерингу.",
@@ -177,14 +177,14 @@ const AB: Record<Lang, AboutCopy> = {
       { t: "Uzupełnij profil i CV", d: "Raz podaj stanowisko, staż morski, certyfikaty, dokumenty i datę gotowości. Wgraj gotowe CV — my ułożymy je w pola." },
       { t: "Szukaj prawdziwych ofert", d: "Filtruj według stanowiska, typu statku i floty — od masowców i zbiornikowców po offshore, wycieczkowce i holowniki. Wynagrodzenie widać od razu, bez „do uzgodnienia”." },
       { t: "Aplikuj i śledź", d: "Aplikacja jednym kliknięciem. Twoje pełne CV — certyfikaty, staż i dokumenty — trafia prosto do menedżera crewingu, a Ty widzisz status każdej aplikacji." },
-      { t: "Kontakt bezpośredni", d: "Zweryfikowane agencje piszą do Ciebie przez platformę. Żadnych pośredników między Tobą a statkiem." },
+      { t: "Powiadomienia o ofertach", d: "Ustaw powiadomienie dla swojego stanowiska i połącz Telegram — nowa oferta dotrze do Ciebie zaraz po publikacji." },
     ],
     forCompanies: "Dla agencji crewingowych",
     companySteps: [
       { t: "Bezpłatna rejestracja", d: "Załóż konto firmy i zdobądź odznakę zweryfikowanej. Publikacja ofert na SeaJobs.pro jest bezpłatna." },
       { t: "Oferta w 2 minuty", d: "Opublikuj stanowisko ze stanowiskiem, statkiem, wynagrodzeniem i datą zaokrętowania. Każda oferta jest automatycznie indeksowana w Google for Jobs." },
       { t: "Otrzymuj dopasowanych kandydatów", d: "Marynarze aplikują pełnym, uporządkowanym CV — od razu widzisz certyfikaty i staż." },
-      { t: "Przeglądaj i pisz", d: "Otwieraj CV każdego kandydata, zapisuj listy i rozmawiaj prosto w panelu." },
+      { t: "Przeglądaj aplikacje", d: "Otwieraj CV każdego kandydata w panelu, oznaczaj status i kontaktuj się z nim telefonicznie lub e-mailem z CV." },
     ],
     serveTitle: "Kogo obsługujemy",
     serveIntro: "SeaJobs.pro obejmuje całą flotę handlową i specjalistyczną oraz wszystkie stanowiska na pokładzie — od kapitana i starszego mechanika po załogę, kadetów i catering.",
@@ -225,14 +225,14 @@ const AB: Record<Lang, AboutCopy> = {
       { t: "Completează profilul și CV-ul", d: "Adaugă o singură dată funcția, vechimea pe mare, certificatele, documentele și data disponibilității. Încarcă un CV existent — îl structurăm noi." },
       { t: "Caută joburi reale", d: "Filtrează după funcție, tipul navei și flotă — de la vrachiere și tancuri la offshore, croaziere și remorchere. Salariul e afișat direct, fără „negociabil”." },
       { t: "Aplică și urmărește", d: "Aplici dintr-un clic. CV-ul tău complet — certificate, vechime și documente — ajunge direct la managerul de crewing, iar tu vezi statusul fiecărei aplicații." },
-      { t: "Contact direct", d: "Agențiile verificate îți scriu prin platformă. Niciun intermediar între tine și navă." },
+      { t: "Alerte de joburi", d: "Setează o alertă pentru funcția ta și conectează Telegram — un job nou ajunge la tine imediat ce e publicat." },
     ],
     forCompanies: "Pentru agenții de crewing",
     companySteps: [
       { t: "Înregistrare gratuită", d: "Creează un cont de companie și obține insigna de verificat. Publicarea joburilor pe SeaJobs.pro este gratuită." },
       { t: "Un job în 2 minute", d: "Publică o poziție cu funcția, nava, salariul și data îmbarcării. Fiecare job este indexat automat pentru Google for Jobs." },
       { t: "Primești candidați potriviți", d: "Marinarii aplică cu un CV complet și structurat — vezi imediat certificatele și vechimea." },
-      { t: "Analizează și scrie", d: "Deschide CV-ul fiecărui candidat, salvează liste scurte și discută direct în panou." },
+      { t: "Analizează aplicațiile", d: "Deschide CV-ul fiecărui candidat în panou, marchează statusul și contactează-l la telefonul sau e-mailul din CV." },
     ],
     serveTitle: "Pe cine deservim",
     serveIntro: "SeaJobs.pro acoperă întreaga flotă comercială și specializată și toate funcțiile de la bord — de la comandant și șef mecanic la nebrevetați, cadeți și catering.",
@@ -267,8 +267,8 @@ const AB: Record<Lang, AboutCopy> = {
   },
 };
 
-const SEAFARER_ICONS = [FileText, Search, Send, MessageSquare];
-const COMPANY_ICONS = [BadgeCheck, Send, Users, MessageSquare];
+const SEAFARER_ICONS = [FileText, Search, Send, Bell];
+const COMPANY_ICONS = [BadgeCheck, Send, Users, FileText];
 const FLEET_ICONS = [Ship, Compass, Users, Anchor, Globe];
 const TRUST_ICONS = [BadgeCheck, Wallet, Send, Lock];
 const COVERAGE_ICONS = [Globe, Languages, Anchor];

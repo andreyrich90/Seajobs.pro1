@@ -31,7 +31,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "3. Why we use it and on what basis",
-        body: "To run your account and the services you asked for — the profile, the CV builder, applications, messages, the subscription and paid services (performance of a contract with you). To show your profile and CV to crewing companies and to pass them to a company when you apply (your consent). To send account and application e-mails and notifications (performance of a contract). To keep the site secure, prevent abuse and count visits (our legitimate interest). To send the weekly vacancy digest and news by e-mail, only if you ticked that box (your consent, withdrawn with one click in any such e-mail or in your account). To keep payment records (legal obligation). We do not sell personal data and do not make automated decisions about you.",
+        body: "To run your account and the services you asked for — the profile, the CV builder, applications, the subscription and paid services (performance of a contract with you). To show your profile and CV to crewing companies and to pass them to a company when you apply (your consent). To send account and application e-mails and notifications (performance of a contract). To keep the site secure, prevent abuse and count visits (our legitimate interest). To send the weekly vacancy digest and news by e-mail, only if you ticked that box (your consent, withdrawn with one click in any such e-mail or in your account). To keep payment records (legal obligation). We do not sell personal data and do not make automated decisions about you.",
       },
       {
         title: "4. Who receives your data",
@@ -90,7 +90,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "3. Зачем мы их используем и на каком основании",
-        body: "Чтобы работал ваш аккаунт и услуги, о которых вы просили, — профиль, конструктор CV, отклики, переписка, подписка и платные услуги (исполнение договора с вами). Чтобы показывать ваш профиль и CV крюинговым компаниям и передавать их компании, когда вы откликаетесь (ваше согласие). Чтобы присылать письма и уведомления об аккаунте и откликах (исполнение договора). Чтобы защищать сайт, предотвращать злоупотребления и считать посещения (наш законный интерес). Чтобы присылать на почту еженедельную подборку вакансий и новости — только если вы отметили эту галочку (ваше согласие; отозвать его можно одним кликом в любом таком письме или в кабинете). Чтобы хранить записи об оплатах (требование закона). Мы не продаём персональные данные и не принимаем о вас автоматических решений.",
+        body: "Чтобы работал ваш аккаунт и услуги, о которых вы просили, — профиль, конструктор CV, отклики, подписка и платные услуги (исполнение договора с вами). Чтобы показывать ваш профиль и CV крюинговым компаниям и передавать их компании, когда вы откликаетесь (ваше согласие). Чтобы присылать письма и уведомления об аккаунте и откликах (исполнение договора). Чтобы защищать сайт, предотвращать злоупотребления и считать посещения (наш законный интерес). Чтобы присылать на почту еженедельную подборку вакансий и новости — только если вы отметили эту галочку (ваше согласие; отозвать его можно одним кликом в любом таком письме или в кабинете). Чтобы хранить записи об оплатах (требование закона). Мы не продаём персональные данные и не принимаем о вас автоматических решений.",
       },
       {
         title: "4. Кто получает ваши данные",
@@ -149,7 +149,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "3. Навіщо ми їх використовуємо і на якій підставі",
-        body: "Щоб працював ваш акаунт і послуги, про які ви просили, — профіль, конструктор CV, відгуки, листування, підписка та платні послуги (виконання договору з вами). Щоб показувати ваш профіль і CV крюїнговим компаніям і передавати їх компанії, коли ви відгукуєтеся (ваша згода). Щоб надсилати листи та сповіщення щодо акаунта й відгуків (виконання договору). Щоб захищати сайт, запобігати зловживанням і рахувати відвідування (наш законний інтерес). Щоб надсилати на пошту щотижневу добірку вакансій і новини — лише якщо ви позначили цю галочку (ваша згода; відкликати її можна одним кліком у будь-якому такому листі або в кабінеті). Щоб зберігати записи про оплати (вимога закону). Ми не продаємо персональні дані й не ухвалюємо щодо вас автоматичних рішень.",
+        body: "Щоб працював ваш акаунт і послуги, про які ви просили, — профіль, конструктор CV, відгуки, підписка та платні послуги (виконання договору з вами). Щоб показувати ваш профіль і CV крюїнговим компаніям і передавати їх компанії, коли ви відгукуєтеся (ваша згода). Щоб надсилати листи та сповіщення щодо акаунта й відгуків (виконання договору). Щоб захищати сайт, запобігати зловживанням і рахувати відвідування (наш законний інтерес). Щоб надсилати на пошту щотижневу добірку вакансій і новини — лише якщо ви позначили цю галочку (ваша згода; відкликати її можна одним кліком у будь-якому такому листі або в кабінеті). Щоб зберігати записи про оплати (вимога закону). Ми не продаємо персональні дані й не ухвалюємо щодо вас автоматичних рішень.",
       },
       {
         title: "4. Хто отримує ваші дані",
@@ -208,7 +208,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "3. Cel i podstawa przetwarzania",
-        body: "Aby działało Twoje konto i usługi, o które prosisz — profil, kreator CV, aplikacje, wiadomości, subskrypcja i usługi płatne (wykonanie umowy z Tobą). Aby pokazywać Twój profil i CV firmom crewingowym i przekazywać je firmie, gdy aplikujesz (Twoja zgoda). Aby wysyłać e-maile i powiadomienia dotyczące konta i aplikacji (wykonanie umowy). Aby chronić serwis, zapobiegać nadużyciom i liczyć odwiedziny (nasz prawnie uzasadniony interes). Aby wysyłać e-mailem cotygodniowy przegląd ofert i wiadomości — tylko jeśli zaznaczyłeś to pole (Twoja zgoda; wycofasz ją jednym kliknięciem w każdym takim e-mailu lub na koncie). Aby przechowywać zapisy płatności (obowiązek prawny). Nie sprzedajemy danych osobowych i nie podejmujemy wobec Ciebie zautomatyzowanych decyzji.",
+        body: "Aby działało Twoje konto i usługi, o które prosisz — profil, kreator CV, aplikacje, subskrypcja i usługi płatne (wykonanie umowy z Tobą). Aby pokazywać Twój profil i CV firmom crewingowym i przekazywać je firmie, gdy aplikujesz (Twoja zgoda). Aby wysyłać e-maile i powiadomienia dotyczące konta i aplikacji (wykonanie umowy). Aby chronić serwis, zapobiegać nadużyciom i liczyć odwiedziny (nasz prawnie uzasadniony interes). Aby wysyłać e-mailem cotygodniowy przegląd ofert i wiadomości — tylko jeśli zaznaczyłeś to pole (Twoja zgoda; wycofasz ją jednym kliknięciem w każdym takim e-mailu lub na koncie). Aby przechowywać zapisy płatności (obowiązek prawny). Nie sprzedajemy danych osobowych i nie podejmujemy wobec Ciebie zautomatyzowanych decyzji.",
       },
       {
         title: "4. Kto otrzymuje Twoje dane",
@@ -267,7 +267,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "3. De ce le folosim și pe ce temei",
-        body: "Pentru funcționarea contului tău și a serviciilor cerute — profilul, generatorul de CV, aplicările, mesajele, abonamentul și serviciile plătite (executarea unui contract cu tine). Pentru a arăta profilul și CV-ul tău agențiilor de crewing și a le transmite unei companii când aplici (consimțământul tău). Pentru a trimite e-mailuri și notificări despre cont și aplicări (executarea contractului). Pentru a proteja site-ul, a preveni abuzurile și a număra vizitele (interesul nostru legitim). Pentru a trimite pe e-mail selecția săptămânală de posturi și noutăți — doar dacă ai bifat această căsuță (consimțământul tău; îl retragi cu un clic în orice astfel de e-mail sau din cont). Pentru a păstra evidența plăților (obligație legală). Nu vindem date personale și nu luăm decizii automate despre tine.",
+        body: "Pentru funcționarea contului tău și a serviciilor cerute — profilul, generatorul de CV, aplicările, abonamentul și serviciile plătite (executarea unui contract cu tine). Pentru a arăta profilul și CV-ul tău agențiilor de crewing și a le transmite unei companii când aplici (consimțământul tău). Pentru a trimite e-mailuri și notificări despre cont și aplicări (executarea contractului). Pentru a proteja site-ul, a preveni abuzurile și a număra vizitele (interesul nostru legitim). Pentru a trimite pe e-mail selecția săptămânală de posturi și noutăți — doar dacă ai bifat această căsuță (consimțământul tău; îl retragi cu un clic în orice astfel de e-mail sau din cont). Pentru a păstra evidența plăților (obligație legală). Nu vindem date personale și nu luăm decizii automate despre tine.",
       },
       {
         title: "4. Cine primește datele tale",

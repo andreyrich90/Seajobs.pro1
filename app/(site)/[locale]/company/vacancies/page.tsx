@@ -138,6 +138,17 @@ const DESC_UI: Record<string, { hint: string; error: string }> = {
 // a seafarer plans around it first. "ASAP" fills in today. The database
 // trigger `vacancy_requires_joining_date` holds the same line for a hand-made
 // REST call; imported vacancies are not affected.
+// While a company is under review (companies.access_status,
+// 20261209000000_company_onboarding.sql) it may write vacancies but not
+// publish them; the database refuses an active one with company_review_pending.
+const REVIEW_UI: Record<string, string> = {
+  en: "Your company is under review. You can write vacancies now — they are saved as drafts (inactive) and you switch them on once we approve the company, usually within one working day.",
+  ru: "Компания на проверке. Вакансии можно подготовить уже сейчас — они сохраняются как черновики (неактивные), а включить их можно после одобрения компании, обычно в течение одного рабочего дня.",
+  ua: "Компанія на перевірці. Вакансії можна підготувати вже зараз — вони зберігаються як чернетки (неактивні), а ввімкнути їх можна після схвалення компанії, зазвичай протягом одного робочого дня.",
+  pl: "Firma jest weryfikowana. Oferty możesz przygotować już teraz — zapisują się jako szkice (nieaktywne), a włączysz je po zatwierdzeniu firmy, zwykle w ciągu jednego dnia roboczego.",
+  ro: "Compania este în verificare. Poți pregăti posturile chiar acum — se salvează ca ciorne (inactive) și le activezi după aprobarea companiei, de obicei într-o zi lucrătoare.",
+};
+
 const JOIN_UI: Record<string, { asap: string; error: string; hint: string; autoNote: string; closes: string; renew: string; bumpYes: string; bumpNo: string; past: string }> = {
   en: {
     asap: "ASAP — today",
@@ -261,6 +272,7 @@ export default function VacanciesPage() {
     if (message.includes("company_contact_required")) return `${gate.title}: ${gate.needContact}`;
     if (message.includes("vacancy_joining_date_required")) return join.error;
     if (message.includes("vacancy_joining_date_past")) return join.past;
+    if (message.includes("company_review_pending")) return REVIEW_UI[lang] ?? REVIEW_UI.en;
     return null;
   }
   const [vacancies, setVacancies] = useState<Vacancy[]>([]);
@@ -274,6 +286,8 @@ export default function VacanciesPage() {
   const [userId, setUserId] = useState<string | null>(null);
   // null while unknown; otherwise what the company profile is still missing.
   const [gaps, setGaps] = useState<{ name: boolean; contact: boolean } | null>(null);
+  // Not approved yet: vacancies are saved inactive (see REVIEW_UI).
+  const [review, setReview] = useState(false);
 
   useEffect(() => {
     async function load() {
@@ -289,11 +303,12 @@ export default function VacanciesPage() {
           .order("created_at", { ascending: false }),
         supabase
           .from("companies")
-          .select("name, emails, phones")
+          .select("name, emails, phones, access_status")
           .eq("id", session.user.id)
           .maybeSingle(),
       ]);
 
+      setReview(!!company && company.access_status !== undefined && company.access_status !== "approved");
       const hasOne = (arr: string[] | null | undefined) => (arr ?? []).some((x) => x && x.trim());
       setGaps({
         name: !company?.name?.trim(),
@@ -339,8 +354,8 @@ export default function VacanciesPage() {
 
   function openAdd() {
     setEditingId(null);
-    setForm({ ...EMPTY_FORM, description: DESCRIPTION_TEMPLATE });
-    setError(null);
+    setForm({ ...EMPTY_FORM, description: DESCRIPTION_TEMPLATE, is_active: !review });
+    setError(review ? REVIEW_UI[lang] ?? REVIEW_UI.en : null);
     setShowForm(true);
   }
 
@@ -379,6 +394,7 @@ export default function VacanciesPage() {
     e.preventDefault();
     if (!userId) return;
     if (!form.title.trim()) { setError(t.va_title_required); return; }
+    if (review && form.is_active) { setError(REVIEW_UI[lang] ?? REVIEW_UI.en); return; }
     if (form.is_active && !form.joining_date) { setError(join.error); return; }
     if (form.is_active && form.joining_date < todayLocal()) { setError(join.past); return; }
     if (meaningfulDescLength(form.description) < 40) {
@@ -465,6 +481,7 @@ export default function VacanciesPage() {
   }
 
   async function toggleActive(v: Vacancy) {
+    if (review && !v.is_active) { setError(REVIEW_UI[lang] ?? REVIEW_UI.en); return; }
     // Switching on a vacancy with no joining date, or one whose date has
     // passed (the nightly run would take it down again): open it to set one.
     if (!v.is_active && (!v.joining_date || v.joining_date < todayLocal())) {

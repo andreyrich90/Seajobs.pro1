@@ -350,12 +350,6 @@ export default function Header() {
               {dashboardHref ? (
                 <>
                   <Link
-                    href={dashboardHref.replace("/dashboard", "/messages")}
-                    className="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-semibold text-foam transition hover:bg-white/5 hover:text-brassInk"
-                  >
-                    <MessageSquare size={18} /> {t.cab_messages}
-                  </Link>
-                  <Link
                     href={dashboardHref}
                     className="flex items-center gap-2 rounded-lg bg-gradient-to-br from-brass to-brass2 px-4 py-2.5 text-sm font-bold text-[#061523] transition hover:-translate-y-0.5"
                   >
