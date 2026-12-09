@@ -513,6 +513,10 @@ const SUMMARY_EXCLUDE: Record<string, RegExp> = {
   "able-seaman": /excavator|crane operator/i,
   motorman: /wiper/i,
 };
+// A floor tighter than the band for ranks whose band is shared with juniors:
+// an ETO at $1,500–2,000 on a bulk carrier (the owner judged it an error, 9
+// December 2026) sat inside the 800 EUR junior floor. EUR per month.
+const SUMMARY_FLOOR: Record<string, number> = { eto: 2300 };
 
 function summarise(ranks: RankLanding[], vacancies: StatVacancy[]): RankSummary[] {
   const out: RankSummary[] = [];
@@ -522,10 +526,11 @@ function summarise(ranks: RankLanding[], vacancies: StatVacancy[]): RankSummary[
     for (const v of vacancies) {
       if (v.salary_period === "day") continue;
       if (vesselKeysOf(v).some((k) => DAY_RATE_FLEETS.has(k))) continue;
-      // A barge is not a ship: "Barge Master" on a power-generation barge at
-      // $30,000 is a plant manager's pay, and a jack-up barge's $1,540 is a
-      // day rate stored as monthly. Either would become a Master's extreme.
-      if (/barge/i.test(`${v.rank ?? ""} ${v.vessel_type ?? ""} ${v.title ?? ""}`)) continue;
+      // A "Barge Master" on a power-generation barge ($27,000–30,000) is a
+      // plant manager, not a ship's Master. Other crew on such barges count
+      // (an ETO there is offered $16,000); a jack-up barge's day rate is
+      // already out with the offshore fleet.
+      if (r.slug === "master" && /barge/i.test(v.rank ?? "")) continue;
       if (!rankMatches(v.rank, r)) continue;
       // Roles that share a rank's words but not its pay: an "AB Excavator
       // Operator" on a dredging contract earns €6,000, a Wiper is below a
@@ -544,6 +549,7 @@ function summarise(ranks: RankLanding[], vacancies: StatVacancy[]): RankSummary[
       // "4,200–45,000 USD" for a Chief Engineer is a typo, and keeping the
       // 4,200 would set the rank's "from".
       if (!pts.length || outOfBand) continue;
+      if (Math.min(...pts) < (SUMMARY_FLOOR[r.slug] ?? 0)) continue;
       const lo = Math.min(...pts), hi = Math.max(...pts);
       lows.push(lo); highs.push(hi); mids.push((lo + hi) / 2);
     }
