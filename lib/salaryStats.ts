@@ -509,6 +509,10 @@ export function computeSalaryIndex(all: StatVacancy[]): SalaryIndex {
 // or an unconverted currency (277,078 RUB as a Chief Officer's wage) is not
 // the "highest salary". The median is over each posting's midpoint.
 const MIN_SUMMARY_SAMPLE = 3;
+const SUMMARY_EXCLUDE: Record<string, RegExp> = {
+  "able-seaman": /excavator|crane operator/i,
+  motorman: /wiper/i,
+};
 
 function summarise(ranks: RankLanding[], vacancies: StatVacancy[]): RankSummary[] {
   const out: RankSummary[] = [];
@@ -523,13 +527,23 @@ function summarise(ranks: RankLanding[], vacancies: StatVacancy[]): RankSummary[
       // day rate stored as monthly. Either would become a Master's extreme.
       if (/barge/i.test(`${v.rank ?? ""} ${v.vessel_type ?? ""} ${v.title ?? ""}`)) continue;
       if (!rankMatches(v.rank, r)) continue;
+      // Roles that share a rank's words but not its pay: an "AB Excavator
+      // Operator" on a dredging contract earns €6,000, a Wiper is below a
+      // Motorman. They stay in the full table; here they would set the
+      // rank's "up to" and "from".
+      if (SUMMARY_EXCLUDE[r.slug]?.test(v.rank ?? "")) continue;
       const pts: number[] = [];
+      let outOfBand = false;
       for (const raw of [v.salary_from, v.salary_to]) {
         if (raw == null) continue;
         const x = toEur(monthlyEquivalent(raw, v.salary_period), v.currency);
         if (x >= band.min && x <= band.max) pts.push(x);
+        else outOfBand = true;
       }
-      if (!pts.length) continue;
+      // One figure out of the band makes the whole posting suspect:
+      // "4,200–45,000 USD" for a Chief Engineer is a typo, and keeping the
+      // 4,200 would set the rank's "from".
+      if (!pts.length || outOfBand) continue;
       const lo = Math.min(...pts), hi = Math.max(...pts);
       lows.push(lo); highs.push(hi); mids.push((lo + hi) / 2);
     }
