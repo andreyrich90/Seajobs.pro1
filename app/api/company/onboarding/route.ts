@@ -13,7 +13,8 @@ export const dynamic = "force-dynamic";
 //   POST → the onboarding form. Saved with the service role, because the
 //          review fields are closed to the browser (guard_company_access).
 //          A company on its own domain is approved at once; one on a free
-//          mailbox (lib/freeMail.ts) is pending, and the admin chats are told.
+//          mailbox (lib/freeMail.ts) is pending — no publishing, seafarer
+//          search or messages until approved — and the admin chats are told.
 //          A company already approved stays approved when it re-submits.
 //
 // The caller is re-derived from the bearer token.
@@ -121,7 +122,7 @@ export async function POST(req: Request) {
         `✉️ ${esc(user.email ?? "")}`, `📞 ${esc(f.phone)}`, `👤 ${esc(f.contact)}`,
         line("🌐 Сайт", f.website), line("📄 Реєстр/ліцензія", f.registry), line("🔗 Сторінка", f.social), "",
         esc(f.about.slice(0, 500)), "",
-        "Поки не схвалите, компанія може публікувати вакансії, але не бачить пошук моряків і не може писати їм.",
+        "Поки не схвалите, компанія може лише готувати вакансії (неактивні): публікація, пошук моряків і листування закриті.",
       ].filter((l) => l !== null).join("\n"), { buttonText: "Перевірити в адмінці", buttonUrl: `${SITE}/admin/verifications#companies` });
     } catch (e) {
       console.error("[onboarding] telegram", e instanceof Error ? e.message : e);

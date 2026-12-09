@@ -158,7 +158,7 @@ export async function POST(req: Request) {
       user_id: id,
       type: approve ? "company_access_approved" : "company_access_rejected",
       title: approve ? "Your company is approved" : "We could not confirm your company",
-      body: approve ? "Seafarer search and messages are open." : note ? `Reason: ${note}` : null,
+      body: approve ? "Publishing vacancies, seafarer search and messages are open." : note ? `Reason: ${note}` : null,
       link: approve ? "/company/dashboard" : "/company/profile",
     });
     let mailed = false;

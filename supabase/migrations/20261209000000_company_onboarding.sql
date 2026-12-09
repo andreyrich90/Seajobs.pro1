@@ -9,9 +9,10 @@
 --      opens. api/company/onboarding writes it with the service role and sets
 --      onboarded_at.
 --   2. A company on a free mailbox is 'pending' until an admin approves it: it
---      may post vacancies, but may not start a conversation or send a message
---      (the triggers below), and the cabinet hides the seafarer search. A
---      company on its own domain is 'approved' at once.
+--      may write vacancies but not publish them (they stay inactive), may not
+--      start a conversation or send a message (the triggers below), and the
+--      cabinet hides the seafarer search. A company on its own domain is
+--      'approved' at once.
 --
 -- Existing companies with a name are grandfathered: approved and onboarded.
 -- Idempotent and ASCII only.
@@ -135,6 +136,33 @@ drop trigger if exists trg_block_unapproved_company_message on public.chat_messa
 create trigger trg_block_unapproved_company_message
   before insert on public.chat_messages
   for each row execute function public.block_unapproved_company_message();
+
+-- ...nor publish a vacancy: one it writes stays inactive until it is
+-- approved. Only the company's own account is stopped; imports (no company
+-- account behind them), the service role and admins pass.
+create or replace function public.block_unapproved_company_vacancy()
+returns trigger
+language plpgsql
+security definer
+set search_path = public
+as $$
+begin
+  if coalesce(auth.role(), '') = 'service_role' or coalesce(public.is_admin(), false) then
+    return new;
+  end if;
+  if new.is_active
+     and (tg_op = 'INSERT' or not coalesce(old.is_active, false))
+     and public.company_not_approved(new.company_id) then
+    raise exception 'company_review_pending' using errcode = 'P0001';
+  end if;
+  return new;
+end;
+$$;
+
+drop trigger if exists trg_block_unapproved_company_vacancy on public.vacancies;
+create trigger trg_block_unapproved_company_vacancy
+  before insert or update on public.vacancies
+  for each row execute function public.block_unapproved_company_vacancy();
 
 revoke execute on function public.company_not_approved(uuid) from anon;
 

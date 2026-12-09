@@ -66,7 +66,7 @@ function localize(n: Notification, lang: Lang): { title: string; body: string | 
   }
   if (n.type === "company_access_approved" && lang !== "en") {
     const title = { ua: "Вашу компанію схвалено", pl: "Twoja firma została zatwierdzona", ru: "Ваша компания одобрена", ro: "Compania ta a fost aprobată" }[lang];
-    const b = { ua: "Пошук моряків і листування відкрито.", pl: "Wyszukiwarka marynarzy i wiadomości są otwarte.", ru: "Поиск моряков и переписка открыты.", ro: "Căutarea de marinari și mesajele sunt deschise." }[lang];
+    const b = { ua: "Публікацію вакансій, пошук моряків і листування відкрито.", pl: "Publikacja ofert, wyszukiwarka marynarzy i wiadomości są otwarte.", ru: "Публикация вакансий, поиск моряков и переписка открыты.", ro: "Publicarea posturilor, căutarea de marinari și mesajele sunt deschise." }[lang];
     return { title, body: b };
   }
   if (n.type === "company_access_rejected" && lang !== "en") {
