@@ -8,7 +8,7 @@ import { Anchor, Ship, Briefcase, AlertCircle } from "lucide-react";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase/client";
 import { recordReferral } from "@/lib/referral";
-import { localePath } from "@/lib/authI18n";
+import { AUTH_T, localePath } from "@/lib/authI18n";
 import type { Lang } from "@/lib/langs";
 
 type Role = "seafarer" | "company";
@@ -39,6 +39,9 @@ export default function AuthCallbackPage() {
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  // "I hire crew" asks once more: most empty company accounts were seafarers
+  // who picked the wrong card on this screen (December 2026).
+  const [confirmCompany, setConfirmCompany] = useState(false);
 
   async function handleRoleSelectInner(uid: string, role: Role) {
     const { error: profileError } = await supabase
@@ -218,6 +221,7 @@ export default function AuthCallbackPage() {
   }
 
   if (needsRole) {
+    const tr = AUTH_T[storedLang()] ?? AUTH_T.en;
     return (
       <div className="min-h-screen bg-deep flex flex-col">
         <header className="border-b border-white/10 bg-deep/80 backdrop-blur-md px-5 py-3">
@@ -234,8 +238,8 @@ export default function AuthCallbackPage() {
         <div className="flex flex-1 items-center justify-center px-5 py-12">
           <div className="w-full max-w-lg">
             <div className="mb-8 text-center">
-              <h1 className="font-display text-3xl font-semibold text-white">One last step</h1>
-              <p className="mt-2 text-sm text-mist">How will you use SeaJobs.pro?</p>
+              <h1 className="font-display text-3xl font-semibold text-white">{tr.cb_title}</h1>
+              <p className="mt-2 text-sm text-mist">{tr.cb_sub}</p>
             </div>
 
             {error && (
@@ -245,39 +249,55 @@ export default function AuthCallbackPage() {
               </div>
             )}
 
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-              <button
-                onClick={() => handleRoleSelect("seafarer")}
-                disabled={saving}
-                className="flex flex-col items-center gap-4 rounded-2xl border border-white/10 bg-card p-8 transition hover:border-teal/50 hover:bg-navy2 disabled:opacity-50"
-              >
-                <div className="grid h-16 w-16 place-items-center rounded-2xl border border-teal/20 bg-gradient-to-br from-teal/20 to-teal/5">
-                  <Ship size={32} className="text-teal" />
-                </div>
-                <div className="text-center">
-                  <h2 className="font-display text-xl font-semibold text-white">Seafarer</h2>
-                  <p className="mt-1.5 text-sm leading-relaxed text-mist">
-                    Find jobs, build your CV, manage certificates.
-                  </p>
-                </div>
-              </button>
+            {!confirmCompany ? (
+              <>
+                {/* The answer almost everyone here gives. */}
+                <button
+                  onClick={() => handleRoleSelect("seafarer")}
+                  disabled={saving}
+                  className="flex w-full items-center gap-5 rounded-2xl border-2 border-teal/50 bg-card p-6 text-left transition hover:border-teal hover:bg-navy2 disabled:opacity-50"
+                >
+                  <div className="grid h-16 w-16 shrink-0 place-items-center rounded-2xl border border-teal/20 bg-gradient-to-br from-teal/20 to-teal/5">
+                    <Ship size={32} className="text-teal" />
+                  </div>
+                  <div>
+                    <h2 className="font-display text-2xl font-semibold text-white">{tr.cb_seafarer}</h2>
+                    <p className="mt-1 text-sm leading-relaxed text-mist">{tr.cb_seafarer_desc}</p>
+                  </div>
+                </button>
 
-              <button
-                onClick={() => handleRoleSelect("company")}
-                disabled={saving}
-                className="flex flex-col items-center gap-4 rounded-2xl border border-white/10 bg-card p-8 transition hover:border-brass/50 hover:bg-navy2 disabled:opacity-50"
-              >
-                <div className="grid h-16 w-16 place-items-center rounded-2xl border border-brass/20 bg-gradient-to-br from-brass/20 to-brass/5">
-                  <Briefcase size={32} className="text-brassInk" />
+                <button
+                  onClick={() => setConfirmCompany(true)}
+                  disabled={saving}
+                  className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-sm font-semibold text-mist transition hover:border-brass/40 hover:text-white disabled:opacity-50"
+                >
+                  <Briefcase size={16} className="text-brassInk" /> {tr.cb_company}
+                </button>
+              </>
+            ) : (
+              <div className="rounded-2xl border border-brass/40 bg-card p-6">
+                <h2 className="flex items-center gap-2 font-display text-xl font-semibold text-white">
+                  <Briefcase size={20} className="text-brassInk" /> {tr.cb_confirm_title}
+                </h2>
+                <p className="mt-2 text-sm leading-relaxed text-mist">{tr.cb_confirm_body}</p>
+                <div className="mt-5 grid gap-3 sm:grid-cols-2">
+                  <button
+                    onClick={() => handleRoleSelect("seafarer")}
+                    disabled={saving}
+                    className="rounded-xl bg-gradient-to-br from-teal to-teal/80 px-4 py-3 text-sm font-bold text-[#061523] disabled:opacity-50"
+                  >
+                    {tr.cb_no}
+                  </button>
+                  <button
+                    onClick={() => handleRoleSelect("company")}
+                    disabled={saving}
+                    className="rounded-xl border border-brass/50 px-4 py-3 text-sm font-bold text-brassInk disabled:opacity-50"
+                  >
+                    {tr.cb_yes}
+                  </button>
                 </div>
-                <div className="text-center">
-                  <h2 className="font-display text-xl font-semibold text-white">Crewing Company</h2>
-                  <p className="mt-1.5 text-sm leading-relaxed text-mist">
-                    Post vacancies, find qualified seafarers.
-                  </p>
-                </div>
-              </button>
-            </div>
+              </div>
+            )}
           </div>
         </div>
       </div>

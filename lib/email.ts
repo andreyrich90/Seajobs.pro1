@@ -28,7 +28,8 @@ export type EmailKind =
   | "logo_reminder"
   | "service_paid"
   | "partner_invite"
-  | "partner_decision";
+  | "partner_decision"
+  | "company_access";
 
 /**
  * Resend's free tier: 100 emails a day across the whole account. Used to tell

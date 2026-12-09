@@ -11,6 +11,7 @@ import { LANGS } from "@/lib/langs";
 import NotificationBell from "@/components/NotificationBell";
 import ConsentBanner from "@/components/ConsentBanner";
 import PartnerInvite from "@/components/PartnerInvite";
+import { CompanyOnboarding, ReviewNotice, type Draft } from "./CompanyGate";
 
 const NAV_KEYS = [
   { key: "cab_dashboard",       href: "/company/dashboard",    icon: LayoutDashboard },
@@ -29,14 +30,31 @@ export default function CompanyShell({ children }: { children: React.ReactNode }
   const [checking, setChecking] = useState(true);
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
+  // The onboarding form and the review (api/company/onboarding). null until
+  // known; a failed read lets the cabinet open rather than lock it out.
+  const [gate, setGate] = useState<{ onboarded: boolean; status: string; note: string | null; draft: Draft | null } | null>(null);
 
   const currentLang = LANGS.find((l) => l.code === lang)!;
+
+  async function loadGate(token?: string) {
+    try {
+      const t = token ?? (await supabase.auth.getSession()).data.session?.access_token;
+      if (!t) return;
+      const res = await fetch("/api/company/onboarding", { headers: { Authorization: `Bearer ${t}` }, cache: "no-store" });
+      const j = (await res.json()) as { ok?: boolean; company?: boolean; onboarded?: boolean; status?: string; note?: string | null; draft?: Draft | null };
+      if (!j.ok || !j.company) { setGate({ onboarded: true, status: "approved", note: null, draft: null }); return; }
+      setGate({ onboarded: !!j.onboarded, status: j.status ?? "pending", note: j.note ?? null, draft: j.draft ?? null });
+    } catch {
+      setGate({ onboarded: true, status: "approved", note: null, draft: null });
+    }
+  }
 
   useEffect(() => {
     async function checkAuth() {
       try {
         const { data: { session } } = await supabase.auth.getSession();
         if (!session) { nextRouter.replace("/auth/login"); return; }
+        await loadGate(session.access_token);
         setChecking(false);
         // Check blocked status in background — doesn't delay render
         supabase.from("profiles").select("is_blocked").eq("id", session.user.id).single()
@@ -69,6 +87,14 @@ export default function CompanyShell({ children }: { children: React.ReactNode }
       </div>
     );
   }
+
+  // Before anything else: the company tells us who it is.
+  if (gate && !gate.onboarded) {
+    return <CompanyOnboarding lang={lang} draft={gate.draft} onDone={() => void loadGate()} onLogout={() => void handleLogout()} />;
+  }
+  // Under review (free mailbox) or rejected: seafarer search and messages closed.
+  const locked = !!gate && gate.status !== "approved";
+  const lockedPage = locked && (pathname.startsWith("/company/seafarers") || pathname.startsWith("/company/messages"));
 
   const sidebar = (
     <aside className="flex h-full w-64 flex-col bg-deep border-r border-white/10">
@@ -198,7 +224,14 @@ export default function CompanyShell({ children }: { children: React.ReactNode }
         </div>
 
         <ConsentBanner />
-        {children}
+        {lockedPage ? (
+          <ReviewNotice lang={lang} status={gate!.status} note={gate!.note} />
+        ) : (
+          <>
+            {locked && <ReviewNotice lang={lang} status={gate!.status} note={gate!.note} compact />}
+            {children}
+          </>
+        )}
         <PartnerInvite variant="modal" />
       </main>
     </div>

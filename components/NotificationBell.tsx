@@ -64,6 +64,17 @@ function localize(n: Notification, lang: Lang): { title: string; body: string | 
     const label = { ua: "Причина", pl: "Powód", ru: "Причина", ro: "Motiv" }[lang];
     return { title, body: reason ? `${label}: ${reason}` : null };
   }
+  if (n.type === "company_access_approved" && lang !== "en") {
+    const title = { ua: "Вашу компанію схвалено", pl: "Twoja firma została zatwierdzona", ru: "Ваша компания одобрена", ro: "Compania ta a fost aprobată" }[lang];
+    const b = { ua: "Пошук моряків і листування відкрито.", pl: "Wyszukiwarka marynarzy i wiadomości są otwarte.", ru: "Поиск моряков и переписка открыты.", ro: "Căutarea de marinari și mesajele sunt deschise." }[lang];
+    return { title, body: b };
+  }
+  if (n.type === "company_access_rejected" && lang !== "en") {
+    const title = { ua: "Ми не змогли підтвердити компанію", pl: "Nie udało się potwierdzić firmy", ru: "Мы не смогли подтвердить компанию", ro: "Nu am putut confirma compania" }[lang];
+    const reason = (n.body ?? "").replace(/^Reason:\s*/, "");
+    const label = { ua: "Причина", pl: "Powód", ru: "Причина", ro: "Motiv" }[lang];
+    return { title, body: reason ? `${label}: ${reason}` : null };
+  }
   if (n.type === "consent_required" && lang !== "en") {
     const title = { ua: "Підтвердьте згоду на обробку даних", pl: "Potwierdź zgodę na przetwarzanie danych", ru: "Подтвердите согласие на обработку данных", ro: "Confirmă consimțământul pentru prelucrarea datelor" }[lang];
     const b = { ua: "Ми оновили Політику конфіденційності та Умови. Відкрийте, щоб підтвердити — це один клік.", pl: "Zaktualizowaliśmy Politykę prywatności i Regulamin. Otwórz, aby potwierdzić — to jedno kliknięcie.", ru: "Мы обновили Политику конфиденциальности и Условия. Откройте, чтобы подтвердить, — это один клик.", ro: "Am actualizat Politica de confidențialitate și Termenii. Deschide pentru a confirma — durează un clic." }[lang];

@@ -95,7 +95,9 @@ export default function ApplicantCvModal({
           .insert({ company_id: companyId, seafarer_id: seafarerId })
           .select("id")
           .single();
-        if (error || !created) { setStarting(false); return; }
+        // A company under review may not open a conversation (the database
+        // refuses it); the messages page says why.
+        if (error || !created) { router.push("/company/messages"); return; }
         convoId = created.id;
       }
       router.push(`/company/messages?c=${convoId}`);
