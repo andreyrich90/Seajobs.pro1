@@ -24,11 +24,24 @@ type CompanyForm = { name: string; country: string; phone: string; contact: stri
 const EMPTY_COMPANY: CompanyForm = { name: "", country: "", phone: "", contact: "", website: "", registry: "", social: "", about: "" };
 const coInput = "w-full rounded-xl border border-white/10 bg-navy2 px-4 py-3 text-sm text-white outline-none focus:border-brass disabled:opacity-50";
 
+// A safe internal page to land on after sign-up (?redirect=, as on the login
+// page) — e.g. the public plans page sends a new seafarer back to pay. The
+// callback reads it again from its own URL.
+function safeRedirect(): string {
+  if (typeof window === "undefined") return "";
+  const r = new URLSearchParams(window.location.search).get("redirect") ?? "";
+  return r.startsWith("/") && !r.startsWith("//") ? r : "";
+}
+const callbackUrl = () => {
+  const r = safeRedirect();
+  return `${window.location.origin}/auth/callback${r ? `?redirect=${encodeURIComponent(r)}` : ""}`;
+};
+
 async function signUpWithGoogle(role?: string) {
   if (role) localStorage.setItem("oauth_role", role);
   await supabase.auth.signInWithOAuth({
     provider: "google",
-    options: { redirectTo: `${window.location.origin}/auth/callback` },
+    options: { redirectTo: callbackUrl() },
   });
 }
 
@@ -133,7 +146,7 @@ export default function RegisterPage() {
         options: {
           // If email confirmation is on, the confirmation link routes through
           // the OAuth callback, which creates the profile from oauth_role.
-          emailRedirectTo: `${window.location.origin}/auth/callback`,
+          emailRedirectTo: callbackUrl(),
           ...(role === "company"
             ? { data: { company: Object.fromEntries(Object.entries(co).map(([k, v]) => [k, v.trim()])) } }
             : {}),
@@ -185,7 +198,7 @@ export default function RegisterPage() {
         }
 
         if (typeof window !== "undefined") localStorage.setItem("user_role", "seafarer");
-        router.push(localePath("/seafarer/dashboard", lang));
+        router.push(safeRedirect() || localePath("/seafarer/dashboard", lang));
       } else {
         if (typeof window !== "undefined") localStorage.setItem("user_role", "company");
         router.push(localePath("/company/dashboard", lang));

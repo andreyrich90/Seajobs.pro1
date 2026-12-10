@@ -485,7 +485,7 @@ export default function HomeClient({
             <p className="mt-1 text-sm leading-relaxed text-mist">{t.subpromo_body.replace("{free}", String(FREE_UNLOCKS_PER_WEEK))}</p>
           </div>
           <Link
-            href="/seafarer/subscription"
+            href="/subscription"
             className="flex shrink-0 items-center gap-2 rounded-xl border border-brass/40 bg-brass/10 px-5 py-3 text-sm font-bold text-brassInk transition hover:bg-brass/20"
           >
             <Star size={15} />
