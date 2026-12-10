@@ -1024,6 +1024,28 @@ export interface Database {
         };
         Relationships: [];
       };
+      fx_rates: {
+        Row: {
+          pair: string;
+          rate: number;
+          rate_buy: number | null;
+          rate_sell: number | null;
+          source: string;
+          source_date: string | null;
+          fetched_at: string;
+        };
+        Insert: {
+          pair: string;
+          rate: number;
+          rate_buy?: number | null;
+          rate_sell?: number | null;
+          source?: string;
+          source_date?: string | null;
+          fetched_at?: string;
+        };
+        Update: Partial<Database["public"]["Tables"]["fx_rates"]["Insert"]>;
+        Relationships: [];
+      };
       chat_messages: {
         Row: {
           id: string;

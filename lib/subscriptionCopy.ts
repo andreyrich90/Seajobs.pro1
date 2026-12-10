@@ -40,6 +40,10 @@ export type SubCopy = {
   legal: string;
   back: string;
   backCv: string;
+  /** The public /subscription page, for a reader who is not signed in. */
+  guestNote: string;
+  guestBuy: string;
+  guestLogin: string;
 };
 
 export const SUB_COPY: Record<string, SubCopy> = {
@@ -77,6 +81,9 @@ export const SUB_COPY: Record<string, SubCopy> = {
     legal: "We never take money for a contract, a place on board, a medical, certificates or visas. The subscription pays for the portal's tools — applying through the portal, contacts and CV files — and does not guarantee a contract. SeaJobs.pro is an information service, not an employment agency: we do not hire, do not place seafarers and do not guarantee a job. Payment does not depend on whether you are hired and is not a reward for employment.",
     back: "Back to the vacancy",
     backCv: "Back to my CV",
+    guestNote: "Register for free or sign in — then choose a plan and pay in a minute.",
+    guestBuy: "Register and subscribe",
+    guestLogin: "I have an account — sign in",
   },
   ru: {
     title: "Подписка SeaJobs",
@@ -112,6 +119,9 @@ export const SUB_COPY: Record<string, SubCopy> = {
     legal: "Мы никогда не берём денег за контракт, место на судне, медкомиссию, сертификаты или визы. Подписка — это оплата инструментов портала: отклика через портал, контактов и файлов CV. Контракт она не гарантирует. SeaJobs.pro — информационный сервис, а не кадровое агентство: мы не нанимаем, не трудоустраиваем и не гарантируем работу. Оплата не зависит от факта трудоустройства и не является вознаграждением за трудоустройство.",
     back: "Вернуться к вакансии",
     backCv: "Вернуться к моему CV",
+    guestNote: "Зарегистрируйтесь бесплатно или войдите — затем выберите тариф и оплатите за минуту.",
+    guestBuy: "Зарегистрироваться и оформить",
+    guestLogin: "У меня есть аккаунт — войти",
   },
   ua: {
     title: "Підписка SeaJobs",
@@ -147,6 +157,9 @@ export const SUB_COPY: Record<string, SubCopy> = {
     legal: "Ми ніколи не беремо грошей за контракт, місце на судні, медкомісію, сертифікати чи візи. Підписка — це оплата інструментів порталу: відгуку через портал, контактів і файлів CV. Контракт вона не гарантує. SeaJobs.pro — інформаційний сервіс, а не кадрове агентство: ми не наймаємо, не працевлаштовуємо і не гарантуємо роботу. Оплата не залежить від факту працевлаштування і не є винагородою за працевлаштування.",
     back: "Повернутися до вакансії",
     backCv: "Повернутися до мого CV",
+    guestNote: "Зареєструйтеся безкоштовно або увійдіть — потім оберіть тариф і сплатіть за хвилину.",
+    guestBuy: "Зареєструватися й оформити",
+    guestLogin: "У мене є акаунт — увійти",
   },
   pl: {
     title: "Subskrypcja SeaJobs",
@@ -182,6 +195,9 @@ export const SUB_COPY: Record<string, SubCopy> = {
     legal: "Nigdy nie bierzemy pieniędzy za kontrakt, miejsce na statku, badania, certyfikaty ani wizy. Subskrypcja to opłata za narzędzia portalu — aplikowanie przez portal, kontakty i pliki CV — i nie gwarantuje kontraktu. SeaJobs.pro to serwis informacyjny, a nie agencja zatrudnienia: nie zatrudniamy, nie pośredniczymy w zatrudnieniu i nie gwarantujemy pracy. Opłata nie zależy od zatrudnienia i nie jest wynagrodzeniem za zatrudnienie.",
     back: "Wróć do oferty",
     backCv: "Wróć do mojego CV",
+    guestNote: "Zarejestruj się za darmo lub zaloguj — potem wybierz plan i zapłać w minutę.",
+    guestBuy: "Zarejestruj się i wykup",
+    guestLogin: "Mam konto — zaloguj się",
   },
   ro: {
     title: "Abonament SeaJobs",
@@ -217,6 +233,9 @@ export const SUB_COPY: Record<string, SubCopy> = {
     legal: "Nu luăm niciodată bani pentru un contract, un loc la bord, vizita medicală, certificate sau vize. Abonamentul plătește uneltele portalului — aplicarea prin portal, contacte și fișiere CV — și nu garantează un contract. SeaJobs.pro este un serviciu informativ, nu o agenție de ocupare: nu angajăm, nu plasăm navigatori și nu garantăm un loc de muncă. Plata nu depinde de angajare și nu este o remunerație pentru angajare.",
     back: "Înapoi la post",
     backCv: "Înapoi la CV-ul meu",
+    guestNote: "Înregistrează-te gratuit sau autentifică-te — apoi alege planul și plătește într-un minut.",
+    guestBuy: "Înregistrează-te și abonează-te",
+    guestLogin: "Am cont — autentificare",
   },
 };
 
