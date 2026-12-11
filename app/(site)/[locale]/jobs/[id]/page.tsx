@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { OG_LOCALE, alternateOgLocales, contentCanonicalUrl, contentHreflangAlternates } from "@/lib/seo";
 import { slugId, extractId } from "@/lib/slug";
 import { RANK_LANDINGS, RANK_COPY, rankName } from "@/lib/rankLandings";
+import { vacancyTestLink } from "@/lib/testPrepLinks";
 import { getSalaryIndex } from "@/lib/salaryStatsCached";
 import { buildSalaryContext, type SalaryContext, type StatVacancy } from "@/lib/salaryStats";
 import type { Lang } from "@/lib/langs";
@@ -418,6 +419,7 @@ export default async function VacancyPage(
         rankBlurb={rankBlurb}
         rankSlug={rankInfo?.slug ?? null}
         relatedGuides={relatedGuides}
+        testLink={vacancyTestLink(vacancy.rank, vacancy.title, locale)}
       />
     </>
   );

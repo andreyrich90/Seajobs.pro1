@@ -37,6 +37,12 @@ export type TestPrepCopy = {
   playsLeft: string;
   noPlays: string;
   transcript: string;
+  /** "Report a mistake" under a question. */
+  report: string;
+  reportPlaceholder: string;
+  reportSend: string;
+  reportThanks: string;
+  reportRate: string;
   resultTitle: string;
   passed: string;
   notPassed: string;
@@ -91,6 +97,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "plays left: {n}",
     noPlays: "You have heard it twice — answer from memory, as in the real test.",
     transcript: "What was said",
+    report: "Report a mistake",
+    reportPlaceholder: "What is wrong with this question or its answer?",
+    reportSend: "Send",
+    reportThanks: "Thank you — we will check this question.",
+    reportRate: "Too many reports from you this hour. Please try later.",
     resultTitle: "Test result",
     passed: "PASSED",
     notPassed: "NOT PASSED",
@@ -143,6 +154,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "осталось прослушиваний: {n}",
     noPlays: "Запись прослушана дважды — отвечайте по памяти, как на настоящем тесте.",
     transcript: "Что звучало",
+    report: "Сообщить об ошибке",
+    reportPlaceholder: "Что не так с вопросом или ответом?",
+    reportSend: "Отправить",
+    reportThanks: "Спасибо — мы проверим этот вопрос.",
+    reportRate: "Слишком много сообщений за час. Попробуйте позже.",
     resultTitle: "Результат теста",
     passed: "СДАН",
     notPassed: "НЕ СДАН",
@@ -195,6 +211,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "залишилось прослуховувань: {n}",
     noPlays: "Запис прослухано двічі — відповідайте з пам'яті, як на справжньому тесті.",
     transcript: "Що звучало",
+    report: "Повідомити про помилку",
+    reportPlaceholder: "Що не так із питанням або відповіддю?",
+    reportSend: "Надіслати",
+    reportThanks: "Дякуємо — ми перевіримо це питання.",
+    reportRate: "Забагато повідомлень за годину. Спробуйте пізніше.",
     resultTitle: "Результат тесту",
     passed: "СКЛАДЕНО",
     notPassed: "НЕ СКЛАДЕНО",
@@ -247,6 +268,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "pozostało odtworzeń: {n}",
     noPlays: "Nagranie odtworzono dwa razy — odpowiadaj z pamięci, jak na prawdziwym teście.",
     transcript: "Co było powiedziane",
+    report: "Zgłoś błąd",
+    reportPlaceholder: "Co jest nie tak z pytaniem lub odpowiedzią?",
+    reportSend: "Wyślij",
+    reportThanks: "Dziękujemy — sprawdzimy to pytanie.",
+    reportRate: "Zbyt wiele zgłoszeń w tej godzinie. Spróbuj później.",
     resultTitle: "Wynik testu",
     passed: "ZALICZONY",
     notPassed: "NIEZALICZONY",
@@ -299,6 +325,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "ascultări rămase: {n}",
     noPlays: "Ați ascultat de două ori — răspundeți din memorie, ca la testul real.",
     transcript: "Ce s-a spus",
+    report: "Raportează o greșeală",
+    reportPlaceholder: "Ce nu este în regulă cu întrebarea sau răspunsul?",
+    reportSend: "Trimite",
+    reportThanks: "Mulțumim — vom verifica această întrebare.",
+    reportRate: "Prea multe raportări în această oră. Încercați mai târziu.",
     resultTitle: "Rezultatul testului",
     passed: "PROMOVAT",
     notPassed: "NEPROMOVAT",

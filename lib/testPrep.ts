@@ -40,7 +40,9 @@ export type QuestionRow = {
 
 /* ── The signed token ──────────────────────────────────────────────────── */
 
-type TokenBody = { ids: string[]; test: TestKind; topic: string | null; rank?: string | null; full: boolean; uid: string | null; t: number };
+type TokenBody = { ids: string[]; test: TestKind; topic: string | null; rank?: string | null; full: boolean; uid: string | null; t: number;
+  /** The test_runs row this test is measured in, when it could be written. */
+  run?: string | null };
 
 function secret(): string {
   const s = process.env.CRON_SECRET || process.env.SUPABASE_SERVICE_ROLE_KEY;

@@ -5,6 +5,7 @@ import { RANKS, RANK_KEYS } from "@/lib/testPrepTopics";
 import { MAX_BATCH, generateQuestions } from "@/lib/testPrepGen";
 import { castVoices, elevenKey, listVoices, voiceDialogue, type ClipLine } from "@/lib/elevenlabs";
 import { randomUUID } from "crypto";
+import { pageAll } from "@/lib/pageAll";
 
 export const runtime = "nodejs";
 // Generating a batch runs Claude; the client gives up at 240 s.
@@ -23,6 +24,9 @@ export const maxDuration = 300;
 //                                               ElevenLabs (ELEVENLABS_API_KEY):
 //                                               the next unvoiced ones, a few a
 //                                               press, or one clip again.
+//   POST {action:"report", ids, status}       — close or reopen error reports.
+//   POST {action:"edit", id, question, options, correct, explanation}
+//                                             — fix a question in place.
 //   POST {action:"voices"}                     — the voices in the ElevenLabs
 //                                               account, by accent and gender.
 
@@ -86,8 +90,48 @@ export async function GET(req: Request) {
     id: c.id, title: c.title, transcript: c.transcript, audio: c.audio_url, voicedAt: c.voiced_at,
     error: c.voice_error, questions: c.test_questions?.[0]?.count ?? 0,
   }));
+  // The last 30 days of tests handed out (test_runs), signed in or not.
+  const since = new Date(Date.now() - 30 * 86400_000).toISOString();
+  type Run = { test: string; rank: string | null; source: string | null; signed_in: boolean; full_test: boolean;
+    score: number | null; total: number | null; finished_at: string | null; sub_click_at: string | null; started_at: string };
+  const runs = await pageAll<Run>((f, t) => db.from("test_runs")
+    .select("test, rank, source, signed_in, full_test, score, total, finished_at, sub_click_at, started_at")
+    .gte("started_at", since).order("started_at", { ascending: false }).order("id").range(f, t), 50_000).catch(() => [] as Run[]);
+  const week = Date.now() - 7 * 86400_000;
+  const agg = (rows: Run[]) => {
+    const done = rows.filter((r) => r.finished_at && r.total);
+    return {
+      started: rows.length,
+      finished: done.length,
+      signedIn: rows.filter((r) => r.signed_in).length,
+      subClicks: rows.filter((r) => r.sub_click_at).length,
+      avgPct: done.length ? Math.round(done.reduce((n, r) => n + (100 * (r.score ?? 0)) / (r.total || 1), 0) / done.length) : null,
+    };
+  };
+  const group = (key: (r: Run) => string) => {
+    const m = new Map<string, Run[]>();
+    for (const r of runs) { const k = key(r); (m.get(k) ?? m.set(k, []).get(k)!).push(r); }
+    return [...m].map(([k, rows]) => ({ key: k, ...agg(rows) })).sort((a, b) => b.started - a.started);
+  };
+  const stats = {
+    month: agg(runs),
+    week: agg(runs.filter((r) => Date.parse(r.started_at) >= week)),
+    bySource: group((r) => (r.source ?? "direct").replace(/:.*/, "")),
+    byTest: group((r) => (r.test === "ces" ? `CES${r.rank ? ` · ${RANKS.find((x) => x.key === r.rank)?.label.ru ?? r.rank}` : ""}` : "Marlins")),
+  };
+
+  // Error reports from readers, open first, with their question.
+  const { data: reportRows } = await db
+    .from("test_reports")
+    .select("id, message, status, created_at, seafarer_id, test_questions(id, topic, question, options, correct, explanation, status)")
+    .order("status", { ascending: false })
+    .order("created_at", { ascending: false })
+    .limit(100);
+
   return NextResponse.json({
     ok: true,
+    stats,
+    reports: reportRows ?? [],
     counts,
     topics: TOPICS.map((t) => ({ key: t.key, test: t.test, label: t.label.ru, listening: !!t.listening })),
     questions,
@@ -139,6 +183,28 @@ export async function POST(req: Request) {
     const { data, error } = await db.from("test_questions").delete().in("id", ids).select("id");
     if (error) return NextResponse.json({ ok: false, error: error.message }, { status: 500 });
     return NextResponse.json({ ok: true, deleted: data?.length ?? 0 });
+  }
+
+  if (b?.action === "report") {
+    const status = b.status === "closed" ? "closed" : b.status === "open" ? "open" : null;
+    if (!ids.length || !status) return NextResponse.json({ ok: false, error: "Bad input" }, { status: 400 });
+    const { error } = await db.from("test_reports").update({ status }).in("id", ids);
+    if (error) return NextResponse.json({ ok: false, error: error.message }, { status: 500 });
+    return NextResponse.json({ ok: true });
+  }
+
+  if (b?.action === "edit") {
+    const id = typeof b.id === "string" && UUID_RE.test(b.id) ? b.id : null;
+    const question = typeof b.question === "string" ? b.question.trim() : "";
+    const options = Array.isArray(b.options) ? (b.options as unknown[]).map((o) => (typeof o === "string" ? o.trim() : "")) : [];
+    const correct = typeof b.correct === "number" ? b.correct : -1;
+    const explanation = typeof b.explanation === "string" ? b.explanation.trim() : null;
+    if (!id || question.length < 5 || options.length !== 4 || options.some((o) => !o) || correct < 0 || correct > 3) {
+      return NextResponse.json({ ok: false, error: "Bad input" }, { status: 400 });
+    }
+    const { error } = await db.from("test_questions").update({ question, options, correct, explanation: explanation || null }).eq("id", id);
+    if (error) return NextResponse.json({ ok: false, error: error.message }, { status: 500 });
+    return NextResponse.json({ ok: true });
   }
 
   if (b?.action === "voices") {

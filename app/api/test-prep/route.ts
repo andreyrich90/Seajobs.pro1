@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { createHash } from "crypto";
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import {
   FULL_SIZE, SAMPLE_SIZE, TOPICS, TOPIC_KEYS, grade, markOf, readTest, shuffle, signTest,
@@ -6,6 +7,7 @@ import {
 } from "@/lib/testPrep";
 import { RANK_KEYS } from "@/lib/testPrepTopics";
 import { hasToolAccess } from "@/lib/subscriptionAccess";
+import { esc, tgSendAdmins } from "@/lib/telegramBot";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -19,6 +21,10 @@ export const dynamic = "force-dynamic";
 //                                       a signed token. A sample (10) is open
 //                                       to anyone; a full test (30) needs a
 //                                       subscription.
+//   POST {action:"subclick", run}     — the reader pressed "subscribe" after
+//                                       this test (test_runs.sub_click_at).
+//   POST {action:"report", questionId, message} — "report a mistake"
+//                                       (test_reports), five an hour per address.
 //   POST {token, answers}             — the score; for a subscriber (or an
 //                                       admin) every correct answer and its
 //                                       explanation too. A signed-in caller's
@@ -52,6 +58,17 @@ async function caller(sb: Db, req: Request): Promise<{ uid: string; full: boolea
   const full = !!p?.is_admin || (await hasToolAccess(sb, user.id));
   return { uid: user.id, full };
 }
+
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+/** Where a test was started from (?from= on the page): vacancy, landing:ces-co, article… */
+const cleanSource = (s: string | null) => (s && /^[a-z0-9:_-]{1,40}$/i.test(s) ? s.toLowerCase() : null);
+const LOCALES = new Set(["en", "ru", "ua", "pl", "ro"]);
+/** A salted hash of the caller's address, only to rate-limit reports. */
+function ipHash(req: Request): string {
+  const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || "unknown";
+  return createHash("sha256").update(`test-report:${process.env.CRON_SECRET ?? ""}:${ip}`).digest("hex").slice(0, 32);
+}
+const REPORTS_PER_HOUR = 5;
 
 export async function GET(req: Request) {
   const sb = db();
@@ -137,7 +154,17 @@ export async function GET(req: Request) {
   }
   if (!picked.length) return NextResponse.json({ ok: false, error: "EMPTY" }, { status: 404, headers: NO_STORE });
 
-  const token = signTest({ ids: picked.map((p) => p.id), test, topic, rank: forRank, full: wantFull, uid: me?.uid ?? null });
+  // Measured for everyone, signed in or not; a failed write never stops the test.
+  const locale = q.get("locale");
+  const { data: run } = await sb
+    .from("test_runs")
+    .insert({
+      test, topic, rank: forRank, full_test: wantFull, signed_in: !!me, total: picked.length,
+      locale: locale && LOCALES.has(locale) ? locale : null, source: cleanSource(q.get("from")),
+    })
+    .select("id")
+    .maybeSingle();
+  const token = signTest({ ids: picked.map((p) => p.id), test, topic, rank: forRank, full: wantFull, uid: me?.uid ?? null, run: run?.id ?? null });
   return NextResponse.json(
     {
       ok: true,
@@ -152,7 +179,38 @@ export async function GET(req: Request) {
 export async function POST(req: Request) {
   const sb = db();
   if (!sb) return NextResponse.json({ ok: false, error: "Server not configured" }, { status: 503, headers: NO_STORE });
-  const body = (await req.json().catch(() => null)) as { token?: string; answers?: unknown[] } | null;
+  const body = (await req.json().catch(() => null)) as
+    { token?: string; answers?: unknown[]; action?: string; run?: string; questionId?: string; message?: string } | null;
+
+  // "Subscribe" pressed after a test: once per run. Like the pay-click beacon,
+  // it can only stamp a time on a row whose id the caller was handed.
+  if (body?.action === "subclick") {
+    if (typeof body.run === "string" && UUID_RE.test(body.run)) {
+      await sb.from("test_runs").update({ sub_click_at: new Date().toISOString() }).eq("id", body.run).is("sub_click_at", null);
+    }
+    return NextResponse.json({ ok: true }, { headers: NO_STORE });
+  }
+
+  if (body?.action === "report") {
+    const qid = typeof body.questionId === "string" && UUID_RE.test(body.questionId) ? body.questionId : null;
+    const message = typeof body.message === "string" ? body.message.trim().slice(0, 1000) : "";
+    if (!qid || message.length < 3) return NextResponse.json({ ok: false, error: "Bad input" }, { status: 400, headers: NO_STORE });
+    const hash = ipHash(req);
+    const since = new Date(Date.now() - 3600_000).toISOString();
+    const { count } = await sb.from("test_reports").select("id", { head: true, count: "exact" }).eq("ip_hash", hash).gte("created_at", since);
+    if ((count ?? 0) >= REPORTS_PER_HOUR) return NextResponse.json({ ok: false, error: "RATE" }, { status: 429, headers: NO_STORE });
+    const { data: qrow } = await sb.from("test_questions").select("id, topic, question").eq("id", qid).maybeSingle();
+    if (!qrow) return NextResponse.json({ ok: false, error: "Bad input" }, { status: 400, headers: NO_STORE });
+    const me = await caller(sb, req);
+    const { error: e } = await sb.from("test_reports").insert({ question_id: qid, seafarer_id: me?.uid ?? null, message, ip_hash: hash });
+    if (e) return NextResponse.json({ ok: false, error: e.message }, { status: 500, headers: NO_STORE });
+    await tgSendAdmins(
+      `📝 <b>Ошибка в вопросе тренажёра</b> (${esc(qrow.topic)})\n\n<i>${esc(qrow.question.slice(0, 300))}</i>\n\n${esc(message)}`,
+      { buttonText: "Открыть в админке", buttonUrl: "https://seajobs.pro/ru/admin/test-prep#reports" },
+    ).catch(() => 0);
+    return NextResponse.json({ ok: true }, { headers: NO_STORE });
+  }
+
   const test = readTest(body?.token ?? "");
   if (!test) return NextResponse.json({ ok: false, error: "EXPIRED" }, { status: 400, headers: NO_STORE });
 
@@ -168,6 +226,12 @@ export async function POST(req: Request) {
   if (error) return NextResponse.json({ ok: false, error: error.message }, { status: 500, headers: NO_STORE });
   const rows = (data ?? []) as QuestionRow[];
   const graded = grade(rows, test.ids, answers);
+
+  if (test.run) {
+    await sb.from("test_runs")
+      .update({ score: graded.score, total: graded.total, finished_at: new Date().toISOString() })
+      .eq("id", test.run).is("finished_at", null);
+  }
 
   const me = await caller(sb, req);
   // A token handed to one account is graded only for that account; a
@@ -201,6 +265,7 @@ export async function POST(req: Request) {
   return NextResponse.json(
     {
       ok: true,
+      run: test.run ?? null,
       score: graded.score,
       total: graded.total,
       mark: markOf(graded.score, graded.total),
