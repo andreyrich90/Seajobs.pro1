@@ -12,6 +12,7 @@ import { canonicalUrl, hreflangAlternates, OG_LOCALE, alternateOgLocales, DEFAUL
 import type { Lang } from "@/lib/langs";
 import { TOPICS } from "@/lib/testPrepTopics";
 import { FULL_SIZE, SAMPLE_SIZE } from "@/lib/testPrep";
+import { explanationFor } from "@/lib/testPrepTranslate";
 import {
   LANDING_COPY, TEST_LANDINGS, fillCopy, rankEn, rankLocal, rankLocalShort, testLandingBySlug, type TestLanding,
 } from "@/lib/testPrepLandings";
@@ -30,7 +31,7 @@ export function generateStaticParams() {
 
 type Row = {
   id: string; topic: string; question: string; options: string[]; correct: number;
-  explanation: string | null; clip_id: string | null;
+  explanation: string | null; clip_id: string | null; explanation_i18n: Record<string, string> | null;
 };
 
 /** The live questions a page is about (a rank's, every CES one, or Marlins without unvoiced listening). */
@@ -39,7 +40,7 @@ async function loadBank(l: TestLanding): Promise<Row[]> {
   const rows = await pageAll<Row>((f, t) => {
     let q = db
       .from("test_questions")
-      .select("id, topic, question, options, correct, explanation, clip_id")
+      .select("id, topic, question, options, correct, explanation, explanation_i18n, clip_id")
       .eq("status", "live")
       .eq("test", l.test);
     if (l.rank) q = q.contains("ranks", [l.rank]);
@@ -203,7 +204,7 @@ export default async function TestLandingPage({ params }: { params: Promise<{ lo
                     <details className="mt-3">
                       <summary className="cursor-pointer text-sm font-semibold text-brassInk">{c.showAnswer}</summary>
                       <p className="mt-2 text-sm text-teal">{LETTERS[p.correct]}. {p.options[p.correct]}</p>
-                      {p.explanation && <p className="mt-1 text-sm leading-relaxed text-mist"><b className="text-foam">{c.why}:</b> {p.explanation}</p>}
+                      {p.explanation && <p className="mt-1 text-sm leading-relaxed text-mist"><b className="text-foam">{c.why}:</b> {explanationFor(p, lang)}</p>}
                     </details>
                   </li>
                 ))}

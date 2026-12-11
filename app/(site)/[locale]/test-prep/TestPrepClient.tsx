@@ -233,7 +233,7 @@ export default function TestPrepClient({
       const res = await fetch("/api/test-prep", {
         method: "POST",
         headers: { "Content-Type": "application/json", ...(await authHeaders()) },
-        body: JSON.stringify({ token, answers }),
+        body: JSON.stringify({ token, answers, locale }),
       });
       const j = await res.json();
       if (!j.ok) { setError(j.error === "EXPIRED" ? c.expired : c.failed); return; }

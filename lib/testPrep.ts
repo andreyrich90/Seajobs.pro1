@@ -36,6 +36,7 @@ export type QuestionRow = {
   correct: number;
   explanation: string | null;
   clip_id?: string | null;
+  explanation_i18n?: Record<string, string> | null;
 };
 
 /* ── The signed token ──────────────────────────────────────────────────── */

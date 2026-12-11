@@ -6,6 +6,7 @@ import { MAX_BATCH, generateQuestions } from "@/lib/testPrepGen";
 import { castVoices, elevenKey, listVoices, voiceDialogue, type ClipLine } from "@/lib/elevenlabs";
 import { randomUUID } from "crypto";
 import { pageAll } from "@/lib/pageAll";
+import { translateExplanations, untranslatedCount } from "@/lib/testPrepTranslate";
 
 export const runtime = "nodejs";
 // Generating a batch runs Claude; the client gives up at 240 s.
@@ -26,7 +27,10 @@ export const maxDuration = 300;
 //                                               press, or one clip again.
 //   POST {action:"report", ids, status}       — close or reopen error reports.
 //   POST {action:"edit", id, question, options, correct, explanation}
-//                                             — fix a question in place.
+//                                             — fix a question in place (its
+//                                               translations are cleared to redo).
+//   POST {action:"translate"}                  — explanations into ru/ua/pl/ro
+//                                               with Claude, a few batches a press.
 //   POST {action:"voices"}                     — the voices in the ElevenLabs
 //                                               account, by accent and gender.
 
@@ -140,6 +144,7 @@ export async function GET(req: Request) {
     ranks: RANKS.map((r) => ({ key: r.key, label: r.label.ru })),
     clips,
     eleven: !!elevenKey(),
+    untranslated: await untranslatedCount(db).catch(() => null),
   });
 }
 
@@ -202,9 +207,18 @@ export async function POST(req: Request) {
     if (!id || question.length < 5 || options.length !== 4 || options.some((o) => !o) || correct < 0 || correct > 3) {
       return NextResponse.json({ ok: false, error: "Bad input" }, { status: 400 });
     }
-    const { error } = await db.from("test_questions").update({ question, options, correct, explanation: explanation || null }).eq("id", id);
+    const { error } = await db.from("test_questions").update({ question, options, correct, explanation: explanation || null, explanation_i18n: {} }).eq("id", id);
     if (error) return NextResponse.json({ ok: false, error: error.message }, { status: 500 });
     return NextResponse.json({ ok: true });
+  }
+
+  if (b?.action === "translate") {
+    try {
+      const r = await translateExplanations(db);
+      return NextResponse.json({ ok: true, ...r });
+    } catch (e) {
+      return NextResponse.json({ ok: false, error: e instanceof Error ? e.message : "failed" }, { status: 502 });
+    }
   }
 
   if (b?.action === "voices") {
