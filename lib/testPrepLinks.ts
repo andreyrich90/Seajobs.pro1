@@ -61,7 +61,7 @@ export function testLinkFor(tag: string | null, titleEn: string, locale: string)
  */
 export function rankKeyForVacancy(rank: string | null, title: string): RankKey | null {
   const s = `${rank ?? ""} ${title}`.toLowerCase();
-  if (/cadet|trainee|apprentice/.test(s)) return null;
+  if (/cadet|trainee|apprentice/.test(s)) return /engine|motor|e\/r|\bengineer/.test(s) ? "ecadet" : "dcadet";
   const rules: [RegExp, RankKey][] = [
     [/chief officer|chief mate|\bc\/o\b|\bc\.o\.|first officer|1st officer/, "co"],
     [/chief engineer|\bc\/e\b|\bc\.e\./, "ce"],
@@ -70,12 +70,14 @@ export function rankKeyForVacancy(rank: string | null, title: string): RankKey |
     [/(2nd|second) engineer|\b2\/e\b/, "2e"],
     [/(3rd|third) engineer|\b3\/e\b/, "3e"],
     [/(4th|fourth) engineer|\b4\/e\b|junior engineer/, "4e"],
-    [/\beto\b|electro.?technical|electrician|electrical officer/, "eto"],
+    [/\beto\b|electro.?technical|electrical officer/, "eto"],
+    [/electrician/, "electrician"],
     [/master|captain/, "master"],
     [/bosun|boatswain/, "bosun"],
     [/\bab\b|able seaman|able bodied/, "ab"],
     [/\bos\b|ordinary seaman|deck ?hand/, "os"],
-    [/motorman|oiler|fitter/, "motorman"],
+    [/fitter|welder/, "fitter"],
+    [/motorman|oiler/, "motorman"],
     [/wiper/, "wiper"],
     [/cook|chef|galley/, "cook"],
   ];
