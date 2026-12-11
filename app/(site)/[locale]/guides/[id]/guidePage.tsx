@@ -4,6 +4,7 @@ import { createClient } from "@supabase/supabase-js";
 import { extractId } from "@/lib/slug";
 import { OG_LOCALE, alternateOgLocales, DEFAULT_OG_IMAGE } from "@/lib/seo";
 import { guideAlternates, guideCanonical } from "@/lib/guideUrls";
+import { testLinkFor } from "@/lib/testPrepLinks";
 import { GUIDE_SECTIONS, type GuideSection } from "@/lib/guidesUi";
 import type { Lang } from "@/lib/langs";
 import GuideArticle, { type ResolvedGuide } from "./GuideArticle";
@@ -133,7 +134,12 @@ export async function GuidePageView({ id, locale, section }: { id: string; local
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
-      <GuideArticle guide={clientGuide} shareUrl={gCanonical} section={section} />
+      <GuideArticle
+        guide={clientGuide}
+        shareUrl={gCanonical}
+        section={section}
+        testLink={testLinkFor(guide.tag, (guide.rawTitle as Record<string, string> | null)?.en ?? guide.title, locale)}
+      />
     </>
   );
 }

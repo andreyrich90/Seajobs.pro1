@@ -1,7 +1,8 @@
 "use client";
 
 import { Link } from "@/i18n/navigation";
-import { ChevronRight, Calendar } from "lucide-react";
+import { ChevronRight, Calendar, GraduationCap, ArrowRight } from "lucide-react";
+import type { TestLink } from "@/lib/testPrepLinks";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PopularJobLinks from "@/components/PopularJobLinks";
@@ -26,7 +27,9 @@ export type ResolvedGuide = {
 // on the server (lib/guideUrls.ts) — the slug differs per language, so the
 // client cannot rebuild it from the URL it was given. `section` picks the
 // chrome and the breadcrumb: the handbook renders through this same component.
-export default function GuideArticle({ guide, shareUrl, section = "guide" }: { guide: ResolvedGuide; shareUrl: string; section?: GuideSection }) {
+export default function GuideArticle({
+  guide, shareUrl, section = "guide", testLink = null,
+}: { guide: ResolvedGuide; shareUrl: string; section?: GuideSection; testLink?: TestLink | null }) {
   const { lang } = useLang();
   const { path, ui: uiMap } = GUIDE_SECTIONS[section];
   const ui = uiMap[lang] ?? uiMap.en;
@@ -74,6 +77,23 @@ export default function GuideArticle({ guide, shareUrl, section = "guide" }: { g
         <article className="prose-invert mt-6 text-[15px] leading-relaxed text-foam/90">
           {renderMarkdown(guide.body)}
         </article>
+
+        {/* An article on English or a convention leads to its practice test
+            (lib/testPrepLinks.ts). */}
+        {testLink && (
+          <aside className="mt-8 rounded-2xl border border-brass/30 bg-brass/10 p-5">
+            <p className="flex items-center gap-2 font-semibold text-white">
+              <GraduationCap size={18} className="shrink-0 text-brassInk" /> {testLink.title}
+            </p>
+            <p className="mt-1 text-sm leading-relaxed text-mist">{testLink.body}</p>
+            <Link
+              href={testLink.href}
+              className="mt-3 inline-flex items-center gap-2 rounded-xl bg-gradient-to-br from-brass to-brass2 px-4 py-2 text-sm font-bold text-[#061523] transition hover:-translate-y-0.5"
+            >
+              {testLink.btn} <ArrowRight size={15} />
+            </Link>
+          </aside>
+        )}
 
         <ShareBar url={shareUrl} title={guide.title} />
 

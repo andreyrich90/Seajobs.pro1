@@ -63,6 +63,15 @@ export default function TestPrepClient({
 
   useEffect(() => { void loadMeta(); }, [loadMeta]);
 
+  // An article's "Check yourself" card links here with ?test=&topic=.
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    const t = q.get("test");
+    if (t === "marlins" || t === "ces") setTest(t);
+    const tp = q.get("topic");
+    if (tp && topics.some((x) => x.key === tp)) setTopic(tp);
+  }, [topics]);
+
   // Back here after signing in, in the reader's language.
   const [loginHref, setLoginHref] = useState("/auth/login?redirect=/test-prep");
   useEffect(() => { setLoginHref(`/auth/login?redirect=${encodeURIComponent(window.location.pathname)}`); }, []);
