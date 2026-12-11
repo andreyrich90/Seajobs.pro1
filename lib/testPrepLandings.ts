@@ -10,6 +10,7 @@ import { RANKS, type RankKey, type TestKind } from "@/lib/testPrepTopics";
 export type TestLanding = { slug: string; test: TestKind; rank: RankKey | null };
 
 const RANK_SLUG: Record<RankKey, string> = {
+  dcadet: "deck-cadet", ecadet: "engine-cadet", fitter: "fitter", electrician: "electrician",
   os: "ordinary-seaman", ab: "able-seaman", bosun: "bosun", "3o": "third-officer", "2o": "second-officer",
   co: "chief-officer", master: "master", wiper: "wiper", motorman: "motorman", "4e": "fourth-engineer",
   "3e": "third-engineer", "2e": "second-engineer", ce: "chief-engineer", eto: "eto", cook: "cook",

@@ -144,9 +144,10 @@ export const TOPIC_KEYS = new Set(TOPICS.map((t) => t.key));
 export const topicByKey = (key: string) => TOPICS.find((t) => t.key === key) ?? null;
 
 /** The ranks a CES test can be taken for. A question lists the ones it suits (test_questions.ranks). */
-export type RankKey = "os" | "ab" | "bosun" | "3o" | "2o" | "co" | "master" | "wiper" | "motorman" | "4e" | "3e" | "2e" | "ce" | "eto" | "cook";
+export type RankKey = "dcadet" | "os" | "ab" | "bosun" | "3o" | "2o" | "co" | "master" | "ecadet" | "wiper" | "motorman" | "fitter" | "electrician" | "4e" | "3e" | "2e" | "ce" | "eto" | "cook";
 
 export const RANKS: { key: RankKey; dept: "deck" | "engine" | "galley"; label: Record<Lang, string> }[] = [
+  { key: "dcadet", dept: "deck", label: { en: "Deck Cadet", ru: "Курсант (палуба)", ua: "Курсант (палуба)", pl: "Kadet pokładowy", ro: "Cadet punte" } },
   { key: "os", dept: "deck", label: { en: "OS", ru: "Матрос 2 кл. (OS)", ua: "Матрос 2 кл. (OS)", pl: "OS", ro: "OS" } },
   { key: "ab", dept: "deck", label: { en: "AB", ru: "Матрос 1 кл. (AB)", ua: "Матрос 1 кл. (AB)", pl: "AB", ro: "AB" } },
   { key: "bosun", dept: "deck", label: { en: "Bosun", ru: "Боцман", ua: "Боцман", pl: "Bosman", ro: "Bocman" } },
@@ -154,8 +155,11 @@ export const RANKS: { key: RankKey; dept: "deck" | "engine" | "galley"; label: R
   { key: "2o", dept: "deck", label: { en: "2nd Officer", ru: "2-й помощник", ua: "2-й помічник", pl: "II oficer", ro: "Ofițer 2" } },
   { key: "co", dept: "deck", label: { en: "Chief Officer", ru: "Старпом", ua: "Старпом", pl: "Starszy oficer", ro: "Ofițer șef" } },
   { key: "master", dept: "deck", label: { en: "Master", ru: "Капитан", ua: "Капітан", pl: "Kapitan", ro: "Comandant" } },
+  { key: "ecadet", dept: "engine", label: { en: "Engine Cadet", ru: "Курсант (машина)", ua: "Курсант (машина)", pl: "Kadet maszynowy", ro: "Cadet mașini" } },
   { key: "wiper", dept: "engine", label: { en: "Wiper", ru: "Моторист 2 кл. (Wiper)", ua: "Моторист 2 кл. (Wiper)", pl: "Wiper", ro: "Wiper" } },
   { key: "motorman", dept: "engine", label: { en: "Motorman / Oiler", ru: "Моторист (Motorman)", ua: "Моторист (Motorman)", pl: "Motorzysta", ro: "Motorist" } },
+  { key: "fitter", dept: "engine", label: { en: "Fitter", ru: "Фиттер (Fitter)", ua: "Фітер (Fitter)", pl: "Ślusarz (Fitter)", ro: "Lăcătuș (Fitter)" } },
+  { key: "electrician", dept: "engine", label: { en: "Electrician", ru: "Электрик", ua: "Електрик", pl: "Elektryk", ro: "Electrician" } },
   { key: "4e", dept: "engine", label: { en: "4th Engineer", ru: "4-й механик", ua: "4-й механік", pl: "IV mechanik", ro: "Ofițer mecanic 4" } },
   { key: "3e", dept: "engine", label: { en: "3rd Engineer", ru: "3-й механик", ua: "3-й механік", pl: "III mechanik", ro: "Ofițer mecanic 3" } },
   { key: "2e", dept: "engine", label: { en: "2nd Engineer", ru: "2-й механик", ua: "2-й механік", pl: "II mechanik", ro: "Ofițer mecanic 2" } },
@@ -172,22 +176,22 @@ const EVERYONE: RankKey[] = RANKS.map((r) => r.key);
 
 /** Who a topic's questions are for when the generator is not given a rank. */
 export const TOPIC_RANKS: Record<string, RankKey[]> = {
-  ces_colregs: DECK_OFFICERS,
+  ces_colregs: ["dcadet", ...DECK_OFFICERS],
   ces_navigation: DECK_OFFICERS,
   ces_stability: ["2o", "co", "master"],
-  ces_seamanship: ["os", "ab", "bosun"],
+  ces_seamanship: ["dcadet", "os", "ab", "bosun"],
   ces_safety: EVERYONE,
-  ces_marpol: [...DECK_OFFICERS, ...ENGINEERS],
-  ces_ism: [...DECK_OFFICERS, ...ENGINEERS, "eto"],
-  ces_engine: ENGINEERS,
-  ces_erwatch: ["wiper", "motorman"],
-  ces_systems: ENGINEERS,
-  ces_electrical: ["eto", ...ENGINEERS],
+  ces_marpol: ["dcadet", "ecadet", ...DECK_OFFICERS, ...ENGINEERS],
+  ces_ism: ["dcadet", "ecadet", ...DECK_OFFICERS, ...ENGINEERS, "eto"],
+  ces_engine: ["ecadet", ...ENGINEERS],
+  ces_erwatch: ["ecadet", "wiper", "motorman", "fitter"],
+  ces_systems: ["ecadet", "fitter", ...ENGINEERS],
+  ces_electrical: ["eto", "electrician", ...ENGINEERS],
   ces_cargo: ["3o", "2o", "co", "master"],
   ces_gmdss: DECK_OFFICERS,
-  ces_meteo: DECK_OFFICERS,
-  ces_construction: ["bosun", ...DECK_OFFICERS],
+  ces_meteo: ["dcadet", ...DECK_OFFICERS],
+  ces_construction: ["dcadet", "bosun", ...DECK_OFFICERS],
   ces_medical: EVERYONE,
-  ces_automation: ["eto", ...ENGINEERS],
+  ces_automation: ["eto", "electrician", ...ENGINEERS],
   ces_galley: ["cook"],
 };
