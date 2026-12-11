@@ -21,7 +21,7 @@ import { knownForLeads } from "@/lib/partnerOutreachTargets";
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Db = SupabaseClient<any, any, any>;
 
-/** The weekly cron walks this list, one country a run (api/cron/crewing-leads). */
+/** The countries the admin can search, one per press of "Найти сейчас". */
 export const LEAD_COUNTRIES = [
   "Ukraine", "Poland", "Romania", "Bulgaria", "Latvia", "Lithuania", "Estonia", "Croatia",
   "Montenegro", "Georgia", "Greece", "Cyprus", "Turkey", "Germany", "Netherlands", "Norway",
@@ -198,10 +198,4 @@ export async function searchAndStore(db: Db, country: string): Promise<SearchRes
     stored = data?.length ?? 0;
   }
   return { country, found: leads.length, stored, skipped: leads.length - stored, searches };
-}
-
-/** The cron's country this week: the list in order, one per ISO-week-ish step. */
-export function countryForWeek(now = new Date()): string {
-  const week = Math.floor(now.getTime() / (7 * 864e5));
-  return LEAD_COUNTRIES[week % LEAD_COUNTRIES.length];
 }
