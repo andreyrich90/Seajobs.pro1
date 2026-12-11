@@ -14,7 +14,7 @@ import { PASS_PERCENT } from "@/lib/testPrepTopics";
 // the choices stay in this page until "Check", and the server grades them.
 
 type TopicItem = { key: string; test: "marlins" | "ces"; label: string };
-type RankItem = { key: string; dept: "deck" | "engine"; label: string };
+type RankItem = { key: string; dept: "deck" | "engine" | "galley"; label: string };
 type Question = { id: string; topic: string; question: string; options: string[] };
 type Result = {
   score: number; total: number; mark: "excellent" | "good" | "fair" | "weak";
@@ -180,9 +180,9 @@ export default function TestPrepClient({
             {test === "ces" && (
               <div className="mt-5">
                 <p className="text-sm font-semibold text-foam">{c.rankTitle}</p>
-                {(["deck", "engine"] as const).map((dept) => (
+                {(["deck", "engine", "galley"] as const).map((dept) => (
                   <div key={dept} className="mt-2 flex flex-wrap items-center gap-2">
-                    <span className="w-24 shrink-0 text-xs uppercase tracking-wider text-mist">{dept === "deck" ? c.deck : c.engine}</span>
+                    <span className="w-24 shrink-0 text-xs uppercase tracking-wider text-mist">{dept === "deck" ? c.deck : dept === "engine" ? c.engine : c.galley}</span>
                     {ranks.filter((r) => r.dept === dept).map((r) => (
                       <button
                         key={r.key}

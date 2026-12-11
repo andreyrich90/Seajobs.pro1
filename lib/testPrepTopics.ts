@@ -12,7 +12,7 @@ export type Topic = {
   key: string;
   test: TestKind;
   /** CES: the department it belongs to. */
-  dept?: "deck" | "engine";
+  dept?: "deck" | "engine" | "galley";
   label: Record<Lang, string>;
   /** What the generator is asked to cover (English, for the model). */
   brief: string;
@@ -75,6 +75,41 @@ export const TOPICS: Topic[] = [
     brief: "Seamanship for deck ratings and junior officers: knots and ropes, mooring and anchoring work and their dangers (snap-back zones, bights), helm orders, lookout duties, hatch covers, pilot ladders, working aloft and over the side, painting and chipping, gangway watch.",
   },
   {
+    key: "ces_cargo", test: "ces", dept: "deck",
+    label: { en: "Cargo operations", ru: "Грузовые операции", ua: "Вантажні операції", pl: "Operacje ładunkowe", ro: "Operațiuni cu marfa" },
+    brief: "Cargo work by ship type: oil and chemical tankers (inert gas, tank cleaning, static, loading rates), gas carriers, container ships (lashing, reefers, IMDG and segregation), bulk carriers (hold cleaning and inspection, draft surveys, cargo declarations), general cargo, ventilation and sweat.",
+  },
+  {
+    key: "ces_gmdss", test: "ces", dept: "deck",
+    label: { en: "GMDSS & radio", ru: "ГМССБ и радиосвязь", ua: "ГМЗЛБ і радіозв'язок", pl: "GMDSS i łączność", ro: "GMDSS și radiocomunicații" },
+    brief: "GMDSS: sea areas A1–A4, DSC alerts and cancelling a false alert, NAVTEX, EGC/SafetyNET, EPIRB and SART tests, VHF channels, MF/HF frequencies, radio log, batteries and tests.",
+  },
+  {
+    key: "ces_meteo", test: "ces", dept: "deck",
+    label: { en: "Meteorology", ru: "Метеорология", ua: "Метеорологія", pl: "Meteorologia", ro: "Meteorologie" },
+    brief: "Meteorology for watchkeepers: barometer and pressure systems, Buys Ballot's law, tropical revolving storms and avoiding them, fog, the Beaufort scale, weather routing and forecasts.",
+  },
+  {
+    key: "ces_construction", test: "ces", dept: "deck",
+    label: { en: "Ship construction", ru: "Устройство судна", ua: "Будова судна", pl: "Budowa statku", ro: "Construcția navei" },
+    brief: "Ship construction and maintenance: hull structure (keel, frames, double bottom, bulkheads, cofferdams), watertight doors, corrosion and coating, surveys and class, dry-docking, load lines and freeboard deck.",
+  },
+  {
+    key: "ces_medical", test: "ces",
+    label: { en: "Medical first aid", ru: "Первая медицинская помощь", ua: "Перша медична допомога", pl: "Pierwsza pomoc", ro: "Prim ajutor medical" },
+    brief: "Medical first aid on board: CPR, recovery position, bleeding, burns, fractures, hypothermia, heat stroke, chemical eye injuries, radio medical advice and what to report.",
+  },
+  {
+    key: "ces_automation", test: "ces", dept: "engine",
+    label: { en: "Automation, refrigeration & hydraulics", ru: "Автоматика, холод и гидравлика", ua: "Автоматика, холод і гідравліка", pl: "Automatyka, chłodnictwo i hydraulika", ro: "Automatizare, refrigerare și hidraulică" },
+    brief: "Control and alarm systems (sensors, PID control, UMS), refrigeration and air conditioning plants (refrigerants, faults), hydraulic systems (steering gear, cranes, hatch covers), pneumatic control air.",
+  },
+  {
+    key: "ces_galley", test: "ces", dept: "galley",
+    label: { en: "Galley & food safety", ru: "Камбуз и санитария", ua: "Камбуз і санітарія", pl: "Kuchnia i higiena żywności", ro: "Bucătărie și siguranța alimentelor" },
+    brief: "For ship's cooks: food hygiene and HACCP, storage temperatures, cross-contamination, provisions and stores, galley fire safety (fat fires, deep fryers), garbage from the galley under MARPOL Annex V, fresh water, MLC food requirements, menus and allergens.",
+  },
+  {
     key: "ces_engine", test: "ces", dept: "engine",
     label: { en: "Main & auxiliary engines", ru: "Главный и вспомогательные двигатели", ua: "Головний і допоміжні двигуни", pl: "Silnik główny i pomocnicze", ro: "Motor principal și auxiliare" },
     brief: "Marine diesel engines: two-stroke and four-stroke operation, fuel injection, turbochargers, scavenge fires, crankcase explosions, lubrication, cooling, starting air, performance and troubleshooting.",
@@ -100,9 +135,9 @@ export const TOPIC_KEYS = new Set(TOPICS.map((t) => t.key));
 export const topicByKey = (key: string) => TOPICS.find((t) => t.key === key) ?? null;
 
 /** The ranks a CES test can be taken for. A question lists the ones it suits (test_questions.ranks). */
-export type RankKey = "os" | "ab" | "bosun" | "3o" | "2o" | "co" | "master" | "wiper" | "motorman" | "4e" | "3e" | "2e" | "ce" | "eto";
+export type RankKey = "os" | "ab" | "bosun" | "3o" | "2o" | "co" | "master" | "wiper" | "motorman" | "4e" | "3e" | "2e" | "ce" | "eto" | "cook";
 
-export const RANKS: { key: RankKey; dept: "deck" | "engine"; label: Record<Lang, string> }[] = [
+export const RANKS: { key: RankKey; dept: "deck" | "engine" | "galley"; label: Record<Lang, string> }[] = [
   { key: "os", dept: "deck", label: { en: "OS", ru: "Матрос 2 кл. (OS)", ua: "Матрос 2 кл. (OS)", pl: "OS", ro: "OS" } },
   { key: "ab", dept: "deck", label: { en: "AB", ru: "Матрос 1 кл. (AB)", ua: "Матрос 1 кл. (AB)", pl: "AB", ro: "AB" } },
   { key: "bosun", dept: "deck", label: { en: "Bosun", ru: "Боцман", ua: "Боцман", pl: "Bosman", ro: "Bocman" } },
@@ -117,6 +152,7 @@ export const RANKS: { key: RankKey; dept: "deck" | "engine"; label: Record<Lang,
   { key: "2e", dept: "engine", label: { en: "2nd Engineer", ru: "2-й механик", ua: "2-й механік", pl: "II mechanik", ro: "Ofițer mecanic 2" } },
   { key: "ce", dept: "engine", label: { en: "Chief Engineer", ru: "Стармех", ua: "Стармех", pl: "Starszy mechanik", ro: "Șef mecanic" } },
   { key: "eto", dept: "engine", label: { en: "ETO", ru: "Электромеханик (ETO)", ua: "Електромеханік (ETO)", pl: "ETO", ro: "ETO" } },
+  { key: "cook", dept: "galley", label: { en: "Cook", ru: "Повар (Cook)", ua: "Кок (Cook)", pl: "Kucharz", ro: "Bucătar" } },
 ];
 
 export const RANK_KEYS = new Set<string>(RANKS.map((r) => r.key));
@@ -138,4 +174,11 @@ export const TOPIC_RANKS: Record<string, RankKey[]> = {
   ces_erwatch: ["wiper", "motorman"],
   ces_systems: ENGINEERS,
   ces_electrical: ["eto", ...ENGINEERS],
+  ces_cargo: ["3o", "2o", "co", "master"],
+  ces_gmdss: DECK_OFFICERS,
+  ces_meteo: DECK_OFFICERS,
+  ces_construction: ["bosun", ...DECK_OFFICERS],
+  ces_medical: EVERYONE,
+  ces_automation: ["eto", ...ENGINEERS],
+  ces_galley: ["cook"],
 };
