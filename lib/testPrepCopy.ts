@@ -26,6 +26,15 @@ export type TestPrepCopy = {
   wrong: string;
   skipped: string;
   explanation: string;
+  resultTitle: string;
+  passed: string;
+  notPassed: string;
+  passMark: string;
+  correctLbl: string;
+  wrongLbl: string;
+  skippedLbl: string;
+  timeLbl: string;
+  byTopic: string;
   teaserTitle: string;
   teaserBody: string;
   again: string;
@@ -61,6 +70,15 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     wrong: "Wrong",
     skipped: "No answer",
     explanation: "Why",
+    resultTitle: "Test result",
+    passed: "PASSED",
+    notPassed: "NOT PASSED",
+    passMark: "Practice pass mark: {p}%",
+    correctLbl: "Correct",
+    wrongLbl: "Wrong",
+    skippedLbl: "Skipped",
+    timeLbl: "Time",
+    byTopic: "Result by topic",
     teaserTitle: "See the right answers and why",
     teaserBody: "With a subscription every question shows the correct answer and a short explanation, and the full 30-question tests open.",
     again: "Take another test",
@@ -94,6 +112,15 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     wrong: "Неверно",
     skipped: "Нет ответа",
     explanation: "Почему",
+    resultTitle: "Результат теста",
+    passed: "СДАН",
+    notPassed: "НЕ СДАН",
+    passMark: "Проходной балл тренировки: {p}%",
+    correctLbl: "Верно",
+    wrongLbl: "Неверно",
+    skippedLbl: "Пропущено",
+    timeLbl: "Время",
+    byTopic: "Результат по темам",
     teaserTitle: "Посмотреть правильные ответы и объяснения",
     teaserBody: "С подпиской у каждого вопроса видно правильный ответ и короткое объяснение, и открываются полные тесты на 30 вопросов.",
     again: "Пройти ещё тест",
@@ -127,6 +154,15 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     wrong: "Неправильно",
     skipped: "Немає відповіді",
     explanation: "Чому",
+    resultTitle: "Результат тесту",
+    passed: "СКЛАДЕНО",
+    notPassed: "НЕ СКЛАДЕНО",
+    passMark: "Прохідний бал тренування: {p}%",
+    correctLbl: "Правильно",
+    wrongLbl: "Неправильно",
+    skippedLbl: "Пропущено",
+    timeLbl: "Час",
+    byTopic: "Результат за темами",
     teaserTitle: "Побачити правильні відповіді та пояснення",
     teaserBody: "З підпискою в кожного питання видно правильну відповідь і коротке пояснення, а також відкриваються повні тести на 30 питань.",
     again: "Пройти ще тест",
@@ -160,6 +196,15 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     wrong: "Źle",
     skipped: "Brak odpowiedzi",
     explanation: "Dlaczego",
+    resultTitle: "Wynik testu",
+    passed: "ZALICZONY",
+    notPassed: "NIEZALICZONY",
+    passMark: "Próg zaliczenia treningu: {p}%",
+    correctLbl: "Dobrze",
+    wrongLbl: "Źle",
+    skippedLbl: "Pominięte",
+    timeLbl: "Czas",
+    byTopic: "Wynik według tematów",
     teaserTitle: "Zobacz poprawne odpowiedzi i wyjaśnienia",
     teaserBody: "Z subskrypcją każde pytanie pokazuje poprawną odpowiedź i krótkie wyjaśnienie, a pełne testy z 30 pytaniami są otwarte.",
     again: "Zrób kolejny test",
@@ -193,6 +238,15 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     wrong: "Greșit",
     skipped: "Fără răspuns",
     explanation: "De ce",
+    resultTitle: "Rezultatul testului",
+    passed: "PROMOVAT",
+    notPassed: "NEPROMOVAT",
+    passMark: "Pragul de promovare la antrenament: {p}%",
+    correctLbl: "Corecte",
+    wrongLbl: "Greșite",
+    skippedLbl: "Sărite",
+    timeLbl: "Timp",
+    byTopic: "Rezultat pe teme",
     teaserTitle: "Vezi răspunsurile corecte și explicațiile",
     teaserBody: "Cu abonament, fiecare întrebare arată răspunsul corect și o scurtă explicație, iar testele complete de 30 de întrebări sunt deschise.",
     again: "Încă un test",

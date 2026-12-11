@@ -3,6 +3,9 @@ import type { Lang } from "@/lib/langs";
 // The test trainer's topics (lib/testPrep.ts), apart from its server code so
 // the page can name them without pulling in crypto.
 
+/** The practice pass mark the result screen measures against (lib/testPrep.ts markOf: "good" and up). */
+export const PASS_PERCENT = 70;
+
 export type TestKind = "marlins" | "ces";
 
 export type Topic = {

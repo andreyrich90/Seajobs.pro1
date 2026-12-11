@@ -8,8 +8,8 @@ import { createHmac, timingSafeEqual } from "crypto";
 // `correct`, plus a signed token that names those questions; the finished
 // answers come back with the token and are graded here. Server only.
 
-export { TOPICS, TOPIC_KEYS, topicByKey, type TestKind, type Topic } from "@/lib/testPrepTopics";
-import type { TestKind } from "@/lib/testPrepTopics";
+export { TOPICS, TOPIC_KEYS, topicByKey, PASS_PERCENT, type TestKind, type Topic } from "@/lib/testPrepTopics";
+import { PASS_PERCENT, type TestKind } from "@/lib/testPrepTopics";
 
 /** A free practice run, and a full test with a subscription. */
 export const SAMPLE_SIZE = 10;
@@ -87,7 +87,7 @@ export function grade(rows: QuestionRow[], ids: string[], answers: (number | nul
 export function markOf(score: number, total: number): "excellent" | "good" | "fair" | "weak" {
   const p = total ? score / total : 0;
   if (p >= 0.85) return "excellent";
-  if (p >= 0.7) return "good";
+  if (p * 100 >= PASS_PERCENT) return "good";
   if (p >= 0.5) return "fair";
   return "weak";
 }

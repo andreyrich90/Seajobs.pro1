@@ -8,6 +8,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { supabase } from "@/lib/supabase/client";
 import type { TestPrepCopy } from "@/lib/testPrepCopy";
+import { PASS_PERCENT } from "@/lib/testPrepTopics";
 
 // The test itself. Questions arrive without their answers (api/test-prep);
 // the choices stay in this page until "Check", and the server grades them.
@@ -42,6 +43,9 @@ export default function TestPrepClient({
   const [token, setToken] = useState("");
   const [answers, setAnswers] = useState<(number | null)[]>([]);
   const [result, setResult] = useState<Result | null>(null);
+  // When the test was handed out and when it was checked: the result shows the time taken.
+  const [startedAt, setStartedAt] = useState(0);
+  const [took, setTook] = useState(0);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -76,6 +80,7 @@ export default function TestPrepClient({
       const j = await res.json();
       if (!j.ok) { setError(j.error === "EMPTY" ? c.empty : c.failed); return; }
       setQuestions(j.questions);
+      setStartedAt(Date.now());
       setToken(j.token);
       setAnswers(new Array(j.questions.length).fill(null));
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -97,6 +102,7 @@ export default function TestPrepClient({
       const j = await res.json();
       if (!j.ok) { setError(j.error === "EXPIRED" ? c.expired : c.failed); return; }
       setResult(j);
+      setTook(Math.round((Date.now() - startedAt) / 1000));
       window.scrollTo({ top: 0, behavior: "smooth" });
       void loadMeta();
     } catch {
@@ -110,6 +116,19 @@ export default function TestPrepClient({
 
   const answered = answers.filter((a) => a !== null).length;
   const pct = result ? Math.round((result.score / Math.max(1, result.total)) * 100) : 0;
+  const passed = pct >= PASS_PERCENT;
+  const wrongN = result && questions ? result.right.filter((ok, i) => !ok && answers[i] !== null).length : 0;
+  const skippedN = result ? answers.filter((a) => a === null).length : 0;
+  const mmss = `${Math.floor(took / 60)}:${String(took % 60).padStart(2, "0")}`;
+  // Per topic, as the real tests report a section score.
+  const byTopic = result && questions
+    ? [...new Set(questions.map((q) => q.topic))].map((key) => {
+        const idx = questions.map((q, i) => (q.topic === key ? i : -1)).filter((i) => i >= 0);
+        const ok = idx.filter((i) => result.right[i]).length;
+        return { key, ok, n: idx.length, p: Math.round((ok / idx.length) * 100) };
+      })
+    : [];
+  const tone = (p: number) => (p >= PASS_PERCENT ? "rgb(var(--c-teal))" : p >= 50 ? "rgb(var(--c-brass2))" : "rgb(var(--c-coral))");
 
   return (
     <div className="flex min-h-screen flex-col">
@@ -195,7 +214,7 @@ export default function TestPrepClient({
                         {h.test === "marlins" ? "Marlins" : "CES"} · {labelOf(h.topic)}
                       </span>
                       <span className="shrink-0 font-semibold text-white">
-                        {h.score}/{h.total} <span className="text-xs text-mist">({Math.round((h.score / Math.max(1, h.total)) * 100)}%)</span>
+                        {Math.round((h.score / Math.max(1, h.total)) * 100)}% <span className="text-xs font-normal text-mist">({h.score}/{h.total})</span>
                       </span>
                     </li>
                   ))}
@@ -212,12 +231,66 @@ export default function TestPrepClient({
 
         {/* ── The result ──────────────────────────────────────────── */}
         {questions && result && (
-          <div className="mt-6 rounded-2xl border border-brass/30 bg-brass/10 p-5">
-            <p className="font-display text-3xl font-semibold text-white">{pct}%</p>
-            <p className="mt-1 text-foam">
-              {fill(c.score, { s: result.score, n: result.total })} — <b>{c.marks[result.mark]}</b>
-            </p>
-            <p className="mt-1 text-xs text-mist">{c.markNote}</p>
+          <div className="mt-6 rounded-2xl border border-white/10 bg-card p-5">
+            <p className="text-xs font-semibold uppercase tracking-wider text-mist">{c.resultTitle}</p>
+            <div className="mt-3 flex flex-wrap items-center gap-5">
+              {/* The score ring, as the real tests show it. */}
+              <div className="relative h-28 w-28 shrink-0">
+                <svg viewBox="0 0 120 120" className="h-28 w-28 -rotate-90" aria-hidden="true">
+                  <circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" strokeWidth="10" className="text-white/10" />
+                  <circle
+                    cx="60" cy="60" r="52" fill="none" stroke={tone(pct)} strokeWidth="10" strokeLinecap="round"
+                    strokeDasharray={`${(pct / 100) * 2 * Math.PI * 52} ${2 * Math.PI * 52}`}
+                  />
+                </svg>
+                <span className="absolute inset-0 grid place-items-center font-display text-3xl font-semibold text-white">{pct}%</span>
+              </div>
+              <div className="min-w-0 flex-1">
+                <span
+                  className={`inline-block rounded-lg px-3 py-1 text-sm font-bold tracking-wide ${passed ? "bg-teal/15 text-teal" : "bg-coral/15 text-coral"}`}
+                >
+                  {passed ? c.passed : c.notPassed}
+                </span>
+                <p className="mt-2 text-foam">
+                  {fill(c.score, { s: result.score, n: result.total })} — <b>{c.marks[result.mark]}</b>
+                </p>
+                <p className="mt-1 text-xs text-mist">{fill(c.passMark, { p: PASS_PERCENT })}</p>
+              </div>
+            </div>
+
+            <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
+              {[
+                { label: c.correctLbl, value: result.score, cls: "text-teal" },
+                { label: c.wrongLbl, value: wrongN, cls: "text-coral" },
+                { label: c.skippedLbl, value: skippedN, cls: "text-mist" },
+                { label: c.timeLbl, value: mmss, cls: "text-white" },
+              ].map((t) => (
+                <div key={t.label} className="rounded-xl border border-white/10 bg-navy2 px-3 py-2">
+                  <p className="text-xs text-mist">{t.label}</p>
+                  <p className={`font-display text-xl font-semibold ${t.cls}`}>{t.value}</p>
+                </div>
+              ))}
+            </div>
+
+            {byTopic.length > 1 && (
+              <div className="mt-4">
+                <p className="text-xs font-semibold uppercase tracking-wider text-mist">{c.byTopic}</p>
+                <ul className="mt-2 space-y-2">
+                  {byTopic.map((t) => (
+                    <li key={t.key}>
+                      <div className="flex items-center justify-between gap-3 text-sm">
+                        <span className="text-foam">{labelOf(t.key)}</span>
+                        <span className="shrink-0 font-semibold text-white">{t.p}% <span className="text-xs font-normal text-mist">({t.ok}/{t.n})</span></span>
+                      </div>
+                      <div className="mt-1 h-2 overflow-hidden rounded-full bg-white/10">
+                        <div className="h-full rounded-full" style={{ width: `${t.p}%`, backgroundColor: tone(t.p) }} />
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            <p className="mt-3 text-xs text-mist">{c.markNote}</p>
             {!result.reveal && (
               <div className="mt-4 rounded-xl border border-white/10 bg-card p-4">
                 <p className="flex items-center gap-2 text-sm font-semibold text-foam"><Lock size={15} className="text-brassInk" /> {c.teaserTitle}</p>
