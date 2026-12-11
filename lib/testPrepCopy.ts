@@ -38,6 +38,12 @@ export type TestPrepCopy = {
   noPlays: string;
   transcript: string;
   /** "Report a mistake" under a question. */
+  /** Sharing a practice result. */
+  share: string;
+  shareText: string;
+  shareNote: string;
+  copyLink: string;
+  copied: string;
   /** Progress per topic and the exam timer. */
   progress: string;
   progressNote: string;
@@ -109,6 +115,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "plays left: {n}",
     noPlays: "You have heard it twice — answer from memory, as in the real test.",
     transcript: "What was said",
+    share: "Share the result",
+    shareText: "I scored {p}% on a maritime practice test on SeaJobs.pro. Can you beat it?",
+    shareNote: "The link shows a practice score — not an official result.",
+    copyLink: "Copy link",
+    copied: "Copied",
     progress: "Your progress by topic",
     progressNote: "The share of right answers among the questions you have taken, by your latest answer to each. Weakest first.",
     train: "Practise",
@@ -176,6 +187,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "осталось прослушиваний: {n}",
     noPlays: "Запись прослушана дважды — отвечайте по памяти, как на настоящем тесте.",
     transcript: "Что звучало",
+    share: "Поделиться результатом",
+    shareText: "Я набрал {p}% в морском тренировочном тесте на SeaJobs.pro. Сможешь лучше?",
+    shareNote: "По ссылке видно тренировочный результат — не официальный.",
+    copyLink: "Скопировать ссылку",
+    copied: "Скопировано",
     progress: "Ваш прогресс по темам",
     progressNote: "Доля верных ответов среди пройденных вопросов — по последнему ответу на каждый. Слабые темы сверху.",
     train: "Тренировать",
@@ -243,6 +259,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "залишилось прослуховувань: {n}",
     noPlays: "Запис прослухано двічі — відповідайте з пам'яті, як на справжньому тесті.",
     transcript: "Що звучало",
+    share: "Поділитися результатом",
+    shareText: "Я набрав {p}% у морському тренувальному тесті на SeaJobs.pro. Зможеш краще?",
+    shareNote: "За посиланням видно тренувальний результат — не офіційний.",
+    copyLink: "Скопіювати посилання",
+    copied: "Скопійовано",
     progress: "Ваш прогрес за темами",
     progressNote: "Частка правильних відповідей серед пройдених питань — за останньою відповіддю на кожне. Слабкі теми зверху.",
     train: "Тренувати",
@@ -310,6 +331,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "pozostało odtworzeń: {n}",
     noPlays: "Nagranie odtworzono dwa razy — odpowiadaj z pamięci, jak na prawdziwym teście.",
     transcript: "Co było powiedziane",
+    share: "Udostępnij wynik",
+    shareText: "Mam {p}% w morskim teście treningowym na SeaJobs.pro. Pobijesz to?",
+    shareNote: "Link pokazuje wynik treningowy — nie oficjalny.",
+    copyLink: "Kopiuj link",
+    copied: "Skopiowano",
     progress: "Twój postęp według tematów",
     progressNote: "Odsetek poprawnych odpowiedzi wśród rozwiązanych pytań — według ostatniej odpowiedzi na każde. Najsłabsze tematy na górze.",
     train: "Ćwicz",
@@ -377,6 +403,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "ascultări rămase: {n}",
     noPlays: "Ați ascultat de două ori — răspundeți din memorie, ca la testul real.",
     transcript: "Ce s-a spus",
+    share: "Distribuie rezultatul",
+    shareText: "Am obținut {p}% la un test maritim de antrenament pe SeaJobs.pro. Poți mai bine?",
+    shareNote: "Linkul arată un scor de antrenament — nu un rezultat oficial.",
+    copyLink: "Copiază linkul",
+    copied: "Copiat",
     progress: "Progresul tău pe teme",
     progressNote: "Procentul răspunsurilor corecte la întrebările rezolvate — după ultimul răspuns la fiecare. Temele slabe primele.",
     train: "Exersează",

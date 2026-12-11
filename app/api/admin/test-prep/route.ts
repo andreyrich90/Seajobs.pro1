@@ -7,6 +7,7 @@ import { castVoices, elevenKey, listVoices, voiceDialogue, type ClipLine } from 
 import { randomUUID } from "crypto";
 import { pageAll } from "@/lib/pageAll";
 import { translateExplanations, untranslatedCount } from "@/lib/testPrepTranslate";
+import { postQuestionOfDay } from "@/lib/testPrepQotd";
 
 export const runtime = "nodejs";
 // Generating a batch runs Claude; the client gives up at 240 s.
@@ -31,6 +32,8 @@ export const maxDuration = 300;
 //                                               translations are cleared to redo).
 //   POST {action:"translate"}                  — explanations into ru/ua/pl/ro
 //                                               with Claude, a few batches a press.
+//   POST {action:"qotd", test?}                — post a question of the day to the
+//                                               Telegram channel now (the cron does it daily).
 //   POST {action:"voices"}                     — the voices in the ElevenLabs
 //                                               account, by accent and gender.
 
@@ -145,6 +148,7 @@ export async function GET(req: Request) {
     clips,
     eleven: !!elevenKey(),
     untranslated: await untranslatedCount(db).catch(() => null),
+    qotdPosted: (await db.from("test_questions").select("id", { head: true, count: "exact" }).not("qotd_at", "is", null)).count ?? 0,
   });
 }
 
@@ -210,6 +214,12 @@ export async function POST(req: Request) {
     const { error } = await db.from("test_questions").update({ question, options, correct, explanation: explanation || null, explanation_i18n: {} }).eq("id", id);
     if (error) return NextResponse.json({ ok: false, error: error.message }, { status: 500 });
     return NextResponse.json({ ok: true });
+  }
+
+  if (b?.action === "qotd") {
+    const test = b.test === "marlins" || b.test === "ces" ? b.test : undefined;
+    const r = await postQuestionOfDay(db, { test });
+    return NextResponse.json(r, { status: r.ok ? 200 : 502 });
   }
 
   if (b?.action === "translate") {

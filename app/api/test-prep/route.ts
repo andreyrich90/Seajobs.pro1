@@ -9,6 +9,7 @@ import { RANK_KEYS } from "@/lib/testPrepTopics";
 import { hasToolAccess } from "@/lib/subscriptionAccess";
 import { esc, tgSendAdmins } from "@/lib/telegramBot";
 import { explanationFor } from "@/lib/testPrepTranslate";
+import { signShare } from "@/lib/testPrepShare";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -349,6 +350,8 @@ export async function POST(req: Request) {
     {
       ok: true,
       run: test.run ?? null,
+      // A signed link to this score, for "share" (lib/testPrepShare.ts).
+      share: graded.total ? signShare({ pct: (100 * graded.score) / graded.total, test: test.test, rank: test.rank ?? null }) : null,
       score: graded.score,
       total: graded.total,
       mark: markOf(graded.score, graded.total),

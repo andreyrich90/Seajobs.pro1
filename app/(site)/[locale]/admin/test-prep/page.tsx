@@ -89,6 +89,8 @@ export default function AdminTestPrep() {
   const [stats, setStats] = useState<Stats | null>(null);
   const [untranslated, setUntranslated] = useState<number | null>(null);
   const [trMsg, setTrMsg] = useState<string | null>(null);
+  const [qotdPosted, setQotdPosted] = useState(0);
+  const [qMsg, setQMsg] = useState<string | null>(null);
   const [reports, setReports] = useState<Report[]>([]);
   const [showClosed, setShowClosed] = useState(false);
   // The question being edited (from a report or from the list).
@@ -120,6 +122,7 @@ export default function AdminTestPrep() {
       setClips(j.clips ?? []);
       setStats(j.stats ?? null);
       setUntranslated(typeof j.untranslated === "number" ? j.untranslated : null);
+      setQotdPosted(j.qotdPosted ?? 0);
       setReports(j.reports ?? []);
       setEleven(!!j.eleven);
       setPicked(new Set());
@@ -210,6 +213,18 @@ export default function AdminTestPrep() {
       setUntranslated(j.left);
     } catch (e) {
       setTrMsg(`Ошибка: ${e instanceof Error ? e.message : "error"}`);
+    } finally { setBusy(null); }
+  }
+
+  async function postQotd(test: "marlins" | "ces") {
+    if (!confirm(`Опубликовать вопрос дня (${test === "marlins" ? "Marlins" : "CES"}) в Telegram-канал сейчас?`)) return;
+    setBusy("qotd");
+    try {
+      const j = await call("POST", { action: "qotd", test });
+      setQMsg(j.ok ? "Опубликовано в канале." : `Не вышло: ${j.error}`);
+      setQotdPosted((n) => n + (j.ok ? 1 : 0));
+    } catch (e) {
+      setQMsg(`Ошибка: ${e instanceof Error ? e.message : "error"}`);
     } finally { setBusy(null); }
   }
 
@@ -314,6 +329,20 @@ export default function AdminTestPrep() {
           {busy === "tr" ? "Переводим…" : "Перевести объяснения"}
         </button>
         {trMsg && <p className="mt-2 text-sm text-foam">{trMsg}</p>}
+      </div>
+
+      <div className="mt-6 rounded-2xl border border-white/10 bg-card p-5">
+        <h2 className="font-semibold text-white">📣 Вопрос дня в Telegram-канале</h2>
+        <p className="mt-1 text-sm text-mist">
+          Каждый день в 09:47 UTC в канал вакансий уходит один вопрос в виде викторины Telegram: читатели отвечают прямо в канале,
+          Telegram показывает правильный ответ и объяснение, а кнопка ведёт на бесплатный тест. Marlins и CES чередуются, вопрос не повторяется.
+          Уже опубликовано: <b className="text-foam">{qotdPosted}</b>.
+        </p>
+        <div className="mt-3 flex flex-wrap gap-2">
+          <button onClick={() => void postQotd("marlins")} disabled={busy !== null} className="rounded-xl border border-white/15 px-3 py-1.5 text-xs font-semibold text-foam disabled:opacity-50">Опубликовать сейчас: Marlins</button>
+          <button onClick={() => void postQotd("ces")} disabled={busy !== null} className="rounded-xl border border-white/15 px-3 py-1.5 text-xs font-semibold text-foam disabled:opacity-50">Опубликовать сейчас: CES</button>
+        </div>
+        {qMsg && <p className="mt-2 text-sm text-foam">{qMsg}</p>}
       </div>
 
       <div id="reports" className="mt-6 rounded-2xl border border-white/10 bg-card p-5">

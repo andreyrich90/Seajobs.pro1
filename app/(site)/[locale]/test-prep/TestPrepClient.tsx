@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import NextLink from "next/link";
 import { Link } from "@/i18n/navigation";
-import { GraduationCap, CheckCircle2, XCircle, MinusCircle, Lock, RotateCcw, ArrowRight, Headphones, Play, Pause, Flag, Timer, TrendingUp } from "lucide-react";
+import { GraduationCap, CheckCircle2, XCircle, MinusCircle, Lock, RotateCcw, ArrowRight, Headphones, Play, Pause, Flag, Timer, TrendingUp, Share2 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { supabase } from "@/lib/supabase/client";
@@ -18,7 +18,7 @@ type RankItem = { key: string; dept: "deck" | "engine" | "galley"; label: string
 type Question = { id: string; topic: string; question: string; options: string[]; clip?: { id: string; audio: string } | null };
 type Result = {
   score: number; total: number; mark: "excellent" | "good" | "fair" | "weak";
-  right: boolean[]; reveal: boolean; run?: string | null; review: ({ correct: number; explanation: string | null; transcript?: string | null } | null)[] | null;
+  right: boolean[]; reveal: boolean; run?: string | null; share?: string | null; review: ({ correct: number; explanation: string | null; transcript?: string | null } | null)[] | null;
 };
 type Attempt = { id: string; test: string; topic: string | null; rank?: string | null; full_test: boolean; score: number; total: number; created_at: string };
 
@@ -74,6 +74,39 @@ function ClipPlayer({ audio, done, c }: { audio: string; done: boolean; c: TestP
     </div>
   );
 }
+/** Share a signed practice result (/test-prep/r/<token>): the phone's share sheet, or links. */
+function ShareResult({ token, pct, locale, c }: { token: string; pct: number; locale: string; c: TestPrepCopy }) {
+  const [open, setOpen] = useState(false);
+  const [copied, setCopied] = useState(false);
+  const url = typeof window === "undefined" ? "" : `${window.location.origin}${locale === "en" ? "" : `/${locale}`}/test-prep/r/${encodeURIComponent(token)}`;
+  const text = c.shareText.replace("{p}", String(pct));
+  async function share() {
+    if (typeof navigator !== "undefined" && navigator.share) {
+      try { await navigator.share({ title: "SeaJobs.pro", text, url }); return; } catch { /* closed, fall back */ }
+    }
+    setOpen((v) => !v);
+  }
+  const enc = encodeURIComponent;
+  return (
+    <div className="mt-4">
+      <button onClick={() => void share()} className="inline-flex items-center gap-1.5 rounded-xl border border-white/15 px-4 py-2 text-sm font-semibold text-foam hover:border-brass/40">
+        <Share2 size={15} className="text-brassInk" /> {c.share}
+      </button>
+      {open && (
+        <div className="mt-2 flex flex-wrap items-center gap-2 text-sm">
+          <a href={`https://t.me/share/url?url=${enc(url)}&text=${enc(text)}`} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-white/10 px-3 py-1.5 text-foam">Telegram</a>
+          <a href={`https://wa.me/?text=${enc(`${text} ${url}`)}`} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-white/10 px-3 py-1.5 text-foam">WhatsApp</a>
+          <a href={`https://www.facebook.com/sharer/sharer.php?u=${enc(url)}`} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-white/10 px-3 py-1.5 text-foam">Facebook</a>
+          <button onClick={() => { void navigator.clipboard?.writeText(url).then(() => setCopied(true)); }} className="rounded-lg bg-white/10 px-3 py-1.5 text-foam">
+            {copied ? c.copied : c.copyLink}
+          </button>
+        </div>
+      )}
+      <p className="mt-1 text-xs text-mist">{c.shareNote}</p>
+    </div>
+  );
+}
+
 /** "Report a mistake" under a question: a short note to the admin (api/test-prep, action "report"). */
 function ReportMistake({ questionId, c }: { questionId: string; c: TestPrepCopy }) {
   const [open, setOpen] = useState(false);
@@ -550,6 +583,7 @@ export default function TestPrepClient({
                 </Link>
               </div>
             )}
+            {result.share && <ShareResult token={result.share} pct={pct} locale={locale} c={c} />}
             <button onClick={reset} className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brassInk hover:text-brass">
               <RotateCcw size={14} /> {c.again}
             </button>
