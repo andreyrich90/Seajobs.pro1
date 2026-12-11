@@ -25,6 +25,8 @@ export type ParsedVacancy = {
   contactEmail?: string | null;
   contactPhone?: string | null;
   applyUrl?: string | null;
+  /** The source says ASAP / urgent / immediately (see markUrgent). */
+  urgent?: boolean | null;
 };
 
 // Schema mirrors the fields the admin Import Vacancy form (and
@@ -63,7 +65,8 @@ Schema:
       "description": string|null,
       "contactEmail": string|null,
       "contactPhone": string|null,
-      "applyUrl": string|null
+      "applyUrl": string|null,
+      "urgent": boolean
     }
   ]
 }
@@ -77,6 +80,7 @@ Rules (apply to every vacancy object):
 - "salaryPeriod" = "day" when the figure is a DAY RATE ("/day", "per day", "daily rate", "pd", "p/d", "$450 a day" — common on offshore, tug, dredger and yacht postings), otherwise "month". Use null only when no salary is given. Getting this wrong makes a 450/day offshore rate look like a 450/month wage, so read the unit carefully.
 - "currency" = 3-letter ISO code (USD, EUR, GBP...).
 - "joiningDate": if only month/year is given, use the first day of that month. Resolve relative dates ("ASAP", "immediately") to null.
+- "urgent": true when the source says the seafarer is needed urgently for THIS vacancy — "ASAP", "as soon as possible", "urgent", "urgently", "immediate joining", "immediately", "срочно", "терміново", "pilne", "PILNIE" or the like (a whole post marked urgent makes every vacancy in it urgent). Otherwise false. When true, the description's first sentence says plainly that the crewing urgently needs a seafarer and the joining is ASAP, using the word "ASAP".
 __DESCRIPTION_RULE__
 - "contactEmail": the crewing e-mail address for applications exactly as printed in the source. When the source gives SEVERAL addresses for applications or CVs, return them all in one string separated by ", " in the order printed (at most 3), e.g. "crew@agency.com, cv@agency.com". Null if the source shows none. NEVER invent, guess or complete an address, and never take one from a different company.
 - "applyUrl": ONLY when the source gives no e-mail for applications AND explicitly tells candidates to apply, register or fill in a profile/form through a link (a careers portal, an online application form, "please apply by: <link>"): the full URL of that page, starting with https:// (add it when the source omits the scheme). Copy it exactly as shown. Null in every other case — in particular when an application e-mail is given, for a company homepage that is merely mentioned (that is "companyWebsite"), and NEVER the address-bar URL of the page the screenshot was taken from or of a job board / aggregator listing.
@@ -235,12 +239,41 @@ export async function parseVacancies(input: ParseInput): Promise<ParsedVacancy[]
     ? [parsed]
     : [];
 
-  return (list.filter((v) => v && typeof v === "object") as ParsedVacancy[]).map((v) => ({
+  // A text post that says ASAP and holds one vacancy is urgent whatever the
+  // model answered; with several, the model decides which ones it covers.
+  const items = list.filter((v) => v && typeof v === "object") as ParsedVacancy[];
+  const textUrgent = items.length === 1 && URGENT_RE.test(input.text ?? "");
+
+  return items.map((v) => markUrgent({
     ...v,
+    urgent: v.urgent === true || textUrgent,
     // When the model found a contact email but no company name, derive the
     // name from the email domain (e.g. cv@ariesnav.com → "Ariesnav").
     companyName: v.companyName?.trim() || companyFromEmail(v.contactEmail) || v.companyName || null,
     // Several addresses come back as one "a@x.com, b@y.com" string (lib/emailList.ts).
     contactEmail: cleanEmails(v.contactEmail),
   }));
+}
+
+// "ASAP", "urgent(ly)", "срочно", "терміново", "pilne". Not "immediately":
+// "write to us immediately" says nothing about the joining.
+const URGENT_RE = /\b(asap|a\.s\.a\.p|urgent(ly)?)\b|срочн|термінов|pilne|pilnie/i;
+
+/**
+ * An urgent vacancy says so where a seafarer looks first (the owner's rule,
+ * 11 December 2026): the title starts with "ASAP: " and the description with
+ * a line saying the joining is ASAP — unless the model already wrote it. Its
+ * joining date stays as the source gave it (none, for a plain "ASAP").
+ */
+export function markUrgent(v: ParsedVacancy): ParsedVacancy {
+  if (!v.urgent) return v;
+  const title = v.title?.trim();
+  const description = v.description?.trim();
+  return {
+    ...v,
+    title: title && !/\b(asap|urgent)\b/i.test(title) ? `ASAP: ${title}` : v.title,
+    description: description && !/\basap\b/i.test(description)
+      ? `**Urgent — joining ASAP.**\n\n${description}`
+      : v.description,
+  };
 }

@@ -204,15 +204,23 @@ export async function importVacancy(
   // Recurring posting (same company + title) → refresh instead of cloning.
   // publish_at only in queue mode: before its migration the column does not
   // exist, and a hand import must keep working regardless.
-  const { data: duplicateRow } = await admin
-    .from("vacancies")
-    .select((opts.queue ? "id, publish_at" : "id") as "id")
-    .eq("company_id", companyId)
-    .ilike("title", title)
-    .order("created_at", { ascending: false })
-    .limit(1)
-    .maybeSingle();
-  const duplicate = duplicateRow as { id: string; publish_at?: string | null } | null;
+  // The parser prefixes an urgent vacancy with "ASAP: " (lib/parseVacancy.ts),
+  // so the same posting is matched with and without it, and a refresh takes
+  // the new title: the mark follows the latest post.
+  const baseTitle = title.replace(/^ASAP:\s*/i, "");
+  let duplicate: { id: string; publish_at?: string | null } | null = null;
+  for (const t of [title, baseTitle === title ? `ASAP: ${title}` : baseTitle]) {
+    const { data: duplicateRow } = await admin
+      .from("vacancies")
+      .select((opts.queue ? "id, publish_at" : "id") as "id")
+      .eq("company_id", companyId)
+      .ilike("title", t)
+      .order("created_at", { ascending: false })
+      .limit(1)
+      .maybeSingle();
+    duplicate = duplicateRow as { id: string; publish_at?: string | null } | null;
+    if (duplicate) break;
+  }
 
   if (duplicate && opts.queue) {
     // Re-advertised: refresh the text now, but let the queue decide when it
@@ -222,7 +230,7 @@ export async function importVacancy(
     const waiting = Boolean(duplicate.publish_at);
     const { error: updErr } = await admin
       .from("vacancies")
-      .update({ ...rest, updated_at: new Date().toISOString(), ...(waiting ? {} : { publish_at: placeholder, publish_alerts: false }) })
+      .update({ ...rest, title, updated_at: new Date().toISOString(), ...(waiting ? {} : { publish_at: placeholder, publish_alerts: false }) })
       .eq("id", duplicate.id);
     if (updErr) throw new Error(readableDbError(updErr.message));
     return { vacancyId: duplicate.id, companyId, refreshed: true, contactEmailInherited, contactEmail, queued: !waiting };
@@ -232,7 +240,7 @@ export async function importVacancy(
     const now = new Date().toISOString();
     const { error: updErr } = await admin
       .from("vacancies")
-      .update({ ...fields, created_at: now, updated_at: now })
+      .update({ ...fields, title, created_at: now, updated_at: now })
       .eq("id", duplicate.id);
     if (updErr) throw new Error(readableDbError(updErr.message));
     return { vacancyId: duplicate.id, companyId, refreshed: true, contactEmailInherited, contactEmail };
