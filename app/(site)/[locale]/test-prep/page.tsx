@@ -7,6 +7,7 @@ import { RANKS, TOPICS } from "@/lib/testPrepTopics";
 import { FULL_SIZE, SAMPLE_SIZE } from "@/lib/testPrep";
 import { TEST_PREP_COPY } from "@/lib/testPrepCopy";
 import type { Lang } from "@/lib/langs";
+import { LANDING_COPY, TEST_LANDINGS, rankLocal } from "@/lib/testPrepLandings";
 import TestPrepClient from "./TestPrepClient";
 
 // /test-prep — practice for the Marlins English test and CES-style knowledge
@@ -70,6 +71,14 @@ export default async function TestPrepPage({ params }: { params: Promise<{ local
       ranks={RANKS.map((r) => ({ key: r.key, dept: r.dept, label: r.label[lang] ?? r.label.en }))}
       sampleSize={SAMPLE_SIZE}
       fullSize={FULL_SIZE}
+      locale={lang}
+      landings={{
+        title: (LANDING_COPY[lang] ?? LANDING_COPY.en).otherRanks,
+        items: TEST_LANDINGS.map((l) => ({
+          href: `/test-prep/${l.slug}`,
+          label: l.test === "marlins" ? "Marlins" : l.rank ? `CES · ${rankLocal(l.rank, lang)}` : "CES",
+        })),
+      }}
     />
   );
 }

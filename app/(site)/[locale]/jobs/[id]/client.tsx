@@ -8,8 +8,9 @@ import {
   ArrowLeft, Building2, ShieldCheck, Globe, MapPin,
   Briefcase, DollarSign, Clock, Calendar,
   Bookmark, BookmarkCheck, Send, X, AlertCircle, Share2, Copy, Check, MessageCircle, Mail,
-  CheckCircle2, Upload, ChevronRight, ArrowRight, Phone, HelpCircle, Eye, Lock, ExternalLink, Users,
+  CheckCircle2, Upload, ChevronRight, ArrowRight, Phone, HelpCircle, Eye, Lock, ExternalLink, Users, GraduationCap,
 } from "lucide-react";
+import type { TestLink } from "@/lib/testPrepLinks";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import NoPaymentWarning from "@/components/NoPaymentWarning";
@@ -581,6 +582,25 @@ function RankAboutBlock({
   );
 }
 
+/** The practice test for this vacancy's rank (lib/testPrepLinks.ts vacancyTestLink), built on the server. */
+function TestPrepBlock({ link }: { link: TestLink | null }) {
+  if (!link) return null;
+  return (
+    <div className="rounded-2xl border border-brass/25 bg-brass/5 p-5">
+      <p className="flex items-center gap-2 font-semibold text-white">
+        <GraduationCap size={18} className="shrink-0 text-brassInk" /> {link.title}
+      </p>
+      <p className="mt-1 text-sm leading-relaxed text-mist">{link.body}</p>
+      <Link
+        href={link.href}
+        className="mt-3 inline-flex items-center gap-2 rounded-xl bg-gradient-to-br from-brass to-brass2 px-4 py-2 text-sm font-bold text-[#061523]"
+      >
+        {link.btn} <ArrowRight size={15} />
+      </Link>
+    </div>
+  );
+}
+
 function RelatedGuidesBlock({ guides, lang }: { guides: RelatedGuide[]; lang: string }) {
   if (!guides.length) return null;
   const t = CTX[lang] ?? CTX.en;
@@ -686,12 +706,14 @@ export default function VacancyDetailClient({
   rankBlurb = null,
   rankSlug = null,
   relatedGuides = [],
+  testLink = null,
 }: {
   vacancy: VacancyDetail;
   salaryContext?: SalaryContext | null;
   rankBlurb?: string | null;
   rankSlug?: string | null;
   relatedGuides?: RelatedGuide[];
+  testLink?: TestLink | null;
 }) {
   const { lang } = useLang();
   // Only for the CV-upload errors; the rest of this page's copy is per-lang maps.
@@ -1414,6 +1436,7 @@ export default function VacancyDetailClient({
             {/* Our own analysis of the offer — see CTX below. */}
             <SalaryContextBlock ctx={salaryContext} currency={vacancy.currency} lang={lang} rankSlug={rankSlug} />
             <RankAboutBlock blurb={rankBlurb} rankName={vacancy.rank} lang={lang} rankSlug={rankSlug} />
+            <TestPrepBlock link={testLink} />
             <RelatedGuidesBlock guides={relatedGuides} lang={lang} />
           </div>
 

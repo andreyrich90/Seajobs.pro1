@@ -1,4 +1,5 @@
 import { createClient } from "@supabase/supabase-js";
+import { TEST_LANDINGS } from "@/lib/testPrepLandings";
 import type { MetadataRoute } from "next";
 import { NEWS } from "@/lib/data";
 import { CONTENT_LOCALES, contentHreflangAlternates, hreflangAlternates } from "@/lib/seo";
@@ -119,6 +120,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...localizedEntries("/how-to-apply", { lastModified: now, changeFrequency: "monthly", priority: 0.6 }),
     ...localizedEntries("/subscription", { lastModified: now, changeFrequency: "monthly", priority: 0.5 }),
     ...localizedEntries("/test-prep", { lastModified: now, changeFrequency: "weekly", priority: 0.6 }),
+    ...TEST_LANDINGS.flatMap((l) => localizedEntries(`/test-prep/${l.slug}`, { lastModified: now, changeFrequency: "weekly", priority: 0.5 })),
     ...localizedEntries("/about", { lastModified: now, changeFrequency: "monthly", priority: 0.5 }),
     ...localizedEntries("/contact", { lastModified: now, changeFrequency: "monthly", priority: 0.5 }),
     ...localizedEntries("/for-companies", { lastModified: now, changeFrequency: "monthly", priority: 0.6 }),

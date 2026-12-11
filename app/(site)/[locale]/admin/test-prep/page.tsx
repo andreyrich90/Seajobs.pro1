@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { GraduationCap, Sparkles, Check, EyeOff, Trash2, RefreshCw, Headphones } from "lucide-react";
+import { GraduationCap, Sparkles, Check, EyeOff, Trash2, RefreshCw, Headphones, BarChart3, Flag, Pencil } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
 
 // /admin/test-prep — the test trainer's question bank (lib/testPrep.ts,
@@ -14,6 +14,54 @@ type Q = {
   correct: number; explanation: string | null; status: Status; ranks: string[] | null; created_at: string;
 };
 type TopicRow = { key: string; test: "marlins" | "ces"; label: string; listening?: boolean };
+type Agg = { started: number; finished: number; signedIn: number; subClicks: number; avgPct: number | null };
+type Stats = { month: Agg; week: Agg; bySource: (Agg & { key: string })[]; byTest: (Agg & { key: string })[] };
+type Report = {
+  id: string; message: string; status: "open" | "closed"; created_at: string; seafarer_id: string | null;
+  test_questions: { id: string; topic: string; question: string; options: string[]; correct: number; explanation: string | null; status: Status } | null;
+};
+const SOURCE_RU: Record<string, string> = {
+  direct: "напрямую", vacancy: "со страниц вакансий", landing: "со страниц тестов (SEO)", article: "из статей",
+};
+
+/** Fix a question in place: text, options, the right one, the explanation. */
+function QuestionEditor({ q, onSave, onCancel }: {
+  q: { id: string; question: string; options: string[]; correct: number; explanation: string | null };
+  onSave: (v: { id: string; question: string; options: string[]; correct: number; explanation: string }) => Promise<void>;
+  onCancel: () => void;
+}) {
+  const [question, setQuestion] = useState(q.question);
+  const [options, setOptions] = useState<string[]>([...q.options]);
+  const [correct, setCorrect] = useState(q.correct);
+  const [explanation, setExplanation] = useState(q.explanation ?? "");
+  const [saving, setSaving] = useState(false);
+  const box = "w-full rounded-lg border border-white/10 bg-navy2 px-2.5 py-1.5 text-sm text-white";
+  return (
+    <div className="mt-3 space-y-2 rounded-xl border border-brass/30 bg-brass/5 p-3">
+      <textarea value={question} onChange={(e) => setQuestion(e.target.value)} rows={3} className={box} />
+      {options.map((o, k) => (
+        <label key={k} className="flex items-center gap-2">
+          <input type="radio" checked={correct === k} onChange={() => setCorrect(k)} title="Правильный ответ" />
+          <span className="w-4 text-xs text-mist">{LETTERS[k]}</span>
+          <input value={o} onChange={(e) => setOptions((a) => a.map((x, j) => (j === k ? e.target.value : x)))} className={box} />
+        </label>
+      ))}
+      <textarea value={explanation} onChange={(e) => setExplanation(e.target.value)} rows={2} placeholder="Объяснение" className={box} />
+      <div className="flex gap-2">
+        <button
+          onClick={async () => { setSaving(true); try { await onSave({ id: q.id, question, options, correct, explanation }); } finally { setSaving(false); } }}
+          disabled={saving}
+          className="rounded-lg bg-teal/20 px-3 py-1.5 text-xs font-semibold text-teal disabled:opacity-50"
+        >
+          {saving ? "Сохраняем…" : "Сохранить"}
+        </button>
+        <button onClick={onCancel} className="rounded-lg border border-white/15 px-3 py-1.5 text-xs text-foam">Отмена</button>
+      </div>
+      <p className="text-xs text-mist">Кружок слева отмечает правильный ответ. В открытых тестах варианты показываются в этом порядке.</p>
+    </div>
+  );
+}
+
 type Clip = { id: string; title: string; transcript: string; audio: string | null; voicedAt: string | null; error: string | null; questions: number };
 
 const STATUS_RU: Record<Status, string> = { draft: "черновики", live: "опубликованы", off: "выключены" };
@@ -38,6 +86,11 @@ export default function AdminTestPrep() {
   const [clips, setClips] = useState<Clip[]>([]);
   const [eleven, setEleven] = useState(false);
   const [voiceMsg, setVoiceMsg] = useState<string | null>(null);
+  const [stats, setStats] = useState<Stats | null>(null);
+  const [reports, setReports] = useState<Report[]>([]);
+  const [showClosed, setShowClosed] = useState(false);
+  // The question being edited (from a report or from the list).
+  const [editing, setEditing] = useState<string | null>(null);
 
   const call = useCallback(async (method: "GET" | "POST", body?: unknown, qs = "") => {
     const { data: { session } } = await supabase.auth.getSession();
@@ -63,6 +116,8 @@ export default function AdminTestPrep() {
       setMaxBatch(j.maxBatch ?? 20);
       setRankList(j.ranks ?? []);
       setClips(j.clips ?? []);
+      setStats(j.stats ?? null);
+      setReports(j.reports ?? []);
       setEleven(!!j.eleven);
       setPicked(new Set());
       // First visit: open the first topic.
@@ -134,6 +189,25 @@ export default function AdminTestPrep() {
     } finally { setBusy(null); }
   }
 
+  async function saveEdit(v: { id: string; question: string; options: string[]; correct: number; explanation: string }) {
+    try {
+      await call("POST", { action: "edit", ...v });
+      setEditing(null);
+      await load(topic, status);
+    } catch (e) {
+      alert(`Ошибка: ${e instanceof Error ? e.message : "error"}`);
+    }
+  }
+
+  async function setReport(ids: string[], to: "open" | "closed") {
+    try { await call("POST", { action: "report", ids, status: to }); await load(topic, status); }
+    catch (e) { setMsg(`Ошибка: ${e instanceof Error ? e.message : "error"}`); }
+  }
+
+  const openReports = reports.filter((r) => r.status === "open");
+  const closedReports = reports.filter((r) => r.status === "closed");
+  const conv = (a: Agg) => (a.finished ? `${Math.round((100 * a.subClicks) / a.finished)}%` : "—");
+
   const voicedCount = clips.filter((c) => c.audio).length;
   const isListening = !!topics.find((t) => t.key === topic)?.listening;
 
@@ -169,6 +243,99 @@ export default function AdminTestPrep() {
             </button>
           );
         })}
+      </div>
+
+      {stats && (
+        <div className="mt-6 rounded-2xl border border-white/10 bg-card p-5">
+          <h2 className="flex items-center gap-2 font-semibold text-white">
+            <BarChart3 size={17} className="text-brassInk" /> Прохождения (все, и без входа в аккаунт)
+          </h2>
+          <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
+            {([["За 7 дней", stats.week], ["За 30 дней", stats.month]] as const).flatMap(([label, a]) => [
+              <div key={`${label}s`} className="rounded-xl border border-white/10 p-3">
+                <p className="text-xs text-mist">{label}: начали / закончили</p>
+                <p className="font-display text-xl font-semibold text-white">{a.started} / {a.finished}</p>
+              </div>,
+              <div key={`${label}c`} className="rounded-xl border border-white/10 p-3">
+                <p className="text-xs text-mist">{label}: средний % · нажали «подписку»</p>
+                <p className="font-display text-xl font-semibold text-white">
+                  {a.avgPct ?? "—"}{a.avgPct !== null ? "%" : ""} · {a.subClicks} <span className="text-sm text-mist">({conv(a)})</span>
+                </p>
+              </div>,
+            ])}
+          </div>
+          <div className="mt-4 grid gap-4 md:grid-cols-2">
+            {([["Откуда пришли (30 дней)", stats.bySource, (k: string) => SOURCE_RU[k] ?? k], ["Какие тесты (30 дней)", stats.byTest, (k: string) => k]] as const).map(([title, rows, name]) => (
+              <div key={title}>
+                <p className="text-xs font-semibold uppercase tracking-wider text-mist">{title}</p>
+                <table className="mt-1 w-full text-sm">
+                  <tbody>
+                    {rows.slice(0, 12).map((r) => (
+                      <tr key={r.key} className="border-b border-white/5">
+                        <td className="py-1 text-foam">{name(r.key)}</td>
+                        <td className="py-1 text-right text-mist">{r.started} → {r.finished}</td>
+                        <td className="py-1 text-right text-mist">{r.avgPct ?? "—"}{r.avgPct !== null ? "%" : ""}</td>
+                        <td className="py-1 text-right text-brassInk">{r.subClicks ? `★ ${r.subClicks}` : ""}</td>
+                      </tr>
+                    ))}
+                    {!rows.length && <tr><td className="py-1 text-mist">Пока нет данных.</td></tr>}
+                  </tbody>
+                </table>
+              </div>
+            ))}
+          </div>
+          <p className="mt-2 text-xs text-mist">«Начали» — выданные тесты, «закончили» — нажали «Проверить». ★ — нажали «Оформить подписку» после теста.</p>
+        </div>
+      )}
+
+      <div id="reports" className="mt-6 rounded-2xl border border-white/10 bg-card p-5">
+        <h2 className="flex items-center gap-2 font-semibold text-white">
+          <Flag size={17} className="text-coral" /> Сообщения об ошибках в вопросах ({openReports.length} открытых)
+        </h2>
+        {!openReports.length && <p className="mt-2 text-sm text-mist">Открытых сообщений нет.</p>}
+        <ul className="mt-3 space-y-3">
+          {(showClosed ? [...openReports, ...closedReports] : openReports).map((r) => {
+            const q = r.test_questions;
+            return (
+              <li key={r.id} className={`rounded-xl border p-3 ${r.status === "open" ? "border-coral/30" : "border-white/10 opacity-70"}`}>
+                <p className="text-xs text-mist">{new Date(r.created_at).toLocaleString("ru-RU")} · {r.seafarer_id ? "моряк с аккаунтом" : "без аккаунта"}{q ? ` · ${topics.find((t) => t.key === q.topic)?.label ?? q.topic}` : ""}{q?.status === "off" ? " · вопрос выключен" : ""}</p>
+                <p className="mt-1 whitespace-pre-line text-sm font-semibold text-white">«{r.message}»</p>
+                {q && (
+                  <div className="mt-2 rounded-lg bg-white/5 p-2.5">
+                    <p className="whitespace-pre-line text-sm text-foam">{q.question}</p>
+                    <ul className="mt-1 space-y-0.5">
+                      {q.options.map((o, k) => (
+                        <li key={k} className={`text-xs ${k === q.correct ? "font-semibold text-teal" : "text-mist"}`}>{LETTERS[k]}. {o} {k === q.correct && "✓"}</li>
+                      ))}
+                    </ul>
+                    {q.explanation && <p className="mt-1 text-xs text-mist">💡 {q.explanation}</p>}
+                    {editing === `r:${r.id}` && <QuestionEditor q={q} onSave={saveEdit} onCancel={() => setEditing(null)} />}
+                  </div>
+                )}
+                <div className="mt-2 flex flex-wrap gap-2">
+                  {q && editing !== `r:${r.id}` && (
+                    <button onClick={() => setEditing(`r:${r.id}`)} className="flex items-center gap-1 rounded-lg border border-white/15 px-2.5 py-1 text-xs text-foam">
+                      <Pencil size={12} /> Исправить вопрос
+                    </button>
+                  )}
+                  {q && q.status === "live" && (
+                    <button onClick={() => void act("status", [q.id], "off")} className="flex items-center gap-1 rounded-lg border border-white/15 px-2.5 py-1 text-xs text-foam">
+                      <EyeOff size={12} /> Выключить вопрос
+                    </button>
+                  )}
+                  {r.status === "open"
+                    ? <button onClick={() => void setReport([r.id], "closed")} className="rounded-lg bg-teal/15 px-2.5 py-1 text-xs font-semibold text-teal">Закрыть сообщение</button>
+                    : <button onClick={() => void setReport([r.id], "open")} className="rounded-lg border border-white/15 px-2.5 py-1 text-xs text-mist">Открыть снова</button>}
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+        {closedReports.length > 0 && (
+          <button onClick={() => setShowClosed((v) => !v)} className="mt-3 text-xs text-mist hover:text-foam">
+            {showClosed ? "Скрыть закрытые" : `Показать закрытые (${closedReports.length})`}
+          </button>
+        )}
       </div>
 
       <div className="mt-6 rounded-2xl border border-white/10 bg-card p-5">
@@ -316,6 +483,13 @@ export default function AdminTestPrep() {
                     {q.explanation && <p className="mt-2 text-xs leading-relaxed text-mist">💡 {q.explanation}</p>}
                   </div>
                 </label>
+                {editing === `q:${q.id}`
+                  ? <QuestionEditor q={q} onSave={saveEdit} onCancel={() => setEditing(null)} />
+                  : (
+                    <button onClick={() => setEditing(`q:${q.id}`)} className="mt-2 flex items-center gap-1 text-xs text-mist hover:text-foam">
+                      <Pencil size={12} /> Исправить
+                    </button>
+                  )}
               </li>
             ))}
           </ol>

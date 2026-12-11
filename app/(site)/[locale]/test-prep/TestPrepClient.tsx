@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import NextLink from "next/link";
 import { Link } from "@/i18n/navigation";
-import { GraduationCap, CheckCircle2, XCircle, MinusCircle, Lock, RotateCcw, ArrowRight, Headphones, Play, Pause } from "lucide-react";
+import { GraduationCap, CheckCircle2, XCircle, MinusCircle, Lock, RotateCcw, ArrowRight, Headphones, Play, Pause, Flag } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { supabase } from "@/lib/supabase/client";
@@ -18,7 +18,7 @@ type RankItem = { key: string; dept: "deck" | "engine" | "galley"; label: string
 type Question = { id: string; topic: string; question: string; options: string[]; clip?: { id: string; audio: string } | null };
 type Result = {
   score: number; total: number; mark: "excellent" | "good" | "fair" | "weak";
-  right: boolean[]; reveal: boolean; review: ({ correct: number; explanation: string | null; transcript?: string | null } | null)[] | null;
+  right: boolean[]; reveal: boolean; run?: string | null; review: ({ correct: number; explanation: string | null; transcript?: string | null } | null)[] | null;
 };
 type Attempt = { id: string; test: string; topic: string | null; rank?: string | null; full_test: boolean; score: number; total: number; created_at: string };
 
@@ -72,6 +72,51 @@ function ClipPlayer({ audio, done, c }: { audio: string; done: boolean; c: TestP
     </div>
   );
 }
+/** "Report a mistake" under a question: a short note to the admin (api/test-prep, action "report"). */
+function ReportMistake({ questionId, c }: { questionId: string; c: TestPrepCopy }) {
+  const [open, setOpen] = useState(false);
+  const [text, setText] = useState("");
+  const [state, setState] = useState<"idle" | "sending" | "sent" | "error" | "rate">("idle");
+  async function send() {
+    if (text.trim().length < 3) return;
+    setState("sending");
+    try {
+      const res = await fetch("/api/test-prep", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", ...(await authHeaders()) },
+        body: JSON.stringify({ action: "report", questionId, message: text }),
+      });
+      setState(res.ok ? "sent" : res.status === 429 ? "rate" : "error");
+    } catch { setState("error"); }
+  }
+  if (state === "sent") return <p className="mt-3 text-xs text-teal">{c.reportThanks}</p>;
+  if (!open) {
+    return (
+      <button type="button" onClick={() => setOpen(true)} className="mt-3 inline-flex items-center gap-1 text-xs text-mist hover:text-foam">
+        <Flag size={12} /> {c.report}
+      </button>
+    );
+  }
+  return (
+    <div className="mt-3 space-y-2">
+      <textarea
+        value={text} onChange={(e) => setText(e.target.value)} maxLength={1000} rows={2}
+        placeholder={c.reportPlaceholder}
+        className="w-full rounded-xl border border-white/10 bg-navy2 px-3 py-2 text-sm text-white placeholder:text-mist/70"
+      />
+      <div className="flex items-center gap-3">
+        <button type="button" onClick={() => void send()} disabled={state === "sending" || text.trim().length < 3}
+          className="rounded-lg bg-white/10 px-3 py-1.5 text-xs font-semibold text-foam disabled:opacity-40">
+          {c.reportSend}
+        </button>
+        <button type="button" onClick={() => setOpen(false)} className="text-xs text-mist">✕</button>
+        {state === "error" && <span className="text-xs text-coral">{c.failed}</span>}
+        {state === "rate" && <span className="text-xs text-coral">{c.reportRate}</span>}
+      </div>
+    </div>
+  );
+}
+
 const fill = (t: string, v: Record<string, number | string>) => t.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ""));
 
 async function authHeaders(): Promise<Record<string, string>> {
@@ -80,8 +125,14 @@ async function authHeaders(): Promise<Record<string, string>> {
 }
 
 export default function TestPrepClient({
-  copy: c, topics, ranks, sampleSize, fullSize,
-}: { copy: TestPrepCopy; topics: TopicItem[]; ranks: RankItem[]; sampleSize: number; fullSize: number }) {
+  copy: c, topics, ranks, sampleSize, fullSize, locale, landings = null,
+}: {
+  copy: TestPrepCopy; topics: TopicItem[]; ranks: RankItem[]; sampleSize: number; fullSize: number; locale: string;
+  /** Links to the pages per test and rank (/test-prep/<slug>), shown under the picker. */
+  landings?: { title: string; items: { href: string; label: string }[] } | null;
+}) {
+  // Where the reader came from (?from=vacancy, landing:…, article), for test_runs.
+  const [from, setFrom] = useState<string | null>(null);
   const [test, setTest] = useState<"marlins" | "ces">("marlins");
   const [topic, setTopic] = useState<string | null>(null);
   // CES only: the rank the test is for (test_questions.ranks); null = every question.
@@ -124,6 +175,8 @@ export default function TestPrepClient({
     if (rk && ranks.some((x) => x.key === rk)) setRank(rk);
     const tp = q.get("topic");
     if (tp && topics.some((x) => x.key === tp)) setTopic(tp);
+    const fr = q.get("from");
+    if (fr && /^[a-z0-9:_-]{1,40}$/i.test(fr)) setFrom(fr);
   }, [topics, ranks]);
 
   // Back here after signing in, in the reader's language.
@@ -142,6 +195,7 @@ export default function TestPrepClient({
     try {
       const qs = new URLSearchParams({
         test, ...(topic ? { topic } : {}), ...(test === "ces" && rank ? { rank } : {}), full: wantFull ? "1" : "0",
+        locale, ...(from ? { from } : {}),
       });
       const res = await fetch(`/api/test-prep?${qs}`, { headers: await authHeaders(), cache: "no-store" });
       const j = await res.json();
@@ -175,6 +229,14 @@ export default function TestPrepClient({
     } catch {
       setError(c.failed);
     } finally { setBusy(false); }
+  }
+
+  /** "Subscribe" pressed after a test: counted on its run (test_runs.sub_click_at). */
+  function subClick() {
+    if (!result?.run) return;
+    try {
+      navigator.sendBeacon("/api/test-prep", new Blob([JSON.stringify({ action: "subclick", run: result.run })], { type: "application/json" }));
+    } catch { /* only a statistic */ }
   }
 
   function reset() {
@@ -293,6 +355,19 @@ export default function TestPrepClient({
               </p>
             )}
 
+            {landings && (
+              <nav className="mt-8">
+                <h2 className="text-sm font-semibold uppercase tracking-wider text-mist">{landings.title}</h2>
+                <ul className="mt-2 flex flex-wrap gap-2">
+                  {landings.items.map((x) => (
+                    <li key={x.href}>
+                      <Link href={x.href} className="inline-block rounded-full border border-white/10 px-3 py-1 text-xs text-foam hover:border-brass/40">{x.label}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )}
+
             {history.length > 0 && (
               <div className="mt-8">
                 <h2 className="text-sm font-semibold uppercase tracking-wider text-mist">{c.history}</h2>
@@ -386,6 +461,7 @@ export default function TestPrepClient({
                 <p className="mt-1 text-sm text-mist">{c.teaserBody}</p>
                 <Link
                   href={signedIn ? "/seafarer/subscription?back=/test-prep" : "/subscription"}
+                  onClick={subClick}
                   className="mt-3 inline-flex items-center gap-2 rounded-xl bg-gradient-to-br from-brass to-brass2 px-4 py-2 text-sm font-bold text-[#061523]"
                 >
                   {c.subscribe} <ArrowRight size={15} />
@@ -458,6 +534,7 @@ export default function TestPrepClient({
                     {review?.explanation && (
                       <p className="mt-3 text-sm leading-relaxed text-mist"><b className="text-foam">{c.explanation}:</b> {review.explanation}</p>
                     )}
+                    <ReportMistake key={q.id} questionId={q.id} c={c} />
                   </li>
                 );
               })}
