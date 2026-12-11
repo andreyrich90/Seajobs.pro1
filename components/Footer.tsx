@@ -49,6 +49,14 @@ export default function Footer() {
     ro: "Cum aplici",
   } as Record<string, string>)[lang] ?? "How to apply";
 
+  const testPrepLabel = ({
+    en: "Marlins & CES practice",
+    ru: "Тренажёр Marlins и CES",
+    ua: "Тренажер Marlins і CES",
+    pl: "Trening Marlins i CES",
+    ro: "Antrenament Marlins și CES",
+  } as Record<string, string>)[lang] ?? "Marlins & CES practice";
+
   const PLATFORM = [
     { label: t.footer_vacancies, href: "/jobs" },
     { label: t.footer_forum, href: "/forum" },
@@ -57,6 +65,7 @@ export default function Footer() {
     { label: (HANDBOOK_UI[lang] ?? HANDBOOK_UI.en).h1, href: "/handbook" },
     { label: howToApplyLabel, href: "/how-to-apply" },
     { label: t.nav_cv_builder, href: "/maritime-cv" },
+    { label: testPrepLabel, href: "/test-prep" },
   ];
 
   const contactLabel = ({ en: "Contact", ru: "Контакты", ua: "Контакти", pl: "Kontakt", ro: "Contact" } as Record<string, string>)[lang] ?? "Contact";

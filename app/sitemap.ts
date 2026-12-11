@@ -118,6 +118,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...localizedEntries("/salaries", { lastModified: now, changeFrequency: "daily", priority: 0.6 }),
     ...localizedEntries("/how-to-apply", { lastModified: now, changeFrequency: "monthly", priority: 0.6 }),
     ...localizedEntries("/subscription", { lastModified: now, changeFrequency: "monthly", priority: 0.5 }),
+    ...localizedEntries("/test-prep", { lastModified: now, changeFrequency: "weekly", priority: 0.6 }),
     ...localizedEntries("/about", { lastModified: now, changeFrequency: "monthly", priority: 0.5 }),
     ...localizedEntries("/contact", { lastModified: now, changeFrequency: "monthly", priority: 0.5 }),
     ...localizedEntries("/for-companies", { lastModified: now, changeFrequency: "monthly", priority: 0.6 }),
