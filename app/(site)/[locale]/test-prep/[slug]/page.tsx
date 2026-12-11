@@ -13,7 +13,7 @@ import type { Lang } from "@/lib/langs";
 import { TOPICS } from "@/lib/testPrepTopics";
 import { FULL_SIZE, SAMPLE_SIZE } from "@/lib/testPrep";
 import {
-  LANDING_COPY, TEST_LANDINGS, fillCopy, rankEn, rankLocal, testLandingBySlug, type TestLanding,
+  LANDING_COPY, TEST_LANDINGS, fillCopy, rankEn, rankLocal, rankLocalShort, testLandingBySlug, type TestLanding,
 } from "@/lib/testPrepLandings";
 
 // /test-prep/<slug> — the test trainer's pages for search (lib/testPrepLandings.ts):
@@ -57,7 +57,10 @@ function titles(l: TestLanding, lang: Lang, n: number, topics: string) {
   if (l.test === "marlins") return { title: c.marlinsTitle, h1: c.marlinsH1, lede: fillCopy(c.marlinsLede, { n }) };
   if (!l.rank) return { title: c.cesTitle, h1: c.cesH1, lede: fillCopy(c.cesLede, { n }) };
   const v = { rank: rankLocal(l.rank, lang), rankEn: rankEn(l.rank), n, topics };
-  return { title: fillCopy(c.rankTitle, v), h1: fillCopy(c.rankH1, v), lede: fillCopy(c.rankLede, v) };
+  // The title already names the English rank, so its local part drops a repeated code.
+  const short = rankLocalShort(l.rank, lang);
+  const title = lang === "en" || short === rankEn(l.rank) ? fillCopy(c.rankTitle, v).replace(` (${v.rank})`, "") : fillCopy(c.rankTitle, { ...v, rank: short });
+  return { title, h1: fillCopy(c.rankH1, v), lede: fillCopy(c.rankLede, v) };
 }
 
 const topicLabel = (key: string, lang: Lang) => {

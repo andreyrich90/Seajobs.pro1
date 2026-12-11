@@ -190,16 +190,18 @@ export default function TestPrepClient({
   const rankLabel = (key: string | null | undefined) => (key ? ranks.find((r) => r.key === key)?.label ?? key : "");
   const labelOf = (key: string | null) => (key ? topics.find((t) => t.key === key)?.label ?? key : c.allTopics);
 
-  async function start(wantFull: boolean) {
+  async function start(wantFull: boolean, mistakes = false) {
     setBusy(true); setError(null); setResult(null);
     try {
-      const qs = new URLSearchParams({
-        test, ...(topic ? { topic } : {}), ...(test === "ces" && rank ? { rank } : {}), full: wantFull ? "1" : "0",
-        locale, ...(from ? { from } : {}),
-      });
+      const qs = mistakes
+        ? new URLSearchParams({ mistakes: "1", locale })
+        : new URLSearchParams({
+            test, ...(topic ? { topic } : {}), ...(test === "ces" && rank ? { rank } : {}), full: wantFull ? "1" : "0",
+            locale, ...(from ? { from } : {}),
+          });
       const res = await fetch(`/api/test-prep?${qs}`, { headers: await authHeaders(), cache: "no-store" });
       const j = await res.json();
-      if (!j.ok) { setError(j.error === "EMPTY" ? c.empty : c.failed); return; }
+      if (!j.ok) { setError(j.error === "EMPTY" ? c.empty : j.error === "NO_MISTAKES" ? c.noMistakes : c.failed); return; }
       setQuestions(j.questions);
       setStartedAt(Date.now());
       setToken(j.token);
@@ -370,6 +372,24 @@ export default function TestPrepClient({
 
             {history.length > 0 && (
               <div className="mt-8">
+                {/* Work on mistakes: the questions whose latest answer was wrong. */}
+                <div className="mb-4 rounded-xl border border-white/10 bg-card p-4">
+                  <p className="flex items-center gap-2 text-sm font-semibold text-foam"><RotateCcw size={15} className="text-brassInk" /> {c.mistakes}</p>
+                  <p className="mt-1 text-sm text-mist">{c.mistakesNote}</p>
+                  {full ? (
+                    <button
+                      onClick={() => void start(true, true)} disabled={busy}
+                      className="mt-3 inline-flex items-center gap-2 rounded-xl border border-brass/50 px-4 py-2 text-sm font-semibold text-brassInk transition hover:bg-brass/10 disabled:opacity-50"
+                    >
+                      {c.mistakesBtn} <ArrowRight size={15} />
+                    </button>
+                  ) : (
+                    <p className="mt-2 flex items-center gap-1.5 text-sm text-mist">
+                      <Lock size={14} className="text-brassInk" /> {c.mistakesLock}{" "}
+                      <Link href="/seafarer/subscription?back=/test-prep" className="font-semibold text-brassInk hover:text-brass">{c.subscribe} →</Link>
+                    </p>
+                  )}
+                </div>
                 <h2 className="text-sm font-semibold uppercase tracking-wider text-mist">{c.history}</h2>
                 <ul className="mt-2 divide-y divide-white/5 rounded-2xl border border-white/10 bg-card">
                   {history.map((h) => (
