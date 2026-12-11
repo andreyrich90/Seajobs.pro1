@@ -5,8 +5,8 @@ import { Search, Check, X } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
 
 // "Поиск крюингов" on /admin/verifications: crewing agencies Claude found on
-// the web (lib/crewingLeads.ts, api/admin/crewing-leads). The weekly cron adds
-// one country's finds; "Найти" runs a country now. Approved leads join the
+// the web (lib/crewingLeads.ts, api/admin/crewing-leads). Nothing runs by
+// itself: "Найти" searches one country when the admin presses it. Approved leads join the
 // Partner invitation above (the next "send a batch" includes them); rejected
 // ones are never offered again.
 
@@ -106,7 +106,7 @@ export default function CrewingLeads() {
       </h2>
       <p className="mt-1 text-sm text-mist">
         ИИ ищет в интернете крюинговые агентства страны и берёт e-mail только с их собственного сайта (ссылка на страницу — «источник»).
-        Каждую среду автоматически ищется следующая страна из списка. Уже известные адреса (аккаунты, вакансии, отправленные письма) пропускаются.
+        Поиск запускается только вручную — кнопкой «Найти сейчас». Уже известные адреса (аккаунты, вакансии, отправленные письма) пропускаются.
         Одобренные попадут в «Приглашение крюингам без аккаунта» выше; отклонённые больше не предлагаются.
         {counts && <> Одобрено всего: {counts.approved}, отклонено: {counts.rejected}.</>}
       </p>
