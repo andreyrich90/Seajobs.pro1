@@ -38,6 +38,12 @@ export type TestPrepCopy = {
   noPlays: string;
   transcript: string;
   /** "Report a mistake" under a question. */
+  /** Progress per topic and the exam timer. */
+  progress: string;
+  progressNote: string;
+  train: string;
+  examMode: string;
+  timeLeft: string;
   /** Work on mistakes (subscribers). */
   mistakes: string;
   mistakesNote: string;
@@ -103,6 +109,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "plays left: {n}",
     noPlays: "You have heard it twice — answer from memory, as in the real test.",
     transcript: "What was said",
+    progress: "Your progress by topic",
+    progressNote: "The share of right answers among the questions you have taken, by your latest answer to each. Weakest first.",
+    train: "Practise",
+    examMode: "Exam mode: a timer, {s} seconds a question, and the test is checked when time runs out",
+    timeLeft: "Time left",
     mistakes: "Work on your mistakes",
     mistakesNote: "A test made only of the questions you last answered wrong in your recent tests — until you get them right.",
     mistakesBtn: "Start",
@@ -165,6 +176,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "осталось прослушиваний: {n}",
     noPlays: "Запись прослушана дважды — отвечайте по памяти, как на настоящем тесте.",
     transcript: "Что звучало",
+    progress: "Ваш прогресс по темам",
+    progressNote: "Доля верных ответов среди пройденных вопросов — по последнему ответу на каждый. Слабые темы сверху.",
+    train: "Тренировать",
+    examMode: "Режим экзамена: таймер, {s} секунд на вопрос, по окончании времени тест проверяется сам",
+    timeLeft: "Осталось времени",
     mistakes: "Работа над ошибками",
     mistakesNote: "Тест только из тех вопросов, на которые вы в последний раз ответили неверно, — пока не ответите правильно.",
     mistakesBtn: "Начать",
@@ -227,6 +243,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "залишилось прослуховувань: {n}",
     noPlays: "Запис прослухано двічі — відповідайте з пам'яті, як на справжньому тесті.",
     transcript: "Що звучало",
+    progress: "Ваш прогрес за темами",
+    progressNote: "Частка правильних відповідей серед пройдених питань — за останньою відповіддю на кожне. Слабкі теми зверху.",
+    train: "Тренувати",
+    examMode: "Режим іспиту: таймер, {s} секунд на питання, після закінчення часу тест перевіряється сам",
+    timeLeft: "Залишилось часу",
     mistakes: "Робота над помилками",
     mistakesNote: "Тест лише з тих питань, на які ви востаннє відповіли неправильно, — доки не відповісте правильно.",
     mistakesBtn: "Почати",
@@ -289,6 +310,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "pozostało odtworzeń: {n}",
     noPlays: "Nagranie odtworzono dwa razy — odpowiadaj z pamięci, jak na prawdziwym teście.",
     transcript: "Co było powiedziane",
+    progress: "Twój postęp według tematów",
+    progressNote: "Odsetek poprawnych odpowiedzi wśród rozwiązanych pytań — według ostatniej odpowiedzi na każde. Najsłabsze tematy na górze.",
+    train: "Ćwicz",
+    examMode: "Tryb egzaminu: zegar, {s} sekund na pytanie, po upływie czasu test sprawdza się sam",
+    timeLeft: "Pozostały czas",
     mistakes: "Praca nad błędami",
     mistakesNote: "Test tylko z pytań, na które ostatnio odpowiedziałeś źle — aż odpowiesz dobrze.",
     mistakesBtn: "Zacznij",
@@ -351,6 +377,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "ascultări rămase: {n}",
     noPlays: "Ați ascultat de două ori — răspundeți din memorie, ca la testul real.",
     transcript: "Ce s-a spus",
+    progress: "Progresul tău pe teme",
+    progressNote: "Procentul răspunsurilor corecte la întrebările rezolvate — după ultimul răspuns la fiecare. Temele slabe primele.",
+    train: "Exersează",
+    examMode: "Mod examen: cronometru, {s} secunde pe întrebare; la final testul se verifică singur",
+    timeLeft: "Timp rămas",
     mistakes: "Lucrul pe greșeli",
     mistakesNote: "Un test doar din întrebările la care ați răspuns greșit ultima dată — până le răspundeți corect.",
     mistakesBtn: "Începe",
