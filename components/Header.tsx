@@ -7,7 +7,7 @@ import { usePathname } from "next/navigation";
 import {
   Anchor, Globe, ChevronDown, ChevronRight, LogIn, Briefcase, MessageSquare,
   Newspaper, LayoutDashboard, Menu, X, ShieldCheck, UserPlus, Sun, Moon,
-  Ship, Wind, Sailboat, Waves, Fish, BookOpen, TrendingUp, FileText, Library } from "lucide-react";
+  Ship, Wind, Sailboat, Waves, Fish, BookOpen, TrendingUp, FileText, Library, GraduationCap } from "lucide-react";
 import { LANGS } from "@/lib/langs";
 import { GUIDES_UI, HANDBOOK_UI } from "@/lib/guidesUi";
 import { useLang } from "@/components/LangProvider";
@@ -18,12 +18,12 @@ import { supabase } from "@/lib/supabase/client";
 import NotificationBell from "@/components/NotificationBell";
 
 // Header-only copy that isn't part of the main T map (tagline + fleet menu).
-const HDR: Record<string, { tagline: string; fleetTitle: string; allJobs: string }> = {
-  en: { tagline: "Maritime jobs from crewing agencies across Europe", fleetTitle: "By fleet type", allJobs: "All vacancies" },
-  ru: { tagline: "Морская работа от крюингов по всей Европе", fleetTitle: "По типу флота", allJobs: "Все вакансии" },
-  ua: { tagline: "Морська робота від крюїнгів по всій Європі", fleetTitle: "За типом флоту", allJobs: "Усі вакансії" },
-  pl: { tagline: "Praca na morzu od agencji crewingowych w całej Europie", fleetTitle: "Według typu floty", allJobs: "Wszystkie oferty" },
-  ro: { tagline: "Joburi maritime de la agenții de crewing din toată Europa", fleetTitle: "După tipul flotei", allJobs: "Toate posturile" },
+const HDR: Record<string, { tagline: string; fleetTitle: string; allJobs: string; tests: string }> = {
+  en: { tagline: "Maritime jobs from crewing agencies across Europe", fleetTitle: "By fleet type", allJobs: "All vacancies", tests: "Tests" },
+  ru: { tagline: "Морская работа от крюингов по всей Европе", fleetTitle: "По типу флота", allJobs: "Все вакансии", tests: "Тесты" },
+  ua: { tagline: "Морська робота від крюїнгів по всій Європі", fleetTitle: "За типом флоту", allJobs: "Усі вакансії", tests: "Тести" },
+  pl: { tagline: "Praca na morzu od agencji crewingowych w całej Europie", fleetTitle: "Według typu floty", allJobs: "Wszystkie oferty", tests: "Testy" },
+  ro: { tagline: "Joburi maritime de la agenții de crewing din toată Europa", fleetTitle: "După tipul flotei", allJobs: "Toate posturile", tests: "Teste" },
 };
 
 const FLEET_ICON: Record<FleetKey, typeof Ship> = {
@@ -56,6 +56,9 @@ export default function Header() {
     // Before the salary comparison on purpose: making a CV is the thing a
     // seafarer needs first, and building it is free.
     { label: t.nav_cv_builder, icon: FileText, href: "/maritime-cv" },
+    // The Marlins / CES trainer (/test-prep): a short word, since the desktop
+    // row is at its width limit (see the note at "For companies").
+    { label: hdr.tests, icon: GraduationCap, href: "/test-prep" },
     { label: t.nav_salaries, icon: TrendingUp, href: "/salaries" },
     { label: t.nav_forum, icon: MessageSquare, href: "/forum" },
     { label: t.nav_news,  icon: Newspaper,     href: "/news" },

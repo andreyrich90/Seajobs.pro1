@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { TOPICS, TOPIC_KEYS } from "@/lib/testPrep";
+import { RANKS, RANK_KEYS } from "@/lib/testPrepTopics";
 import { MAX_BATCH, generateQuestions } from "@/lib/testPrepGen";
 
 export const runtime = "nodejs";
@@ -11,7 +12,8 @@ export const maxDuration = 300;
 //
 //   GET ?topic=&status=                       — counts per topic and status,
 //                                               and the questions of one topic.
-//   POST {action:"generate", topic, count}     — new drafts written by Claude.
+//   POST {action:"generate", topic, count, rank?} — new drafts written by Claude,
+//                                               for one CES rank when given.
 //   POST {action:"status", ids, status}        — publish ("live"), take out
 //                                               ("off") or back to "draft".
 //   POST {action:"delete", ids}                — delete for good.
@@ -55,7 +57,7 @@ export async function GET(req: Request) {
   if (topic && TOPIC_KEYS.has(topic)) {
     let query = db
       .from("test_questions")
-      .select("id, topic, level, question, options, correct, explanation, status, created_at")
+      .select("id, topic, level, question, options, correct, explanation, status, ranks, created_at")
       .eq("topic", topic)
       .order("created_at", { ascending: false })
       .limit(500);
@@ -73,6 +75,7 @@ export async function GET(req: Request) {
     questions,
     attempts: attempts ?? 0,
     maxBatch: MAX_BATCH,
+    ranks: RANKS.map((r) => ({ key: r.key, label: r.label.ru })),
   });
 }
 
@@ -88,8 +91,9 @@ export async function POST(req: Request) {
     const topic = typeof b.topic === "string" ? b.topic : "";
     if (!TOPIC_KEYS.has(topic)) return NextResponse.json({ ok: false, error: "TOPIC" }, { status: 400 });
     const count = typeof b.count === "number" ? b.count : 10;
+    const rank = typeof b.rank === "string" && RANK_KEYS.has(b.rank) ? b.rank : null;
     try {
-      const r = await generateQuestions(db, topic, count);
+      const r = await generateQuestions(db, topic, count, rank);
       return NextResponse.json({ ok: true, ...r });
     } catch (e) {
       const msg = e instanceof Error ? e.message : "generation failed";

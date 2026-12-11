@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
 import { OG_LOCALE, alternateOgLocales, hreflangAlternates, canonicalUrl, DEFAULT_OG_IMAGE } from "@/lib/seo";
-import { TOPICS } from "@/lib/testPrepTopics";
+import { RANKS, TOPICS } from "@/lib/testPrepTopics";
 import { FULL_SIZE, SAMPLE_SIZE } from "@/lib/testPrep";
 import { TEST_PREP_COPY } from "@/lib/testPrepCopy";
 import type { Lang } from "@/lib/langs";
@@ -67,6 +67,7 @@ export default async function TestPrepPage({ params }: { params: Promise<{ local
     <TestPrepClient
       copy={TEST_PREP_COPY[lang] ?? TEST_PREP_COPY.en}
       topics={TOPICS.map((t) => ({ key: t.key, test: t.test, label: t.label[lang] ?? t.label.en }))}
+      ranks={RANKS.map((r) => ({ key: r.key, dept: r.dept, label: r.label[lang] ?? r.label.en }))}
       sampleSize={SAMPLE_SIZE}
       fullSize={FULL_SIZE}
     />

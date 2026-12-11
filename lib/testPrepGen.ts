@@ -1,6 +1,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { shuffle, topicByKey } from "@/lib/testPrep";
+import { RANKS, TOPIC_RANKS } from "@/lib/testPrepTopics";
 
 // Writes practice questions for the test trainer (lib/testPrep.ts) with
 // Claude, as drafts an admin publishes from /admin/test-prep. Server only.
@@ -52,10 +53,17 @@ function systemPrompt(test: "marlins" | "ces"): string {
 
 export type GenResult = { stored: number; dropped: number };
 
-/** Asks for `count` new questions on one topic and stores them as drafts. Throws on an API error. */
-export async function generateQuestions(db: Db, topicKey: string, count: number): Promise<GenResult> {
+/**
+ * Asks for `count` new questions on one topic and stores them as drafts.
+ * With `rankKey` (a CES rank), the questions are written for that rank and
+ * tagged with it; without, they are tagged with the topic's usual ranks.
+ * Throws on an API error.
+ */
+export async function generateQuestions(db: Db, topicKey: string, count: number, rankKey?: string | null): Promise<GenResult> {
   const topic = topicByKey(topicKey);
   if (!topic) throw new Error("Unknown topic");
+  const rank = topic.test === "ces" && rankKey ? RANKS.find((r) => r.key === rankKey) ?? null : null;
+  const ranks = topic.test === "ces" ? (rank ? [rank.key] : TOPIC_RANKS[topic.key] ?? []) : [];
   if (!process.env.ANTHROPIC_API_KEY) throw new Error("ANTHROPIC_API_KEY is not set");
   const n = Math.max(1, Math.min(MAX_BATCH, Math.floor(count)));
 
@@ -86,6 +94,7 @@ export async function generateQuestions(db: Db, topicKey: string, count: number)
         role: "user",
         content:
           `Write ${n} new questions on this topic.\n\nTopic: ${topic.label.en}\nWhat to cover: ${topic.brief}` +
+          (rank ? `\nWrite them for a ${rank.label.en}: what this rank must know on board and is asked at a crewing assessment, at the right depth for the rank.` : "") +
           (avoid ? `\n\nThe bank already has these questions; do not repeat or closely rephrase them:\n${avoid}` : ""),
       },
     ],
@@ -123,6 +132,7 @@ export async function generateQuestions(db: Db, topicKey: string, count: number)
       correct: order.indexOf(correct),
       explanation: typeof q.explanation === "string" ? q.explanation.trim().slice(0, 1000) : null,
       status: "draft",
+      ranks,
     });
   }
 
