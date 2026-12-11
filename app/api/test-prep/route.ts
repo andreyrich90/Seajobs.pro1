@@ -4,6 +4,7 @@ import {
   FULL_SIZE, SAMPLE_SIZE, TOPICS, TOPIC_KEYS, grade, markOf, readTest, shuffle, signTest,
   type PublicQuestion, type QuestionRow, type TestKind,
 } from "@/lib/testPrep";
+import { RANK_KEYS } from "@/lib/testPrepTopics";
 import { hasToolAccess } from "@/lib/subscriptionAccess";
 
 export const runtime = "nodejs";
@@ -14,7 +15,7 @@ export const dynamic = "force-dynamic";
 //
 //   GET ?topics=1                     — live questions per topic.
 //   GET ?history=1                    — the caller's last attempts (signed in).
-//   GET ?test=&topic=&full=0|1        — a test: questions without answers and
+//   GET ?test=&topic=&rank=&full=0|1  — a test: questions without answers and
 //                                       a signed token. A sample (10) is open
 //                                       to anyone; a full test (30) needs a
 //                                       subscription.
@@ -50,12 +51,18 @@ export async function GET(req: Request) {
   const sb = db();
   if (!sb) return NextResponse.json({ ok: false, error: "Server not configured" }, { status: 503, headers: NO_STORE });
   const q = new URL(req.url).searchParams;
+  // A CES test can be for one rank: only the questions that rank is asked
+  // (test_questions.ranks). Marlins is the same for everyone.
+  const rankParam = q.get("rank");
+  const rank = rankParam && RANK_KEYS.has(rankParam) ? rankParam : null;
 
   if (q.get("topics")) {
     // A count per topic: one read of every row would stop at 1000.
     const counts: Record<string, number> = {};
     await Promise.all(TOPICS.map(async (t) => {
-      const { count } = await sb.from("test_questions").select("id", { count: "exact", head: true }).eq("status", "live").eq("topic", t.key);
+      let cq = sb.from("test_questions").select("id", { count: "exact", head: true }).eq("status", "live").eq("topic", t.key);
+      if (rank && t.test === "ces") cq = cq.contains("ranks", [rank]);
+      const { count } = await cq;
       counts[t.key] = count ?? 0;
     }));
     const me = await caller(sb, req);
@@ -67,7 +74,7 @@ export async function GET(req: Request) {
     if (!me) return NextResponse.json({ ok: true, attempts: [] }, { headers: NO_STORE });
     const { data } = await sb
       .from("test_attempts")
-      .select("id, test, topic, full_test, score, total, created_at")
+      .select("id, test, topic, rank, full_test, score, total, created_at")
       .eq("seafarer_id", me.uid)
       .order("created_at", { ascending: false })
       .limit(10);
@@ -87,19 +94,22 @@ export async function GET(req: Request) {
   if (wantFull && !me!.full) return NextResponse.json({ ok: false, error: "SUBSCRIPTION_REQUIRED" }, { status: 403, headers: NO_STORE });
 
   const topics = topic ? [topic] : TOPICS.filter((t) => t.test === test).map((t) => t.key);
-  const { data, error } = await sb
+  let query = sb
     .from("test_questions")
     .select("id, topic, question, options")
     .eq("status", "live")
     .in("topic", topics)
     .limit(5000);
+  const forRank = test === "ces" ? rank : null;
+  if (forRank) query = query.contains("ranks", [forRank]);
+  const { data, error } = await query;
   if (error) return NextResponse.json({ ok: false, error: error.message }, { status: 500, headers: NO_STORE });
 
   const size = wantFull ? FULL_SIZE : SAMPLE_SIZE;
   const picked = shuffle([...(data ?? [])]).slice(0, size) as PublicQuestion[];
   if (!picked.length) return NextResponse.json({ ok: false, error: "EMPTY" }, { status: 404, headers: NO_STORE });
 
-  const token = signTest({ ids: picked.map((p) => p.id), test, topic, full: wantFull, uid: me?.uid ?? null });
+  const token = signTest({ ids: picked.map((p) => p.id), test, topic, rank: forRank, full: wantFull, uid: me?.uid ?? null });
   return NextResponse.json(
     {
       ok: true,
@@ -140,6 +150,7 @@ export async function POST(req: Request) {
       seafarer_id: owner.uid,
       test: test.test,
       topic: test.topic,
+      rank: test.rank ?? null,
       full_test: test.full,
       question_ids: test.ids,
       answers: answers.map((a) => (a === null ? -1 : a)),

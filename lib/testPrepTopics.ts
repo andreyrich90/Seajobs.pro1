@@ -70,6 +70,11 @@ export const TOPICS: Topic[] = [
     brief: "ISM Code, ISPS Code, MLC 2006 and ship's certificates: DPA, SMS, non-conformities, security levels, SSO duties, rest hours, statutory certificates and surveys.",
   },
   {
+    key: "ces_seamanship", test: "ces", dept: "deck",
+    label: { en: "Seamanship & deck work", ru: "Морская практика и палубные работы", ua: "Морська практика і палубні роботи", pl: "Praktyka morska i prace pokładowe", ro: "Matelotaj și lucru pe punte" },
+    brief: "Seamanship for deck ratings and junior officers: knots and ropes, mooring and anchoring work and their dangers (snap-back zones, bights), helm orders, lookout duties, hatch covers, pilot ladders, working aloft and over the side, painting and chipping, gangway watch.",
+  },
+  {
     key: "ces_engine", test: "ces", dept: "engine",
     label: { en: "Main & auxiliary engines", ru: "Главный и вспомогательные двигатели", ua: "Головний і допоміжні двигуни", pl: "Silnik główny i pomocnicze", ro: "Motor principal și auxiliare" },
     brief: "Marine diesel engines: two-stroke and four-stroke operation, fuel injection, turbochargers, scavenge fires, crankcase explosions, lubrication, cooling, starting air, performance and troubleshooting.",
@@ -80,6 +85,11 @@ export const TOPICS: Topic[] = [
     brief: "Engine room auxiliary systems: purifiers, pumps, boilers, fresh water generators, compressors, refrigeration, steering gear, oily water separator, fuel treatment.",
   },
   {
+    key: "ces_erwatch", test: "ces", dept: "engine",
+    label: { en: "Engine room watch & safety", ru: "Вахта и безопасность в машинном отделении", ua: "Вахта і безпека в машинному відділенні", pl: "Wachta i bezpieczeństwo w maszynowni", ro: "Cartul și siguranța în compartimentul mașini" },
+    brief: "Engine room work for ratings and junior engineers: rounds and checks, sounding tanks, oily rags and leaks, hot work, hearing and machinery guards, lock-out, cleaning purifiers and filters, bilges and the oily water separator, enclosed spaces, the emergency fire pump.",
+  },
+  {
     key: "ces_electrical", test: "ces", dept: "engine",
     label: { en: "Electrical", ru: "Электрика", ua: "Електрика", pl: "Elektryka", ro: "Electrică" },
     brief: "Marine electrical engineering: generators and paralleling, switchboards, insulation and earth faults, motors and starters, batteries, emergency power, safety when working on electrical equipment.",
@@ -88,3 +98,44 @@ export const TOPICS: Topic[] = [
 
 export const TOPIC_KEYS = new Set(TOPICS.map((t) => t.key));
 export const topicByKey = (key: string) => TOPICS.find((t) => t.key === key) ?? null;
+
+/** The ranks a CES test can be taken for. A question lists the ones it suits (test_questions.ranks). */
+export type RankKey = "os" | "ab" | "bosun" | "3o" | "2o" | "co" | "master" | "wiper" | "motorman" | "4e" | "3e" | "2e" | "ce" | "eto";
+
+export const RANKS: { key: RankKey; dept: "deck" | "engine"; label: Record<Lang, string> }[] = [
+  { key: "os", dept: "deck", label: { en: "OS", ru: "Матрос 2 кл. (OS)", ua: "Матрос 2 кл. (OS)", pl: "OS", ro: "OS" } },
+  { key: "ab", dept: "deck", label: { en: "AB", ru: "Матрос 1 кл. (AB)", ua: "Матрос 1 кл. (AB)", pl: "AB", ro: "AB" } },
+  { key: "bosun", dept: "deck", label: { en: "Bosun", ru: "Боцман", ua: "Боцман", pl: "Bosman", ro: "Bocman" } },
+  { key: "3o", dept: "deck", label: { en: "3rd Officer", ru: "3-й помощник", ua: "3-й помічник", pl: "III oficer", ro: "Ofițer 3" } },
+  { key: "2o", dept: "deck", label: { en: "2nd Officer", ru: "2-й помощник", ua: "2-й помічник", pl: "II oficer", ro: "Ofițer 2" } },
+  { key: "co", dept: "deck", label: { en: "Chief Officer", ru: "Старпом", ua: "Старпом", pl: "Starszy oficer", ro: "Ofițer șef" } },
+  { key: "master", dept: "deck", label: { en: "Master", ru: "Капитан", ua: "Капітан", pl: "Kapitan", ro: "Comandant" } },
+  { key: "wiper", dept: "engine", label: { en: "Wiper", ru: "Моторист 2 кл. (Wiper)", ua: "Моторист 2 кл. (Wiper)", pl: "Wiper", ro: "Wiper" } },
+  { key: "motorman", dept: "engine", label: { en: "Motorman / Oiler", ru: "Моторист (Motorman)", ua: "Моторист (Motorman)", pl: "Motorzysta", ro: "Motorist" } },
+  { key: "4e", dept: "engine", label: { en: "4th Engineer", ru: "4-й механик", ua: "4-й механік", pl: "IV mechanik", ro: "Ofițer mecanic 4" } },
+  { key: "3e", dept: "engine", label: { en: "3rd Engineer", ru: "3-й механик", ua: "3-й механік", pl: "III mechanik", ro: "Ofițer mecanic 3" } },
+  { key: "2e", dept: "engine", label: { en: "2nd Engineer", ru: "2-й механик", ua: "2-й механік", pl: "II mechanik", ro: "Ofițer mecanic 2" } },
+  { key: "ce", dept: "engine", label: { en: "Chief Engineer", ru: "Стармех", ua: "Стармех", pl: "Starszy mechanik", ro: "Șef mecanic" } },
+  { key: "eto", dept: "engine", label: { en: "ETO", ru: "Электромеханик (ETO)", ua: "Електромеханік (ETO)", pl: "ETO", ro: "ETO" } },
+];
+
+export const RANK_KEYS = new Set<string>(RANKS.map((r) => r.key));
+
+const DECK_OFFICERS: RankKey[] = ["3o", "2o", "co", "master"];
+const ENGINEERS: RankKey[] = ["4e", "3e", "2e", "ce"];
+const EVERYONE: RankKey[] = RANKS.map((r) => r.key);
+
+/** Who a topic's questions are for when the generator is not given a rank. */
+export const TOPIC_RANKS: Record<string, RankKey[]> = {
+  ces_colregs: DECK_OFFICERS,
+  ces_navigation: DECK_OFFICERS,
+  ces_stability: ["2o", "co", "master"],
+  ces_seamanship: ["os", "ab", "bosun"],
+  ces_safety: EVERYONE,
+  ces_marpol: [...DECK_OFFICERS, ...ENGINEERS],
+  ces_ism: [...DECK_OFFICERS, ...ENGINEERS, "eto"],
+  ces_engine: ENGINEERS,
+  ces_erwatch: ["wiper", "motorman"],
+  ces_systems: ENGINEERS,
+  ces_electrical: ["eto", ...ENGINEERS],
+};

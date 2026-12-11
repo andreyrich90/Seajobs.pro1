@@ -14,12 +14,13 @@ import { PASS_PERCENT } from "@/lib/testPrepTopics";
 // the choices stay in this page until "Check", and the server grades them.
 
 type TopicItem = { key: string; test: "marlins" | "ces"; label: string };
+type RankItem = { key: string; dept: "deck" | "engine"; label: string };
 type Question = { id: string; topic: string; question: string; options: string[] };
 type Result = {
   score: number; total: number; mark: "excellent" | "good" | "fair" | "weak";
   right: boolean[]; reveal: boolean; review: ({ correct: number; explanation: string | null } | null)[] | null;
 };
-type Attempt = { id: string; test: string; topic: string | null; full_test: boolean; score: number; total: number; created_at: string };
+type Attempt = { id: string; test: string; topic: string | null; rank?: string | null; full_test: boolean; score: number; total: number; created_at: string };
 
 const LETTERS = ["A", "B", "C", "D"];
 const fill = (t: string, v: Record<string, number | string>) => t.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ""));
@@ -30,10 +31,12 @@ async function authHeaders(): Promise<Record<string, string>> {
 }
 
 export default function TestPrepClient({
-  copy: c, topics, sampleSize, fullSize,
-}: { copy: TestPrepCopy; topics: TopicItem[]; sampleSize: number; fullSize: number }) {
+  copy: c, topics, ranks, sampleSize, fullSize,
+}: { copy: TestPrepCopy; topics: TopicItem[]; ranks: RankItem[]; sampleSize: number; fullSize: number }) {
   const [test, setTest] = useState<"marlins" | "ces">("marlins");
   const [topic, setTopic] = useState<string | null>(null);
+  // CES only: the rank the test is for (test_questions.ranks); null = every question.
+  const [rank, setRank] = useState<string | null>(null);
   const [counts, setCounts] = useState<Record<string, number>>({});
   const [full, setFull] = useState(false);
   const [signedIn, setSignedIn] = useState(false);
@@ -49,10 +52,10 @@ export default function TestPrepClient({
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const loadMeta = useCallback(async () => {
+  const loadMeta = useCallback(async (forRank: string | null = null) => {
     const h = await authHeaders();
     const [t, hist] = await Promise.all([
-      fetch("/api/test-prep?topics=1", { headers: h, cache: "no-store" }).then((r) => r.json()).catch(() => null),
+      fetch(`/api/test-prep?topics=1${forRank ? `&rank=${forRank}` : ""}`, { headers: h, cache: "no-store" }).then((r) => r.json()).catch(() => null),
       h.Authorization
         ? fetch("/api/test-prep?history=1", { headers: h, cache: "no-store" }).then((r) => r.json()).catch(() => null)
         : Promise.resolve(null),
@@ -61,30 +64,36 @@ export default function TestPrepClient({
     if (hist?.ok) setHistory(hist.attempts ?? []);
   }, []);
 
-  useEffect(() => { void loadMeta(); }, [loadMeta]);
+  useEffect(() => { void loadMeta(rank); }, [loadMeta, rank]);
 
   // An article's "Check yourself" card links here with ?test=&topic=.
   useEffect(() => {
     const q = new URLSearchParams(window.location.search);
     const t = q.get("test");
     if (t === "marlins" || t === "ces") setTest(t);
+    const rk = q.get("rank");
+    if (rk && ranks.some((x) => x.key === rk)) setRank(rk);
     const tp = q.get("topic");
     if (tp && topics.some((x) => x.key === tp)) setTopic(tp);
-  }, [topics]);
+  }, [topics, ranks]);
 
   // Back here after signing in, in the reader's language.
   const [loginHref, setLoginHref] = useState("/auth/login?redirect=/test-prep");
   useEffect(() => { setLoginHref(`/auth/login?redirect=${encodeURIComponent(window.location.pathname)}`); }, []);
 
-  const visible = topics.filter((t) => t.test === test);
+  // With a rank chosen, only the topics that rank has questions in.
+  const visible = topics.filter((t) => t.test === test && (!(test === "ces" && rank) || (counts[t.key] ?? 0) > 0));
   const available = (key: string | null) =>
     key ? (counts[key] ?? 0) > 0 : visible.some((t) => (counts[t.key] ?? 0) > 0);
+  const rankLabel = (key: string | null | undefined) => (key ? ranks.find((r) => r.key === key)?.label ?? key : "");
   const labelOf = (key: string | null) => (key ? topics.find((t) => t.key === key)?.label ?? key : c.allTopics);
 
   async function start(wantFull: boolean) {
     setBusy(true); setError(null); setResult(null);
     try {
-      const qs = new URLSearchParams({ test, ...(topic ? { topic } : {}), full: wantFull ? "1" : "0" });
+      const qs = new URLSearchParams({
+        test, ...(topic ? { topic } : {}), ...(test === "ces" && rank ? { rank } : {}), full: wantFull ? "1" : "0",
+      });
       const res = await fetch(`/api/test-prep?${qs}`, { headers: await authHeaders(), cache: "no-store" });
       const j = await res.json();
       if (!j.ok) { setError(j.error === "EMPTY" ? c.empty : c.failed); return; }
@@ -113,7 +122,7 @@ export default function TestPrepClient({
       setResult(j);
       setTook(Math.round((Date.now() - startedAt) / 1000));
       window.scrollTo({ top: 0, behavior: "smooth" });
-      void loadMeta();
+      void loadMeta(rank);
     } catch {
       setError(c.failed);
     } finally { setBusy(false); }
@@ -158,7 +167,7 @@ export default function TestPrepClient({
               {(["marlins", "ces"] as const).map((k) => (
                 <button
                   key={k}
-                  onClick={() => { setTest(k); setTopic(null); }}
+                  onClick={() => { setTest(k); setTopic(null); if (k === "marlins") setRank(null); }}
                   className={`rounded-2xl border p-4 text-left transition ${test === k ? "border-brass/50 bg-brass/10" : "border-white/10 bg-card hover:border-white/25"}`}
                 >
                   <span className="font-semibold text-white">{k === "marlins" ? c.marlinsName : c.cesName}</span>
@@ -166,6 +175,28 @@ export default function TestPrepClient({
                 </button>
               ))}
             </div>
+
+            {/* CES by rank: an AB and a Chief Officer are asked different things. */}
+            {test === "ces" && (
+              <div className="mt-5">
+                <p className="text-sm font-semibold text-foam">{c.rankTitle}</p>
+                {(["deck", "engine"] as const).map((dept) => (
+                  <div key={dept} className="mt-2 flex flex-wrap items-center gap-2">
+                    <span className="w-24 shrink-0 text-xs uppercase tracking-wider text-mist">{dept === "deck" ? c.deck : c.engine}</span>
+                    {ranks.filter((r) => r.dept === dept).map((r) => (
+                      <button
+                        key={r.key}
+                        onClick={() => { setRank(rank === r.key ? null : r.key); setTopic(null); }}
+                        className={`rounded-full px-3 py-1.5 text-sm font-semibold transition ${rank === r.key ? "bg-teal/20 text-teal" : "bg-white/5 text-foam hover:bg-white/10"}`}
+                      >
+                        {r.label}
+                      </button>
+                    ))}
+                  </div>
+                ))}
+                <p className="mt-2 text-xs text-mist">{rank ? c.rankChosen.replace("{rank}", rankLabel(rank)) : c.anyRank}</p>
+              </div>
+            )}
 
             <div className="mt-5 flex flex-wrap gap-2">
               {[null, ...visible.map((t) => t.key)].map((key) => (
@@ -220,7 +251,7 @@ export default function TestPrepClient({
                   {history.map((h) => (
                     <li key={h.id} className="flex items-center justify-between gap-3 px-4 py-2.5 text-sm">
                       <span className="text-foam">
-                        {h.test === "marlins" ? "Marlins" : "CES"} · {labelOf(h.topic)}
+                        {h.test === "marlins" ? "Marlins" : "CES"}{h.rank ? ` · ${rankLabel(h.rank)}` : ""} · {labelOf(h.topic)}
                       </span>
                       <span className="shrink-0 font-semibold text-white">
                         {Math.round((h.score / Math.max(1, h.total)) * 100)}% <span className="text-xs font-normal text-mist">({h.score}/{h.total})</span>

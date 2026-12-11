@@ -11,7 +11,7 @@ import { supabase } from "@/lib/supabase/client";
 type Status = "draft" | "live" | "off";
 type Q = {
   id: string; topic: string; level: string; question: string; options: string[];
-  correct: number; explanation: string | null; status: Status; created_at: string;
+  correct: number; explanation: string | null; status: Status; ranks: string[] | null; created_at: string;
 };
 type TopicRow = { key: string; test: "marlins" | "ces"; label: string };
 
@@ -27,6 +27,9 @@ export default function AdminTestPrep() {
   const [attempts, setAttempts] = useState(0);
   const [count, setCount] = useState(10);
   const [maxBatch, setMaxBatch] = useState(20);
+  const [rankList, setRankList] = useState<{ key: string; label: string }[]>([]);
+  // Generate for one CES rank; empty = the topic's usual ranks.
+  const [rank, setRank] = useState("");
   const [picked, setPicked] = useState<Set<string>>(new Set());
   const [busy, setBusy] = useState<string | null>(null);
   const [msg, setMsg] = useState<string | null>(null);
@@ -54,6 +57,7 @@ export default function AdminTestPrep() {
       setQuestions(j.questions ?? []);
       setAttempts(j.attempts ?? 0);
       setMaxBatch(j.maxBatch ?? 20);
+      setRankList(j.ranks ?? []);
       setPicked(new Set());
       // First visit: open the first topic.
       if (!t && j.topics?.[0]) {
@@ -70,7 +74,7 @@ export default function AdminTestPrep() {
   async function generate() {
     setBusy("gen"); setMsg("ИИ пишет вопросы, это 1–2 минуты…");
     try {
-      const j = await call("POST", { action: "generate", topic, count });
+      const j = await call("POST", { action: "generate", topic, count, rank: rank || undefined });
       setMsg(`Готово: ${j.stored} новых черновиков${j.dropped ? `, ${j.dropped} отброшено (неполные)` : ""}. Прочитайте и опубликуйте.`);
       setStatus("draft");
       await load(topic, "draft");
@@ -134,6 +138,16 @@ export default function AdminTestPrep() {
               onChange={(e) => setCount(Math.max(1, Math.min(maxBatch, Number(e.target.value) || 1)))}
               className="w-20 rounded-xl border border-white/10 bg-navy2 px-3 py-2 text-sm text-white"
             />
+            {topics.find((t) => t.key === topic)?.test === "ces" && (
+              <select
+                value={rank}
+                onChange={(e) => setRank(e.target.value)}
+                className="rounded-xl border border-white/10 bg-navy2 px-3 py-2 text-sm text-white"
+              >
+                <option value="">для обычных должностей темы</option>
+                {rankList.map((r) => <option key={r.key} value={r.key}>для: {r.label}</option>)}
+              </select>
+            )}
             <button
               onClick={() => void generate()} disabled={busy !== null}
               className="flex items-center gap-1.5 rounded-xl bg-gradient-to-br from-brass to-brass2 px-3.5 py-2 text-sm font-bold text-[#061523] disabled:opacity-50"
@@ -191,7 +205,10 @@ export default function AdminTestPrep() {
                 <label className="flex cursor-pointer items-start gap-3">
                   <input type="checkbox" checked={picked.has(q.id)} onChange={() => toggle(q.id)} className="mt-1" />
                   <div className="min-w-0 flex-1">
-                    <p className="text-xs text-mist">#{i + 1} · {q.level}</p>
+                    <p className="text-xs text-mist">
+                      #{i + 1} · {q.level}
+                      {q.ranks?.length ? ` · ${q.ranks.map((k) => rankList.find((r) => r.key === k)?.label ?? k).join(", ")}` : ""}
+                    </p>
                     <p className="mt-1 whitespace-pre-line text-sm text-white">{q.question}</p>
                     <ul className="mt-2 space-y-1">
                       {q.options.map((o, k) => (

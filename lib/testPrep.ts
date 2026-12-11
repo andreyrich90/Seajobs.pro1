@@ -32,7 +32,7 @@ export type QuestionRow = {
 
 /* ── The signed token ──────────────────────────────────────────────────── */
 
-type TokenBody = { ids: string[]; test: TestKind; topic: string | null; full: boolean; uid: string | null; t: number };
+type TokenBody = { ids: string[]; test: TestKind; topic: string | null; rank?: string | null; full: boolean; uid: string | null; t: number };
 
 function secret(): string {
   const s = process.env.CRON_SECRET || process.env.SUPABASE_SERVICE_ROLE_KEY;

@@ -11,6 +11,11 @@ export type TestPrepCopy = {
   cesName: string;
   cesDesc: string;
   allTopics: string;
+  rankTitle: string;
+  deck: string;
+  engine: string;
+  anyRank: string;
+  rankChosen: string;
   sample: string;
   full: string;
   fullLock: string;
@@ -55,6 +60,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     cesName: "CES (professional knowledge)",
     cesDesc: "COLREG, navigation, stability, safety, MARPOL, ISM/ISPS, engines and electrical.",
     allTopics: "All topics",
+    rankTitle: "CES test for your rank",
+    deck: "Deck",
+    engine: "Engine",
+    anyRank: "No rank chosen: questions for every rank. Choose yours to get the questions an AB, an officer or an engineer is asked.",
+    rankChosen: "Test for {rank}: only the questions for this rank.",
     sample: "Free practice — {n} questions",
     full: "Full test — {n} questions",
     fullLock: "The full test, the right answers and the explanations come with a subscription.",
@@ -97,6 +107,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     cesName: "CES (профессиональные знания)",
     cesDesc: "МППСС, навигация, остойчивость, безопасность, MARPOL, ISM/ISPS, двигатели и электрика.",
     allTopics: "Все темы",
+    rankTitle: "Тест CES по вашей должности",
+    deck: "Палуба",
+    engine: "Машина",
+    anyRank: "Должность не выбрана: вопросы для всех должностей. Выберите свою — у матроса и у старпома вопросы разные.",
+    rankChosen: "Тест для должности «{rank}»: только вопросы для неё.",
     sample: "Бесплатная тренировка — {n} вопросов",
     full: "Полный тест — {n} вопросов",
     fullLock: "Полный тест, правильные ответы и объяснения — с подпиской.",
@@ -139,6 +154,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     cesName: "CES (професійні знання)",
     cesDesc: "МППЗС, навігація, остійність, безпека, MARPOL, ISM/ISPS, двигуни та електрика.",
     allTopics: "Усі теми",
+    rankTitle: "Тест CES за вашою посадою",
+    deck: "Палуба",
+    engine: "Машина",
+    anyRank: "Посаду не обрано: питання для всіх посад. Оберіть свою — у матроса і старпома питання різні.",
+    rankChosen: "Тест для посади «{rank}»: лише питання для неї.",
     sample: "Безкоштовне тренування — {n} питань",
     full: "Повний тест — {n} питань",
     fullLock: "Повний тест, правильні відповіді та пояснення — з підпискою.",
@@ -181,6 +201,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     cesName: "CES (wiedza zawodowa)",
     cesDesc: "MPDM, nawigacja, stateczność, bezpieczeństwo, MARPOL, ISM/ISPS, silniki i elektryka.",
     allTopics: "Wszystkie tematy",
+    rankTitle: "Test CES dla twojego stanowiska",
+    deck: "Pokład",
+    engine: "Maszyna",
+    anyRank: "Nie wybrano stanowiska: pytania dla wszystkich. Wybierz swoje — AB i starszy oficer dostają inne pytania.",
+    rankChosen: "Test dla stanowiska „{rank}”: tylko pytania dla niego.",
     sample: "Darmowy trening — {n} pytań",
     full: "Pełny test — {n} pytań",
     fullLock: "Pełny test, poprawne odpowiedzi i wyjaśnienia — z subskrypcją.",
@@ -223,6 +248,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     cesName: "CES (cunoștințe profesionale)",
     cesDesc: "COLREG, navigație, stabilitate, siguranță, MARPOL, ISM/ISPS, motoare și electrică.",
     allTopics: "Toate temele",
+    rankTitle: "Test CES pentru funcția ta",
+    deck: "Punte",
+    engine: "Mașini",
+    anyRank: "Nicio funcție aleasă: întrebări pentru toate funcțiile. Alege-o pe a ta — un AB și un ofițer șef primesc întrebări diferite.",
+    rankChosen: "Test pentru funcția „{rank}”: doar întrebările pentru ea.",
     sample: "Antrenament gratuit — {n} întrebări",
     full: "Test complet — {n} întrebări",
     fullLock: "Testul complet, răspunsurile corecte și explicațiile vin cu abonamentul.",
