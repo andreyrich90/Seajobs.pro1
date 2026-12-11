@@ -1,6 +1,8 @@
 // The invitation to become a SeaJobs Partner, for crewing agencies that have no
 // account on SeaJobs.pro — the application e-mails printed in the vacancies the
-// collector and the screenshot importer brought in (`vacancies.contact_email`).
+// collector and the screenshot importer brought in (`vacancies.contact_email`),
+// and the crewing agencies found on the web that the admin approved
+// (`crewing_leads`, lib/crewingLeads.ts).
 // English, from the Brevo sender (news@seajobs.pro), replies to
 // partners@seajobs.pro. Sent in daily batches from /admin/verifications
 // (api/admin/company-verifications, action "outreach"); every send is logged in

@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { ShieldCheck, Clock, X, Check, FileText, Send, RefreshCw } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
 import CompanyReview from "./CompanyReview";
+import CrewingLeads from "./CrewingLeads";
 
 // /admin/verifications — SeaJobs Partners (lib/partners.ts).
 // Opens each company's documents (ten-minute signed links), approves or
@@ -240,7 +241,10 @@ export default function AdminVerificationsPage() {
         {outreachResult && <p className="mt-3 text-sm text-foam">{outreachResult}</p>}
       </div>
 
-      {/* New companies on a free mailbox, waiting for review. */}
+      {/* Crewing agencies found on the web, waiting to join the invitation above. */}
+      <CrewingLeads />
+
+      {/* New companies, waiting for review. */}
       <CompanyReview />
 
       <section>
