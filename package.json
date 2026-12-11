@@ -10,6 +10,7 @@
     "outreach": "npx tsx scripts/outreach/send-invites.ts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
     "@supabase/supabase-js": "^2.106.2",
     "docx": "^9.8.1",
     "html-to-image": "^1.11.13",

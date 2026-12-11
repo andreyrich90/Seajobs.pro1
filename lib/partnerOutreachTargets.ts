@@ -2,7 +2,8 @@
 // site figures it quotes. Server only — reads with the service role.
 //
 // Recipients: every application e-mail printed in an imported vacancy
-// (`vacancies.contact_email`, all addresses of the list), minus
+// (`vacancies.contact_email`, all addresses of the list), and every crewing
+// lead the admin approved (`crewing_leads`, lib/crewingLeads.ts), minus
 //   - any address that belongs to an account (auth users) or is on a
 //     company profile (`companies.emails`),
 //   - any address on the domain of such an address, unless the domain is a free
@@ -24,7 +25,8 @@ type Db = SupabaseClient<any, any, any>;
 
 const domainOf = (e: string) => e.slice(e.lastIndexOf("@") + 1);
 
-export async function outreachRecipients(db: Db): Promise<string[]> {
+/** Every application e-mail printed in an imported vacancy, lower-case, in order. */
+async function vacancyEmails(db: Db): Promise<string[]> {
   const vacancies = await pageAll<{ contact_email: string | null }>(
     (from, to) => db.from("vacancies").select("contact_email").eq("is_imported", true).not("contact_email", "is", null).order("id").range(from, to),
     MAX_VACANCY_ROWS * 3,
@@ -35,7 +37,18 @@ export async function outreachRecipients(db: Db): Promise<string[]> {
     const k = e.toLowerCase();
     if (!seen.has(k)) { seen.add(k); parsed.push(k); }
   }
+  return parsed;
+}
 
+/** Approved crewing leads (lib/crewingLeads.ts), oldest first; none before the migration. */
+async function approvedLeadEmails(db: Db): Promise<string[]> {
+  const { data, error } = await db.from("crewing_leads").select("email").eq("status", "approved").order("decided_at", { ascending: true }).limit(5000);
+  if (error) return [];
+  return (data ?? []).map((r: { email: string }) => r.email.toLowerCase());
+}
+
+/** Addresses with an account or on a company profile, their non-free domains, and everyone a partner letter already reached. */
+export async function knownContacts(db: Db): Promise<{ registered: Set<string>; registeredDomains: Set<string>; reached: Set<string> }> {
   const registered = new Set<string>();
   for (let page = 1; page <= 100; page++) {
     const { data, error } = await db.auth.admin.listUsers({ page, perPage: 1000 });
@@ -59,7 +72,31 @@ export async function outreachRecipients(db: Db): Promise<string[]> {
     (from, to) => db.from("email_log").select("to_email").like("kind", "%partner%").eq("ok", true).order("id").range(from, to),
   );
   for (const r of letters) if (r.to_email) reached.add(r.to_email.toLowerCase());
+  return { registered, registeredDomains, reached };
+}
 
+/**
+ * Every address the lead search must not offer again: the vacancies' crewing
+ * e-mails, accounts and profiles, partner letters already sent, and every lead
+ * on file (rejected included). Domains are the non-free ones among them.
+ */
+export async function knownForLeads(db: Db): Promise<{ emails: Set<string>; domains: Set<string> }> {
+  const { registered, reached } = await knownContacts(db);
+  const emails = new Set<string>([...registered, ...reached, ...(await vacancyEmails(db))]);
+  const leads = await pageAll<{ email: string }>(
+    (from, to) => db.from("crewing_leads").select("email").order("email").range(from, to),
+  ).catch(() => []);
+  for (const l of leads) emails.add(l.email.toLowerCase());
+  const domains = new Set([...emails].map(domainOf).filter((d) => !FREE_PROVIDERS.has(d)));
+  return { emails, domains };
+}
+
+export async function outreachRecipients(db: Db): Promise<string[]> {
+  // The vacancies' crewing e-mails first, then the crewing leads the admin
+  // approved on /admin/verifications.
+  const seen = new Set<string>();
+  const parsed = [...(await vacancyEmails(db)), ...(await approvedLeadEmails(db))].filter((e) => !seen.has(e) && !!seen.add(e));
+  const { registered, registeredDomains, reached } = await knownContacts(db);
   return parsed.filter((e) => {
     const d = domainOf(e);
     return d !== "seajobs.pro" && !registered.has(e) && !registeredDomains.has(d) && !reached.has(e);
