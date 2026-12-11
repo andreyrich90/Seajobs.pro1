@@ -8,6 +8,7 @@ import {
 import { RANK_KEYS } from "@/lib/testPrepTopics";
 import { hasToolAccess } from "@/lib/subscriptionAccess";
 import { esc, tgSendAdmins } from "@/lib/telegramBot";
+import { explanationFor } from "@/lib/testPrepTranslate";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -262,7 +263,7 @@ export async function POST(req: Request) {
   const sb = db();
   if (!sb) return NextResponse.json({ ok: false, error: "Server not configured" }, { status: 503, headers: NO_STORE });
   const body = (await req.json().catch(() => null)) as
-    { token?: string; answers?: unknown[]; action?: string; run?: string; questionId?: string; message?: string } | null;
+    { token?: string; answers?: unknown[]; action?: string; run?: string; questionId?: string; message?: string; locale?: string } | null;
 
   // "Subscribe" pressed after a test: once per run. Like the pay-click beacon,
   // it can only stamp a time on a row whose id the caller was handed.
@@ -303,7 +304,7 @@ export async function POST(req: Request) {
 
   const { data, error } = await sb
     .from("test_questions")
-    .select("id, test, topic, question, options, correct, explanation, clip_id")
+    .select("id, test, topic, question, options, correct, explanation, explanation_i18n, clip_id")
     .in("id", test.ids);
   if (error) return NextResponse.json({ ok: false, error: error.message }, { status: 500, headers: NO_STORE });
   const rows = (data ?? []) as QuestionRow[];
@@ -357,7 +358,7 @@ export async function POST(req: Request) {
         ? test.ids.map((id) => {
             const r = byId.get(id);
             return r
-              ? { correct: r.correct, explanation: r.explanation, transcript: r.clip_id ? transcripts.get(r.clip_id) ?? null : null }
+              ? { correct: r.correct, explanation: explanationFor(r, body?.locale), transcript: r.clip_id ? transcripts.get(r.clip_id) ?? null : null }
               : null;
           })
         : null,

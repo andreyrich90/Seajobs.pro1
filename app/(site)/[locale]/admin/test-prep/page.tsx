@@ -87,6 +87,8 @@ export default function AdminTestPrep() {
   const [eleven, setEleven] = useState(false);
   const [voiceMsg, setVoiceMsg] = useState<string | null>(null);
   const [stats, setStats] = useState<Stats | null>(null);
+  const [untranslated, setUntranslated] = useState<number | null>(null);
+  const [trMsg, setTrMsg] = useState<string | null>(null);
   const [reports, setReports] = useState<Report[]>([]);
   const [showClosed, setShowClosed] = useState(false);
   // The question being edited (from a report or from the list).
@@ -117,6 +119,7 @@ export default function AdminTestPrep() {
       setRankList(j.ranks ?? []);
       setClips(j.clips ?? []);
       setStats(j.stats ?? null);
+      setUntranslated(typeof j.untranslated === "number" ? j.untranslated : null);
       setReports(j.reports ?? []);
       setEleven(!!j.eleven);
       setPicked(new Set());
@@ -197,6 +200,17 @@ export default function AdminTestPrep() {
     } catch (e) {
       alert(`Ошибка: ${e instanceof Error ? e.message : "error"}`);
     }
+  }
+
+  async function translate() {
+    setBusy("tr"); setTrMsg("Переводим объяснения, до 100 за нажатие — 1–3 минуты…");
+    try {
+      const j = await call("POST", { action: "translate" });
+      setTrMsg(`Переведено: ${j.translated}. Осталось: ${j.left}.${j.errors?.length ? ` Ошибка: ${j.errors[0]}` : ""}`);
+      setUntranslated(j.left);
+    } catch (e) {
+      setTrMsg(`Ошибка: ${e instanceof Error ? e.message : "error"}`);
+    } finally { setBusy(null); }
   }
 
   async function setReport(ids: string[], to: "open" | "closed") {
@@ -287,6 +301,20 @@ export default function AdminTestPrep() {
           <p className="mt-2 text-xs text-mist">«Начали» — выданные тесты, «закончили» — нажали «Проверить». ★ — нажали «Оформить подписку» после теста.</p>
         </div>
       )}
+
+      <div className="mt-6 rounded-2xl border border-white/10 bg-card p-5">
+        <h2 className="font-semibold text-white">🌐 Объяснения на языке читателя</h2>
+        <p className="mt-1 text-sm text-mist">
+          Вопросы остаются на английском, как на настоящих тестах, а объяснение подписчик видит на русском, украинском, польском или румынском.
+          Перевод делает Claude, по 100 объяснений за нажатие. Без перевода показывается английское.
+          {untranslated !== null && <> Ждут перевода: <b className="text-foam">{untranslated}</b>.</>}
+        </p>
+        <button onClick={() => void translate()} disabled={busy !== null || untranslated === 0}
+          className="mt-3 rounded-xl border border-white/15 px-3.5 py-2 text-sm font-semibold text-foam disabled:opacity-50">
+          {busy === "tr" ? "Переводим…" : "Перевести объяснения"}
+        </button>
+        {trMsg && <p className="mt-2 text-sm text-foam">{trMsg}</p>}
+      </div>
 
       <div id="reports" className="mt-6 rounded-2xl border border-white/10 bg-card p-5">
         <h2 className="flex items-center gap-2 font-semibold text-white">
