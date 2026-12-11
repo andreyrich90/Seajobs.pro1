@@ -13,6 +13,8 @@ export type Topic = {
   test: TestKind;
   /** CES: the department it belongs to. */
   dept?: "deck" | "engine" | "galley";
+  /** Questions about a voiced clip (test_clips), not written by the generator. */
+  listening?: boolean;
   label: Record<Lang, string>;
   /** What the generator is asked to cover (English, for the model). */
   brief: string;
@@ -38,6 +40,13 @@ export const TOPICS: Topic[] = [
     key: "marlins_smcp", test: "marlins",
     label: { en: "Marine communication (SMCP)", ru: "Морская связь (SMCP)", ua: "Морський зв'язок (SMCP)", pl: "Komunikacja morska (SMCP)", ro: "Comunicare maritimă (SMCP)" },
     brief: "IMO Standard Marine Communication Phrases: message markers (INSTRUCTION, ADVICE, WARNING, INFORMATION, QUESTION, ANSWER, REQUEST, INTENTION), distress, urgency and safety messages, VTS and pilot exchanges, correct radio procedure and spelling of numbers.",
+  },
+  {
+    // Questions here belong to a voiced clip (test_clips) and are handed
+    // out only once it has audio; the generator does not write them.
+    key: "marlins_listening", test: "marlins", listening: true,
+    label: { en: "Listening", ru: "Аудирование", ua: "Аудіювання", pl: "Słuchanie", ro: "Ascultare" },
+    brief: "Listening: a short scene on board or on the radio, then a question about what was said.",
   },
   {
     key: "ces_colregs", test: "ces", dept: "deck",

@@ -1,9 +1,9 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import NextLink from "next/link";
 import { Link } from "@/i18n/navigation";
-import { GraduationCap, CheckCircle2, XCircle, MinusCircle, Lock, RotateCcw, ArrowRight } from "lucide-react";
+import { GraduationCap, CheckCircle2, XCircle, MinusCircle, Lock, RotateCcw, ArrowRight, Headphones, Play, Pause } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { supabase } from "@/lib/supabase/client";
@@ -15,14 +15,63 @@ import { PASS_PERCENT } from "@/lib/testPrepTopics";
 
 type TopicItem = { key: string; test: "marlins" | "ces"; label: string };
 type RankItem = { key: string; dept: "deck" | "engine" | "galley"; label: string };
-type Question = { id: string; topic: string; question: string; options: string[] };
+type Question = { id: string; topic: string; question: string; options: string[]; clip?: { id: string; audio: string } | null };
 type Result = {
   score: number; total: number; mark: "excellent" | "good" | "fair" | "weak";
-  right: boolean[]; reveal: boolean; review: ({ correct: number; explanation: string | null } | null)[] | null;
+  right: boolean[]; reveal: boolean; review: ({ correct: number; explanation: string | null; transcript?: string | null } | null)[] | null;
 };
 type Attempt = { id: string; test: string; topic: string | null; rank?: string | null; full_test: boolean; score: number; total: number; created_at: string };
 
 const LETTERS = ["A", "B", "C", "D"];
+/** As in the real test: a recording may be played twice. Presentation only — the file is public. */
+const MAX_PLAYS = 2;
+
+/** The player before a listening clip's questions: two plays while the test runs, free once it is checked. */
+function ClipPlayer({ audio, done, c }: { audio: string; done: boolean; c: TestPrepCopy }) {
+  const ref = useRef<HTMLAudioElement>(null);
+  const [plays, setPlays] = useState(0);
+  const [playing, setPlaying] = useState(false);
+  const [pos, setPos] = useState(0);
+  const left = MAX_PLAYS - plays;
+
+  if (done) {
+    return <audio controls preload="none" src={audio} className="w-full" />;
+  }
+  function toggle() {
+    const a = ref.current;
+    if (!a) return;
+    if (playing) { a.pause(); return; }
+    if (a.currentTime > 0 && !a.ended) { void a.play(); return; }
+    if (left <= 0) return;
+    setPlays((p) => p + 1);
+    a.currentTime = 0;
+    void a.play();
+  }
+  return (
+    <div className="flex items-center gap-3 rounded-xl border border-brass/30 bg-brass/5 px-4 py-3">
+      <audio
+        ref={ref} src={audio} preload="auto"
+        onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)}
+        onEnded={() => { setPlaying(false); setPos(0); }}
+        onTimeUpdate={(e) => { const a = e.currentTarget; setPos(a.duration ? a.currentTime / a.duration : 0); }}
+      />
+      <button
+        type="button" onClick={toggle} disabled={!playing && left <= 0 && pos === 0}
+        aria-label={c.listen}
+        className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-brass to-brass2 text-[#061523] disabled:opacity-40"
+      >
+        {playing ? <Pause size={18} /> : <Play size={18} />}
+      </button>
+      <div className="min-w-0 flex-1">
+        <p className="flex items-center gap-1.5 text-sm font-semibold text-white"><Headphones size={15} className="text-brassInk" /> {c.listen}</p>
+        <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-white/10">
+          <div className="h-full bg-brass" style={{ width: `${Math.round(pos * 100)}%` }} />
+        </div>
+        <p className="mt-1 text-xs text-mist">{left > 0 || playing ? c.playsLeft.replace("{n}", String(Math.max(0, left))) : c.noPlays}</p>
+      </div>
+    </div>
+  );
+}
 const fill = (t: string, v: Record<string, number | string>) => t.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ""));
 
 async function authHeaders(): Promise<Record<string, string>> {
@@ -358,8 +407,21 @@ export default function TestPrepClient({
                 const mine = answers[i];
                 const review = result?.review?.[i] ?? null;
                 const verdict = result ? (mine === null ? "skip" : result.right[i] ? "right" : "wrong") : null;
+                // The clip plays once, above the first of its questions.
+                const clipStart = q.clip && questions[i - 1]?.clip?.id !== q.clip.id;
                 return (
                   <li key={q.id} className="rounded-2xl border border-white/10 bg-card p-5">
+                    {clipStart && q.clip && (
+                      <div className="mb-4">
+                        <ClipPlayer key={`${token}:${q.clip.id}`} audio={q.clip.audio} done={!!result} c={c} />
+                        {review?.transcript && (
+                          <details className="mt-2">
+                            <summary className="cursor-pointer text-sm text-mist">{c.transcript}</summary>
+                            <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-foam">{review.transcript}</p>
+                          </details>
+                        )}
+                      </div>
+                    )}
                     <div className="flex items-start justify-between gap-3">
                       <p className="whitespace-pre-line text-white"><span className="mr-1.5 text-mist">{i + 1}.</span>{q.question}</p>
                       {verdict === "right" && <span className="flex shrink-0 items-center gap-1 text-xs font-semibold text-teal"><CheckCircle2 size={15} /> {c.right}</span>}

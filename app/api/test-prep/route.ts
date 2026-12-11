@@ -35,6 +35,12 @@ function db(): Db | null {
   return createClient(url, key, { auth: { autoRefreshToken: false, persistSession: false } });
 }
 
+/** Listening clips that have audio: id → public URL. A clip without audio keeps its questions back. */
+async function voicedClips(sb: Db): Promise<Map<string, string>> {
+  const { data } = await sb.from("test_clips").select("id, audio_url").not("audio_url", "is", null).limit(1000);
+  return new Map((data ?? []).map((c: { id: string; audio_url: string }) => [c.id, c.audio_url]));
+}
+
 /** The signed-in caller, if any: id, and whether the full tests and the answers are theirs. */
 async function caller(sb: Db, req: Request): Promise<{ uid: string; full: boolean } | null> {
   const token = req.headers.get("authorization")?.replace(/^Bearer /, "");
@@ -59,9 +65,12 @@ export async function GET(req: Request) {
   if (q.get("topics")) {
     // A count per topic: one read of every row would stop at 1000.
     const counts: Record<string, number> = {};
+    const clips = await voicedClips(sb);
     await Promise.all(TOPICS.map(async (t) => {
+      if (t.listening && !clips.size) { counts[t.key] = 0; return; }
       let cq = sb.from("test_questions").select("id", { count: "exact", head: true }).eq("status", "live").eq("topic", t.key);
       if (rank && t.test === "ces") cq = cq.contains("ranks", [rank]);
+      if (t.listening) cq = cq.in("clip_id", [...clips.keys()]);
       const { count } = await cq;
       counts[t.key] = count ?? 0;
     }));
@@ -96,7 +105,7 @@ export async function GET(req: Request) {
   const topics = topic ? [topic] : TOPICS.filter((t) => t.test === test).map((t) => t.key);
   let query = sb
     .from("test_questions")
-    .select("id, topic, question, options")
+    .select("id, topic, question, options, clip_id")
     .eq("status", "live")
     .in("topic", topics)
     .limit(5000);
@@ -106,7 +115,26 @@ export async function GET(req: Request) {
   if (error) return NextResponse.json({ ok: false, error: error.message }, { status: 500, headers: NO_STORE });
 
   const size = wantFull ? FULL_SIZE : SAMPLE_SIZE;
-  const picked = shuffle([...(data ?? [])]).slice(0, size) as PublicQuestion[];
+  // A listening question goes out only with its clip's audio, and the
+  // questions of one clip stay together, so the clip is played once for them.
+  const clips = await voicedClips(sb);
+  type Row = { id: string; topic: string; question: string; options: string[]; clip_id: string | null };
+  const groups = new Map<string, Row[]>();
+  for (const r of (data ?? []) as Row[]) {
+    if (r.clip_id && !clips.has(r.clip_id)) continue;
+    const k = r.clip_id ?? r.id;
+    (groups.get(k) ?? groups.set(k, []).get(k)!).push(r);
+  }
+  const picked: PublicQuestion[] = [];
+  for (const g of shuffle([...groups.values()])) {
+    if (picked.length >= size) break;
+    for (const r of g) {
+      picked.push({
+        id: r.id, topic: r.topic, question: r.question, options: r.options,
+        clip: r.clip_id ? { id: r.clip_id, audio: clips.get(r.clip_id)! } : null,
+      });
+    }
+  }
   if (!picked.length) return NextResponse.json({ ok: false, error: "EMPTY" }, { status: 404, headers: NO_STORE });
 
   const token = signTest({ ids: picked.map((p) => p.id), test, topic, rank: forRank, full: wantFull, uid: me?.uid ?? null });
@@ -115,7 +143,7 @@ export async function GET(req: Request) {
       ok: true,
       token,
       full: wantFull,
-      questions: picked.map((p) => ({ id: p.id, topic: p.topic, question: p.question, options: p.options })),
+      questions: picked,
     },
     { headers: NO_STORE },
   );
@@ -135,7 +163,7 @@ export async function POST(req: Request) {
 
   const { data, error } = await sb
     .from("test_questions")
-    .select("id, test, topic, question, options, correct, explanation")
+    .select("id, test, topic, question, options, correct, explanation, clip_id")
     .in("id", test.ids);
   if (error) return NextResponse.json({ ok: false, error: error.message }, { status: 500, headers: NO_STORE });
   const rows = (data ?? []) as QuestionRow[];
@@ -163,6 +191,13 @@ export async function POST(req: Request) {
   // questions they got right.
   const reveal = !!owner?.full;
   const byId = new Map(rows.map((r) => [r.id, r]));
+  // A listening question's review carries what was said.
+  const transcripts = new Map<string, string>();
+  const clipIds = [...new Set(rows.map((r) => r.clip_id).filter((x): x is string => !!x))];
+  if (reveal && clipIds.length) {
+    const { data: cl } = await sb.from("test_clips").select("id, transcript").in("id", clipIds);
+    for (const c of (cl ?? []) as { id: string; transcript: string }[]) transcripts.set(c.id, c.transcript);
+  }
   return NextResponse.json(
     {
       ok: true,
@@ -174,7 +209,9 @@ export async function POST(req: Request) {
       review: reveal
         ? test.ids.map((id) => {
             const r = byId.get(id);
-            return r ? { correct: r.correct, explanation: r.explanation } : null;
+            return r
+              ? { correct: r.correct, explanation: r.explanation, transcript: r.clip_id ? transcripts.get(r.clip_id) ?? null : null }
+              : null;
           })
         : null,
     },
