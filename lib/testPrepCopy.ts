@@ -1,0 +1,205 @@
+// Copy for the test trainer (/test-prep), in its own file so the five
+// languages do not ride along in the site-wide dictionary. `{n}`, `{a}`,
+// `{s}` are filled by the page.
+
+export type TestPrepCopy = {
+  title: string;
+  lede: string;
+  disclaimer: string;
+  marlinsName: string;
+  marlinsDesc: string;
+  cesName: string;
+  cesDesc: string;
+  allTopics: string;
+  sample: string;
+  full: string;
+  fullLock: string;
+  signIn: string;
+  subscribe: string;
+  answered: string;
+  finish: string;
+  unanswered: string;
+  score: string;
+  marks: { excellent: string; good: string; fair: string; weak: string };
+  markNote: string;
+  right: string;
+  wrong: string;
+  skipped: string;
+  explanation: string;
+  teaserTitle: string;
+  teaserBody: string;
+  again: string;
+  history: string;
+  empty: string;
+  loading: string;
+  expired: string;
+  failed: string;
+};
+
+export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
+  en: {
+    title: "Marlins & CES practice tests",
+    lede: "Practise for the maritime English test and CES-style knowledge tests that crewing agencies ask for. Answer every question, then press “Check” — your score and mistakes appear at once.",
+    disclaimer: "Practice questions written by SeaJobs.pro in the format of the tests. They are not the official Marlins or CES questions, and the mark is a practice mark, not an official result.",
+    marlinsName: "Marlins (maritime English)",
+    marlinsDesc: "Grammar, maritime vocabulary, reading and radio communication (SMCP).",
+    cesName: "CES (professional knowledge)",
+    cesDesc: "COLREG, navigation, stability, safety, MARPOL, ISM/ISPS, engines and electrical.",
+    allTopics: "All topics",
+    sample: "Free practice — {n} questions",
+    full: "Full test — {n} questions",
+    fullLock: "The full test, the right answers and the explanations come with a subscription.",
+    signIn: "Sign in",
+    subscribe: "Subscribe",
+    answered: "Answered {a} of {n}",
+    finish: "Check my answers",
+    unanswered: "Some questions are not answered. Check anyway?",
+    score: "{s} of {n} correct",
+    marks: { excellent: "Excellent", good: "Good", fair: "Needs practice", weak: "Not ready yet" },
+    markNote: "Practice mark: 85%+ excellent, 70%+ good, 50%+ needs practice.",
+    right: "Correct",
+    wrong: "Wrong",
+    skipped: "No answer",
+    explanation: "Why",
+    teaserTitle: "See the right answers and why",
+    teaserBody: "With a subscription every question shows the correct answer and a short explanation, and the full 30-question tests open.",
+    again: "Take another test",
+    history: "Your last results",
+    empty: "Questions for this topic are being prepared. Try another topic.",
+    loading: "Loading…",
+    expired: "This test expired. Start a new one.",
+    failed: "Something went wrong. Try again.",
+  },
+  ru: {
+    title: "Тесты Marlins и CES — тренажёр",
+    lede: "Подготовка к тесту по морскому английскому и тестам на знания в формате CES, которые требуют крюинги. Ответьте на все вопросы и нажмите «Проверить» — оценка и ошибки появятся сразу.",
+    disclaimer: "Тренировочные вопросы составлены SeaJobs.pro в формате тестов. Это не официальные вопросы Marlins или CES, а оценка — тренировочная, не официальный результат.",
+    marlinsName: "Marlins (морской английский)",
+    marlinsDesc: "Грамматика, морская лексика, чтение и радиосвязь (SMCP).",
+    cesName: "CES (профессиональные знания)",
+    cesDesc: "МППСС, навигация, остойчивость, безопасность, MARPOL, ISM/ISPS, двигатели и электрика.",
+    allTopics: "Все темы",
+    sample: "Бесплатная тренировка — {n} вопросов",
+    full: "Полный тест — {n} вопросов",
+    fullLock: "Полный тест, правильные ответы и объяснения — с подпиской.",
+    signIn: "Войти",
+    subscribe: "Оформить подписку",
+    answered: "Отвечено {a} из {n}",
+    finish: "Проверить ответы",
+    unanswered: "Не на все вопросы есть ответ. Всё равно проверить?",
+    score: "{s} из {n} правильно",
+    marks: { excellent: "Отлично", good: "Хорошо", fair: "Нужно потренироваться", weak: "Пока не готовы" },
+    markNote: "Тренировочная оценка: от 85% — отлично, от 70% — хорошо, от 50% — нужно потренироваться.",
+    right: "Верно",
+    wrong: "Неверно",
+    skipped: "Нет ответа",
+    explanation: "Почему",
+    teaserTitle: "Посмотреть правильные ответы и объяснения",
+    teaserBody: "С подпиской у каждого вопроса видно правильный ответ и короткое объяснение, и открываются полные тесты на 30 вопросов.",
+    again: "Пройти ещё тест",
+    history: "Ваши последние результаты",
+    empty: "Вопросы по этой теме готовятся. Выберите другую тему.",
+    loading: "Загрузка…",
+    expired: "Время теста истекло. Начните новый.",
+    failed: "Что-то пошло не так. Попробуйте ещё раз.",
+  },
+  ua: {
+    title: "Тести Marlins і CES — тренажер",
+    lede: "Підготовка до тесту з морської англійської та тестів на знання у форматі CES, яких вимагають крюїнги. Дайте відповідь на всі питання й натисніть «Перевірити» — оцінка та помилки з’являться одразу.",
+    disclaimer: "Тренувальні питання складені SeaJobs.pro у форматі тестів. Це не офіційні питання Marlins або CES, а оцінка — тренувальна, не офіційний результат.",
+    marlinsName: "Marlins (морська англійська)",
+    marlinsDesc: "Граматика, морська лексика, читання та радіозв’язок (SMCP).",
+    cesName: "CES (професійні знання)",
+    cesDesc: "МППЗС, навігація, остійність, безпека, MARPOL, ISM/ISPS, двигуни та електрика.",
+    allTopics: "Усі теми",
+    sample: "Безкоштовне тренування — {n} питань",
+    full: "Повний тест — {n} питань",
+    fullLock: "Повний тест, правильні відповіді та пояснення — з підпискою.",
+    signIn: "Увійти",
+    subscribe: "Оформити підписку",
+    answered: "Відповідено {a} з {n}",
+    finish: "Перевірити відповіді",
+    unanswered: "Не на всі питання є відповідь. Все одно перевірити?",
+    score: "{s} з {n} правильно",
+    marks: { excellent: "Відмінно", good: "Добре", fair: "Треба потренуватися", weak: "Поки не готові" },
+    markNote: "Тренувальна оцінка: від 85% — відмінно, від 70% — добре, від 50% — треба потренуватися.",
+    right: "Правильно",
+    wrong: "Неправильно",
+    skipped: "Немає відповіді",
+    explanation: "Чому",
+    teaserTitle: "Побачити правильні відповіді та пояснення",
+    teaserBody: "З підпискою в кожного питання видно правильну відповідь і коротке пояснення, а також відкриваються повні тести на 30 питань.",
+    again: "Пройти ще тест",
+    history: "Ваші останні результати",
+    empty: "Питання з цієї теми готуються. Оберіть іншу тему.",
+    loading: "Завантаження…",
+    expired: "Час тесту минув. Почніть новий.",
+    failed: "Щось пішло не так. Спробуйте ще раз.",
+  },
+  pl: {
+    title: "Testy Marlins i CES — trening",
+    lede: "Przygotowanie do testu z angielskiego morskiego i testów wiedzy w formacie CES, których wymagają crewingi. Odpowiedz na wszystkie pytania i naciśnij „Sprawdź” — wynik i błędy pojawią się od razu.",
+    disclaimer: "Pytania treningowe przygotowane przez SeaJobs.pro w formacie testów. To nie są oficjalne pytania Marlins ani CES, a ocena jest treningowa, nie oficjalnym wynikiem.",
+    marlinsName: "Marlins (angielski morski)",
+    marlinsDesc: "Gramatyka, słownictwo morskie, czytanie i łączność radiowa (SMCP).",
+    cesName: "CES (wiedza zawodowa)",
+    cesDesc: "MPDM, nawigacja, stateczność, bezpieczeństwo, MARPOL, ISM/ISPS, silniki i elektryka.",
+    allTopics: "Wszystkie tematy",
+    sample: "Darmowy trening — {n} pytań",
+    full: "Pełny test — {n} pytań",
+    fullLock: "Pełny test, poprawne odpowiedzi i wyjaśnienia — z subskrypcją.",
+    signIn: "Zaloguj się",
+    subscribe: "Wykup subskrypcję",
+    answered: "Odpowiedziano {a} z {n}",
+    finish: "Sprawdź odpowiedzi",
+    unanswered: "Nie na wszystkie pytania jest odpowiedź. Sprawdzić mimo to?",
+    score: "{s} z {n} poprawnie",
+    marks: { excellent: "Świetnie", good: "Dobrze", fair: "Potrzeba treningu", weak: "Jeszcze nie gotowy" },
+    markNote: "Ocena treningowa: od 85% świetnie, od 70% dobrze, od 50% potrzeba treningu.",
+    right: "Dobrze",
+    wrong: "Źle",
+    skipped: "Brak odpowiedzi",
+    explanation: "Dlaczego",
+    teaserTitle: "Zobacz poprawne odpowiedzi i wyjaśnienia",
+    teaserBody: "Z subskrypcją każde pytanie pokazuje poprawną odpowiedź i krótkie wyjaśnienie, a pełne testy z 30 pytaniami są otwarte.",
+    again: "Zrób kolejny test",
+    history: "Twoje ostatnie wyniki",
+    empty: "Pytania z tego tematu są w przygotowaniu. Wybierz inny temat.",
+    loading: "Ładowanie…",
+    expired: "Czas testu minął. Zacznij nowy.",
+    failed: "Coś poszło nie tak. Spróbuj ponownie.",
+  },
+  ro: {
+    title: "Teste Marlins și CES — antrenament",
+    lede: "Pregătire pentru testul de engleză maritimă și testele de cunoștințe în format CES cerute de agențiile de crewing. Răspunde la toate întrebările și apasă „Verifică” — nota și greșelile apar imediat.",
+    disclaimer: "Întrebări de antrenament scrise de SeaJobs.pro în formatul testelor. Nu sunt întrebările oficiale Marlins sau CES, iar nota este de antrenament, nu un rezultat oficial.",
+    marlinsName: "Marlins (engleză maritimă)",
+    marlinsDesc: "Gramatică, vocabular maritim, citire și comunicații radio (SMCP).",
+    cesName: "CES (cunoștințe profesionale)",
+    cesDesc: "COLREG, navigație, stabilitate, siguranță, MARPOL, ISM/ISPS, motoare și electrică.",
+    allTopics: "Toate temele",
+    sample: "Antrenament gratuit — {n} întrebări",
+    full: "Test complet — {n} întrebări",
+    fullLock: "Testul complet, răspunsurile corecte și explicațiile vin cu abonamentul.",
+    signIn: "Autentificare",
+    subscribe: "Abonează-te",
+    answered: "Răspuns la {a} din {n}",
+    finish: "Verifică răspunsurile",
+    unanswered: "Nu ai răspuns la toate întrebările. Verifici oricum?",
+    score: "{s} din {n} corecte",
+    marks: { excellent: "Excelent", good: "Bine", fair: "Mai e nevoie de exercițiu", weak: "Încă nu ești pregătit" },
+    markNote: "Notă de antrenament: de la 85% excelent, de la 70% bine, de la 50% mai e nevoie de exercițiu.",
+    right: "Corect",
+    wrong: "Greșit",
+    skipped: "Fără răspuns",
+    explanation: "De ce",
+    teaserTitle: "Vezi răspunsurile corecte și explicațiile",
+    teaserBody: "Cu abonament, fiecare întrebare arată răspunsul corect și o scurtă explicație, iar testele complete de 30 de întrebări sunt deschise.",
+    again: "Încă un test",
+    history: "Ultimele tale rezultate",
+    empty: "Întrebările pentru această temă sunt în pregătire. Alege altă temă.",
+    loading: "Se încarcă…",
+    expired: "Timpul testului a expirat. Începe unul nou.",
+    failed: "Ceva n-a mers. Încearcă din nou.",
+  },
+};

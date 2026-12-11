@@ -8,7 +8,7 @@ import { Link, usePathname, useRouter } from "@/i18n/navigation";
 import {
   Anchor, LayoutDashboard, Users, Briefcase, MessageSquare,
   Newspaper, LogOut, Menu, X, ShieldCheck, Mail, Upload, Inbox, Send, Building2,
-  ClipboardList, FileText, Star,
+  ClipboardList, FileText, Star, GraduationCap,
 } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
 
@@ -24,6 +24,7 @@ const navItems = [
   { label: "CV requests", href: "/admin/service-requests", icon: ClipboardList },
   { label: "CV in Word", href: "/admin/cv-purchases", icon: FileText },
   { label: "Subscriptions", href: "/admin/subscriptions", icon: Star },
+  { label: "Test trainer", href: "/admin/test-prep", icon: GraduationCap },
   { label: "Forum",      href: "/admin/forum",       icon: MessageSquare },
   { label: "News",       href: "/admin/news",        icon: Newspaper },
   { label: "Email log",  href: "/admin/emails",      icon: Send },
