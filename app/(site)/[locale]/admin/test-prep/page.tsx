@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { GraduationCap, Sparkles, Check, EyeOff, Trash2, RefreshCw } from "lucide-react";
+import { GraduationCap, Sparkles, Check, EyeOff, Trash2, RefreshCw, Headphones } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
 
 // /admin/test-prep — the test trainer's question bank (lib/testPrep.ts,
@@ -13,7 +13,8 @@ type Q = {
   id: string; topic: string; level: string; question: string; options: string[];
   correct: number; explanation: string | null; status: Status; ranks: string[] | null; created_at: string;
 };
-type TopicRow = { key: string; test: "marlins" | "ces"; label: string };
+type TopicRow = { key: string; test: "marlins" | "ces"; label: string; listening?: boolean };
+type Clip = { id: string; title: string; transcript: string; audio: string | null; voicedAt: string | null; error: string | null; questions: number };
 
 const STATUS_RU: Record<Status, string> = { draft: "черновики", live: "опубликованы", off: "выключены" };
 const LETTERS = ["A", "B", "C", "D"];
@@ -34,6 +35,9 @@ export default function AdminTestPrep() {
   const [busy, setBusy] = useState<string | null>(null);
   const [msg, setMsg] = useState<string | null>(null);
   const [unavailable, setUnavailable] = useState(false);
+  const [clips, setClips] = useState<Clip[]>([]);
+  const [eleven, setEleven] = useState(false);
+  const [voiceMsg, setVoiceMsg] = useState<string | null>(null);
 
   const call = useCallback(async (method: "GET" | "POST", body?: unknown, qs = "") => {
     const { data: { session } } = await supabase.auth.getSession();
@@ -58,6 +62,8 @@ export default function AdminTestPrep() {
       setAttempts(j.attempts ?? 0);
       setMaxBatch(j.maxBatch ?? 20);
       setRankList(j.ranks ?? []);
+      setClips(j.clips ?? []);
+      setEleven(!!j.eleven);
       setPicked(new Set());
       // First visit: open the first topic.
       if (!t && j.topics?.[0]) {
@@ -95,6 +101,42 @@ export default function AdminTestPrep() {
     } finally { setBusy(null); }
   }
 
+  // Voice the next unvoiced clips (or one again) with ElevenLabs, on the server.
+  async function voice(clipId?: string) {
+    setBusy("voice");
+    setVoiceMsg(clipId ? "Переозвучиваем…" : "Озвучиваем, до 12 сцен за нажатие — это 1–3 минуты…");
+    try {
+      const j = await call("POST", { action: "voice", clipId });
+      setVoiceMsg(
+        `Озвучено: ${j.voiced}${j.failed ? `, ошибок: ${j.failed}` : ""}. Осталось без звука: ${j.left}.` +
+        (j.errors?.length ? ` ${j.errors[0]}` : ""),
+      );
+      await load(topic, status);
+    } catch (e) {
+      const m = e instanceof Error ? e.message : "error";
+      setVoiceMsg(m === "NO_KEY" ? "Нет ключа: добавьте ELEVENLABS_API_KEY в Vercel (Sensitive) и сделайте Redeploy." : `Ошибка: ${m}`);
+    } finally { setBusy(null); }
+  }
+
+  async function showVoices() {
+    setBusy("voices");
+    try {
+      const j = await call("POST", { action: "voices" });
+      const by = new Map<string, number>();
+      for (const v of j.voices as { accent: string; gender: string }[]) {
+        const k = `${v.accent || "без акцента"} ${v.gender === "female" ? "♀" : v.gender === "male" ? "♂" : ""}`.trim();
+        by.set(k, (by.get(k) ?? 0) + 1);
+      }
+      setVoiceMsg(`Голосов в аккаунте: ${j.voices.length}. ${[...by].map(([k, n]) => `${k}: ${n}`).join(" · ")}`);
+    } catch (e) {
+      const m = e instanceof Error ? e.message : "error";
+      setVoiceMsg(m === "NO_KEY" ? "Нет ключа: добавьте ELEVENLABS_API_KEY в Vercel (Sensitive) и сделайте Redeploy." : `Ошибка: ${m}`);
+    } finally { setBusy(null); }
+  }
+
+  const voicedCount = clips.filter((c) => c.audio).length;
+  const isListening = !!topics.find((t) => t.key === topic)?.listening;
+
   if (unavailable) {
     return <div className="p-6 text-sm text-mist">Таблицы тренажёра ещё не созданы: примените миграцию 20261212000000_test_prep.sql.</div>;
   }
@@ -129,9 +171,63 @@ export default function AdminTestPrep() {
         })}
       </div>
 
+      <div className="mt-6 rounded-2xl border border-white/10 bg-card p-5">
+        <h2 className="flex items-center gap-2 font-semibold text-white">
+          <Headphones size={17} className="text-brassInk" /> Аудирование (ElevenLabs)
+        </h2>
+        <p className="mt-1 text-sm text-mist">
+          Сцен: {clips.length}, озвучено: {voicedCount}. Вопросы сцены попадают в тест только когда у неё есть звук.
+          Голоса берутся из вашего аккаунта ElevenLabs по акценту и полу из сценария; голос с нужным акцентом
+          (индийский, филиппинский, славянский…) можно добавить из библиотеки ElevenLabs в «My voices».
+          {!eleven && " Ключ ещё не задан: ELEVENLABS_API_KEY в Vercel (Sensitive), затем Redeploy."}
+        </p>
+        <div className="mt-3 flex flex-wrap gap-2">
+          <button
+            onClick={() => void voice()} disabled={busy !== null || !eleven || voicedCount === clips.length}
+            className="flex items-center gap-1.5 rounded-xl bg-gradient-to-br from-brass to-brass2 px-3.5 py-2 text-sm font-bold text-[#061523] disabled:opacity-50"
+          >
+            <Headphones size={15} /> {busy === "voice" ? "Озвучиваем…" : `Озвучить (${clips.length - voicedCount} без звука)`}
+          </button>
+          <button onClick={() => void showVoices()} disabled={busy !== null || !eleven}
+            className="rounded-xl border border-white/15 px-3 py-2 text-xs text-foam disabled:opacity-50">
+            Какие голоса есть
+          </button>
+        </div>
+        {voiceMsg && <p className="mt-3 text-sm text-foam">{voiceMsg}</p>}
+        {clips.length > 0 && (
+          <details className="mt-3">
+            <summary className="cursor-pointer text-sm text-mist">Все сцены</summary>
+            <ol className="mt-2 space-y-2">
+              {clips.map((c) => (
+                <li key={c.id} className="rounded-xl border border-white/10 p-3">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="text-sm font-semibold text-white">{c.title}</span>
+                    <span className="text-xs text-mist">вопросов: {c.questions}</span>
+                    {c.audio
+                      ? <span className="text-xs text-teal">со звуком</span>
+                      : <span className="text-xs text-coral">без звука{c.error ? `: ${c.error}` : ""}</span>}
+                    {eleven && (
+                      <button onClick={() => void voice(c.id)} disabled={busy !== null}
+                        className="ml-auto rounded-lg border border-white/15 px-2 py-1 text-xs text-foam disabled:opacity-50">
+                        {c.audio ? "Переозвучить" : "Озвучить"}
+                      </button>
+                    )}
+                  </div>
+                  {c.audio && <audio controls preload="none" src={c.audio} className="mt-2 w-full" />}
+                  <p className="mt-2 whitespace-pre-line text-xs leading-relaxed text-mist">{c.transcript}</p>
+                </li>
+              ))}
+            </ol>
+          </details>
+        )}
+      </div>
+
       {topic && (
         <div className="mt-6 rounded-2xl border border-white/10 bg-card p-5">
-          <div className="flex flex-wrap items-center gap-2">
+          {isListening && (
+            <p className="mb-3 text-sm text-mist">Вопросы аудирования пишутся вместе со сценой, а не генератором — озвучивайте сцены в блоке выше.</p>
+          )}
+          <div className={`flex flex-wrap items-center gap-2 ${isListening ? "hidden" : ""}`}>
             <span className="text-sm text-mist">Написать новых:</span>
             <input
               type="number" min={1} max={maxBatch} value={count}

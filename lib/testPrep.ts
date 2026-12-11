@@ -18,7 +18,14 @@ export const FULL_SIZE = 30;
 const TOKEN_TTL_MS = 3 * 60 * 60 * 1000;
 
 /** What the browser receives: never the answer. */
-export type PublicQuestion = { id: string; topic: string; question: string; options: string[] };
+export type PublicQuestion = {
+  id: string;
+  topic: string;
+  question: string;
+  options: string[];
+  /** A listening question: the clip it is about (its audio is public). */
+  clip?: { id: string; audio: string } | null;
+};
 
 export type QuestionRow = {
   id: string;
@@ -28,6 +35,7 @@ export type QuestionRow = {
   options: string[];
   correct: number;
   explanation: string | null;
+  clip_id?: string | null;
 };
 
 /* ── The signed token ──────────────────────────────────────────────────── */

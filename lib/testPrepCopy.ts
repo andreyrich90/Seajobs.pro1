@@ -32,6 +32,11 @@ export type TestPrepCopy = {
   wrong: string;
   skipped: string;
   explanation: string;
+  /** Listening: the player before a clip's questions. */
+  listen: string;
+  playsLeft: string;
+  noPlays: string;
+  transcript: string;
   resultTitle: string;
   passed: string;
   notPassed: string;
@@ -57,7 +62,7 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     lede: "Practise for the maritime English test and CES-style knowledge tests that crewing agencies ask for. Answer every question, then press “Check” — your score and mistakes appear at once.",
     disclaimer: "Practice questions written by SeaJobs.pro in the format of the tests. They are not the official Marlins or CES questions, and the mark is a practice mark, not an official result.",
     marlinsName: "Marlins (maritime English)",
-    marlinsDesc: "Grammar, maritime vocabulary, reading and radio communication (SMCP).",
+    marlinsDesc: "Grammar, maritime vocabulary, reading, listening and radio communication (SMCP).",
     cesName: "CES (professional knowledge)",
     cesDesc: "By rank, from OS to Master and Chief Engineer, and the cook: COLREG, navigation, cargo, stability, GMDSS, safety, first aid, MARPOL, ISM/ISPS, engines, electrical, galley.",
     allTopics: "All topics",
@@ -82,6 +87,10 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     wrong: "Wrong",
     skipped: "No answer",
     explanation: "Why",
+    listen: "Listen to the recording",
+    playsLeft: "plays left: {n}",
+    noPlays: "You have heard it twice — answer from memory, as in the real test.",
+    transcript: "What was said",
     resultTitle: "Test result",
     passed: "PASSED",
     notPassed: "NOT PASSED",
@@ -105,7 +114,7 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     lede: "Подготовка к тесту по морскому английскому и тестам на знания в формате CES, которые требуют крюинги. Ответьте на все вопросы и нажмите «Проверить» — оценка и ошибки появятся сразу.",
     disclaimer: "Тренировочные вопросы составлены SeaJobs.pro в формате тестов. Это не официальные вопросы Marlins или CES, а оценка — тренировочная, не официальный результат.",
     marlinsName: "Marlins (морской английский)",
-    marlinsDesc: "Грамматика, морская лексика, чтение и радиосвязь (SMCP).",
+    marlinsDesc: "Грамматика, морская лексика, чтение, аудирование и радиосвязь (SMCP).",
     cesName: "CES (профессиональные знания)",
     cesDesc: "По должностям — от матроса до капитана и стармеха, и для повара: МППСС, навигация, груз, остойчивость, ГМССБ, безопасность, медпомощь, MARPOL, ISM/ISPS, двигатели, электрика, камбуз.",
     allTopics: "Все темы",
@@ -130,6 +139,10 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     wrong: "Неверно",
     skipped: "Нет ответа",
     explanation: "Почему",
+    listen: "Прослушайте запись",
+    playsLeft: "осталось прослушиваний: {n}",
+    noPlays: "Запись прослушана дважды — отвечайте по памяти, как на настоящем тесте.",
+    transcript: "Что звучало",
     resultTitle: "Результат теста",
     passed: "СДАН",
     notPassed: "НЕ СДАН",
@@ -153,7 +166,7 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     lede: "Підготовка до тесту з морської англійської та тестів на знання у форматі CES, яких вимагають крюїнги. Дайте відповідь на всі питання й натисніть «Перевірити» — оцінка та помилки з’являться одразу.",
     disclaimer: "Тренувальні питання складені SeaJobs.pro у форматі тестів. Це не офіційні питання Marlins або CES, а оцінка — тренувальна, не офіційний результат.",
     marlinsName: "Marlins (морська англійська)",
-    marlinsDesc: "Граматика, морська лексика, читання та радіозв’язок (SMCP).",
+    marlinsDesc: "Граматика, морська лексика, читання, аудіювання та радіозв’язок (SMCP).",
     cesName: "CES (професійні знання)",
     cesDesc: "За посадами — від матроса до капітана і стармеха, і для кока: МППЗС, навігація, вантаж, остійність, ГМЗЛБ, безпека, медична допомога, MARPOL, ISM/ISPS, двигуни, електрика, камбуз.",
     allTopics: "Усі теми",
@@ -178,6 +191,10 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     wrong: "Неправильно",
     skipped: "Немає відповіді",
     explanation: "Чому",
+    listen: "Прослухайте запис",
+    playsLeft: "залишилось прослуховувань: {n}",
+    noPlays: "Запис прослухано двічі — відповідайте з пам'яті, як на справжньому тесті.",
+    transcript: "Що звучало",
     resultTitle: "Результат тесту",
     passed: "СКЛАДЕНО",
     notPassed: "НЕ СКЛАДЕНО",
@@ -201,7 +218,7 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     lede: "Przygotowanie do testu z angielskiego morskiego i testów wiedzy w formacie CES, których wymagają crewingi. Odpowiedz na wszystkie pytania i naciśnij „Sprawdź” — wynik i błędy pojawią się od razu.",
     disclaimer: "Pytania treningowe przygotowane przez SeaJobs.pro w formacie testów. To nie są oficjalne pytania Marlins ani CES, a ocena jest treningowa, nie oficjalnym wynikiem.",
     marlinsName: "Marlins (angielski morski)",
-    marlinsDesc: "Gramatyka, słownictwo morskie, czytanie i łączność radiowa (SMCP).",
+    marlinsDesc: "Gramatyka, słownictwo morskie, czytanie, słuchanie i łączność radiowa (SMCP).",
     cesName: "CES (wiedza zawodowa)",
     cesDesc: "Według stanowisk — od marynarza po kapitana i starszego mechanika, także dla kucharza: MPDM, nawigacja, ładunek, stateczność, GMDSS, bezpieczeństwo, pierwsza pomoc, MARPOL, ISM/ISPS, silniki, elektryka, kuchnia.",
     allTopics: "Wszystkie tematy",
@@ -226,6 +243,10 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     wrong: "Źle",
     skipped: "Brak odpowiedzi",
     explanation: "Dlaczego",
+    listen: "Posłuchaj nagrania",
+    playsLeft: "pozostało odtworzeń: {n}",
+    noPlays: "Nagranie odtworzono dwa razy — odpowiadaj z pamięci, jak na prawdziwym teście.",
+    transcript: "Co było powiedziane",
     resultTitle: "Wynik testu",
     passed: "ZALICZONY",
     notPassed: "NIEZALICZONY",
@@ -249,7 +270,7 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     lede: "Pregătire pentru testul de engleză maritimă și testele de cunoștințe în format CES cerute de agențiile de crewing. Răspunde la toate întrebările și apasă „Verifică” — nota și greșelile apar imediat.",
     disclaimer: "Întrebări de antrenament scrise de SeaJobs.pro în formatul testelor. Nu sunt întrebările oficiale Marlins sau CES, iar nota este de antrenament, nu un rezultat oficial.",
     marlinsName: "Marlins (engleză maritimă)",
-    marlinsDesc: "Gramatică, vocabular maritim, citire și comunicații radio (SMCP).",
+    marlinsDesc: "Gramatică, vocabular maritim, citire, ascultare și comunicații radio (SMCP).",
     cesName: "CES (cunoștințe profesionale)",
     cesDesc: "Pe funcții — de la marinar la comandant și șef mecanic, și pentru bucătar: COLREG, navigație, marfă, stabilitate, GMDSS, siguranță, prim ajutor, MARPOL, ISM/ISPS, motoare, electrică, bucătărie.",
     allTopics: "Toate temele",
@@ -274,6 +295,10 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     wrong: "Greșit",
     skipped: "Fără răspuns",
     explanation: "De ce",
+    listen: "Ascultați înregistrarea",
+    playsLeft: "ascultări rămase: {n}",
+    noPlays: "Ați ascultat de două ori — răspundeți din memorie, ca la testul real.",
+    transcript: "Ce s-a spus",
     resultTitle: "Rezultatul testului",
     passed: "PROMOVAT",
     notPassed: "NEPROMOVAT",
