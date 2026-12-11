@@ -17,6 +17,8 @@ export const dynamic = "force-dynamic";
 //
 //   GET ?topics=1                     — live questions per topic.
 //   GET ?history=1                    — the caller's last attempts (signed in).
+//   GET ?progress=1                   — a signed-in reader's share of right
+//                                       answers per topic over recent attempts.
 //   GET ?mistakes=1                   — a subscriber's "work on mistakes": up
 //                                       to 30 questions whose latest answer in
 //                                       their recent attempts was wrong.
@@ -74,6 +76,8 @@ function ipHash(req: Request): string {
 const REPORTS_PER_HOUR = 5;
 /** "Work on mistakes" looks this many attempts back. */
 const MISTAKE_ATTEMPTS = 20;
+/** Progress per topic looks this many attempts back. */
+const PROGRESS_ATTEMPTS = 50;
 
 export async function GET(req: Request) {
   const sb = db();
@@ -110,6 +114,39 @@ export async function GET(req: Request) {
       .order("created_at", { ascending: false })
       .limit(10);
     return NextResponse.json({ ok: true, attempts: data ?? [] }, { headers: NO_STORE });
+  }
+
+  if (q.get("progress")) {
+    const me = await caller(sb, req);
+    if (!me) return NextResponse.json({ ok: true, topics: [] }, { headers: NO_STORE });
+    const { data: attempts } = await sb
+      .from("test_attempts")
+      .select("question_ids, answers")
+      .eq("seafarer_id", me.uid)
+      .order("created_at", { ascending: false })
+      .limit(PROGRESS_ATTEMPTS);
+    // Each question counted once, by its latest answer.
+    const latest = new Map<string, number>();
+    for (const a of (attempts ?? []) as { question_ids: string[]; answers: number[] }[]) {
+      a.question_ids.forEach((id, i) => { if (!latest.has(id)) latest.set(id, a.answers?.[i] ?? -1); });
+    }
+    if (!latest.size) return NextResponse.json({ ok: true, topics: [] }, { headers: NO_STORE });
+    const ids = [...latest.keys()];
+    const rows: { id: string; topic: string; correct: number }[] = [];
+    for (let i = 0; i < ids.length; i += 300) {
+      const { data } = await sb.from("test_questions").select("id, topic, correct").in("id", ids.slice(i, i + 300));
+      rows.push(...((data ?? []) as typeof rows));
+    }
+    const by = new Map<string, { answered: number; right: number }>();
+    for (const r of rows) {
+      const t = by.get(r.topic) ?? { answered: 0, right: 0 };
+      t.answered++;
+      if (latest.get(r.id) === r.correct) t.right++;
+      by.set(r.topic, t);
+    }
+    const topics = [...by].map(([topic, t]) => ({ topic, ...t, pct: Math.round((100 * t.right) / t.answered) }))
+      .sort((a, b) => a.pct - b.pct);
+    return NextResponse.json({ ok: true, topics }, { headers: NO_STORE });
   }
 
   if (q.get("mistakes")) {

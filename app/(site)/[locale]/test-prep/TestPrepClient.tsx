@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import NextLink from "next/link";
 import { Link } from "@/i18n/navigation";
-import { GraduationCap, CheckCircle2, XCircle, MinusCircle, Lock, RotateCcw, ArrowRight, Headphones, Play, Pause, Flag } from "lucide-react";
+import { GraduationCap, CheckCircle2, XCircle, MinusCircle, Lock, RotateCcw, ArrowRight, Headphones, Play, Pause, Flag, Timer, TrendingUp } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { supabase } from "@/lib/supabase/client";
@@ -25,6 +25,8 @@ type Attempt = { id: string; test: string; topic: string | null; rank?: string |
 const LETTERS = ["A", "B", "C", "D"];
 /** As in the real test: a recording may be played twice. Presentation only — the file is public. */
 const MAX_PLAYS = 2;
+/** Exam mode: the time allowed per question, as on a timed test. */
+const EXAM_SECONDS_PER_QUESTION = 90;
 
 /** The player before a listening clip's questions: two plays while the test runs, free once it is checked. */
 function ClipPlayer({ audio, done, c }: { audio: string; done: boolean; c: TestPrepCopy }) {
@@ -141,6 +143,12 @@ export default function TestPrepClient({
   const [full, setFull] = useState(false);
   const [signedIn, setSignedIn] = useState(false);
   const [history, setHistory] = useState<Attempt[]>([]);
+  // Right answers per topic over the reader's recent attempts (signed in).
+  const [progress, setProgress] = useState<{ topic: string; answered: number; right: number; pct: number }[]>([]);
+  // Exam mode: a countdown, and the test is checked when it runs out.
+  const [exam, setExam] = useState(false);
+  const [deadline, setDeadline] = useState(0);
+  const [now, setNow] = useState(0);
 
   const [questions, setQuestions] = useState<Question[] | null>(null);
   const [token, setToken] = useState("");
@@ -154,14 +162,18 @@ export default function TestPrepClient({
 
   const loadMeta = useCallback(async (forRank: string | null = null) => {
     const h = await authHeaders();
-    const [t, hist] = await Promise.all([
+    const [t, hist, prog] = await Promise.all([
       fetch(`/api/test-prep?topics=1${forRank ? `&rank=${forRank}` : ""}`, { headers: h, cache: "no-store" }).then((r) => r.json()).catch(() => null),
       h.Authorization
         ? fetch("/api/test-prep?history=1", { headers: h, cache: "no-store" }).then((r) => r.json()).catch(() => null)
         : Promise.resolve(null),
+      h.Authorization
+        ? fetch("/api/test-prep?progress=1", { headers: h, cache: "no-store" }).then((r) => r.json()).catch(() => null)
+        : Promise.resolve(null),
     ]);
     if (t?.ok) { setCounts(t.counts ?? {}); setFull(!!t.full); setSignedIn(!!t.signedIn); }
     if (hist?.ok) setHistory(hist.attempts ?? []);
+    if (prog?.ok) setProgress(prog.topics ?? []);
   }, []);
 
   useEffect(() => { void loadMeta(rank); }, [loadMeta, rank]);
@@ -204,6 +216,7 @@ export default function TestPrepClient({
       if (!j.ok) { setError(j.error === "EMPTY" ? c.empty : j.error === "NO_MISTAKES" ? c.noMistakes : c.failed); return; }
       setQuestions(j.questions);
       setStartedAt(Date.now());
+      setDeadline(exam ? Date.now() + j.questions.length * EXAM_SECONDS_PER_QUESTION * 1000 : 0);
       setToken(j.token);
       setAnswers(new Array(j.questions.length).fill(null));
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -212,9 +225,9 @@ export default function TestPrepClient({
     } finally { setBusy(false); }
   }
 
-  async function check() {
+  async function check(timeUp = false) {
     if (!questions) return;
-    if (answers.some((a) => a === null) && !confirm(c.unanswered)) return;
+    if (!timeUp && answers.some((a) => a === null) && !confirm(c.unanswered)) return;
     setBusy(true); setError(null);
     try {
       const res = await fetch("/api/test-prep", {
@@ -241,7 +254,20 @@ export default function TestPrepClient({
     } catch { /* only a statistic */ }
   }
 
+  // The exam clock: ticks while a timed test runs and checks it at zero.
+  useEffect(() => {
+    if (!deadline || result || !questions) return;
+    const id = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(id);
+  }, [deadline, result, questions]);
+  const left = deadline && !result ? Math.max(0, Math.round((deadline - (now || Date.now())) / 1000)) : null;
+  useEffect(() => {
+    if (left === 0 && questions && !result && !busy) void check(true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [left]);
+
   function reset() {
+    setDeadline(0);
     setQuestions(null); setResult(null); setAnswers([]); setToken(""); setError(null);
   }
 
@@ -346,6 +372,10 @@ export default function TestPrepClient({
                 </span>
               )}
             </div>
+            <label className="mt-3 flex cursor-pointer items-center gap-2 text-sm text-mist">
+              <input type="checkbox" checked={exam} onChange={(e) => setExam(e.target.checked)} />
+              <Timer size={14} className="text-brassInk" /> {fill(c.examMode, { s: EXAM_SECONDS_PER_QUESTION })}
+            </label>
             {!full && (
               <p className="mt-3 text-sm text-mist">
                 {c.fullLock}{" "}
@@ -372,6 +402,38 @@ export default function TestPrepClient({
 
             {history.length > 0 && (
               <div className="mt-8">
+                {progress.length > 0 && (
+                  <div className="mb-4 rounded-xl border border-white/10 bg-card p-4">
+                    <p className="flex items-center gap-2 text-sm font-semibold text-foam"><TrendingUp size={15} className="text-brassInk" /> {c.progress}</p>
+                    <p className="mt-1 text-xs text-mist">{c.progressNote}</p>
+                    <ul className="mt-3 space-y-2">
+                      {progress.map((p) => {
+                        const t = topics.find((x) => x.key === p.topic);
+                        return (
+                          <li key={p.topic}>
+                            <div className="flex items-center justify-between gap-2 text-sm">
+                              <span className="text-foam">{t ? `${t.test === "marlins" ? "Marlins" : "CES"} · ${t.label}` : p.topic}</span>
+                              <span className="flex items-center gap-2 text-xs text-mist">
+                                {p.right}/{p.answered} · <b style={{ color: tone(p.pct) }}>{p.pct}%</b>
+                                {t && p.pct < PASS_PERCENT && (
+                                  <button
+                                    onClick={() => { setTest(t.test); setTopic(t.key); window.scrollTo({ top: 0, behavior: "smooth" }); }}
+                                    className="font-semibold text-brassInk hover:text-brass"
+                                  >
+                                    {c.train} →
+                                  </button>
+                                )}
+                              </span>
+                            </div>
+                            <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-white/10">
+                              <div className="h-full" style={{ width: `${p.pct}%`, background: tone(p.pct) }} />
+                            </div>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
+                )}
                 {/* Work on mistakes: the questions whose latest answer was wrong. */}
                 <div className="mb-4 rounded-xl border border-white/10 bg-card p-4">
                   <p className="flex items-center gap-2 text-sm font-semibold text-foam"><RotateCcw size={15} className="text-brassInk" /> {c.mistakes}</p>
@@ -498,6 +560,12 @@ export default function TestPrepClient({
         {questions && (
           <>
             {!result && <p className="mt-6 text-sm text-mist">{fill(c.answered, { a: answered, n: questions.length })}</p>}
+            {left !== null && (
+              <div className={`sticky top-2 z-20 mt-3 flex items-center justify-between rounded-xl border px-4 py-2 text-sm font-semibold backdrop-blur ${left < 60 ? "border-coral/50 bg-coral/15 text-coral" : "border-white/10 bg-navy2/90 text-foam"}`}>
+                <span className="flex items-center gap-2"><Timer size={15} /> {c.timeLeft}</span>
+                <span className="font-display text-lg tabular-nums">{Math.floor(left / 60)}:{String(left % 60).padStart(2, "0")}</span>
+              </div>
+            )}
             <ol className="mt-4 space-y-4">
               {questions.map((q, i) => {
                 const mine = answers[i];
