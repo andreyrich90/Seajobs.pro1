@@ -30,6 +30,8 @@ export const rankLocal = (rank: RankKey, lang: Lang) => {
   const r = RANKS.find((x) => x.key === rank)!;
   return r.label[lang] ?? r.label.en;
 };
+/** The local name without a trailing English code ("Матрос 1 кл. (AB)" → "Матрос 1 кл."), for titles that already carry it. */
+export const rankLocalShort = (rank: RankKey, lang: Lang) => rankLocal(rank, lang).replace(/\s*\([^)]*\)\s*$/, "") || rankLocal(rank, lang);
 
 type Copy = {
   marlinsTitle: string; marlinsH1: string; marlinsLede: string;

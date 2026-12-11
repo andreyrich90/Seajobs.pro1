@@ -17,6 +17,9 @@ export const dynamic = "force-dynamic";
 //
 //   GET ?topics=1                     — live questions per topic.
 //   GET ?history=1                    — the caller's last attempts (signed in).
+//   GET ?mistakes=1                   — a subscriber's "work on mistakes": up
+//                                       to 30 questions whose latest answer in
+//                                       their recent attempts was wrong.
 //   GET ?test=&topic=&rank=&full=0|1  — a test: questions without answers and
 //                                       a signed token. A sample (10) is open
 //                                       to anyone; a full test (30) needs a
@@ -69,6 +72,8 @@ function ipHash(req: Request): string {
   return createHash("sha256").update(`test-report:${process.env.CRON_SECRET ?? ""}:${ip}`).digest("hex").slice(0, 32);
 }
 const REPORTS_PER_HOUR = 5;
+/** "Work on mistakes" looks this many attempts back. */
+const MISTAKE_ATTEMPTS = 20;
 
 export async function GET(req: Request) {
   const sb = db();
@@ -105,6 +110,46 @@ export async function GET(req: Request) {
       .order("created_at", { ascending: false })
       .limit(10);
     return NextResponse.json({ ok: true, attempts: data ?? [] }, { headers: NO_STORE });
+  }
+
+  if (q.get("mistakes")) {
+    const me = await caller(sb, req);
+    if (!me) return NextResponse.json({ ok: false, error: "SIGN_IN" }, { status: 401, headers: NO_STORE });
+    if (!me.full) return NextResponse.json({ ok: false, error: "SUBSCRIPTION_REQUIRED" }, { status: 403, headers: NO_STORE });
+    const { data: attempts } = await sb
+      .from("test_attempts")
+      .select("question_ids, answers")
+      .eq("seafarer_id", me.uid)
+      .order("created_at", { ascending: false })
+      .limit(MISTAKE_ATTEMPTS);
+    // The latest answer to each question: answered right later means learnt.
+    const latest = new Map<string, number>();
+    for (const a of (attempts ?? []) as { question_ids: string[]; answers: number[] }[]) {
+      a.question_ids.forEach((id, i) => { if (!latest.has(id)) latest.set(id, a.answers?.[i] ?? -1); });
+    }
+    if (!latest.size) return NextResponse.json({ ok: false, error: "NO_MISTAKES" }, { status: 404, headers: NO_STORE });
+    const { data: rows } = await sb
+      .from("test_questions")
+      .select("id, test, topic, question, options, correct, clip_id")
+      .eq("status", "live")
+      .in("id", [...latest.keys()]);
+    const clips = await voicedClips(sb);
+    type MRow = { id: string; test: TestKind; topic: string; question: string; options: string[]; correct: number; clip_id: string | null };
+    const wrong = ((rows ?? []) as MRow[]).filter((r) => latest.get(r.id) !== r.correct && (!r.clip_id || clips.has(r.clip_id)));
+    if (!wrong.length) return NextResponse.json({ ok: false, error: "NO_MISTAKES" }, { status: 404, headers: NO_STORE });
+    const picked = shuffle(wrong).slice(0, FULL_SIZE).sort((a, b) => (a.clip_id ?? a.id).localeCompare(b.clip_id ?? b.id));
+    const kind: TestKind = picked.filter((r) => r.test === "ces").length > picked.length / 2 ? "ces" : "marlins";
+    const { data: run } = await sb.from("test_runs")
+      .insert({ test: kind, full_test: true, signed_in: true, total: picked.length, locale: LOCALES.has(q.get("locale") ?? "") ? q.get("locale") : null, source: "mistakes" })
+      .select("id").maybeSingle();
+    const token = signTest({ ids: picked.map((r) => r.id), test: kind, topic: null, rank: null, full: true, uid: me.uid, run: run?.id ?? null });
+    return NextResponse.json({
+      ok: true, token, full: true, mistakes: true,
+      questions: picked.map((r) => ({
+        id: r.id, topic: r.topic, question: r.question, options: r.options,
+        clip: r.clip_id ? { id: r.clip_id, audio: clips.get(r.clip_id)! } : null,
+      })),
+    }, { headers: NO_STORE });
   }
 
   const test = q.get("test") as TestKind;

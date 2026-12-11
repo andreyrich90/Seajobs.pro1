@@ -38,6 +38,12 @@ export type TestPrepCopy = {
   noPlays: string;
   transcript: string;
   /** "Report a mistake" under a question. */
+  /** Work on mistakes (subscribers). */
+  mistakes: string;
+  mistakesNote: string;
+  mistakesBtn: string;
+  mistakesLock: string;
+  noMistakes: string;
   report: string;
   reportPlaceholder: string;
   reportSend: string;
@@ -97,6 +103,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "plays left: {n}",
     noPlays: "You have heard it twice — answer from memory, as in the real test.",
     transcript: "What was said",
+    mistakes: "Work on your mistakes",
+    mistakesNote: "A test made only of the questions you last answered wrong in your recent tests — until you get them right.",
+    mistakesBtn: "Start",
+    mistakesLock: "Comes with a subscription.",
+    noMistakes: "No mistakes to work on — every question you took was answered right the last time.",
     report: "Report a mistake",
     reportPlaceholder: "What is wrong with this question or its answer?",
     reportSend: "Send",
@@ -154,6 +165,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "осталось прослушиваний: {n}",
     noPlays: "Запись прослушана дважды — отвечайте по памяти, как на настоящем тесте.",
     transcript: "Что звучало",
+    mistakes: "Работа над ошибками",
+    mistakesNote: "Тест только из тех вопросов, на которые вы в последний раз ответили неверно, — пока не ответите правильно.",
+    mistakesBtn: "Начать",
+    mistakesLock: "Доступно с подпиской.",
+    noMistakes: "Ошибок для работы нет — на все пройденные вопросы последний ответ был верным.",
     report: "Сообщить об ошибке",
     reportPlaceholder: "Что не так с вопросом или ответом?",
     reportSend: "Отправить",
@@ -211,6 +227,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "залишилось прослуховувань: {n}",
     noPlays: "Запис прослухано двічі — відповідайте з пам'яті, як на справжньому тесті.",
     transcript: "Що звучало",
+    mistakes: "Робота над помилками",
+    mistakesNote: "Тест лише з тих питань, на які ви востаннє відповіли неправильно, — доки не відповісте правильно.",
+    mistakesBtn: "Почати",
+    mistakesLock: "Доступно з підпискою.",
+    noMistakes: "Помилок для роботи немає — на всі пройдені питання остання відповідь була правильною.",
     report: "Повідомити про помилку",
     reportPlaceholder: "Що не так із питанням або відповіддю?",
     reportSend: "Надіслати",
@@ -268,6 +289,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "pozostało odtworzeń: {n}",
     noPlays: "Nagranie odtworzono dwa razy — odpowiadaj z pamięci, jak na prawdziwym teście.",
     transcript: "Co było powiedziane",
+    mistakes: "Praca nad błędami",
+    mistakesNote: "Test tylko z pytań, na które ostatnio odpowiedziałeś źle — aż odpowiesz dobrze.",
+    mistakesBtn: "Zacznij",
+    mistakesLock: "Dostępne z subskrypcją.",
+    noMistakes: "Brak błędów do poprawy — ostatnia odpowiedź na każde pytanie była poprawna.",
     report: "Zgłoś błąd",
     reportPlaceholder: "Co jest nie tak z pytaniem lub odpowiedzią?",
     reportSend: "Wyślij",
@@ -325,6 +351,11 @@ export const TEST_PREP_COPY: Record<string, TestPrepCopy> = {
     playsLeft: "ascultări rămase: {n}",
     noPlays: "Ați ascultat de două ori — răspundeți din memorie, ca la testul real.",
     transcript: "Ce s-a spus",
+    mistakes: "Lucrul pe greșeli",
+    mistakesNote: "Un test doar din întrebările la care ați răspuns greșit ultima dată — până le răspundeți corect.",
+    mistakesBtn: "Începe",
+    mistakesLock: "Disponibil cu abonament.",
+    noMistakes: "Nu sunt greșeli de lucrat — ultimul răspuns la fiecare întrebare a fost corect.",
     report: "Raportează o greșeală",
     reportPlaceholder: "Ce nu este în regulă cu întrebarea sau răspunsul?",
     reportSend: "Trimite",
