@@ -1,6 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { dispatchJobAlerts } from "@/lib/jobAlerts";
-import { postVacancyToChannel } from "@/lib/telegramFeed";
 
 // The publish queue for vacancies the Telegram collector finds.
 //
@@ -235,12 +234,7 @@ export async function releaseDue(admin: Db, now = new Date(), limit = 20): Promi
       } catch (e) {
         entry.alertsError = e instanceof Error ? e.message : String(e);
       }
-      // Best-effort, as at import: the hourly sweeper retries what fails here.
-      try {
-        entry.channel = await postVacancyToChannel(admin, row.id);
-      } catch (e) {
-        entry.channelError = e instanceof Error ? e.message : String(e);
-      }
+      // The channel picks it up in its next digest (api/cron/telegram-channel).
     }
     details.push(entry);
   }

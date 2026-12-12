@@ -196,6 +196,8 @@ export const TG_COPY: Record<TgLang, {
   perDay: string;
   from: string;
   upTo: string;
+  digest: string;
+  allJobs: string;
 }> = {
   en: {
     linked: "✅ Telegram connected.",
@@ -210,6 +212,7 @@ export const TG_COPY: Record<TgLang, {
     why: "You get this because of your job alert on SeaJobs.pro. /stop to turn it off.",
     rank: "Rank", vessel: "Vessel", salary: "Salary", contract: "Contract", joining: "Joining",
     asap: "ASAP", perMonth: "per month", perDay: "per day", from: "from", upTo: "up to",
+    digest: "New vacancies", allJobs: "All vacancies",
   },
   ru: {
     linked: "✅ Telegram подключён.",
@@ -224,6 +227,7 @@ export const TG_COPY: Record<TgLang, {
     why: "Это уведомление по вашей подписке на SeaJobs.pro. Отключить — /stop.",
     rank: "Должность", vessel: "Тип судна", salary: "Зарплата", contract: "Контракт", joining: "Посадка",
     asap: "ASAP", perMonth: "в месяц", perDay: "в сутки", from: "от", upTo: "до",
+    digest: "Новые вакансии", allJobs: "Все вакансии",
   },
   ua: {
     linked: "✅ Telegram підключено.",
@@ -238,6 +242,7 @@ export const TG_COPY: Record<TgLang, {
     why: "Це сповіщення за вашою підпискою на SeaJobs.pro. Вимкнути — /stop.",
     rank: "Посада", vessel: "Тип судна", salary: "Зарплата", contract: "Контракт", joining: "Посадка",
     asap: "ASAP", perMonth: "на місяць", perDay: "на добу", from: "від", upTo: "до",
+    digest: "Нові вакансії", allJobs: "Усі вакансії",
   },
   pl: {
     linked: "✅ Telegram połączony.",
@@ -252,6 +257,7 @@ export const TG_COPY: Record<TgLang, {
     why: "To powiadomienie z Twojej subskrypcji na SeaJobs.pro. Wyłączenie — /stop.",
     rank: "Stanowisko", vessel: "Typ statku", salary: "Stawka", contract: "Kontrakt", joining: "Zaokrętowanie",
     asap: "ASAP", perMonth: "miesięcznie", perDay: "dziennie", from: "od", upTo: "do",
+    digest: "Nowe oferty", allJobs: "Wszystkie oferty",
   },
   ro: {
     linked: "✅ Telegram conectat.",
@@ -266,6 +272,7 @@ export const TG_COPY: Record<TgLang, {
     why: "Primești asta datorită abonării tale pe SeaJobs.pro. Dezactivare — /stop.",
     rank: "Funcție", vessel: "Tip navă", salary: "Salariu", contract: "Contract", joining: "Îmbarcare",
     asap: "ASAP", perMonth: "pe lună", perDay: "pe zi", from: "de la", upTo: "până la",
+    digest: "Posturi noi", allJobs: "Toate posturile",
   },
 };
 
@@ -301,6 +308,7 @@ function money(v: TgVacancy, c: (typeof TG_COPY)[TgLang]): string | null {
   const n = (x: number) => x.toLocaleString("en-US").replace(/,/g, " ");
   if (v.salary_from && v.salary_to && v.salary_from !== v.salary_to)
     return `${n(v.salary_from)}–${n(v.salary_to)} ${cur} ${per}`;
+  if (v.salary_from && v.salary_from === v.salary_to) return `${n(v.salary_from)} ${cur} ${per}`;
   if (v.salary_from) return `${c.from} ${n(v.salary_from)} ${cur} ${per}`;
   if (v.salary_to) return `${c.upTo} ${n(v.salary_to)} ${cur} ${per}`;
   return null;
@@ -354,8 +362,7 @@ export function channelMessage(v: TgVacancy, lang: TgLang): string {
   const company = v.companies?.name?.trim();
   // Hashtags let people filter a busy channel by rank or fleet, which is how
   // crewing channels are actually browsed.
-  const tag = (s: string) => `#${s.replace(/[^\p{L}\p{N}]+/gu, "_").replace(/^_+|_+$/g, "")}`;
-  const tags = [v.rank, v.vessel_type].filter(Boolean).map((s) => tag(s as string));
+  const tags = [v.rank, v.vessel_type].filter(Boolean).map((s) => hashtag(s as string));
   return [
     `⚓️ <b>${esc(v.title)}</b>`,
     company ? esc(company) : null,
@@ -367,6 +374,58 @@ export function channelMessage(v: TgVacancy, lang: TgLang): string {
   ]
     .filter((l) => l !== null)
     .join("\n");
+}
+
+/** Hashtag form of a rank or vessel type: letters and digits, the rest as "_". */
+function hashtag(s: string): string {
+  return `#${s.replace(/[^\p{L}\p{N}]+/gu, "_").replace(/^_+|_+$/g, "")}`;
+}
+
+/** Link to the board in the bot's language, for the digest's button. */
+export function jobsUrl(lang: TgLang = "en"): string {
+  return `${SITE}${lang === "en" ? "" : `/${lang}`}/jobs`;
+}
+
+/** Telegram refuses a message over 4,096 characters; leave room for entities. */
+export const DIGEST_TEXT_MAX = 3900;
+
+/**
+ * One channel post for several vacancies: a numbered list, each title linking
+ * to its page, with company, salary and joining date on one line under it, and
+ * the ranks and vessel types as hashtags at the end. Returns the text and how
+ * many vacancies fitted — a long batch is cut, and the rest waits for the next
+ * digest.
+ */
+export function channelDigest(vs: TgVacancy[], lang: TgLang): { text: string; used: number } {
+  const c = TG_COPY[lang];
+  const item = (v: TgVacancy, i: number) => {
+    const facts = [
+      v.companies?.name?.trim() || null,
+      v.vessel_type && !v.title.toLowerCase().includes(v.vessel_type.toLowerCase()) ? v.vessel_type : null,
+      money(v, c) ? `💰 ${money(v, c)}` : null,
+      `🗓 ${joiningDate(v.joining_date, c)}`,
+    ].filter(Boolean) as string[];
+    return `${i + 1}. <a href="${vacancyUrl(v, lang)}"><b>${esc(v.title)}</b></a>\n${esc(facts.join(" · "))}`;
+  };
+  const build = (list: TgVacancy[]) => {
+    const tags = [...new Set(list.flatMap((v) => [v.rank, v.vessel_type]).filter(Boolean).map((s) => hashtag(s as string)))]
+      .slice(0, 12);
+    return [
+      `⚓️ <b>${esc(c.digest)} · ${list.length}</b>`,
+      "",
+      list.map(item).join("\n\n"),
+      tags.length ? `\n${tags.join(" ")}` : null,
+    ]
+      .filter((l) => l !== null)
+      .join("\n");
+  };
+  let used = vs.length;
+  let text = build(vs);
+  while (used > 1 && text.length > DIGEST_TEXT_MAX) {
+    used--;
+    text = build(vs.slice(0, used));
+  }
+  return { text, used };
 }
 
 /**

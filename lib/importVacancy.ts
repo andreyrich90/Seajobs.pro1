@@ -4,7 +4,6 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { companyFromEmail } from "@/lib/companyName";
 import { normalizeContractDuration } from "@/lib/contract";
 import { dispatchJobAlerts, type AlertResult } from "@/lib/jobAlerts";
-import { postVacancyToChannel, type ChannelPostResult } from "@/lib/telegramFeed";
 import { PLACEHOLDER_DELAY_MIN } from "@/lib/publishQueue";
 
 // Shared "upsert one vacancy" used by the admin Import route and by approving a
@@ -68,8 +67,6 @@ export type ImportVacancyResult = {
   contactEmail: string | null;
   /** Job-alert fan-out for this posting; all zeros for a refreshed duplicate. */
   alerts?: AlertResult;
-  /** Telegram channel mirror. Absent for a refreshed duplicate. */
-  channel?: ChannelPostResult;
   /**
    * Imported hidden into the publish queue (lib/publishQueue.ts) and waiting
    * for scheduleQueued() to give it a slot. Alerts and the channel post happen
@@ -271,13 +268,9 @@ export async function importVacancy(
   // Refreshing a recurring posting above is not new, so it stays silent.
   const alerts = await dispatchJobAlerts(admin, vacancy.id);
 
-  // Mirror to the public Telegram channel. Best-effort: if this fails the
-  // hourly sweeper picks the row up, because telegram_message_id stays null.
-  // The reason travels back to the caller — a post that silently did not happen
-  // is exactly the failure an admin has no other way to notice.
-  const channel = await postVacancyToChannel(admin, vacancy.id);
-
-  return { vacancyId: vacancy.id, companyId, refreshed: false, contactEmailInherited, contactEmail, alerts, channel };
+  // The public Telegram channel gets it in the next digest
+  // (api/cron/telegram-channel), not here: vacancies go out several at a time.
+  return { vacancyId: vacancy.id, companyId, refreshed: false, contactEmailInherited, contactEmail, alerts };
 }
 
 /** An http(s) URL, with the scheme added when the source left it off; null otherwise. */
