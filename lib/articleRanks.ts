@@ -60,8 +60,10 @@ const SCHEMA = {
 const system = (lang: RankLang) => `You read an article for seafarers written in ${LANG_NAME[lang]}: its title and its Markdown text.
 The site now writes ship ranks (positions on board) in English in every language, as the industry does. List every phrase in the title or the text that names a ship rank in ${LANG_NAME[lang]}, with the English rank it stands for, so that the phrase can be replaced by the English rank.
 Rules:
+- Go through the whole title and text, sentence by sentence, and miss no form. Plurals and every case count: "кадетов", "с мотористами", "со стармехом", "матросы", "кадетів", "z bosmanem", "pe comandant" are all ranks to list.
 - "from" is copied exactly as it appears (same letters, same case), every inflected form separately: "старпом", "старпома", "старпому" are three entries. Take the whole phrase that names the rank, with an adjective that is part of the name ("старший помощник", "Praktykant pokładowy") and with a bracketed code that belongs to it ("Матрос 1 класса (AB)", "Fitter (lăcătuș)").
 - "to" is the English rank from the allowed list. A deck cadet is "Deck Cadet", an engine cadet "Engine Cadet", a cadet of either department "Cadet"; a ship's cook "Cook"; a rating of the navigational watch "AB" or "OS" as the text means.
+- An adjective made from a rank ("кадетский стаж", "кадетские программы", "боцманская кладовая") is not a rank: leave it out. So is a student of a maritime school who is not on board ("курсант академии").
 - Only ranks. Never a word for seafarers or crew in general (моряк, моряки, член экипажа, marynarz, marinar, echipaj), a department (палуба, машинное отделение, maszynownia), a certificate, diploma or course name, a company name, or people outside a ship's crew (harbour master, капитан порта, лоцман, pilot, superintendent, crewing manager).
 - Leave out ranks the text already writes in English, and any phrase you are not sure about. A phrase that means different ranks in different places is left out.
 - Nothing inside a link target (the URL in parentheses after ](...).
