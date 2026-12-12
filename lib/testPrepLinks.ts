@@ -11,10 +11,14 @@ const BY_TAG: Record<string, { test: TestKind; topic: string | null }> = {
   colreg: { test: "ces", topic: "ces_colregs" },
   marpol: { test: "ces", topic: "ces_marpol" },
   solas: { test: "ces", topic: "ces_safety" },
-  gmdss: { test: "ces", topic: "ces_safety" },
+  gmdss: { test: "ces", topic: "ces_gmdss" },
   ism: { test: "ces", topic: "ces_ism" },
   isps: { test: "ces", topic: "ces_ism" },
-  isgott: { test: "ces", topic: null },
+  isgott: { test: "ces", topic: "ces_cargo" },
+  stcw: { test: "ces", topic: null },
+  mlc: { test: "ces", topic: null },
+  stability: { test: "ces", topic: "ces_stability" },
+  cadets: { test: "ces", topic: null },
 };
 
 export type TestLink = { href: string; title: string; body: string; btn: string };

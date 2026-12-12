@@ -59,7 +59,7 @@ const SAL: Record<Lang, SalCopy> = {
     intro: "На этой странице показано, сколько моряки реально зарабатывают на SeaJobs.pro — данные собраны из зарплат в актуальных вакансиях. Вместо расплывчатого «договорная» вы можете сравнить реальные вилки по рангу и типу судна и оценить любое предложение до подписания.",
     factorsTitle: "От чего зависит зарплата моряка",
     factors: [
-      { t: "Ранг", d: "Главный фактор. Капитан или старший механик зарабатывает в несколько раз больше рядового." },
+      { t: "Ранг", d: "Главный фактор. Master или Chief Engineer зарабатывает в несколько раз больше рядового." },
       { t: "Тип судна", d: "Танкеры, газовозы и офшор платят больше, чем сухогрузы, за ту же должность." },
       { t: "Сертификаты и опыт", d: "Танкерные и DP-подтверждения и уже наработанный ценз поднимают предложение." },
       { t: "Компания и район", d: "Крупные операторы и сложные районы плавания платят выше среднего по рынку." },
@@ -83,7 +83,7 @@ const SAL: Record<Lang, SalCopy> = {
     intro: "На цій сторінці показано, скільки моряки реально заробляють на SeaJobs.pro — дані зібрано із зарплат у актуальних вакансіях. Замість розпливчастого «договірна» ви можете порівняти реальні вилки за рангом і типом судна й оцінити будь-яку пропозицію до підписання.",
     factorsTitle: "Від чого залежить зарплата моряка",
     factors: [
-      { t: "Ранг", d: "Головний фактор. Капітан або старший механік заробляє в кілька разів більше за рядового." },
+      { t: "Ранг", d: "Головний фактор. Master або Chief Engineer заробляє в кілька разів більше за рядового." },
       { t: "Тип судна", d: "Танкери, газовози й офшор платять більше, ніж суховантажі, за ту саму посаду." },
       { t: "Сертифікати й досвід", d: "Танкерні та DP-підтвердження й уже напрацьований ценз піднімають пропозицію." },
       { t: "Компанія й район", d: "Великі оператори й складні райони плавання платять вище за середній ринок." },
@@ -107,7 +107,7 @@ const SAL: Record<Lang, SalCopy> = {
     intro: "Ta strona pokazuje, ile marynarze faktycznie zarabiają na SeaJobs.pro — dane pochodzą z wynagrodzeń w aktualnych ofertach. Zamiast niejasnego „do uzgodnienia” możesz porównać realne widełki według stanowiska i typu statku i ocenić każdą ofertę przed podpisaniem.",
     factorsTitle: "Co decyduje o wynagrodzeniu marynarza",
     factors: [
-      { t: "Stanowisko", d: "Największy czynnik. Kapitan lub starszy mechanik zarabia kilka razy więcej niż załoga." },
+      { t: "Stanowisko", d: "Największy czynnik. Master lub Chief Engineer zarabia kilka razy więcej niż załoga." },
       { t: "Typ statku", d: "Zbiornikowce, gazowce i offshore płacą więcej niż drobnica za to samo stanowisko." },
       { t: "Certyfikaty i doświadczenie", d: "Uprawnienia zbiornikowcowe i DP oraz staż na stanowisku podnoszą ofertę." },
       { t: "Firma i rejon", d: "Duzi operatorzy i wymagające rejony płacą powyżej średniej rynkowej." },
@@ -131,7 +131,7 @@ const SAL: Record<Lang, SalCopy> = {
     intro: "Această pagină arată cât câștigă de fapt marinarii pe SeaJobs.pro — datele sunt adunate din salariile joburilor curente. În loc de un „negociabil” vag, poți compara intervale reale de plată după funcție și tipul navei și poți evalua orice ofertă înainte de a semna.",
     factorsTitle: "Ce determină salariul unui marinar",
     factors: [
-      { t: "Funcția", d: "Cel mai important factor. Un comandant sau șef mecanic câștigă de câteva ori mai mult decât un nebrevetat." },
+      { t: "Funcția", d: "Cel mai important factor. Un Master sau Chief Engineer câștigă de câteva ori mai mult decât un nebrevetat." },
       { t: "Tipul navei", d: "Tancurile, navele de gaz și offshore plătesc mai mult decât marfa uscată pentru aceeași funcție." },
       { t: "Certificate și experiență", d: "Atestatele de tanc și DP și vechimea în funcție cresc oferta." },
       { t: "Compania și zona", d: "Operatorii consacrați și zonele solicitante plătesc peste media pieței." },
