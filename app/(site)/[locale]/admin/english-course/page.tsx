@@ -70,6 +70,16 @@ export default function AdminEnglishCourse() {
     void load();
   }
 
+  async function sync() {
+    setBusy("sync"); setMsg(null);
+    const j = await call("POST", { action: "sync" });
+    setBusy(null);
+    if (!j.ok) { setMsg(`Ошибка: ${j.error}`); return; }
+    const ru: Record<string, string> = { created: "добавлен", updated: "обновлён", unchanged: "без изменений" };
+    setMsg(`Уроки из репозитория: ${j.results.map((r: { slug: string; result: string }) => `${r.slug} — ${ru[r.result] ?? r.result}`).join("; ")}. Новые и изменённые фразы нужно озвучить.`);
+    void load();
+  }
+
   async function setStatus(l: Lesson, status: "live" | "draft") {
     setBusy(l.id);
     await call("POST", { action: "status", id: l.id, status });
@@ -85,6 +95,9 @@ export default function AdminEnglishCourse() {
       </div>
       {err && <p className="rounded-xl border border-coral/40 bg-coral/10 p-3 text-sm text-coral">{err}</p>}
       {!hasKey && <p className="rounded-xl border border-coral/40 bg-coral/10 p-3 text-sm text-coral">В Vercel не задан ELEVENLABS_API_KEY — озвучка недоступна, страница читает слова голосом браузера.</p>}
+      <button disabled={busy === "sync"} onClick={sync} className="rounded-lg border border-brass/50 px-4 py-2 text-sm font-semibold text-brassInk disabled:opacity-40">
+        {busy === "sync" ? "Загружаем…" : "Загрузить уроки из репозитория"}
+      </button>
       {msg && <p className="rounded-xl border border-white/10 bg-card p-3 text-sm text-foam">{msg}</p>}
 
       <div className="space-y-3">

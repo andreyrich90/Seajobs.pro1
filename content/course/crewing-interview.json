@@ -1,0 +1,954 @@
+{
+ "slug": "crewing-interview",
+ "module": 1,
+ "position": 2,
+ "free": false,
+ "title": {
+  "en": "The crewing interview: questions you will hear",
+  "ru": "Собеседование с крюингом: вопросы, которые вы услышите",
+  "ua": "Співбесіда з крюїнгом: питання, які ви почуєте",
+  "pl": "Rozmowa z crewingiem: pytania, które usłyszysz",
+  "ro": "Interviul cu crewingul: întrebările pe care le veți auzi"
+ },
+ "summary": {
+  "en": "Years at sea, documents, dates and salary on a video call — and polite questions without the word-order trap.",
+  "ru": "Стаж, документы, даты и зарплата на видеозвонке — и вежливые вопросы без ловушки с порядком слов.",
+  "ua": "Стаж, документи, дати й зарплата на відеодзвінку — і ввічливі питання без пастки з порядком слів.",
+  "pl": "Staż, dokumenty, daty i pensja na rozmowie wideo — oraz grzeczne pytania bez pułapki z szykiem.",
+  "ro": "Stagiu, documente, date și salariu într-un apel video — și întrebări politicoase fără capcana ordinii cuvintelor."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 12 words crewing managers use",
+    "follow a real interview by ear: years, documents, dates, salary",
+    "ask polite questions without the Marlins word-order trap"
+   ],
+   "ru": [
+    "выучите 12 слов, которые говорят крюинг-менеджеры",
+    "поймёте на слух настоящее собеседование: стаж, документы, даты, зарплата",
+    "научитесь задавать вежливые вопросы без ловушки Marlins с порядком слов"
+   ],
+   "ua": [
+    "вивчите 12 слів, які кажуть крюїнг-менеджери",
+    "зрозумієте на слух справжню співбесіду: стаж, документи, дати, зарплата",
+    "навчитеся ставити ввічливі питання без пастки Marlins з порядком слів"
+   ],
+   "pl": [
+    "poznasz 12 słów, których używają crewing managerowie",
+    "zrozumiesz ze słuchu prawdziwą rozmowę: staż, dokumenty, daty, pensja",
+    "nauczysz się grzecznych pytań bez pułapki Marlins z szykiem"
+   ],
+   "ro": [
+    "învățați 12 cuvinte folosite de managerii de crewing",
+    "înțelegeți după ureche un interviu real: stagiu, documente, date, salariu",
+    "puneți întrebări politicoase fără capcana Marlins cu ordinea cuvintelor"
+   ]
+  },
+  "words": [
+   {
+    "w": "vacancy",
+    "ipa": "/ˈveɪkənsi/",
+    "cyr": "вэ́йкэнси",
+    "tr": {
+     "en": "a job that is open",
+     "ru": "вакансия",
+     "ua": "вакансія",
+     "pl": "wakat, oferta pracy",
+     "ro": "post vacant"
+    },
+    "ex": "We have a vacancy for a Second Officer on a chemical tanker.",
+    "forms": [
+     "vacancy",
+     "vacancies"
+    ],
+    "exTr": {
+     "ru": "У нас есть вакансия Second Officer на химовоз.",
+     "ua": "У нас є вакансія Second Officer на хімовоз.",
+     "pl": "Mamy wakat na Second Officera na chemikaliowcu.",
+     "ro": "Avem un post de Second Officer pe un tanc chimic."
+    }
+   },
+   {
+    "w": "contract",
+    "ipa": "/ˈkɒntrækt/",
+    "cyr": "ко́нтрэкт",
+    "tr": {
+     "en": "the agreement for one period on board",
+     "ru": "контракт",
+     "ua": "контракт",
+     "pl": "kontrakt",
+     "ro": "contract"
+    },
+    "ex": "The contract is four months, plus or minus one.",
+    "forms": [
+     "contract",
+     "contracts"
+    ],
+    "exTr": {
+     "ru": "Контракт на четыре месяца, плюс-минус один.",
+     "ua": "Контракт на чотири місяці, плюс-мінус один.",
+     "pl": "Kontrakt na cztery miesiące, plus minus jeden.",
+     "ro": "Contractul este de patru luni, plus sau minus una."
+    }
+   },
+   {
+    "w": "sea service",
+    "ipa": "/ˈsiː ˌsɜːvɪs/",
+    "cyr": "си сё́рвис",
+    "tr": {
+     "en": "the time you have worked at sea",
+     "ru": "морской стаж (плавценз)",
+     "ua": "морський стаж (плавценз)",
+     "pl": "staż morski",
+     "ro": "stagiu de navigație"
+    },
+    "ex": "Please send us your sea service for the last five years.",
+    "forms": [
+     "service"
+    ],
+    "exTr": {
+     "ru": "Пришлите, пожалуйста, ваш морской стаж за последние пять лет.",
+     "ua": "Надішліть, будь ласка, ваш морський стаж за останні п'ять років.",
+     "pl": "Proszę przesłać nam staż morski z ostatnich pięciu lat.",
+     "ro": "Vă rugăm să ne trimiteți stagiul de navigație din ultimii cinci ani."
+    }
+   },
+   {
+    "w": "certificate of competency",
+    "ipa": "/səˈtɪfɪkət əv ˈkɒmpɪtənsi/",
+    "cyr": "сэти́фикэт ов ко́мпитэнси",
+    "tr": {
+     "en": "the CoC: the main certificate for your rank",
+     "ru": "рабочий диплом (CoC)",
+     "ua": "робочий диплом (CoC)",
+     "pl": "dyplom (CoC)",
+     "ro": "certificatul de competență (CoC)"
+    },
+    "ex": "My certificate of competency is valid until 2029.",
+    "forms": [
+     "competency",
+     "coc"
+    ],
+    "exTr": {
+     "ru": "Мой рабочий диплом действителен до 2029 года.",
+     "ua": "Мій робочий диплом дійсний до 2029 року.",
+     "pl": "Mój dyplom jest ważny do 2029 roku.",
+     "ro": "Certificatul meu de competență este valabil până în 2029."
+    }
+   },
+   {
+    "w": "endorsement",
+    "ipa": "/ɪnˈdɔːsmənt/",
+    "cyr": "индо́смэнт",
+    "tr": {
+     "en": "a flag state's confirmation of your certificate",
+     "ru": "подтверждение диплома (флага)",
+     "ua": "підтвердження диплома (прапора)",
+     "pl": "potwierdzenie dyplomu (bandery)",
+     "ro": "viza de recunoaștere a pavilionului"
+    },
+    "ex": "Do you have a Liberian endorsement?",
+    "forms": [
+     "endorsement",
+     "endorsements"
+    ],
+    "exTr": {
+     "ru": "У вас есть либерийское подтверждение?",
+     "ua": "У вас є ліберійське підтвердження?",
+     "pl": "Czy ma pan liberyjskie potwierdzenie?",
+     "ro": "Aveți o viză de recunoaștere liberiană?"
+    }
+   },
+   {
+    "w": "seaman's book",
+    "ipa": "/ˈsiːmənz bʊk/",
+    "cyr": "си́мэнз бук",
+    "tr": {
+     "en": "the seafarer's identity and service book",
+     "ru": "мореходная книжка",
+     "ua": "послужна книжка моряка",
+     "pl": "książeczka żeglarska",
+     "ro": "carnet de marinar"
+    },
+    "ex": "Please scan your passport and your seaman's book.",
+    "forms": [
+     "seaman",
+     "seaman's"
+    ],
+    "exTr": {
+     "ru": "Отсканируйте, пожалуйста, паспорт и мореходную книжку.",
+     "ua": "Відскануйте, будь ласка, паспорт і послужну книжку моряка.",
+     "pl": "Proszę zeskanować paszport i książeczkę żeglarską.",
+     "ro": "Vă rog scanați pașaportul și carnetul de marinar."
+    }
+   },
+   {
+    "w": "medical certificate",
+    "ipa": "/ˈmedɪkl səˈtɪfɪkət/",
+    "cyr": "мэ́дикл сэти́фикэт",
+    "tr": {
+     "en": "the paper that says you are fit for sea",
+     "ru": "медицинское свидетельство (медкомиссия)",
+     "ua": "медичне свідоцтво (медкомісія)",
+     "pl": "świadectwo zdrowia",
+     "ro": "certificat medical"
+    },
+    "ex": "My medical certificate expires in May.",
+    "forms": [
+     "medical"
+    ],
+    "exTr": {
+     "ru": "Моё медицинское свидетельство истекает в мае.",
+     "ua": "Моє медичне свідоцтво спливає в травні.",
+     "pl": "Moje świadectwo zdrowia wygasa w maju.",
+     "ro": "Certificatul meu medical expiră în mai."
+    }
+   },
+   {
+    "w": "salary",
+    "ipa": "/ˈsæləri/",
+    "cyr": "сэ́лэри",
+    "tr": {
+     "en": "the money you get every month",
+     "ru": "зарплата",
+     "ua": "зарплата",
+     "pl": "pensja",
+     "ro": "salariu"
+    },
+    "ex": "The salary is five thousand two hundred dollars per month.",
+    "forms": [
+     "salary",
+     "salaries"
+    ],
+    "exTr": {
+     "ru": "Зарплата пять тысяч двести долларов в месяц.",
+     "ua": "Зарплата п'ять тисяч двісті доларів на місяць.",
+     "pl": "Pensja wynosi pięć tysięcy dwieście dolarów miesięcznie.",
+     "ro": "Salariul este de cinci mii două sute de dolari pe lună."
+    }
+   },
+   {
+    "w": "available",
+    "ipa": "/əˈveɪləbl/",
+    "cyr": "эвэ́йлэбл",
+    "tr": {
+     "en": "free and ready to join",
+     "ru": "свободен, готов к выезду",
+     "ua": "вільний, готовий до виїзду",
+     "pl": "dostępny, gotowy do wyjazdu",
+     "ro": "disponibil"
+    },
+    "ex": "I'm available from the first of February.",
+    "forms": [
+     "available",
+     "availability"
+    ],
+    "exTr": {
+     "ru": "Я свободен с первого февраля.",
+     "ua": "Я вільний з першого лютого.",
+     "pl": "Jestem dostępny od pierwszego lutego.",
+     "ro": "Sunt disponibil de la întâi februarie."
+    }
+   },
+   {
+    "w": "vessel type",
+    "ipa": "/ˈvesl taɪp/",
+    "cyr": "вэсл тайп",
+    "tr": {
+     "en": "the kind of ship: tanker, bulk carrier, container ship…",
+     "ru": "тип судна",
+     "ua": "тип судна",
+     "pl": "typ statku",
+     "ro": "tipul navei"
+    },
+    "ex": "Which vessel types have you worked on?",
+    "forms": [
+     "type",
+     "types"
+    ],
+    "exTr": {
+     "ru": "На каких типах судов вы работали?",
+     "ua": "На яких типах суден ви працювали?",
+     "pl": "Na jakich typach statków pan pracował?",
+     "ro": "Pe ce tipuri de nave ați lucrat?"
+    }
+   },
+   {
+    "w": "reference",
+    "ipa": "/ˈrefrəns/",
+    "cyr": "рэ́фрэнс",
+    "tr": {
+     "en": "a letter or contact that says you work well",
+     "ru": "рекомендация, отзыв",
+     "ua": "рекомендація, відгук",
+     "pl": "referencje",
+     "ro": "recomandare"
+    },
+    "ex": "Can you give us a reference from your last company?",
+    "forms": [
+     "reference",
+     "references"
+    ],
+    "exTr": {
+     "ru": "Можете дать рекомендацию от вашей последней компании?",
+     "ua": "Можете дати рекомендацію від вашої останньої компанії?",
+     "pl": "Czy może pan dać referencje z ostatniej firmy?",
+     "ro": "Ne puteți da o recomandare de la ultima companie?"
+    }
+   },
+   {
+    "w": "expire",
+    "ipa": "/ɪkˈspaɪə/",
+    "cyr": "икспа́йэ",
+    "tr": {
+     "en": "to end: a document is no longer valid",
+     "ru": "истекать (о сроке)",
+     "ua": "спливати (про строк)",
+     "pl": "wygasać, tracić ważność",
+     "ro": "a expira"
+    },
+    "ex": "When does your passport expire?",
+    "forms": [
+     "expire",
+     "expires",
+     "expired",
+     "expiry",
+     "expiring"
+    ],
+    "exTr": {
+     "ru": "Когда истекает ваш паспорт?",
+     "ua": "Коли спливає ваш паспорт?",
+     "pl": "Kiedy wygasa pana paszport?",
+     "ro": "Când vă expiră pașaportul?"
+    }
+   }
+  ],
+  "dialogue": {
+   "title": {
+    "en": "A video interview with the crewing department",
+    "ru": "Видеособеседование с отделом крюинга",
+    "ua": "Відеоспівбесіда з відділом крюїнгу",
+    "pl": "Rozmowa wideo z działem crewingu",
+    "ro": "Interviu video cu departamentul de crewing"
+   },
+   "scene": {
+    "en": "Tomasz, a Second Officer, has applied for a job. Priya from a crewing company calls him. Listen for numbers and dates, then answer the questions.",
+    "ru": "Томаш, Second Officer, откликнулся на вакансию. Ему звонит Прия из крюинговой компании. Слушайте цифры и даты, потом ответьте на вопросы.",
+    "ua": "Томаш, Second Officer, відгукнувся на вакансію. Йому телефонує Прія з крюїнгової компанії. Слухайте цифри й дати, потім дайте відповіді на питання.",
+    "pl": "Tomasz, Second Officer, zaaplikował na ofertę. Dzwoni do niego Priya z firmy crewingowej. Słuchaj liczb i dat, potem odpowiedz na pytania.",
+    "ro": "Tomasz, Second Officer, a aplicat la un post. Îl sună Priya de la o companie de crewing. Ascultați numerele și datele, apoi răspundeți la întrebări."
+   },
+   "lines": [
+    {
+     "speaker": "Priya",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Good afternoon, Tomasz. Thank you for joining the call. I'm Priya from the crewing department. Can you hear me well?"
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Good afternoon. Yes, I can hear you clearly."
+    },
+    {
+     "speaker": "Priya",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Great. You applied for the Second Officer vacancy on a chemical tanker. How long have you been at sea?"
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "I have been at sea for eight years. I have worked as Second Officer for the last two years."
+    },
+    {
+     "speaker": "Priya",
+     "accent": "indian",
+     "gender": "female",
+     "text": "On which vessel types?"
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Mostly product tankers, about thirty-six months, and two contracts on bulk carriers before that."
+    },
+    {
+     "speaker": "Priya",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Are your certificates valid?"
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Yes. My certificate of competency is valid until 2029. My medical certificate expires in May, but I will renew it next month."
+    },
+    {
+     "speaker": "Priya",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Good. When are you available?"
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "My last contract finished in October, so I'm available from the first of February."
+    },
+    {
+     "speaker": "Priya",
+     "accent": "indian",
+     "gender": "female",
+     "text": "The contract is four months, plus or minus one. The salary is five thousand two hundred dollars per month. Is that acceptable?"
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Yes, that's fine. Could you tell me where I would join?"
+    },
+    {
+     "speaker": "Priya",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Probably in Singapore, around the tenth of February. We will send you the documents by email."
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Thank you very much. I'll wait for your email."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Добрый день, Томаш. Спасибо, что вышли на связь. Я Прия из отдела крюинга. Вы меня хорошо слышите?",
+     "ua": "Добрий день, Томаше. Дякую, що вийшли на зв'язок. Я Прія з відділу крюїнгу. Ви мене добре чуєте?",
+     "pl": "Dzień dobry, Tomaszu. Dziękuję za połączenie. Jestem Priya z działu crewingu. Dobrze mnie pan słyszy?",
+     "ro": "Bună ziua, Tomasz. Mulțumesc că v-ați conectat. Sunt Priya, de la departamentul de crewing. Mă auziți bine?"
+    },
+    {
+     "ru": "Добрый день. Да, слышу вас хорошо.",
+     "ua": "Добрий день. Так, чую вас добре.",
+     "pl": "Dzień dobry. Tak, słyszę panią wyraźnie.",
+     "ro": "Bună ziua. Da, vă aud clar."
+    },
+    {
+     "ru": "Отлично. Вы откликнулись на вакансию Second Officer на химовоз. Сколько вы уже в море?",
+     "ua": "Чудово. Ви відгукнулися на вакансію Second Officer на хімовоз. Скільки ви вже в морі?",
+     "pl": "Świetnie. Aplikował pan na stanowisko Second Officera na chemikaliowcu. Od ilu lat pan pływa?",
+     "ro": "Perfect. Ați aplicat pentru postul de Second Officer pe un tanc chimic. De cât timp sunteți pe mare?"
+    },
+    {
+     "ru": "Я в море восемь лет. Последние два года работаю Second Officer.",
+     "ua": "Я в морі вісім років. Останні два роки працюю Second Officer.",
+     "pl": "Pływam od ośmiu lat. Od dwóch lat pracuję jako Second Officer.",
+     "ro": "Sunt pe mare de opt ani. În ultimii doi ani am lucrat ca Second Officer."
+    },
+    {
+     "ru": "На каких типах судов?",
+     "ua": "На яких типах суден?",
+     "pl": "Na jakich typach statków?",
+     "ro": "Pe ce tipuri de nave?"
+    },
+    {
+     "ru": "В основном на продуктовозах, около тридцати шести месяцев, а до этого два контракта на балкерах.",
+     "ua": "Переважно на продуктовозах, близько тридцяти шести місяців, а до того два контракти на балкерах.",
+     "pl": "Głównie na produktowcach, około trzydziestu sześciu miesięcy, a wcześniej dwa kontrakty na masowcach.",
+     "ro": "Mai ales pe tancuri de produse, cam treizeci și șase de luni, iar înainte două contracte pe vrachiere."
+    },
+    {
+     "ru": "Ваши документы действительны?",
+     "ua": "Ваші документи дійсні?",
+     "pl": "Czy pana dokumenty są ważne?",
+     "ro": "Certificatele dumneavoastră sunt valabile?"
+    },
+    {
+     "ru": "Да. Рабочий диплом действителен до 2029 года. Медицинское свидетельство истекает в мае, но я обновлю его в следующем месяце.",
+     "ua": "Так. Робочий диплом дійсний до 2029 року. Медичне свідоцтво спливає в травні, але я поновлю його наступного місяця.",
+     "pl": "Tak. Dyplom jest ważny do 2029 roku. Świadectwo zdrowia wygasa w maju, ale odnowię je w przyszłym miesiącu.",
+     "ro": "Da. Certificatul de competență este valabil până în 2029. Certificatul medical expiră în mai, dar îl reînnoiesc luna viitoare."
+    },
+    {
+     "ru": "Хорошо. Когда вы свободны?",
+     "ua": "Добре. Коли ви вільні?",
+     "pl": "Dobrze. Kiedy jest pan dostępny?",
+     "ro": "Bine. Când sunteți disponibil?"
+    },
+    {
+     "ru": "Мой последний контракт закончился в октябре, так что я свободен с первого февраля.",
+     "ua": "Мій останній контракт закінчився в жовтні, тож я вільний з першого лютого.",
+     "pl": "Mój ostatni kontrakt skończył się w październiku, więc jestem dostępny od pierwszego lutego.",
+     "ro": "Ultimul meu contract s-a încheiat în octombrie, așa că sunt disponibil de la întâi februarie."
+    },
+    {
+     "ru": "Контракт на четыре месяца, плюс-минус один. Зарплата пять тысяч двести долларов в месяц. Вас устраивает?",
+     "ua": "Контракт на чотири місяці, плюс-мінус один. Зарплата п'ять тисяч двісті доларів на місяць. Вас влаштовує?",
+     "pl": "Kontrakt na cztery miesiące, plus minus jeden. Pensja to pięć tysięcy dwieście dolarów miesięcznie. Czy to panu odpowiada?",
+     "ro": "Contractul este de patru luni, plus sau minus una. Salariul este de cinci mii două sute de dolari pe lună. Vă convine?"
+    },
+    {
+     "ru": "Да, подходит. Не подскажете, где я буду садиться на судно?",
+     "ua": "Так, підходить. Не підкажете, де я сідатиму на судно?",
+     "pl": "Tak, w porządku. Czy może mi pani powiedzieć, gdzie miałbym się zaokrętować?",
+     "ro": "Da, e în regulă. Îmi puteți spune unde m-aș îmbarca?"
+    },
+    {
+     "ru": "Скорее всего в Сингапуре, примерно десятого февраля. Мы пришлём вам документы по электронной почте.",
+     "ua": "Найімовірніше в Сінгапурі, приблизно десятого лютого. Ми надішлемо вам документи електронною поштою.",
+     "pl": "Prawdopodobnie w Singapurze, około dziesiątego lutego. Prześlemy panu dokumenty e-mailem.",
+     "ro": "Probabil în Singapore, în jurul datei de zece februarie. Vă trimitem documentele pe e-mail."
+    },
+    {
+     "ru": "Большое спасибо. Буду ждать вашего письма.",
+     "ua": "Щиро дякую. Чекатиму на ваш лист.",
+     "pl": "Bardzo dziękuję. Czekam na wiadomość.",
+     "ro": "Vă mulțumesc mult. Aștept e-mailul dumneavoastră."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What vacancy did Tomasz apply for?",
+     "options": [
+      "Second Officer on a chemical tanker",
+      "Chief Officer on a product tanker",
+      "Second Officer on a container ship",
+      "Third Officer on a bulk carrier"
+     ],
+     "correct": 0
+    },
+    {
+     "q": "How long has he been at sea?",
+     "options": [
+      "Eighteen years",
+      "Eight years",
+      "Two years",
+      "Six years"
+     ],
+     "correct": 1
+    },
+    {
+     "q": "Which document expires soon?",
+     "options": [
+      "His certificate of competency",
+      "His medical certificate",
+      "His passport",
+      "His seaman's book"
+     ],
+     "correct": 1
+    },
+    {
+     "q": "When is he available?",
+     "options": [
+      "From May",
+      "From 1 October",
+      "From 1 February",
+      "From 10 February"
+     ],
+     "correct": 2
+    },
+    {
+     "q": "What is the salary?",
+     "options": [
+      "5,200 USD a month",
+      "2,500 USD a month",
+      "4,200 USD a month",
+      "5,020 USD a month"
+     ],
+     "correct": 0
+    },
+    {
+     "q": "Where will he probably join the ship?",
+     "options": [
+      "In Rotterdam",
+      "In Gdańsk",
+      "In Houston",
+      "In Singapore"
+     ],
+     "correct": 3
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Asking questions: direct and indirect",
+    "ru": "Как задавать вопросы: прямые и косвенные",
+    "ua": "Як ставити питання: прямі й непрямі",
+    "pl": "Jak zadawać pytania: bezpośrednie i pośrednie",
+    "ro": "Cum puneți întrebări: directe și indirecte"
+   },
+   "body": {
+    "en": "**A direct question** puts the helping verb before the subject:\n• How long **have you** been at sea?\n• When **are you** available?\n• Which vessel types **have you** worked on?\n• **Do you** have a valid medical certificate?\n\n**An indirect question** starts politely — Could you tell me…, Do you know…, I'd like to know… — and then keeps the **normal order** (subject, then verb), with no \"do\":\n• Could you tell me where **I would join**? (not \"where would I join\")\n• Do you know when **the contract starts**? (not \"when does the contract start\")\n\nThe Marlins test likes this trap: after \"Could you tell me…\" choose the answer with normal word order.",
+    "ru": "**Прямой вопрос** — вспомогательный глагол стоит перед подлежащим:\n• How long **have you** been at sea? — Сколько вы уже в море?\n• When **are you** available? — Когда вы свободны?\n• Which vessel types **have you** worked on? — На каких типах судов вы работали?\n• **Do you** have a valid medical certificate? — У вас есть действующая медкомиссия?\n\n**Косвенный вопрос** начинается вежливо — Could you tell me…, Do you know…, I'd like to know… — а дальше идёт **обычный порядок слов** (подлежащее, потом глагол), без «do»:\n• Could you tell me where **I would join**? — Не подскажете, где я буду садиться на судно? (не «where would I join»)\n• Do you know when **the contract starts**? — Вы знаете, когда начинается контракт? (не «when does the contract start»)\n\nТест Marlins любит эту ловушку: после «Could you tell me…» выбирайте вариант с обычным порядком слов.",
+    "ua": "**Пряме питання** — допоміжне дієслово стоїть перед підметом:\n• How long **have you** been at sea? — Скільки ви вже в морі?\n• When **are you** available? — Коли ви вільні?\n• Which vessel types **have you** worked on? — На яких типах суден ви працювали?\n• **Do you** have a valid medical certificate? — У вас є чинна медкомісія?\n\n**Непряме питання** починається ввічливо — Could you tell me…, Do you know…, I'd like to know… — а далі йде **звичайний порядок слів** (підмет, потім дієслово), без «do»:\n• Could you tell me where **I would join**? — Не підкажете, де я сідатиму на судно? (не «where would I join»)\n• Do you know when **the contract starts**? — Ви знаєте, коли починається контракт? (не «when does the contract start»)\n\nТест Marlins любить цю пастку: після «Could you tell me…» обирайте варіант зі звичайним порядком слів.",
+    "pl": "**Pytanie bezpośrednie** — czasownik posiłkowy stoi przed podmiotem:\n• How long **have you** been at sea? — Od ilu lat pan pływa?\n• When **are you** available? — Kiedy jest pan dostępny?\n• Which vessel types **have you** worked on? — Na jakich typach statków pan pracował?\n• **Do you** have a valid medical certificate? — Czy ma pan ważne świadectwo zdrowia?\n\n**Pytanie pośrednie** zaczyna się grzecznie — Could you tell me…, Do you know…, I'd like to know… — a potem ma **zwykły szyk** (podmiot, potem czasownik), bez „do”:\n• Could you tell me where **I would join**? — Czy może mi pani powiedzieć, gdzie się zaokrętuję? (nie „where would I join”)\n• Do you know when **the contract starts**? — Czy wie pan, kiedy zaczyna się kontrakt? (nie „when does the contract start”)\n\nTest Marlins lubi tę pułapkę: po „Could you tell me…” wybieraj odpowiedź ze zwykłym szykiem.",
+    "ro": "**Întrebarea directă** pune verbul auxiliar înaintea subiectului:\n• How long **have you** been at sea? — De cât timp sunteți pe mare?\n• When **are you** available? — Când sunteți disponibil?\n• Which vessel types **have you** worked on? — Pe ce tipuri de nave ați lucrat?\n• **Do you** have a valid medical certificate? — Aveți un certificat medical valabil?\n\n**Întrebarea indirectă** începe politicos — Could you tell me…, Do you know…, I'd like to know… — și apoi păstrează **ordinea obișnuită** (subiect, apoi verb), fără „do”:\n• Could you tell me where **I would join**? — Îmi puteți spune unde m-aș îmbarca? (nu „where would I join”)\n• Do you know when **the contract starts**? — Știți când începe contractul? (nu „when does the contract start”)\n\nTestul Marlins iubește această capcană: după „Could you tell me…” alegeți varianta cu ordinea obișnuită."
+   },
+   "examples": [
+    "How long have you been at sea?",
+    "When are you available?",
+    "Which vessel types have you worked on?",
+    "Could you tell me where I would join?",
+    "Do you know when the contract starts?"
+   ],
+   "exampleTr": [
+    {
+     "ru": "Сколько вы уже в море?",
+     "ua": "Скільки ви вже в морі?",
+     "pl": "Od ilu lat pan pływa?",
+     "ro": "De cât timp sunteți pe mare?"
+    },
+    {
+     "ru": "Когда вы свободны?",
+     "ua": "Коли ви вільні?",
+     "pl": "Kiedy jest pan dostępny?",
+     "ro": "Când sunteți disponibil?"
+    },
+    {
+     "ru": "На каких типах судов вы работали?",
+     "ua": "На яких типах суден ви працювали?",
+     "pl": "Na jakich typach statków pan pracował?",
+     "ro": "Pe ce tipuri de nave ați lucrat?"
+    },
+    {
+     "ru": "Не подскажете, где я буду садиться на судно?",
+     "ua": "Не підкажете, де я сідатиму на судно?",
+     "pl": "Czy może mi pani powiedzieć, gdzie się zaokrętuję?",
+     "ro": "Îmi puteți spune unde m-aș îmbarca?"
+    },
+    {
+     "ru": "Вы знаете, когда начинается контракт?",
+     "ua": "Ви знаєте, коли починається контракт?",
+     "pl": "Czy wie pan, kiedy zaczyna się kontrakt?",
+     "ro": "Știți când începe contractul?"
+    }
+   ]
+  },
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "available",
+    "options": [
+     "avoidable",
+     "variable",
+     "available",
+     "valuable"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Your medical certificate expires on the fifteenth of May.",
+    "options": [
+     "50 May",
+     "5 May",
+     "15 May",
+     "15 March"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose the figures you heard",
+     "ru": "Послушайте и выберите цифры, которые прозвучали",
+     "ua": "Послухайте й виберіть цифри, які прозвучали",
+     "pl": "Posłuchaj i wybierz liczby, które usłyszałeś",
+     "ro": "Ascultați și alegeți cifrele auzite"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "The salary is four thousand eight hundred dollars a month.",
+    "options": [
+     "8,400 USD",
+     "480 USD",
+     "4,800 USD",
+     "4,080 USD"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose the figures you heard",
+     "ru": "Послушайте и выберите цифры, которые прозвучали",
+     "ua": "Послухайте й виберіть цифри, які прозвучали",
+     "pl": "Posłuchaj i wybierz liczby, które usłyszałeś",
+     "ro": "Ascultați și alegeți cifrele auzite"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "You will join the vessel in Singapore on the thirteenth of March.",
+    "options": [
+     "13 May",
+     "30 March",
+     "13 March",
+     "3 March"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose the figures you heard",
+     "ru": "Послушайте и выберите цифры, которые прозвучали",
+     "ua": "Послухайте й виберіть цифри, які прозвучали",
+     "pl": "Posłuchaj i wybierz liczby, które usłyszałeś",
+     "ro": "Ascultați și alegeți cifrele auzite"
+    }
+   },
+   {
+    "type": "gap",
+    "q": "My certificate of competency ___ in 2029.",
+    "options": [
+     "expires",
+     "expire",
+     "expiring",
+     "expired"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A date already set, and 'my certificate' is he/she/it: 'expires'.",
+     "ru": "Дата уже известна, а «my certificate» — это «он/она/оно»: expires.",
+     "ua": "Дату вже відомо, а «my certificate» — це «він/вона/воно»: expires.",
+     "pl": "Data jest już znana, a „my certificate” to on/ona/ono: expires.",
+     "ro": "Data este deja stabilită, iar „my certificate” e persoana a III-a: expires."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "How long ___ as Second Officer?",
+    "options": [
+     "did you work since",
+     "are you working since",
+     "you have worked",
+     "have you worked"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "'How long' up to now: Present Perfect, question order 'have you worked'.",
+     "ru": "«How long» до настоящего момента — Present Perfect, порядок вопроса «have you worked».",
+     "ua": "«How long» до теперішнього моменту — Present Perfect, порядок питання «have you worked».",
+     "pl": "„How long” do teraz — Present Perfect, szyk pytania „have you worked”.",
+     "ro": "„How long” până acum — Present Perfect, ordinea întrebării „have you worked”."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Could you tell me when ___?",
+    "options": [
+     "the contract starts",
+     "the contract does start",
+     "does the contract start",
+     "starts the contract"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "After 'Could you tell me' the order is normal and there is no 'does'.",
+     "ru": "После «Could you tell me» порядок обычный и без «does».",
+     "ua": "Після «Could you tell me» порядок звичайний і без «does».",
+     "pl": "Po „Could you tell me” szyk jest zwykły i bez „does”.",
+     "ro": "După „Could you tell me” ordinea e cea obișnuită și fără „does”."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "I can send you two ___ from my previous companies.",
+    "options": [
+     "refusals",
+     "reverences",
+     "references",
+     "referees"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "A reference is a letter or contact that speaks for your work.",
+     "ru": "Reference — рекомендация от прежнего работодателя.",
+     "ua": "Reference — рекомендація від попереднього роботодавця.",
+     "pl": "Reference to referencje od poprzedniego pracodawcy.",
+     "ro": "Reference înseamnă recomandare de la un angajator anterior."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "at sea",
+     "have",
+     "eight years",
+     "been",
+     "I",
+     "for"
+    ],
+    "answer": "I have been at sea for eight years",
+    "hint": {
+     "en": "I have been at sea for eight years.",
+     "ru": "Я в море восемь лет.",
+     "ua": "Я в морі вісім років.",
+     "pl": "Pływam od ośmiu lat.",
+     "ro": "Sunt pe mare de opt ani."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "me",
+     "where",
+     "could",
+     "I would join",
+     "you tell"
+    ],
+    "answer": "could you tell me where I would join",
+    "hint": {
+     "en": "Could you tell me where I would join?",
+     "ru": "Не подскажете, где я буду садиться на судно?",
+     "ua": "Не підкажете, де я сідатиму на судно?",
+     "pl": "Czy może mi pani powiedzieć, gdzie się zaokrętuję?",
+     "ro": "Îmi puteți spune unde m-aș îmbarca?"
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "___ vessel types have you worked on?",
+    "options": [
+     "Who",
+     "Whom",
+     "Which",
+     "Whose"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "'Which' asks to choose among things.",
+     "ru": "Which — «какой (из)», выбор среди предметов.",
+     "ua": "Which — «який (з)», вибір серед предметів.",
+     "pl": "Which — „który”, wybór spośród rzeczy.",
+     "ro": "Which — „care”, alegere dintre lucruri."
+    }
+   },
+   {
+    "q": "Do you know where ___?",
+    "options": [
+     "the office is",
+     "does the office",
+     "is the office",
+     "the office does"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "An indirect question keeps normal order: 'where the office is'.",
+     "ru": "Косвенный вопрос — обычный порядок: «where the office is».",
+     "ua": "Непряме питання — звичайний порядок: «where the office is».",
+     "pl": "Pytanie pośrednie — zwykły szyk: „where the office is”.",
+     "ro": "Întrebarea indirectă păstrează ordinea: „where the office is”."
+    }
+   },
+   {
+    "q": "My medical certificate ___ next month, so I need a new one.",
+    "options": [
+     "extends",
+     "explains",
+     "expires",
+     "expands"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "A document 'expires' when it is no longer valid.",
+     "ru": "Документ «expires» — истекает его срок.",
+     "ua": "Документ «expires» — спливає його строк.",
+     "pl": "Dokument „expires” — traci ważność.",
+     "ro": "Un document „expires” — își pierde valabilitatea."
+    }
+   },
+   {
+    "q": "I ___ a Second Officer since 2022.",
+    "options": [
+     "had",
+     "have been",
+     "am",
+     "was"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "'Since 2022' up to now: Present Perfect.",
+     "ru": "«Since 2022» и до сих пор — Present Perfect.",
+     "ua": "«Since 2022» і досі — Present Perfect.",
+     "pl": "„Since 2022” do teraz — Present Perfect.",
+     "ro": "„Since 2022” până acum — Present Perfect."
+    }
+   },
+   {
+    "q": "The crewing manager asks: \"When can you join?\" The best answer is:",
+    "options": [
+     "I can join from the first of March.",
+     "I am join March.",
+     "I joined in March.",
+     "Yes, I can."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A 'when' question needs a time in the answer.",
+     "ru": "На вопрос «when» отвечают временем.",
+     "ua": "На питання «when» відповідають часом.",
+     "pl": "Na pytanie „when” odpowiada się czasem.",
+     "ro": "La întrebarea „when” se răspunde cu un moment."
+    }
+   },
+   {
+    "q": "What is the ___ for this position? — 5,200 USD per month.",
+    "options": [
+     "sailing",
+     "sale",
+     "saving",
+     "salary"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Salary is the monthly pay.",
+     "ru": "Salary — ежемесячная зарплата.",
+     "ua": "Salary — щомісячна зарплата.",
+     "pl": "Salary to miesięczna pensja.",
+     "ro": "Salary este salariul lunar."
+    }
+   },
+   {
+    "q": "Could you ___ me the contract by email, please?",
+    "options": [
+     "to send",
+     "send",
+     "sending",
+     "sent"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "After 'could' the verb has no 'to' and no ending.",
+     "ru": "После «could» глагол без «to» и без окончаний.",
+     "ua": "Після «could» дієслово без «to» і без закінчень.",
+     "pl": "Po „could” czasownik bez „to” i bez końcówek.",
+     "ro": "După „could” verbul e fără „to” și fără terminații."
+    }
+   },
+   {
+    "q": "I am ___ from the first of February.",
+    "options": [
+     "variable",
+     "available",
+     "valid",
+     "able"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "'Available' means free and ready to join.",
+     "ru": "Available — свободен и готов к выезду.",
+     "ua": "Available — вільний і готовий до виїзду.",
+     "pl": "Available — dostępny i gotowy do wyjazdu.",
+     "ro": "Available — disponibil, gata de plecare."
+    }
+   }
+  ]
+ }
+}

@@ -120,8 +120,9 @@ export default async function EnglishCoursePage({ params }: { params: Promise<{ 
                     <ul className="mt-2 space-y-1">
                       {own.map((l) => (
                         <li key={l.slug}>
-                          <Link href={`/english-course/${l.slug}`} className="text-sm text-brassInk hover:underline">
-                            {pick(l.title, lang)}{l.free ? ` · ${c.free}` : ""}
+                          <Link href={`/english-course/${l.slug}`} className="inline-flex items-center gap-1 text-sm text-brassInk hover:underline">
+                            {!l.free && <Lock size={12} />}
+                            {c.lesson} {l.position}. {pick(l.title, lang)} · {l.free ? c.free : c.paid}
                           </Link>
                         </li>
                       ))}

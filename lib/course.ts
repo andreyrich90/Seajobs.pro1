@@ -85,6 +85,7 @@ export type ExerciseView =
 
 export type LessonView = {
   slug: string;
+  free: boolean;
   module: number;
   position: number;
   title: string;
@@ -102,7 +103,7 @@ export type LessonView = {
 };
 
 export function localizeLesson(
-  row: { slug: string; module: number; position: number; title: L5; summary: L5 | null; content: LessonContent; audio: Record<string, string> | null },
+  row: { slug: string; free?: boolean; module: number; position: number; title: L5; summary: L5 | null; content: LessonContent; audio: Record<string, string> | null },
   lang: Lang,
 ): LessonView {
   const c = row.content;
@@ -114,6 +115,7 @@ export function localizeLesson(
   const choice = (x: CourseChoice): ChoiceView => ({ q: x.q, options: x.options, correct: x.correct, why: x.why ? pick(x.why, lang) : undefined });
   return {
     slug: row.slug,
+    free: row.free ?? false,
     module: row.module,
     position: row.position,
     title: pick(row.title, lang),

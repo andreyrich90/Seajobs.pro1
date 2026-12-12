@@ -6,6 +6,7 @@ import { audioItems, type LessonContent } from "@/lib/course";
 import { elevenKey } from "@/lib/elevenlabs";
 import { voiceLesson } from "@/lib/courseVoice";
 import { pageAll } from "@/lib/pageAll";
+import { syncCourseSeed } from "@/lib/courseSeed";
 
 export const runtime = "nodejs";
 export const maxDuration = 300;
@@ -17,6 +18,8 @@ export const maxDuration = 300;
 //                                          missing items, or all again), then
 //                                          drop the cached lesson pages.
 //   POST {action:"status", id, status}   — publish ("live") or hide ("draft").
+//   POST {action:"sync"}                 — load the lessons kept in the repository
+//                                          (content/course/*.json, lib/courseSeed.ts).
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Db = SupabaseClient<any, any, any>;
@@ -98,6 +101,15 @@ export async function POST(req: Request) {
   const db = await adminDb(req);
   if (db instanceof NextResponse) return db;
   const b = await req.json().catch(() => null);
+  if (b?.action === "sync") {
+    try {
+      const results = await syncCourseSeed(db);
+      for (const r of results) if (r.result !== "unchanged") purge(r.slug);
+      return NextResponse.json({ ok: true, results });
+    } catch (e) {
+      return NextResponse.json({ ok: false, error: e instanceof Error ? e.message : "failed" }, { status: 500 });
+    }
+  }
   if (!b || typeof b.id !== "string" || !UUID_RE.test(b.id)) return NextResponse.json({ ok: false, error: "Bad request" }, { status: 400 });
   const { data: row } = await db.from("course_lessons").select("slug").eq("id", b.id).maybeSingle();
   if (!row) return NextResponse.json({ ok: false, error: "Not found" }, { status: 404 });
