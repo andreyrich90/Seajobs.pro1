@@ -13,38 +13,43 @@
   "ro": "Pilotul la bord: comenzi la cârmă și la mașină"
  },
  "summary": {
-  "en": "The Master–pilot briefing, helm and engine orders, and the closed loop every helmsman must keep.",
-  "ru": "Передача данных лоцману, команды на руль и в машину и замкнутый цикл, который обязан соблюдать каждый рулевой.",
-  "ua": "Передача даних лоцману, команди на стерно й у машину та замкнений цикл, який має дотримувати кожен стерновий.",
-  "pl": "Odprawa kapitan–pilot, komendy na ster i do maszyny oraz zamknięta pętla, której musi pilnować każdy sternik.",
-  "ro": "Briefingul căpitan–pilot, comenzile la cârmă și la mașină și bucla închisă pe care o respectă orice timonier."
+  "en": "From the pilot ladder to the berth: the Master-Pilot exchange, helm and engine orders, the bow thruster, who stays responsible and what SOLAS asks of the ladder.",
+  "ru": "От лоцманского трапа до причала: обмен информацией с лоцманом, рулевые и машинные команды, подруливающее устройство, кто остаётся ответственным и что SOLAS требует от трапа.",
+  "ua": "Від лоцманського трапа до причалу: обмін інформацією з лоцманом, кермові й машинні команди, підрулювальний пристрій, хто лишається відповідальним і що SOLAS вимагає від трапа.",
+  "pl": "Od sztormtrapu do nabrzeża: wymiana informacji z pilotem, komendy sterowe i maszynowe, ster strumieniowy, kto odpowiada i czego SOLAS wymaga od trapu.",
+  "ro": "De la scara de pilot la cheu: schimbul de informații cu pilotul, comenzile de cârmă și de mașină, propulsorul de prova, cine rămâne responsabil și ce cere SOLAS de la scară."
  },
  "content": {
   "goals": {
    "en": [
-    "learn 12 words of the bridge: helm and engine orders, pilot, tug",
-    "follow a pilot's orders and the helmsman's replies by ear",
-    "use the closed loop: order, repeat back, report"
+    "learn 24 words and 12 phrases for pilotage: helm, rudder, hard-a-starboard, nothing to port, bow thruster, under-keel clearance…",
+    "know who is responsible with a pilot on board, what the Master-Pilot exchange covers and what SOLAS V/23 requires for the pilot ladder",
+    "follow the pilot's helm and engine orders by ear, from boarding to alongside",
+    "use the closed loop of order, repeat-back and report, and ask exact questions at the exchange"
    ],
    "ru": [
-    "выучите 12 слов мостика: команды на руль и в машину, лоцман, буксир",
-    "поймёте на слух команды лоцмана и ответы рулевого",
-    "освоите замкнутый цикл: команда, повтор, доклад"
+    "выучите 24 слова и 12 фраз лоцманской проводки: helm, rudder, hard-a-starboard, nothing to port, bow thruster, under-keel clearance…",
+    "узнаете, кто отвечает при лоцмане, что входит в обмен информацией Master и лоцмана и что требует SOLAS V/23 к лоцманскому трапу",
+    "поймёте на слух рулевые и машинные команды лоцмана — от посадки до причала",
+    "научитесь работать по циклу команда — повтор — доклад и задавать точные вопросы при обмене информацией"
    ],
    "ua": [
-    "вивчите 12 слів містка: команди на стерно й у машину, лоцман, буксир",
-    "зрозумієте на слух команди лоцмана й відповіді стернового",
-    "опануєте замкнений цикл: команда, повтор, доповідь"
+    "вивчите 24 слова й 12 фраз лоцманського проведення: helm, rudder, hard-a-starboard, nothing to port, bow thruster, under-keel clearance…",
+    "дізнаєтеся, хто відповідає за лоцмана, що входить в обмін інформацією Master і лоцмана і що вимагає SOLAS V/23 до лоцманського трапа",
+    "зрозумієте на слух кермові й машинні команди лоцмана — від посадки до причалу",
+    "навчитеся працювати за циклом команда — повтор — доповідь і ставити точні запитання під час обміну інформацією"
    ],
    "pl": [
-    "poznasz 12 słów mostka: komendy na ster i do maszyny, pilot, holownik",
-    "zrozumiesz ze słuchu komendy pilota i odpowiedzi sternika",
-    "opanujesz zamkniętą pętlę: komenda, powtórzenie, meldunek"
+    "poznasz 24 słowa i 12 zwrotów pilotażu: helm, rudder, hard-a-starboard, nothing to port, bow thruster, under-keel clearance…",
+    "dowiesz się, kto odpowiada przy pilocie, co obejmuje wymiana informacji Master–pilot i czego SOLAS V/23 wymaga od sztormtrapu",
+    "zrozumiesz ze słuchu komendy sterowe i maszynowe pilota — od wejścia na statek do nabrzeża",
+    "nauczysz się pętli komenda — powtórzenie — meldunek i dokładnych pytań przy wymianie informacji"
    ],
    "ro": [
-    "învățați 12 cuvinte de pe punte: comenzi la cârmă și la mașină, pilot, remorcher",
-    "înțelegeți după ureche comenzile pilotului și răspunsurile timonierului",
-    "folosiți bucla închisă: comandă, repetare, raport"
+    "învățați 24 de cuvinte și 12 expresii de pilotaj: helm, rudder, hard-a-starboard, nothing to port, bow thruster, under-keel clearance…",
+    "aflați cine răspunde când e pilot la bord, ce cuprinde schimbul Master–pilot și ce cere SOLAS V/23 pentru scara de pilot",
+    "înțelegeți după ureche comenzile de cârmă și de mașină ale pilotului, de la îmbarcare la cheu",
+    "lucrați în bucla ordin — repetare — raport și puneți întrebări exacte la schimbul de informații"
    ]
   },
   "words": [
@@ -320,6 +325,279 @@
      "pl": "Sternik musi powtarzać każdą komendę.",
      "ro": "Timonierul trebuie să repete fiecare comandă."
     }
+   },
+   {
+    "w": "helm",
+    "ipa": "/helm/",
+    "cyr": "хэлм",
+    "tr": {
+     "en": "the steering: the wheel and the rudder it moves",
+     "ru": "руль (штурвал и перо руля)",
+     "ua": "стерно (штурвал і перо керма)",
+     "pl": "ster",
+     "ro": "cârma"
+    },
+    "ex": "Helm orders are given by the pilot and repeated by the helmsman.",
+    "forms": [
+     "helm",
+     "helmsman"
+    ],
+    "exTr": {
+     "ru": "Рулевые команды даёт лоцман, а рулевой их повторяет.",
+     "ua": "Кермові команди дає лоцман, а стерновий їх повторює.",
+     "pl": "Komendy sterowe wydaje pilot, a sternik je powtarza.",
+     "ro": "Comenzile de cârmă le dă pilotul, iar timonierul le repetă."
+    }
+   },
+   {
+    "w": "rudder",
+    "ipa": "/ˈrʌdə/",
+    "cyr": "ра́дэ",
+    "tr": {
+     "en": "the blade at the stern that turns the ship",
+     "ru": "перо руля",
+     "ua": "перо керма",
+     "pl": "płetwa sterowa",
+     "ro": "pana cârmei"
+    },
+    "ex": "The rudder angle is ten degrees to port.",
+    "forms": [
+     "rudder",
+     "rudders"
+    ],
+    "exTr": {
+     "ru": "Угол перекладки руля — десять градусов влево.",
+     "ua": "Кут перекладання керма — десять градусів ліворуч.",
+     "pl": "Wychylenie steru wynosi dziesięć stopni w lewo.",
+     "ro": "Unghiul cârmei e zece grade la babord."
+    }
+   },
+   {
+    "w": "wheel",
+    "ipa": "/wiːl/",
+    "cyr": "уи:л",
+    "tr": {
+     "en": "the steering wheel; in reports, the rudder angle",
+     "ru": "штурвал; в докладе — положение руля",
+     "ua": "штурвал; у доповіді — положення керма",
+     "pl": "koło sterowe; w meldunku — wychylenie steru",
+     "ro": "timona; în raport — unghiul cârmei"
+    },
+    "ex": "Wheel is port ten.",
+    "forms": [
+     "wheel"
+    ],
+    "exTr": {
+     "ru": "Руль лево десять.",
+     "ua": "Кермо ліво десять.",
+     "pl": "Ster lewo dziesięć.",
+     "ro": "Cârma babord zece."
+    }
+   },
+   {
+    "w": "hard-a-starboard",
+    "ipa": "/ˌhɑːd ə ˈstɑːbəd/",
+    "cyr": "ха:д э ста́:бэд",
+    "tr": {
+     "en": "the rudder fully to starboard",
+     "ru": "право на борт",
+     "ua": "право на борт",
+     "pl": "prawo na burtę",
+     "ro": "tribord la maximum"
+    },
+    "ex": "Hard-a-starboard! — Hard-a-starboard. Wheel is hard-a-starboard.",
+    "forms": [
+     "hard-a-starboard",
+     "hard-a-port"
+    ],
+    "exTr": {
+     "ru": "Право на борт! — Право на борт. Руль право на борту.",
+     "ua": "Право на борт! — Право на борт. Кермо право на борту.",
+     "pl": "Prawo na burtę! — Prawo na burtę. Ster prawo na burcie.",
+     "ro": "Tribord la maximum! — Tribord la maximum. Cârma tribord la maximum."
+    }
+   },
+   {
+    "w": "full ahead",
+    "ipa": "/ˌfʊl əˈhed/",
+    "cyr": "фул эхэ́д",
+    "tr": {
+     "en": "the engine order for maximum speed forward",
+     "ru": "полный вперёд",
+     "ua": "повний вперед",
+     "pl": "cała naprzód",
+     "ro": "toată viteza înainte"
+    },
+    "ex": "Full ahead is used only outside the harbour.",
+    "forms": [
+     "full"
+    ],
+    "exTr": {
+     "ru": "Полный вперёд дают только за пределами гавани.",
+     "ua": "Повний вперед дають лише за межами гавані.",
+     "pl": "Całą naprzód daje się tylko poza portem.",
+     "ro": "Toată viteza înainte se dă doar în afara portului."
+    }
+   },
+   {
+    "w": "stop engine",
+    "ipa": "/ˌstɒp ˈendʒɪn/",
+    "cyr": "стоп э́нджин",
+    "tr": {
+     "en": "the order to stop the propeller",
+     "ru": "стоп машина",
+     "ua": "стоп машина",
+     "pl": "stop maszyna",
+     "ro": "stop mașina"
+    },
+    "ex": "Stop engine. — Engine is stopped.",
+    "forms": [
+     "stop",
+     "stopped"
+    ],
+    "exTr": {
+     "ru": "Стоп машина. — Машина остановлена.",
+     "ua": "Стоп машина. — Машину зупинено.",
+     "pl": "Stop maszyna. — Maszyna zatrzymana.",
+     "ro": "Stop mașina. — Mașina e oprită."
+    }
+   },
+   {
+    "w": "nothing to port",
+    "ipa": "/ˌnʌθɪŋ tə ˈpɔːt/",
+    "cyr": "на́син тэ по:т",
+    "tr": {
+     "en": "do not let the heading go to port of the ordered course",
+     "ru": "левее не ходить",
+     "ua": "лівіше не ходити",
+     "pl": "nic w lewo",
+     "ro": "nimic la babord"
+    },
+    "ex": "Nothing to port — there is a shallow patch on the left.",
+    "forms": [
+     "nothing"
+    ],
+    "exTr": {
+     "ru": "Левее не ходить — слева мель.",
+     "ua": "Лівіше не ходити — ліворуч мілина.",
+     "pl": "Nic w lewo — po lewej jest płycizna.",
+     "ro": "Nimic la babord — în stânga e un banc."
+    }
+   },
+   {
+    "w": "Master-Pilot exchange",
+    "ipa": "/ˈmɑːstə ˈpaɪlət ɪksˈtʃeɪndʒ/",
+    "cyr": "ма́:стэ па́йлэт икстчэ́йндж",
+    "tr": {
+     "en": "the briefing between the Master and the pilot (MPX)",
+     "ru": "обмен информацией между Master и лоцманом (MPX)",
+     "ua": "обмін інформацією між Master і лоцманом (MPX)",
+     "pl": "wymiana informacji między Masterem a pilotem (MPX)",
+     "ro": "schimbul de informații Master–pilot (MPX)"
+    },
+    "ex": "The Master-Pilot exchange takes place as soon as the pilot is on the bridge.",
+    "forms": [
+     "exchange",
+     "mpx"
+    ],
+    "exTr": {
+     "ru": "Обмен информацией с лоцманом проводят, как только он на мостике.",
+     "ua": "Обмін інформацією з лоцманом проводять, щойно він на містку.",
+     "pl": "Wymiana informacji z pilotem odbywa się, gdy tylko wejdzie na mostek.",
+     "ro": "Schimbul de informații are loc imediat ce pilotul e pe comandă."
+    }
+   },
+   {
+    "w": "bow thruster",
+    "ipa": "/ˈbaʊ ˌθrʌstə/",
+    "cyr": "ба́у сра́стэ",
+    "tr": {
+     "en": "a propeller across the bow that pushes it sideways",
+     "ru": "носовое подруливающее устройство",
+     "ua": "носовий підрулювальний пристрій",
+     "pl": "ster strumieniowy dziobowy",
+     "ro": "propulsor transversal de prova"
+    },
+    "ex": "Bow thruster half to port.",
+    "forms": [
+     "thruster",
+     "thrusters"
+    ],
+    "exTr": {
+     "ru": "Подруливающее — половина влево.",
+     "ua": "Підрулювальний — половина ліворуч.",
+     "pl": "Ster strumieniowy — pół w lewo.",
+     "ro": "Propulsorul de prova — jumătate la babord."
+    }
+   },
+   {
+    "w": "anchor",
+    "ipa": "/ˈæŋkə/",
+    "cyr": "э́нкэ",
+    "tr": {
+     "en": "the heavy hook that holds the ship to the bottom",
+     "ru": "якорь",
+     "ua": "якір",
+     "pl": "kotwica",
+     "ro": "ancoră"
+    },
+    "ex": "Both anchors are ready for letting go.",
+    "forms": [
+     "anchor",
+     "anchors"
+    ],
+    "exTr": {
+     "ru": "Оба якоря готовы к отдаче.",
+     "ua": "Обидва якорі готові до віддачі.",
+     "pl": "Obie kotwice gotowe do rzucenia.",
+     "ro": "Ambele ancore sunt gata de fundarisire."
+    }
+   },
+   {
+    "w": "under-keel clearance",
+    "ipa": "/ˌʌndə ˈkiːl ˈklɪərəns/",
+    "cyr": "а́ндэ ки:л кли́эрэнс",
+    "tr": {
+     "en": "the depth of water under the bottom (UKC)",
+     "ru": "запас воды под килем",
+     "ua": "запас води під кілем",
+     "pl": "zapas wody pod stępką",
+     "ro": "adâncimea sub chilă"
+    },
+    "ex": "Under-keel clearance is two decimal five metres.",
+    "forms": [
+     "under-keel",
+     "ukc"
+    ],
+    "exTr": {
+     "ru": "Запас воды под килем — два с половиной метра.",
+     "ua": "Запас води під кілем — два з половиною метри.",
+     "pl": "Zapas wody pod stępką to dwa i pół metra.",
+     "ro": "Adâncimea sub chilă e doi virgulă cinci metri."
+    }
+   },
+   {
+    "w": "breakwater",
+    "ipa": "/ˈbreɪkwɔːtə/",
+    "cyr": "брэ́йкуо:тэ",
+    "tr": {
+     "en": "the wall that protects a harbour from the waves",
+     "ru": "волнолом, мол",
+     "ua": "хвилеріз, мол",
+     "pl": "falochron",
+     "ro": "dig"
+    },
+    "ex": "Two tugs will meet us at the breakwater.",
+    "forms": [
+     "breakwater",
+     "breakwaters"
+    ],
+    "exTr": {
+     "ru": "Два буксира встретят нас у волнолома.",
+     "ua": "Два буксири зустрінуть нас біля хвилеріза.",
+     "pl": "Dwa holowniki spotkają nas przy falochronie.",
+     "ro": "Două remorchere ne vor aștepta la dig."
+    }
    }
   ],
   "dialogue": {
@@ -530,7 +808,14 @@
       "The crew list",
       "The logbook"
      ],
-     "correct": 1
+     "correct": 1,
+     "why": {
+      "en": "\"Here is the pilot card\" — the ship's data for the pilot.",
+      "ru": "«Here is the pilot card» — данные судна для лоцмана.",
+      "ua": "«Here is the pilot card» — дані судна для лоцмана.",
+      "pl": "„Here is the pilot card” — dane statku dla pilota.",
+      "ro": "„Here is the pilot card” — datele navei pentru pilot."
+     }
     },
     {
      "q": "What is the ship's draught?",
@@ -540,7 +825,14 @@
       "9.4 m",
       "4.8 m"
      ],
-     "correct": 0
+     "correct": 0,
+     "why": {
+      "en": "\"Eight decimal four metres\": 8.4 m.",
+      "ru": "«Eight decimal four metres» — 8,4 м.",
+      "ua": "«Eight decimal four metres» — 8,4 м.",
+      "pl": "„Eight decimal four metres” — 8,4 m.",
+      "ro": "„Eight decimal four metres” — 8,4 m."
+     }
     },
     {
      "q": "Where will the tugs meet the ship?",
@@ -550,7 +842,14 @@
       "At the berth",
       "At the anchorage"
      ],
-     "correct": 1
+     "correct": 1,
+     "why": {
+      "en": "\"Two tugs will meet us at the breakwater.\"",
+      "ru": "«At the breakwater» — у волнолома.",
+      "ua": "«At the breakwater» — біля хвилеріза.",
+      "pl": "„At the breakwater” — przy falochronie.",
+      "ro": "„At the breakwater” — la dig."
+     }
     },
     {
      "q": "What is the first engine order?",
@@ -560,7 +859,14 @@
       "Slow astern",
       "Half ahead"
      ],
-     "correct": 1
+     "correct": 1,
+     "why": {
+      "en": "\"Dead slow ahead, please.\"",
+      "ru": "«Dead slow ahead» — самый малый вперёд.",
+      "ua": "«Dead slow ahead» — найменший вперед.",
+      "pl": "„Dead slow ahead” — najwolniej naprzód.",
+      "ro": "„Dead slow ahead” — foarte încet înainte."
+     }
     },
     {
      "q": "Which course does the pilot finally order?",
@@ -570,7 +876,14 @@
       "345°",
       "245°"
      ],
-     "correct": 2
+     "correct": 2,
+     "why": {
+      "en": "\"Steer three-four-five.\" 342 was the heading when she was steadied.",
+      "ru": "«Steer three-four-five». 342 — курс, когда судно одержали.",
+      "ua": "«Steer three-four-five». 342 — курс, коли судно одержали.",
+      "pl": "„Steer three-four-five”. 342 to kurs w chwili zatrzymania zwrotu.",
+      "ro": "„Steer three-four-five”. 342 era capul la oprirea girației."
+     }
     },
     {
      "q": "Where will the forward tug make fast?",
@@ -580,7 +893,14 @@
       "On the port bow",
       "On the port quarter"
      ],
-     "correct": 2
+     "correct": 2,
+     "why": {
+      "en": "\"The forward tug will make fast on the port bow.\"",
+      "ru": "«On the port bow» — на левой скуле.",
+      "ua": "«On the port bow» — на лівій вилиці.",
+      "pl": "„On the port bow” — na lewym dziobie.",
+      "ro": "„On the port bow” — pe prova babord."
+     }
     }
    ]
   },
@@ -713,6 +1033,206 @@
     }
    },
    {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "port",
+      "tr": {
+       "en": "the left side of the ship, looking forward",
+       "ru": "левый борт",
+       "ua": "лівий борт",
+       "pl": "lewa burta",
+       "ro": "babord"
+      }
+     },
+     {
+      "en": "starboard",
+      "tr": {
+       "en": "the right side of the ship, looking forward",
+       "ru": "правый борт",
+       "ua": "правий борт",
+       "pl": "prawa burta",
+       "ro": "tribord"
+      }
+     },
+     {
+      "en": "midships",
+      "tr": {
+       "en": "rudder in the middle, zero angle",
+       "ru": "прямо руль",
+       "ua": "прямо стерно",
+       "pl": "ster zero (prosto)",
+       "ro": "cârma la zero (la mijloc)"
+      }
+     },
+     {
+      "en": "steady",
+      "tr": {
+       "en": "keep the ship on the heading she has at that moment",
+       "ru": "так держать",
+       "ua": "так тримати",
+       "pl": "trzymaj tak (steady)",
+       "ro": "ține așa"
+      }
+     },
+     {
+      "en": "heading",
+      "tr": {
+       "en": "the direction the bow points at this moment",
+       "ru": "курс (куда смотрит нос)",
+       "ua": "курс (куди дивиться ніс)",
+       "pl": "kurs (kierunek dziobu)",
+       "ro": "direcția prorei (cap)"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "rudder",
+      "tr": {
+       "en": "the blade at the stern that turns the ship",
+       "ru": "перо руля",
+       "ua": "перо керма",
+       "pl": "płetwa sterowa",
+       "ro": "pana cârmei"
+      }
+     },
+     {
+      "en": "bow thruster",
+      "tr": {
+       "en": "a propeller across the bow that pushes it sideways",
+       "ru": "носовое подруливающее устройство",
+       "ua": "носовий підрулювальний пристрій",
+       "pl": "ster strumieniowy dziobowy",
+       "ro": "propulsor transversal de prova"
+      }
+     },
+     {
+      "en": "anchor",
+      "tr": {
+       "en": "the heavy hook that holds the ship to the bottom",
+       "ru": "якорь",
+       "ua": "якір",
+       "pl": "kotwica",
+       "ro": "ancoră"
+      }
+     },
+     {
+      "en": "under-keel clearance",
+      "tr": {
+       "en": "the depth of water under the bottom (UKC)",
+       "ru": "запас воды под килем",
+       "ua": "запас води під кілем",
+       "pl": "zapas wody pod stępką",
+       "ro": "adâncimea sub chilă"
+      }
+     },
+     {
+      "en": "breakwater",
+      "tr": {
+       "en": "the wall that protects a harbour from the waves",
+       "ru": "волнолом, мол",
+       "ua": "хвилеріз, мол",
+       "pl": "falochron",
+       "ro": "dig"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "Midships.",
+    "answer": "midships"
+   },
+   {
+    "type": "type",
+    "say": "Wheel is port ten.",
+    "answer": "wheel is port ten",
+    "alts": [
+     "wheel is port 10"
+    ]
+   },
+   {
+    "type": "type",
+    "say": "Stop engine.",
+    "answer": "stop engine"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Reply to the pilot's order \"Starboard twenty\"",
+     "ru": "Ответьте на команду лоцмана «Starboard twenty»",
+     "ua": "Відповідайте на команду лоцмана «Starboard twenty»",
+     "pl": "Odpowiedz na komendę pilota „Starboard twenty”",
+     "ro": "Răspunde la ordinul pilotului „Starboard twenty”"
+    },
+    "options": [
+     "Right twenty, done.",
+     "Yes, OK.",
+     "Twenty starboard, Captain.",
+     "Starboard twenty. Wheel is starboard twenty."
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Repeat the order, then report the wheel.",
+     "ru": "Повторите команду, затем доложите о руле.",
+     "ua": "Повторіть команду, потім доповідайте про кермо.",
+     "pl": "Powtórz komendę, potem zamelduj ster.",
+     "ro": "Repetă ordinul, apoi raportează cârma."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell the pilot the ship is not turning when the rudder is over",
+     "ru": "Сообщите лоцману, что судно не слушается руля",
+     "ua": "Повідомте лоцмана, що судно не слухається керма",
+     "pl": "Powiedz pilotowi, że statek nie słucha steru",
+     "ro": "Spune-i pilotului că nava nu ascultă de cârmă"
+    },
+    "options": [
+     "Rudder is lazy today.",
+     "Ship no turn.",
+     "She is not answering the wheel.",
+     "The wheel is broken, I think maybe."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "The fixed report: \"She is not answering the wheel.\"",
+     "ru": "Стандартный доклад: «She is not answering the wheel».",
+     "ua": "Стандартна доповідь: «She is not answering the wheel».",
+     "pl": "Standardowy meldunek: „She is not answering the wheel”.",
+     "ro": "Raportul standard: „She is not answering the wheel”."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask the pilot how many tugs there will be",
+     "ru": "Спросите лоцмана, сколько будет буксиров",
+     "ua": "Спитайте лоцмана, скільки буде буксирів",
+     "pl": "Zapytaj pilota, ile będzie holowników",
+     "ro": "Întreabă pilotul câte remorchere vor fi"
+    },
+    "options": [
+     "How much tugs we have?",
+     "How many tug will be?",
+     "Tugs are how many?",
+     "How many tugs will we have?"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "How many + plural noun.",
+     "ru": "How many + существительное во множественном числе.",
+     "ua": "How many + іменник у множині.",
+     "pl": "How many + rzeczownik w liczbie mnogiej.",
+     "ro": "How many + substantiv la plural."
+    }
+   },
+   {
     "type": "gap",
     "q": "Pilot: \"Port ten.\" Helmsman: \"___\"",
     "options": [
@@ -785,6 +1305,24 @@
     }
    },
    {
+    "type": "gap",
+    "q": "Pilot: \"Ease to ten.\" The rudder angle gets ___.",
+    "options": [
+     "bigger",
+     "zero",
+     "smaller",
+     "hard over"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Ease = reduce the angle on the same side.",
+     "ru": "Ease — уменьшить угол на ту же сторону.",
+     "ua": "Ease — зменшити кут на той самий бік.",
+     "pl": "Ease — zmniejszyć wychylenie na tę samą stronę.",
+     "ro": "Ease — micșorezi unghiul pe aceeași parte."
+    }
+   },
+   {
     "type": "order",
     "words": [
      "is",
@@ -815,6 +1353,21 @@
      "ua": "На курсі 345.",
      "pl": "Na kursie 345.",
      "ro": "Pe drum 345."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the under-keel clearance",
+     "what is"
+    ],
+    "answer": "what is the under-keel clearance",
+    "hint": {
+     "en": "What is the under-keel clearance?",
+     "ru": "Какой запас под килем?",
+     "ua": "Який запас під кілем?",
+     "pl": "Jaki jest zapas pod stępką?",
+     "ro": "Care e adâncimea sub chilă?"
     }
    }
   ],
@@ -954,6 +1507,743 @@
      "pl": "Powtórz komendę dokładnie, potem melduj.",
      "ro": "Repetați comanda exact, apoi raportați."
     }
+   },
+   {
+    "q": "When a pilot is on board, who is responsible for the safety of the ship?",
+    "options": [
+     "The tug master",
+     "The port authority",
+     "Only the pilot",
+     "The Master, together with the officer of the watch"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "The pilot's presence does not relieve the Master or the OOW of their duties.",
+     "ru": "Присутствие лоцмана не освобождает Master и вахтенного помощника от обязанностей.",
+     "ua": "Присутність лоцмана не звільняє Master і вахтового помічника від обов'язків.",
+     "pl": "Obecność pilota nie zwalnia Mastera i oficera wachtowego z obowiązków.",
+     "ro": "Prezența pilotului nu îi scutește pe Master și pe ofițerul de cart de obligații."
+    }
+   },
+   {
+    "q": "Under SOLAS V/23, the pilot climbs a pilot ladder:",
+    "options": [
+     "only at night",
+     "not less than 1.5 m and not more than 9 m",
+     "any height up to 20 m",
+     "less than 1 m"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Above 9 m a combination with the accommodation ladder is used.",
+     "ru": "Выше 9 м используют комбинацию с забортным трапом.",
+     "ua": "Вище 9 м використовують комбінацію із забортним трапом.",
+     "pl": "Powyżej 9 m stosuje się połączenie z trapem burtowym.",
+     "ro": "Peste 9 m se folosește combinația cu scara de bord."
+    }
+   },
+   {
+    "q": "\"Nothing to port\" means:",
+    "options": [
+     "do not let the heading go to port",
+     "put the rudder to port",
+     "there is nothing on the port side",
+     "stop the engine"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Keep the ship from going left of the ordered course.",
+     "ru": "Не дать судну уйти левее заданного курса.",
+     "ua": "Не дати судну піти лівіше заданого курсу.",
+     "pl": "Nie pozwolić statkowi zejść w lewo od kursu.",
+     "ro": "Nu lași nava să meargă la stânga drumului dat."
+    }
+   },
+   {
+    "q": "The order to put the rudder fully to starboard is:",
+    "options": [
+     "Maximum right",
+     "Full starboard",
+     "Starboard all",
+     "Hard-a-starboard"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "SMCP: Hard-a-starboard.",
+     "ru": "SMCP: Hard-a-starboard.",
+     "ua": "SMCP: Hard-a-starboard.",
+     "pl": "SMCP: Hard-a-starboard.",
+     "ro": "SMCP: Hard-a-starboard."
+    }
+   },
+   {
+    "q": "At the Master-Pilot exchange, the ship gives the pilot the:",
+    "options": [
+     "pilot card",
+     "cargo manifest",
+     "menu",
+     "crew list"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "The pilot card holds draught, dimensions, engine and steering data and defects.",
+     "ru": "В лоцманской карточке — осадка, размеры, данные машины и руля, неисправности.",
+     "ua": "У лоцманській картці — осадка, розміри, дані машини й керма, несправності.",
+     "pl": "Karta pilotowa zawiera zanurzenie, wymiary, dane maszyny i steru oraz usterki.",
+     "ro": "Fișa de pilot are pescajul, dimensiunile, date de mașină și cârmă și defectele."
+    }
+   },
+   {
+    "q": "___ side alongside? — Port side.",
+    "options": [
+     "How many",
+     "Any",
+     "Which",
+     "What time"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "A choice between two sides: which.",
+     "ru": "Выбор из двух бортов — which.",
+     "ua": "Вибір із двох бортів — which.",
+     "pl": "Wybór jednej z dwóch burt — which.",
+     "ro": "O alegere între două borduri — which."
+    }
+   },
+   {
+    "q": "You see a small boat ahead that the pilot has not mentioned. You should:",
+    "options": [
+     "say nothing, the pilot knows",
+     "wait until the pilot sees it",
+     "leave the bridge",
+     "report it at once"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Speaking up is part of good bridge teamwork.",
+     "ru": "Сказать — часть хорошей работы команды мостика.",
+     "ua": "Сказати — частина доброї роботи команди містка.",
+     "pl": "Zgłoszenie to część dobrej pracy zespołu mostkowego.",
+     "ro": "A spune e parte din lucrul bun în echipă pe comandă."
+    }
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Good morning, Pilot. Welcome on board. Here is the pilot card.",
+    "tr": {
+     "ru": "Доброе утро, лоцман. Добро пожаловать на борт. Вот лоцманская карточка.",
+     "ua": "Доброго ранку, лоцмане. Ласкаво просимо на борт. Ось лоцманська картка.",
+     "pl": "Dzień dobry, pilocie. Witamy na pokładzie. Oto karta pilotowa.",
+     "ro": "Bună dimineața, domnule pilot. Bine ați venit la bord. Iată fișa de pilot."
+    }
+   },
+   {
+    "en": "Our draught is eight decimal four metres. The engine is ready.",
+    "tr": {
+     "ru": "Наша осадка — восемь и четыре десятых метра. Машина готова.",
+     "ua": "Наша осадка — вісім і чотири десятих метра. Машина готова.",
+     "pl": "Nasze zanurzenie to osiem przecinek cztery metra. Maszyna gotowa.",
+     "ro": "Pescajul nostru e opt virgulă patru metri. Mașina e gata."
+    }
+   },
+   {
+    "en": "Any problems with the engine, the steering gear or the anchors?",
+    "tr": {
+     "ru": "Есть проблемы с машиной, рулевым устройством или якорями?",
+     "ua": "Є проблеми з машиною, кермовим пристроєм чи якорями?",
+     "pl": "Czy są problemy z maszyną, maszyną sterową lub kotwicami?",
+     "ro": "Probleme cu mașina, instalația de guvernare sau ancorele?"
+    },
+    "note": {
+     "en": "The pilot's first question. Answer honestly: a weak engine or a slow rudder changes the whole plan.",
+     "ru": "Первый вопрос лоцмана. Отвечайте честно: слабая машина или медленный руль меняют весь план.",
+     "ua": "Перше запитання лоцмана. Відповідайте чесно: слабка машина чи повільне кермо змінюють увесь план.",
+     "pl": "Pierwsze pytanie pilota. Odpowiadaj szczerze: słaba maszyna czy wolny ster zmieniają cały plan.",
+     "ro": "Prima întrebare a pilotului. Răspunde cinstit: o mașină slabă sau o cârmă lentă schimbă tot planul."
+    }
+   },
+   {
+    "en": "Port ten. — Port ten. Wheel is port ten.",
+    "tr": {
+     "ru": "Лево десять. — Лево десять. Руль лево десять.",
+     "ua": "Ліво десять. — Ліво десять. Кермо ліво десять.",
+     "pl": "Lewo dziesięć. — Lewo dziesięć. Ster lewo dziesięć.",
+     "ro": "Babord zece. — Babord zece. Cârma babord zece."
+    },
+    "note": {
+     "en": "Order, repeat, report: the helmsman repeats the order, puts the wheel over, and reports when the rudder is there.",
+     "ru": "Приказ, повтор, доклад: рулевой повторяет, перекладывает руль и докладывает, когда руль на месте.",
+     "ua": "Наказ, повтор, доповідь: стерновий повторює, перекладає кермо й доповідає, коли кермо на місці.",
+     "pl": "Komenda, powtórzenie, meldunek: sternik powtarza, wykłada ster i melduje, gdy ster jest wychylony.",
+     "ro": "Ordin, repetare, raport: timonierul repetă, pune cârma și raportează când e acolo."
+    }
+   },
+   {
+    "en": "Midships. — Midships. Wheel is midships.",
+    "tr": {
+     "ru": "Прямо руль. — Прямо руль. Руль прямо.",
+     "ua": "Прямо кермо. — Прямо кермо. Кермо прямо.",
+     "pl": "Ster zero. — Ster zero. Ster zero.",
+     "ro": "Cârma la mijloc. — Cârma la mijloc. Cârma e la mijloc."
+    }
+   },
+   {
+    "en": "Steady. Heading three-four-two.",
+    "tr": {
+     "ru": "Так держать. Курс триста сорок два.",
+     "ua": "Так тримати. Курс триста сорок два.",
+     "pl": "Tak trzymać. Kurs trzysta czterdzieści dwa.",
+     "ro": "Ține drumul. Cap trei-patru-doi."
+    }
+   },
+   {
+    "en": "Steer three-four-five.",
+    "tr": {
+     "ru": "Править на триста сорок пять.",
+     "ua": "Правити на триста сорок п'ять.",
+     "pl": "Sterować trzysta czterdzieści pięć.",
+     "ro": "Guvernează trei-patru-cinci."
+    }
+   },
+   {
+    "en": "Ease to ten. — Wheel is starboard ten.",
+    "tr": {
+     "ru": "Отводи до десяти. — Руль право десять.",
+     "ua": "Відводь до десяти. — Кермо право десять.",
+     "pl": "Zmniejsz do dziesięciu. — Ster prawo dziesięć.",
+     "ro": "Redu la zece. — Cârma tribord zece."
+    },
+    "note": {
+     "en": "\"Ease to\" reduces the rudder angle on the same side.",
+     "ru": "«Ease to» — уменьшить угол перекладки на ту же сторону.",
+     "ua": "«Ease to» — зменшити кут перекладання на той самий бік.",
+     "pl": "„Ease to” zmniejsza wychylenie steru na tę samą stronę.",
+     "ro": "„Ease to” micșorează unghiul cârmei pe aceeași parte."
+    }
+   },
+   {
+    "en": "Dead slow ahead. — Engine is dead slow ahead.",
+    "tr": {
+     "ru": "Самый малый вперёд. — Машина самый малый вперёд.",
+     "ua": "Найменший вперед. — Машина найменший вперед.",
+     "pl": "Najwolniej naprzód. — Maszyna najwolniej naprzód.",
+     "ro": "Foarte încet înainte. — Mașina foarte încet înainte."
+    }
+   },
+   {
+    "en": "Stop engine. — Engine is stopped.",
+    "tr": {
+     "ru": "Стоп машина. — Машина остановлена.",
+     "ua": "Стоп машина. — Машину зупинено.",
+     "pl": "Stop maszyna. — Maszyna zatrzymana.",
+     "ro": "Stop mașina. — Mașina e oprită."
+    }
+   },
+   {
+    "en": "Nothing to port.",
+    "tr": {
+     "ru": "Левее не ходить.",
+     "ua": "Лівіше не ходити.",
+     "pl": "Nic w lewo.",
+     "ro": "Nimic la babord."
+    }
+   },
+   {
+    "en": "Under-keel clearance is two decimal five metres.",
+    "tr": {
+     "ru": "Запас под килем — два с половиной метра.",
+     "ua": "Запас під кілем — два з половиною метри.",
+     "pl": "Zapas pod stępką to dwa i pół metra.",
+     "ro": "Adâncimea sub chilă e doi virgulă cinci metri."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Pilotage: who is responsible and how the bridge talks",
+    "ru": "Лоцманская проводка: кто отвечает и как говорит мостик",
+    "ua": "Лоцманське проведення: хто відповідає і як говорить місток",
+    "pl": "Pilotaż: kto odpowiada i jak mówi mostek",
+    "ro": "Pilotajul: cine răspunde și cum vorbește puntea"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "The pilot advises; the Master stays responsible",
+      "ru": "Лоцман советует, ответственность остаётся на Master",
+      "ua": "Лоцман радить, відповідальність лишається на Master",
+      "pl": "Pilot doradza, Master odpowiada",
+      "ro": "Pilotul sfătuiește, Master-ul rămâne responsabil"
+     },
+     "body": {
+      "en": "A pilot knows the local waters: the channel, currents, traffic rules, tugs and berths. But under IMO rules (resolution A.960 and STCW) the **presence of a pilot does not relieve the Master or the officer of the watch** of their duties.\n\n• The Master can, and must, **intervene** if the pilot's actions are unsafe.\n• The officer of the watch keeps the position, checks every order against the plan and reports any doubt to the Master.\n• The helmsman obeys the pilot's helm orders — and still repeats and reports each one.",
+      "ru": "Лоцман знает местные воды: фарватер, течения, правила движения, буксиры и причалы. Но по правилам ИМО (резолюция A.960 и ПДНВ) **присутствие лоцмана не освобождает Master и вахтенного помощника** от их обязанностей.\n\n• Master может и обязан **вмешаться**, если действия лоцмана опасны.\n• Вахтенный помощник ведёт счисление, сверяет каждую команду с планом и докладывает Master о любых сомнениях.\n• Рулевой выполняет рулевые команды лоцмана — и всё равно повторяет и докладывает каждую.",
+      "ua": "Лоцман знає місцеві води: фарватер, течії, правила руху, буксири й причали. Але за правилами ІМО (резолюція A.960 і ПДНВ) **присутність лоцмана не звільняє Master і вахтового помічника** від їхніх обов'язків.\n\n• Master може й мусить **втрутитися**, якщо дії лоцмана небезпечні.\n• Вахтовий помічник веде обчислення, звіряє кожну команду з планом і доповідає Master про будь-які сумніви.\n• Стерновий виконує кермові команди лоцмана — і все одно повторює й доповідає кожну.",
+      "pl": "Pilot zna miejscowe wody: tor, prądy, przepisy ruchu, holowniki i nabrzeża. Ale według zasad IMO (rezolucja A.960 i STCW) **obecność pilota nie zwalnia Mastera ani oficera wachtowego** z ich obowiązków.\n\n• Master może i musi **interweniować**, jeśli działania pilota są niebezpieczne.\n• Oficer wachtowy prowadzi pozycję, sprawdza każdą komendę z planem i melduje Masterowi każdą wątpliwość.\n• Sternik wykonuje komendy sterowe pilota — i nadal każdą powtarza i melduje.",
+      "ro": "Pilotul cunoaște apele locale: șenalul, curenții, regulile de trafic, remorcherele și danele. Dar după regulile IMO (rezoluția A.960 și STCW) **prezența pilotului nu îi scutește pe Master și pe ofițerul de cart** de obligațiile lor.\n\n• Master-ul poate și trebuie să **intervină** dacă acțiunile pilotului sunt periculoase.\n• Ofițerul de cart urmărește poziția, verifică fiecare ordin față de plan și raportează Master-ului orice îndoială.\n• Timonierul execută comenzile de cârmă ale pilotului — și totuși repetă și raportează fiecare."
+     }
+    },
+    {
+     "h": {
+      "en": "The Master-Pilot exchange",
+      "ru": "Обмен информацией Master и лоцмана",
+      "ua": "Обмін інформацією Master і лоцмана",
+      "pl": "Wymiana informacji Master–pilot",
+      "ro": "Schimbul de informații Master–pilot"
+     },
+     "body": {
+      "en": "As soon as the pilot reaches the bridge, the Master and the pilot exchange information (the **MPX**):\n• the ship gives the **pilot card**: draught, length, engine and steering data, anchors, any defects\n• the **wheelhouse poster** shows the ship's manoeuvring characteristics\n• the pilot explains the **passage plan**: route, speed, tugs, which side alongside, expected traffic, **under-keel clearance** and weather\n\nBoth agree the plan before the ship enters the narrow water. Questions asked now are much cheaper than questions asked in the channel.",
+      "ru": "Как только лоцман поднялся на мостик, Master и лоцман обмениваются информацией (**MPX**):\n• судно даёт **лоцманскую карточку**: осадка, длина, данные машины и руля, якоря, неисправности\n• **плакат в рулевой рубке** показывает маневренные характеристики судна\n• лоцман объясняет **план перехода**: маршрут, скорость, буксиры, каким бортом к причалу, ожидаемое движение, **запас под килем** и погода\n\nПлан согласуют до входа в стеснённые воды. Вопрос сейчас обходится гораздо дешевле, чем вопрос в канале.",
+      "ua": "Щойно лоцман піднявся на місток, Master і лоцман обмінюються інформацією (**MPX**):\n• судно дає **лоцманську картку**: осадка, довжина, дані машини й керма, якорі, несправності\n• **плакат у стерновій рубці** показує маневрені характеристики судна\n• лоцман пояснює **план переходу**: маршрут, швидкість, буксири, яким бортом до причалу, очікуваний рух, **запас під кілем** і погода\n\nПлан погоджують до входу в стиснені води. Запитання зараз обходиться значно дешевше, ніж запитання в каналі.",
+      "pl": "Gdy tylko pilot wejdzie na mostek, Master i pilot wymieniają informacje (**MPX**):\n• statek daje **kartę pilotową**: zanurzenie, długość, dane maszyny i steru, kotwice, usterki\n• **plakat w sterówce** pokazuje charakterystyki manewrowe statku\n• pilot objaśnia **plan przejścia**: trasę, prędkość, holowniki, którą burtą do nabrzeża, spodziewany ruch, **zapas wody pod stępką** i pogodę\n\nPlan uzgadnia się przed wejściem na wody ograniczone. Pytanie teraz kosztuje dużo mniej niż pytanie w kanale.",
+      "ro": "Imediat ce pilotul ajunge pe comandă, Master-ul și pilotul fac schimbul de informații (**MPX**):\n• nava dă **fișa de pilot**: pescaj, lungime, date despre mașină și cârmă, ancore, defecte\n• **posterul din timonerie** arată caracteristicile de manevră ale navei\n• pilotul explică **planul de trecere**: traseul, viteza, remorcherele, cu ce bord acostăm, traficul așteptat, **adâncimea sub chilă** și vremea\n\nPlanul se convine înainte de intrarea în ape înguste. O întrebare acum costă mult mai puțin decât una în canal."
+     }
+    },
+    {
+     "h": {
+      "en": "Getting the pilot on board",
+      "ru": "Посадка лоцмана",
+      "ua": "Посадка лоцмана",
+      "pl": "Wejście pilota na statek",
+      "ro": "Îmbarcarea pilotului"
+     },
+     "body": {
+      "en": "**SOLAS regulation V/23** sets the rules for the **pilot ladder**:\n• it is rigged so that the pilot climbs **not less than 1.5 metres and not more than 9 metres**; above that, a combination with the accommodation ladder is used\n• the steps rest firmly against the ship's side; the ladder is checked before use\n• a **responsible officer** with a radio meets the pilot at the ladder and takes them to the bridge\n• a lifebuoy with a self-igniting light is ready nearby, and the ladder is lit at night\n\nThe bridge tells the pilot station the side and the height: \"Pilot ladder on the starboard side, one metre above the water.\" ",
+      "ru": "**Правило V/23 SOLAS** задаёт требования к **лоцманскому трапу**:\n• его вывешивают так, чтобы лоцман поднимался **не меньше 1,5 и не больше 9 метров**; выше — используют комбинацию с забортным трапом\n• балясины плотно прилегают к борту; трап проверяют перед использованием\n• **ответственный помощник** с рацией встречает лоцмана у трапа и провожает на мостик\n• рядом готов спасательный круг с самозажигающимся огнём, ночью трап освещён\n\nМостик сообщает лоцманской станции борт и высоту: «Pilot ladder on the starboard side, one metre above the water».",
+      "ua": "**Правило V/23 SOLAS** задає вимоги до **лоцманського трапа**:\n• його вивішують так, щоб лоцман піднімався **не менше 1,5 і не більше 9 метрів**; вище — використовують комбінацію із забортним трапом\n• балясини щільно прилягають до борту; трап перевіряють перед використанням\n• **відповідальний помічник** із рацією зустрічає лоцмана біля трапа й проводжає на місток\n• поруч готовий рятувальний круг із самозаймистим вогнем, уночі трап освітлений\n\nМісток повідомляє лоцманській станції борт і висоту: «Pilot ladder on the starboard side, one metre above the water».",
+      "pl": "**Prawidło V/23 SOLAS** określa wymagania dla **sztormtrapu pilotowego**:\n• wywiesza się go tak, by pilot wspinał się **nie mniej niż 1,5 i nie więcej niż 9 metrów**; powyżej stosuje się połączenie z trapem burtowym\n• szczeble przylegają do burty; trap sprawdza się przed użyciem\n• **odpowiedzialny oficer** z radiotelefonem spotyka pilota przy trapie i prowadzi go na mostek\n• w pobliżu jest gotowe koło ratunkowe z pławką świetlną, a nocą trap jest oświetlony\n\nMostek podaje stacji pilotowej burtę i wysokość: „Pilot ladder on the starboard side, one metre above the water”.",
+      "ro": "**Regula V/23 SOLAS** stabilește cerințele pentru **scara de pilot**:\n• e pusă astfel încât pilotul să urce **cel puțin 1,5 și cel mult 9 metri**; peste această înălțime se folosește combinația cu scara de bord\n• treptele stau ferm lipite de bord; scara e verificată înainte de folosire\n• un **ofițer responsabil** cu stație radio întâmpină pilotul la scară și îl conduce pe comandă\n• alături e pregătit un colac de salvare cu lumină cu aprindere automată, iar noaptea scara e iluminată\n\nPuntea comunică stației de pilotaj bordul și înălțimea: „Pilot ladder on the starboard side, one metre above the water”."
+     },
+     "tip": {
+      "en": "Pilots are killed every year by badly rigged ladders. If the ladder looks wrong to you, say so before the pilot boat comes alongside.",
+      "ru": "Каждый год лоцманы гибнут из-за плохо вывешенных трапов. Если трап кажется вам неправильным, скажите до подхода лоцманского катера.",
+      "ua": "Щороку лоцмани гинуть через погано вивішені трапи. Якщо трап здається вам неправильним, скажіть до підходу лоцманського катера.",
+      "pl": "Co roku piloci giną przez źle wywieszone sztormtrapy. Jeśli trap wydaje ci się zły, powiedz to, zanim podejdzie łódź pilotowa.",
+      "ro": "În fiecare an mor piloți din cauza scărilor puse greșit. Dacă scara ți se pare greșită, spune-o înainte să acosteze pilotina."
+     }
+    },
+    {
+     "h": {
+      "en": "Helm orders (SMCP)",
+      "ru": "Рулевые команды (SMCP)",
+      "ua": "Кермові команди (SMCP)",
+      "pl": "Komendy sterowe (SMCP)",
+      "ro": "Comenzile de cârmă (SMCP)"
+     },
+     "body": {
+      "en": "The SMCP gives fixed helm orders. The most common:\n• **Port / Starboard five, ten, fifteen, twenty** — the rudder angle to that side\n• **Hard-a-port / Hard-a-starboard** — the rudder fully over\n• **Midships** — rudder amidships\n• **Ease to ten** — reduce the angle on the same side\n• **Steady** — stop the swing and keep the heading the ship has now; the helmsman reports it: \"Steady, heading three-four-two.\"\n• **Steer three-four-five** — steer that course\n• **Nothing to port / starboard** — do not let her heading go to that side\n\nOn the bridge we say **port** and **starboard**, never left and right.",
+      "ru": "SMCP даёт постоянные рулевые команды. Самые частые:\n• **Port / Starboard five, ten, fifteen, twenty** — угол перекладки на этот борт (лево / право пять, десять…)\n• **Hard-a-port / Hard-a-starboard** — руль лево / право на борт\n• **Midships** — прямо руль\n• **Ease to ten** — уменьшить угол до десяти на ту же сторону\n• **Steady** — одерживать и держать курс, на котором судно сейчас; рулевой докладывает: «Steady, heading three-four-two».\n• **Steer three-four-five** — править на этот курс\n• **Nothing to port / starboard** — левее / правее не ходить\n\nНа мостике говорят **port** и **starboard**, никогда left и right.",
+      "ua": "SMCP дає сталі кермові команди. Найчастіші:\n• **Port / Starboard five, ten, fifteen, twenty** — кут перекладання на цей борт (ліво / право п'ять, десять…)\n• **Hard-a-port / Hard-a-starboard** — кермо ліво / право на борт\n• **Midships** — прямо кермо\n• **Ease to ten** — зменшити кут до десяти на той самий бік\n• **Steady** — одержувати й тримати курс, на якому судно зараз; стерновий доповідає: «Steady, heading three-four-two».\n• **Steer three-four-five** — правити на цей курс\n• **Nothing to port / starboard** — лівіше / правіше не ходити\n\nНа містку кажуть **port** і **starboard**, ніколи left і right.",
+      "pl": "SMCP podaje stałe komendy sterowe. Najczęstsze:\n• **Port / Starboard five, ten, fifteen, twenty** — wychylenie steru na tę burtę (lewo / prawo pięć, dziesięć…)\n• **Hard-a-port / Hard-a-starboard** — ster lewo / prawo na burtę\n• **Midships** — ster zero\n• **Ease to ten** — zmniejsz wychylenie do dziesięciu na tę samą stronę\n• **Steady** — zatrzymaj zwrot i trzymaj obecny kurs; sternik melduje: „Steady, heading three-four-two”.\n• **Steer three-four-five** — steruj na ten kurs\n• **Nothing to port / starboard** — nic w lewo / w prawo\n\nNa mostku mówi się **port** i **starboard**, nigdy left i right.",
+      "ro": "SMCP dă comenzi de cârmă fixe. Cele mai folosite:\n• **Port / Starboard five, ten, fifteen, twenty** — unghiul cârmei spre acel bord\n• **Hard-a-port / Hard-a-starboard** — cârma la maximum\n• **Midships** — cârma la mijloc\n• **Ease to ten** — micșorează unghiul la zece pe aceeași parte\n• **Steady** — oprește girația și ține capul pe care îl are nava acum; timonierul raportează: „Steady, heading three-four-two”.\n• **Steer three-four-five** — guvernează acel drum\n• **Nothing to port / starboard** — nimic la babord / tribord\n\nPe comandă se spune **port** și **starboard**, niciodată left și right."
+     }
+    },
+    {
+     "h": {
+      "en": "Engine orders",
+      "ru": "Машинные команды",
+      "ua": "Машинні команди",
+      "pl": "Komendy maszynowe",
+      "ro": "Comenzile de mașină"
+     },
+     "body": {
+      "en": "From slow to fast, ahead and astern:\n• **Dead slow ahead / astern** — the slowest\n• **Slow ahead / astern**\n• **Half ahead / astern**\n• **Full ahead / astern**\n• **Stop engine**\n• **Emergency full astern** — only in an emergency\n\nThe officer on the telegraph repeats and reports: \"Half astern. Engine is half astern.\" At the end of the manoeuvre the bridge rings \"**Finished with engine**\", and the engine room may then stop the main engine's readiness.",
+      "ru": "От медленного к быстрому, вперёд и назад:\n• **Dead slow ahead / astern** — самый малый вперёд / назад\n• **Slow ahead / astern** — малый\n• **Half ahead / astern** — средний\n• **Full ahead / astern** — полный\n• **Stop engine** — стоп машина\n• **Emergency full astern** — экстренный полный назад, только в аварийной ситуации\n\nПомощник у телеграфа повторяет и докладывает: «Half astern. Engine is half astern». В конце маневра мостик даёт «**Finished with engine**» — после этого машинное отделение может снять готовность главного двигателя.",
+      "ua": "Від повільного до швидкого, вперед і назад:\n• **Dead slow ahead / astern** — найменший вперед / назад\n• **Slow ahead / astern** — малий\n• **Half ahead / astern** — середній\n• **Full ahead / astern** — повний\n• **Stop engine** — стоп машина\n• **Emergency full astern** — екстрений повний назад, лише в аварійній ситуації\n\nПомічник біля телеграфа повторює й доповідає: «Half astern. Engine is half astern». Наприкінці маневру місток дає «**Finished with engine**» — після цього машинне відділення може зняти готовність головного двигуна.",
+      "pl": "Od najwolniejszej do najszybszej, naprzód i wstecz:\n• **Dead slow ahead / astern** — najwolniej naprzód / wstecz\n• **Slow ahead / astern** — wolno\n• **Half ahead / astern** — pół\n• **Full ahead / astern** — cała\n• **Stop engine** — stop maszyna\n• **Emergency full astern** — awaryjnie cała wstecz, tylko w sytuacji awaryjnej\n\nOficer przy telegrafie powtarza i melduje: „Half astern. Engine is half astern”. Na koniec manewru mostek daje „**Finished with engine**” — wtedy maszynownia może zdjąć gotowość silnika głównego.",
+      "ro": "De la încet la repede, înainte și înapoi:\n• **Dead slow ahead / astern** — foarte încet înainte / înapoi\n• **Slow ahead / astern** — încet\n• **Half ahead / astern** — jumătate\n• **Full ahead / astern** — toată viteza\n• **Stop engine** — stop mașina\n• **Emergency full astern** — toată viteza înapoi de urgență, doar în caz de urgență\n\nOfițerul de la telegraf repetă și raportează: „Half astern. Engine is half astern”. La sfârșitul manevrei puntea dă „**Finished with engine**”, iar compartimentul mașini poate scoate motorul principal din pregătire."
+     }
+    },
+    {
+     "h": {
+      "en": "Closing the loop — and speaking up",
+      "ru": "Замкнутый цикл — и право сказать",
+      "ua": "Замкнений цикл — і право сказати",
+      "pl": "Zamknięta pętla — i prawo do głosu",
+      "ro": "Bucla închisă — și dreptul de a vorbi"
+     },
+     "body": {
+      "en": "Every order goes round a **closed loop**: the order — the **repeat-back** — the action — the **report**. If the repeat-back is wrong, the person who gave the order corrects it at once.\n\n• If you did not hear an order clearly, say \"**Say again**\" — never guess a helm order.\n• If the ship does not answer the wheel, report it at once: \"**She is not answering the wheel.**\"\n• If you see a danger the pilot has not mentioned — a small boat, a buoy out of place — **say it**. Good bridge teams expect juniors to speak up; that is how accidents are stopped.",
+      "ru": "Каждая команда идёт по **замкнутому циклу**: команда — **повтор** — действие — **доклад**. Если повтор неверный, тот, кто дал команду, сразу поправляет.\n\n• Не расслышали команду — скажите «**Say again**»; рулевую команду никогда не угадывают.\n• Если судно не слушается руля, доложите сразу: «**She is not answering the wheel**».\n• Видите опасность, о которой лоцман не сказал, — маломерное судно, буй не на месте, — **скажите**. В хорошей команде мостика младших ждут с замечаниями: так и предотвращают аварии.",
+      "ua": "Кожна команда йде **замкненим циклом**: команда — **повтор** — дія — **доповідь**. Якщо повтор неправильний, той, хто дав команду, одразу виправляє.\n\n• Не розчули команду — скажіть «**Say again**»; кермову команду ніколи не вгадують.\n• Якщо судно не слухається керма, доповідайте одразу: «**She is not answering the wheel**».\n• Бачите небезпеку, про яку лоцман не сказав, — маломірне судно, буй не на місці, — **скажіть**. У добрій команді містка молодших чекають із зауваженнями: так і запобігають аваріям.",
+      "pl": "Każda komenda idzie **zamkniętą pętlą**: komenda — **powtórzenie** — wykonanie — **meldunek**. Jeśli powtórzenie jest błędne, wydający komendę od razu je poprawia.\n\n• Nie dosłyszałeś komendy — powiedz „**Say again**”; komendy sterowej nigdy się nie zgaduje.\n• Jeśli statek nie słucha steru, zamelduj od razu: „**She is not answering the wheel**”.\n• Widzisz zagrożenie, o którym pilot nie wspomniał — małą łódź, pławę nie na miejscu — **powiedz**. W dobrym zespole mostkowym od młodszych oczekuje się uwag; tak zapobiega się wypadkom.",
+      "ro": "Fiecare ordin merge pe o **buclă închisă**: ordinul — **repetarea** — execuția — **raportul**. Dacă repetarea e greșită, cel care a dat ordinul o corectează imediat.\n\n• Nu ai auzit clar un ordin — spune „**Say again**”; un ordin de cârmă nu se ghicește niciodată.\n• Dacă nava nu ascultă de cârmă, raportează imediat: „**She is not answering the wheel**”.\n• Vezi un pericol pe care pilotul nu l-a pomenit — o barcă mică, o geamandură deplasată — **spune-o**. O echipă bună de comandă așteaptă ca cei mai tineri să vorbească; așa se opresc accidentele."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "Coming alongside",
+    "ru": "Подход к причалу",
+    "ua": "Підхід до причалу",
+    "pl": "Podejście do nabrzeża",
+    "ro": "Acostarea"
+   },
+   "scene": {
+    "en": "Inside the harbour the pilot brings the ship alongside: under-keel clearance, a shallow patch, helm and engine orders, the bow thruster.",
+    "ru": "В гавани лоцман подводит судно к причалу: запас под килем, мель, рулевые и машинные команды, подруливающее устройство.",
+    "ua": "У гавані лоцман підводить судно до причалу: запас під кілем, мілина, кермові й машинні команди, підрулювальний пристрій.",
+    "pl": "W porcie pilot doprowadza statek do nabrzeża: zapas pod stępką, płycizna, komendy sterowe i maszynowe, ster strumieniowy.",
+    "ro": "În port pilotul aduce nava la cheu: adâncimea sub chilă, un banc, comenzi de cârmă și de mașină, propulsorul de prova."
+   },
+   "lines": [
+    {
+     "speaker": "Pilot",
+     "accent": "dutch",
+     "gender": "male",
+     "text": "Captain, we are entering the harbour. What is the under-keel clearance?"
+    },
+    {
+     "speaker": "Master",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Under-keel clearance is two decimal five metres on the echo sounder."
+    },
+    {
+     "speaker": "Pilot",
+     "accent": "dutch",
+     "gender": "male",
+     "text": "Good. Slow ahead. And nothing to port, there is a shallow patch on the left."
+    },
+    {
+     "speaker": "Master",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Slow ahead. Engine is slow ahead."
+    },
+    {
+     "speaker": "Helmsman",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Nothing to port."
+    },
+    {
+     "speaker": "Pilot",
+     "accent": "dutch",
+     "gender": "male",
+     "text": "Starboard twenty."
+    },
+    {
+     "speaker": "Helmsman",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Starboard twenty. Wheel is starboard twenty."
+    },
+    {
+     "speaker": "Pilot",
+     "accent": "dutch",
+     "gender": "male",
+     "text": "Ease to ten."
+    },
+    {
+     "speaker": "Helmsman",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Ease to ten. Wheel is starboard ten."
+    },
+    {
+     "speaker": "Pilot",
+     "accent": "dutch",
+     "gender": "male",
+     "text": "Midships. Stop engine."
+    },
+    {
+     "speaker": "Helmsman",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Midships. Wheel is midships."
+    },
+    {
+     "speaker": "Master",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Stop engine. Engine is stopped."
+    },
+    {
+     "speaker": "Pilot",
+     "accent": "dutch",
+     "gender": "male",
+     "text": "Bow thruster half to port. Half astern, please."
+    },
+    {
+     "speaker": "Master",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Bow thruster half to port. Half astern. Engine is half astern."
+    },
+    {
+     "speaker": "Pilot",
+     "accent": "dutch",
+     "gender": "male",
+     "text": "Stop engine. Very good, Captain. We are alongside. You can send the lines."
+    },
+    {
+     "speaker": "Master",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Stop engine. Thank you, Pilot. Forward and aft, send the headlines and stern lines."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Капитан, входим в гавань. Какой запас под килем?",
+     "ua": "Капітане, входимо в гавань. Який запас під кілем?",
+     "pl": "Kapitanie, wchodzimy do portu. Jaki jest zapas pod stępką?",
+     "ro": "Căpitane, intrăm în port. Care e adâncimea sub chilă?"
+    },
+    {
+     "ru": "Запас под килем — два с половиной метра по эхолоту.",
+     "ua": "Запас під кілем — два з половиною метри за ехолотом.",
+     "pl": "Zapas pod stępką to dwa i pół metra według echosondy.",
+     "ro": "Adâncimea sub chilă e doi virgulă cinci metri la sondă."
+    },
+    {
+     "ru": "Хорошо. Малый вперёд. И левее не ходить, слева мель.",
+     "ua": "Добре. Малий вперед. І лівіше не ходити, ліворуч мілина.",
+     "pl": "Dobrze. Wolno naprzód. I nic w lewo, po lewej płycizna.",
+     "ro": "Bine. Încet înainte. Și nimic la babord, în stânga e un banc."
+    },
+    {
+     "ru": "Малый вперёд. Машина малый вперёд.",
+     "ua": "Малий вперед. Машина малий вперед.",
+     "pl": "Wolno naprzód. Maszyna wolno naprzód.",
+     "ro": "Încet înainte. Mașina încet înainte."
+    },
+    {
+     "ru": "Левее не ходить.",
+     "ua": "Лівіше не ходити.",
+     "pl": "Nic w lewo.",
+     "ro": "Nimic la babord."
+    },
+    {
+     "ru": "Право двадцать.",
+     "ua": "Право двадцять.",
+     "pl": "Prawo dwadzieścia.",
+     "ro": "Tribord douăzeci."
+    },
+    {
+     "ru": "Право двадцать. Руль право двадцать.",
+     "ua": "Право двадцять. Кермо право двадцять.",
+     "pl": "Prawo dwadzieścia. Ster prawo dwadzieścia.",
+     "ro": "Tribord douăzeci. Cârma tribord douăzeci."
+    },
+    {
+     "ru": "Отводи до десяти.",
+     "ua": "Відводь до десяти.",
+     "pl": "Zmniejsz do dziesięciu.",
+     "ro": "Redu la zece."
+    },
+    {
+     "ru": "Отводи до десяти. Руль право десять.",
+     "ua": "Відводь до десяти. Кермо право десять.",
+     "pl": "Zmniejsz do dziesięciu. Ster prawo dziesięć.",
+     "ro": "Redu la zece. Cârma tribord zece."
+    },
+    {
+     "ru": "Прямо руль. Стоп машина.",
+     "ua": "Прямо кермо. Стоп машина.",
+     "pl": "Ster zero. Stop maszyna.",
+     "ro": "Cârma la mijloc. Stop mașina."
+    },
+    {
+     "ru": "Прямо руль. Руль прямо.",
+     "ua": "Прямо кермо. Кермо прямо.",
+     "pl": "Ster zero. Ster zero.",
+     "ro": "Cârma la mijloc. Cârma e la mijloc."
+    },
+    {
+     "ru": "Стоп машина. Машина остановлена.",
+     "ua": "Стоп машина. Машину зупинено.",
+     "pl": "Stop maszyna. Maszyna zatrzymana.",
+     "ro": "Stop mașina. Mașina e oprită."
+    },
+    {
+     "ru": "Подруливающее — половина влево. Средний назад, пожалуйста.",
+     "ua": "Підрулювальний — половина ліворуч. Середній назад, будь ласка.",
+     "pl": "Ster strumieniowy pół w lewo. Pół wstecz, proszę.",
+     "ro": "Propulsorul de prova jumătate la babord. Jumătate înapoi, vă rog."
+    },
+    {
+     "ru": "Подруливающее — половина влево. Средний назад. Машина средний назад.",
+     "ua": "Підрулювальний — половина ліворуч. Середній назад. Машина середній назад.",
+     "pl": "Ster strumieniowy pół w lewo. Pół wstecz. Maszyna pół wstecz.",
+     "ro": "Propulsorul jumătate la babord. Jumătate înapoi. Mașina jumătate înapoi."
+    },
+    {
+     "ru": "Стоп машина. Отлично, капитан. Мы у причала. Можно подавать концы.",
+     "ua": "Стоп машина. Чудово, капітане. Ми біля причалу. Можна подавати кінці.",
+     "pl": "Stop maszyna. Bardzo dobrze, kapitanie. Jesteśmy przy nabrzeżu. Można podawać liny.",
+     "ro": "Stop mașina. Foarte bine, căpitane. Suntem acostați. Puteți trimite parâmele."
+    },
+    {
+     "ru": "Стоп машина. Спасибо, лоцман. Бак и корма, подавайте продольные.",
+     "ua": "Стоп машина. Дякую, лоцмане. Бак і корма, подавайте продольні.",
+     "pl": "Stop maszyna. Dziękuję, pilocie. Dziób i rufa, podawać cumy dziobowe i rufowe.",
+     "ro": "Stop mașina. Mulțumesc, domnule pilot. Prova și pupa, trimiteți parâmele de prova și de pupa."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the under-keel clearance?",
+     "options": [
+      "25 m",
+      "2.5 m",
+      "0.5 m",
+      "5.2 m"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Two decimal five metres on the echo sounder.\"",
+      "ru": "«Two decimal five metres» — 2,5 м.",
+      "ua": "«Two decimal five metres» — 2,5 м.",
+      "pl": "„Two decimal five metres” — 2,5 m.",
+      "ro": "„Two decimal five metres” — 2,5 m."
+     }
+    },
+    {
+     "q": "Why does the pilot say \"Nothing to port\"?",
+     "options": [
+      "The berth is on the port side",
+      "There is a shallow patch on the left",
+      "The wind is from port",
+      "A tug is on the port side"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Nothing to port, there is a shallow patch on the left.\"",
+      "ru": "«There is a shallow patch on the left» — слева мель.",
+      "ua": "«There is a shallow patch on the left» — ліворуч мілина.",
+      "pl": "„There is a shallow patch on the left” — po lewej płycizna.",
+      "ro": "„There is a shallow patch on the left” — în stânga e un banc."
+     }
+    },
+    {
+     "q": "After \"Ease to ten\", where is the wheel?",
+     "options": [
+      "Port ten",
+      "Starboard twenty",
+      "Starboard ten",
+      "Midships"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "Ease reduces the angle on the same side: from starboard twenty to starboard ten.",
+      "ru": "«Ease» уменьшает угол на ту же сторону: с право двадцать до право десять.",
+      "ua": "«Ease» зменшує кут на той самий бік: з право двадцять до право десять.",
+      "pl": "„Ease” zmniejsza wychylenie na tę samą stronę: z prawo dwadzieścia na prawo dziesięć.",
+      "ro": "„Ease” micșorează unghiul pe aceeași parte: de la tribord douăzeci la tribord zece."
+     }
+    },
+    {
+     "q": "What does the pilot use to push the bow to port?",
+     "options": [
+      "The anchor",
+      "Full astern",
+      "The forward tug only",
+      "The bow thruster"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Bow thruster half to port.\"",
+      "ru": "«Bow thruster half to port» — подруливающее влево.",
+      "ua": "«Bow thruster half to port» — підрулювальний ліворуч.",
+      "pl": "„Bow thruster half to port” — ster strumieniowy w lewo.",
+      "ro": "„Bow thruster half to port” — propulsorul la babord."
+     }
+    },
+    {
+     "q": "Which engine order stops the ship's way at the berth?",
+     "options": [
+      "Dead slow ahead",
+      "Full ahead",
+      "Slow ahead",
+      "Half astern"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "Astern power takes the way off; then stop engine.",
+      "ru": "Работа назад гасит инерцию, затем стоп машина.",
+      "ua": "Робота назад гасить інерцію, потім стоп машина.",
+      "pl": "Praca wstecz wytraca ruch, potem stop maszyna.",
+      "ro": "Mersul înapoi oprește inerția, apoi stop mașina."
+     }
+    },
+    {
+     "q": "What does the Master order at the end?",
+     "options": [
+      "Send the headlines and stern lines",
+      "Let go the anchor",
+      "Full ahead",
+      "Call the tug back"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Alongside, so the lines go ashore.",
+      "ru": "Судно у причала — подают швартовы.",
+      "ua": "Судно біля причалу — подають швартови.",
+      "pl": "Statek przy nabrzeżu — podaje się cumy.",
+      "ro": "Nava e acostată — se trimit parâmele."
+     }
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Questions at the Master-Pilot exchange",
+     "ru": "Вопросы при обмене информацией с лоцманом",
+     "ua": "Запитання під час обміну інформацією з лоцманом",
+     "pl": "Pytania przy wymianie informacji z pilotem",
+     "ro": "Întrebările la schimbul de informații cu pilotul"
+    },
+    "body": {
+     "en": "The Master and the pilot ask each other short, exact questions. Four patterns cover most of them.\n\n• **Any + noun?** — is there a problem: **Any** problems with the engine? **Any** defects?\n• **How many + noun?** — a number: **How many** tugs will we have? **How many** shackles on deck?\n• **Which + noun?** — a choice: **Which** side alongside? **Which** channel?\n• **What is the + noun?** — a figure: **What is the** under-keel clearance? **What is the** maximum speed in the channel?\n\nAnswer with the figure first, then the unit: \"Two tugs.\" \"Port side alongside.\" \"Two decimal five metres.\" ",
+     "ru": "Master и лоцман задают друг другу короткие точные вопросы. Четыре схемы покрывают почти все.\n\n• **Any + существительное?** — есть ли проблема: **Any** problems with the engine? — Проблемы с машиной есть? **Any** defects? — Неисправности?\n• **How many + существительное?** — количество: **How many** tugs will we have? — Сколько будет буксиров?\n• **Which + существительное?** — выбор: **Which** side alongside? — Каким бортом к причалу? **Which** channel? — Какой канал?\n• **What is the + существительное?** — цифра: **What is the** under-keel clearance? — Какой запас под килем?\n\nОтвечайте сначала цифрой, потом единицей: «Two tugs». «Port side alongside». «Two decimal five metres».",
+     "ua": "Master і лоцман ставлять одне одному короткі точні запитання. Чотири схеми покривають майже всі.\n\n• **Any + іменник?** — чи є проблема: **Any** problems with the engine? — Проблеми з машиною є? **Any** defects? — Несправності?\n• **How many + іменник?** — кількість: **How many** tugs will we have? — Скільки буде буксирів?\n• **Which + іменник?** — вибір: **Which** side alongside? — Яким бортом до причалу? **Which** channel? — Який канал?\n• **What is the + іменник?** — цифра: **What is the** under-keel clearance? — Який запас під кілем?\n\nВідповідайте спершу цифрою, потім одиницею: «Two tugs». «Port side alongside». «Two decimal five metres».",
+     "pl": "Master i pilot zadają sobie krótkie, dokładne pytania. Cztery schematy obejmują prawie wszystkie.\n\n• **Any + rzeczownik?** — czy jest problem: **Any** problems with the engine? — Problemy z maszyną? **Any** defects? — Usterki?\n• **How many + rzeczownik?** — liczba: **How many** tugs will we have? — Ile będzie holowników?\n• **Which + rzeczownik?** — wybór: **Which** side alongside? — Którą burtą do nabrzeża? **Which** channel? — Który kanał?\n• **What is the + rzeczownik?** — liczba: **What is the** under-keel clearance? — Jaki zapas pod stępką?\n\nOdpowiadaj najpierw liczbą, potem jednostką: „Two tugs”. „Port side alongside”. „Two decimal five metres”.",
+     "ro": "Master-ul și pilotul își pun întrebări scurte și exacte. Patru tipare acoperă aproape tot.\n\n• **Any + substantiv?** — dacă e vreo problemă: **Any** problems with the engine? — Probleme cu mașina? **Any** defects? — Defecte?\n• **How many + substantiv?** — un număr: **How many** tugs will we have? — Câte remorchere vom avea?\n• **Which + substantiv?** — o alegere: **Which** side alongside? — Cu ce bord acostăm? **Which** channel? — Ce canal?\n• **What is the + substantiv?** — o cifră: **What is the** under-keel clearance? — Care e adâncimea sub chilă?\n\nRăspunde întâi cu cifra, apoi cu unitatea: „Two tugs”. „Port side alongside”. „Two decimal five metres”."
+    },
+    "examples": [
+     "Any problems with the engine?",
+     "How many tugs will we have?",
+     "Which side alongside?",
+     "What is the under-keel clearance?",
+     "Port side alongside, two tugs."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Проблемы с машиной есть?",
+      "ua": "Проблеми з машиною є?",
+      "pl": "Są problemy z maszyną?",
+      "ro": "Probleme cu mașina?"
+     },
+     {
+      "ru": "Сколько будет буксиров?",
+      "ua": "Скільки буде буксирів?",
+      "pl": "Ile będzie holowników?",
+      "ro": "Câte remorchere vom avea?"
+     },
+     {
+      "ru": "Каким бортом к причалу?",
+      "ua": "Яким бортом до причалу?",
+      "pl": "Którą burtą do nabrzeża?",
+      "ro": "Cu ce bord acostăm?"
+     },
+     {
+      "ru": "Какой запас под килем?",
+      "ua": "Який запас під кілем?",
+      "pl": "Jaki jest zapas pod stępką?",
+      "ro": "Care e adâncimea sub chilă?"
+     },
+     {
+      "ru": "Левым бортом к причалу, два буксира.",
+      "ua": "Лівим бортом до причалу, два буксири.",
+      "pl": "Lewą burtą do nabrzeża, dwa holowniki.",
+      "ro": "Babord la cheu, două remorchere."
+     }
+    ]
    }
   ]
  }

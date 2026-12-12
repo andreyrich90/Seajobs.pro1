@@ -13,38 +13,43 @@
   "ro": "Interviul cu crewingul: întrebările pe care le veți auzi"
  },
  "summary": {
-  "en": "Years at sea, documents, dates and salary on a video call — and polite questions without the word-order trap.",
-  "ru": "Стаж, документы, даты и зарплата на видеозвонке — и вежливые вопросы без ловушки с порядком слов.",
-  "ua": "Стаж, документи, дати й зарплата на відеодзвінку — і ввічливі питання без пастки з порядком слів.",
-  "pl": "Staż, dokumenty, daty i pensja na rozmowie wideo — oraz grzeczne pytania bez pułapki z szykiem.",
-  "ro": "Stagiu, documente, date și salariu într-un apel video — și întrebări politicoase fără capcana ordinii cuvintelor."
+  "en": "A video interview and the offer call: sea service, certificates and dates, rotation, overtime and allotment, what the MLC says about fees and your contract, and how to spot a scam.",
+  "ru": "Собеседование по видео и звонок с предложением: плавценз, сертификаты и даты, ротация, сверхурочные и переводы домой, что MLC говорит о платежах и договоре и как распознать мошенничество.",
+  "ua": "Співбесіда по відео й дзвінок із пропозицією: плавценз, сертифікати й дати, ротація, понаднормові й перекази додому, що MLC каже про платежі й договір і як розпізнати шахрайство.",
+  "pl": "Rozmowa wideo i telefon z ofertą: staż, certyfikaty i daty, rotacja, nadgodziny i przekazy do domu, co MLC mówi o opłatach i umowie i jak rozpoznać oszustwo.",
+  "ro": "Interviul video și apelul cu oferta: stagiu, certificate și date, rotație, ore suplimentare și transferuri acasă, ce spune MLC despre taxe și contract și cum recunoști o înșelătorie."
  },
  "content": {
   "goals": {
    "en": [
-    "learn 12 words crewing managers use",
-    "follow a real interview by ear: years, documents, dates, salary",
-    "ask polite questions without the Marlins word-order trap"
+    "learn 24 words and 12 phrases for an interview and an offer: vacancy, sea service, rotation, overtime, allotment, employment agreement…",
+    "know how agencies select crew, what the MLC says about fees and your contract, and how to spot a scam",
+    "follow an interview and an offer call by ear, figures and dates included",
+    "answer with exact dates (for, since, from, until) and ask polite indirect questions"
    ],
    "ru": [
-    "выучите 12 слов, которые говорят крюинг-менеджеры",
-    "поймёте на слух настоящее собеседование: стаж, документы, даты, зарплата",
-    "научитесь задавать вежливые вопросы без ловушки Marlins с порядком слов"
+    "выучите 24 слова и 12 фраз для собеседования и предложения: vacancy, sea service, rotation, overtime, allotment, employment agreement…",
+    "узнаете, как агентства отбирают экипаж, что MLC говорит о платежах и договоре и как распознать мошенничество",
+    "поймёте на слух собеседование и звонок с предложением, включая цифры и даты",
+    "научитесь отвечать с точными датами (for, since, from, until) и задавать вежливые косвенные вопросы"
    ],
    "ua": [
-    "вивчите 12 слів, які кажуть крюїнг-менеджери",
-    "зрозумієте на слух справжню співбесіду: стаж, документи, дати, зарплата",
-    "навчитеся ставити ввічливі питання без пастки Marlins з порядком слів"
+    "вивчите 24 слова й 12 фраз для співбесіди й пропозиції: vacancy, sea service, rotation, overtime, allotment, employment agreement…",
+    "дізнаєтеся, як агенції добирають екіпаж, що MLC каже про платежі й договір і як розпізнати шахрайство",
+    "зрозумієте на слух співбесіду й дзвінок із пропозицією, зокрема цифри й дати",
+    "навчитеся відповідати з точними датами (for, since, from, until) і ставити ввічливі непрямі запитання"
    ],
    "pl": [
-    "poznasz 12 słów, których używają crewing managerowie",
-    "zrozumiesz ze słuchu prawdziwą rozmowę: staż, dokumenty, daty, pensja",
-    "nauczysz się grzecznych pytań bez pułapki Marlins z szykiem"
+    "poznasz 24 słowa i 12 zwrotów na rozmowę i ofertę: vacancy, sea service, rotation, overtime, allotment, employment agreement…",
+    "dowiesz się, jak agencje dobierają załogę, co MLC mówi o opłatach i umowie i jak rozpoznać oszustwo",
+    "zrozumiesz ze słuchu rozmowę i telefon z ofertą, łącznie z liczbami i datami",
+    "nauczysz się odpowiadać z dokładnymi datami (for, since, from, until) i zadawać uprzejme pytania pośrednie"
    ],
    "ro": [
-    "învățați 12 cuvinte folosite de managerii de crewing",
-    "înțelegeți după ureche un interviu real: stagiu, documente, date, salariu",
-    "puneți întrebări politicoase fără capcana Marlins cu ordinea cuvintelor"
+    "învățați 24 de cuvinte și 12 expresii pentru interviu și ofertă: vacancy, sea service, rotation, overtime, allotment, employment agreement…",
+    "aflați cum aleg agențiile echipajul, ce spune MLC despre taxe și contract și cum recunoașteți o înșelătorie",
+    "înțelegeți după ureche interviul și apelul cu oferta, cu cifre și date",
+    "răspundeți cu date exacte (for, since, from, until) și puneți întrebări indirecte politicoase"
    ]
   },
   "words": [
@@ -324,6 +329,277 @@
      "pl": "Kiedy wygasa pana paszport?",
      "ro": "Când vă expiră pașaportul?"
     }
+   },
+   {
+    "w": "CV",
+    "ipa": "/ˌsiː ˈviː/",
+    "cyr": "си ви",
+    "tr": {
+     "en": "your résumé: experience, certificates, contacts",
+     "ru": "резюме (CV)",
+     "ua": "резюме (CV)",
+     "pl": "CV (życiorys)",
+     "ro": "CV"
+    },
+    "ex": "Please send us your updated CV.",
+    "forms": [
+     "cv"
+    ],
+    "exTr": {
+     "ru": "Пришлите, пожалуйста, обновлённое резюме.",
+     "ua": "Надішліть, будь ласка, оновлене резюме.",
+     "pl": "Proszę przesłać zaktualizowane CV.",
+     "ro": "Vă rog să ne trimiteți CV-ul actualizat."
+    }
+   },
+   {
+    "w": "interview",
+    "ipa": "/ˈɪntəvjuː/",
+    "cyr": "и́нтэвью:",
+    "tr": {
+     "en": "a meeting where you are asked questions about the job",
+     "ru": "собеседование",
+     "ua": "співбесіда",
+     "pl": "rozmowa kwalifikacyjna",
+     "ro": "interviu"
+    },
+    "ex": "The interview will be on a video call.",
+    "forms": [
+     "interview",
+     "interviews"
+    ],
+    "exTr": {
+     "ru": "Собеседование будет по видеосвязи.",
+     "ua": "Співбесіда буде по відеозв'язку.",
+     "pl": "Rozmowa odbędzie się przez wideorozmowę.",
+     "ro": "Interviul va fi prin apel video."
+    }
+   },
+   {
+    "w": "crewing manager",
+    "ipa": "/ˈkruːɪŋ ˈmænɪdʒə/",
+    "cyr": "кру́:ин мэ́ниджэ",
+    "tr": {
+     "en": "the person in the agency who finds crew for ships",
+     "ru": "менеджер по крюингу",
+     "ua": "менеджер з крюїнгу",
+     "pl": "menedżer crewingowy",
+     "ro": "manager de crewing"
+    },
+    "ex": "The crewing manager will call you tomorrow.",
+    "forms": [
+     "crewing",
+     "manager"
+    ],
+    "exTr": {
+     "ru": "Менеджер по крюингу позвонит вам завтра.",
+     "ua": "Менеджер з крюїнгу зателефонує вам завтра.",
+     "pl": "Menedżer crewingowy zadzwoni do ciebie jutro.",
+     "ro": "Managerul de crewing vă va suna mâine."
+    }
+   },
+   {
+    "w": "video call",
+    "ipa": "/ˈvɪdiəʊ kɔːl/",
+    "cyr": "ви́диоу ко:л",
+    "tr": {
+     "en": "a call with camera, on the internet",
+     "ru": "видеозвонок",
+     "ua": "відеодзвінок",
+     "pl": "wideorozmowa",
+     "ro": "apel video"
+    },
+    "ex": "Find a quiet place for the video call.",
+    "forms": [
+     "video"
+    ],
+    "exTr": {
+     "ru": "Найдите тихое место для видеозвонка.",
+     "ua": "Знайдіть тихе місце для відеодзвінка.",
+     "pl": "Znajdź ciche miejsce na wideorozmowę.",
+     "ro": "Găsiți un loc liniștit pentru apelul video."
+    }
+   },
+   {
+    "w": "experience",
+    "ipa": "/ɪkˈspɪəriəns/",
+    "cyr": "икспи́эриэнс",
+    "tr": {
+     "en": "the time and work you have done before",
+     "ru": "опыт",
+     "ua": "досвід",
+     "pl": "doświadczenie",
+     "ro": "experiență"
+    },
+    "ex": "I have three years' experience on chemical tankers.",
+    "forms": [
+     "experience",
+     "experienced"
+    ],
+    "exTr": {
+     "ru": "У меня три года опыта на химовозах.",
+     "ua": "Маю три роки досвіду на хімовозах.",
+     "pl": "Mam trzy lata doświadczenia na chemikaliowcach.",
+     "ro": "Am trei ani de experiență pe nave chimice."
+    }
+   },
+   {
+    "w": "rotation",
+    "ipa": "/rəʊˈteɪʃn/",
+    "cyr": "роутэ́йшн",
+    "tr": {
+     "en": "how long you are on board and on leave",
+     "ru": "ротация (график контракт / отпуск)",
+     "ua": "ротація (графік контракт / відпустка)",
+     "pl": "rotacja (kontrakt / urlop)",
+     "ro": "rotație (contract / concediu)"
+    },
+    "ex": "The rotation is four months on, two months off.",
+    "forms": [
+     "rotation",
+     "rotations"
+    ],
+    "exTr": {
+     "ru": "Ротация — четыре месяца на борту, два дома.",
+     "ua": "Ротація — чотири місяці на борту, два вдома.",
+     "pl": "Rotacja: cztery miesiące na statku, dwa w domu.",
+     "ro": "Rotația e patru luni la bord, două acasă."
+    }
+   },
+   {
+    "w": "joining date",
+    "ipa": "/ˈdʒɔɪnɪŋ deɪt/",
+    "cyr": "джо́йнин дэйт",
+    "tr": {
+     "en": "the day you join the ship",
+     "ru": "дата посадки на судно",
+     "ua": "дата посадки на судно",
+     "pl": "data zaokrętowania",
+     "ro": "data îmbarcării"
+    },
+    "ex": "The joining date is around the tenth of February.",
+    "forms": [
+     "joining"
+    ],
+    "exTr": {
+     "ru": "Дата посадки — примерно десятое февраля.",
+     "ua": "Дата посадки — приблизно десяте лютого.",
+     "pl": "Data zaokrętowania to około dziesiątego lutego.",
+     "ro": "Data îmbarcării e în jur de zece februarie."
+    }
+   },
+   {
+    "w": "overtime",
+    "ipa": "/ˈəʊvətaɪm/",
+    "cyr": "о́увэтайм",
+    "tr": {
+     "en": "extra hours of work, and the pay for them",
+     "ru": "сверхурочные",
+     "ua": "понаднормові",
+     "pl": "nadgodziny",
+     "ro": "ore suplimentare"
+    },
+    "ex": "Is overtime included in the salary?",
+    "forms": [
+     "overtime"
+    ],
+    "exTr": {
+     "ru": "Сверхурочные входят в зарплату?",
+     "ua": "Понаднормові входять у зарплату?",
+     "pl": "Czy nadgodziny są wliczone w pensję?",
+     "ro": "Orele suplimentare sunt incluse în salariu?"
+    }
+   },
+   {
+    "w": "allotment",
+    "ipa": "/əˈlɒtmənt/",
+    "cyr": "эло́тмэнт",
+    "tr": {
+     "en": "part of your wage the company sends home for you every month",
+     "ru": "перевод части зарплаты семье (allotment)",
+     "ua": "переказ частини зарплати родині (allotment)",
+     "pl": "przekaz części pensji do domu (allotment)",
+     "ro": "transferul unei părți din salariu acasă (allotment)"
+    },
+    "ex": "You can send an allotment to your family every month.",
+    "forms": [
+     "allotment",
+     "allotments"
+    ],
+    "exTr": {
+     "ru": "Вы можете каждый месяц переводить часть зарплаты семье.",
+     "ua": "Ви можете щомісяця переказувати частину зарплати родині.",
+     "pl": "Co miesiąc możesz przekazywać część pensji rodzinie.",
+     "ro": "Puteți trimite lunar o parte din salariu familiei."
+    }
+   },
+   {
+    "w": "employment agreement",
+    "ipa": "/ɪmˈplɔɪmənt əˈɡriːmənt/",
+    "cyr": "импло́ймэнт эгри́:мэнт",
+    "tr": {
+     "en": "your contract with the employer (SEA)",
+     "ru": "трудовой договор моряка (SEA)",
+     "ua": "трудовий договір моряка (SEA)",
+     "pl": "umowa o pracę marynarza (SEA)",
+     "ro": "contractul de muncă al navigatorului (SEA)"
+    },
+    "ex": "Read the employment agreement before you sign it.",
+    "forms": [
+     "agreement",
+     "agreements"
+    ],
+    "exTr": {
+     "ru": "Прочитайте трудовой договор, прежде чем подписать.",
+     "ua": "Прочитайте трудовий договір, перш ніж підписати.",
+     "pl": "Przeczytaj umowę o pracę, zanim ją podpiszesz.",
+     "ro": "Citiți contractul de muncă înainte să-l semnați."
+    }
+   },
+   {
+    "w": "fee",
+    "ipa": "/fiː/",
+    "cyr": "фи:",
+    "tr": {
+     "en": "money you pay for a service",
+     "ru": "плата, сбор",
+     "ua": "плата, збір",
+     "pl": "opłata",
+     "ro": "taxă"
+    },
+    "ex": "A real agency never asks you for a fee for a job.",
+    "forms": [
+     "fee",
+     "fees"
+    ],
+    "exTr": {
+     "ru": "Настоящее агентство никогда не берёт с вас плату за работу.",
+     "ua": "Справжня агенція ніколи не бере з вас плату за роботу.",
+     "pl": "Prawdziwa agencja nigdy nie pobiera od ciebie opłaty za pracę.",
+     "ro": "O agenție reală nu vă cere niciodată o taxă pentru un loc de muncă."
+    }
+   },
+   {
+    "w": "STCW",
+    "ipa": "/ˌes tiː siː ˈdʌbljuː/",
+    "cyr": "эс ти си дабл-ю",
+    "tr": {
+     "en": "the convention on seafarers' training and certificates",
+     "ru": "ПДНВ (STCW) — конвенция о подготовке моряков",
+     "ua": "ПДНВ (STCW) — конвенція про підготовку моряків",
+     "pl": "STCW — konwencja o wyszkoleniu marynarzy",
+     "ro": "STCW — convenția privind pregătirea navigatorilor"
+    },
+    "ex": "All my STCW certificates are valid.",
+    "forms": [
+     "stcw"
+    ],
+    "exTr": {
+     "ru": "Все мои сертификаты ПДНВ действительны.",
+     "ua": "Усі мої сертифікати ПДНВ чинні.",
+     "pl": "Wszystkie moje certyfikaty STCW są ważne.",
+     "ro": "Toate certificatele mele STCW sunt valabile."
+    }
    }
   ],
   "dialogue": {
@@ -522,7 +798,14 @@
       "Second Officer on a container ship",
       "Third Officer on a bulk carrier"
      ],
-     "correct": 0
+     "correct": 0,
+     "why": {
+      "en": "\"The Second Officer vacancy on a chemical tanker.\"",
+      "ru": "«The Second Officer vacancy on a chemical tanker» — Second Officer на химовоз.",
+      "ua": "«The Second Officer vacancy on a chemical tanker» — Second Officer на хімовоз.",
+      "pl": "„The Second Officer vacancy on a chemical tanker” — Second Officer na chemikaliowiec.",
+      "ro": "„The Second Officer vacancy on a chemical tanker” — Second Officer pe o navă chimică."
+     }
     },
     {
      "q": "How long has he been at sea?",
@@ -532,7 +815,14 @@
       "Two years",
       "Six years"
      ],
-     "correct": 1
+     "correct": 1,
+     "why": {
+      "en": "\"I have been at sea for eight years\" — two of them as Second Officer.",
+      "ru": "«I have been at sea for eight years» — из них два года Second Officer.",
+      "ua": "«I have been at sea for eight years» — з них два роки Second Officer.",
+      "pl": "„I have been at sea for eight years” — z tego dwa jako Second Officer.",
+      "ro": "„I have been at sea for eight years” — dintre care doi ca Second Officer."
+     }
     },
     {
      "q": "Which document expires soon?",
@@ -542,7 +832,14 @@
       "His passport",
       "His seaman's book"
      ],
-     "correct": 1
+     "correct": 1,
+     "why": {
+      "en": "\"My medical certificate expires in May.\" The CoC is valid until 2029.",
+      "ru": "«My medical certificate expires in May». Диплом действует до 2029.",
+      "ua": "«My medical certificate expires in May». Диплом чинний до 2029.",
+      "pl": "„My medical certificate expires in May”. Dyplom ważny do 2029.",
+      "ro": "„My medical certificate expires in May”. Brevetul e valabil până în 2029."
+     }
     },
     {
      "q": "When is he available?",
@@ -552,7 +849,14 @@
       "From 1 February",
       "From 10 February"
      ],
-     "correct": 2
+     "correct": 2,
+     "why": {
+      "en": "\"I'm available from the first of February.\"",
+      "ru": "«From the first of February» — с первого февраля.",
+      "ua": "«From the first of February» — з першого лютого.",
+      "pl": "„From the first of February” — od pierwszego lutego.",
+      "ro": "„From the first of February” — de la întâi februarie."
+     }
     },
     {
      "q": "What is the salary?",
@@ -562,7 +866,14 @@
       "4,200 USD a month",
       "5,020 USD a month"
      ],
-     "correct": 0
+     "correct": 0,
+     "why": {
+      "en": "\"Five thousand two hundred dollars per month.\"",
+      "ru": "«Five thousand two hundred dollars per month» — 5 200 долларов в месяц.",
+      "ua": "«Five thousand two hundred dollars per month» — 5 200 доларів на місяць.",
+      "pl": "„Five thousand two hundred dollars per month” — 5 200 dolarów miesięcznie.",
+      "ro": "„Five thousand two hundred dollars per month” — 5 200 de dolari pe lună."
+     }
     },
     {
      "q": "Where will he probably join the ship?",
@@ -572,7 +883,14 @@
       "In Houston",
       "In Singapore"
      ],
-     "correct": 3
+     "correct": 3,
+     "why": {
+      "en": "\"Probably in Singapore, around the tenth of February.\"",
+      "ru": "«Probably in Singapore» — вероятно, в Сингапуре.",
+      "ua": "«Probably in Singapore» — імовірно, у Сінгапурі.",
+      "pl": "„Probably in Singapore” — prawdopodobnie w Singapurze.",
+      "ro": "„Probably in Singapore” — probabil în Singapore."
+     }
     }
    ]
   },
@@ -705,6 +1023,206 @@
     }
    },
    {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "vacancy",
+      "tr": {
+       "en": "a job that is open",
+       "ru": "вакансия",
+       "ua": "вакансія",
+       "pl": "wakat, oferta pracy",
+       "ro": "post vacant"
+      }
+     },
+     {
+      "en": "contract",
+      "tr": {
+       "en": "the agreement for one period on board",
+       "ru": "контракт",
+       "ua": "контракт",
+       "pl": "kontrakt",
+       "ro": "contract"
+      }
+     },
+     {
+      "en": "sea service",
+      "tr": {
+       "en": "the time you have worked at sea",
+       "ru": "морской стаж (плавценз)",
+       "ua": "морський стаж (плавценз)",
+       "pl": "staż morski",
+       "ro": "stagiu de navigație"
+      }
+     },
+     {
+      "en": "salary",
+      "tr": {
+       "en": "the money you get every month",
+       "ru": "зарплата",
+       "ua": "зарплата",
+       "pl": "pensja",
+       "ro": "salariu"
+      }
+     },
+     {
+      "en": "reference",
+      "tr": {
+       "en": "a letter or contact that says you work well",
+       "ru": "рекомендация, отзыв",
+       "ua": "рекомендація, відгук",
+       "pl": "referencje",
+       "ro": "recomandare"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "rotation",
+      "tr": {
+       "en": "how long you are on board and on leave",
+       "ru": "ротация (график контракт / отпуск)",
+       "ua": "ротація (графік контракт / відпустка)",
+       "pl": "rotacja (kontrakt / urlop)",
+       "ro": "rotație (contract / concediu)"
+      }
+     },
+     {
+      "en": "overtime",
+      "tr": {
+       "en": "extra hours of work, and the pay for them",
+       "ru": "сверхурочные",
+       "ua": "понаднормові",
+       "pl": "nadgodziny",
+       "ro": "ore suplimentare"
+      }
+     },
+     {
+      "en": "allotment",
+      "tr": {
+       "en": "part of your wage the company sends home for you every month",
+       "ru": "перевод части зарплаты семье (allotment)",
+       "ua": "переказ частини зарплати родині (allotment)",
+       "pl": "przekaz części pensji do domu (allotment)",
+       "ro": "transferul unei părți din salariu acasă (allotment)"
+      }
+     },
+     {
+      "en": "employment agreement",
+      "tr": {
+       "en": "your contract with the employer (SEA)",
+       "ru": "трудовой договор моряка (SEA)",
+       "ua": "трудовий договір моряка (SEA)",
+       "pl": "umowa o pracę marynarza (SEA)",
+       "ro": "contractul de muncă al navigatorului (SEA)"
+      }
+     },
+     {
+      "en": "fee",
+      "tr": {
+       "en": "money you pay for a service",
+       "ru": "плата, сбор",
+       "ua": "плата, збір",
+       "pl": "opłata",
+       "ro": "taxă"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "salary",
+    "answer": "salary"
+   },
+   {
+    "type": "type",
+    "say": "I'm available from the first of February.",
+    "answer": "i'm available from the first of february",
+    "alts": [
+     "i am available from the first of february"
+    ]
+   },
+   {
+    "type": "type",
+    "say": "Thank you for your time.",
+    "answer": "thank you for your time"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask politely where you would join the ship",
+     "ru": "Вежливо спросите, где вы сядете на судно",
+     "ua": "Ввічливо спитайте, де ви сядете на судно",
+     "pl": "Uprzejmie zapytaj, gdzie zaokrętujesz",
+     "ro": "Întreabă politicos unde te vei îmbarca"
+    },
+    "options": [
+     "Could you tell me where would I join?",
+     "Tell me where do I join.",
+     "Could you tell me where I would join?",
+     "Where I join?"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "In an indirect question the order is normal: where I would join — no question order after \"Could you tell me\".",
+     "ru": "В косвенном вопросе прямой порядок слов: where I would join — без вопросительного порядка после «Could you tell me».",
+     "ua": "У непрямому запитанні прямий порядок слів: where I would join — без питального порядку після «Could you tell me».",
+     "pl": "W pytaniu pośrednim szyk jest zwykły: where I would join — bez szyku pytającego po „Could you tell me”.",
+     "ro": "În întrebarea indirectă ordinea e normală: where I would join — fără inversiune după „Could you tell me”."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "The line is bad. Ask them to repeat",
+     "ru": "Связь плохая. Попросите повторить",
+     "ua": "Зв'язок поганий. Попросіть повторити",
+     "pl": "Łączność jest zła. Poproś o powtórzenie",
+     "ro": "Legătura e proastă. Cere să repete"
+    },
+    "options": [
+     "You are broken. Again.",
+     "Sorry, I don't hear nothing, repeat.",
+     "Sorry, you are breaking up. Could you repeat that?",
+     "Line bad, say."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "\"You are breaking up\" is how English speakers describe a bad line.",
+     "ru": "«You are breaking up» — так по-английски говорят о плохой связи.",
+     "ua": "«You are breaking up» — так англійською кажуть про поганий зв'язок.",
+     "pl": "„You are breaking up” — tak po angielsku mówi się o złej łączności.",
+     "ro": "„You are breaking up” — așa se spune în engleză despre o legătură proastă."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Say your medical expires in May",
+     "ru": "Скажите, что медицинское свидетельство истекает в мае",
+     "ua": "Скажіть, що медичне свідоцтво спливає в травні",
+     "pl": "Powiedz, że świadectwo zdrowia wygasa w maju",
+     "ro": "Spune că certificatul medical expiră în mai"
+    },
+    "options": [
+     "My medical certificate expires on May.",
+     "My medical certificate expired since May.",
+     "My medical certificate expires in May.",
+     "My medical certificate is expire in May."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "A month takes \"in\"; \"expires\" with -s for he, she, it.",
+     "ru": "С месяцем — «in»; «expires» с -s в третьем лице.",
+     "ua": "З місяцем — «in»; «expires» із -s у третій особі.",
+     "pl": "Z miesiącem — „in”; „expires” z -s w trzeciej osobie.",
+     "ro": "Cu luna — „in”; „expires” cu -s la persoana a treia."
+    }
+   },
+   {
     "type": "gap",
     "q": "My certificate of competency ___ in 2029.",
     "options": [
@@ -777,6 +1295,24 @@
     }
    },
    {
+    "type": "gap",
+    "q": "I have been Second Officer ___ 2022.",
+    "options": [
+     "until",
+     "for",
+     "since",
+     "from"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "A starting point with the Present Perfect: since.",
+     "ru": "Точка отсчёта с Present Perfect — since.",
+     "ua": "Точка відліку з Present Perfect — since.",
+     "pl": "Punkt początkowy z Present Perfect — since.",
+     "ro": "Un punct de început cu Present Perfect — since."
+    }
+   },
+   {
     "type": "order",
     "words": [
      "at sea",
@@ -811,6 +1347,22 @@
      "ua": "Не підкажете, де я сідатиму на судно?",
      "pl": "Czy może mi pani powiedzieć, gdzie się zaokrętuję?",
      "ro": "Îmi puteți spune unde m-aș îmbarca?"
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the rotation is",
+     "could you tell me",
+     "what"
+    ],
+    "answer": "could you tell me what the rotation is",
+    "hint": {
+     "en": "Could you tell me what the rotation is?",
+     "ru": "Не подскажете, какая ротация?",
+     "ua": "Не підкажете, яка ротація?",
+     "pl": "Czy możesz mi powiedzieć, jaka jest rotacja?",
+     "ro": "Îmi puteți spune care e rotația?"
     }
    }
   ],
@@ -950,6 +1502,714 @@
      "pl": "Available — dostępny i gotowy do wyjazdu.",
      "ro": "Available — disponibil, gata de plecare."
     }
+   },
+   {
+    "q": "Under the MLC, who may charge a seafarer a fee for finding a job?",
+    "options": [
+     "The crewing agency",
+     "The training centre",
+     "Nobody",
+     "The shipowner"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "MLC Regulation 1.4: no fees for recruitment or placement are charged to seafarers.",
+     "ru": "MLC, правило 1.4: с моряков не берут плату за наём и трудоустройство.",
+     "ua": "MLC, правило 1.4: з моряків не беруть плату за найм і працевлаштування.",
+     "pl": "MLC, prawidło 1.4: od marynarzy nie pobiera się opłat za rekrutację.",
+     "ro": "MLC, regula 1.4: navigatorilor nu li se cer taxe de recrutare."
+    }
+   },
+   {
+    "q": "\"Four months plus or minus one\" means the contract is:",
+    "options": [
+     "three to five months",
+     "one month",
+     "exactly four months",
+     "four or five years"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Four months, give or take one: three to five.",
+     "ru": "Четыре месяца, плюс-минус один: от трёх до пяти.",
+     "ua": "Чотири місяці, плюс-мінус один: від трьох до п'яти.",
+     "pl": "Cztery miesiące, plus minus jeden: od trzech do pięciu.",
+     "ro": "Patru luni, plus-minus una: între trei și cinci."
+    }
+   },
+   {
+    "q": "Part of your wage sent to your family every month is an ___.",
+    "options": [
+     "overtime",
+     "interview",
+     "allotment",
+     "endorsement"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Allotment = a monthly transfer home.",
+     "ru": "Allotment — ежемесячный перевод домой.",
+     "ua": "Allotment — щомісячний переказ додому.",
+     "pl": "Allotment — miesięczny przekaz do domu.",
+     "ro": "Allotment — transferul lunar acasă."
+    }
+   },
+   {
+    "q": "My certificate is valid ___ 2029.",
+    "options": [
+     "in to",
+     "until",
+     "since",
+     "for"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "When something ends: until.",
+     "ru": "Когда что-то закончится — until.",
+     "ua": "Коли щось закінчиться — until.",
+     "pl": "Kiedy coś się kończy — until.",
+     "ro": "Când se termină ceva — until."
+    }
+   },
+   {
+    "q": "Before you sign the employment agreement, the MLC gives you the right to:",
+    "options": [
+     "read it and get advice",
+     "skip the medical",
+     "choose the flag",
+     "receive the first salary"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "MLC Standard A2.1: an opportunity to review and seek advice before signing.",
+     "ru": "MLC, стандарт A2.1: возможность изучить договор и посоветоваться до подписания.",
+     "ua": "MLC, стандарт A2.1: можливість вивчити договір і порадитися до підписання.",
+     "pl": "MLC, norma A2.1: możliwość zapoznania się z umową i zasięgnięcia porady.",
+     "ro": "MLC, standardul A2.1: posibilitatea de a citi și de a cere sfat înainte de semnare."
+    }
+   },
+   {
+    "q": "Which is a warning sign of a job scam?",
+    "options": [
+     "The agency asks about your sea service",
+     "You get a contract to read",
+     "The interview is on video",
+     "You are asked to pay a visa fee before joining"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "A real agency never asks you to pay for a job or a visa guarantee.",
+     "ru": "Настоящее агентство никогда не просит платить за работу или «гарантию визы».",
+     "ua": "Справжня агенція ніколи не просить платити за роботу чи «гарантію візи».",
+     "pl": "Prawdziwa agencja nigdy nie każe płacić za pracę ani „gwarancję wizy”.",
+     "ro": "O agenție reală nu cere niciodată bani pentru un loc de muncă sau o „garanție de viză”."
+    }
+   },
+   {
+    "q": "I have worked on tankers ___ three years.",
+    "options": [
+     "from",
+     "for",
+     "since",
+     "on"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A length of time: for.",
+     "ru": "Длительность — for.",
+     "ua": "Тривалість — for.",
+     "pl": "Długość czasu — for.",
+     "ro": "O durată — for."
+    }
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Can you hear me well?",
+    "tr": {
+     "ru": "Вы меня хорошо слышите?",
+     "ua": "Ви мене добре чуєте?",
+     "pl": "Dobrze mnie słychać?",
+     "ro": "Mă auziți bine?"
+    }
+   },
+   {
+    "en": "Yes, I can hear you clearly.",
+    "tr": {
+     "ru": "Да, я вас хорошо слышу.",
+     "ua": "Так, я вас добре чую.",
+     "pl": "Tak, słyszę cię wyraźnie.",
+     "ro": "Da, vă aud clar."
+    }
+   },
+   {
+    "en": "Sorry, you are breaking up. Could you repeat that?",
+    "tr": {
+     "ru": "Извините, связь прерывается. Повторите, пожалуйста.",
+     "ua": "Вибачте, зв'язок переривається. Повторіть, будь ласка.",
+     "pl": "Przepraszam, przerywa. Możesz powtórzyć?",
+     "ro": "Scuze, se întrerupe. Puteți repeta?"
+    },
+    "note": {
+     "en": "Say it at once when the line is bad — a missed figure in an offer is worse than a question.",
+     "ru": "Говорите сразу, если связь плохая: пропущенная цифра в предложении хуже лишнего вопроса.",
+     "ua": "Кажіть одразу, якщо зв'язок поганий: пропущена цифра в пропозиції гірша за зайве запитання.",
+     "pl": "Mów od razu, gdy łączność jest zła — przeoczona liczba w ofercie jest gorsza niż pytanie.",
+     "ro": "Spuneți imediat dacă legătura e proastă — o cifră pierdută din ofertă e mai rea decât o întrebare."
+    }
+   },
+   {
+    "en": "I have been at sea for eight years.",
+    "tr": {
+     "ru": "Я в море восемь лет.",
+     "ua": "Я в морі вісім років.",
+     "pl": "Pływam od ośmiu lat.",
+     "ro": "Sunt pe mare de opt ani."
+    }
+   },
+   {
+    "en": "I have worked as Second Officer for two years.",
+    "tr": {
+     "ru": "Я работаю Second Officer два года.",
+     "ua": "Я працюю Second Officer два роки.",
+     "pl": "Pracuję jako Second Officer od dwóch lat.",
+     "ro": "Lucrez ca Second Officer de doi ani."
+    }
+   },
+   {
+    "en": "My certificate of competency is valid until 2029.",
+    "tr": {
+     "ru": "Мой диплом действителен до 2029 года.",
+     "ua": "Мій диплом чинний до 2029 року.",
+     "pl": "Mój dyplom jest ważny do 2029 roku.",
+     "ro": "Brevetul meu e valabil până în 2029."
+    }
+   },
+   {
+    "en": "I'm available from the first of February.",
+    "tr": {
+     "ru": "Я готов с первого февраля.",
+     "ua": "Я готовий з першого лютого.",
+     "pl": "Jestem dostępny od pierwszego lutego.",
+     "ro": "Sunt disponibil de la întâi februarie."
+    },
+    "note": {
+     "en": "Give an exact date. \"Soon\" or \"any time\" sounds unprepared.",
+     "ru": "Называйте точную дату. «Скоро» или «когда угодно» звучит неподготовленно.",
+     "ua": "Називайте точну дату. «Скоро» чи «будь-коли» звучить непідготовлено.",
+     "pl": "Podaj dokładną datę. „Wkrótce” czy „kiedykolwiek” brzmi nieprzygotowanie.",
+     "ro": "Dați o dată exactă. „Curând” sau „oricând” sună nepregătit."
+    }
+   },
+   {
+    "en": "Could you tell me what the rotation is?",
+    "tr": {
+     "ru": "Не подскажете, какая ротация?",
+     "ua": "Не підкажете, яка ротація?",
+     "pl": "Czy możesz mi powiedzieć, jaka jest rotacja?",
+     "ro": "Îmi puteți spune care e rotația?"
+    }
+   },
+   {
+    "en": "Do you know if overtime is included?",
+    "tr": {
+     "ru": "Не знаете, сверхурочные включены?",
+     "ua": "Не знаєте, понаднормові включено?",
+     "pl": "Czy wiesz, czy nadgodziny są wliczone?",
+     "ro": "Știți dacă orele suplimentare sunt incluse?"
+    }
+   },
+   {
+    "en": "Who pays for the flights?",
+    "tr": {
+     "ru": "Кто оплачивает перелёт?",
+     "ua": "Хто оплачує переліт?",
+     "pl": "Kto płaci za loty?",
+     "ro": "Cine plătește zborurile?"
+    }
+   },
+   {
+    "en": "Could you send me the employment agreement before I sign?",
+    "tr": {
+     "ru": "Пришлите, пожалуйста, договор до подписания.",
+     "ua": "Надішліть, будь ласка, договір до підписання.",
+     "pl": "Czy możesz przesłać mi umowę, zanim ją podpiszę?",
+     "ro": "Îmi puteți trimite contractul înainte să semnez?"
+    },
+    "note": {
+     "en": "Under the MLC you have the right to read the agreement and ask for advice before you sign.",
+     "ru": "По MLC у вас есть право прочитать договор и посоветоваться до подписания.",
+     "ua": "За MLC ви маєте право прочитати договір і порадитися до підписання.",
+     "pl": "Według MLC masz prawo przeczytać umowę i zasięgnąć porady przed podpisaniem.",
+     "ro": "După MLC aveți dreptul să citiți contractul și să cereți sfat înainte de semnare."
+    }
+   },
+   {
+    "en": "Thank you for your time.",
+    "tr": {
+     "ru": "Спасибо, что уделили время.",
+     "ua": "Дякую, що приділили час.",
+     "pl": "Dziękuję za poświęcony czas.",
+     "ro": "Vă mulțumesc pentru timpul acordat."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "The crewing interview: how it works and what to watch for",
+    "ru": "Собеседование в крюинге: как это устроено и на что смотреть",
+    "ua": "Співбесіда в крюїнгу: як це влаштовано і на що дивитися",
+    "pl": "Rozmowa w crewingu: jak przebiega i na co uważać",
+    "ro": "Interviul de crewing: cum decurge și la ce să fii atent"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "The steps",
+      "ru": "Этапы",
+      "ua": "Етапи",
+      "pl": "Etapy",
+      "ro": "Etapele"
+     },
+     "body": {
+      "en": "Agencies differ, but most go like this:\n• your **CV** is checked against the **vacancy**: rank, **vessel type**, **sea service**, certificates\n• a phone or **video call** with the **crewing manager** — this lesson\n• for officers, often a technical interview with a superintendent or a Master, and an English or knowledge test (Marlins, CES)\n• a documents check and a **medical**\n• an offer, then the **employment agreement** to sign",
+      "ru": "Агентства работают по-разному, но обычно так:\n• ваше **резюме** сверяют с **вакансией**: должность, **тип судна**, **плавценз**, сертификаты\n• звонок или **видеозвонок** с **менеджером по крюингу** — этот урок\n• для офицеров часто техническое собеседование с суперинтендантом или Master и тест по английскому или специальности (Marlins, CES)\n• проверка документов и **медкомиссия**\n• предложение, затем **трудовой договор** на подпись",
+      "ua": "Агенції працюють по-різному, але зазвичай так:\n• ваше **резюме** звіряють із **вакансією**: посада, **тип судна**, **плавценз**, сертифікати\n• дзвінок або **відеодзвінок** із **менеджером з крюїнгу** — цей урок\n• для офіцерів часто технічна співбесіда із суперінтендантом або Master і тест з англійської чи фаху (Marlins, CES)\n• перевірка документів і **медкомісія**\n• пропозиція, потім **трудовий договір** на підпис",
+      "pl": "Agencje działają różnie, ale zwykle tak:\n• twoje **CV** porównuje się z **ofertą**: stanowisko, **typ statku**, **staż pływania**, certyfikaty\n• telefon lub **wideorozmowa** z **menedżerem crewingowym** — ta lekcja\n• dla oficerów często rozmowa techniczna z inspektorem lub Masterem i test z angielskiego albo wiedzy (Marlins, CES)\n• sprawdzenie dokumentów i **badania lekarskie**\n• oferta, potem **umowa o pracę** do podpisu",
+      "ro": "Agențiile lucrează diferit, dar de obicei așa:\n• **CV-ul** tău e comparat cu **postul**: funcția, **tipul de navă**, **stagiul la bord**, certificatele\n• un apel sau **apel video** cu **managerul de crewing** — lecția aceasta\n• pentru ofițeri, adesea un interviu tehnic cu un inspector sau un Master și un test de engleză sau de specialitate (Marlins, CES)\n• verificarea documentelor și **examenul medical**\n• oferta, apoi **contractul de muncă** de semnat"
+     },
+     "tip": {
+      "en": "Practise the test format before the interview: the SeaJobs.pro trainer has free Marlins and CES samples by rank.",
+      "ru": "Потренируйтесь в формате теста до собеседования: в тренажёре SeaJobs.pro есть бесплатные пробные Marlins и CES по должностям.",
+      "ua": "Потренуйтеся у форматі тесту до співбесіди: у тренажері SeaJobs.pro є безкоштовні пробні Marlins і CES за посадами.",
+      "pl": "Przećwicz format testu przed rozmową: trener SeaJobs.pro ma darmowe próbki Marlins i CES według stanowisk.",
+      "ro": "Exersează formatul testului înainte de interviu: antrenorul SeaJobs.pro are mostre gratuite Marlins și CES pe funcții."
+     }
+    },
+    {
+     "h": {
+      "en": "What they ask, and how to answer",
+      "ru": "Что спрашивают и как отвечать",
+      "ua": "Що питають і як відповідати",
+      "pl": "O co pytają i jak odpowiadać",
+      "ro": "Ce întreabă și cum răspunzi"
+     },
+     "body": {
+      "en": "• **Sea service**: by rank and by vessel type, in months. \"Thirty-six months on product tankers\" is a better answer than \"a few years\".\n• **Certificates**: which you have and when they **expire**. Know the dates without looking.\n• **Availability**: an exact date — \"from the first of February\".\n• **Your last contract**: the ship, the company, when it finished, why you left.\n• **References**: names of officers or companies who can speak about your work.\n\nShort, exact answers in full sentences sound professional. If you do not understand a question, ask — do not guess.",
+      "ru": "• **Плавценз**: по должностям и типам судов, в месяцах. «Thirty-six months on product tankers» — лучше, чем «несколько лет».\n• **Сертификаты**: какие есть и когда **истекают**. Знайте даты наизусть.\n• **Готовность**: точная дата — «from the first of February».\n• **Последний контракт**: судно, компания, когда закончился, почему ушли.\n• **Рекомендации**: имена офицеров или компании, которые могут рассказать о вашей работе.\n\nКороткие точные ответы полными предложениями звучат профессионально. Не поняли вопрос — переспросите, не угадывайте.",
+      "ua": "• **Плавценз**: за посадами й типами суден, у місяцях. «Thirty-six months on product tankers» — краще, ніж «кілька років».\n• **Сертифікати**: які є і коли **спливають**. Знайте дати напам'ять.\n• **Готовність**: точна дата — «from the first of February».\n• **Останній контракт**: судно, компанія, коли закінчився, чому пішли.\n• **Рекомендації**: імена офіцерів чи компанії, які можуть розповісти про вашу роботу.\n\nКороткі точні відповіді повними реченнями звучать професійно. Не зрозуміли запитання — перепитайте, не вгадуйте.",
+      "pl": "• **Staż pływania**: według stanowisk i typów statków, w miesiącach. „Thirty-six months on product tankers” jest lepsze niż „kilka lat”.\n• **Certyfikaty**: jakie masz i kiedy **wygasają**. Znaj daty na pamięć.\n• **Dostępność**: dokładna data — „from the first of February”.\n• **Ostatni kontrakt**: statek, armator, kiedy się skończył, dlaczego odszedłeś.\n• **Referencje**: nazwiska oficerów lub firmy, które mogą opowiedzieć o twojej pracy.\n\nKrótkie, dokładne odpowiedzi pełnymi zdaniami brzmią profesjonalnie. Nie rozumiesz pytania — dopytaj, nie zgaduj.",
+      "ro": "• **Stagiul la bord**: pe funcții și tipuri de nave, în luni. „Thirty-six months on product tankers” e mai bine decât „câțiva ani”.\n• **Certificatele**: ce ai și când **expiră**. Știe datele pe de rost.\n• **Disponibilitatea**: o dată exactă — „from the first of February”.\n• **Ultimul contract**: nava, compania, când s-a terminat, de ce ai plecat.\n• **Referințele**: nume de ofițeri sau companii care pot vorbi despre munca ta.\n\nRăspunsurile scurte și exacte, în propoziții întregi, sună profesionist. Dacă nu înțelegi o întrebare, întreabă — nu ghici."
+     }
+    },
+    {
+     "h": {
+      "en": "Money and contract words",
+      "ru": "Слова про деньги и контракт",
+      "ua": "Слова про гроші й контракт",
+      "pl": "Słowa o pieniądzach i kontrakcie",
+      "ro": "Cuvinte despre bani și contract"
+     },
+     "body": {
+      "en": "• **Salary** or wage: usually per month, in US dollars or euros. Ask what it includes.\n• **Overtime**: fixed (a set amount every month) or paid by the hour.\n• **Leave pay**: pay for days of leave, sometimes already inside the monthly figure.\n• **Allotment**: part of the wage the company sends to your family or bank every month.\n• **Rotation**: \"four months plus or minus one\" means four months on board, but it may be three or five.\n• **Travel**: who pays the flights to the ship and home.\n\nUnder the **MLC** (Standard A2.1) the **employment agreement** is signed by you and the employer, you keep a copy, and you must have the chance to read it and get advice **before** you sign.",
+      "ru": "• **Salary** (зарплата): обычно в месяц, в долларах США или евро. Спросите, что в неё входит.\n• **Overtime** (сверхурочные): фиксированные (одна сумма каждый месяц) или почасовые.\n• **Leave pay** (отпускные): иногда уже входят в месячную сумму.\n• **Allotment**: часть зарплаты, которую компания каждый месяц переводит семье или на ваш счёт.\n• **Rotation**: «four months plus or minus one» — четыре месяца на борту, но может быть три или пять.\n• **Travel**: кто оплачивает перелёт на судно и домой.\n\nПо **MLC** (стандарт A2.1) **трудовой договор** подписываете вы и работодатель, экземпляр остаётся у вас, и у вас должна быть возможность прочитать его и посоветоваться **до** подписания.",
+      "ua": "• **Salary** (зарплата): зазвичай на місяць, у доларах США чи євро. Спитайте, що до неї входить.\n• **Overtime** (понаднормові): фіксовані (одна сума щомісяця) чи погодинні.\n• **Leave pay** (відпускні): іноді вже входять у місячну суму.\n• **Allotment**: частина зарплати, яку компанія щомісяця переказує родині чи на ваш рахунок.\n• **Rotation**: «four months plus or minus one» — чотири місяці на борту, але може бути три чи п'ять.\n• **Travel**: хто оплачує переліт на судно й додому.\n\nЗа **MLC** (стандарт A2.1) **трудовий договір** підписуєте ви й роботодавець, примірник лишається у вас, і ви повинні мати змогу прочитати його й порадитися **до** підписання.",
+      "pl": "• **Salary** (pensja): zwykle miesięcznie, w dolarach lub euro. Zapytaj, co obejmuje.\n• **Overtime** (nadgodziny): stałe (ta sama kwota co miesiąc) lub płatne za godzinę.\n• **Leave pay** (wynagrodzenie urlopowe): czasem już wliczone w kwotę miesięczną.\n• **Allotment**: część pensji, którą armator co miesiąc przekazuje rodzinie lub na twoje konto.\n• **Rotation**: „four months plus or minus one” — cztery miesiące na statku, ale może być trzy lub pięć.\n• **Travel**: kto płaci za loty na statek i do domu.\n\nWedług **MLC** (norma A2.1) **umowę o pracę** podpisujesz ty i pracodawca, dostajesz egzemplarz i musisz mieć możliwość przeczytania jej i zasięgnięcia porady **przed** podpisaniem.",
+      "ro": "• **Salary** (salariul): de obicei pe lună, în dolari sau euro. Întreabă ce include.\n• **Overtime** (ore suplimentare): fixe (aceeași sumă lunar) sau plătite pe oră.\n• **Leave pay** (plata concediului): uneori inclusă deja în suma lunară.\n• **Allotment**: o parte din salariu pe care compania o trimite lunar familiei sau în contul tău.\n• **Rotation**: „four months plus or minus one” — patru luni la bord, dar pot fi trei sau cinci.\n• **Travel**: cine plătește zborurile spre navă și acasă.\n\nDupă **MLC** (standardul A2.1) **contractul de muncă** e semnat de tine și de angajator, păstrezi un exemplar și trebuie să ai ocazia să-l citești și să ceri sfat **înainte** de semnare."
+     }
+    },
+    {
+     "h": {
+      "en": "You never pay for a job",
+      "ru": "За работу вы никогда не платите",
+      "ua": "За роботу ви ніколи не платите",
+      "pl": "Za pracę nigdy nie płacisz",
+      "ro": "Nu plătești niciodată pentru un loc de muncă"
+     },
+     "body": {
+      "en": "The **MLC 2006** (Regulation 1.4) says that recruitment and placement services must **not charge seafarers** any **fee** for finding them a job. The only costs you may carry are your own national medical certificate, seaman's book and passport.\n\nWarning signs of a scam:\n• a \"processing\", \"visa\" or \"guarantee\" **fee** before you join\n• an offer with no interview and no questions about your experience\n• a salary far above what the same rank earns elsewhere\n• only a free e-mail address and no company name, address or licence",
+      "ru": "**MLC 2006** (правило 1.4) запрещает службам найма брать с моряков **плату** за трудоустройство. Расходы, которые могут быть ваши, — только собственное медицинское свидетельство, мореходная книжка и паспорт.\n\nПризнаки мошенничества:\n• «сбор за оформление», «за визу» или «гарантию» до посадки\n• предложение без собеседования и без вопросов о вашем опыте\n• зарплата намного выше, чем у той же должности в других местах\n• только бесплатная почта, без названия компании, адреса и лицензии",
+      "ua": "**MLC 2006** (правило 1.4) забороняє службам найму брати з моряків **плату** за працевлаштування. Витрати, які можуть бути ваші, — лише власне медичне свідоцтво, послужна книжка й паспорт.\n\nОзнаки шахрайства:\n• «збір за оформлення», «за візу» чи «гарантію» до посадки\n• пропозиція без співбесіди й без запитань про ваш досвід\n• зарплата набагато вища, ніж у тієї ж посади деінде\n• лише безкоштовна пошта, без назви компанії, адреси й ліцензії",
+      "pl": "**MLC 2006** (prawidło 1.4) zakazuje agencjom pośrednictwa pobierania od marynarzy **opłat** za znalezienie pracy. Koszty, które mogą być twoje, to tylko własne świadectwo zdrowia, książeczka żeglarska i paszport.\n\nOznaki oszustwa:\n• „opłata manipulacyjna”, „za wizę” lub „gwarancyjna” przed zaokrętowaniem\n• oferta bez rozmowy i bez pytań o twoje doświadczenie\n• pensja dużo wyższa niż na tym samym stanowisku gdzie indziej\n• tylko darmowy e-mail, bez nazwy firmy, adresu i licencji",
+      "ro": "**MLC 2006** (regula 1.4) interzice serviciilor de recrutare să le ceară navigatorilor vreo **taxă** pentru găsirea unui loc de muncă. Singurele costuri care pot fi ale tale sunt certificatul medical național, carnetul de marinar și pașaportul.\n\nSemne de înșelătorie:\n• o taxă „de procesare”, „de viză” sau „de garanție” înainte de îmbarcare\n• o ofertă fără interviu și fără întrebări despre experiența ta\n• un salariu mult peste cel al aceleiași funcții în altă parte\n• doar o adresă de e-mail gratuită, fără numele companiei, adresă sau licență"
+     },
+     "tip": {
+      "en": "If anyone asks you to pay for a job, stop and check the agency. SeaJobs.pro also never charges for a job, a contract or a place on board.",
+      "ru": "Если вас просят заплатить за работу — остановитесь и проверьте агентство. SeaJobs.pro тоже никогда не берёт денег за работу, контракт или место на судне.",
+      "ua": "Якщо вас просять заплатити за роботу — зупиніться й перевірте агенцію. SeaJobs.pro теж ніколи не бере грошей за роботу, контракт чи місце на судні.",
+      "pl": "Jeśli ktoś każe ci zapłacić za pracę — zatrzymaj się i sprawdź agencję. SeaJobs.pro również nigdy nie pobiera opłat za pracę, kontrakt ani miejsce na statku.",
+      "ro": "Dacă cineva îți cere bani pentru un loc de muncă, oprește-te și verifică agenția. Nici SeaJobs.pro nu ia bani pentru un loc de muncă, un contract sau un loc la bord."
+     }
+    },
+    {
+     "h": {
+      "en": "The video call",
+      "ru": "Видеозвонок",
+      "ua": "Відеодзвінок",
+      "pl": "Wideorozmowa",
+      "ro": "Apelul video"
+     },
+     "body": {
+      "en": "• Find a **quiet place** with a good connection, and test the camera and microphone before the call.\n• Have your **CV**, **seaman's book** and certificate dates in front of you.\n• Dress as for work, look at the camera, and speak a little slower than usual.\n• If the line breaks up, say so at once: \"Sorry, you are breaking up. Could you repeat that?\"\n• At the end, thank them and ask what happens next: \"When can I expect your answer?\" ",
+      "ru": "• Найдите **тихое место** с хорошей связью и проверьте камеру и микрофон до звонка.\n• Держите перед собой **резюме**, **мореходную книжку** и даты сертификатов.\n• Оденьтесь как на работу, смотрите в камеру, говорите чуть медленнее обычного.\n• Если связь прерывается, скажите сразу: «Sorry, you are breaking up. Could you repeat that?»\n• В конце поблагодарите и спросите, что дальше: «When can I expect your answer?»",
+      "ua": "• Знайдіть **тихе місце** з добрим зв'язком і перевірте камеру й мікрофон до дзвінка.\n• Тримайте перед собою **резюме**, **послужну книжку** й дати сертифікатів.\n• Одягніться як на роботу, дивіться в камеру, говоріть трохи повільніше, ніж зазвичай.\n• Якщо зв'язок переривається, скажіть одразу: «Sorry, you are breaking up. Could you repeat that?»\n• Наприкінці подякуйте й спитайте, що далі: «When can I expect your answer?»",
+      "pl": "• Znajdź **ciche miejsce** z dobrym łączem i sprawdź kamerę i mikrofon przed rozmową.\n• Miej przed sobą **CV**, **książeczkę żeglarską** i daty certyfikatów.\n• Ubierz się jak do pracy, patrz w kamerę, mów trochę wolniej niż zwykle.\n• Gdy przerywa, powiedz od razu: „Sorry, you are breaking up. Could you repeat that?”\n• Na koniec podziękuj i zapytaj, co dalej: „When can I expect your answer?”",
+      "ro": "• Găsește un **loc liniștit** cu legătură bună și verifică camera și microfonul înainte.\n• Ține în față **CV-ul**, **carnetul de marinar** și datele certificatelor.\n• Îmbracă-te ca pentru serviciu, privește camera și vorbește puțin mai rar decât de obicei.\n• Dacă legătura se întrerupe, spune imediat: „Sorry, you are breaking up. Could you repeat that?”\n• La final mulțumește și întreabă ce urmează: „When can I expect your answer?”"
+     }
+    },
+    {
+     "h": {
+      "en": "Questions you should ask them",
+      "ru": "Вопросы, которые стоит задать вам",
+      "ua": "Запитання, які варто поставити вам",
+      "pl": "Pytania, które warto zadać",
+      "ro": "Întrebări pe care să le pui tu"
+     },
+     "body": {
+      "en": "An interview goes both ways. Good questions show you are serious:\n• the **vessel**: type, size, flag, age, trading area\n• the **crew**: how many, which nationalities\n• the **rotation** and the **joining date** and port\n• what the **salary** includes: overtime, leave pay\n• who pays **travel**, and when you will receive the **employment agreement**\n\nAsk them politely, with indirect questions: \"**Could you tell me** what the trading area is?\" — the grammar is in step 5.",
+      "ru": "Собеседование — в обе стороны. Хорошие вопросы показывают, что вы настроены серьёзно:\n• **судно**: тип, размер, флаг, возраст, район плавания\n• **экипаж**: сколько человек, каких национальностей\n• **ротация**, **дата** и порт посадки\n• что входит в **зарплату**: сверхурочные, отпускные\n• кто оплачивает **перелёт** и когда вы получите **трудовой договор**\n\nСпрашивайте вежливо, косвенными вопросами: «**Could you tell me** what the trading area is?» — грамматика в шаге 5.",
+      "ua": "Співбесіда — в обидва боки. Гарні запитання показують, що ви налаштовані серйозно:\n• **судно**: тип, розмір, прапор, вік, район плавання\n• **екіпаж**: скільки людей, яких національностей\n• **ротація**, **дата** й порт посадки\n• що входить у **зарплату**: понаднормові, відпускні\n• хто оплачує **переліт** і коли ви отримаєте **трудовий договір**\n\nПитайте ввічливо, непрямими запитаннями: «**Could you tell me** what the trading area is?» — граматика в кроці 5.",
+      "pl": "Rozmowa działa w obie strony. Dobre pytania pokazują, że podchodzisz poważnie:\n• **statek**: typ, wielkość, bandera, wiek, rejon żeglugi\n• **załoga**: ile osób, jakich narodowości\n• **rotacja**, **data** i port zaokrętowania\n• co obejmuje **pensja**: nadgodziny, wynagrodzenie urlopowe\n• kto płaci za **podróż** i kiedy dostaniesz **umowę o pracę**\n\nPytaj uprzejmie, pytaniami pośrednimi: „**Could you tell me** what the trading area is?” — gramatyka w kroku 5.",
+      "ro": "Interviul merge în ambele sensuri. Întrebările bune arată că ești serios:\n• **nava**: tip, mărime, pavilion, vârstă, zonă de navigație\n• **echipajul**: câți oameni, ce naționalități\n• **rotația**, **data** și portul de îmbarcare\n• ce include **salariul**: ore suplimentare, plata concediului\n• cine plătește **călătoria** și când primești **contractul de muncă**\n\nÎntreabă politicos, cu întrebări indirecte: „**Could you tell me** what the trading area is?” — gramatica e la pasul 5."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "The offer: asking about the contract",
+    "ru": "Предложение: вопросы о контракте",
+    "ua": "Пропозиція: запитання про контракт",
+    "pl": "Oferta: pytania o kontrakt",
+    "ro": "Oferta: întrebări despre contract"
+   },
+   "scene": {
+    "en": "A week later the agency calls with an offer. The line is bad, and Tomasz asks the right questions: rotation, overtime, travel, fees, the agreement.",
+    "ru": "Через неделю агентство звонит с предложением. Связь плохая, а Томаш задаёт правильные вопросы: ротация, сверхурочные, перелёт, платежи, договор.",
+    "ua": "Через тиждень агенція дзвонить із пропозицією. Зв'язок поганий, а Томаш ставить правильні запитання: ротація, понаднормові, переліт, платежі, договір.",
+    "pl": "Tydzień później agencja dzwoni z ofertą. Łączność jest słaba, a Tomasz zadaje właściwe pytania: rotacja, nadgodziny, podróż, opłaty, umowa.",
+    "ro": "După o săptămână agenția sună cu o ofertă. Legătura e proastă, iar Tomasz pune întrebările potrivite: rotație, ore suplimentare, călătorie, taxe, contract."
+   },
+   "lines": [
+    {
+     "speaker": "Mark",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Hello Tomasz, this is Mark from the crewing department. Sorry, the line is not very good. Can you hear me?"
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Hello, Mark. I can hear you, but you are breaking up a little. Could you speak a bit slower?"
+    },
+    {
+     "speaker": "Mark",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Of course. I'm calling about our offer. The vessel is a twenty thousand tonne chemical tanker, Marshall Islands flag, trading in Asia."
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Thank you. Could you tell me what the rotation is?"
+    },
+    {
+     "speaker": "Mark",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Four months on board, plus or minus one, then leave."
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "I see. Do you know if overtime is included in the salary?"
+    },
+    {
+     "speaker": "Mark",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Yes. The five thousand two hundred includes fixed overtime. You can send an allotment home every month."
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Good. And who pays for the flights?"
+    },
+    {
+     "speaker": "Mark",
+     "accent": "australian",
+     "gender": "male",
+     "text": "The company pays for travel both ways."
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Is there any fee I need to pay?"
+    },
+    {
+     "speaker": "Mark",
+     "accent": "australian",
+     "gender": "male",
+     "text": "No. You pay nothing to us. Only your own medical and documents, as usual."
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Great. Could you send me the employment agreement before I sign, so I can read it?"
+    },
+    {
+     "speaker": "Mark",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Yes, I'll email it today. Please read it carefully and call me if you have any questions."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Здравствуйте, Томаш, это Марк из отдела крюинга. Извините, связь не очень. Вы меня слышите?",
+     "ua": "Добрий день, Томаше, це Марк із відділу крюїнгу. Вибачте, зв'язок не дуже. Ви мене чуєте?",
+     "pl": "Dzień dobry, Tomasz, tu Mark z działu crewingu. Przepraszam, łączność nie jest najlepsza. Słyszysz mnie?",
+     "ro": "Bună ziua, Tomasz, sunt Mark de la departamentul de crewing. Scuze, legătura nu e prea bună. Mă auziți?"
+    },
+    {
+     "ru": "Здравствуйте, Марк. Слышу, но связь немного прерывается. Не могли бы вы говорить чуть медленнее?",
+     "ua": "Добрий день, Марку. Чую, але зв'язок трохи переривається. Чи не могли б ви говорити трохи повільніше?",
+     "pl": "Dzień dobry, Mark. Słyszę, ale trochę przerywa. Możesz mówić trochę wolniej?",
+     "ro": "Bună ziua, Mark. Vă aud, dar se întrerupe puțin. Puteți vorbi puțin mai rar?"
+    },
+    {
+     "ru": "Конечно. Я звоню по нашему предложению. Судно — химовоз на двадцать тысяч тонн, флаг Маршалловых Островов, работает в Азии.",
+     "ua": "Звісно. Я дзвоню щодо нашої пропозиції. Судно — хімовоз на двадцять тисяч тонн, прапор Маршаллових Островів, працює в Азії.",
+     "pl": "Oczywiście. Dzwonię w sprawie naszej oferty. Statek to chemikaliowiec na dwadzieścia tysięcy ton, bandera Wysp Marshalla, pływa w Azji.",
+     "ro": "Desigur. Vă sun în legătură cu oferta noastră. Nava e un chimic de douăzeci de mii de tone, pavilion Insulele Marshall, navigă în Asia."
+    },
+    {
+     "ru": "Спасибо. Не подскажете, какая ротация?",
+     "ua": "Дякую. Не підкажете, яка ротація?",
+     "pl": "Dziękuję. Możesz mi powiedzieć, jaka jest rotacja?",
+     "ro": "Mulțumesc. Îmi puteți spune care e rotația?"
+    },
+    {
+     "ru": "Четыре месяца на борту, плюс-минус один, потом отпуск.",
+     "ua": "Чотири місяці на борту, плюс-мінус один, потім відпустка.",
+     "pl": "Cztery miesiące na statku, plus minus jeden, potem urlop.",
+     "ro": "Patru luni la bord, plus-minus una, apoi concediu."
+    },
+    {
+     "ru": "Понятно. Не знаете, сверхурочные входят в зарплату?",
+     "ua": "Зрозуміло. Не знаєте, понаднормові входять у зарплату?",
+     "pl": "Rozumiem. Czy wiesz, czy nadgodziny są wliczone w pensję?",
+     "ro": "Înțeleg. Știți dacă orele suplimentare sunt incluse în salariu?"
+    },
+    {
+     "ru": "Да. В пять тысяч двести входят фиксированные сверхурочные. Каждый месяц можно переводить часть зарплаты домой.",
+     "ua": "Так. У п'ять тисяч двісті входять фіксовані понаднормові. Щомісяця можна переказувати частину зарплати додому.",
+     "pl": "Tak. Pięć tysięcy dwieście obejmuje stałe nadgodziny. Co miesiąc możesz przekazywać część pensji do domu.",
+     "ro": "Da. Cinci mii două sute include orele suplimentare fixe. Puteți trimite lunar o parte din salariu acasă."
+    },
+    {
+     "ru": "Хорошо. А кто оплачивает перелёт?",
+     "ua": "Добре. А хто оплачує переліт?",
+     "pl": "Dobrze. A kto płaci za loty?",
+     "ro": "Bine. Și cine plătește zborurile?"
+    },
+    {
+     "ru": "Компания оплачивает дорогу в обе стороны.",
+     "ua": "Компанія оплачує дорогу в обидва боки.",
+     "pl": "Firma płaci za podróż w obie strony.",
+     "ro": "Compania plătește călătoria dus-întors."
+    },
+    {
+     "ru": "Мне нужно что-то оплачивать?",
+     "ua": "Мені треба щось оплачувати?",
+     "pl": "Czy muszę coś zapłacić?",
+     "ro": "Trebuie să plătesc vreo taxă?"
+    },
+    {
+     "ru": "Нет. Вы нам ничего не платите. Только своя медкомиссия и документы, как обычно.",
+     "ua": "Ні. Ви нам нічого не платите. Лише своя медкомісія й документи, як завжди.",
+     "pl": "Nie. Nic nam nie płacisz. Tylko własne badania i dokumenty, jak zwykle.",
+     "ro": "Nu. Nu ne plătiți nimic. Doar examenul medical și documentele dumneavoastră, ca de obicei."
+    },
+    {
+     "ru": "Отлично. Пришлите, пожалуйста, трудовой договор до подписания, чтобы я его прочитал.",
+     "ua": "Чудово. Надішліть, будь ласка, трудовий договір до підписання, щоб я його прочитав.",
+     "pl": "Świetnie. Czy możesz przesłać mi umowę przed podpisaniem, żebym ją przeczytał?",
+     "ro": "Excelent. Îmi puteți trimite contractul înainte să semnez, ca să-l citesc?"
+    },
+    {
+     "ru": "Да, отправлю сегодня. Прочитайте внимательно и звоните, если будут вопросы.",
+     "ua": "Так, надішлю сьогодні. Прочитайте уважно й телефонуйте, якщо будуть запитання.",
+     "pl": "Tak, wyślę dziś. Przeczytaj uważnie i zadzwoń, jeśli będziesz mieć pytania.",
+     "ro": "Da, îl trimit azi. Citiți-l cu atenție și sunați-mă dacă aveți întrebări."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Tomasz ask Mark to do at the start?",
+     "options": [
+      "Call back tomorrow",
+      "Speak a bit slower",
+      "Send an email",
+      "Use video"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "The line is breaking up, so he asks him to speak slower.",
+      "ru": "Связь прерывается, поэтому он просит говорить медленнее.",
+      "ua": "Зв'язок переривається, тому він просить говорити повільніше.",
+      "pl": "Łączność przerywa, więc prosi o wolniejsze mówienie.",
+      "ro": "Legătura se întrerupe, așa că cere să vorbească mai rar."
+     }
+    },
+    {
+     "q": "What is the vessel?",
+     "options": [
+      "A 200,000-tonne crude tanker",
+      "A container ship",
+      "A 20,000-tonne chemical tanker",
+      "A 12,000-tonne bulk carrier"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"A twenty thousand tonne chemical tanker, Marshall Islands flag.\"",
+      "ru": "«A twenty thousand tonne chemical tanker» — химовоз на 20 000 тонн.",
+      "ua": "«A twenty thousand tonne chemical tanker» — хімовоз на 20 000 тонн.",
+      "pl": "„A twenty thousand tonne chemical tanker” — chemikaliowiec 20 000 ton.",
+      "ro": "„A twenty thousand tonne chemical tanker” — chimic de 20 000 de tone."
+     }
+    },
+    {
+     "q": "What is the rotation?",
+     "options": [
+      "Nine months",
+      "Four months, plus or minus one",
+      "Two months",
+      "Six months fixed"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Four months on board, plus or minus one.\"",
+      "ru": "«Four months on board, plus or minus one».",
+      "ua": "«Four months on board, plus or minus one».",
+      "pl": "„Four months on board, plus or minus one”.",
+      "ro": "„Four months on board, plus or minus one”."
+     }
+    },
+    {
+     "q": "Is overtime included in the salary?",
+     "options": [
+      "Yes, fixed overtime is included",
+      "He doesn't know",
+      "There is no overtime",
+      "No, it is paid extra by the hour"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"The five thousand two hundred includes fixed overtime.\"",
+      "ru": "«Includes fixed overtime» — фиксированные сверхурочные включены.",
+      "ua": "«Includes fixed overtime» — фіксовані понаднормові включено.",
+      "pl": "„Includes fixed overtime” — stałe nadgodziny są wliczone.",
+      "ro": "„Includes fixed overtime” — orele suplimentare fixe sunt incluse."
+     }
+    },
+    {
+     "q": "What must Tomasz pay the agency?",
+     "options": [
+      "One month's salary",
+      "The flights",
+      "A processing fee",
+      "Nothing"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"You pay nothing to us\" — as the MLC requires.",
+      "ru": "«You pay nothing to us» — как и требует MLC.",
+      "ua": "«You pay nothing to us» — як і вимагає MLC.",
+      "pl": "„You pay nothing to us” — tak jak wymaga MLC.",
+      "ro": "„You pay nothing to us” — cum cere MLC."
+     }
+    },
+    {
+     "q": "Why does Tomasz want the agreement before he signs?",
+     "options": [
+      "To show his family the salary",
+      "Because he lost the last one",
+      "To change the flag",
+      "To read it first"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"So I can read it\" — his right under the MLC.",
+      "ru": "«So I can read it» — его право по MLC.",
+      "ua": "«So I can read it» — його право за MLC.",
+      "pl": "„So I can read it” — jego prawo według MLC.",
+      "ro": "„So I can read it” — dreptul lui după MLC."
+     }
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Dates and duration: for, since, from, until, in, on",
+     "ru": "Даты и сроки: for, since, from, until, in, on",
+     "ua": "Дати й терміни: for, since, from, until, in, on",
+     "pl": "Daty i okresy: for, since, from, until, in, on",
+     "ro": "Date și durate: for, since, from, until, in, on"
+    },
+    "body": {
+     "en": "An interview is full of dates. Each small word has one job:\n• **for** + a length of time: I have been at sea **for** eight years.\n• **since** + a starting point: I have been Second Officer **since** 2022.\n• **from** + when something starts: I'm available **from** the first of February.\n• **until** + when something ends: My CoC is valid **until** 2029.\n• **in** + a month or a year: My medical expires **in** May. I joined **in** 2021.\n• **on** + a date or a day: I can join **on** the tenth of February. **on** Monday.\n\n**For** and **since** go with the Present Perfect: \"I have worked **for** two years\", never \"I work since two years\".",
+     "ru": "На собеседовании много дат. У каждого маленького слова своя работа:\n• **for** + длительность: I have been at sea **for** eight years. — Я в море восемь лет.\n• **since** + точка отсчёта: I have been Second Officer **since** 2022. — Я Second Officer с 2022 года.\n• **from** + когда начнётся: I'm available **from** the first of February. — Я готов с первого февраля.\n• **until** + когда закончится: My CoC is valid **until** 2029. — Диплом действует до 2029.\n• **in** + месяц или год: My medical expires **in** May. — Медицинское истекает в мае.\n• **on** + дата или день: I can join **on** the tenth of February. — Могу прибыть десятого февраля.\n\n**For** и **since** — с Present Perfect: «I have worked **for** two years», никогда «I work since two years».",
+     "ua": "На співбесіді багато дат. У кожного маленького слова своя робота:\n• **for** + тривалість: I have been at sea **for** eight years. — Я в морі вісім років.\n• **since** + точка відліку: I have been Second Officer **since** 2022. — Я Second Officer з 2022 року.\n• **from** + коли почнеться: I'm available **from** the first of February. — Я готовий з першого лютого.\n• **until** + коли закінчиться: My CoC is valid **until** 2029. — Диплом чинний до 2029.\n• **in** + місяць чи рік: My medical expires **in** May. — Медичне спливає в травні.\n• **on** + дата чи день: I can join **on** the tenth of February. — Можу прибути десятого лютого.\n\n**For** і **since** — з Present Perfect: «I have worked **for** two years», ніколи «I work since two years».",
+     "pl": "Na rozmowie pada wiele dat. Każde małe słowo ma swoją rolę:\n• **for** + długość czasu: I have been at sea **for** eight years. — Pływam od ośmiu lat.\n• **since** + punkt początkowy: I have been Second Officer **since** 2022. — Jestem Second Officerem od 2022.\n• **from** + kiedy coś się zaczyna: I'm available **from** the first of February. — Jestem dostępny od pierwszego lutego.\n• **until** + kiedy coś się kończy: My CoC is valid **until** 2029. — Dyplom ważny do 2029.\n• **in** + miesiąc lub rok: My medical expires **in** May. — Świadectwo zdrowia wygasa w maju.\n• **on** + data lub dzień: I can join **on** the tenth of February. — Mogę zaokrętować dziesiątego lutego.\n\n**For** i **since** idą z Present Perfect: „I have worked **for** two years”, nigdy „I work since two years”.",
+     "ro": "Un interviu e plin de date. Fiecare cuvânt mic are rolul lui:\n• **for** + o durată: I have been at sea **for** eight years. — Sunt pe mare de opt ani.\n• **since** + un punct de început: I have been Second Officer **since** 2022. — Sunt Second Officer din 2022.\n• **from** + când începe ceva: I'm available **from** the first of February. — Sunt disponibil de la întâi februarie.\n• **until** + când se termină ceva: My CoC is valid **until** 2029. — Brevetul e valabil până în 2029.\n• **in** + o lună sau un an: My medical expires **in** May. — Certificatul medical expiră în mai.\n• **on** + o dată sau o zi: I can join **on** the tenth of February. — Mă pot îmbarca pe zece februarie.\n\n**For** și **since** merg cu Present Perfect: „I have worked **for** two years”, niciodată „I work since two years”."
+    },
+    "examples": [
+     "I have been at sea for eight years.",
+     "I have been Second Officer since 2022.",
+     "I'm available from the first of February.",
+     "My certificate of competency is valid until 2029.",
+     "I can join on the tenth of February."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Я в море восемь лет.",
+      "ua": "Я в морі вісім років.",
+      "pl": "Pływam od ośmiu lat.",
+      "ro": "Sunt pe mare de opt ani."
+     },
+     {
+      "ru": "Я Second Officer с 2022 года.",
+      "ua": "Я Second Officer з 2022 року.",
+      "pl": "Jestem Second Officerem od 2022 roku.",
+      "ro": "Sunt Second Officer din 2022."
+     },
+     {
+      "ru": "Я готов с первого февраля.",
+      "ua": "Я готовий з першого лютого.",
+      "pl": "Jestem dostępny od pierwszego lutego.",
+      "ro": "Sunt disponibil de la întâi februarie."
+     },
+     {
+      "ru": "Мой диплом действителен до 2029 года.",
+      "ua": "Мій диплом чинний до 2029 року.",
+      "pl": "Mój dyplom jest ważny do 2029 roku.",
+      "ro": "Brevetul meu e valabil până în 2029."
+     },
+     {
+      "ru": "Могу прибыть на судно десятого февраля.",
+      "ua": "Можу прибути на судно десятого лютого.",
+      "pl": "Mogę zaokrętować dziesiątego lutego.",
+      "ro": "Mă pot îmbarca pe zece februarie."
+     }
+    ]
    }
   ]
  }

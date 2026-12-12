@@ -1,5 +1,6 @@
 import type { L5, LessonContent } from "@/lib/course";
 import { audioItems } from "@/lib/course";
+import joiningTheShip from "@/content/course/joining-the-ship.json";
 import crewingInterview from "@/content/course/crewing-interview.json";
 import numbersByEar from "@/content/course/numbers-by-ear.json";
 import pilotOnBoard from "@/content/course/pilot-on-board.json";
@@ -11,8 +12,9 @@ import breakdownReport from "@/content/course/breakdown-report.json";
 
 // Lessons kept in the repository (content/course/<slug>.json), written in a
 // Claude Code session. "Загрузить уроки из репозитория" on /admin/english-course
-// upserts them into course_lessons (syncCourseSeed). Lessons not listed here —
-// the trial lesson, joining-the-ship, went in by SQL — are left alone.
+// upserts them into course_lessons (syncCourseSeed). The trial lesson,
+// joining-the-ship, first went in by SQL and has been kept here since it grew;
+// a lesson not listed here is left alone.
 // A new lesson: add its JSON file and one line to SEED.
 
 export type SeedLesson = {
@@ -22,6 +24,7 @@ export type SeedLesson = {
 };
 
 export const COURSE_SEED: SeedLesson[] = [
+  joiningTheShip as unknown as SeedLesson,
   crewingInterview as unknown as SeedLesson,
   numbersByEar as unknown as SeedLesson,
   pilotOnBoard as unknown as SeedLesson,

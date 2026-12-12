@@ -13,38 +13,43 @@
   "ro": "Rondul în compartimentul mașini: cum raportezi ce vezi"
  },
  "summary": {
-  "en": "A leak on the purifier, a rising bilge and a clear report to the Second Engineer — what, where, how much, what you did.",
-  "ru": "Течь на сепараторе, растущий уровень в льялах и чёткий доклад механику — что, где, сколько, что сделал.",
-  "ua": "Теча на сепараторі, зростання рівня в льялах і чітка доповідь механіку — що, де, скільки, що зробив.",
-  "pl": "Wyciek na wirówce, rosnąca zęza i jasny meldunek do Second Engineera — co, gdzie, ile, co zrobiłeś.",
-  "ro": "O scurgere la separator, santina care crește și un raport clar către Second Engineer — ce, unde, cât, ce ai făcut."
+  "en": "A leak on the purifier and a night run of the oily water separator: what to check on a round, leaks and hot surfaces, MARPOL's 15 ppm and the Oil Record Book, and a clear report.",
+  "ru": "Течь на сепараторе и ночная работа сепаратора льяльных вод: что проверять на обходе, течи и горячие поверхности, 15 ppm по MARPOL и журнал нефтяных операций, чёткий доклад.",
+  "ua": "Теча на сепараторі й нічна робота сепаратора лляльних вод: що перевіряти на обході, течі й гарячі поверхні, 15 ppm за MARPOL і журнал нафтових операцій, чітка доповідь.",
+  "pl": "Wyciek na wirówce i nocna praca odolejacza: co sprawdzać na obchodzie, wycieki i gorące powierzchnie, 15 ppm według MARPOL i Książka zapisów olejowych, jasny meldunek.",
+  "ro": "O scurgere la separator și funcționarea separatorului de santină noaptea: ce verifici la rond, scurgeri și suprafețe fierbinți, 15 ppm după MARPOL și Registrul de hidrocarburi, un raport clar."
  },
  "content": {
   "goals": {
    "en": [
-    "learn 12 words of the engine room: leak, flange, gasket, purifier, bilge…",
-    "follow a Motorman's report to the Second Engineer by ear",
-    "report a problem in four steps: what, where, how much, what you did"
+    "learn 24 engine room words and 12 phrases: leak, flange, gasket, bilge, sounding, oily water separator, Oil Record Book…",
+    "know what to check on a round, how to deal with a leak, what MARPOL says about bilge water and how to protect yourself",
+    "follow a leak report and a night run of the oily water separator by ear",
+    "report what you see in four steps and give instructions in the right order: first, then, before, after"
    ],
    "ru": [
-    "выучите 12 слов машинного отделения: leak, flange, gasket, purifier, bilge…",
-    "поймёте на слух доклад Motorman механику (Second Engineer)",
-    "научитесь докладывать в четыре шага: что, где, сколько, что сделал"
+    "выучите 24 слова машинного отделения и 12 фраз: leak, flange, gasket, bilge, sounding, oily water separator, Oil Record Book…",
+    "узнаете, что проверять на обходе, что делать с течью, что MARPOL говорит о льяльных водах и как себя защитить",
+    "поймёте на слух доклад о течи и ночную работу сепаратора льяльных вод",
+    "научитесь докладывать в четыре шага и давать инструкции в правильном порядке: first, then, before, after"
    ],
    "ua": [
-    "вивчите 12 слів машинного відділення: leak, flange, gasket, purifier, bilge…",
-    "зрозумієте на слух доповідь Motorman механіку (Second Engineer)",
-    "навчитеся доповідати в чотири кроки: що, де, скільки, що зробив"
+    "вивчите 24 слова машинного відділення й 12 фраз: leak, flange, gasket, bilge, sounding, oily water separator, Oil Record Book…",
+    "дізнаєтеся, що перевіряти на обході, що робити з течею, що MARPOL каже про лляльні води і як себе захистити",
+    "зрозумієте на слух доповідь про течу й нічну роботу сепаратора лляльних вод",
+    "навчитеся доповідати в чотири кроки й давати інструкції в правильному порядку: first, then, before, after"
    ],
    "pl": [
-    "poznasz 12 słów z maszynowni: leak, flange, gasket, purifier, bilge…",
-    "zrozumiesz ze słuchu meldunek Motormana do Second Engineera",
-    "nauczysz się meldować w czterech krokach: co, gdzie, ile, co zrobiłeś"
+    "poznasz 24 słowa z maszynowni i 12 zwrotów: leak, flange, gasket, bilge, sounding, oily water separator, Oil Record Book…",
+    "dowiesz się, co sprawdzać na obchodzie, co robić z wyciekiem, co MARPOL mówi o wodach zęzowych i jak się chronić",
+    "zrozumiesz ze słuchu meldunek o wycieku i nocną pracę odolejacza",
+    "nauczysz się meldować w czterech krokach i wydawać polecenia we właściwej kolejności: first, then, before, after"
    ],
    "ro": [
-    "învățați 12 cuvinte din compartimentul mașini: leak, flange, gasket, purifier, bilge…",
-    "înțelegeți după ureche raportul unui Motorman către Second Engineer",
-    "raportați o problemă în patru pași: ce, unde, cât, ce ați făcut"
+    "învățați 24 de cuvinte din compartimentul mașini și 12 expresii: leak, flange, gasket, bilge, sounding, oily water separator, Oil Record Book…",
+    "aflați ce verificați la rond, ce faceți cu o scurgere, ce spune MARPOL despre santină și cum vă protejați",
+    "înțelegeți după ureche un raport de scurgere și funcționarea separatorului noaptea",
+    "raportați în patru pași și dați instrucțiuni în ordinea corectă: first, then, before, after"
    ]
   },
   "words": [
@@ -332,6 +337,281 @@
      "pl": "Postaw tacę pod wyciek.",
      "ro": "Pune o tavă sub scurgere."
     }
+   },
+   {
+    "w": "temperature",
+    "ipa": "/ˈtemprətʃə/",
+    "cyr": "тэ́мпрэчэ",
+    "tr": {
+     "en": "how hot something is",
+     "ru": "температура",
+     "ua": "температура",
+     "pl": "temperatura",
+     "ro": "temperatură"
+    },
+    "ex": "The bearing temperature is higher than normal.",
+    "forms": [
+     "temperature",
+     "temperatures"
+    ],
+    "exTr": {
+     "ru": "Температура подшипника выше нормы.",
+     "ua": "Температура підшипника вища за норму.",
+     "pl": "Temperatura łożyska jest wyższa niż zwykle.",
+     "ro": "Temperatura lagărului e mai mare decât normal."
+    }
+   },
+   {
+    "w": "sounding",
+    "ipa": "/ˈsaʊndɪŋ/",
+    "cyr": "са́ундин",
+    "tr": {
+     "en": "measuring the liquid level in a tank or bilge; the result",
+     "ru": "замер (уровня)",
+     "ua": "замір (рівня)",
+     "pl": "sondowanie (pomiar poziomu)",
+     "ro": "sondaj (măsurarea nivelului)"
+    },
+    "ex": "The bilge sounding is forty centimetres.",
+    "forms": [
+     "sounding",
+     "soundings"
+    ],
+    "exTr": {
+     "ru": "Замер в льялах — сорок сантиметров.",
+     "ua": "Замір у льялах — сорок сантиметрів.",
+     "pl": "Sondowanie zęzy — czterdzieści centymetrów.",
+     "ro": "Sondajul santinei e de patruzeci de centimetri."
+    }
+   },
+   {
+    "w": "holding tank",
+    "ipa": "/ˈhəʊldɪŋ tæŋk/",
+    "cyr": "хо́улдин тэнк",
+    "tr": {
+     "en": "the tank where oily bilge water is collected",
+     "ru": "сборный танк (льяльных вод)",
+     "ua": "збірний танк (лляльних вод)",
+     "pl": "zbiornik wód zęzowych",
+     "ro": "tancul de colectare (ape de santină)"
+    },
+    "ex": "The bilge holding tank is seventy percent full.",
+    "forms": [
+     "holding",
+     "tank",
+     "tanks"
+    ],
+    "exTr": {
+     "ru": "Сборный танк льяльных вод заполнен на семьдесят процентов.",
+     "ua": "Збірний танк лляльних вод заповнений на сімдесят відсотків.",
+     "pl": "Zbiornik wód zęzowych jest pełny w siedemdziesięciu procentach.",
+     "ro": "Tancul de colectare e plin în proporție de șaptezeci la sută."
+    }
+   },
+   {
+    "w": "oily water separator",
+    "ipa": "/ˈɔɪli ˈwɔːtə ˈsepəreɪtə/",
+    "cyr": "о́йли уо́:тэ сэ́пэрэйтэ",
+    "tr": {
+     "en": "the machine that removes oil from bilge water before it goes overboard (OWS)",
+     "ru": "сепаратор льяльных вод",
+     "ua": "сепаратор лляльних вод",
+     "pl": "odolejacz (separator wód zęzowych)",
+     "ro": "separatorul de santină (OWS)"
+    },
+    "ex": "Let's run the oily water separator.",
+    "forms": [
+     "separator",
+     "ows"
+    ],
+    "exTr": {
+     "ru": "Давай запустим сепаратор льяльных вод.",
+     "ua": "Давай запустимо сепаратор лляльних вод.",
+     "pl": "Uruchommy odolejacz.",
+     "ro": "Hai să pornim separatorul de santină."
+    }
+   },
+   {
+    "w": "lube oil",
+    "ipa": "/ˈluːb ɔɪl/",
+    "cyr": "лу:б ойл",
+    "tr": {
+     "en": "lubricating oil",
+     "ru": "смазочное масло",
+     "ua": "мастильна олива",
+     "pl": "olej smarowy",
+     "ro": "ulei de ungere"
+    },
+    "ex": "Check the lube oil level in the generator sump.",
+    "forms": [
+     "lube"
+    ],
+    "exTr": {
+     "ru": "Проверь уровень масла в картере генератора.",
+     "ua": "Перевір рівень оливи в картері генератора.",
+     "pl": "Sprawdź poziom oleju w misce generatora.",
+     "ro": "Verifică nivelul uleiului în baia generatorului."
+    }
+   },
+   {
+    "w": "fuel oil",
+    "ipa": "/ˈfjuːəl ɔɪl/",
+    "cyr": "фью́:эл ойл",
+    "tr": {
+     "en": "the oil the engines burn",
+     "ru": "топливо (мазут)",
+     "ua": "паливо (мазут)",
+     "pl": "paliwo (olej opałowy)",
+     "ro": "combustibil"
+    },
+    "ex": "A fuel oil leak on a hot surface can start a fire.",
+    "forms": [
+     "fuel"
+    ],
+    "exTr": {
+     "ru": "Течь топлива на горячую поверхность может вызвать пожар.",
+     "ua": "Теча палива на гарячу поверхню може спричинити пожежу.",
+     "pl": "Wyciek paliwa na gorącą powierzchnię może wywołać pożar.",
+     "ro": "O scurgere de combustibil pe o suprafață fierbinte poate porni un incendiu."
+    }
+   },
+   {
+    "w": "valve",
+    "ipa": "/vælv/",
+    "cyr": "вэлв",
+    "tr": {
+     "en": "a device that opens or closes a pipe",
+     "ru": "клапан, вентиль",
+     "ua": "клапан, вентиль",
+     "pl": "zawór",
+     "ro": "valvă"
+    },
+    "ex": "Don't touch the overboard valve.",
+    "forms": [
+     "valve",
+     "valves"
+    ],
+    "exTr": {
+     "ru": "Не трогай забортный клапан.",
+     "ua": "Не чіпай забортний клапан.",
+     "pl": "Nie dotykaj zaworu burtowego.",
+     "ro": "Nu atinge valva de bordaj."
+    }
+   },
+   {
+    "w": "pump",
+    "ipa": "/pʌmp/",
+    "cyr": "памп",
+    "tr": {
+     "en": "a machine that moves liquid; to move it",
+     "ru": "насос; перекачивать",
+     "ua": "насос; перекачувати",
+     "pl": "pompa; pompować",
+     "ro": "pompă; a pompa"
+    },
+    "ex": "Pump the bilge to the holding tank.",
+    "forms": [
+     "pump",
+     "pumps",
+     "pumping",
+     "pumped"
+    ],
+    "exTr": {
+     "ru": "Откачай льяла в сборный танк.",
+     "ua": "Відкачай льяла у збірний танк.",
+     "pl": "Przepompuj zęzę do zbiornika.",
+     "ro": "Pompează santina în tancul de colectare."
+    }
+   },
+   {
+    "w": "vibration",
+    "ipa": "/vaɪˈbreɪʃn/",
+    "cyr": "вайбрэ́йшн",
+    "tr": {
+     "en": "shaking of a machine",
+     "ru": "вибрация",
+     "ua": "вібрація",
+     "pl": "drgania",
+     "ro": "vibrație"
+    },
+    "ex": "There is more vibration on the generator than yesterday.",
+    "forms": [
+     "vibration",
+     "vibrating"
+    ],
+    "exTr": {
+     "ru": "Вибрация на генераторе больше, чем вчера.",
+     "ua": "Вібрація на генераторі більша, ніж учора.",
+     "pl": "Generator drga mocniej niż wczoraj.",
+     "ro": "Generatorul vibrează mai tare decât ieri."
+    }
+   },
+   {
+    "w": "filter",
+    "ipa": "/ˈfɪltə/",
+    "cyr": "фи́лтэ",
+    "tr": {
+     "en": "a part that catches dirt in a liquid",
+     "ru": "фильтр",
+     "ua": "фільтр",
+     "pl": "filtr",
+     "ro": "filtru"
+    },
+    "ex": "Isolate the unit first, then clean the filter.",
+    "forms": [
+     "filter",
+     "filters"
+    ],
+    "exTr": {
+     "ru": "Сначала отсеки установку, потом почисти фильтр.",
+     "ua": "Спочатку відсічи установку, потім почисти фільтр.",
+     "pl": "Najpierw odetnij urządzenie, potem wyczyść filtr.",
+     "ro": "Întâi izolează unitatea, apoi curăță filtrul."
+    }
+   },
+   {
+    "w": "ear defenders",
+    "ipa": "/ˈɪə dɪˌfendəz/",
+    "cyr": "и́э дифэ́ндэз",
+    "tr": {
+     "en": "hearing protection worn over the ears",
+     "ru": "противошумные наушники",
+     "ua": "протишумові навушники",
+     "pl": "ochronniki słuchu",
+     "ro": "antifoane"
+    },
+    "ex": "Always wear ear defenders in the engine room.",
+    "forms": [
+     "defenders"
+    ],
+    "exTr": {
+     "ru": "В машинном отделении всегда надевай наушники.",
+     "ua": "У машинному відділенні завжди одягай навушники.",
+     "pl": "W maszynowni zawsze noś ochronniki słuchu.",
+     "ro": "În compartimentul mașini poartă mereu antifoane."
+    }
+   },
+   {
+    "w": "Oil Record Book",
+    "ipa": "/ˈɔɪl ˈrekɔːd bʊk/",
+    "cyr": "ойл рэ́ко:д бук",
+    "tr": {
+     "en": "the official book where every oil and bilge operation is written",
+     "ru": "журнал нефтяных операций",
+     "ua": "журнал нафтових операцій",
+     "pl": "Książka zapisów olejowych",
+     "ro": "Registrul de hidrocarburi"
+    },
+    "ex": "Write everything in the Oil Record Book.",
+    "forms": [
+     "record"
+    ],
+    "exTr": {
+     "ru": "Запиши всё в журнал нефтяных операций.",
+     "ua": "Запиши все в журнал нафтових операцій.",
+     "pl": "Wpisz wszystko do Książki zapisów olejowych.",
+     "ro": "Notează totul în Registrul de hidrocarburi."
+    }
    }
   ],
   "dialogue": {
@@ -518,7 +798,14 @@
       "On the boiler",
       "On the main engine"
      ],
-     "correct": 1
+     "correct": 1,
+     "why": {
+      "en": "\"There is a leak on the fuel oil purifier.\"",
+      "ru": "«On the fuel oil purifier» — на топливном сепараторе.",
+      "ua": "«On the fuel oil purifier» — на паливному сепараторі.",
+      "pl": "„On the fuel oil purifier” — na wirówce paliwa.",
+      "ro": "„On the fuel oil purifier” — la separatorul de combustibil."
+     }
     },
     {
      "q": "Where exactly is the oil coming from?",
@@ -528,7 +815,14 @@
       "The flange on the inlet pipe",
       "The pressure gauge"
      ],
-     "correct": 2
+     "correct": 2,
+     "why": {
+      "en": "\"Oil is dripping from the flange on the inlet pipe.\"",
+      "ru": "«From the flange on the inlet pipe» — из фланца на входной трубе.",
+      "ua": "«From the flange on the inlet pipe» — з фланця на вхідній трубі.",
+      "pl": "„From the flange on the inlet pipe” — z kołnierza na rurze wlotowej.",
+      "ro": "„From the flange on the inlet pipe” — din flanșa conductei de intrare."
+     }
     },
     {
      "q": "What does the pressure gauge show?",
@@ -538,7 +832,14 @@
       "5.2 bar",
       "2.05 bar"
      ],
-     "correct": 0
+     "correct": 0,
+     "why": {
+      "en": "\"Two point five bar, as usual\" — so the purifier runs normally.",
+      "ru": "«Two point five bar, as usual» — значит, сепаратор работает нормально.",
+      "ua": "«Two point five bar, as usual» — отже, сепаратор працює нормально.",
+      "pl": "„Two point five bar, as usual” — więc wirówka pracuje normalnie.",
+      "ro": "„Two point five bar, as usual” — deci separatorul merge normal."
+     }
     },
     {
      "q": "When will they change the gasket?",
@@ -548,7 +849,14 @@
       "Tomorrow morning",
       "In the next port"
      ],
-     "correct": 0
+     "correct": 0,
+     "why": {
+      "en": "\"After the watch we will isolate it and change the gasket.\"",
+      "ru": "«After the watch» — после вахты.",
+      "ua": "«After the watch» — після вахти.",
+      "pl": "„After the watch” — po wachcie.",
+      "ro": "„After the watch” — după cart."
+     }
     },
     {
      "q": "Where is the new gasket?",
@@ -558,7 +866,14 @@
       "Shelf D3",
       "Shelf E3"
      ],
-     "correct": 0
+     "correct": 0,
+     "why": {
+      "en": "\"Shelf B three\" in the spare parts store.",
+      "ru": "«Shelf B three» — полка B3 на складе запчастей.",
+      "ua": "«Shelf B three» — полиця B3 на складі запчастин.",
+      "pl": "„Shelf B three” — półka B3 w magazynie części.",
+      "ro": "„Shelf B three” — raftul B3 din magazia de piese."
+     }
     },
     {
      "q": "Where must the bilge water go?",
@@ -568,7 +883,14 @@
       "Into the drip tray",
       "To the holding tank"
      ],
-     "correct": 3
+     "correct": 3,
+     "why": {
+      "en": "\"To the holding tank, not overboard\" — MARPOL.",
+      "ru": "«To the holding tank, not overboard» — так требует MARPOL.",
+      "ua": "«To the holding tank, not overboard» — так вимагає MARPOL.",
+      "pl": "„To the holding tank, not overboard” — tak wymaga MARPOL.",
+      "ro": "„To the holding tank, not overboard” — așa cere MARPOL."
+     }
     }
    ]
   },
@@ -701,6 +1023,216 @@
     }
    },
    {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "leak",
+      "tr": {
+       "en": "liquid escaping where it should not; to escape like this",
+       "ru": "течь; протекать",
+       "ua": "теча; протікати",
+       "pl": "wyciek; przeciekać",
+       "ro": "scurgere; a curge (pierdere)"
+      }
+     },
+     {
+      "en": "flange",
+      "tr": {
+       "en": "the flat ring that joins two pipes with bolts",
+       "ru": "фланец",
+       "ua": "фланець",
+       "pl": "kołnierz",
+       "ro": "flanșă"
+      }
+     },
+     {
+      "en": "gasket",
+      "tr": {
+       "en": "a soft ring between two flanges that stops leaks",
+       "ru": "прокладка",
+       "ua": "прокладка",
+       "pl": "uszczelka",
+       "ro": "garnitură"
+      }
+     },
+     {
+      "en": "purifier",
+      "tr": {
+       "en": "a machine that cleans fuel or lube oil by spinning it",
+       "ru": "сепаратор",
+       "ua": "сепаратор",
+       "pl": "wirówka (separator)",
+       "ro": "separator"
+      }
+     },
+     {
+      "en": "bilge",
+      "tr": {
+       "en": "the lowest part of the engine room, where oily water collects",
+       "ru": "льяла (трюмные воды)",
+       "ua": "льяла (трюмні води)",
+       "pl": "zęza",
+       "ro": "santina"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "sounding",
+      "tr": {
+       "en": "measuring the liquid level in a tank or bilge; the result",
+       "ru": "замер (уровня)",
+       "ua": "замір (рівня)",
+       "pl": "sondowanie (pomiar poziomu)",
+       "ro": "sondaj (măsurarea nivelului)"
+      }
+     },
+     {
+      "en": "holding tank",
+      "tr": {
+       "en": "the tank where oily bilge water is collected",
+       "ru": "сборный танк (льяльных вод)",
+       "ua": "збірний танк (лляльних вод)",
+       "pl": "zbiornik wód zęzowych",
+       "ro": "tancul de colectare (ape de santină)"
+      }
+     },
+     {
+      "en": "oily water separator",
+      "tr": {
+       "en": "the machine that removes oil from bilge water before it goes overboard (OWS)",
+       "ru": "сепаратор льяльных вод",
+       "ua": "сепаратор лляльних вод",
+       "pl": "odolejacz (separator wód zęzowych)",
+       "ro": "separatorul de santină (OWS)"
+      }
+     },
+     {
+      "en": "filter",
+      "tr": {
+       "en": "a part that catches dirt in a liquid",
+       "ru": "фильтр",
+       "ua": "фільтр",
+       "pl": "filtr",
+       "ro": "filtru"
+      }
+     },
+     {
+      "en": "Oil Record Book",
+      "tr": {
+       "en": "the official book where every oil and bilge operation is written",
+       "ru": "журнал нефтяных операций",
+       "ua": "журнал нафтових операцій",
+       "pl": "Książka zapisów olejowych",
+       "ro": "Registrul de hidrocarburi"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "gasket",
+    "answer": "gasket"
+   },
+   {
+    "type": "type",
+    "say": "The reading is five p-p-m.",
+    "answer": "5 ppm",
+    "alts": [
+     "five ppm",
+     "5ppm",
+     "the reading is 5 ppm",
+     "the reading is five ppm"
+    ],
+    "why": {
+     "en": "Write the figure and the unit: 5 ppm.",
+     "ru": "Запишите цифру и единицу: 5 ppm.",
+     "ua": "Запишіть цифру й одиницю: 5 ppm.",
+     "pl": "Zapisz liczbę i jednostkę: 5 ppm.",
+     "ro": "Scrie cifra și unitatea: 5 ppm."
+    }
+   },
+   {
+    "type": "type",
+    "say": "Pump the bilge to the holding tank.",
+    "answer": "pump the bilge to the holding tank"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report a new noise from the pump",
+     "ru": "Доложите о новом шуме насоса",
+     "ua": "Доповідайте про новий шум насоса",
+     "pl": "Zamelduj nowy dźwięk pompy",
+     "ro": "Raportează un zgomot nou de la pompă"
+    },
+    "options": [
+     "I hear something maybe.",
+     "The pump is making music.",
+     "There is a new noise from the pump.",
+     "Pump is noise new."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "What, where, and that it is new — clear and exact.",
+     "ru": "Что, где и что это новое — ясно и точно.",
+     "ua": "Що, де і що це нове — ясно й точно.",
+     "pl": "Co, gdzie i że to nowe — jasno i dokładnie.",
+     "ro": "Ce, unde și că e nou — clar și exact."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell the motorman to check the meter before starting",
+     "ru": "Скажите мотористу проверить измеритель до пуска",
+     "ua": "Скажіть мотористові перевірити вимірювач до пуску",
+     "pl": "Powiedz motorzyście, żeby sprawdził miernik przed uruchomieniem",
+     "ro": "Spune-i motoristului să verifice aparatul înainte de pornire"
+    },
+    "options": [
+     "Check meter, start separator, before.",
+     "Check the meter before starting the separator.",
+     "Check the meter after to start the separator.",
+     "Before start, the meter check."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "before + -ing: before starting.",
+     "ru": "before + -ing: before starting.",
+     "ua": "before + -ing: before starting.",
+     "pl": "before + -ing: before starting.",
+     "ro": "before + -ing: before starting."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask the engineer to come and look",
+     "ru": "Попросите механика подойти и посмотреть",
+     "ua": "Попросіть механіка підійти й подивитися",
+     "pl": "Poproś mechanika, żeby przyszedł zobaczyć",
+     "ro": "Cere-i mecanicului să vină să se uite"
+    },
+    "options": [
+     "Come here, look this.",
+     "Please looking.",
+     "Can you come and have a look?",
+     "You come look?"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Can you + verb: a polite request.",
+     "ru": "Can you + глагол — вежливая просьба.",
+     "ua": "Can you + дієслово — ввічливе прохання.",
+     "pl": "Can you + czasownik — uprzejma prośba.",
+     "ro": "Can you + verb — o rugăminte politicoasă."
+    }
+   },
+   {
     "type": "gap",
     "q": "Look! Oil ___ from the flange.",
     "options": [
@@ -773,6 +1305,24 @@
     }
    },
    {
+    "type": "gap",
+    "q": "___ isolate the unit, then clean the filter.",
+    "options": [
+     "First",
+     "When",
+     "Until",
+     "After"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "The first step: first … then.",
+     "ru": "Первый шаг: first … then.",
+     "ua": "Перший крок: first … then.",
+     "pl": "Pierwszy krok: first … then.",
+     "ro": "Primul pas: first … then."
+    }
+   },
+   {
     "type": "order",
     "words": [
      "from",
@@ -805,6 +1355,23 @@
      "ua": "Рівень у льялах повільно зростає.",
      "pl": "Poziom w zęzie powoli rośnie.",
      "ro": "Nivelul din santină crește încet."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "then clean",
+     "first isolate",
+     "the unit",
+     "the filter"
+    ],
+    "answer": "first isolate the unit then clean the filter",
+    "hint": {
+     "en": "First isolate the unit, then clean the filter.",
+     "ru": "Сначала отсеки установку, потом почисти фильтр.",
+     "ua": "Спочатку відсічи установку, потім почисти фільтр.",
+     "pl": "Najpierw odetnij urządzenie, potem wyczyść filtr.",
+     "ro": "Întâi izolează unitatea, apoi curăță filtrul."
     }
    }
   ],
@@ -944,6 +1511,683 @@
      "pl": "Na „How much” odpowiada się ilością.",
      "ro": "La „How much” se răspunde cu o cantitate."
     }
+   },
+   {
+    "q": "Under MARPOL Annex I, machinery-space bilge water may go overboard with an oil content of at most:",
+    "options": [
+     "15 ppm",
+     "100 ppm",
+     "1 ppm",
+     "50 ppm"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "15 parts per million, through approved equipment, while en route.",
+     "ru": "15 частей на миллион, через одобренное оборудование, в пути.",
+     "ua": "15 частин на мільйон, через схвалене обладнання, у дорозі.",
+     "pl": "15 części na milion, przez zatwierdzone urządzenie, w drodze.",
+     "ro": "15 părți pe milion, prin echipament aprobat, în marș."
+    }
+   },
+   {
+    "q": "Where is every bilge and oil operation recorded?",
+    "options": [
+     "In the Oil Record Book",
+     "In the deck log only",
+     "Nowhere",
+     "In the crew list"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "MARPOL Annex I requires the Oil Record Book.",
+     "ru": "MARPOL, Приложение I требует журнал нефтяных операций.",
+     "ua": "MARPOL, Додаток I вимагає журнал нафтових операцій.",
+     "pl": "MARPOL, załącznik I wymaga Książki zapisów olejowych.",
+     "ro": "MARPOL, Anexa I cere Registrul de hidrocarburi."
+    }
+   },
+   {
+    "q": "What is the main cause of engine room fires?",
+    "options": [
+     "Lightning",
+     "Cigarettes on deck",
+     "Cold weather",
+     "Fuel or lube oil leaking onto hot surfaces"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "That is why SOLAS requires hot surfaces insulated and oil pipes protected.",
+     "ru": "Поэтому SOLAS требует изолировать горячие поверхности и защищать маслопроводы.",
+     "ua": "Тому SOLAS вимагає ізолювати гарячі поверхні й захищати оливопроводи.",
+     "pl": "Dlatego SOLAS wymaga izolowania gorących powierzchni i osłaniania przewodów olejowych.",
+     "ro": "De aceea SOLAS cere izolarea suprafețelor fierbinți și protejarea conductelor de ulei."
+    }
+   },
+   {
+    "q": "Check the oil content meter ___ starting the separator.",
+    "options": [
+     "after",
+     "before",
+     "since",
+     "until"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The check comes first: before starting.",
+     "ru": "Проверка — сначала: before starting.",
+     "ua": "Перевірка — спершу: before starting.",
+     "pl": "Sprawdzenie najpierw: before starting.",
+     "ro": "Verificarea vine întâi: before starting."
+    }
+   },
+   {
+    "q": "What should you wear against engine room noise?",
+    "options": [
+     "A hard hat",
+     "Ear defenders",
+     "A lifejacket",
+     "Goggles"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Noise damages hearing slowly and without pain.",
+     "ru": "Шум портит слух постепенно и без боли.",
+     "ua": "Шум псує слух поступово й без болю.",
+     "pl": "Hałas niszczy słuch powoli i bez bólu.",
+     "ro": "Zgomotul strică auzul încet și fără durere."
+    }
+   },
+   {
+    "q": "The dead man alarm is used when:",
+    "options": [
+     "the ship is in port",
+     "a pump starts",
+     "someone does a round alone in an unmanned engine room",
+     "the bridge calls the engine room"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "If the person does not reset it in time, the alarm goes off.",
+     "ru": "Если человек вовремя не сбросит его, поднимется тревога.",
+     "ua": "Якщо людина вчасно не скине його, здійметься тривога.",
+     "pl": "Jeśli osoba go nie skasuje na czas, włączy się alarm.",
+     "ro": "Dacă persoana nu-l resetează la timp, pornește alarma."
+    }
+   },
+   {
+    "q": "Someone asks you to pump bilge water overboard through a hose that bypasses the separator. You should:",
+    "options": [
+     "do it only once",
+     "refuse and tell the Chief Engineer",
+     "ask the cook",
+     "do it quickly at night"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Bypassing the separator breaks MARPOL; it is a crime.",
+     "ru": "Обход сепаратора — нарушение MARPOL и преступление.",
+     "ua": "Обхід сепаратора — порушення MARPOL і злочин.",
+     "pl": "Obejście odolejacza łamie MARPOL i jest przestępstwem.",
+     "ro": "Ocolirea separatorului încalcă MARPOL și e o infracțiune."
+    }
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Second Engineer, this is Motorman Petro.",
+    "tr": {
+     "ru": "Second Engineer, это Motorman Петро.",
+     "ua": "Second Engineer, це Motorman Петро.",
+     "pl": "Second Engineer, tu Motorman Petro.",
+     "ro": "Second Engineer, aici Motorman Petro."
+    }
+   },
+   {
+    "en": "I'm in the purifier room on my round.",
+    "tr": {
+     "ru": "Я в сепараторной, на обходе.",
+     "ua": "Я в сепараторній, на обході.",
+     "pl": "Jestem w pomieszczeniu wirówek, na obchodzie.",
+     "ro": "Sunt în compartimentul separatoarelor, la rond."
+    }
+   },
+   {
+    "en": "There is a leak on the fuel oil purifier.",
+    "tr": {
+     "ru": "На топливном сепараторе течь.",
+     "ua": "На паливному сепараторі теча.",
+     "pl": "Na wirówce paliwa jest wyciek.",
+     "ro": "E o scurgere la separatorul de combustibil."
+    },
+    "note": {
+     "en": "Start with what and where. The engineer decides how urgent it is from the first sentence.",
+     "ru": "Начинайте с «что и где». По первой фразе механик решает, насколько это срочно.",
+     "ua": "Починайте з «що й де». За першою фразою механік вирішує, наскільки це терміново.",
+     "pl": "Zacznij od „co i gdzie”. Po pierwszym zdaniu mechanik ocenia, jak pilne to jest.",
+     "ro": "Începe cu „ce și unde”. După prima propoziție mecanicul decide cât de urgent e."
+    }
+   },
+   {
+    "en": "About one drop every two seconds.",
+    "tr": {
+     "ru": "Примерно одна капля в две секунды.",
+     "ua": "Приблизно одна крапля за дві секунди.",
+     "pl": "Mniej więcej kropla co dwie sekundy.",
+     "ro": "Cam o picătură la două secunde."
+    }
+   },
+   {
+    "en": "I have put a drip tray under it.",
+    "tr": {
+     "ru": "Я поставил под неё поддон.",
+     "ua": "Я поставив під неї піддон.",
+     "pl": "Podstawiłem tacę ociekową.",
+     "ro": "Am pus o tavă dedesubt."
+    }
+   },
+   {
+    "en": "The pressure gauge shows two point five bar, as usual.",
+    "tr": {
+     "ru": "Манометр показывает 2,5 бара, как обычно.",
+     "ua": "Манометр показує 2,5 бара, як зазвичай.",
+     "pl": "Manometr pokazuje 2,5 bara, jak zwykle.",
+     "ro": "Manometrul arată 2,5 bari, ca de obicei."
+    }
+   },
+   {
+    "en": "The bilge sounding is forty centimetres.",
+    "tr": {
+     "ru": "Замер в льялах — сорок сантиметров.",
+     "ua": "Замір у льялах — сорок сантиметрів.",
+     "pl": "Sondowanie zęzy — czterdzieści centymetrów.",
+     "ro": "Sondajul santinei e de patruzeci de centimetri."
+    }
+   },
+   {
+    "en": "Pump the bilge to the holding tank, not overboard.",
+    "tr": {
+     "ru": "Откачай льяла в сборный танк, не за борт.",
+     "ua": "Відкачай льяла у збірний танк, не за борт.",
+     "pl": "Przepompuj zęzę do zbiornika, nie za burtę.",
+     "ro": "Pompează santina în tancul de colectare, nu peste bord."
+    }
+   },
+   {
+    "en": "I'll report when it's done.",
+    "tr": {
+     "ru": "Доложу, когда закончу.",
+     "ua": "Доповім, коли закінчу.",
+     "pl": "Zamelduję po zakończeniu.",
+     "ro": "Raportez când termin."
+    }
+   },
+   {
+    "en": "The temperature is higher than normal.",
+    "tr": {
+     "ru": "Температура выше нормы.",
+     "ua": "Температура вища за норму.",
+     "pl": "Temperatura jest wyższa niż zwykle.",
+     "ro": "Temperatura e mai mare decât normal."
+    }
+   },
+   {
+    "en": "There is a new noise from the pump.",
+    "tr": {
+     "ru": "У насоса появился новый шум.",
+     "ua": "У насоса з'явився новий шум.",
+     "pl": "Pompa wydaje nowy dźwięk.",
+     "ro": "Pompa face un zgomot nou."
+    },
+    "note": {
+     "en": "\"New\" matters: you know the normal sound of your engine room, and a change is worth a report.",
+     "ru": "«Новый» — важное слово: вы знаете обычный звук машинного отделения, и любое изменение стоит доклада.",
+     "ua": "«Новий» — важливе слово: ви знаєте звичайний звук машинного відділення, і будь-яка зміна варта доповіді.",
+     "pl": "„Nowy” jest ważne: znasz normalny dźwięk maszynowni, a każda zmiana jest warta meldunku.",
+     "ro": "„Nou” contează: știi sunetul normal al compartimentului mașini, iar orice schimbare merită raportată."
+    }
+   },
+   {
+    "en": "Can you come and have a look?",
+    "tr": {
+     "ru": "Можете подойти и посмотреть?",
+     "ua": "Можете підійти й подивитися?",
+     "pl": "Możesz przyjść i zobaczyć?",
+     "ro": "Puteți veni să vă uitați?"
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Engine room rounds: what to check and what the rules say",
+    "ru": "Обход машинного отделения: что проверять и что говорят правила",
+    "ua": "Обхід машинного відділення: що перевіряти і що кажуть правила",
+    "pl": "Obchód maszynowni: co sprawdzać i co mówią przepisy",
+    "ro": "Rondul în compartimentul mașini: ce verifici și ce spun regulile"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "What a round is for",
+      "ru": "Зачем нужен обход",
+      "ua": "Навіщо потрібен обхід",
+      "pl": "Po co jest obchód",
+      "ro": "La ce folosește rondul"
+     },
+     "body": {
+      "en": "A **round** is a regular walk through the engine room to check that everything runs as it should. On a manned watch the Motorman or Oiler does it, often every hour; on ships with an unmanned engine room at night (UMS), the duty engineer does a round before leaving.\n\nOn every round compare what you see with **normal**:\n• **pressures** and **temperatures** on the gauges\n• **levels**: lube oil, fuel, cooling water, bilges\n• **leaks**, drips, steam\n• **noise**, **vibration**, smell\n\nWrite the readings on the round sheet or in the log, and report anything that has changed.",
+      "ru": "**Обход** — регулярный проход по машинному отделению, чтобы убедиться, что всё работает как надо. На вахте с людьми его делает Motorman (Oiler), часто каждый час; на судах с безвахтенным обслуживанием машины ночью (UMS) — дежурный механик перед уходом.\n\nНа каждом обходе сравнивайте увиденное с **нормой**:\n• **давления** и **температуры** по приборам\n• **уровни**: масло, топливо, охлаждающая вода, льяла\n• **течи**, капли, пар\n• **шум**, **вибрация**, запах\n\nЗаписывайте показания в лист обхода или журнал и докладывайте обо всём, что изменилось.",
+      "ua": "**Обхід** — регулярний прохід машинним відділенням, щоб переконатися, що все працює як треба. На вахті з людьми його робить Motorman (Oiler), часто щогодини; на суднах із безвахтовим обслуговуванням машини вночі (UMS) — черговий механік перед виходом.\n\nНа кожному обході порівнюйте побачене з **нормою**:\n• **тиски** й **температури** за приладами\n• **рівні**: олива, паливо, охолоджувальна вода, льяла\n• **течі**, краплі, пара\n• **шум**, **вібрація**, запах\n\nЗаписуйте показники в лист обходу чи журнал і доповідайте про все, що змінилося.",
+      "pl": "**Obchód** to regularne przejście przez maszynownię, by sprawdzić, czy wszystko działa jak należy. Na wachcie z ludźmi robi go Motorman (Oiler), często co godzinę; na statkach z maszynownią bezwachtową w nocy (UMS) — mechanik dyżurny przed wyjściem.\n\nNa każdym obchodzie porównuj to, co widzisz, z **normą**:\n• **ciśnienia** i **temperatury** na wskaźnikach\n• **poziomy**: olej, paliwo, woda chłodząca, zęzy\n• **wycieki**, kapanie, para\n• **hałas**, **drgania**, zapach\n\nZapisuj odczyty na karcie obchodu lub w dzienniku i melduj o wszystkim, co się zmieniło.",
+      "ro": "**Rondul** e o trecere regulată prin compartimentul mașini, ca să verifici că totul merge cum trebuie. La cartul cu oameni îl face Motorman-ul (Oiler), des din oră în oră; pe navele cu mașina nesupravegheată noaptea (UMS), mecanicul de serviciu înainte să plece.\n\nLa fiecare rond compară ce vezi cu **normalul**:\n• **presiunile** și **temperaturile** la aparate\n• **nivelurile**: ulei, combustibil, apă de răcire, santine\n• **scurgeri**, picături, abur\n• **zgomot**, **vibrații**, miros\n\nNotează valorile pe fișa de rond sau în jurnal și raportează tot ce s-a schimbat."
+     },
+     "tip": {
+      "en": "Learn the normal values in your first week: write them in a notebook. You can only see \"high\" if you know \"normal\".",
+      "ru": "Выучите нормальные значения в первую неделю — запишите их в блокнот. «Высоко» видно, только если знаешь «нормально».",
+      "ua": "Вивчіть нормальні значення в перший тиждень — запишіть їх у блокнот. «Високо» видно, лише якщо знаєш «нормально».",
+      "pl": "Naucz się normalnych wartości w pierwszym tygodniu — zapisz je w notesie. „Za wysoko” widać tylko wtedy, gdy znasz „normalnie”.",
+      "ro": "Învață valorile normale în prima săptămână — scrie-le într-un carnet. Vezi „mare” doar dacă știi „normal”."
+     }
+    },
+    {
+     "h": {
+      "en": "Use all your senses — safely",
+      "ru": "Пользуйтесь всеми чувствами — безопасно",
+      "ua": "Користуйтеся всіма чуттями — безпечно",
+      "pl": "Używaj wszystkich zmysłów — bezpiecznie",
+      "ro": "Folosește toate simțurile — în siguranță"
+     },
+     "body": {
+      "en": "• **Look**: gauges, sight glasses, drips under flanges, oil on the floor plates.\n• **Listen**: a new knock, whistle or rattle is often the first sign of trouble.\n• **Feel**: vibration and warmth — but never touch a hot surface with your hand; use an infrared thermometer.\n• **Smell**: burning, hot oil, fuel vapour.\n\nReport the change, not only the problem: \"There is **more** vibration on number two generator **than yesterday**.\" ",
+      "ru": "• **Смотрите**: приборы, смотровые стёкла, капли под фланцами, масло на плитах настила.\n• **Слушайте**: новый стук, свист или дребезг часто первый признак неисправности.\n• **Чувствуйте**: вибрацию и тепло — но никогда не трогайте горячую поверхность рукой; есть пирометр.\n• **Нюхайте**: гарь, горячее масло, пары топлива.\n\nДокладывайте об изменении, а не только о проблеме: «There is **more** vibration on number two generator **than yesterday**».",
+      "ua": "• **Дивіться**: прилади, оглядові стекла, краплі під фланцями, олива на плитах настилу.\n• **Слухайте**: новий стук, свист чи брязкіт часто перша ознака несправності.\n• **Відчувайте**: вібрацію й тепло — але ніколи не торкайтеся гарячої поверхні рукою; є пірометр.\n• **Нюхайте**: гар, гаряча олива, пари палива.\n\nДоповідайте про зміну, а не лише про проблему: «There is **more** vibration on number two generator **than yesterday**».",
+      "pl": "• **Patrz**: wskaźniki, wzierniki, krople pod kołnierzami, olej na płytach podłogi.\n• **Słuchaj**: nowe stukanie, gwizd czy grzechotanie to często pierwszy znak kłopotu.\n• **Czuj**: drgania i ciepło — ale nigdy nie dotykaj gorącej powierzchni ręką; użyj termometru na podczerwień.\n• **Wąchaj**: spaleniznę, gorący olej, opary paliwa.\n\nMelduj zmianę, a nie tylko problem: „There is **more** vibration on number two generator **than yesterday**”.",
+      "ro": "• **Privește**: aparatele, vizoarele, picăturile de sub flanșe, uleiul de pe paiolul.\n• **Ascultă**: un ciocănit, un șuierat sau o zdrăngănitură nouă e des primul semn de problemă.\n• **Simte**: vibrațiile și căldura — dar nu atinge niciodată o suprafață fierbinte cu mâna; folosește un termometru cu infraroșu.\n• **Miroase**: ars, ulei fierbinte, vapori de combustibil.\n\nRaportează schimbarea, nu doar problema: „There is **more** vibration on number two generator **than yesterday**”."
+     }
+    },
+    {
+     "h": {
+      "en": "Leaks, isolation and hot surfaces",
+      "ru": "Течи, отсечка и горячие поверхности",
+      "ua": "Течі, відсічення й гарячі поверхні",
+      "pl": "Wycieki, odcięcie i gorące powierzchnie",
+      "ro": "Scurgeri, izolare și suprafețe fierbinți"
+     },
+     "body": {
+      "en": "• A small leak: **contain** it (a **drip tray**, absorbent pads) and **report** it. Do not try to tighten a flange under pressure on your own.\n• Before anything is opened, the equipment is **isolated**: valves closed, power off, tagged, under the company's permit-to-work procedure.\n• **Fuel and lube oil leaks on hot surfaces** are the main cause of engine room fires. SOLAS requires hot surfaces (above 220 °C) to be insulated and oil pipes near them to be protected — check that insulation and spray shields are in place on your rounds.",
+      "ru": "• Небольшая течь: **локализуйте** её (**поддон**, впитывающие салфетки) и **доложите**. Не пытайтесь сами подтянуть фланец под давлением.\n• Прежде чем что-то вскрыть, оборудование **отсекают**: клапаны закрыты, питание снято, бирки повешены, по процедуре наряда-допуска компании.\n• **Течи топлива и масла на горячие поверхности** — главная причина пожаров в машинном отделении. SOLAS требует изолировать горячие поверхности (выше 220 °C) и защищать маслопроводы рядом с ними — на обходе проверяйте, что изоляция и защитные экраны на месте.",
+      "ua": "• Невелика теча: **локалізуйте** її (**піддон**, вбирні серветки) і **доповідайте**. Не намагайтеся самі підтягнути фланець під тиском.\n• Перш ніж щось розкрити, обладнання **відсікають**: клапани закриті, живлення знято, бирки повішено, за процедурою наряду-допуску компанії.\n• **Течі палива й оливи на гарячі поверхні** — головна причина пожеж у машинному відділенні. SOLAS вимагає ізолювати гарячі поверхні (понад 220 °C) і захищати оливопроводи поруч із ними — на обході перевіряйте, що ізоляція й захисні екрани на місці.",
+      "pl": "• Mały wyciek: **ogranicz** go (**taca ociekowa**, maty sorpcyjne) i **zamelduj**. Nie próbuj sam dokręcać kołnierza pod ciśnieniem.\n• Zanim cokolwiek się otworzy, urządzenie się **odcina**: zawory zamknięte, zasilanie wyłączone, zawieszki, według procedury zezwolenia na pracę.\n• **Wycieki paliwa i oleju na gorące powierzchnie** to główna przyczyna pożarów w maszynowni. SOLAS wymaga izolowania gorących powierzchni (powyżej 220 °C) i osłaniania przewodów olejowych obok nich — na obchodzie sprawdzaj, czy izolacja i osłony są na miejscu.",
+      "ro": "• O scurgere mică: **limiteaz-o** (**tavă**, lavete absorbante) și **raportează**. Nu încerca singur să strângi o flanșă sub presiune.\n• Înainte să se deschidă ceva, echipamentul e **izolat**: valve închise, alimentare oprită, etichete, după procedura de permis de lucru.\n• **Scurgerile de combustibil și ulei pe suprafețe fierbinți** sunt cauza principală a incendiilor din compartimentul mașini. SOLAS cere ca suprafețele fierbinți (peste 220 °C) să fie izolate și conductele de ulei din apropiere protejate — la rond verifică izolația și ecranele de protecție."
+     }
+    },
+    {
+     "h": {
+      "en": "Bilges and MARPOL",
+      "ru": "Льяльные воды и MARPOL",
+      "ua": "Лляльні води й MARPOL",
+      "pl": "Zęzy i MARPOL",
+      "ro": "Santinele și MARPOL"
+     },
+     "body": {
+      "en": "Oily water from the engine room collects in the **bilge**. **MARPOL Annex I** (regulation 15) says it may go overboard only:\n• while the ship is **en route**\n• through approved **oily water separator** equipment\n• with an oil content of **15 ppm** (parts per million) or less, measured by a meter with an **alarm** that **stops** the discharge automatically above 15 ppm\n\nOtherwise it is pumped to the **holding tank** and landed ashore. Every operation is written in the **Oil Record Book**. Bypassing the separator — a \"magic pipe\" — is a crime: crews and officers have been fined and jailed for it.",
+      "ru": "Нефтесодержащая вода из машинного отделения собирается в **льялах**. **MARPOL, Приложение I** (правило 15) разрешает сброс за борт только:\n• когда судно **в пути**\n• через одобренный **сепаратор льяльных вод**\n• при содержании нефти **не больше 15 ppm** (частей на миллион), по измерителю с **сигнализацией**, который автоматически **прекращает** сброс выше 15 ppm\n\nИначе воду перекачивают в **сборный танк** и сдают на берег. Каждую операцию записывают в **журнал нефтяных операций**. Обход сепаратора («magic pipe») — преступление: за это штрафовали и сажали и экипажи, и офицеров.",
+      "ua": "Нафтовмісна вода з машинного відділення збирається в **льялах**. **MARPOL, Додаток I** (правило 15) дозволяє скидання за борт лише:\n• коли судно **в дорозі**\n• через схвалений **сепаратор лляльних вод**\n• за вмісту нафти **не більше 15 ppm** (частин на мільйон), за вимірювачем із **сигналізацією**, що автоматично **припиняє** скидання понад 15 ppm\n\nІнакше воду перекачують у **збірний танк** і здають на берег. Кожну операцію записують у **журнал нафтових операцій**. Обхід сепаратора («magic pipe») — злочин: за це штрафували й саджали і екіпажі, і офіцерів.",
+      "pl": "Zaolejona woda z maszynowni zbiera się w **zęzie**. **MARPOL, załącznik I** (prawidło 15) pozwala na zrzut za burtę tylko:\n• gdy statek jest **w drodze**\n• przez zatwierdzony **odolejacz**\n• przy zawartości oleju **nie większej niż 15 ppm** (części na milion), mierzonej miernikiem z **alarmem**, który automatycznie **zatrzymuje** zrzut powyżej 15 ppm\n\nW przeciwnym razie wodę pompuje się do **zbiornika** i zdaje na ląd. Każdą operację wpisuje się do **Książki zapisów olejowych**. Obejście odolejacza („magic pipe”) to przestępstwo: za to karano grzywnami i więzieniem załogi i oficerów.",
+      "ro": "Apa uleioasă din compartimentul mașini se adună în **santină**. **MARPOL, Anexa I** (regula 15) permite deversarea peste bord doar:\n• când nava e **în marș**\n• prin **separatorul de santină** aprobat\n• cu un conținut de hidrocarburi de **cel mult 15 ppm** (părți pe milion), măsurat de un aparat cu **alarmă** care **oprește** automat deversarea peste 15 ppm\n\nAltfel apa e pompată în **tancul de colectare** și predată la mal. Fiecare operațiune se trece în **Registrul de hidrocarburi**. Ocolirea separatorului („magic pipe”) e o infracțiune: echipaje și ofițeri au primit amenzi și închisoare pentru asta."
+     },
+     "tip": {
+      "en": "If anyone asks you to pump bilge water overboard another way, refuse and tell the Chief Engineer. MARPOL protects the person who reports.",
+      "ru": "Если вас просят откачать льяльные воды за борт другим путём — откажитесь и сообщите Chief Engineer. Заявителя защищает закон.",
+      "ua": "Якщо вас просять відкачати лляльні води за борт іншим шляхом — відмовтеся й повідомте Chief Engineer. Заявника захищає закон.",
+      "pl": "Jeśli ktoś każe ci zrzucić wodę zęzową za burtę inaczej — odmów i powiedz Chief Engineerowi. Prawo chroni zgłaszającego.",
+      "ro": "Dacă cineva îți cere să pompezi santina peste bord altfel, refuză și spune-i Chief Engineer-ului. Legea îl protejează pe cel care raportează."
+     }
+    },
+    {
+     "h": {
+      "en": "Protect yourself",
+      "ru": "Защитите себя",
+      "ua": "Захистіть себе",
+      "pl": "Chroń siebie",
+      "ro": "Protejează-te"
+     },
+     "body": {
+      "en": "The engine room is hot, loud and full of moving parts. Your basic **PPE**:\n• boiler suit, safety shoes, gloves\n• **ear defenders** — the noise damages hearing over a contract, without pain\n• goggles for chipping, grinding and chemicals\n\nOn a round in an unmanned engine room, the **dead man alarm** is switched on: if you do not reset it in time, it raises the alarm. Know where the **emergency stops**, fire alarm call points and escape routes are.",
+      "ru": "Машинное отделение — жарко, шумно, много движущихся частей. Базовые **СИЗ**:\n• комбинезон, защитная обувь, перчатки\n• **противошумные наушники** — шум за контракт портит слух, и без боли\n• очки для обивки, шлифовки и химии\n\nПри обходе безвахтенного машинного отделения включают **сигнализацию «dead man»**: если вовремя не сбросить её, поднимется тревога. Знайте, где **аварийные остановы**, ручные извещатели пожарной тревоги и пути эвакуации.",
+      "ua": "Машинне відділення — спекотно, гучно, багато рухомих частин. Базові **ЗІЗ**:\n• комбінезон, захисне взуття, рукавиці\n• **протишумові навушники** — шум за контракт псує слух, і без болю\n• окуляри для оббивання, шліфування й хімії\n\nПід час обходу безвахтового машинного відділення вмикають **сигналізацію «dead man»**: якщо вчасно її не скинути, здійметься тривога. Знайте, де **аварійні зупинки**, ручні сповіщувачі пожежної тривоги й шляхи евакуації.",
+      "pl": "Maszynownia jest gorąca, głośna i pełna ruchomych części. Podstawowe **ŚOI**:\n• kombinezon, obuwie ochronne, rękawice\n• **ochronniki słuchu** — hałas niszczy słuch przez kontrakt, i to bez bólu\n• gogle do skuwania, szlifowania i chemii\n\nNa obchodzie bezwachtowej maszynowni włącza się **alarm „dead man”**: jeśli go nie skasujesz na czas, ogłosi alarm. Wiedz, gdzie są **wyłączniki awaryjne**, przyciski alarmu pożarowego i drogi ewakuacyjne.",
+      "ro": "Compartimentul mașini e fierbinte, zgomotos și plin de piese în mișcare. **EIP** de bază:\n• salopetă, bocanci de protecție, mănuși\n• **antifoane** — zgomotul strică auzul într-un contract, fără durere\n• ochelari pentru ciocănit, polizat și chimicale\n\nLa un rond în compartimentul nesupravegheat se pornește **alarma „dead man”**: dacă n-o resetezi la timp, declanșează alarma. Știe unde sunt **opririle de urgență**, butoanele de alarmă la incendiu și căile de evacuare."
+     }
+    },
+    {
+     "h": {
+      "en": "The figures you report",
+      "ru": "Цифры в докладе",
+      "ua": "Цифри в доповіді",
+      "pl": "Liczby w meldunku",
+      "ro": "Cifrele din raport"
+     },
+     "body": {
+      "en": "Say the number **and** the unit — \"two point five\" alone means nothing:\n• pressure in **bar**: \"two point five bar\"\n• temperature in **degrees**: \"eighty-five degrees\"\n• levels and soundings in **centimetres** or **percent**: \"forty centimetres\", \"seventy percent\"\n• oil content in **ppm**: \"five ppm\"\n• speed of rotation in **rpm**\n\nAdd how it is moving: **rising**, **falling**, **steady** — \"The bilge level is rising slowly.\" ",
+      "ru": "Называйте число **и** единицу — «two point five» само по себе ничего не значит:\n• давление — в **барах**: «two point five bar»\n• температура — в **градусах**: «eighty-five degrees»\n• уровни и замеры — в **сантиметрах** или **процентах**: «forty centimetres», «seventy percent»\n• содержание нефти — в **ppm**: «five ppm»\n• частота вращения — в **rpm**\n\nДобавьте, как меняется: **rising** (растёт), **falling** (падает), **steady** (стабильно) — «The bilge level is rising slowly».",
+      "ua": "Називайте число **й** одиницю — «two point five» саме по собі нічого не означає:\n• тиск — у **барах**: «two point five bar»\n• температура — у **градусах**: «eighty-five degrees»\n• рівні й заміри — у **сантиметрах** чи **відсотках**: «forty centimetres», «seventy percent»\n• вміст нафти — у **ppm**: «five ppm»\n• частота обертання — в **rpm**\n\nДодайте, як змінюється: **rising** (зростає), **falling** (падає), **steady** (стабільно) — «The bilge level is rising slowly».",
+      "pl": "Podawaj liczbę **i** jednostkę — samo „two point five” nic nie znaczy:\n• ciśnienie w **barach**: „two point five bar”\n• temperatura w **stopniach**: „eighty-five degrees”\n• poziomy i sondowania w **centymetrach** lub **procentach**: „forty centimetres”, „seventy percent”\n• zawartość oleju w **ppm**: „five ppm”\n• obroty w **rpm**\n\nDodaj, jak się zmienia: **rising** (rośnie), **falling** (spada), **steady** (stabilnie) — „The bilge level is rising slowly”.",
+      "ro": "Spune numărul **și** unitatea — doar „two point five” nu înseamnă nimic:\n• presiunea în **bari**: „two point five bar”\n• temperatura în **grade**: „eighty-five degrees”\n• nivelurile și sondajele în **centimetri** sau **procente**: „forty centimetres”, „seventy percent”\n• conținutul de hidrocarburi în **ppm**: „five ppm”\n• turația în **rpm**\n\nAdaugă cum se schimbă: **rising** (crește), **falling** (scade), **steady** (stabil) — „The bilge level is rising slowly”."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "The separator and the 15 ppm alarm",
+    "ru": "Сепаратор и сигнал 15 ppm",
+    "ua": "Сепаратор і сигнал 15 ppm",
+    "pl": "Odolejacz i alarm 15 ppm",
+    "ro": "Separatorul și alarma de 15 ppm"
+   },
+   "scene": {
+    "en": "At night the Third Engineer and Petro pump bilge water through the oily water separator — until the reading goes above 15 ppm and the system stops itself.",
+    "ru": "Ночью Third Engineer и Петро откачивают льяльные воды через сепаратор — пока показание не превышает 15 ppm и система не останавливается сама.",
+    "ua": "Уночі Third Engineer і Петро відкачують лляльні води через сепаратор — доки показник не перевищує 15 ppm і система не зупиняється сама.",
+    "pl": "W nocy Third Engineer i Petro pompują wodę zęzową przez odolejacz — aż odczyt przekracza 15 ppm i układ sam się zatrzymuje.",
+    "ro": "Noaptea, Third Engineer și Petro pompează santina prin separator — până când citirea trece de 15 ppm și sistemul se oprește singur."
+   },
+   "lines": [
+    {
+     "speaker": "Third Engineer",
+     "accent": "polish",
+     "gender": "female",
+     "text": "Petro, the bilge holding tank is at seventy percent. Let's run the oily water separator."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "OK, Third. We are en route, yes?"
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "polish",
+     "gender": "female",
+     "text": "Yes, we are en route. Check the oil content meter first."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "The meter is working. Starting the separator now. The reading is five ppm."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "polish",
+     "gender": "female",
+     "text": "Good. Five parts per million, well below fifteen. Note the start time: oh two forty."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Third! The alarm is sounding. The reading is eighteen ppm, and the discharge has stopped."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "polish",
+     "gender": "female",
+     "text": "That's the automatic stop. It is working as it should. Don't touch the overboard valve. The water is going back to the bilge."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Should I clean the filter?"
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "polish",
+     "gender": "female",
+     "text": "Yes. Isolate the unit first, then clean the filter. We will restart it after that."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Isolate first, then clean the filter."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "polish",
+     "gender": "female",
+     "text": "And write everything in the Oil Record Book: the start time, the stop time and the quantity."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Петро, сборный танк льяльных вод заполнен на семьдесят процентов. Давай запустим сепаратор.",
+     "ua": "Петро, збірний танк лляльних вод заповнений на сімдесят відсотків. Давай запустимо сепаратор.",
+     "pl": "Petro, zbiornik wód zęzowych jest pełny w siedemdziesięciu procentach. Uruchommy odolejacz.",
+     "ro": "Petro, tancul de colectare e plin în proporție de șaptezeci la sută. Hai să pornim separatorul."
+    },
+    {
+     "ru": "Хорошо, Third. Мы ведь в пути?",
+     "ua": "Добре, Third. Ми ж у дорозі?",
+     "pl": "Dobrze, Third. Jesteśmy w drodze, tak?",
+     "ro": "Bine, Third. Suntem în marș, da?"
+    },
+    {
+     "ru": "Да, в пути. Сначала проверь измеритель содержания нефти.",
+     "ua": "Так, у дорозі. Спочатку перевір вимірювач вмісту нафти.",
+     "pl": "Tak, w drodze. Najpierw sprawdź miernik zawartości oleju.",
+     "ro": "Da, suntem în marș. Întâi verifică aparatul de măsurare a conținutului de hidrocarburi."
+    },
+    {
+     "ru": "Измеритель работает. Запускаю сепаратор. Показание — пять ppm.",
+     "ua": "Вимірювач працює. Запускаю сепаратор. Показник — п'ять ppm.",
+     "pl": "Miernik działa. Uruchamiam odolejacz. Odczyt — pięć ppm.",
+     "ro": "Aparatul merge. Pornesc separatorul. Citirea e cinci ppm."
+    },
+    {
+     "ru": "Хорошо. Пять частей на миллион, намного меньше пятнадцати. Запиши время пуска: 02:40.",
+     "ua": "Добре. П'ять частин на мільйон, набагато менше п'ятнадцяти. Запиши час пуску: 02:40.",
+     "pl": "Dobrze. Pięć części na milion, dużo poniżej piętnastu. Zapisz czas uruchomienia: 02:40.",
+     "ro": "Bine. Cinci părți pe milion, mult sub cincisprezece. Notează ora de pornire: 02:40."
+    },
+    {
+     "ru": "Third! Сигнализация! Показание восемнадцать ppm, сброс прекратился.",
+     "ua": "Third! Сигналізація! Показник вісімнадцять ppm, скидання припинилося.",
+     "pl": "Third! Alarm! Odczyt osiemnaście ppm, zrzut się zatrzymał.",
+     "ro": "Third! Sună alarma! Citirea e optsprezece ppm și deversarea s-a oprit."
+    },
+    {
+     "ru": "Это автоматическая остановка. Она работает как надо. Забортный клапан не трогай. Вода возвращается в льяла.",
+     "ua": "Це автоматична зупинка. Вона працює як треба. Забортний клапан не чіпай. Вода повертається в льяла.",
+     "pl": "To automatyczne zatrzymanie. Działa jak należy. Nie dotykaj zaworu burtowego. Woda wraca do zęzy.",
+     "ro": "E oprirea automată. Funcționează cum trebuie. Nu atinge valva de bordaj. Apa se întoarce în santină."
+    },
+    {
+     "ru": "Почистить фильтр?",
+     "ua": "Почистити фільтр?",
+     "pl": "Mam wyczyścić filtr?",
+     "ro": "Să curăț filtrul?"
+    },
+    {
+     "ru": "Да. Сначала отсеки установку, потом почисти фильтр. После этого запустим снова.",
+     "ua": "Так. Спочатку відсічи установку, потім почисти фільтр. Після цього запустимо знову.",
+     "pl": "Tak. Najpierw odetnij urządzenie, potem wyczyść filtr. Potem uruchomimy go ponownie.",
+     "ro": "Da. Întâi izolează unitatea, apoi curăță filtrul. După aceea îl repornim."
+    },
+    {
+     "ru": "Сначала отсечь, потом почистить фильтр.",
+     "ua": "Спочатку відсікти, потім почистити фільтр.",
+     "pl": "Najpierw odciąć, potem wyczyścić filtr.",
+     "ro": "Întâi izolez, apoi curăț filtrul."
+    },
+    {
+     "ru": "И запиши всё в журнал нефтяных операций: время пуска, время остановки и количество.",
+     "ua": "І запиши все в журнал нафтових операцій: час пуску, час зупинки й кількість.",
+     "pl": "I wpisz wszystko do Książki zapisów olejowych: czas uruchomienia, czas zatrzymania i ilość.",
+     "ro": "Și notează totul în Registrul de hidrocarburi: ora de pornire, ora de oprire și cantitatea."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How full is the bilge holding tank?",
+     "options": [
+      "70%",
+      "7%",
+      "100%",
+      "17%"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"The bilge holding tank is at seventy percent.\"",
+      "ru": "«At seventy percent» — на семьдесят процентов.",
+      "ua": "«At seventy percent» — на сімдесят відсотків.",
+      "pl": "„At seventy percent” — w siedemdziesięciu procentach.",
+      "ro": "„At seventy percent” — la șaptezeci la sută."
+     }
+    },
+    {
+     "q": "What must they check before starting the separator?",
+     "options": [
+      "The oil content meter",
+      "The fresh water tank",
+      "The main engine rpm",
+      "The weather"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "The meter and its alarm stop the discharge above 15 ppm, so it must work first.",
+      "ru": "Измеритель с сигнализацией прекращает сброс выше 15 ppm — сначала проверить его.",
+      "ua": "Вимірювач із сигналізацією припиняє скидання понад 15 ppm — спочатку перевірити його.",
+      "pl": "Miernik z alarmem zatrzymuje zrzut powyżej 15 ppm — najpierw trzeba go sprawdzić.",
+      "ro": "Aparatul cu alarmă oprește deversarea peste 15 ppm — întâi trebuie verificat."
+     }
+    },
+    {
+     "q": "What is the first reading?",
+     "options": [
+      "5 ppm",
+      "50 ppm",
+      "18 ppm",
+      "15 ppm"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"The reading is five ppm\" — well below 15.",
+      "ru": "«Five ppm» — намного меньше 15.",
+      "ua": "«Five ppm» — набагато менше 15.",
+      "pl": "„Five ppm” — dużo poniżej 15.",
+      "ro": "„Five ppm” — mult sub 15."
+     }
+    },
+    {
+     "q": "Why does the discharge stop?",
+     "options": [
+      "The motorman closes the valve",
+      "The tank is empty",
+      "The reading goes above 15 ppm and the automatic stop acts",
+      "The Third Engineer stops it by hand"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "At 18 ppm the alarm sounds and the system stops the discharge by itself.",
+      "ru": "При 18 ppm срабатывает сигнализация, и система сама прекращает сброс.",
+      "ua": "При 18 ppm спрацьовує сигналізація, і система сама припиняє скидання.",
+      "pl": "Przy 18 ppm włącza się alarm i układ sam zatrzymuje zrzut.",
+      "ro": "La 18 ppm sună alarma și sistemul oprește singur deversarea."
+     }
+    },
+    {
+     "q": "What must Petro do before cleaning the filter?",
+     "options": [
+      "Nothing",
+      "Call the bridge",
+      "Open the overboard valve",
+      "Isolate the unit"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Isolate the unit first, then clean the filter.\"",
+      "ru": "«Isolate the unit first» — сначала отсечь установку.",
+      "ua": "«Isolate the unit first» — спочатку відсікти установку.",
+      "pl": "„Isolate the unit first” — najpierw odciąć urządzenie.",
+      "ro": "„Isolate the unit first” — întâi izolezi unitatea."
+     }
+    },
+    {
+     "q": "What goes in the Oil Record Book?",
+     "options": [
+      "The crew list",
+      "Only the stop time",
+      "Nothing, the meter records it",
+      "Start time, stop time and quantity"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "Every operation with its times and quantity — MARPOL Annex I.",
+      "ru": "Каждая операция с временем и количеством — MARPOL, Приложение I.",
+      "ua": "Кожна операція з часом і кількістю — MARPOL, Додаток I.",
+      "pl": "Każda operacja z godzinami i ilością — MARPOL, załącznik I.",
+      "ro": "Fiecare operațiune cu orele și cantitatea — MARPOL, Anexa I."
+     }
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Instructions in order: first, then, before, after",
+     "ru": "Инструкции по порядку: first, then, before, after",
+     "ua": "Інструкції по черзі: first, then, before, after",
+     "pl": "Polecenia po kolei: first, then, before, after",
+     "ro": "Instrucțiuni în ordine: first, then, before, after"
+    },
+    "body": {
+     "en": "Engine room work is done in a fixed order, and the order is often a safety rule. These words show it:\n\n• **first … then**: **First** isolate the unit, **then** clean the filter.\n• **before** + -ing or a sentence: Check the meter **before** starting the separator. **Before** you open the pump, isolate it.\n• **after** + -ing or a sentence: Restart it **after** cleaning the filter.\n• **when**: Report **when** it's done.\n\nThe order in the sentence is the order of the work. When you repeat an instruction back, keep the same order: \"Isolate first, then clean the filter.\" ",
+     "ru": "Работы в машинном отделении идут в строгом порядке, и порядок часто — правило безопасности. Его показывают эти слова:\n\n• **first … then**: **First** isolate the unit, **then** clean the filter. — Сначала отсеки установку, потом почисти фильтр.\n• **before** + -ing или предложение: Check the meter **before** starting the separator. — Проверь измеритель до пуска сепаратора. **Before** you open the pump, isolate it. — Прежде чем вскрыть насос, отсеки его.\n• **after** + -ing или предложение: Restart it **after** cleaning the filter. — Запусти снова после чистки фильтра.\n• **when**: Report **when** it's done. — Доложи, когда закончишь.\n\nПорядок в предложении — это порядок работы. Повторяя инструкцию, сохраняйте его: «Isolate first, then clean the filter».",
+     "ua": "Роботи в машинному відділенні йдуть у суворому порядку, і порядок часто — правило безпеки. Його показують ці слова:\n\n• **first … then**: **First** isolate the unit, **then** clean the filter. — Спочатку відсічи установку, потім почисти фільтр.\n• **before** + -ing чи речення: Check the meter **before** starting the separator. — Перевір вимірювач до пуску сепаратора. **Before** you open the pump, isolate it. — Перш ніж розкрити насос, відсічи його.\n• **after** + -ing чи речення: Restart it **after** cleaning the filter. — Запусти знову після чищення фільтра.\n• **when**: Report **when** it's done. — Доповіси, коли закінчиш.\n\nПорядок у реченні — це порядок роботи. Повторюючи інструкцію, зберігайте його: «Isolate first, then clean the filter».",
+     "pl": "Prace w maszynowni idą w ścisłej kolejności, a kolejność to często zasada bezpieczeństwa. Pokazują ją te słowa:\n\n• **first … then**: **First** isolate the unit, **then** clean the filter. — Najpierw odetnij urządzenie, potem wyczyść filtr.\n• **before** + -ing lub zdanie: Check the meter **before** starting the separator. — Sprawdź miernik przed uruchomieniem odolejacza. **Before** you open the pump, isolate it. — Zanim otworzysz pompę, odetnij ją.\n• **after** + -ing lub zdanie: Restart it **after** cleaning the filter. — Uruchom ponownie po wyczyszczeniu filtra.\n• **when**: Report **when** it's done. — Zamelduj, gdy skończysz.\n\nKolejność w zdaniu to kolejność pracy. Powtarzając polecenie, zachowaj ją: „Isolate first, then clean the filter”.",
+     "ro": "Lucrul în compartimentul mașini se face într-o ordine fixă, iar ordinea e adesea o regulă de siguranță. O arată aceste cuvinte:\n\n• **first … then**: **First** isolate the unit, **then** clean the filter. — Întâi izolează unitatea, apoi curăță filtrul.\n• **before** + -ing sau o propoziție: Check the meter **before** starting the separator. — Verifică aparatul înainte de a porni separatorul. **Before** you open the pump, isolate it. — Înainte să deschizi pompa, izoleaz-o.\n• **after** + -ing sau o propoziție: Restart it **after** cleaning the filter. — Repornește-l după ce cureți filtrul.\n• **when**: Report **when** it's done. — Raportează când ai terminat.\n\nOrdinea din propoziție e ordinea lucrului. Când repeți o instrucțiune, păstreaz-o: „Isolate first, then clean the filter”."
+    },
+    "examples": [
+     "First isolate the unit, then clean the filter.",
+     "Check the meter before starting the separator.",
+     "Before you open the pump, isolate it.",
+     "Restart it after cleaning the filter.",
+     "Report when it's done."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Сначала отсеки установку, потом почисти фильтр.",
+      "ua": "Спочатку відсічи установку, потім почисти фільтр.",
+      "pl": "Najpierw odetnij urządzenie, potem wyczyść filtr.",
+      "ro": "Întâi izolează unitatea, apoi curăță filtrul."
+     },
+     {
+      "ru": "Проверь измеритель до пуска сепаратора.",
+      "ua": "Перевір вимірювач до пуску сепаратора.",
+      "pl": "Sprawdź miernik przed uruchomieniem odolejacza.",
+      "ro": "Verifică aparatul înainte de a porni separatorul."
+     },
+     {
+      "ru": "Прежде чем вскрыть насос, отсеки его.",
+      "ua": "Перш ніж розкрити насос, відсічи його.",
+      "pl": "Zanim otworzysz pompę, odetnij ją.",
+      "ro": "Înainte să deschizi pompa, izoleaz-o."
+     },
+     {
+      "ru": "Запусти снова после чистки фильтра.",
+      "ua": "Запусти знову після чищення фільтра.",
+      "pl": "Uruchom ponownie po wyczyszczeniu filtra.",
+      "ro": "Repornește-l după ce cureți filtrul."
+     },
+     {
+      "ru": "Доложи, когда закончишь.",
+      "ua": "Доповіси, коли закінчиш.",
+      "pl": "Zamelduj, gdy skończysz.",
+      "ro": "Raportează când ai terminat."
+     }
+    ]
    }
   ]
  }
