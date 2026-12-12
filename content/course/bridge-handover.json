@@ -1,0 +1,966 @@
+{
+ "slug": "bridge-handover",
+ "module": 7,
+ "position": 1,
+ "free": false,
+ "track": "deck",
+ "audience": "officers",
+ "title": {
+  "en": "Bridge watch handover",
+  "ru": "Сдача и приём ходовой вахты",
+  "ua": "Здача й приймання ходової вахти",
+  "pl": "Przekazanie wachty nawigacyjnej",
+  "ro": "Predarea cartului de navigație"
+ },
+ "summary": {
+  "en": "The 0400 handover: position, course and heading, an overtaking ship and its CPA, the night orders — and when you may say \"I relieve you\".",
+  "ru": "Сдача вахты в 04:00: место, курс и курс по компасу, обгоняющее судно и его ДКС, ночные распоряжения — и когда можно сказать «I relieve you».",
+  "ua": "Здача вахти о 04:00: місце, курс і курс за компасом, судно, що обганяє, і його ДНЗ, нічні розпорядження — і коли можна сказати «I relieve you».",
+  "pl": "Przekazanie wachty o 04:00: pozycja, kurs i kurs dziobu, statek wyprzedzający i jego CPA, polecenia nocne — i kiedy wolno powiedzieć „I relieve you”.",
+  "ro": "Predarea cartului la 04:00: poziția, drumul și capul compas, o navă care depășește și CPA-ul ei, ordinele de noapte — și când poți spune „I relieve you”."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 12 words of the bridge watch: heading, target, CPA, overtake, night orders, relieve…",
+    "follow a 0400 watch handover between the Second Officer and the Chief Officer by ear",
+    "report the past, the present and the next hours: Past Simple, Present Perfect, will"
+   ],
+   "ru": [
+    "выучите 12 слов ходовой вахты: heading, target, CPA, overtake, night orders, relieve…",
+    "поймёте на слух сдачу вахты в 04:00 от Second Officer к Chief Officer",
+    "научитесь докладывать о прошлом, настоящем и ближайших часах: Past Simple, Present Perfect, will"
+   ],
+   "ua": [
+    "вивчите 12 слів ходової вахти: heading, target, CPA, overtake, night orders, relieve…",
+    "зрозумієте на слух здачу вахти о 04:00 від Second Officer до Chief Officer",
+    "навчитеся доповідати про минуле, теперішнє й найближчі години: Past Simple, Present Perfect, will"
+   ],
+   "pl": [
+    "poznasz 12 słów z wachty nawigacyjnej: heading, target, CPA, overtake, night orders, relieve…",
+    "zrozumiesz ze słuchu przekazanie wachty o 04:00 od Second Officera do Chief Officera",
+    "nauczysz się meldować o przeszłości, teraźniejszości i najbliższych godzinach: Past Simple, Present Perfect, will"
+   ],
+   "ro": [
+    "învățați 12 cuvinte ale cartului de navigație: heading, target, CPA, overtake, night orders, relieve…",
+    "înțelegeți după ureche predarea cartului la 04:00 de la Second Officer la Chief Officer",
+    "raportați trecutul, prezentul și orele următoare: Past Simple, Present Perfect, will"
+   ]
+  },
+  "words": [
+   {
+    "w": "handover",
+    "ipa": "/ˈhændəʊvə/",
+    "cyr": "хэ́ндоувэ",
+    "tr": {
+     "en": "passing the watch to the next officer",
+     "ru": "сдача вахты",
+     "ua": "здача вахти",
+     "pl": "przekazanie wachty",
+     "ro": "predarea cartului"
+    },
+    "ex": "A good handover takes at least ten minutes.",
+    "forms": [
+     "handover"
+    ],
+    "exTr": {
+     "ru": "Хорошая сдача вахты занимает не меньше десяти минут.",
+     "ua": "Добра здача вахти займає щонайменше десять хвилин.",
+     "pl": "Dobre przekazanie wachty trwa co najmniej dziesięć minut.",
+     "ro": "O predare bună a cartului durează cel puțin zece minute."
+    }
+   },
+   {
+    "w": "relieve",
+    "ipa": "/rɪˈliːv/",
+    "cyr": "рили́:в",
+    "tr": {
+     "en": "to take over the watch from another officer",
+     "ru": "сменить (на вахте)",
+     "ua": "змінити (на вахті)",
+     "pl": "zluzować (zmienić na wachcie)",
+     "ro": "a schimba (la cart)"
+    },
+    "ex": "Don't relieve the officer until your eyes are used to the dark.",
+    "forms": [
+     "relieve",
+     "relieved",
+     "relieving",
+     "relief"
+    ],
+    "exTr": {
+     "ru": "Не принимай вахту, пока глаза не привыкнут к темноте.",
+     "ua": "Не приймай вахту, поки очі не звикнуть до темряви.",
+     "pl": "Nie przejmuj wachty, dopóki oczy nie przyzwyczają się do ciemności.",
+     "ro": "Nu prelua cartul până nu ți se obișnuiesc ochii cu întunericul."
+    }
+   },
+   {
+    "w": "course",
+    "ipa": "/kɔːs/",
+    "cyr": "ко:с",
+    "tr": {
+     "en": "the direction the ship is planned to go",
+     "ru": "курс (заданный)",
+     "ua": "курс (заданий)",
+     "pl": "kurs",
+     "ro": "drum"
+    },
+    "ex": "Our course is one eight five.",
+    "forms": [
+     "course",
+     "courses"
+    ],
+    "exTr": {
+     "ru": "Наш курс — сто восемьдесят пять.",
+     "ua": "Наш курс — сто вісімдесят п'ять.",
+     "pl": "Nasz kurs to sto osiemdziesiąt pięć.",
+     "ro": "Drumul nostru este o sută optzeci și cinci."
+    }
+   },
+   {
+    "w": "heading",
+    "ipa": "/ˈhedɪŋ/",
+    "cyr": "хэ́дин",
+    "tr": {
+     "en": "the direction the bow is pointing",
+     "ru": "курс по компасу (куда смотрит нос)",
+     "ua": "курс за компасом (куди дивиться ніс)",
+     "pl": "kurs dziobu",
+     "ro": "cap compas (direcția provei)"
+    },
+    "ex": "The heading is one eight three because the current sets us east.",
+    "forms": [
+     "heading"
+    ],
+    "exTr": {
+     "ru": "Курс по компасу — сто восемьдесят три, потому что течение сносит нас на восток.",
+     "ua": "Курс за компасом — сто вісімдесят три, бо течія зносить нас на схід.",
+     "pl": "Kurs dziobu to sto osiemdziesiąt trzy, bo prąd znosi nas na wschód.",
+     "ro": "Capul compas e o sută optzeci și trei, pentru că curentul ne derivă spre est."
+    }
+   },
+   {
+    "w": "traffic",
+    "ipa": "/ˈtræfɪk/",
+    "cyr": "трэ́фик",
+    "tr": {
+     "en": "other ships around you",
+     "ru": "движение судов",
+     "ua": "рух суден",
+     "pl": "ruch statków",
+     "ro": "traficul (navele din jur)"
+    },
+    "ex": "There is heavy traffic near the separation scheme.",
+    "forms": [
+     "traffic"
+    ],
+    "exTr": {
+     "ru": "У системы разделения движения — плотный трафик.",
+     "ua": "Біля системи розділення руху — щільний трафік.",
+     "pl": "Przy systemie rozgraniczenia ruchu jest duży ruch.",
+     "ro": "Lângă schema de separare e trafic intens."
+    }
+   },
+   {
+    "w": "target",
+    "ipa": "/ˈtɑːɡɪt/",
+    "cyr": "та́:гит",
+    "tr": {
+     "en": "a ship or object you track on the radar",
+     "ru": "цель (на радаре)",
+     "ua": "ціль (на радарі)",
+     "pl": "echo (cel na radarze)",
+     "ro": "țintă (pe radar)"
+    },
+    "ex": "I have two targets on the radar.",
+    "forms": [
+     "target",
+     "targets"
+    ],
+    "exTr": {
+     "ru": "У меня две цели на радаре.",
+     "ua": "У мене дві цілі на радарі.",
+     "pl": "Mam dwa echa na radarze.",
+     "ro": "Am două ținte pe radar."
+    }
+   },
+   {
+    "w": "CPA",
+    "ipa": "/ˌsiː piː ˈeɪ/",
+    "cyr": "си пи эй",
+    "tr": {
+     "en": "closest point of approach: how near a target will pass",
+     "ru": "ДКС — дистанция кратчайшего сближения",
+     "ua": "ДНЗ — дистанція найкоротшого зближення",
+     "pl": "CPA — najbliższe zbliżenie",
+     "ro": "CPA — distanța minimă de apropiere"
+    },
+    "ex": "The CPA is zero point eight miles.",
+    "forms": [
+     "cpa"
+    ],
+    "exTr": {
+     "ru": "ДКС — ноль целых восемь десятых мили.",
+     "ua": "ДНЗ — нуль цілих вісім десятих милі.",
+     "pl": "CPA wynosi zero przecinek osiem mili.",
+     "ro": "CPA este zero virgulă opt mile."
+    }
+   },
+   {
+    "w": "overtake",
+    "ipa": "/ˌəʊvəˈteɪk/",
+    "cyr": "оувэтэ́йк",
+    "tr": {
+     "en": "to come up from behind and pass another ship",
+     "ru": "обгонять",
+     "ua": "обганяти",
+     "pl": "wyprzedzać",
+     "ro": "a depăși"
+    },
+    "ex": "A container ship is overtaking us on the starboard quarter.",
+    "forms": [
+     "overtake",
+     "overtaking",
+     "overtaken",
+     "overtakes"
+    ],
+    "exTr": {
+     "ru": "Нас обгоняет контейнеровоз, по правой раковине.",
+     "ua": "Нас обганяє контейнеровоз, по правій раковині.",
+     "pl": "Kontenerowiec wyprzedza nas z prawej rufy.",
+     "ro": "Un portcontainer ne depășește pe pupa tribord."
+    }
+   },
+   {
+    "w": "alter course",
+    "ipa": "/ˈɔːltə kɔːs/",
+    "cyr": "о́:лтэ ко:с",
+    "tr": {
+     "en": "to change the ship's course",
+     "ru": "изменить курс",
+     "ua": "змінити курс",
+     "pl": "zmienić kurs",
+     "ro": "a schimba drumul"
+    },
+    "ex": "At oh two fifty I altered course to one eight five.",
+    "forms": [
+     "alter",
+     "altered",
+     "altering",
+     "alteration"
+    ],
+    "exTr": {
+     "ru": "В 02:50 я изменил курс на сто восемьдесят пять.",
+     "ua": "О 02:50 я змінив курс на сто вісімдесят п'ять.",
+     "pl": "O 02:50 zmieniłem kurs na sto osiemdziesiąt pięć.",
+     "ro": "La 02:50 am schimbat drumul la o sută optzeci și cinci."
+    }
+   },
+   {
+    "w": "visibility",
+    "ipa": "/ˌvɪzəˈbɪləti/",
+    "cyr": "визэби́лэти",
+    "tr": {
+     "en": "how far you can see",
+     "ru": "видимость",
+     "ua": "видимість",
+     "pl": "widzialność",
+     "ro": "vizibilitate"
+    },
+    "ex": "Call the Master if visibility drops below three miles.",
+    "forms": [
+     "visibility"
+    ],
+    "exTr": {
+     "ru": "Вызови Master, если видимость упадёт ниже трёх миль.",
+     "ua": "Виклич Master, якщо видимість упаде нижче трьох миль.",
+     "pl": "Wezwij Mastera, jeśli widzialność spadnie poniżej trzech mil.",
+     "ro": "Cheamă-l pe Master dacă vizibilitatea scade sub trei mile."
+    }
+   },
+   {
+    "w": "night orders",
+    "ipa": "/ˈnaɪt ˌɔːdəz/",
+    "cyr": "найт о́:дэз",
+    "tr": {
+     "en": "the Master's written instructions for the night watches",
+     "ru": "ночные распоряжения Master",
+     "ua": "нічні розпорядження Master",
+     "pl": "polecenia nocne Mastera",
+     "ro": "ordinele de noapte ale Master-ului"
+    },
+    "ex": "Read and sign the night orders before you take over.",
+    "forms": [
+     "night",
+     "orders"
+    ],
+    "exTr": {
+     "ru": "Прочитай и подпиши ночные распоряжения, прежде чем принять вахту.",
+     "ua": "Прочитай і підпиши нічні розпорядження, перш ніж прийняти вахту.",
+     "pl": "Przeczytaj i podpisz polecenia nocne, zanim przejmiesz wachtę.",
+     "ro": "Citește și semnează ordinele de noapte înainte să preiei cartul."
+    }
+   },
+   {
+    "w": "position fix",
+    "ipa": "/pəˈzɪʃn fɪks/",
+    "cyr": "пэзи́шн фикс",
+    "tr": {
+     "en": "the ship's position found and marked on the chart",
+     "ru": "определение места (обсервация)",
+     "ua": "визначення місця (обсервація)",
+     "pl": "pozycja obserwowana",
+     "ro": "punct observat (poziția)"
+    },
+    "ex": "Our last position fix was at oh three forty-five.",
+    "forms": [
+     "position",
+     "fix"
+    ],
+    "exTr": {
+     "ru": "Последняя обсервация была в 03:45.",
+     "ua": "Остання обсервація була о 03:45.",
+     "pl": "Ostatnią pozycję określono o 03:45.",
+     "ro": "Ultimul punct observat a fost la 03:45."
+    }
+   }
+  ],
+  "dialogue": {
+   "title": {
+    "en": "The 0400 handover",
+    "ru": "Сдача вахты в 04:00",
+    "ua": "Здача вахти о 04:00",
+    "pl": "Przekazanie wachty o 04:00",
+    "ro": "Predarea cartului la 04:00"
+   },
+   "scene": {
+    "en": "It is four in the morning. The Second Officer hands over the bridge watch to the Chief Officer: position, course, traffic, visibility, equipment.",
+    "ru": "Четыре часа утра. Second Officer сдаёт ходовую вахту Chief Officer: место, курс, движение судов, видимость, оборудование.",
+    "ua": "Четверта ранку. Second Officer здає ходову вахту Chief Officer: місце, курс, рух суден, видимість, обладнання.",
+    "pl": "Czwarta rano. Second Officer przekazuje wachtę Chief Officerowi: pozycja, kurs, ruch statków, widzialność, sprzęt.",
+    "ro": "E ora patru dimineața. Second Officer predă cartul de navigație către Chief Officer: poziție, drum, trafic, vizibilitate, echipament."
+   },
+   "lines": [
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Good morning. Are you ready to hand over?"
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Good morning. Yes. Our last position fix was at oh three forty-five. It's on the chart and in the logbook."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Course and speed?"
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Course one eight five, speed twelve point five knots, on autopilot. The heading is one eight three, because the current sets us to the east."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "What about traffic?"
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Two targets. A container ship is overtaking us on the starboard quarter. CPA zero point eight miles. She has called us on VHF and she will keep clear."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "And a fishing vessel on the port bow, range five miles, CPA one point five miles. She is moving slowly."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Have you altered course this watch?"
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Yes, once. At oh two fifty I altered course to one eight five for the next waypoint. We will reach the following one at oh five thirty."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "And visibility?"
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Good, about eight miles. The Master's night orders say: call him if visibility drops below three miles."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Understood. Any problems with the equipment?"
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "None. Both radars are working, and the gyro error is one degree high."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Thank you. I've checked the radar and the chart, and my eyes are used to the dark now. I relieve you."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Thank you. You have the watch. Good night."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Доброе утро. Готов сдавать вахту?",
+     "ua": "Добрий ранок. Готовий здавати вахту?",
+     "pl": "Dzień dobry. Gotowy do przekazania wachty?",
+     "ro": "Bună dimineața. Ești gata să predai cartul?"
+    },
+    {
+     "ru": "Доброе утро. Да. Последняя обсервация — в 03:45. Она на карте и в судовом журнале.",
+     "ua": "Добрий ранок. Так. Остання обсервація — о 03:45. Вона на карті й у судновому журналі.",
+     "pl": "Dzień dobry. Tak. Ostatnia pozycja o 03:45. Jest na mapie i w dzienniku.",
+     "ro": "Bună dimineața. Da. Ultimul punct observat la 03:45. E pe hartă și în jurnal."
+    },
+    {
+     "ru": "Курс и скорость?",
+     "ua": "Курс і швидкість?",
+     "pl": "Kurs i prędkość?",
+     "ro": "Drum și viteză?"
+    },
+    {
+     "ru": "Курс сто восемьдесят пять, скорость двенадцать с половиной узлов, на авторулевом. По компасу сто восемьдесят три, потому что течение сносит нас на восток.",
+     "ua": "Курс сто вісімдесят п'ять, швидкість дванадцять з половиною вузлів, на авторульовому. За компасом сто вісімдесят три, бо течія зносить нас на схід.",
+     "pl": "Kurs sto osiemdziesiąt pięć, prędkość dwanaście i pół węzła, na autopilocie. Kurs dziobu sto osiemdziesiąt trzy, bo prąd znosi nas na wschód.",
+     "ro": "Drum o sută optzeci și cinci, viteză doisprezece noduri și jumătate, pe pilot automat. Capul compas o sută optzeci și trei, pentru că curentul ne derivă spre est."
+    },
+    {
+     "ru": "А что по движению?",
+     "ua": "А що з рухом суден?",
+     "pl": "A ruch statków?",
+     "ro": "Și traficul?"
+    },
+    {
+     "ru": "Две цели. Нас обгоняет контейнеровоз по правой раковине. ДКС ноль восемь мили. Он вызвал нас по УКВ и уступит дорогу.",
+     "ua": "Дві цілі. Нас обганяє контейнеровоз по правій раковині. ДНЗ нуль вісім милі. Він викликав нас по УКХ і поступиться дорогою.",
+     "pl": "Dwa echa. Kontenerowiec wyprzedza nas z prawej rufy. CPA zero przecinek osiem mili. Wywołał nas na UKF i zejdzie z drogi.",
+     "ro": "Două ținte. Un portcontainer ne depășește pe pupa tribord. CPA zero virgulă opt mile. Ne-a chemat pe VHF și se va feri."
+    },
+    {
+     "ru": "И рыболовное судно слева по носу, дистанция пять миль, ДКС полторы мили. Идёт медленно.",
+     "ua": "І риболовне судно ліворуч по носі, дистанція п'ять миль, ДНЗ півтори милі. Іде повільно.",
+     "pl": "I kuter rybacki z lewej burty przed dziobem, odległość pięć mil, CPA półtorej mili. Porusza się wolno.",
+     "ro": "Și un pescador pe prova babord, distanță cinci mile, CPA o milă și jumătate. Se mișcă încet."
+    },
+    {
+     "ru": "Ты менял курс за эту вахту?",
+     "ua": "Ти змінював курс за цю вахту?",
+     "pl": "Zmieniałeś kurs na tej wachcie?",
+     "ro": "Ai schimbat drumul în cartul ăsta?"
+    },
+    {
+     "ru": "Да, один раз. В 02:50 я изменил курс на сто восемьдесят пять — на следующую путевую точку. До следующей дойдём в 05:30.",
+     "ua": "Так, один раз. О 02:50 я змінив курс на сто вісімдесят п'ять — на наступну путеву точку. До наступної дійдемо о 05:30.",
+     "pl": "Tak, raz. O 02:50 zmieniłem kurs na sto osiemdziesiąt pięć, na następny punkt drogi. Do kolejnego dojdziemy o 05:30.",
+     "ro": "Da, o dată. La 02:50 am schimbat drumul la o sută optzeci și cinci, spre următorul waypoint. Pe următorul îl atingem la 05:30."
+    },
+    {
+     "ru": "А видимость?",
+     "ua": "А видимість?",
+     "pl": "A widzialność?",
+     "ro": "Și vizibilitatea?"
+    },
+    {
+     "ru": "Хорошая, около восьми миль. В ночных распоряжениях Master сказано: вызвать его, если видимость упадёт ниже трёх миль.",
+     "ua": "Добра, близько восьми миль. У нічних розпорядженнях Master сказано: викликати його, якщо видимість упаде нижче трьох миль.",
+     "pl": "Dobra, około ośmiu mil. W poleceniach nocnych Master pisze: wezwać go, jeśli widzialność spadnie poniżej trzech mil.",
+     "ro": "Bună, cam opt mile. Ordinele de noapte ale Master-ului spun: să fie chemat dacă vizibilitatea scade sub trei mile."
+    },
+    {
+     "ru": "Понятно. Какие-нибудь проблемы с оборудованием?",
+     "ua": "Зрозуміло. Якісь проблеми з обладнанням?",
+     "pl": "Rozumiem. Jakieś problemy ze sprzętem?",
+     "ro": "Am înțeles. Probleme cu echipamentul?"
+    },
+    {
+     "ru": "Никаких. Оба радара работают, гирокомпас завышает на один градус.",
+     "ua": "Жодних. Обидва радари працюють, гірокомпас завищує на один градус.",
+     "pl": "Żadnych. Oba radary działają, żyrokompas pokazuje o jeden stopień za dużo.",
+     "ro": "Niciuna. Ambele radare funcționează, girocompasul arată cu un grad mai mult."
+    },
+    {
+     "ru": "Спасибо. Я проверила радар и карту, и глаза уже привыкли к темноте. Принимаю вахту.",
+     "ua": "Дякую. Я перевірила радар і карту, і очі вже звикли до темряви. Приймаю вахту.",
+     "pl": "Dziękuję. Sprawdziłam radar i mapę, a oczy przyzwyczaiły się już do ciemności. Przejmuję wachtę.",
+     "ro": "Mulțumesc. Am verificat radarul și harta, iar ochii mi s-au obișnuit cu întunericul. Preiau cartul."
+    },
+    {
+     "ru": "Спасибо. Вахта ваша. Спокойной ночи.",
+     "ua": "Дякую. Вахта ваша. На добраніч.",
+     "pl": "Dziękuję. Wachta jest twoja. Dobranoc.",
+     "ro": "Mulțumesc. Cartul e al tău. Noapte bună."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the ship's course?",
+     "options": [
+      "185",
+      "158",
+      "183",
+      "085"
+     ],
+     "correct": 0
+    },
+    {
+     "q": "Why is the heading different from the course?",
+     "options": [
+      "The autopilot is broken",
+      "The gyro error is ten degrees",
+      "The current sets the ship to the east",
+      "The wind is from the north"
+     ],
+     "correct": 2
+    },
+    {
+     "q": "Which ship is overtaking them?",
+     "options": [
+      "A tanker ahead",
+      "A container ship on the starboard quarter",
+      "A tug on the port quarter",
+      "A fishing vessel on the port bow"
+     ],
+     "correct": 1
+    },
+    {
+     "q": "When did the Second Officer alter course?",
+     "options": [
+      "At 0250",
+      "At 0400",
+      "At 0345",
+      "At 0530"
+     ],
+     "correct": 0
+    },
+    {
+     "q": "When must they call the Master?",
+     "options": [
+      "At 0530",
+      "If visibility drops below three miles",
+      "If a ship overtakes them",
+      "If visibility drops below eight miles"
+     ],
+     "correct": 1
+    },
+    {
+     "q": "Why does the Chief Officer take over only now?",
+     "options": [
+      "The radar was off",
+      "The Master told her to wait",
+      "The fishing vessel has passed",
+      "Her eyes are used to the dark"
+     ],
+     "correct": 3
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Past Simple, Present Perfect and will in a handover",
+    "ru": "Past Simple, Present Perfect и will при сдаче вахты",
+    "ua": "Past Simple, Present Perfect і will під час здачі вахти",
+    "pl": "Past Simple, Present Perfect i will przy przekazaniu wachty",
+    "ro": "Past Simple, Present Perfect și will la predarea cartului"
+   },
+   "body": {
+    "en": "A handover is a short report about the past, the present and the next hours.\n\n**Past Simple + a time** — a finished action at a known time:\n• At oh two fifty I **altered** course to one eight five.\n• We **passed** the buoy at oh three ten.\n\n**Present Perfect** (have / has + past participle) — no time; what matters is the result now:\n• We **have altered** course once this watch.\n• The container ship **has called** us on VHF.\n\n**will** — what you expect in the next hours:\n• We **will reach** the next waypoint at oh five thirty.\n\nWith a time (at oh two fifty, an hour ago) use the **Past Simple**, never \"have altered\".",
+    "ru": "Сдача вахты — короткий доклад о прошлом, настоящем и ближайших часах.\n\n**Past Simple + время** — законченное действие в известный момент:\n• At oh two fifty I **altered** course to one eight five. — В 02:50 я изменил курс на 185.\n• We **passed** the buoy at oh three ten. — Мы прошли буй в 03:10.\n\n**Present Perfect** (have / has + третья форма) — без времени, важен результат сейчас:\n• We **have altered** course once this watch. — За эту вахту мы один раз меняли курс.\n• The container ship **has called** us on VHF. — Контейнеровоз вызвал нас по УКВ.\n\n**will** — что ожидается в ближайшие часы:\n• We **will reach** the next waypoint at oh five thirty. — К следующей точке выйдем в 05:30.\n\nЕсли названо время (at oh two fifty, an hour ago) — только **Past Simple**, никогда «have altered».",
+    "ua": "Здача вахти — коротка доповідь про минуле, теперішнє й найближчі години.\n\n**Past Simple + час** — завершена дія у відомий момент:\n• At oh two fifty I **altered** course to one eight five. — О 02:50 я змінив курс на 185.\n• We **passed** the buoy at oh three ten. — Ми пройшли буй о 03:10.\n\n**Present Perfect** (have / has + третя форма) — без часу, важливий результат зараз:\n• We **have altered** course once this watch. — За цю вахту ми один раз змінювали курс.\n• The container ship **has called** us on VHF. — Контейнеровоз викликав нас по УКХ.\n\n**will** — що очікується найближчими годинами:\n• We **will reach** the next waypoint at oh five thirty. — До наступної точки вийдемо о 05:30.\n\nЯкщо названо час (at oh two fifty, an hour ago) — тільки **Past Simple**, ніколи «have altered».",
+    "pl": "Przekazanie wachty to krótki meldunek o przeszłości, teraźniejszości i najbliższych godzinach.\n\n**Past Simple + godzina** — zakończona czynność w znanym momencie:\n• At oh two fifty I **altered** course to one eight five. — O 02:50 zmieniłem kurs na 185.\n• We **passed** the buoy at oh three ten. — Minęliśmy pławę o 03:10.\n\n**Present Perfect** (have / has + trzecia forma) — bez godziny, liczy się wynik teraz:\n• We **have altered** course once this watch. — Na tej wachcie raz zmienialiśmy kurs.\n• The container ship **has called** us on VHF. — Kontenerowiec wywołał nas na UKF.\n\n**will** — czego się spodziewasz w najbliższych godzinach:\n• We **will reach** the next waypoint at oh five thirty. — Do następnego punktu dojdziemy o 05:30.\n\nGdy pada godzina (at oh two fifty, an hour ago) — tylko **Past Simple**, nigdy „have altered”.",
+    "ro": "Predarea cartului e un raport scurt despre trecut, prezent și orele următoare.\n\n**Past Simple + ora** — o acțiune încheiată la un moment cunoscut:\n• At oh two fifty I **altered** course to one eight five. — La 02:50 am schimbat drumul la 185.\n• We **passed** the buoy at oh three ten. — Am trecut de geamandură la 03:10.\n\n**Present Perfect** (have / has + forma a treia) — fără oră, contează rezultatul acum:\n• We **have altered** course once this watch. — În cartul ăsta am schimbat drumul o dată.\n• The container ship **has called** us on VHF. — Portcontainerul ne-a chemat pe VHF.\n\n**will** — ce aștepți în orele următoare:\n• We **will reach** the next waypoint at oh five thirty. — Ajungem la următorul waypoint la 05:30.\n\nCând spui ora (at oh two fifty, an hour ago) — doar **Past Simple**, niciodată „have altered”."
+   },
+   "examples": [
+    "At oh two fifty I altered course to one eight five.",
+    "We passed the buoy at oh three ten.",
+    "We have altered course once this watch.",
+    "The container ship has called us on VHF.",
+    "We will reach the next waypoint at oh five thirty."
+   ],
+   "exampleTr": [
+    {
+     "ru": "В 02:50 я изменил курс на сто восемьдесят пять.",
+     "ua": "О 02:50 я змінив курс на сто вісімдесят п'ять.",
+     "pl": "O 02:50 zmieniłem kurs na sto osiemdziesiąt pięć.",
+     "ro": "La 02:50 am schimbat drumul la o sută optzeci și cinci."
+    },
+    {
+     "ru": "Мы прошли буй в 03:10.",
+     "ua": "Ми пройшли буй о 03:10.",
+     "pl": "Minęliśmy pławę o 03:10.",
+     "ro": "Am trecut de geamandură la 03:10."
+    },
+    {
+     "ru": "За эту вахту мы один раз меняли курс.",
+     "ua": "За цю вахту ми один раз змінювали курс.",
+     "pl": "Na tej wachcie raz zmienialiśmy kurs.",
+     "ro": "În cartul ăsta am schimbat drumul o dată."
+    },
+    {
+     "ru": "Контейнеровоз вызвал нас по УКВ.",
+     "ua": "Контейнеровоз викликав нас по УКХ.",
+     "pl": "Kontenerowiec wywołał nas na UKF.",
+     "ro": "Portcontainerul ne-a chemat pe VHF."
+    },
+    {
+     "ru": "К следующей путевой точке выйдем в 05:30.",
+     "ua": "До наступної путевої точки вийдемо о 05:30.",
+     "pl": "Do następnego punktu drogi dojdziemy o 05:30.",
+     "ro": "Ajungem la următorul waypoint la 05:30."
+    }
+   ]
+  },
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "heading",
+    "options": [
+     "heading",
+     "hiding",
+     "heating",
+     "hedging"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "relieve",
+    "options": [
+     "receive",
+     "relive",
+     "relieve",
+     "believe"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Course one eight five, speed twelve point five knots.",
+    "options": [
+     "185°, 15.2 kn",
+     "185°, 2.5 kn",
+     "185°, 12.5 kn",
+     "158°, 12.5 kn"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose the figures you heard",
+     "ru": "Послушайте и выберите цифры, которые прозвучали",
+     "ua": "Послухайте й виберіть цифри, які прозвучали",
+     "pl": "Posłuchaj i wybierz liczby, które usłyszałeś",
+     "ro": "Ascultați și alegeți cifrele auzite"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "CPA zero point eight miles.",
+    "options": [
+     "CPA 8 nm",
+     "CPA 0.8 nm",
+     "CPA 0.18 nm",
+     "CPA 1.8 nm"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose the figures you heard",
+     "ru": "Послушайте и выберите цифры, которые прозвучали",
+     "ua": "Послухайте й виберіть цифри, які прозвучали",
+     "pl": "Posłuchaj i wybierz liczby, które usłyszałeś",
+     "ro": "Ascultați și alegeți cifrele auzite"
+    }
+   },
+   {
+    "type": "gap",
+    "q": "At oh two fifty I ___ course to one eight five.",
+    "options": [
+     "alter",
+     "altered",
+     "will alter",
+     "have altered"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A time is given: Past Simple.",
+     "ru": "Названо время — Past Simple.",
+     "ua": "Названо час — Past Simple.",
+     "pl": "Podana godzina — Past Simple.",
+     "ro": "E dată ora — Past Simple."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "We ___ course twice this watch.",
+    "options": [
+     "alter",
+     "are altered",
+     "altered at",
+     "have altered"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "No time, the result now: Present Perfect.",
+     "ru": "Без времени, результат сейчас — Present Perfect.",
+     "ua": "Без часу, результат зараз — Present Perfect.",
+     "pl": "Bez godziny, wynik teraz — Present Perfect.",
+     "ro": "Fără oră, rezultatul acum — Present Perfect."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Call the Master if visibility drops ___ three miles.",
+    "options": [
+     "below",
+     "less",
+     "under of",
+     "down"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Drops below = becomes less than.",
+     "ru": "Drops below — падает ниже.",
+     "ua": "Drops below — падає нижче.",
+     "pl": "Drops below — spada poniżej.",
+     "ro": "Drops below — scade sub."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The ___ is how near a target will pass.",
+    "options": [
+     "course",
+     "fix",
+     "heading",
+     "CPA"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "CPA = closest point of approach.",
+     "ru": "CPA — дистанция кратчайшего сближения.",
+     "ua": "CPA — дистанція найкоротшого зближення.",
+     "pl": "CPA — najbliższe zbliżenie.",
+     "ro": "CPA — distanța minimă de apropiere."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "once",
+     "have altered",
+     "this watch",
+     "we",
+     "course"
+    ],
+    "answer": "we have altered course once this watch",
+    "hint": {
+     "en": "We have altered course once this watch.",
+     "ru": "За эту вахту мы один раз меняли курс.",
+     "ua": "За цю вахту ми один раз змінювали курс.",
+     "pl": "Na tej wachcie raz zmienialiśmy kurs.",
+     "ro": "În cartul ăsta am schimbat drumul o dată."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "on the starboard quarter",
+     "is overtaking",
+     "a container ship",
+     "us"
+    ],
+    "answer": "a container ship is overtaking us on the starboard quarter",
+    "hint": {
+     "en": "A container ship is overtaking us on the starboard quarter.",
+     "ru": "Нас обгоняет контейнеровоз по правой раковине.",
+     "ua": "Нас обганяє контейнеровоз по правій раковині.",
+     "pl": "Kontenerowiec wyprzedza nas z prawej rufy.",
+     "ro": "Un portcontainer ne depășește pe pupa tribord."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Under COLREG, who keeps out of the way when one ship overtakes another?",
+    "options": [
+     "The bigger ship",
+     "The overtaking ship",
+     "The ship being overtaken",
+     "The ship on the port side"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Rule 13: the overtaking vessel keeps out of the way.",
+     "ru": "Правило 13: обгоняющее судно уступает дорогу.",
+     "ua": "Правило 13: судно, що обганяє, поступається дорогою.",
+     "pl": "Prawidło 13: statek wyprzedzający schodzi z drogi.",
+     "ro": "Regula 13: nava care depășește se ferește."
+    }
+   },
+   {
+    "q": "The direction the bow is pointing is the ___.",
+    "options": [
+     "CPA",
+     "heading",
+     "fix",
+     "course"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Heading = where the bow points; course = where you plan to go.",
+     "ru": "Heading — куда смотрит нос; course — куда нужно идти.",
+     "ua": "Heading — куди дивиться ніс; course — куди треба йти.",
+     "pl": "Heading — gdzie wskazuje dziób; course — dokąd płyniemy.",
+     "ro": "Heading — încotro arată prova; course — drumul planificat."
+    }
+   },
+   {
+    "q": "We ___ the pilot station two hours ago.",
+    "options": [
+     "have passed",
+     "are passing",
+     "pass",
+     "passed"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "'Two hours ago' is a finished time: Past Simple.",
+     "ru": "«Two hours ago» — законченное время: Past Simple.",
+     "ua": "«Two hours ago» — завершений час: Past Simple.",
+     "pl": "„Two hours ago” — zakończony czas: Past Simple.",
+     "ro": "„Two hours ago” — timp încheiat: Past Simple."
+    }
+   },
+   {
+    "q": "The Master ___ his night orders. Please read and sign them.",
+    "options": [
+     "writes yesterday",
+     "is write",
+     "has written",
+     "wrote at"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "No time, the result matters now: Present Perfect.",
+     "ru": "Без времени, важен результат: Present Perfect.",
+     "ua": "Без часу, важливий результат: Present Perfect.",
+     "pl": "Bez czasu, liczy się wynik: Present Perfect.",
+     "ro": "Fără timp, contează rezultatul: Present Perfect."
+    }
+   },
+   {
+    "q": "\"I relieve you\" means:",
+    "options": [
+     "I call the Master",
+     "I am tired",
+     "I hand over the watch",
+     "I take over the watch"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "The officer coming on watch relieves the one going off.",
+     "ru": "Заступающий офицер сменяет того, кто сдаёт вахту.",
+     "ua": "Офіцер, що заступає, змінює того, хто здає вахту.",
+     "pl": "Oficer obejmujący wachtę zluzowuje schodzącego.",
+     "ro": "Ofițerul care intră în cart îl schimbă pe cel care iese."
+    }
+   },
+   {
+    "q": "When should you not take over the watch at night?",
+    "options": [
+     "Before your eyes are used to the dark",
+     "When traffic is light",
+     "When the radar is on",
+     "After you have read the night orders"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "STCW: don't take over until your vision has adjusted to the light conditions.",
+     "ru": "ПДНВ: не принимать вахту, пока зрение не привыкло к освещению.",
+     "ua": "ПДНВ: не приймати вахту, поки зір не звик до освітлення.",
+     "pl": "STCW: nie przejmuj wachty, dopóki wzrok nie przywyknie do warunków oświetlenia.",
+     "ro": "STCW: nu preiei cartul până nu ți se adaptează vederea la lumină."
+    }
+   },
+   {
+    "q": "The ship's position marked on the chart from observations is a ___.",
+    "options": [
+     "heading",
+     "position fix",
+     "target",
+     "waypoint"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A fix is a position found by observation.",
+     "ru": "Обсервация — место, полученное наблюдениями.",
+     "ua": "Обсервація — місце, отримане спостереженнями.",
+     "pl": "Pozycja obserwowana — z obserwacji.",
+     "ro": "Punctul observat — din observații."
+    }
+   },
+   {
+    "q": "Chief Officer: \"What about traffic?\" The best answer is:",
+    "options": [
+     "\"Yes, there is traffic.\"",
+     "\"Course one eight five.\"",
+     "\"Two targets: a container ship overtaking, CPA 0.8 miles, and a fishing vessel on the port bow.\"",
+     "\"Visibility is good.\""
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Report each target: what, where, CPA.",
+     "ru": "Доложите каждую цель: что, где, ДКС.",
+     "ua": "Доповідайте кожну ціль: що, де, ДНЗ.",
+     "pl": "Zamelduj każde echo: co, gdzie, CPA.",
+     "ro": "Raportează fiecare țintă: ce, unde, CPA."
+    }
+   }
+  ]
+ }
+}

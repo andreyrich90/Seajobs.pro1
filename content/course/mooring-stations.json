@@ -1,0 +1,961 @@
+{
+ "slug": "mooring-stations",
+ "module": 6,
+ "position": 1,
+ "free": false,
+ "track": "deck",
+ "audience": "ratings",
+ "title": {
+  "en": "Mooring stations: lines, winches and snap-back",
+  "ru": "Швартовка: концы, лебёдки и отдача троса",
+  "ua": "Швартування: кінці, лебідки та віддача троса",
+  "pl": "Cumowanie: liny, windy i odbicie liny",
+  "ro": "Manevra de legare: parâme, vinciuri și reculul parâmei"
+ },
+ "summary": {
+  "en": "Coming alongside: the heaving line, headlines and springs, heave in and slack away, and why you stand clear of the snap-back zone.",
+  "ru": "Подход к причалу: бросательный, продольные и шпринги, выбирать и травить — и почему нельзя стоять в зоне отдачи троса.",
+  "ua": "Підхід до причалу: кидальний, продольні й шпринги, вибирати й травити — і чому не можна стояти в зоні віддачі троса.",
+  "pl": "Podejście do nabrzeża: rzutka, cumy i szpringi, wybierać i luzować — i dlaczego nie stoi się w strefie odbicia liny.",
+  "ro": "Acostarea: bandula, parâmele de prova și springurile, a vira și a fila — și de ce stai departe de zona de recul."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 12 mooring words: headline, spring, heaving line, bollard, fairlead, snap-back zone…",
+    "follow mooring orders between the bridge and the forward station by ear",
+    "give orders and reports the short way, and repeat them back"
+   ],
+   "ru": [
+    "выучите 12 слов швартовки: headline, spring, heaving line, bollard, fairlead, snap-back zone…",
+    "поймёте на слух команды между мостиком и баком",
+    "научитесь отдавать приказы и доклады коротко и повторять их"
+   ],
+   "ua": [
+    "вивчите 12 слів швартування: headline, spring, heaving line, bollard, fairlead, snap-back zone…",
+    "зрозумієте на слух команди між містком і баком",
+    "навчитеся віддавати накази й доповіді коротко та повторювати їх"
+   ],
+   "pl": [
+    "poznasz 12 słów z cumowania: headline, spring, heaving line, bollard, fairlead, snap-back zone…",
+    "zrozumiesz ze słuchu komendy między mostkiem a dziobem",
+    "nauczysz się wydawać komendy i meldunki krótko i je powtarzać"
+   ],
+   "ro": [
+    "învățați 12 cuvinte de la manevra de legare: headline, spring, heaving line, bollard, fairlead, snap-back zone…",
+    "înțelegeți după ureche comenzile dintre punte și prova",
+    "dați ordine și rapoarte scurt și le repetați"
+   ]
+  },
+  "words": [
+   {
+    "w": "mooring line",
+    "ipa": "/ˈmɔːrɪŋ laɪn/",
+    "cyr": "мо́:рин лайн",
+    "tr": {
+     "en": "a rope that holds the ship to the berth",
+     "ru": "швартовный трос (швартов)",
+     "ua": "швартовий трос (швартов)",
+     "pl": "cuma",
+     "ro": "parâmă de legare"
+    },
+    "ex": "Check the mooring lines every hour in port.",
+    "forms": [
+     "mooring",
+     "line",
+     "lines",
+     "rope"
+    ],
+    "exTr": {
+     "ru": "В порту проверяй швартовы каждый час.",
+     "ua": "У порту перевіряй швартови щогодини.",
+     "pl": "W porcie sprawdzaj cumy co godzinę.",
+     "ro": "În port verifică parâmele în fiecare oră."
+    }
+   },
+   {
+    "w": "headline",
+    "ipa": "/ˈhedlaɪn/",
+    "cyr": "хэ́длайн",
+    "tr": {
+     "en": "a mooring line from the bow, leading forward",
+     "ru": "носовой продольный швартов",
+     "ua": "носовий продольний швартов",
+     "pl": "cuma dziobowa",
+     "ro": "parâmă de prova"
+    },
+    "ex": "Send two headlines ashore.",
+    "forms": [
+     "headline",
+     "headlines"
+    ],
+    "exTr": {
+     "ru": "Подайте на берег два носовых продольных.",
+     "ua": "Подайте на берег два носові продольні.",
+     "pl": "Podajcie na ląd dwie cumy dziobowe.",
+     "ro": "Trimiteți două parâme de prova la mal."
+    }
+   },
+   {
+    "w": "spring",
+    "ipa": "/sprɪŋ/",
+    "cyr": "сприн",
+    "tr": {
+     "en": "a line that stops the ship moving forward or aft along the berth",
+     "ru": "шпринг",
+     "ua": "шпринг",
+     "pl": "szpring",
+     "ro": "spring"
+    },
+    "ex": "Send the forward spring after the headlines.",
+    "forms": [
+     "spring",
+     "springs"
+    ],
+    "exTr": {
+     "ru": "После продольных подайте носовой шпринг.",
+     "ua": "Після продольних подайте носовий шпринг.",
+     "pl": "Po cumach dziobowych podajcie szpring dziobowy.",
+     "ro": "După parâmele de prova trimiteți springul prova."
+    }
+   },
+   {
+    "w": "heaving line",
+    "ipa": "/ˈhiːvɪŋ laɪn/",
+    "cyr": "хи́:вин лайн",
+    "tr": {
+     "en": "a light line you throw ashore to pass the mooring line",
+     "ru": "бросательный конец",
+     "ua": "кидальний кінець",
+     "pl": "rzutka",
+     "ro": "bandulă"
+    },
+    "ex": "Throw the heaving line to the linesmen.",
+    "forms": [
+     "heaving"
+    ],
+    "exTr": {
+     "ru": "Брось бросательный конец швартовщикам.",
+     "ua": "Кинь кидальний кінець швартувальникам.",
+     "pl": "Rzuć rzutkę cumownikom.",
+     "ro": "Aruncă bandula legătorilor."
+    }
+   },
+   {
+    "w": "winch",
+    "ipa": "/wɪntʃ/",
+    "cyr": "уи́нч",
+    "tr": {
+     "en": "the machine that pulls in and holds the mooring line",
+     "ru": "швартовная лебёдка",
+     "ua": "швартовна лебідка",
+     "pl": "winda cumownicza",
+     "ro": "vinci"
+    },
+    "ex": "The spring is on the winch.",
+    "forms": [
+     "winch",
+     "winches"
+    ],
+    "exTr": {
+     "ru": "Шпринг — на лебёдке.",
+     "ua": "Шпринг — на лебідці.",
+     "pl": "Szpring jest na windzie.",
+     "ro": "Springul e pe vinci."
+    }
+   },
+   {
+    "w": "bollard",
+    "ipa": "/ˈbɒlɑːd/",
+    "cyr": "бо́ла:д",
+    "tr": {
+     "en": "a short thick post for mooring lines, on the quay or on deck",
+     "ru": "пал (на причале), кнехт (на судне)",
+     "ua": "пал (на причалі), кнехт (на судні)",
+     "pl": "poler",
+     "ro": "baba (bolard)"
+    },
+    "ex": "The headline is on the bollard ashore.",
+    "forms": [
+     "bollard",
+     "bollards"
+    ],
+    "exTr": {
+     "ru": "Продольный — на пале на берегу.",
+     "ua": "Продольний — на палі на березі.",
+     "pl": "Cuma dziobowa jest na polerze na lądzie.",
+     "ro": "Parâma de prova e pe baba de pe mal."
+    }
+   },
+   {
+    "w": "fairlead",
+    "ipa": "/ˈfeəliːd/",
+    "cyr": "фэ́эли:д",
+    "tr": {
+     "en": "the guide at the ship's side that the line passes through",
+     "ru": "киповая планка, клюз",
+     "ua": "кіпова планка, клюз",
+     "pl": "przewłoka",
+     "ro": "nară (ghidaj)"
+    },
+    "ex": "Lead the line through the centre fairlead.",
+    "forms": [
+     "fairlead",
+     "fairleads"
+    ],
+    "exTr": {
+     "ru": "Проведи трос через центральный клюз.",
+     "ua": "Проведи трос через центральний клюз.",
+     "pl": "Przeprowadź linę przez środkową przewłokę.",
+     "ro": "Trece parâma prin nara din centru."
+    }
+   },
+   {
+    "w": "snap-back zone",
+    "ipa": "/ˈsnæp bæk zəʊn/",
+    "cyr": "снэп бэк зоун",
+    "tr": {
+     "en": "the area where a broken line can whip back and hit you",
+     "ru": "зона отдачи (хлёста) троса",
+     "ua": "зона віддачі (хльосту) троса",
+     "pl": "strefa odbicia liny",
+     "ro": "zona de recul a parâmei"
+    },
+    "ex": "Everybody stand clear of the snap-back zone.",
+    "forms": [
+     "snap-back",
+     "snap",
+     "zone"
+    ],
+    "exTr": {
+     "ru": "Всем выйти из зоны отдачи троса.",
+     "ua": "Усім вийти із зони віддачі троса.",
+     "pl": "Wszyscy z dala od strefy odbicia liny.",
+     "ro": "Toată lumea în afara zonei de recul."
+    }
+   },
+   {
+    "w": "heave in",
+    "ipa": "/hiːv ˈɪn/",
+    "cyr": "хи:в ин",
+    "tr": {
+     "en": "to pull the line in with the winch",
+     "ru": "выбирать (трос)",
+     "ua": "вибирати (трос)",
+     "pl": "wybierać (linę)",
+     "ro": "a vira (parâma)"
+    },
+    "ex": "Heave in the headline slowly.",
+    "forms": [
+     "heave"
+    ],
+    "exTr": {
+     "ru": "Выбирай продольный потихоньку.",
+     "ua": "Вибирай продольний потихеньку.",
+     "pl": "Wybieraj cumę dziobową powoli.",
+     "ro": "Virează parâma de prova încet."
+    }
+   },
+   {
+    "w": "slack away",
+    "ipa": "/ˌslæk əˈweɪ/",
+    "cyr": "слэк эуэ́й",
+    "tr": {
+     "en": "to give the line more length, let it go out",
+     "ru": "травить (трос)",
+     "ua": "травити (трос)",
+     "pl": "luzować (linę)",
+     "ro": "a fila (parâma)"
+    },
+    "ex": "Slack away the spring a little.",
+    "forms": [
+     "slack",
+     "slacking"
+    ],
+    "exTr": {
+     "ru": "Потрави немного шпринг.",
+     "ua": "Потрав трохи шпринг.",
+     "pl": "Poluzuj trochę szpring.",
+     "ro": "Filează puțin springul."
+    }
+   },
+   {
+    "w": "make fast",
+    "ipa": "/ˌmeɪk ˈfɑːst/",
+    "cyr": "мэйк фа:ст",
+    "tr": {
+     "en": "to fix the line so it holds",
+     "ru": "закрепить (трос)",
+     "ua": "закріпити (трос)",
+     "pl": "obłożyć, zamocować (linę)",
+     "ro": "a volta (parâma)"
+    },
+    "ex": "Stop heaving and make the headlines fast.",
+    "forms": [
+     "fast"
+    ],
+    "exTr": {
+     "ru": "Стоп выбирать, закрепить продольные.",
+     "ua": "Стоп вибирати, закріпити продольні.",
+     "pl": "Stop wybierania, obłożyć cumy dziobowe.",
+     "ro": "Stop virat, voltați parâmele de prova."
+    }
+   },
+   {
+    "w": "let go",
+    "ipa": "/ˌlet ˈɡəʊ/",
+    "cyr": "лэт гоу",
+    "tr": {
+     "en": "to release a line or the anchor",
+     "ru": "отдать (трос, якорь)",
+     "ua": "віддати (трос, якір)",
+     "pl": "oddać (linę, kotwicę)",
+     "ro": "a larga (parâma, ancora)"
+    },
+    "ex": "We will let go the tug soon.",
+    "forms": [
+     "let"
+    ],
+    "exTr": {
+     "ru": "Скоро отдадим буксир.",
+     "ua": "Скоро віддамо буксир.",
+     "pl": "Wkrótce oddamy holownik.",
+     "ro": "În curând largăm remorcherul."
+    }
+   }
+  ],
+  "dialogue": {
+   "title": {
+    "en": "Mooring forward",
+    "ru": "Швартовка на баке",
+    "ua": "Швартування на баку",
+    "pl": "Cumowanie na dziobie",
+    "ro": "Legarea la prova"
+   },
+   "scene": {
+    "en": "The ship is coming alongside. The Master on the bridge talks to the Chief Officer at the forward station; the Bosun works the lines.",
+    "ru": "Судно подходит к причалу. Master на мостике говорит с Chief Officer на баке; Bosun работает с тросами.",
+    "ua": "Судно підходить до причалу. Master на містку говорить із Chief Officer на баку; Bosun працює з тросами.",
+    "pl": "Statek podchodzi do nabrzeża. Master na mostku rozmawia z Chief Officerem na dziobie; Bosun obsługuje liny.",
+    "ro": "Nava acostează. Master-ul de pe punte vorbește cu Chief Officer la prova; Bosun-ul lucrează cu parâmele."
+   },
+   "lines": [
+    {
+     "speaker": "Master",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Forward station, bridge. We are fifty metres off the berth. Send two headlines and one spring ashore."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Two headlines and one spring. Understood, bridge."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Bosun, is the heaving line ready? Everybody stand clear of the snap-back zone."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Heaving line ready, sir. Everybody is clear."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Send it."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Heaving line is ashore. The linesmen have it."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Slack away the first headline through the centre fairlead. Slowly."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "First headline is ashore, on the bollard."
+    },
+    {
+     "speaker": "Master",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Forward, bridge. Heave in the headlines slowly and report the distance to the berth."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Heaving in slowly. Ten metres to the berth. Five metres. Two metres. We are alongside."
+    },
+    {
+     "speaker": "Master",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Stop heaving. Make the headlines fast, then send the spring."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Stop heaving. Headlines are fast. Sending the spring now."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Spring is ashore. It's on the winch and fast, sir."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Bridge, forward. Two headlines and one spring are fast."
+    },
+    {
+     "speaker": "Master",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Thank you, forward. Stay at your station. We will let go the tug soon."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Бак, мостик. До причала пятьдесят метров. Подайте на берег два продольных и один шпринг.",
+     "ua": "Бак, місток. До причалу п'ятдесят метрів. Подайте на берег два продольні й один шпринг.",
+     "pl": "Dziób, mostek. Jesteśmy pięćdziesiąt metrów od nabrzeża. Podajcie na ląd dwie cumy dziobowe i jeden szpring.",
+     "ro": "Prova, puntea. Suntem la cincizeci de metri de dană. Trimiteți la mal două parâme de prova și un spring."
+    },
+    {
+     "ru": "Два продольных и один шпринг. Понял, мостик.",
+     "ua": "Два продольні й один шпринг. Зрозумів, місток.",
+     "pl": "Dwie cumy dziobowe i jeden szpring. Zrozumiałem, mostek.",
+     "ro": "Două parâme de prova și un spring. Am înțeles, puntea."
+    },
+    {
+     "ru": "Bosun, бросательный готов? Всем выйти из зоны отдачи троса.",
+     "ua": "Bosun, кидальний готовий? Усім вийти із зони віддачі троса.",
+     "pl": "Bosun, rzutka gotowa? Wszyscy z dala od strefy odbicia liny.",
+     "ro": "Bosun, bandula e gata? Toată lumea în afara zonei de recul."
+    },
+    {
+     "ru": "Бросательный готов, сэр. Все вышли.",
+     "ua": "Кидальний готовий, сер. Усі вийшли.",
+     "pl": "Rzutka gotowa. Wszyscy odeszli.",
+     "ro": "Bandula e gata, domnule. Toți sunt în afara zonei."
+    },
+    {
+     "ru": "Подавай.",
+     "ua": "Подавай.",
+     "pl": "Rzucaj.",
+     "ro": "Trimite-o."
+    },
+    {
+     "ru": "Бросательный на берегу. Швартовщики его взяли.",
+     "ua": "Кидальний на березі. Швартувальники його взяли.",
+     "pl": "Rzutka jest na lądzie. Cumownicy ją mają.",
+     "ro": "Bandula e la mal. Legătorii au prins-o."
+    },
+    {
+     "ru": "Трави первый продольный через центральный клюз. Потихоньку.",
+     "ua": "Трав перший продольний через центральний клюз. Потихеньку.",
+     "pl": "Luzuj pierwszą cumę dziobową przez środkową przewłokę. Powoli.",
+     "ro": "Filează prima parâmă de prova prin nara din centru. Încet."
+    },
+    {
+     "ru": "Первый продольный на берегу, на пале.",
+     "ua": "Перший продольний на березі, на палі.",
+     "pl": "Pierwsza cuma dziobowa na lądzie, na polerze.",
+     "ro": "Prima parâmă de prova e la mal, pe babă."
+    },
+    {
+     "ru": "Бак, мостик. Выбирайте продольные потихоньку и докладывайте расстояние до причала.",
+     "ua": "Бак, місток. Вибирайте продольні потихеньку й доповідайте відстань до причалу.",
+     "pl": "Dziób, mostek. Wybierajcie cumy dziobowe powoli i meldujcie odległość do nabrzeża.",
+     "ro": "Prova, puntea. Virați parâmele de prova încet și raportați distanța până la dană."
+    },
+    {
+     "ru": "Выбираем потихоньку. До причала десять метров. Пять метров. Два метра. Мы у причала.",
+     "ua": "Вибираємо потихеньку. До причалу десять метрів. П'ять метрів. Два метри. Ми біля причалу.",
+     "pl": "Wybieramy powoli. Dziesięć metrów do nabrzeża. Pięć metrów. Dwa metry. Jesteśmy przy nabrzeżu.",
+     "ro": "Virăm încet. Zece metri până la dană. Cinci metri. Doi metri. Suntem acostați."
+    },
+    {
+     "ru": "Стоп выбирать. Закрепите продольные, потом подайте шпринг.",
+     "ua": "Стоп вибирати. Закріпіть продольні, потім подайте шпринг.",
+     "pl": "Stop wybierania. Obłożyć cumy dziobowe, potem podać szpring.",
+     "ro": "Stop virat. Voltați parâmele de prova, apoi trimiteți springul."
+    },
+    {
+     "ru": "Стоп выбирать. Продольные закреплены. Подаём шпринг.",
+     "ua": "Стоп вибирати. Продольні закріплені. Подаємо шпринг.",
+     "pl": "Stop wybierania. Cumy dziobowe obłożone. Podajemy szpring.",
+     "ro": "Stop virat. Parâmele de prova sunt voltate. Trimitem springul."
+    },
+    {
+     "ru": "Шпринг на берегу. Он на лебёдке и закреплён, сэр.",
+     "ua": "Шпринг на березі. Він на лебідці й закріплений, сер.",
+     "pl": "Szpring na lądzie. Jest na windzie i obłożony.",
+     "ro": "Springul e la mal. E pe vinci și voltat, domnule."
+    },
+    {
+     "ru": "Мостик, бак. Два продольных и шпринг закреплены.",
+     "ua": "Місток, бак. Два продольні й шпринг закріплені.",
+     "pl": "Mostek, dziób. Dwie cumy dziobowe i szpring obłożone.",
+     "ro": "Puntea, prova. Două parâme de prova și un spring sunt voltate."
+    },
+    {
+     "ru": "Спасибо, бак. Оставайтесь на месте. Скоро отдадим буксир.",
+     "ua": "Дякую, бак. Залишайтеся на місці. Скоро віддамо буксир.",
+     "pl": "Dziękuję, dziób. Zostańcie na stanowisku. Wkrótce oddamy holownik.",
+     "ro": "Mulțumesc, prova. Rămâneți la post. În curând largăm remorcherul."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How far is the ship from the berth at the start?",
+     "options": [
+      "15 metres",
+      "50 metres",
+      "500 metres",
+      "5 metres"
+     ],
+     "correct": 1
+    },
+    {
+     "q": "What does the Master want ashore?",
+     "options": [
+      "One headline and two springs",
+      "Three headlines",
+      "Two headlines and one spring",
+      "Two springs"
+     ],
+     "correct": 2
+    },
+    {
+     "q": "What must everybody stand clear of?",
+     "options": [
+      "The winch",
+      "The bridge",
+      "The snap-back zone",
+      "The bollard"
+     ],
+     "correct": 2
+    },
+    {
+     "q": "Who takes the heaving line ashore?",
+     "options": [
+      "The Bosun",
+      "The Master",
+      "The tug",
+      "The linesmen"
+     ],
+     "correct": 3
+    },
+    {
+     "q": "What does the Chief Officer report while heaving in?",
+     "options": [
+      "The time",
+      "The wind speed",
+      "The draught",
+      "The distance to the berth"
+     ],
+     "correct": 3
+    },
+    {
+     "q": "What will they let go soon?",
+     "options": [
+      "The anchor",
+      "The headlines",
+      "The tug",
+      "The spring"
+     ],
+     "correct": 2
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Mooring orders and reports",
+    "ru": "Команды и доклады на швартовке",
+    "ua": "Команди й доповіді на швартуванні",
+    "pl": "Komendy i meldunki przy cumowaniu",
+    "ro": "Ordine și rapoarte la legare"
+   },
+   "body": {
+    "en": "At the mooring station people speak in short, fixed words: there is noise, wind and danger.\n\n**Orders** — a verb with a small word after it, nothing extra:\n• **Heave in** the headline. **Slack away** the spring.\n• **Stop heaving.** **Make fast.** **Let go.**\n\n**Reports** — the line + **is / are** + where or how it is:\n• The headline **is ashore**. Two headlines **are fast**.\n• Distance: **Ten metres to the berth.**\n\n**Repeat the order back** before you act, so the bridge knows you heard it right:\nBridge: \"Stop heaving.\" — Forward: \"Stop heaving.\" ",
+    "ru": "На швартовке говорят коротко и одними и теми же словами: шум, ветер, опасно.\n\n**Приказы** — глагол с маленьким словом после него, ничего лишнего:\n• **Heave in** the headline. — Выбирай продольный. **Slack away** the spring. — Трави шпринг.\n• **Stop heaving.** — Стоп выбирать. **Make fast.** — Закрепить. **Let go.** — Отдать.\n\n**Доклады** — трос + **is / are** + где он или в каком состоянии:\n• The headline **is ashore**. — Продольный на берегу. Two headlines **are fast**. — Два продольных закреплены.\n• Расстояние: **Ten metres to the berth.** — До причала десять метров.\n\n**Повторяйте приказ** прежде, чем выполнять, — чтобы мостик знал, что вы поняли правильно:\nМостик: «Stop heaving.» — Бак: «Stop heaving.»",
+    "ua": "На швартуванні говорять коротко й тими самими словами: шум, вітер, небезпечно.\n\n**Накази** — дієслово з маленьким словом після нього, нічого зайвого:\n• **Heave in** the headline. — Вибирай продольний. **Slack away** the spring. — Трав шпринг.\n• **Stop heaving.** — Стоп вибирати. **Make fast.** — Закріпити. **Let go.** — Віддати.\n\n**Доповіді** — трос + **is / are** + де він або в якому стані:\n• The headline **is ashore**. — Продольний на березі. Two headlines **are fast**. — Два продольні закріплені.\n• Відстань: **Ten metres to the berth.** — До причалу десять метрів.\n\n**Повторюйте наказ**, перш ніж виконувати, — щоб місток знав, що ви зрозуміли правильно:\nМісток: «Stop heaving.» — Бак: «Stop heaving.»",
+    "pl": "Przy cumowaniu mówi się krótko i zawsze tymi samymi słowami: hałas, wiatr, niebezpieczeństwo.\n\n**Komendy** — czasownik z małym słowem po nim, nic więcej:\n• **Heave in** the headline. — Wybieraj cumę dziobową. **Slack away** the spring. — Luzuj szpring.\n• **Stop heaving.** — Stop wybierania. **Make fast.** — Obłożyć. **Let go.** — Oddać.\n\n**Meldunki** — lina + **is / are** + gdzie jest albo w jakim stanie:\n• The headline **is ashore**. — Cuma dziobowa jest na lądzie. Two headlines **are fast**. — Dwie cumy dziobowe obłożone.\n• Odległość: **Ten metres to the berth.** — Dziesięć metrów do nabrzeża.\n\n**Powtórz komendę**, zanim ją wykonasz, żeby mostek wiedział, że dobrze usłyszałeś:\nMostek: „Stop heaving.” — Dziób: „Stop heaving.”",
+    "ro": "La manevra de legare se vorbește scurt și mereu cu aceleași cuvinte: zgomot, vânt, pericol.\n\n**Ordine** — un verb cu un cuvânt mic după el, nimic în plus:\n• **Heave in** the headline. — Virează parâma de prova. **Slack away** the spring. — Filează springul.\n• **Stop heaving.** — Stop virat. **Make fast.** — Voltează. **Let go.** — Largă.\n\n**Rapoarte** — parâma + **is / are** + unde este sau cum este:\n• The headline **is ashore**. — Parâma de prova e la mal. Two headlines **are fast**. — Două parâme de prova sunt voltate.\n• Distanța: **Ten metres to the berth.** — Zece metri până la dană.\n\n**Repetă ordinul** înainte să-l execuți, ca puntea să știe că ai auzit corect:\nPuntea: „Stop heaving.” — Prova: „Stop heaving.”"
+   },
+   "examples": [
+    "Heave in the headline slowly.",
+    "Slack away the spring.",
+    "Stop heaving. Make fast.",
+    "Two headlines are fast.",
+    "Ten metres to the berth."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Выбирай продольный потихоньку.",
+     "ua": "Вибирай продольний потихеньку.",
+     "pl": "Wybieraj cumę dziobową powoli.",
+     "ro": "Virează parâma de prova încet."
+    },
+    {
+     "ru": "Трави шпринг.",
+     "ua": "Трав шпринг.",
+     "pl": "Luzuj szpring.",
+     "ro": "Filează springul."
+    },
+    {
+     "ru": "Стоп выбирать. Закрепить.",
+     "ua": "Стоп вибирати. Закріпити.",
+     "pl": "Stop wybierania. Obłożyć.",
+     "ro": "Stop virat. Voltează."
+    },
+    {
+     "ru": "Два продольных закреплены.",
+     "ua": "Два продольні закріплені.",
+     "pl": "Dwie cumy dziobowe obłożone.",
+     "ro": "Două parâme de prova sunt voltate."
+    },
+    {
+     "ru": "До причала десять метров.",
+     "ua": "До причалу десять метрів.",
+     "pl": "Dziesięć metrów do nabrzeża.",
+     "ro": "Zece metri până la dană."
+    }
+   ]
+  },
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "winch",
+    "options": [
+     "wench",
+     "wings",
+     "witch",
+     "winch"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "bollard",
+    "options": [
+     "bollard",
+     "ballot",
+     "collar",
+     "bullet"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Fifteen metres to the berth.",
+    "options": [
+     "50 m to the berth",
+     "15 m to the berth",
+     "16 m to the berth",
+     "5 m to the berth"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Two headlines and one spring.",
+    "options": [
+     "3 headlines",
+     "1 headline + 2 springs",
+     "2 headlines + 1 spring",
+     "2 springs + 1 stern line"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "gap",
+    "q": "___ in the headline slowly.",
+    "options": [
+     "Make",
+     "Heave",
+     "Let",
+     "Slack"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Heave in = pull the line in.",
+     "ru": "Heave in — выбирать трос.",
+     "ua": "Heave in — вибирати трос.",
+     "pl": "Heave in — wybierać linę.",
+     "ro": "Heave in — a vira parâma."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Everybody stand ___ of the snap-back zone.",
+    "options": [
+     "off",
+     "clear",
+     "away",
+     "out"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Stand clear of = keep away from.",
+     "ru": "Stand clear of — держаться подальше от.",
+     "ua": "Stand clear of — триматися подалі від.",
+     "pl": "Stand clear of — trzymać się z dala od.",
+     "ro": "Stand clear of — stai departe de."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Stop heaving and make the headlines ___.",
+    "options": [
+     "tight",
+     "quick",
+     "fast",
+     "strong"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Make fast = fix the line so it holds.",
+     "ru": "Make fast — закрепить трос.",
+     "ua": "Make fast — закріпити трос.",
+     "pl": "Make fast — obłożyć linę.",
+     "ro": "Make fast — a volta parâma."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The spring is too tight. ___ away a little.",
+    "options": [
+     "Stop",
+     "Heave",
+     "Make",
+     "Slack"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Too tight: give more length — slack away.",
+     "ru": "Слишком туго — потрави: slack away.",
+     "ua": "Надто туго — потрав: slack away.",
+     "pl": "Za ciasno — poluzuj: slack away.",
+     "ro": "Prea întinsă — filează: slack away."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "of",
+     "stand clear",
+     "the snap-back zone"
+    ],
+    "answer": "stand clear of the snap-back zone",
+    "hint": {
+     "en": "Stand clear of the snap-back zone.",
+     "ru": "Выйти из зоны отдачи троса.",
+     "ua": "Вийти із зони віддачі троса.",
+     "pl": "Z dala od strefy odbicia liny.",
+     "ro": "Ieșiți din zona de recul."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "ashore",
+     "send",
+     "the heaving line"
+    ],
+    "answer": "send the heaving line ashore",
+    "hint": {
+     "en": "Send the heaving line ashore.",
+     "ru": "Подай бросательный на берег.",
+     "ua": "Подай кидальний на берег.",
+     "pl": "Podaj rzutkę na ląd.",
+     "ro": "Trimite bandula la mal."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "The light line you throw ashore first is the ___.",
+    "options": [
+     "stern line",
+     "headline",
+     "heaving line",
+     "spring"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "The heaving line carries the heavy mooring line ashore.",
+     "ru": "Бросательный конец передаёт тяжёлый швартов на берег.",
+     "ua": "Кидальний кінець передає важкий швартов на берег.",
+     "pl": "Rzutka przenosi ciężką cumę na ląd.",
+     "ro": "Bandula duce parâma grea la mal."
+    }
+   },
+   {
+    "q": "Where can a broken line hit you?",
+    "options": [
+     "In the snap-back zone",
+     "Only near the bollard",
+     "Nowhere, lines don't break",
+     "Only on the quay"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A parting line whips back with great force.",
+     "ru": "Лопнувший трос хлещет назад с огромной силой.",
+     "ua": "Трос, що лопнув, б'є назад з величезною силою.",
+     "pl": "Zerwana lina odbija z ogromną siłą.",
+     "ro": "O parâmă ruptă revine cu forță uriașă."
+    }
+   },
+   {
+    "q": "\"Slack away\" means:",
+    "options": [
+     "cut the line",
+     "fix the line",
+     "pull the line in",
+     "give the line more length"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Slack away = let the line go out.",
+     "ru": "Slack away — травить.",
+     "ua": "Slack away — травити.",
+     "pl": "Slack away — luzować.",
+     "ro": "Slack away — a fila."
+    }
+   },
+   {
+    "q": "A short thick post on the quay for mooring lines is a ___.",
+    "options": [
+     "winch",
+     "bollard",
+     "stopper",
+     "fairlead"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Lines go on the bollard.",
+     "ru": "Швартов кладут на пал (кнехт).",
+     "ua": "Швартов кладуть на пал (кнехт).",
+     "pl": "Cumę zakłada się na poler.",
+     "ro": "Parâma se pune pe babă."
+    }
+   },
+   {
+    "q": "The guide at the ship's side that the line goes through is a ___.",
+    "options": [
+     "heaving line",
+     "winch",
+     "bollard",
+     "fairlead"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "The fairlead guides the line over the side.",
+     "ru": "Клюз (киповая планка) направляет трос за борт.",
+     "ua": "Клюз (кіпова планка) спрямовує трос за борт.",
+     "pl": "Przewłoka prowadzi linę za burtę.",
+     "ro": "Nara ghidează parâma peste bord."
+    }
+   },
+   {
+    "q": "Bridge: \"Stop heaving.\" What do you say first?",
+    "options": [
+     "\"Yes, sir, maybe.\"",
+     "\"Heave in.\"",
+     "\"OK.\"",
+     "\"Stop heaving.\""
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Repeat the order back, then do it.",
+     "ru": "Сначала повторите приказ, потом выполняйте.",
+     "ua": "Спочатку повторіть наказ, потім виконуйте.",
+     "pl": "Najpierw powtórz komendę, potem ją wykonaj.",
+     "ro": "Întâi repeți ordinul, apoi îl execuți."
+    }
+   },
+   {
+    "q": "A line that stops the ship moving forward or aft along the berth is a ___.",
+    "options": [
+     "spring",
+     "heaving line",
+     "headline",
+     "bight"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Springs run along the ship's side and stop fore-and-aft movement.",
+     "ru": "Шпринги идут вдоль борта и держат судно от продольного смещения.",
+     "ua": "Шпринги йдуть уздовж борту й тримають судно від поздовжнього зміщення.",
+     "pl": "Szpringi biegną wzdłuż burty i trzymają statek przed przesuwaniem.",
+     "ro": "Springurile merg de-a lungul bordului și opresc deplasarea înainte-înapoi."
+    }
+   },
+   {
+    "q": "Bridge: \"Report the distance to the berth.\" The best answer is:",
+    "options": [
+     "\"Yes, the berth.\"",
+     "\"Heave in.\"",
+     "\"Five metres to the berth.\"",
+     "\"The headline is fast.\""
+    ],
+    "correct": 2,
+    "why": {
+     "en": "A distance report gives metres.",
+     "ru": "Доклад о расстоянии — в метрах.",
+     "ua": "Доповідь про відстань — у метрах.",
+     "pl": "Meldunek o odległości podaje metry.",
+     "ro": "Raportul de distanță dă metri."
+    }
+   }
+  ]
+ }
+}

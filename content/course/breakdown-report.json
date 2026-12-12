@@ -1,0 +1,967 @@
+{
+ "slug": "breakdown-report",
+ "module": 8,
+ "position": 1,
+ "free": false,
+ "track": "engine",
+ "audience": "officers",
+ "title": {
+  "en": "Reporting a breakdown to the Chief Engineer and the bridge",
+  "ru": "Доклад о неисправности Chief Engineer и на мостик",
+  "ua": "Доповідь про несправність Chief Engineer і на місток",
+  "pl": "Meldunek o awarii do Chief Engineera i na mostek",
+  "ro": "Raportarea unei avarii către Chief Engineer și pe punte"
+ },
+ "summary": {
+  "en": "A main engine slowdown at night: what happened, the cause, what was done and when full speed is back — told the way an engineer reports it.",
+  "ru": "Slowdown главного двигателя ночью: что случилось, причина, что сделано и когда будет полный ход — так, как докладывает механик.",
+  "ua": "Slowdown головного двигуна вночі: що сталося, причина, що зроблено і коли буде повний хід — так, як доповідає механік.",
+  "pl": "Nocny slowdown silnika głównego: co się stało, przyczyna, co zrobiono i kiedy wróci pełna prędkość — tak, jak melduje mechanik.",
+  "ro": "Un slowdown al motorului principal noaptea: ce s-a întâmplat, cauza, ce s-a făcut și când revine viteza maximă — așa cum raportează un mecanic."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 12 words for a machinery fault: slowdown, jacket cooling water, thermostatic valve, stuck, cooler…",
+    "follow a night call from the Second Engineer to the Chief Engineer, and the Chief's report to the bridge",
+    "report a fault with the passive: was reduced, has been informed, will be repaired"
+   ],
+   "ru": [
+    "выучите 12 слов для доклада о неисправности: slowdown, jacket cooling water, thermostatic valve, stuck, cooler…",
+    "поймёте на слух ночной звонок Second Engineer к Chief Engineer и доклад Chief Engineer на мостик",
+    "научитесь докладывать о неисправности с пассивом: was reduced, has been informed, will be repaired"
+   ],
+   "ua": [
+    "вивчите 12 слів для доповіді про несправність: slowdown, jacket cooling water, thermostatic valve, stuck, cooler…",
+    "зрозумієте на слух нічний дзвінок Second Engineer до Chief Engineer і доповідь Chief Engineer на місток",
+    "навчитеся доповідати про несправність із пасивом: was reduced, has been informed, will be repaired"
+   ],
+   "pl": [
+    "poznasz 12 słów do meldunku o awarii: slowdown, jacket cooling water, thermostatic valve, stuck, cooler…",
+    "zrozumiesz ze słuchu nocny telefon Second Engineera do Chief Engineera i meldunek Chiefa na mostek",
+    "nauczysz się meldować o awarii stroną bierną: was reduced, has been informed, will be repaired"
+   ],
+   "ro": [
+    "învățați 12 cuvinte pentru raportul de avarie: slowdown, jacket cooling water, thermostatic valve, stuck, cooler…",
+    "înțelegeți după ureche apelul de noapte al Second Engineer către Chief Engineer și raportul Chief-ului pe punte",
+    "raportați o avarie cu diateza pasivă: was reduced, has been informed, will be repaired"
+   ]
+  },
+  "words": [
+   {
+    "w": "slowdown",
+    "ipa": "/ˈsləʊdaʊn/",
+    "cyr": "сло́удаун",
+    "tr": {
+     "en": "an automatic reduction of main engine power by the safety system",
+     "ru": "автоматическое снижение нагрузки (slowdown) главного двигателя",
+     "ua": "автоматичне зниження навантаження (slowdown) головного двигуна",
+     "pl": "automatyczne zmniejszenie obrotów (slowdown) silnika głównego",
+     "ro": "reducerea automată a turației (slowdown) motorului principal"
+    },
+    "ex": "The main engine went into slowdown at oh two fifteen.",
+    "forms": [
+     "slowdown"
+    ],
+    "exTr": {
+     "ru": "Главный двигатель ушёл в slowdown в 02:15.",
+     "ua": "Головний двигун пішов у slowdown о 02:15.",
+     "pl": "Silnik główny przeszedł w slowdown o 02:15.",
+     "ro": "Motorul principal a intrat în slowdown la 02:15."
+    }
+   },
+   {
+    "w": "jacket cooling water",
+    "ipa": "/ˈdʒækɪt ˈkuːlɪŋ ˈwɔːtə/",
+    "cyr": "джэ́кит ку́:лин уо́:тэ",
+    "tr": {
+     "en": "fresh water that cools the cylinder jackets of the engine",
+     "ru": "пресная вода охлаждения цилиндров (зарубашечная)",
+     "ua": "прісна вода охолодження циліндрів (зарубашкова)",
+     "pl": "woda chłodząca cylindry (płaszczowa)",
+     "ro": "apa de răcire a cămășilor cilindrilor"
+    },
+    "ex": "Check the jacket cooling water temperature.",
+    "forms": [
+     "jacket",
+     "cooling"
+    ],
+    "exTr": {
+     "ru": "Проверь температуру зарубашечной воды.",
+     "ua": "Перевір температуру зарубашкової води.",
+     "pl": "Sprawdź temperaturę wody płaszczowej.",
+     "ro": "Verifică temperatura apei de răcire a cămășilor."
+    }
+   },
+   {
+    "w": "temperature",
+    "ipa": "/ˈtemprətʃə/",
+    "cyr": "тэ́мпрэчэ",
+    "tr": {
+     "en": "how hot something is",
+     "ru": "температура",
+     "ua": "температура",
+     "pl": "temperatura",
+     "ro": "temperatură"
+    },
+    "ex": "The temperature rose to ninety-two degrees.",
+    "forms": [
+     "temperature",
+     "temperatures"
+    ],
+    "exTr": {
+     "ru": "Температура поднялась до девяноста двух градусов.",
+     "ua": "Температура піднялася до дев'яноста двох градусів.",
+     "pl": "Temperatura wzrosła do dziewięćdziesięciu dwóch stopni.",
+     "ro": "Temperatura a crescut la nouăzeci și două de grade."
+    }
+   },
+   {
+    "w": "rpm",
+    "ipa": "/ˌɑː piː ˈem/",
+    "cyr": "а: пи эм",
+    "tr": {
+     "en": "revolutions per minute: how fast the engine turns",
+     "ru": "обороты в минуту",
+     "ua": "оберти за хвилину",
+     "pl": "obroty na minutę",
+     "ro": "rotații pe minut"
+    },
+    "ex": "We are running at sixty rpm.",
+    "forms": [
+     "rpm"
+    ],
+    "exTr": {
+     "ru": "Идём на шестидесяти оборотах.",
+     "ua": "Ідемо на шістдесяти обертах.",
+     "pl": "Idziemy na sześćdziesięciu obrotach.",
+     "ro": "Mergem la șaizeci de rotații pe minut."
+    }
+   },
+   {
+    "w": "reduce",
+    "ipa": "/rɪˈdjuːs/",
+    "cyr": "ридью́:с",
+    "tr": {
+     "en": "to make less",
+     "ru": "снизить, уменьшить",
+     "ua": "знизити, зменшити",
+     "pl": "zmniejszyć",
+     "ro": "a reduce"
+    },
+    "ex": "The rpm was reduced to sixty automatically.",
+    "forms": [
+     "reduce",
+     "reduced",
+     "reducing",
+     "reduction"
+    ],
+    "exTr": {
+     "ru": "Обороты были автоматически снижены до шестидесяти.",
+     "ua": "Оберти були автоматично знижені до шістдесяти.",
+     "pl": "Obroty zostały automatycznie zmniejszone do sześćdziesięciu.",
+     "ro": "Turația a fost redusă automat la șaizeci."
+    }
+   },
+   {
+    "w": "cause",
+    "ipa": "/kɔːz/",
+    "cyr": "ко:з",
+    "tr": {
+     "en": "the reason something happened; to make it happen",
+     "ru": "причина; вызвать",
+     "ua": "причина; спричинити",
+     "pl": "przyczyna; spowodować",
+     "ro": "cauză; a cauza"
+    },
+    "ex": "The slowdown was caused by a stuck valve.",
+    "forms": [
+     "cause",
+     "caused",
+     "causes"
+    ],
+    "exTr": {
+     "ru": "Slowdown был вызван заклинившим клапаном.",
+     "ua": "Slowdown був спричинений заклиненим клапаном.",
+     "pl": "Slowdown spowodował zablokowany zawór.",
+     "ro": "Slowdown-ul a fost cauzat de o valvă blocată."
+    }
+   },
+   {
+    "w": "thermostatic valve",
+    "ipa": "/ˌθɜːməˈstætɪk vælv/",
+    "cyr": "сё:мэстэ́тик вэлв",
+    "tr": {
+     "en": "a valve that sends water through the cooler or past it to keep the temperature steady",
+     "ru": "терморегулирующий клапан",
+     "ua": "терморегулюючий клапан",
+     "pl": "zawór termostatyczny",
+     "ro": "valvă termostatică"
+    },
+    "ex": "I think the thermostatic valve is stuck.",
+    "forms": [
+     "thermostatic",
+     "valve",
+     "valves"
+    ],
+    "exTr": {
+     "ru": "Думаю, заклинило терморегулирующий клапан.",
+     "ua": "Думаю, заклинило терморегулюючий клапан.",
+     "pl": "Myślę, że zawór termostatyczny się zablokował.",
+     "ro": "Cred că valva termostatică e blocată."
+    }
+   },
+   {
+    "w": "stuck",
+    "ipa": "/stʌk/",
+    "cyr": "стак",
+    "tr": {
+     "en": "not able to move",
+     "ru": "заклинило, застрял",
+     "ua": "заклинило, застряг",
+     "pl": "zablokowany, zakleszczony",
+     "ro": "blocat, înțepenit"
+    },
+    "ex": "The valve is stuck in the closed position.",
+    "forms": [
+     "stuck"
+    ],
+    "exTr": {
+     "ru": "Клапан заклинило в закрытом положении.",
+     "ua": "Клапан заклинило в закритому положенні.",
+     "pl": "Zawór zablokował się w pozycji zamkniętej.",
+     "ro": "Valva e blocată în poziția închis."
+    }
+   },
+   {
+    "w": "manual",
+    "ipa": "/ˈmænjuəl/",
+    "cyr": "мэ́ньюэл",
+    "tr": {
+     "en": "worked by hand, not automatically",
+     "ru": "ручной (режим)",
+     "ua": "ручний (режим)",
+     "pl": "ręczny (tryb)",
+     "ro": "manual"
+    },
+    "ex": "I have put the valve on manual.",
+    "forms": [
+     "manual",
+     "manually"
+    ],
+    "exTr": {
+     "ru": "Я перевёл клапан на ручное управление.",
+     "ua": "Я перевів клапан на ручне керування.",
+     "pl": "Przełączyłem zawór na ręczny.",
+     "ro": "Am trecut valva pe manual."
+    }
+   },
+   {
+    "w": "cooler",
+    "ipa": "/ˈkuːlə/",
+    "cyr": "ку́:лэ",
+    "tr": {
+     "en": "a heat exchanger where sea water cools the engine's fresh water",
+     "ru": "охладитель",
+     "ua": "охолоджувач",
+     "pl": "chłodnica",
+     "ro": "răcitor"
+    },
+    "ex": "The jacket water is not passing through the cooler.",
+    "forms": [
+     "cooler",
+     "coolers"
+    ],
+    "exTr": {
+     "ru": "Зарубашечная вода не проходит через охладитель.",
+     "ua": "Зарубашкова вода не проходить через охолоджувач.",
+     "pl": "Woda płaszczowa nie przechodzi przez chłodnicę.",
+     "ro": "Apa de răcire nu trece prin răcitor."
+    }
+   },
+   {
+    "w": "repair",
+    "ipa": "/rɪˈpeə/",
+    "cyr": "рипэ́э",
+    "tr": {
+     "en": "to fix something broken; the fixing",
+     "ru": "ремонт; отремонтировать",
+     "ua": "ремонт; відремонтувати",
+     "pl": "naprawa; naprawić",
+     "ro": "reparație; a repara"
+    },
+    "ex": "The valve will be repaired in port.",
+    "forms": [
+     "repair",
+     "repaired",
+     "repairs",
+     "repairing"
+    ],
+    "exTr": {
+     "ru": "Клапан отремонтируют в порту.",
+     "ua": "Клапан відремонтують у порту.",
+     "pl": "Zawór zostanie naprawiony w porcie.",
+     "ro": "Valva va fi reparată în port."
+    }
+   },
+   {
+    "w": "estimate",
+    "ipa": "/ˈestɪmət/",
+    "cyr": "э́стимэт",
+    "tr": {
+     "en": "your best guess of a time or number",
+     "ru": "оценка, расчёт (примерно)",
+     "ua": "оцінка, розрахунок (приблизно)",
+     "pl": "szacunek",
+     "ro": "estimare"
+    },
+    "ex": "My estimate is full speed at oh three thirty.",
+    "forms": [
+     "estimate",
+     "estimated"
+    ],
+    "exTr": {
+     "ru": "По моей оценке, полный ход — в 03:30.",
+     "ua": "За моєю оцінкою, повний хід — о 03:30.",
+     "pl": "Szacuję pełną prędkość na 03:30.",
+     "ro": "Estimez viteza maximă la 03:30."
+    }
+   }
+  ],
+  "dialogue": {
+   "title": {
+    "en": "A slowdown at night",
+    "ru": "Slowdown ночью",
+    "ua": "Slowdown уночі",
+    "pl": "Slowdown w nocy",
+    "ro": "Slowdown noaptea"
+   },
+   "scene": {
+    "en": "At 0215 the main engine goes into slowdown. The Second Engineer wakes the Chief Engineer, who then reports to the Third Officer on the bridge.",
+    "ru": "В 02:15 главный двигатель уходит в slowdown. Second Engineer будит Chief Engineer, а тот докладывает на мостик Third Officer.",
+    "ua": "О 02:15 головний двигун іде в slowdown. Second Engineer будить Chief Engineer, а той доповідає на місток Third Officer.",
+    "pl": "O 02:15 silnik główny przechodzi w slowdown. Second Engineer budzi Chief Engineera, który melduje Third Officerowi na mostku.",
+    "ro": "La 02:15 motorul principal intră în slowdown. Second Engineer îl trezește pe Chief Engineer, care raportează apoi pe punte către Third Officer."
+   },
+   "lines": [
+    {
+     "speaker": "Second Engineer",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Chief, this is the Second Engineer. Sorry to wake you. We have a problem with the main engine."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Go ahead. What happened?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "At oh two fifteen the high temperature alarm sounded on the jacket cooling water. The temperature rose to ninety-two degrees, and the main engine went into slowdown."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Ninety-two. What is the rpm now?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "The rpm was reduced from ninety-five to sixty automatically. The bridge has been informed."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Do you know the cause?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "I think the thermostatic valve is stuck. The sea water side is normal, but the jacket water is not passing through the cooler."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "I have put the valve on manual and opened it by hand. The temperature is coming down. Eighty-five degrees now."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Good. Keep it on manual and watch it closely. Don't increase the rpm yet."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Understood. There is a spare valve in the store, so the repair can be done in port."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Agreed. I'm coming down. I'll call the bridge."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Bridge, Chief Engineer. The slowdown was caused by a stuck thermostatic valve on the jacket cooling water. The valve is on manual now. We will run at sixty rpm for thirty minutes, then increase slowly to ninety-five."
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "filipino",
+     "gender": "female",
+     "text": "Chief, bridge. Sixty rpm for thirty minutes, then increase to ninety-five. I'll tell the Master. What is your estimate for full speed?"
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "About oh three thirty. The valve will be repaired in port."
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "filipino",
+     "gender": "female",
+     "text": "Full speed at about oh three thirty. Thank you, Chief."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Chief, это Second Engineer. Извините, что разбудил. У нас проблема с главным двигателем.",
+     "ua": "Chief, це Second Engineer. Вибачте, що розбудив. У нас проблема з головним двигуном.",
+     "pl": "Chief, tu Second Engineer. Przepraszam, że budzę. Mamy problem z silnikiem głównym.",
+     "ro": "Chief, aici Second Engineer. Scuze că vă trezesc. Avem o problemă cu motorul principal."
+    },
+    {
+     "ru": "Слушаю. Что случилось?",
+     "ua": "Слухаю. Що сталося?",
+     "pl": "Słucham. Co się stało?",
+     "ro": "Spune. Ce s-a întâmplat?"
+    },
+    {
+     "ru": "В 02:15 сработала сигнализация высокой температуры зарубашечной воды. Температура поднялась до девяноста двух градусов, и главный двигатель ушёл в slowdown.",
+     "ua": "О 02:15 спрацювала сигналізація високої температури зарубашкової води. Температура піднялася до дев'яноста двох градусів, і головний двигун пішов у slowdown.",
+     "pl": "O 02:15 zadziałał alarm wysokiej temperatury wody płaszczowej. Temperatura wzrosła do dziewięćdziesięciu dwóch stopni i silnik główny przeszedł w slowdown.",
+     "ro": "La 02:15 a sunat alarma de temperatură mare la apa de răcire a cămășilor. Temperatura a urcat la nouăzeci și două de grade și motorul principal a intrat în slowdown."
+    },
+    {
+     "ru": "Девяносто два. Какие сейчас обороты?",
+     "ua": "Дев'яносто два. Які зараз оберти?",
+     "pl": "Dziewięćdziesiąt dwa. Jakie są teraz obroty?",
+     "ro": "Nouăzeci și două. Ce turație avem acum?"
+    },
+    {
+     "ru": "Обороты автоматически снижены с девяноста пяти до шестидесяти. Мостик предупреждён.",
+     "ua": "Оберти автоматично знижені з дев'яноста п'яти до шістдесяти. Місток попереджено.",
+     "pl": "Obroty automatycznie zmniejszone z dziewięćdziesięciu pięciu do sześćdziesięciu. Mostek został poinformowany.",
+     "ro": "Turația a fost redusă automat de la nouăzeci și cinci la șaizeci. Puntea a fost anunțată."
+    },
+    {
+     "ru": "Причину знаете?",
+     "ua": "Причину знаєте?",
+     "pl": "Znasz przyczynę?",
+     "ro": "Știi cauza?"
+    },
+    {
+     "ru": "Думаю, заклинило терморегулирующий клапан. Со стороны забортной воды всё нормально, а зарубашечная вода не проходит через охладитель.",
+     "ua": "Думаю, заклинило терморегулюючий клапан. З боку забортної води все нормально, а зарубашкова вода не проходить через охолоджувач.",
+     "pl": "Myślę, że zawór termostatyczny się zablokował. Po stronie wody zaburtowej wszystko w normie, ale woda płaszczowa nie przechodzi przez chłodnicę.",
+     "ro": "Cred că valva termostatică e blocată. Pe partea de apă de mare totul e normal, dar apa de răcire nu trece prin răcitor."
+    },
+    {
+     "ru": "Я перевёл клапан на ручное и открыл его вручную. Температура падает. Сейчас восемьдесят пять градусов.",
+     "ua": "Я перевів клапан на ручне й відкрив його вручну. Температура падає. Зараз вісімдесят п'ять градусів.",
+     "pl": "Przełączyłem zawór na ręczny i otworzyłem go ręcznie. Temperatura spada. Teraz osiemdziesiąt pięć stopni.",
+     "ro": "Am trecut valva pe manual și am deschis-o de mână. Temperatura scade. Acum optzeci și cinci de grade."
+    },
+    {
+     "ru": "Хорошо. Держи на ручном и внимательно следи. Обороты пока не поднимай.",
+     "ua": "Добре. Тримай на ручному й уважно стеж. Оберти поки не піднімай.",
+     "pl": "Dobrze. Trzymaj na ręcznym i uważnie pilnuj. Na razie nie zwiększaj obrotów.",
+     "ro": "Bine. Ține-o pe manual și urmărește-o atent. Nu crește încă turația."
+    },
+    {
+     "ru": "Понял. На складе есть запасной клапан, так что ремонт можно сделать в порту.",
+     "ua": "Зрозумів. На складі є запасний клапан, тож ремонт можна зробити в порту.",
+     "pl": "Zrozumiałem. W magazynie jest zapasowy zawór, więc naprawę można zrobić w porcie.",
+     "ro": "Am înțeles. În magazie e o valvă de rezervă, deci reparația se poate face în port."
+    },
+    {
+     "ru": "Согласен. Спускаюсь. Позвоню на мостик.",
+     "ua": "Згоден. Спускаюся. Зателефоную на місток.",
+     "pl": "Zgoda. Schodzę. Zadzwonię na mostek.",
+     "ro": "De acord. Cobor. Sun pe punte."
+    },
+    {
+     "ru": "Мостик, Chief Engineer. Slowdown был вызван заклинившим терморегулирующим клапаном зарубашечной воды. Клапан сейчас на ручном. Тридцать минут идём на шестидесяти оборотах, потом плавно поднимаем до девяноста пяти.",
+     "ua": "Місток, Chief Engineer. Slowdown був спричинений заклиненим терморегулюючим клапаном зарубашкової води. Клапан зараз на ручному. Тридцять хвилин ідемо на шістдесяти обертах, потім плавно піднімаємо до дев'яноста п'яти.",
+     "pl": "Mostek, Chief Engineer. Slowdown spowodował zablokowany zawór termostatyczny wody płaszczowej. Zawór jest teraz na ręcznym. Przez trzydzieści minut idziemy na sześćdziesięciu obrotach, potem powoli zwiększamy do dziewięćdziesięciu pięciu.",
+     "ro": "Puntea, Chief Engineer. Slowdown-ul a fost cauzat de o valvă termostatică blocată la apa de răcire a cămășilor. Valva e acum pe manual. Mergem treizeci de minute la șaizeci de rotații, apoi creștem încet la nouăzeci și cinci."
+    },
+    {
+     "ru": "Chief, мостик. Шестьдесят оборотов тридцать минут, потом до девяноста пяти. Доложу Master. Когда, по вашей оценке, будет полный ход?",
+     "ua": "Chief, місток. Шістдесят обертів тридцять хвилин, потім до дев'яноста п'яти. Доповім Master. Коли, за вашою оцінкою, буде повний хід?",
+     "pl": "Chief, mostek. Sześćdziesiąt obrotów przez trzydzieści minut, potem do dziewięćdziesięciu pięciu. Przekażę Masterowi. Kiedy szacujesz pełną prędkość?",
+     "ro": "Chief, puntea. Șaizeci de rotații timp de treizeci de minute, apoi la nouăzeci și cinci. Îl anunț pe Master. Cât estimați până la viteză maximă?"
+    },
+    {
+     "ru": "Около 03:30. Клапан отремонтируем в порту.",
+     "ua": "Близько 03:30. Клапан відремонтуємо в порту.",
+     "pl": "Około 03:30. Zawór naprawimy w porcie.",
+     "ro": "În jur de 03:30. Valva va fi reparată în port."
+    },
+    {
+     "ru": "Полный ход около 03:30. Спасибо, Chief.",
+     "ua": "Повний хід близько 03:30. Дякую, Chief.",
+     "pl": "Pełna prędkość około 03:30. Dziękuję, Chief.",
+     "ro": "Viteză maximă în jur de 03:30. Mulțumesc, Chief."
+    }
+   ],
+   "questions": [
+    {
+     "q": "When did the alarm sound?",
+     "options": [
+      "At 0250",
+      "At 0205",
+      "At 0330",
+      "At 0215"
+     ],
+     "correct": 3
+    },
+    {
+     "q": "How high did the temperature rise?",
+     "options": [
+      "92 degrees",
+      "95 degrees",
+      "82 degrees",
+      "85 degrees"
+     ],
+     "correct": 0
+    },
+    {
+     "q": "What was the rpm reduced to?",
+     "options": [
+      "60",
+      "16",
+      "95",
+      "65"
+     ],
+     "correct": 0
+    },
+    {
+     "q": "What does the Second Engineer think is the cause?",
+     "options": [
+      "A leaking cooler",
+      "Low fuel pressure",
+      "A stuck thermostatic valve",
+      "A broken sea water pump"
+     ],
+     "correct": 2
+    },
+    {
+     "q": "What has he done about it?",
+     "options": [
+      "Called the Master",
+      "Put the valve on manual and opened it by hand",
+      "Stopped the main engine",
+      "Changed the valve"
+     ],
+     "correct": 1
+    },
+    {
+     "q": "When does the Chief Engineer expect full speed?",
+     "options": [
+      "In port",
+      "About 0330",
+      "At 0215",
+      "About 0500"
+     ],
+     "correct": 1
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "The passive in a fault report",
+    "ru": "Пассив в докладе о неисправности",
+    "ua": "Пасив у доповіді про несправність",
+    "pl": "Strona bierna w meldunku o awarii",
+    "ro": "Diateza pasivă în raportul de avarie"
+   },
+   "body": {
+    "en": "In a fault report the machine and what happened matter more than who did it. That is the **passive**: be + past participle.\n\n**Past** — was / were + past participle:\n• The rpm **was reduced** to sixty.\n• The slowdown **was caused by** a stuck valve. (**by** names the cause)\n\n**Just done, the result now** — has / have been + past participle:\n• The bridge **has been informed**.\n\n**Future or possible** — will be / can be + past participle:\n• The valve **will be repaired** in port.\n• The repair **can be done** at sea.\n\nThe active is fine too when the person matters: \"I **have put** the valve on manual.\" ",
+    "ru": "В докладе о неисправности важнее механизм и что с ним случилось, а не кто это сделал. Для этого есть **пассив**: be + третья форма.\n\n**Прошлое** — was / were + третья форма:\n• The rpm **was reduced** to sixty. — Обороты были снижены до шестидесяти.\n• The slowdown **was caused by** a stuck valve. — Slowdown был вызван заклинившим клапаном. (**by** называет причину)\n\n**Только что, результат сейчас** — has / have been + третья форма:\n• The bridge **has been informed**. — Мостик предупреждён.\n\n**Будущее или возможное** — will be / can be + третья форма:\n• The valve **will be repaired** in port. — Клапан отремонтируют в порту.\n• The repair **can be done** at sea. — Ремонт можно сделать в море.\n\nАктивный залог тоже уместен, когда важен человек: «I **have put** the valve on manual.» — Я перевёл клапан на ручное.",
+    "ua": "У доповіді про несправність важливіші механізм і що з ним сталося, а не хто це зробив. Для цього є **пасив**: be + третя форма.\n\n**Минуле** — was / were + третя форма:\n• The rpm **was reduced** to sixty. — Оберти були знижені до шістдесяти.\n• The slowdown **was caused by** a stuck valve. — Slowdown був спричинений заклиненим клапаном. (**by** називає причину)\n\n**Щойно, результат зараз** — has / have been + третя форма:\n• The bridge **has been informed**. — Місток попереджено.\n\n**Майбутнє або можливе** — will be / can be + третя форма:\n• The valve **will be repaired** in port. — Клапан відремонтують у порту.\n• The repair **can be done** at sea. — Ремонт можна зробити в морі.\n\nАктивний стан теж доречний, коли важлива людина: «I **have put** the valve on manual.» — Я перевів клапан на ручне.",
+    "pl": "W meldunku o awarii ważniejsze jest urządzenie i co się z nim stało niż to, kto coś zrobił. Do tego służy **strona bierna**: be + trzecia forma.\n\n**Przeszłość** — was / were + trzecia forma:\n• The rpm **was reduced** to sixty. — Obroty zostały zmniejszone do sześćdziesięciu.\n• The slowdown **was caused by** a stuck valve. — Slowdown spowodował zablokowany zawór. (**by** wskazuje przyczynę)\n\n**Właśnie zrobione, wynik teraz** — has / have been + trzecia forma:\n• The bridge **has been informed**. — Mostek został poinformowany.\n\n**Przyszłość lub możliwość** — will be / can be + trzecia forma:\n• The valve **will be repaired** in port. — Zawór zostanie naprawiony w porcie.\n• The repair **can be done** at sea. — Naprawę można zrobić na morzu.\n\nStrona czynna też pasuje, gdy liczy się osoba: „I **have put** the valve on manual.” — Przełączyłem zawór na ręczny.",
+    "ro": "Într-un raport de avarie contează mașina și ce s-a întâmplat cu ea, nu cine a făcut-o. Pentru asta e **diateza pasivă**: be + forma a treia.\n\n**Trecut** — was / were + forma a treia:\n• The rpm **was reduced** to sixty. — Turația a fost redusă la șaizeci.\n• The slowdown **was caused by** a stuck valve. — Slowdown-ul a fost cauzat de o valvă blocată. (**by** numește cauza)\n\n**Tocmai făcut, rezultatul acum** — has / have been + forma a treia:\n• The bridge **has been informed**. — Puntea a fost anunțată.\n\n**Viitor sau posibil** — will be / can be + forma a treia:\n• The valve **will be repaired** in port. — Valva va fi reparată în port.\n• The repair **can be done** at sea. — Reparația se poate face pe mare.\n\nDiateza activă e bună și ea când contează persoana: „I **have put** the valve on manual.” — Am trecut valva pe manual."
+   },
+   "examples": [
+    "The rpm was reduced to sixty.",
+    "The slowdown was caused by a stuck valve.",
+    "The bridge has been informed.",
+    "The valve will be repaired in port.",
+    "The repair can be done at sea."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Обороты были снижены до шестидесяти.",
+     "ua": "Оберти були знижені до шістдесяти.",
+     "pl": "Obroty zostały zmniejszone do sześćdziesięciu.",
+     "ro": "Turația a fost redusă la șaizeci."
+    },
+    {
+     "ru": "Slowdown был вызван заклинившим клапаном.",
+     "ua": "Slowdown був спричинений заклиненим клапаном.",
+     "pl": "Slowdown spowodował zablokowany zawór.",
+     "ro": "Slowdown-ul a fost cauzat de o valvă blocată."
+    },
+    {
+     "ru": "Мостик предупреждён.",
+     "ua": "Місток попереджено.",
+     "pl": "Mostek został poinformowany.",
+     "ro": "Puntea a fost anunțată."
+    },
+    {
+     "ru": "Клапан отремонтируют в порту.",
+     "ua": "Клапан відремонтують у порту.",
+     "pl": "Zawór zostanie naprawiony w porcie.",
+     "ro": "Valva va fi reparată în port."
+    },
+    {
+     "ru": "Ремонт можно сделать в море.",
+     "ua": "Ремонт можна зробити в морі.",
+     "pl": "Naprawę można zrobić na morzu.",
+     "ro": "Reparația se poate face pe mare."
+    }
+   ]
+  },
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "cooler",
+    "options": [
+     "cooler",
+     "colour",
+     "collar",
+     "cooper"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "stuck",
+    "options": [
+     "struck",
+     "stock",
+     "stack",
+     "stuck"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "The temperature rose to ninety-two degrees.",
+    "options": [
+     "29 °C",
+     "92.5 °C",
+     "92 °C",
+     "82 °C"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose the figures you heard",
+     "ru": "Послушайте и выберите цифры, которые прозвучали",
+     "ua": "Послухайте й виберіть цифри, які прозвучали",
+     "pl": "Posłuchaj i wybierz liczby, które usłyszałeś",
+     "ro": "Ascultați și alegeți cifrele auzite"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Reduced from ninety-five to sixty rpm.",
+    "options": [
+     "95 → 16 rpm",
+     "59 → 60 rpm",
+     "90 → 65 rpm",
+     "95 → 60 rpm"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose the figures you heard",
+     "ru": "Послушайте и выберите цифры, которые прозвучали",
+     "ua": "Послухайте й виберіть цифри, які прозвучали",
+     "pl": "Posłuchaj i wybierz liczby, które usłyszałeś",
+     "ro": "Ascultați și alegeți cifrele auzite"
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The slowdown was ___ by a stuck valve.",
+    "options": [
+     "causes",
+     "caused",
+     "causing",
+     "cause"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Passive: was + past participle (caused).",
+     "ru": "Пассив: was + третья форма (caused).",
+     "ua": "Пасив: was + третя форма (caused).",
+     "pl": "Strona bierna: was + trzecia forma (caused).",
+     "ro": "Pasiv: was + forma a treia (caused)."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The bridge ___ been informed.",
+    "options": [
+     "has",
+     "was",
+     "is",
+     "have"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "The bridge is one: has been.",
+     "ru": "Bridge — один: has been.",
+     "ua": "Bridge — один: has been.",
+     "pl": "Bridge — jeden: has been.",
+     "ro": "Bridge — unul: has been."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The valve will ___ repaired in port.",
+    "options": [
+     "been",
+     "be",
+     "being",
+     "is"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "will be + past participle.",
+     "ru": "will be + третья форма.",
+     "ua": "will be + третя форма.",
+     "pl": "will be + trzecia forma.",
+     "ro": "will be + forma a treia."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "I have put the valve on ___ and opened it by hand.",
+    "options": [
+     "automatic",
+     "standby",
+     "remote",
+     "manual"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "By hand = manual.",
+     "ru": "Вручную — manual.",
+     "ua": "Вручну — manual.",
+     "pl": "Ręcznie — manual.",
+     "ro": "De mână — manual."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "was caused",
+     "the slowdown",
+     "a stuck valve",
+     "by"
+    ],
+    "answer": "the slowdown was caused by a stuck valve",
+    "hint": {
+     "en": "The slowdown was caused by a stuck valve.",
+     "ru": "Slowdown был вызван заклинившим клапаном.",
+     "ua": "Slowdown був спричинений заклиненим клапаном.",
+     "pl": "Slowdown spowodował zablokowany zawór.",
+     "ro": "Slowdown-ul a fost cauzat de o valvă blocată."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "in port",
+     "be repaired",
+     "the valve",
+     "will"
+    ],
+    "answer": "the valve will be repaired in port",
+    "hint": {
+     "en": "The valve will be repaired in port.",
+     "ru": "Клапан отремонтируют в порту.",
+     "ua": "Клапан відремонтують у порту.",
+     "pl": "Zawór zostanie naprawiony w porcie.",
+     "ro": "Valva va fi reparată în port."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Number two generator ___ at oh one hundred because of low lube oil pressure.",
+    "options": [
+     "tripped",
+     "has tripped",
+     "trips",
+     "is tripped by"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A time is given: Past Simple. Trip = stop suddenly by the safety system.",
+     "ru": "Названо время — Past Simple. Trip — аварийная остановка защитой.",
+     "ua": "Названо час — Past Simple. Trip — аварійна зупинка захистом.",
+     "pl": "Podana godzina — Past Simple. Trip — zadziałanie zabezpieczenia.",
+     "ro": "E dată ora — Past Simple. Trip — oprirea de către protecție."
+    }
+   },
+   {
+    "q": "An automatic reduction of main engine power by the safety system is a ___.",
+    "options": [
+     "blackout",
+     "shutdown",
+     "standby",
+     "slowdown"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Slowdown reduces power; shutdown stops the engine.",
+     "ru": "Slowdown снижает нагрузку; shutdown останавливает двигатель.",
+     "ua": "Slowdown знижує навантаження; shutdown зупиняє двигун.",
+     "pl": "Slowdown zmniejsza moc; shutdown zatrzymuje silnik.",
+     "ro": "Slowdown reduce puterea; shutdown oprește motorul."
+    }
+   },
+   {
+    "q": "Choose the correct passive sentence:",
+    "options": [
+     "The pump stopped by the engineer at oh two hundred.",
+     "The pump has stopped at oh two hundred.",
+     "The pump was stopped at oh two hundred.",
+     "The pump was stop at oh two hundred."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "was + past participle (stopped).",
+     "ru": "was + третья форма (stopped).",
+     "ua": "was + третя форма (stopped).",
+     "pl": "was + trzecia forma (stopped).",
+     "ro": "was + forma a treia (stopped)."
+    }
+   },
+   {
+    "q": "The heat exchanger where sea water cools fresh water is the ___.",
+    "options": [
+     "purifier",
+     "boiler",
+     "separator",
+     "cooler"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "The cooler.",
+     "ru": "Охладитель — cooler.",
+     "ua": "Охолоджувач — cooler.",
+     "pl": "Chłodnica — cooler.",
+     "ro": "Răcitorul — cooler."
+    }
+   },
+   {
+    "q": "\"Rpm\" means:",
+    "options": [
+     "rotation power meter",
+     "rate of pressure",
+     "reduction per mile",
+     "revolutions per minute"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Revolutions per minute.",
+     "ru": "Обороты в минуту.",
+     "ua": "Оберти за хвилину.",
+     "pl": "Obroty na minutę.",
+     "ro": "Rotații pe minut."
+    }
+   },
+   {
+    "q": "A valve that cannot move is ___.",
+    "options": [
+     "leaking",
+     "isolated",
+     "stuck",
+     "manual"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Stuck = not able to move.",
+     "ru": "Stuck — заклинило.",
+     "ua": "Stuck — заклинило.",
+     "pl": "Stuck — zablokowany.",
+     "ro": "Stuck — blocat."
+    }
+   },
+   {
+    "q": "Bridge: \"What is your estimate for full speed?\" The best answer is:",
+    "options": [
+     "\"Yes, full speed.\"",
+     "\"Sixty rpm.\"",
+     "\"About oh three thirty.\"",
+     "\"The valve is stuck.\""
+    ],
+    "correct": 2,
+    "why": {
+     "en": "An estimate of time needs a time.",
+     "ru": "Оценка времени — это время.",
+     "ua": "Оцінка часу — це час.",
+     "pl": "Szacunek czasu to godzina.",
+     "ro": "O estimare de timp e o oră."
+    }
+   },
+   {
+    "q": "Who must the engineer on watch inform when the main engine slows down?",
+    "options": [
+     "The bridge and the Chief Engineer",
+     "The agent ashore",
+     "Nobody, it is automatic",
+     "Only the Chief Cook"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "The bridge needs to know the ship's speed has changed; the Chief Engineer must know of any serious fault.",
+     "ru": "Мостик должен знать, что скорость изменилась; Chief Engineer — о любой серьёзной неисправности.",
+     "ua": "Місток має знати, що швидкість змінилася; Chief Engineer — про будь-яку серйозну несправність.",
+     "pl": "Mostek musi wiedzieć o zmianie prędkości, a Chief Engineer o każdej poważnej awarii.",
+     "ro": "Puntea trebuie să știe că viteza s-a schimbat; Chief Engineer — despre orice avarie serioasă."
+    }
+   }
+  ]
+ }
+}
