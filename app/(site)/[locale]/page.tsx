@@ -4,6 +4,7 @@ import { getSignupPulse } from "@/lib/signupPulse";
 import { getHomeReach } from "@/lib/homeReach";
 import { newsExcerpt, newsReadMins } from "@/lib/newsText";
 import HomeClient, { type DbVacancy, type DbNews } from "./HomeClient";
+import { homeTestCopy } from "@/lib/homeTestCopy";
 import { PARTNER_BLOCK_DAYS, PARTNER_BLOCK_MAX } from "@/lib/partners";
 
 
@@ -116,6 +117,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       signups={signups}
       liveVacancies={live.error ? null : live.count}
       reach={reach}
+      testCopy={homeTestCopy(locale)}
       // Read from `revalidate` itself, so the strip's "updates every N minutes"
       // cannot drift from the interval the page is actually cached for.
       refreshMinutes={revalidate / 60}

@@ -15,6 +15,8 @@ import PartnerBlock from "@/components/PartnerBlock";
 import RankFilter from "@/components/RankFilter";
 import SignupPulse from "@/components/SignupPulse";
 import EuropeFlags from "@/components/EuropeFlags";
+import HomeTestPrep from "@/components/HomeTestPrep";
+import type { HomeTestCopy } from "@/lib/homeTestCopy";
 import type { HomeReach } from "@/lib/homeReach";
 import { heroReachLine } from "@/lib/heroReachCopy";
 import type { SignupPulse as Pulse } from "@/lib/signupPulse";
@@ -85,6 +87,7 @@ export default function HomeClient({
   refreshMinutes,
   liveVacancies,
   reach,
+  testCopy,
 }: {
   initialVacancies: DbVacancy[];
   /** "SeaJobs Partners" — verified companies' freshest vacancies; may be empty. */
@@ -98,6 +101,8 @@ export default function HomeClient({
   liveVacancies: number | null;
   /** Companies with live vacancies and the European share; null when the count failed. */
   reach: HomeReach | null;
+  /** "Check your knowledge" block, in the reader's language (lib/homeTestCopy.ts). */
+  testCopy: HomeTestCopy;
 }) {
   const { lang } = useLang();
   const tiles = HOME_SERVICE_TILES[lang] ?? HOME_SERVICE_TILES.en;
@@ -224,6 +229,9 @@ export default function HomeClient({
             </p>
 
             <EuropeFlags lang={lang} title={t.hero_flags} />
+
+            {/* Marlins and CES practice, in plain sight above the signup strip. */}
+            <HomeTestPrep copy={testCopy} />
 
             {/* Seafarers who joined today — shown on phones too, where it is
                 most of what a first-time visitor sees above the fold. */}
