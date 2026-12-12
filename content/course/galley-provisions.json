@@ -1,0 +1,2171 @@
+{
+ "slug": "galley-provisions",
+ "module": 9,
+ "position": 1,
+ "free": false,
+ "track": "galley",
+ "audience": "all",
+ "title": {
+  "en": "Provisions and stores: ordering and checking",
+  "ru": "Провизия и снабжение: заказ и приёмка",
+  "ua": "Провізія й постачання: замовлення та приймання",
+  "pl": "Prowiant i zapasy: zamawianie i odbiór",
+  "ro": "Provizii și aprovizionare: comanda și recepția"
+ },
+ "summary": {
+  "en": "Planning thirty days of food for the crew and checking the delivery at the gangway: quantities and units, halal and allergies, temperatures, expiry dates and what the MLC asks.",
+  "ru": "Планируем провизию на тридцать дней и принимаем поставку у трапа: количества и единицы, халяль и аллергии, температуры, сроки годности и требования MLC.",
+  "ua": "Плануємо провізію на тридцять днів і приймаємо поставку біля трапа: кількості й одиниці, халяль і алергії, температури, терміни придатності й вимоги MLC.",
+  "pl": "Planujemy prowiant na trzydzieści dni i odbieramy dostawę przy trapie: ilości i jednostki, halal i alergie, temperatury, daty ważności i wymagania MLC.",
+  "ro": "Planificăm hrana pe treizeci de zile și recepționăm livrarea la scară: cantități și unități, halal și alergii, temperaturi, date de expirare și cerințele MLC."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for provisions: delivery note, quantity, frozen, cold room, expiry date, first in first out…",
+    "know what the MLC says about food, how to plan an order, check a delivery and store food safely",
+    "follow an order meeting and a delivery check at the gangway by ear",
+    "use how much and how many, and report a problem with a delivery"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз о провизии: delivery note, quantity, frozen, cold room, expiry date, first in first out…",
+    "узнаете, что MLC говорит о питании, как планировать заказ, принимать поставку и правильно хранить продукты",
+    "поймёте на слух обсуждение заказа и приёмку поставки у трапа",
+    "научитесь пользоваться how much и how many и сообщать о проблеме с поставкой"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз про провізію: delivery note, quantity, frozen, cold room, expiry date, first in first out…",
+    "дізнаєтеся, що MLC каже про харчування, як планувати замовлення, приймати поставку й правильно зберігати продукти",
+    "зрозумієте на слух обговорення замовлення та приймання поставки біля трапа",
+    "навчитеся користуватися how much і how many та повідомляти про проблему з поставкою"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów o prowiancie: delivery note, quantity, frozen, cold room, expiry date, first in first out…",
+    "dowiesz się, co MLC mówi o wyżywieniu, jak planować zamówienie, odbierać dostawę i bezpiecznie przechowywać żywność",
+    "zrozumiesz ze słuchu ustalanie zamówienia i odbiór dostawy przy trapie",
+    "nauczysz się używać how much i how many i zgłaszać problem z dostawą"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii despre provizii: delivery note, quantity, frozen, cold room, expiry date, first in first out…",
+    "aflați ce spune MLC despre hrană, cum planificați o comandă, recepționați o livrare și depozitați corect alimentele",
+    "înțelegeți după ureche discuția despre comandă și recepția livrării la scară",
+    "folosiți how much și how many și raportați o problemă cu livrarea"
+   ]
+  },
+  "words": [
+   {
+    "w": "provisions",
+    "ipa": "/prəˈvɪʒnz/",
+    "cyr": "прэви́жнз",
+    "tr": {
+     "en": "food for the crew",
+     "ru": "провизия",
+     "ua": "провізія",
+     "pl": "prowiant",
+     "ro": "provizii"
+    },
+    "ex": "We take provisions in Rotterdam.",
+    "exTr": {
+     "ru": "Провизию берём в Роттердаме.",
+     "ua": "Провізію беремо в Роттердамі.",
+     "pl": "Prowiant bierzemy w Rotterdamie.",
+     "ro": "Luăm provizii la Rotterdam."
+    },
+    "forms": [
+     "provisions",
+     "provision"
+    ]
+   },
+   {
+    "w": "stores",
+    "ipa": "/stɔːz/",
+    "cyr": "сто:з",
+    "tr": {
+     "en": "supplies kept on board; also the rooms where they are kept",
+     "ru": "запасы, снабжение; кладовые",
+     "ua": "запаси, постачання; комори",
+     "pl": "zapasy; magazyny",
+     "ro": "provizii, magazii"
+    },
+    "ex": "The stores are delivered by truck.",
+    "exTr": {
+     "ru": "Снабжение привозят на грузовике.",
+     "ua": "Постачання привозять вантажівкою.",
+     "pl": "Zapasy przywozi ciężarówka.",
+     "ro": "Proviziile vin cu camionul."
+    },
+    "forms": [
+     "stores"
+    ]
+   },
+   {
+    "w": "order",
+    "ipa": "/ˈɔːdə/",
+    "cyr": "о́:дэ",
+    "tr": {
+     "en": "a list of what you want to buy; to ask for it",
+     "ru": "заказ; заказать",
+     "ua": "замовлення; замовити",
+     "pl": "zamówienie; zamówić",
+     "ro": "comandă; a comanda"
+    },
+    "ex": "Send the provisions order to the agent by Friday.",
+    "exTr": {
+     "ru": "Отправь заказ на провизию агенту до пятницы.",
+     "ua": "Надішли замовлення на провізію агентові до п'ятниці.",
+     "pl": "Wyślij zamówienie na prowiant do agenta do piątku.",
+     "ro": "Trimite comanda de provizii agentului până vineri."
+    },
+    "forms": [
+     "order",
+     "orders",
+     "ordered",
+     "ordering"
+    ]
+   },
+   {
+    "w": "ship chandler",
+    "ipa": "/ˈʃɪp ˌtʃɑːndlə/",
+    "cyr": "шип ча́:ндлэ",
+    "tr": {
+     "en": "the company that supplies ships with food and stores",
+     "ru": "шипчандлер (судовой поставщик)",
+     "ua": "шипчандлер (судновий постачальник)",
+     "pl": "shipchandler (dostawca statkowy)",
+     "ro": "ship chandler (furnizor naval)"
+    },
+    "ex": "The ship chandler will deliver at ten o'clock.",
+    "exTr": {
+     "ru": "Шипчандлер привезёт в десять.",
+     "ua": "Шипчандлер привезе о десятій.",
+     "pl": "Shipchandler dostarczy o dziesiątej.",
+     "ro": "Furnizorul livrează la ora zece."
+    },
+    "forms": [
+     "chandler",
+     "chandlers"
+    ]
+   },
+   {
+    "w": "delivery",
+    "ipa": "/dɪˈlɪvəri/",
+    "cyr": "дили́вэри",
+    "tr": {
+     "en": "bringing goods to the ship; the goods brought",
+     "ru": "доставка, поставка",
+     "ua": "доставка, постачання",
+     "pl": "dostawa",
+     "ro": "livrare"
+    },
+    "ex": "Check every delivery before you sign.",
+    "exTr": {
+     "ru": "Проверяй каждую поставку, прежде чем расписаться.",
+     "ua": "Перевіряй кожну поставку, перш ніж розписатися.",
+     "pl": "Sprawdzaj każdą dostawę, zanim podpiszesz.",
+     "ro": "Verifică fiecare livrare înainte să semnezi."
+    },
+    "forms": [
+     "delivery",
+     "deliveries",
+     "deliver",
+     "delivered"
+    ]
+   },
+   {
+    "w": "delivery note",
+    "ipa": "/dɪˈlɪvəri nəʊt/",
+    "cyr": "дили́вэри ноут",
+    "tr": {
+     "en": "the paper that lists what was delivered; you sign it",
+     "ru": "накладная",
+     "ua": "накладна",
+     "pl": "dowód dostawy (WZ)",
+     "ro": "aviz de livrare"
+    },
+    "ex": "Write the missing items on the delivery note.",
+    "exTr": {
+     "ru": "Впиши недостающее в накладную.",
+     "ua": "Впиши відсутнє в накладну.",
+     "pl": "Wpisz brakujące pozycje na dowodzie dostawy.",
+     "ro": "Notează ce lipsește pe avizul de livrare."
+    },
+    "forms": [
+     "note"
+    ]
+   },
+   {
+    "w": "quantity",
+    "ipa": "/ˈkwɒntəti/",
+    "cyr": "кво́нтэти",
+    "tr": {
+     "en": "how much or how many",
+     "ru": "количество",
+     "ua": "кількість",
+     "pl": "ilość",
+     "ro": "cantitate"
+    },
+    "ex": "The quantity is not correct.",
+    "exTr": {
+     "ru": "Количество неправильное.",
+     "ua": "Кількість неправильна.",
+     "pl": "Ilość się nie zgadza.",
+     "ro": "Cantitatea nu e corectă."
+    },
+    "forms": [
+     "quantity",
+     "quantities"
+    ]
+   },
+   {
+    "w": "kilogram",
+    "ipa": "/ˈkɪləɡræm/",
+    "cyr": "ки́лэгрэм",
+    "tr": {
+     "en": "1,000 grams (kg)",
+     "ru": "килограмм",
+     "ua": "кілограм",
+     "pl": "kilogram",
+     "ro": "kilogram"
+    },
+    "ex": "Twenty kilograms of rice, please.",
+    "exTr": {
+     "ru": "Двадцать килограммов риса, пожалуйста.",
+     "ua": "Двадцять кілограмів рису, будь ласка.",
+     "pl": "Dwadzieścia kilogramów ryżu, proszę.",
+     "ro": "Douăzeci de kilograme de orez, vă rog."
+    },
+    "forms": [
+     "kilogram",
+     "kilograms",
+     "kilo",
+     "kilos",
+     "kg"
+    ]
+   },
+   {
+    "w": "carton",
+    "ipa": "/ˈkɑːtn/",
+    "cyr": "ка́:тн",
+    "tr": {
+     "en": "a cardboard box",
+     "ru": "картонная коробка",
+     "ua": "картонна коробка",
+     "pl": "karton",
+     "ro": "cutie de carton"
+    },
+    "ex": "Two cartons of eggs are damaged.",
+    "exTr": {
+     "ru": "Две коробки яиц повреждены.",
+     "ua": "Дві коробки яєць пошкоджені.",
+     "pl": "Dwa kartony jajek są uszkodzone.",
+     "ro": "Două cutii de ouă sunt deteriorate."
+    },
+    "forms": [
+     "carton",
+     "cartons"
+    ]
+   },
+   {
+    "w": "tin",
+    "ipa": "/tɪn/",
+    "cyr": "тин",
+    "tr": {
+     "en": "a metal container of food (a can)",
+     "ru": "консервная банка",
+     "ua": "консервна банка",
+     "pl": "puszka",
+     "ro": "conservă"
+    },
+    "ex": "We have forty tins of tomatoes.",
+    "exTr": {
+     "ru": "У нас сорок банок томатов.",
+     "ua": "У нас сорок банок томатів.",
+     "pl": "Mamy czterdzieści puszek pomidorów.",
+     "ro": "Avem patruzeci de conserve de roșii."
+    },
+    "forms": [
+     "tin",
+     "tins",
+     "can",
+     "cans",
+     "tinned",
+     "canned"
+    ]
+   },
+   {
+    "w": "fresh",
+    "ipa": "/freʃ/",
+    "cyr": "фрэш",
+    "tr": {
+     "en": "not frozen or tinned; recently produced",
+     "ru": "свежий",
+     "ua": "свіжий",
+     "pl": "świeży",
+     "ro": "proaspăt"
+    },
+    "ex": "Fresh vegetables last about a week.",
+    "exTr": {
+     "ru": "Свежие овощи хранятся около недели.",
+     "ua": "Свіжі овочі зберігаються близько тижня.",
+     "pl": "Świeże warzywa wytrzymują około tygodnia.",
+     "ro": "Legumele proaspete țin cam o săptămână."
+    },
+    "forms": [
+     "fresh"
+    ]
+   },
+   {
+    "w": "frozen",
+    "ipa": "/ˈfrəʊzn/",
+    "cyr": "фро́узн",
+    "tr": {
+     "en": "kept below zero, hard with ice",
+     "ru": "замороженный",
+     "ua": "заморожений",
+     "pl": "mrożony",
+     "ro": "congelat"
+    },
+    "ex": "Frozen chicken must stay at minus eighteen or colder.",
+    "exTr": {
+     "ru": "Замороженная курица должна храниться при минус восемнадцати или холоднее.",
+     "ua": "Заморожена курка має зберігатися при мінус вісімнадцяти або холодніше.",
+     "pl": "Mrożony kurczak musi być w minus osiemnastu lub zimniej.",
+     "ro": "Puiul congelat trebuie ținut la minus optsprezece sau mai rece."
+    },
+    "forms": [
+     "frozen"
+    ]
+   },
+   {
+    "w": "dry store",
+    "ipa": "/ˈdraɪ stɔː/",
+    "cyr": "драй сто:",
+    "tr": {
+     "en": "the room for rice, flour, tins and other dry food",
+     "ru": "сухая провизионная кладовая",
+     "ua": "суха провізійна комора",
+     "pl": "magazyn suchy",
+     "ro": "magazia de alimente uscate"
+    },
+    "ex": "Put the flour in the dry store.",
+    "exTr": {
+     "ru": "Отнеси муку в сухую кладовую.",
+     "ua": "Віднеси борошно в суху комору.",
+     "pl": "Zanieś mąkę do magazynu suchego.",
+     "ro": "Pune făina în magazia uscată."
+    },
+    "forms": [
+     "dry"
+    ]
+   },
+   {
+    "w": "cold room",
+    "ipa": "/ˈkəʊld ruːm/",
+    "cyr": "коулд рум",
+    "tr": {
+     "en": "a chilled room for meat, fish, vegetables and dairy",
+     "ru": "холодильная камера",
+     "ua": "холодильна камера",
+     "pl": "chłodnia",
+     "ro": "cameră frigorifică"
+    },
+    "ex": "The cold room is at three degrees.",
+    "exTr": {
+     "ru": "В холодильной камере три градуса.",
+     "ua": "У холодильній камері три градуси.",
+     "pl": "W chłodni są trzy stopnie.",
+     "ro": "Camera frigorifică are trei grade."
+    },
+    "forms": [
+     "cold"
+    ]
+   },
+   {
+    "w": "freezer",
+    "ipa": "/ˈfriːzə/",
+    "cyr": "фри́:зэ",
+    "tr": {
+     "en": "the room or cabinet below zero for frozen food",
+     "ru": "морозильная камера",
+     "ua": "морозильна камера",
+     "pl": "zamrażarka (mroźnia)",
+     "ro": "congelator"
+    },
+    "ex": "Take the frozen meat straight to the freezer.",
+    "exTr": {
+     "ru": "Замороженное мясо сразу в морозилку.",
+     "ua": "Заморожене м'ясо одразу в морозилку.",
+     "pl": "Mrożone mięso od razu do zamrażarki.",
+     "ro": "Carnea congelată direct în congelator."
+    },
+    "forms": [
+     "freezer",
+     "freezers"
+    ]
+   },
+   {
+    "w": "expiry date",
+    "ipa": "/ɪkˈspaɪəri deɪt/",
+    "cyr": "икспа́йэри дэйт",
+    "tr": {
+     "en": "the last day the food may be used",
+     "ru": "срок годности",
+     "ua": "термін придатності",
+     "pl": "data ważności",
+     "ro": "data de expirare"
+    },
+    "ex": "Check the expiry date on every box.",
+    "exTr": {
+     "ru": "Проверяй срок годности на каждой коробке.",
+     "ua": "Перевіряй термін придатності на кожній коробці.",
+     "pl": "Sprawdzaj datę ważności na każdym opakowaniu.",
+     "ro": "Verifică data de expirare pe fiecare cutie."
+    },
+    "forms": [
+     "expiry",
+     "expired",
+     "expires"
+    ]
+   },
+   {
+    "w": "damaged",
+    "ipa": "/ˈdæmɪdʒd/",
+    "cyr": "дэ́миджд",
+    "tr": {
+     "en": "broken or harmed",
+     "ru": "повреждённый",
+     "ua": "пошкоджений",
+     "pl": "uszkodzony",
+     "ro": "deteriorat"
+    },
+    "ex": "Don't accept damaged cartons.",
+    "exTr": {
+     "ru": "Не принимай повреждённые коробки.",
+     "ua": "Не приймай пошкоджені коробки.",
+     "pl": "Nie przyjmuj uszkodzonych kartonów.",
+     "ro": "Nu accepta cutii deteriorate."
+    },
+    "forms": [
+     "damaged",
+     "damage"
+    ]
+   },
+   {
+    "w": "missing",
+    "ipa": "/ˈmɪsɪŋ/",
+    "cyr": "ми́син",
+    "tr": {
+     "en": "not there; not delivered",
+     "ru": "отсутствует, не хватает",
+     "ua": "бракує, відсутній",
+     "pl": "brakujący",
+     "ro": "lipsă"
+    },
+    "ex": "Two boxes of apples are missing.",
+    "exTr": {
+     "ru": "Не хватает двух ящиков яблок.",
+     "ua": "Бракує двох ящиків яблук.",
+     "pl": "Brakuje dwóch skrzynek jabłek.",
+     "ro": "Lipsesc două lăzi de mere."
+    },
+    "forms": [
+     "missing"
+    ]
+   },
+   {
+    "w": "stock",
+    "ipa": "/stɒk/",
+    "cyr": "сток",
+    "tr": {
+     "en": "the food you have on board now",
+     "ru": "запас, остатки",
+     "ua": "запас, залишки",
+     "pl": "zapas, stan",
+     "ro": "stoc"
+    },
+    "ex": "Count the stock before you write the order.",
+    "exTr": {
+     "ru": "Пересчитай остатки, прежде чем писать заказ.",
+     "ua": "Перелічи залишки, перш ніж писати замовлення.",
+     "pl": "Policz zapasy, zanim napiszesz zamówienie.",
+     "ro": "Numără stocul înainte să scrii comanda."
+    },
+    "forms": [
+     "stock"
+    ]
+   },
+   {
+    "w": "first in, first out",
+    "ipa": "/ˌfɜːst ˈɪn ˌfɜːst ˈaʊt/",
+    "cyr": "фё:ст ин фё:ст аут",
+    "tr": {
+     "en": "use the oldest food first (FIFO)",
+     "ru": "первым пришло — первым ушло (FIFO)",
+     "ua": "першим прийшло — першим пішло (FIFO)",
+     "pl": "pierwsze weszło, pierwsze wyszło (FIFO)",
+     "ro": "primul intrat, primul ieșit (FIFO)"
+    },
+    "ex": "Put the new tins behind the old ones: first in, first out.",
+    "exTr": {
+     "ru": "Ставь новые банки за старыми: первым пришло — первым ушло.",
+     "ua": "Став нові банки за старими: першим прийшло — першим пішло.",
+     "pl": "Stawiaj nowe puszki za starymi: pierwsze weszło, pierwsze wyszło.",
+     "ro": "Pune conservele noi în spatele celor vechi: primul intrat, primul ieșit."
+    },
+    "forms": [
+     "fifo"
+    ]
+   },
+   {
+    "w": "menu",
+    "ipa": "/ˈmenjuː/",
+    "cyr": "мэ́нью:",
+    "tr": {
+     "en": "the list of meals for the day or the week",
+     "ru": "меню",
+     "ua": "меню",
+     "pl": "jadłospis",
+     "ro": "meniu"
+    },
+    "ex": "I plan the menu for two weeks.",
+    "exTr": {
+     "ru": "Я планирую меню на две недели.",
+     "ua": "Я планую меню на два тижні.",
+     "pl": "Planuję jadłospis na dwa tygodnie.",
+     "ro": "Planific meniul pe două săptămâni."
+    },
+    "forms": [
+     "menu",
+     "menus"
+    ]
+   },
+   {
+    "w": "portion",
+    "ipa": "/ˈpɔːʃn/",
+    "cyr": "по́:шн",
+    "tr": {
+     "en": "the amount of food for one person",
+     "ru": "порция",
+     "ua": "порція",
+     "pl": "porcja",
+     "ro": "porție"
+    },
+    "ex": "One portion of meat is about two hundred grams.",
+    "exTr": {
+     "ru": "Порция мяса — около двухсот граммов.",
+     "ua": "Порція м'яса — близько двохсот грамів.",
+     "pl": "Porcja mięsa to około dwustu gramów.",
+     "ro": "O porție de carne are cam două sute de grame."
+    },
+    "forms": [
+     "portion",
+     "portions"
+    ]
+   },
+   {
+    "w": "allergy",
+    "ipa": "/ˈælədʒi/",
+    "cyr": "э́лэджи",
+    "tr": {
+     "en": "when a food makes a person ill",
+     "ru": "аллергия",
+     "ua": "алергія",
+     "pl": "alergia",
+     "ro": "alergie"
+    },
+    "ex": "The new Third Officer has a nut allergy.",
+    "exTr": {
+     "ru": "У нового Third Officer аллергия на орехи.",
+     "ua": "У нового Third Officer алергія на горіхи.",
+     "pl": "Nowy Third Officer ma alergię na orzechy.",
+     "ro": "Noul Third Officer are alergie la nuci."
+    },
+    "forms": [
+     "allergy",
+     "allergies",
+     "allergic"
+    ]
+   },
+   {
+    "w": "halal",
+    "ipa": "/həˈlɑːl/",
+    "cyr": "хэла́:л",
+    "tr": {
+     "en": "food allowed under Islamic law",
+     "ru": "халяль",
+     "ua": "халяль",
+     "pl": "halal",
+     "ro": "halal"
+    },
+    "ex": "Order halal chicken for the two Muslim crew members.",
+    "exTr": {
+     "ru": "Закажи халяльную курицу для двух членов экипажа-мусульман.",
+     "ua": "Замов халяльну курку для двох членів екіпажу-мусульман.",
+     "pl": "Zamów kurczaka halal dla dwóch muzułmańskich członków załogi.",
+     "ro": "Comandă pui halal pentru cei doi membri musulmani ai echipajului."
+    },
+    "forms": [
+     "halal"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "How many days is the order for?",
+    "tr": {
+     "ru": "На сколько дней заказ?",
+     "ua": "На скільки днів замовлення?",
+     "pl": "Na ile dni jest zamówienie?",
+     "ro": "Pentru câte zile e comanda?"
+    }
+   },
+   {
+    "en": "We have twenty crew for thirty days.",
+    "tr": {
+     "ru": "У нас двадцать человек экипажа на тридцать дней.",
+     "ua": "У нас двадцять осіб екіпажу на тридцять днів.",
+     "pl": "Mamy dwudziestu członków załogi na trzydzieści dni.",
+     "ro": "Avem douăzeci de oameni pentru treizeci de zile."
+    },
+    "note": {
+     "en": "Crew × days is the start of every order; the budget is usually per person per day.",
+     "ru": "Экипаж × дни — начало любого заказа; бюджет обычно считают на человека в день.",
+     "ua": "Екіпаж × дні — початок будь-якого замовлення; бюджет зазвичай рахують на людину на день.",
+     "pl": "Załoga × dni to początek każdego zamówienia; budżet liczy się zwykle na osobę dziennie.",
+     "ro": "Echipaj × zile e începutul oricărei comenzi; bugetul e de obicei pe persoană pe zi."
+    }
+   },
+   {
+    "en": "How much rice do we need?",
+    "tr": {
+     "ru": "Сколько риса нам нужно?",
+     "ua": "Скільки рису нам потрібно?",
+     "pl": "Ile ryżu potrzebujemy?",
+     "ro": "Cât orez ne trebuie?"
+    }
+   },
+   {
+    "en": "How many cartons of eggs are left?",
+    "tr": {
+     "ru": "Сколько коробок яиц осталось?",
+     "ua": "Скільки коробок яєць залишилося?",
+     "pl": "Ile kartonów jajek zostało?",
+     "ro": "Câte cutii de ouă au rămas?"
+    }
+   },
+   {
+    "en": "Please check the quantity and the expiry dates.",
+    "tr": {
+     "ru": "Пожалуйста, проверь количество и сроки годности.",
+     "ua": "Будь ласка, перевір кількість і терміни придатності.",
+     "pl": "Sprawdź ilość i daty ważności.",
+     "ro": "Verifică cantitatea și datele de expirare, te rog."
+    }
+   },
+   {
+    "en": "Two boxes of apples are missing.",
+    "tr": {
+     "ru": "Не хватает двух ящиков яблок.",
+     "ua": "Бракує двох ящиків яблук.",
+     "pl": "Brakuje dwóch skrzynek jabłek.",
+     "ro": "Lipsesc două lăzi de mere."
+    }
+   },
+   {
+    "en": "This carton is damaged. I can't accept it.",
+    "tr": {
+     "ru": "Эта коробка повреждена. Я не могу её принять.",
+     "ua": "Ця коробка пошкоджена. Я не можу її прийняти.",
+     "pl": "Ten karton jest uszkodzony. Nie mogę go przyjąć.",
+     "ro": "Cutia asta e deteriorată. N-o pot accepta."
+    },
+    "note": {
+     "en": "Say it before you sign. After the signature the damage is yours.",
+     "ru": "Говорите до подписи. После неё повреждение — ваша проблема.",
+     "ua": "Кажіть до підпису. Після нього пошкодження — ваша проблема.",
+     "pl": "Mów przed podpisem. Po nim szkoda jest twoja.",
+     "ro": "Spune-o înainte de semnătură. După ea, paguba e a ta."
+    }
+   },
+   {
+    "en": "The chicken is not frozen. It's minus five.",
+    "tr": {
+     "ru": "Курица не заморожена. Минус пять.",
+     "ua": "Курка не заморожена. Мінус п'ять.",
+     "pl": "Kurczak nie jest zamrożony. Ma minus pięć.",
+     "ro": "Puiul nu e congelat. Are minus cinci."
+    }
+   },
+   {
+    "en": "Please write it on the delivery note.",
+    "tr": {
+     "ru": "Пожалуйста, впишите это в накладную.",
+     "ua": "Будь ласка, впишіть це в накладну.",
+     "pl": "Proszę wpisać to na dowodzie dostawy.",
+     "ro": "Vă rog să scrieți asta pe avizul de livrare."
+    }
+   },
+   {
+    "en": "I'll sign with a remark.",
+    "tr": {
+     "ru": "Распишусь с замечанием.",
+     "ua": "Розпишуся із зауваженням.",
+     "pl": "Podpiszę z uwagą.",
+     "ro": "Semnez cu o mențiune."
+    }
+   },
+   {
+    "en": "Put the new stock behind the old: first in, first out.",
+    "tr": {
+     "ru": "Новое ставь за старым: первым пришло — первым ушло.",
+     "ua": "Нове став за старим: першим прийшло — першим пішло.",
+     "pl": "Nowy towar za starym: pierwsze weszło, pierwsze wyszło.",
+     "ro": "Stocul nou în spatele celui vechi: primul intrat, primul ieșit."
+    }
+   },
+   {
+    "en": "Does anybody have an allergy or a special diet?",
+    "tr": {
+     "ru": "У кого-нибудь есть аллергия или особая диета?",
+     "ua": "Чи має хтось алергію або особливу дієту?",
+     "pl": "Czy ktoś ma alergię lub specjalną dietę?",
+     "ro": "Are cineva vreo alergie sau o dietă specială?"
+    },
+    "note": {
+     "en": "Ask every new crew member. The MLC asks for food that respects religion and culture, and an allergy can be life-threatening.",
+     "ru": "Спрашивайте каждого нового члена экипажа. MLC требует учитывать религию и культуру, а аллергия бывает опасной для жизни.",
+     "ua": "Питайте кожного нового члена екіпажу. MLC вимагає враховувати релігію й культуру, а алергія буває небезпечною для життя.",
+     "pl": "Pytaj każdego nowego członka załogi. MLC wymaga szacunku dla religii i kultury, a alergia może zagrażać życiu.",
+     "ro": "Întreabă fiecare membru nou al echipajului. MLC cere respectarea religiei și culturii, iar o alergie poate pune viața în pericol."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Feeding the crew: what the MLC asks and how stores work",
+    "ru": "Как кормить экипаж: что требует MLC и как устроено снабжение",
+    "ua": "Як годувати екіпаж: що вимагає MLC і як влаштоване постачання",
+    "pl": "Wyżywienie załogi: czego wymaga MLC i jak działa zaopatrzenie",
+    "ro": "Hrănirea echipajului: ce cere MLC și cum funcționează aprovizionarea"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "What the MLC says about food",
+      "ru": "Что MLC говорит о питании",
+      "ua": "Що MLC каже про харчування",
+      "pl": "Co MLC mówi o wyżywieniu",
+      "ro": "Ce spune MLC despre hrană"
+     },
+     "body": {
+      "en": "**MLC 2006, Regulation 3.2**, sets the rules for food on board:\n• food and drinking water must be of good **quality**, **nutritional value** and **quantity** for the voyage\n• the menu must take into account the crew's **religious and cultural** practices\n• food is **free of charge** for seafarers while they are on board\n• the ship's **cook** must be trained and qualified for the job\n• the **Master**, or someone for him, makes **frequent, documented inspections** of the food and water supplies, the stores and the galley",
+      "ru": "**MLC 2006, правило 3.2**, задаёт правила питания на борту:\n• еда и питьевая вода должны быть хорошего **качества**, **питательной ценности** и в достаточном **количестве** на рейс\n• меню учитывает **религиозные и культурные** обычаи экипажа\n• питание для моряков на борту **бесплатное**\n• судовой **повар** должен быть обучен и иметь квалификацию\n• **Master** или его представитель проводит **регулярные проверки с записью**: провизия, вода, кладовые и камбуз",
+      "ua": "**MLC 2006, правило 3.2**, задає правила харчування на борту:\n• їжа й питна вода мають бути доброї **якості**, **поживної цінності** і в достатній **кількості** на рейс\n• меню враховує **релігійні й культурні** звичаї екіпажу\n• харчування для моряків на борту **безкоштовне**\n• судновий **кухар** має бути навчений і мати кваліфікацію\n• **Master** чи його представник проводить **регулярні перевірки із записом**: провізія, вода, комори й камбуз",
+      "pl": "**MLC 2006, prawidło 3.2**, ustala zasady wyżywienia na statku:\n• żywność i woda pitna mają mieć dobrą **jakość**, **wartość odżywczą** i wystarczającą **ilość** na podróż\n• jadłospis uwzględnia **religijne i kulturowe** zwyczaje załogi\n• wyżywienie na statku jest dla marynarzy **bezpłatne**\n• **kucharz** okrętowy musi być przeszkolony i mieć kwalifikacje\n• **Master** lub jego zastępca przeprowadza **częste, udokumentowane kontrole** zapasów żywności i wody, magazynów i kuchni",
+      "ro": "**MLC 2006, regula 3.2**, stabilește regulile pentru hrana de la bord:\n• hrana și apa potabilă trebuie să aibă **calitate**, **valoare nutritivă** și **cantitate** potrivite pentru voiaj\n• meniul ține cont de obiceiurile **religioase și culturale** ale echipajului\n• hrana e **gratuită** pentru navigatori cât sunt la bord\n• **bucătarul** navei trebuie să fie pregătit și calificat\n• **Master-ul** sau cineva din partea lui face **inspecții frecvente, documentate** ale proviziilor de hrană și apă, ale magaziilor și ale bucătăriei"
+     }
+    },
+    {
+     "h": {
+      "en": "Planning an order",
+      "ru": "Как планировать заказ",
+      "ua": "Як планувати замовлення",
+      "pl": "Planowanie zamówienia",
+      "ro": "Planificarea comenzii"
+     },
+     "body": {
+      "en": "• Start with **crew × days**: twenty people for thirty days is six hundred person-days.\n• Most companies give a **budget** per person per day; the order must stay inside it.\n• Plan the **menu** first — often a two- or three-week cycle — then turn it into quantities.\n• Count the **stock** on board and order only the difference.\n• Ask about **allergies** and **special diets**: halal, no pork, vegetarian, medical diets.\n• Plan where the ship can buy: fresh food may not be available, or may be expensive, in the next port.",
+      "ru": "• Начинайте с **экипаж × дни**: двадцать человек на тридцать дней — шестьсот человеко-дней.\n• Большинство компаний дают **бюджет** на человека в день; заказ должен в него укладываться.\n• Сначала **меню** — часто цикл на две-три недели — потом переводите его в количества.\n• Пересчитайте **остатки** на борту и заказывайте только разницу.\n• Спросите об **аллергиях** и **особых диетах**: халяль, без свинины, вегетарианская, лечебная.\n• Учтите, где можно купить: в следующем порту свежих продуктов может не быть или они дорогие.",
+      "ua": "• Починайте з **екіпаж × дні**: двадцять осіб на тридцять днів — шістсот людино-днів.\n• Більшість компаній дають **бюджет** на людину на день; замовлення має в нього вкладатися.\n• Спершу **меню** — часто цикл на два-три тижні — потім переводьте його в кількості.\n• Перелічіть **залишки** на борту й замовляйте лише різницю.\n• Спитайте про **алергії** й **особливі дієти**: халяль, без свинини, вегетаріанська, лікувальна.\n• Врахуйте, де можна купити: у наступному порту свіжих продуктів може не бути або вони дорогі.",
+      "pl": "• Zacznij od **załoga × dni**: dwadzieścia osób na trzydzieści dni to sześćset osobodni.\n• Większość armatorów daje **budżet** na osobę dziennie; zamówienie musi się w nim zmieścić.\n• Najpierw **jadłospis** — często cykl dwu- lub trzytygodniowy — potem przelicz go na ilości.\n• Policz **zapasy** na statku i zamawiaj tylko różnicę.\n• Zapytaj o **alergie** i **specjalne diety**: halal, bez wieprzowiny, wegetariańska, lecznicza.\n• Pomyśl, gdzie można kupić: w następnym porcie świeżej żywności może nie być albo będzie droga.",
+      "ro": "• Începe cu **echipaj × zile**: douăzeci de oameni pentru treizeci de zile înseamnă șase sute de zile-om.\n• Majoritatea companiilor dau un **buget** pe persoană pe zi; comanda trebuie să se încadreze.\n• Întâi **meniul** — adesea un ciclu de două-trei săptămâni — apoi îl transformi în cantități.\n• Numără **stocul** de la bord și comandă doar diferența.\n• Întreabă de **alergii** și **diete speciale**: halal, fără porc, vegetarian, diete medicale.\n• Gândește-te unde se poate cumpăra: în portul următor s-ar putea să nu fie alimente proaspete sau să fie scumpe."
+     }
+    },
+    {
+     "h": {
+      "en": "Units and containers",
+      "ru": "Единицы и упаковка",
+      "ua": "Одиниці й пакування",
+      "pl": "Jednostki i opakowania",
+      "ro": "Unități și ambalaje"
+     },
+     "body": {
+      "en": "Orders are written in units the supplier understands:\n• weight: **kilograms** (kg) — rice, meat, vegetables\n• volume: **litres** — milk, oil, juice\n• pieces in a container: a **carton** of eggs (often 360 eggs in a case), a **tin** of tomatoes, a **box** of apples, a **bag** of flour, a **bottle** of sauce\n\nSay the container **and** the size: \"twenty bags of rice, ten kilograms each\", not just \"twenty rice\".",
+      "ru": "Заказы пишут в единицах, понятных поставщику:\n• вес — **килограммы** (kg): рис, мясо, овощи\n• объём — **литры**: молоко, масло, сок\n• штуки в упаковке: **коробка (carton)** яиц (часто 360 штук в ящике), **банка (tin)** томатов, **ящик (box)** яблок, **мешок (bag)** муки, **бутылка (bottle)** соуса\n\nНазывайте упаковку **и** размер: «twenty bags of rice, ten kilograms each», а не просто «twenty rice».",
+      "ua": "Замовлення пишуть в одиницях, зрозумілих постачальнику:\n• вага — **кілограми** (kg): рис, м'ясо, овочі\n• об'єм — **літри**: молоко, олія, сік\n• штуки в упаковці: **коробка (carton)** яєць (часто 360 штук у ящику), **банка (tin)** томатів, **ящик (box)** яблук, **мішок (bag)** борошна, **пляшка (bottle)** соусу\n\nНазивайте упаковку **й** розмір: «twenty bags of rice, ten kilograms each», а не просто «twenty rice».",
+      "pl": "Zamówienia pisze się w jednostkach zrozumiałych dla dostawcy:\n• waga: **kilogramy** (kg) — ryż, mięso, warzywa\n• objętość: **litry** — mleko, olej, sok\n• sztuki w opakowaniu: **karton** jajek (często 360 sztuk w skrzynce), **puszka** pomidorów, **skrzynka** jabłek, **worek** mąki, **butelka** sosu\n\nPodawaj opakowanie **i** rozmiar: „twenty bags of rice, ten kilograms each”, nie samo „twenty rice”.",
+      "ro": "Comenzile se scriu în unități pe care furnizorul le înțelege:\n• greutate: **kilograme** (kg) — orez, carne, legume\n• volum: **litri** — lapte, ulei, suc\n• bucăți într-un ambalaj: o **cutie** de ouă (des 360 de ouă într-o ladă), o **conservă** de roșii, o **ladă** de mere, un **sac** de făină, o **sticlă** de sos\n\nSpune ambalajul **și** mărimea: „twenty bags of rice, ten kilograms each”, nu doar „twenty rice”."
+     }
+    },
+    {
+     "h": {
+      "en": "Checking a delivery",
+      "ru": "Как принимать поставку",
+      "ua": "Як приймати поставку",
+      "pl": "Odbiór dostawy",
+      "ro": "Recepția unei livrări"
+     },
+     "body": {
+      "en": "Check **before you sign** the delivery note:\n• **count** every item against the order and the note; weigh meat and vegetables if in doubt\n• **temperature**: chilled food should arrive cold (usually 0–5 °C); frozen food at **−18 °C or colder**. Use a probe thermometer.\n• **expiry dates**: refuse food that expires before you can use it\n• **damage**: wet or crushed cartons, broken eggs, swollen or dented tins\n• anything wrong goes **on the delivery note** as a remark, and the driver signs it too\n\nThen take frozen and chilled food to the freezer and cold room **at once**.",
+      "ru": "Проверяйте **до подписи** накладной:\n• **пересчитайте** каждую позицию по заказу и накладной; мясо и овощи при сомнении взвесьте\n• **температура**: охлаждённое должно прийти холодным (обычно 0–5 °C), замороженное — **−18 °C или холоднее**. Пользуйтесь щуп-термометром.\n• **сроки годности**: не принимайте то, что истечёт раньше, чем вы успеете использовать\n• **повреждения**: мокрые или смятые коробки, битые яйца, вздутые или мятые банки\n• всё неправильное — **в накладную** замечанием, и водитель тоже расписывается\n\nПотом замороженное и охлаждённое **сразу** в морозилку и холодильную камеру.",
+      "ua": "Перевіряйте **до підпису** накладної:\n• **перелічіть** кожну позицію за замовленням і накладною; м'ясо й овочі в разі сумніву зважте\n• **температура**: охолоджене має прийти холодним (зазвичай 0–5 °C), заморожене — **−18 °C або холодніше**. Користуйтеся щуп-термометром.\n• **терміни придатності**: не приймайте те, що спливе раніше, ніж ви встигнете використати\n• **пошкодження**: мокрі чи зім'яті коробки, биті яйця, здуті чи пом'яті банки\n• усе неправильне — **в накладну** зауваженням, і водій теж розписується\n\nПотім заморожене й охолоджене **одразу** в морозилку та холодильну камеру.",
+      "pl": "Sprawdzaj **przed podpisaniem** dowodu dostawy:\n• **policz** każdą pozycję według zamówienia i dokumentu; mięso i warzywa w razie wątpliwości zważ\n• **temperatura**: schłodzone powinno przyjść zimne (zwykle 0–5 °C), mrożone — w **−18 °C lub zimniej**. Używaj termometru szpilkowego.\n• **daty ważności**: nie przyjmuj tego, co wygaśnie, zanim zdążysz zużyć\n• **uszkodzenia**: mokre lub zgniecione kartony, stłuczone jajka, wzdęte lub wgniecione puszki\n• każdą nieprawidłowość wpisz **na dowodzie dostawy** jako uwagę, a kierowca też ją podpisuje\n\nPotem mrożonki i towar schłodzony **od razu** do zamrażarki i chłodni.",
+      "ro": "Verifică **înainte să semnezi** avizul:\n• **numără** fiecare articol după comandă și aviz; carnea și legumele, la îndoială, le cântărești\n• **temperatura**: produsele refrigerate trebuie să vină reci (de obicei 0–5 °C), cele congelate la **−18 °C sau mai rece**. Folosește un termometru cu sondă.\n• **datele de expirare**: refuză ce expiră înainte să apuci să folosești\n• **deteriorări**: cutii ude sau strivite, ouă sparte, conserve umflate sau lovite\n• orice problemă se trece **pe aviz** ca mențiune, iar șoferul o semnează și el\n\nApoi produsele congelate și refrigerate merg **imediat** în congelator și în camera frigorifică."
+     },
+     "tip": {
+      "en": "A swollen tin is never used, even if the date is good — throw it away.",
+      "ru": "Вздутую банку не используют никогда, даже если срок в порядке, — выбросьте её.",
+      "ua": "Здуту банку не використовують ніколи, навіть якщо термін у порядку, — викиньте її.",
+      "pl": "Wzdętej puszki nigdy się nie używa, nawet gdy data jest dobra — wyrzuć ją.",
+      "ro": "O conservă umflată nu se folosește niciodată, chiar dacă data e bună — arunc-o."
+     }
+    },
+    {
+     "h": {
+      "en": "Storing it right",
+      "ru": "Как правильно хранить",
+      "ua": "Як правильно зберігати",
+      "pl": "Właściwe przechowywanie",
+      "ro": "Depozitarea corectă"
+     },
+     "body": {
+      "en": "• **Dry store**: cool, dry, clean, food off the floor on shelves; flour and rice in closed containers against pests.\n• **Cold room**: raw meat and fish **below** cooked food and vegetables, so nothing drips onto ready food.\n• **Freezer**: at −18 °C or colder; never refreeze food that has thawed.\n• **First in, first out**: new stock goes behind the old; label opened food with the date.\n• Check and **record** the temperatures of the cold room and freezer every day.\n• Secure everything for sea: a store that breaks loose in bad weather wastes food and can hurt someone.",
+      "ru": "• **Сухая кладовая**: прохладно, сухо, чисто, продукты на стеллажах, не на полу; мука и рис в закрытой таре от вредителей.\n• **Холодильная камера**: сырое мясо и рыба **ниже** готовой еды и овощей, чтобы ничего не капало на готовое.\n• **Морозилка**: −18 °C или холоднее; размороженное повторно не замораживают.\n• **Первым пришло — первым ушло**: новое ставят за старым; вскрытые продукты подписывают датой.\n• Ежедневно проверяйте и **записывайте** температуру в холодильной камере и морозилке.\n• Крепите всё по-штормовому: сорвавшиеся запасы в шторм — это испорченная еда и травмы.",
+      "ua": "• **Суха комора**: прохолодно, сухо, чисто, продукти на стелажах, не на підлозі; борошно й рис у закритій тарі від шкідників.\n• **Холодильна камера**: сире м'ясо й риба **нижче** готової їжі та овочів, щоб нічого не капало на готове.\n• **Морозилка**: −18 °C або холодніше; розморожене повторно не заморожують.\n• **Першим прийшло — першим пішло**: нове ставлять за старим; відкриті продукти підписують датою.\n• Щодня перевіряйте й **записуйте** температуру в холодильній камері та морозилці.\n• Кріпіть усе по-штормовому: запаси, що зірвалися в шторм, — це зіпсована їжа й травми.",
+      "pl": "• **Magazyn suchy**: chłodno, sucho, czysto, żywność na półkach, nie na podłodze; mąka i ryż w zamkniętych pojemnikach przeciw szkodnikom.\n• **Chłodnia**: surowe mięso i ryby **poniżej** gotowej żywności i warzyw, żeby nic nie kapało na gotowe.\n• **Zamrażarka**: −18 °C lub zimniej; rozmrożonego nie zamraża się ponownie.\n• **Pierwsze weszło, pierwsze wyszło**: nowy towar za starym; otwarte produkty oznacz datą.\n• Codziennie sprawdzaj i **zapisuj** temperaturę chłodni i zamrażarki.\n• Zabezpiecz wszystko na morze: zapasy, które zerwą się w sztormie, to zmarnowana żywność i urazy.",
+      "ro": "• **Magazia uscată**: răcoroasă, uscată, curată, alimentele pe rafturi, nu pe jos; făina și orezul în recipiente închise, contra dăunătorilor.\n• **Camera frigorifică**: carnea și peștele crud **sub** mâncarea gătită și legume, ca nimic să nu picure pe mâncarea gata.\n• **Congelatorul**: la −18 °C sau mai rece; ce s-a dezghețat nu se mai recongelează.\n• **Primul intrat, primul ieșit**: stocul nou în spatele celui vechi; alimentele deschise se etichetează cu data.\n• Verifică și **notează** zilnic temperaturile din camera frigorifică și congelator.\n• Asigură totul pentru mare: proviziile desprinse pe vreme rea înseamnă hrană pierdută și răniți."
+     }
+    },
+    {
+     "h": {
+      "en": "Stock and records",
+      "ru": "Остатки и учёт",
+      "ua": "Залишки й облік",
+      "pl": "Zapasy i ewidencja",
+      "ro": "Stocul și evidența"
+     },
+     "body": {
+      "en": "• Keep a **stock list** of the main items and count them before every order — usually once a month.\n• The **provision account** shows what was bought, what was used and the cost per person per day; the Master signs it.\n• The Master's **documented inspections** of stores and galley go in a log or checklist — inspectors from port State control can ask to see them.\n• Write down food thrown away and why: it shows problems with storage or ordering.",
+      "ru": "• Ведите **список остатков** по основным позициям и пересчитывайте их перед каждым заказом — обычно раз в месяц.\n• **Провизионный отчёт** показывает, что куплено, что израсходовано и сколько стоит человеко-день; его подписывает Master.\n• **Проверки Master** кладовых и камбуза записывают в журнал или чек-лист — инспекторы PSC могут попросить их показать.\n• Записывайте выброшенные продукты и причину: это показывает проблемы с хранением или заказами.",
+      "ua": "• Ведіть **список залишків** за основними позиціями й перелічуйте їх перед кожним замовленням — зазвичай раз на місяць.\n• **Провізійний звіт** показує, що куплено, що витрачено й скільки коштує людино-день; його підписує Master.\n• **Перевірки Master** комор і камбуза записують у журнал чи чек-лист — інспектори PSC можуть попросити їх показати.\n• Записуйте викинуті продукти й причину: це показує проблеми зі зберіганням чи замовленнями.",
+      "pl": "• Prowadź **listę zapasów** głównych pozycji i licz je przed każdym zamówieniem — zwykle raz w miesiącu.\n• **Rozliczenie prowiantu** pokazuje, co kupiono, co zużyto i ile kosztuje osobodzień; podpisuje je Master.\n• **Kontrole Mastera** magazynów i kuchni zapisuje się w dzienniku lub liście kontrolnej — inspektorzy PSC mogą poprosić o nie.\n• Zapisuj wyrzuconą żywność i powód: to pokazuje problemy z przechowywaniem lub zamówieniami.",
+      "ro": "• Ține o **listă de stoc** pentru principalele articole și numără-le înainte de fiecare comandă — de obicei o dată pe lună.\n• **Contul de provizii** arată ce s-a cumpărat, ce s-a consumat și costul pe persoană pe zi; îl semnează Master-ul.\n• **Inspecțiile documentate** ale Master-ului la magazii și bucătărie se trec într-un jurnal sau o listă — inspectorii PSC pot cere să le vadă.\n• Notează alimentele aruncate și motivul: arată probleme de depozitare sau de comandă."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "Planning the order",
+    "ru": "Планируем заказ",
+    "ua": "Плануємо замовлення",
+    "pl": "Planujemy zamówienie",
+    "ro": "Planificăm comanda"
+   },
+   "scene": {
+    "en": "Before Rotterdam the Chief Officer and the Chief Cook plan thirty days of provisions: crew numbers, quantities, halal food, an allergy and the budget.",
+    "ru": "Перед Роттердамом Chief Officer и Chief Cook планируют провизию на тридцать дней: численность экипажа, количества, халяль, аллергия и бюджет.",
+    "ua": "Перед Роттердамом Chief Officer і Chief Cook планують провізію на тридцять днів: чисельність екіпажу, кількості, халяль, алергія й бюджет.",
+    "pl": "Przed Rotterdamem Chief Officer i Chief Cook planują prowiant na trzydzieści dni: liczba załogi, ilości, halal, alergia i budżet.",
+    "ro": "Înainte de Rotterdam, Chief Officer și Chief Cook planifică proviziile pe treizeci de zile: efectivul, cantitățile, hrana halal, o alergie și bugetul."
+   },
+   "lines": [
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Rodel, we arrive in Rotterdam on Friday. Can you prepare the provisions order today?"
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Yes, Chief. How many days is the order for?"
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Thirty days. We have twenty crew now, and two more join in Rotterdam, so twenty-two."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Twenty-two people for thirty days. I counted the stock this morning. We have enough rice and flour, but we need meat, fish, vegetables and fruit."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Good. How much meat do you need?"
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "About two hundred kilograms of chicken, one hundred and twenty kilograms of beef and eighty kilograms of fish. All frozen, except the fresh fish for Sunday."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Remember the two Muslim crew members. The chicken must be halal."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Yes, I'll order all the chicken halal. And no pork in the shared dishes."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "One more thing. The new Third Officer has a nut allergy."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Thank you, Chief. I'll keep nuts out of his food and label the desserts."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "And keep inside the budget: nine dollars per person per day."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Nine dollars per person per day. I'll send you the order this afternoon."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Родел, в пятницу приходим в Роттердам. Можешь сегодня подготовить заказ на провизию?",
+     "ua": "Роделе, у п'ятницю приходимо в Роттердам. Можеш сьогодні підготувати замовлення на провізію?",
+     "pl": "Rodel, w piątek przypływamy do Rotterdamu. Przygotujesz dziś zamówienie na prowiant?",
+     "ro": "Rodel, vineri ajungem la Rotterdam. Poți pregăti azi comanda de provizii?"
+    },
+    {
+     "ru": "Да, Chief. На сколько дней заказ?",
+     "ua": "Так, Chief. На скільки днів замовлення?",
+     "pl": "Tak, Chief. Na ile dni jest zamówienie?",
+     "ro": "Da, Chief. Pentru câte zile e comanda?"
+    },
+    {
+     "ru": "На тридцать дней. Сейчас у нас двадцать человек, и в Роттердаме прибудут ещё двое — значит, двадцать два.",
+     "ua": "На тридцять днів. Зараз у нас двадцять осіб, і в Роттердамі прибудуть ще двоє — отже, двадцять два.",
+     "pl": "Na trzydzieści dni. Teraz mamy dwadzieścia osób, a w Rotterdamie dojdą jeszcze dwie, więc dwadzieścia dwie.",
+     "ro": "Treizeci de zile. Acum suntem douăzeci, iar la Rotterdam mai vin doi, deci douăzeci și doi."
+    },
+    {
+     "ru": "Двадцать два человека на тридцать дней. Утром я пересчитал остатки. Риса и муки хватает, но нужны мясо, рыба, овощи и фрукты.",
+     "ua": "Двадцять дві особи на тридцять днів. Зранку я перелічив залишки. Рису й борошна вистачає, але потрібні м'ясо, риба, овочі й фрукти.",
+     "pl": "Dwadzieścia dwie osoby na trzydzieści dni. Rano policzyłem zapasy. Ryżu i mąki wystarczy, ale potrzebujemy mięsa, ryb, warzyw i owoców.",
+     "ro": "Douăzeci și doi de oameni pentru treizeci de zile. Azi-dimineață am numărat stocul. Avem orez și făină destule, dar ne trebuie carne, pește, legume și fructe."
+    },
+    {
+     "ru": "Хорошо. Сколько нужно мяса?",
+     "ua": "Добре. Скільки потрібно м'яса?",
+     "pl": "Dobrze. Ile potrzebujesz mięsa?",
+     "ro": "Bine. Câtă carne îți trebuie?"
+    },
+    {
+     "ru": "Около двухсот килограммов курицы, ста двадцати килограммов говядины и восьмидесяти килограммов рыбы. Всё замороженное, кроме свежей рыбы на воскресенье.",
+     "ua": "Близько двохсот кілограмів курки, ста двадцяти кілограмів яловичини й вісімдесяти кілограмів риби. Усе заморожене, крім свіжої риби на неділю.",
+     "pl": "Około dwustu kilogramów kurczaka, stu dwudziestu kilogramów wołowiny i osiemdziesięciu kilogramów ryb. Wszystko mrożone, poza świeżą rybą na niedzielę.",
+     "ro": "Cam două sute de kilograme de pui, o sută douăzeci de kilograme de vită și optzeci de kilograme de pește. Totul congelat, în afară de peștele proaspăt pentru duminică."
+    },
+    {
+     "ru": "Не забудь про двух членов экипажа-мусульман. Курица должна быть халяль.",
+     "ua": "Не забудь про двох членів екіпажу-мусульман. Курка має бути халяль.",
+     "pl": "Pamiętaj o dwóch muzułmańskich członkach załogi. Kurczak musi być halal.",
+     "ro": "Ține minte de cei doi membri musulmani ai echipajului. Puiul trebuie să fie halal."
+    },
+    {
+     "ru": "Да, закажу всю курицу халяль. И никакой свинины в общих блюдах.",
+     "ua": "Так, замовлю всю курку халяль. І жодної свинини в спільних стравах.",
+     "pl": "Tak, zamówię całego kurczaka halal. I żadnej wieprzowiny we wspólnych daniach.",
+     "ro": "Da, comand tot puiul halal. Și fără porc în mâncărurile comune."
+    },
+    {
+     "ru": "И ещё. У нового Third Officer аллергия на орехи.",
+     "ua": "І ще. У нового Third Officer алергія на горіхи.",
+     "pl": "I jeszcze jedno. Nowy Third Officer ma alergię na orzechy.",
+     "ro": "Încă ceva. Noul Third Officer are alergie la nuci."
+    },
+    {
+     "ru": "Спасибо, Chief. Уберу орехи из его еды и подпишу десерты.",
+     "ua": "Дякую, Chief. Приберу горіхи з його їжі й підпишу десерти.",
+     "pl": "Dziękuję, Chief. Nie dam mu orzechów i opiszę desery.",
+     "ro": "Mulțumesc, Chief. Scot nucile din mâncarea lui și etichetez desertul."
+    },
+    {
+     "ru": "И уложись в бюджет: девять долларов на человека в день.",
+     "ua": "І вклади в бюджет: дев'ять доларів на людину на день.",
+     "pl": "I zmieść się w budżecie: dziewięć dolarów na osobę dziennie.",
+     "ro": "Și încadrează-te în buget: nouă dolari pe persoană pe zi."
+    },
+    {
+     "ru": "Девять долларов на человека в день. Пришлю вам заказ после обеда.",
+     "ua": "Дев'ять доларів на людину на день. Надішлю вам замовлення після обіду.",
+     "pl": "Dziewięć dolarów na osobę dziennie. Wyślę zamówienie po południu.",
+     "ro": "Nouă dolari pe persoană pe zi. Vă trimit comanda după-amiază."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many people is the order for?",
+     "options": [
+      "22",
+      "12",
+      "30",
+      "20"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Twenty now, plus two joining in Rotterdam.",
+      "ru": "Двадцать сейчас и двое прибудут в Роттердаме.",
+      "ua": "Двадцять зараз і двоє прибудуть у Роттердамі.",
+      "pl": "Dwadzieścia teraz i dwie dojdą w Rotterdamie.",
+      "ro": "Douăzeci acum și doi vin la Rotterdam."
+     }
+    },
+    {
+     "q": "For how many days?",
+     "options": [
+      "22",
+      "13",
+      "30",
+      "9"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Thirty days.\"",
+      "ru": "«Thirty days» — тридцать дней.",
+      "ua": "«Thirty days» — тридцять днів.",
+      "pl": "„Thirty days” — trzydzieści dni.",
+      "ro": "„Thirty days” — treizeci de zile."
+     }
+    },
+    {
+     "q": "What do they have enough of?",
+     "options": [
+      "Rice and flour",
+      "Fruit",
+      "Nothing",
+      "Meat and fish"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"We have enough rice and flour.\"",
+      "ru": "«We have enough rice and flour» — риса и муки хватает.",
+      "ua": "«We have enough rice and flour» — рису й борошна вистачає.",
+      "pl": "„We have enough rice and flour” — ryżu i mąki wystarczy.",
+      "ro": "„We have enough rice and flour” — orez și făină avem destule."
+     }
+    },
+    {
+     "q": "How much chicken will he order?",
+     "options": [
+      "About 200 kg",
+      "About 80 kg",
+      "About 20 kg",
+      "About 120 kg"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "200 kg of chicken; 120 kg is the beef, 80 kg the fish.",
+      "ru": "200 кг курицы; 120 кг — говядина, 80 кг — рыба.",
+      "ua": "200 кг курки; 120 кг — яловичина, 80 кг — риба.",
+      "pl": "200 kg kurczaka; 120 kg to wołowina, 80 kg ryby.",
+      "ro": "200 kg de pui; 120 kg e vita, 80 kg peștele."
+     }
+    },
+    {
+     "q": "Why must the chicken be halal?",
+     "options": [
+      "The Third Officer has an allergy",
+      "The supplier has no other",
+      "It is cheaper",
+      "Two crew members are Muslim"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "The menu must respect the crew's religion (MLC).",
+      "ru": "Меню должно учитывать религию экипажа (MLC).",
+      "ua": "Меню має враховувати релігію екіпажу (MLC).",
+      "pl": "Jadłospis musi szanować religię załogi (MLC).",
+      "ro": "Meniul trebuie să respecte religia echipajului (MLC)."
+     }
+    },
+    {
+     "q": "What is the budget?",
+     "options": [
+      "9 dollars per day for everyone",
+      "90 dollars per person per week",
+      "9 dollars per person per day",
+      "19 dollars per person per day"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Nine dollars per person per day.\"",
+      "ru": "«Nine dollars per person per day».",
+      "ua": "«Nine dollars per person per day».",
+      "pl": "„Nine dollars per person per day”.",
+      "ro": "„Nine dollars per person per day”."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "Checking the delivery",
+    "ru": "Приёмка поставки",
+    "ua": "Приймання поставки",
+    "pl": "Odbiór dostawy",
+    "ro": "Recepția livrării"
+   },
+   "scene": {
+    "en": "The chandler's truck arrives. The Chief Cook checks every item before he signs — and finds missing eggs, damaged milk, warm chicken and short-dated yoghurt.",
+    "ru": "Приезжает грузовик шипчандлера. Chief Cook проверяет каждую позицию до подписи — и находит недостачу яиц, повреждённое молоко, тёплую курицу и йогурт с коротким сроком.",
+    "ua": "Приїжджає вантажівка шипчандлера. Chief Cook перевіряє кожну позицію до підпису — і знаходить нестачу яєць, пошкоджене молоко, теплу курку й йогурт із коротким терміном.",
+    "pl": "Przyjeżdża ciężarówka shipchandlera. Chief Cook sprawdza każdą pozycję przed podpisem — i znajduje braki jajek, uszkodzone mleko, ciepłego kurczaka i jogurt z krótką datą.",
+    "ro": "Sosește camionul furnizorului. Chief Cook verifică fiecare articol înainte să semneze — și găsește ouă lipsă, lapte deteriorat, pui cald și iaurt cu termen scurt."
+   },
+   "lines": [
+    {
+     "speaker": "Driver",
+     "accent": "dutch",
+     "gender": "male",
+     "text": "Good morning. Delivery from the ship chandler. Here is the delivery note."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Good morning. Thank you. I'll check everything before I sign."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Ten bags of rice, correct. Forty tins of tomatoes, correct. Eggs: I ordered twelve cartons, but there are only ten. Two cartons are missing."
+    },
+    {
+     "speaker": "Driver",
+     "accent": "dutch",
+     "gender": "male",
+     "text": "Sorry about that. I'll write it on the delivery note."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "And this carton of milk is wet and damaged. I can't accept it."
+    },
+    {
+     "speaker": "Driver",
+     "accent": "dutch",
+     "gender": "male",
+     "text": "OK, one carton of milk returned."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Now the frozen chicken. Let me check the temperature. Minus five. That's too warm. It must be minus eighteen or colder."
+    },
+    {
+     "speaker": "Driver",
+     "accent": "dutch",
+     "gender": "male",
+     "text": "The truck was waiting in the sun for an hour."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "I'm sorry, I can't accept this chicken. Please bring a new delivery this afternoon."
+    },
+    {
+     "speaker": "Driver",
+     "accent": "dutch",
+     "gender": "male",
+     "text": "I'll call the office. Anything else?"
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "The yoghurt expires the day after tomorrow. That's too short for a thirty-day voyage. Please take it back too. I'll sign with these remarks."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Доброе утро. Поставка от шипчандлера. Вот накладная.",
+     "ua": "Доброго ранку. Поставка від шипчандлера. Ось накладна.",
+     "pl": "Dzień dobry. Dostawa od shipchandlera. Oto dowód dostawy.",
+     "ro": "Bună dimineața. Livrare de la ship chandler. Iată avizul."
+    },
+    {
+     "ru": "Доброе утро. Спасибо. Я всё проверю, прежде чем расписаться.",
+     "ua": "Доброго ранку. Дякую. Я все перевірю, перш ніж розписатися.",
+     "pl": "Dzień dobry. Dziękuję. Sprawdzę wszystko, zanim podpiszę.",
+     "ro": "Bună dimineața. Mulțumesc. Verific tot înainte să semnez."
+    },
+    {
+     "ru": "Десять мешков риса — верно. Сорок банок томатов — верно. Яйца: я заказывал двенадцать коробок, а их только десять. Двух коробок не хватает.",
+     "ua": "Десять мішків рису — правильно. Сорок банок томатів — правильно. Яйця: я замовляв дванадцять коробок, а їх лише десять. Двох коробок бракує.",
+     "pl": "Dziesięć worków ryżu — zgadza się. Czterdzieści puszek pomidorów — zgadza się. Jajka: zamówiłem dwanaście kartonów, a jest tylko dziesięć. Brakuje dwóch.",
+     "ro": "Zece saci de orez, corect. Patruzeci de conserve de roșii, corect. Ouă: am comandat douăsprezece cutii, dar sunt doar zece. Lipsesc două cutii."
+    },
+    {
+     "ru": "Извините. Впишу это в накладную.",
+     "ua": "Вибачте. Впишу це в накладну.",
+     "pl": "Przepraszam. Wpiszę to na dowodzie.",
+     "ro": "Îmi pare rău. Trec asta pe aviz."
+    },
+    {
+     "ru": "А эта коробка молока мокрая и повреждена. Я не могу её принять.",
+     "ua": "А ця коробка молока мокра й пошкоджена. Я не можу її прийняти.",
+     "pl": "A ten karton mleka jest mokry i uszkodzony. Nie mogę go przyjąć.",
+     "ro": "Iar cutia asta de lapte e udă și deteriorată. N-o pot accepta."
+    },
+    {
+     "ru": "Хорошо, одна коробка молока — возврат.",
+     "ua": "Добре, одна коробка молока — повернення.",
+     "pl": "Dobrze, jeden karton mleka zwrócony.",
+     "ro": "Bine, o cutie de lapte returnată."
+    },
+    {
+     "ru": "Теперь замороженная курица. Проверю температуру. Минус пять. Слишком тепло. Должно быть минус восемнадцать или холоднее.",
+     "ua": "Тепер заморожена курка. Перевірю температуру. Мінус п'ять. Надто тепло. Має бути мінус вісімнадцять або холодніше.",
+     "pl": "Teraz mrożony kurczak. Sprawdzę temperaturę. Minus pięć. Za ciepło. Musi być minus osiemnaście lub zimniej.",
+     "ro": "Acum puiul congelat. Verific temperatura. Minus cinci. Prea cald. Trebuie minus optsprezece sau mai rece."
+    },
+    {
+     "ru": "Грузовик час простоял на солнце.",
+     "ua": "Вантажівка годину простояла на сонці.",
+     "pl": "Ciężarówka czekała godzinę na słońcu.",
+     "ro": "Camionul a stat o oră la soare."
+    },
+    {
+     "ru": "Извините, эту курицу я принять не могу. Пожалуйста, привезите новую партию после обеда.",
+     "ua": "Вибачте, цю курку я прийняти не можу. Будь ласка, привезіть нову партію після обіду.",
+     "pl": "Przepraszam, tego kurczaka nie mogę przyjąć. Proszę przywieźć nową dostawę po południu.",
+     "ro": "Îmi pare rău, puiul acesta nu-l pot accepta. Vă rog să aduceți o livrare nouă după-amiază."
+    },
+    {
+     "ru": "Позвоню в офис. Что-нибудь ещё?",
+     "ua": "Зателефоную в офіс. Щось іще?",
+     "pl": "Zadzwonię do biura. Coś jeszcze?",
+     "ro": "Sun la birou. Altceva?"
+    },
+    {
+     "ru": "У йогурта срок годности истекает послезавтра. Для рейса на тридцать дней это слишком мало. Заберите и его, пожалуйста. Распишусь с этими замечаниями.",
+     "ua": "У йогурту термін придатності спливає післязавтра. Для рейсу на тридцять днів це замало. Заберіть і його, будь ласка. Розпишуся з цими зауваженнями.",
+     "pl": "Jogurt traci ważność pojutrze. Na trzydziestodniową podróż to za krótko. Proszę go też zabrać. Podpiszę z tymi uwagami.",
+     "ro": "Iaurtul expiră poimâine. E prea puțin pentru un voiaj de treizeci de zile. Vă rog să-l luați și pe el. Semnez cu aceste mențiuni."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many cartons of eggs arrived?",
+     "options": [
+      "12",
+      "2",
+      "20",
+      "10"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "Twelve were ordered, ten arrived: two are missing.",
+      "ru": "Заказано двенадцать, пришло десять: двух не хватает.",
+      "ua": "Замовлено дванадцять, прийшло десять: двох бракує.",
+      "pl": "Zamówiono dwanaście, przyszło dziesięć: dwóch brakuje.",
+      "ro": "S-au comandat douăsprezece, au venit zece: lipsesc două."
+     }
+    },
+    {
+     "q": "Why does the cook refuse the milk?",
+     "options": [
+      "It is frozen",
+      "The carton is wet and damaged",
+      "It is out of date",
+      "He ordered juice"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"This carton of milk is wet and damaged.\"",
+      "ru": "«Wet and damaged» — мокрая и повреждена.",
+      "ua": "«Wet and damaged» — мокра й пошкоджена.",
+      "pl": "„Wet and damaged” — mokry i uszkodzony.",
+      "ro": "„Wet and damaged” — udă și deteriorată."
+     }
+    },
+    {
+     "q": "What temperature is the frozen chicken?",
+     "options": [
+      "+5 °C",
+      "−15 °C",
+      "−5 °C",
+      "−18 °C"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "Minus five — it must be minus eighteen or colder.",
+      "ru": "Минус пять, а должно быть минус восемнадцать или холоднее.",
+      "ua": "Мінус п'ять, а має бути мінус вісімнадцять або холодніше.",
+      "pl": "Minus pięć, a musi być minus osiemnaście lub zimniej.",
+      "ro": "Minus cinci — trebuie minus optsprezece sau mai rece."
+     }
+    },
+    {
+     "q": "Why was the chicken too warm?",
+     "options": [
+      "The freezer on board broke",
+      "The cook left it out",
+      "It was fresh, not frozen",
+      "The truck waited in the sun for an hour"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"The truck was waiting in the sun for an hour.\"",
+      "ru": "«The truck was waiting in the sun for an hour».",
+      "ua": "«The truck was waiting in the sun for an hour».",
+      "pl": "„The truck was waiting in the sun for an hour”.",
+      "ro": "„The truck was waiting in the sun for an hour”."
+     }
+    },
+    {
+     "q": "What is the problem with the yoghurt?",
+     "options": [
+      "It is not halal",
+      "It is damaged",
+      "It is missing",
+      "It expires too soon for the voyage"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "It expires in two days, but the voyage is thirty.",
+      "ru": "Истекает через два дня, а рейс — тридцать.",
+      "ua": "Спливає за два дні, а рейс — тридцять.",
+      "pl": "Wygasa za dwa dni, a podróż trwa trzydzieści.",
+      "ro": "Expiră în două zile, iar voiajul ține treizeci."
+     }
+    },
+    {
+     "q": "How does the cook sign the delivery note?",
+     "options": [
+      "Without reading it",
+      "With remarks",
+      "With the Master",
+      "He refuses to sign"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Problems written on the note protect the ship.",
+      "ru": "Замечания в накладной защищают судно.",
+      "ua": "Зауваження в накладній захищають судно.",
+      "pl": "Uwagi na dokumencie chronią statek.",
+      "ro": "Mențiunile de pe aviz protejează nava."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "How much or how many: countable and uncountable food",
+    "ru": "How much или how many: исчисляемые и неисчисляемые продукты",
+    "ua": "How much чи how many: злічувані й незлічувані продукти",
+    "pl": "How much czy how many: produkty policzalne i niepoliczalne",
+    "ro": "How much sau how many: alimente numărabile și nenumărabile"
+   },
+   "body": {
+    "en": "Food words are **countable** or **uncountable**, and that changes the question.\n\n**Countable** — you can count them: eggs, tins, cartons, apples, bags.\n• **How many** cartons of eggs are left?\n• two tins, ten bags, **a few** apples\n\n**Uncountable** — you measure them: rice, flour, milk, meat, fish, oil.\n• **How much** rice do we need?\n• **some** milk, **a little** oil — never \"two rices\"\n\nTo count something uncountable, use a container or a unit:\n• **a bag of** rice, **a kilo of** beef, **a carton of** milk, **a tin of** tomatoes, **a litre of** oil",
+    "ru": "Слова о еде бывают **исчисляемыми** и **неисчисляемыми**, и от этого зависит вопрос.\n\n**Исчисляемые** — можно посчитать: eggs, tins, cartons, apples, bags.\n• **How many** cartons of eggs are left? — Сколько коробок яиц осталось?\n• two tins, ten bags, **a few** apples — несколько яблок\n\n**Неисчисляемые** — их измеряют: rice, flour, milk, meat, fish, oil.\n• **How much** rice do we need? — Сколько риса нам нужно?\n• **some** milk, **a little** oil — немного масла; никогда «two rices»\n\nЧтобы посчитать неисчисляемое, добавьте упаковку или единицу:\n• **a bag of** rice — мешок риса, **a kilo of** beef — килограмм говядины, **a carton of** milk, **a tin of** tomatoes, **a litre of** oil",
+    "ua": "Слова про їжу бувають **злічуваними** й **незлічуваними**, і від цього залежить запитання.\n\n**Злічувані** — можна порахувати: eggs, tins, cartons, apples, bags.\n• **How many** cartons of eggs are left? — Скільки коробок яєць залишилося?\n• two tins, ten bags, **a few** apples — кілька яблук\n\n**Незлічувані** — їх вимірюють: rice, flour, milk, meat, fish, oil.\n• **How much** rice do we need? — Скільки рису нам потрібно?\n• **some** milk, **a little** oil — трохи олії; ніколи «two rices»\n\nЩоб порахувати незлічуване, додайте упаковку чи одиницю:\n• **a bag of** rice — мішок рису, **a kilo of** beef — кілограм яловичини, **a carton of** milk, **a tin of** tomatoes, **a litre of** oil",
+    "pl": "Słowa o jedzeniu są **policzalne** albo **niepoliczalne**, i od tego zależy pytanie.\n\n**Policzalne** — można je policzyć: eggs, tins, cartons, apples, bags.\n• **How many** cartons of eggs are left? — Ile kartonów jajek zostało?\n• two tins, ten bags, **a few** apples — kilka jabłek\n\n**Niepoliczalne** — się je mierzy: rice, flour, milk, meat, fish, oil.\n• **How much** rice do we need? — Ile ryżu potrzebujemy?\n• **some** milk, **a little** oil — trochę oleju; nigdy „two rices”\n\nŻeby policzyć niepoliczalne, dodaj opakowanie lub jednostkę:\n• **a bag of** rice — worek ryżu, **a kilo of** beef — kilogram wołowiny, **a carton of** milk, **a tin of** tomatoes, **a litre of** oil",
+    "ro": "Cuvintele despre mâncare sunt **numărabile** sau **nenumărabile**, iar asta schimbă întrebarea.\n\n**Numărabile** — se pot număra: eggs, tins, cartons, apples, bags.\n• **How many** cartons of eggs are left? — Câte cutii de ouă au rămas?\n• two tins, ten bags, **a few** apples — câteva mere\n\n**Nenumărabile** — se măsoară: rice, flour, milk, meat, fish, oil.\n• **How much** rice do we need? — Cât orez ne trebuie?\n• **some** milk, **a little** oil — puțin ulei; niciodată „two rices”\n\nCa să numeri ceva nenumărabil, folosești un ambalaj sau o unitate:\n• **a bag of** rice — un sac de orez, **a kilo of** beef — un kilogram de vită, **a carton of** milk, **a tin of** tomatoes, **a litre of** oil"
+   },
+   "examples": [
+    "How many cartons of eggs are left?",
+    "How much rice do we need?",
+    "Ten bags of rice, ten kilograms each.",
+    "We need a few apples and some milk.",
+    "Two hundred kilograms of chicken, please."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Сколько коробок яиц осталось?",
+     "ua": "Скільки коробок яєць залишилося?",
+     "pl": "Ile kartonów jajek zostało?",
+     "ro": "Câte cutii de ouă au rămas?"
+    },
+    {
+     "ru": "Сколько риса нам нужно?",
+     "ua": "Скільки рису нам потрібно?",
+     "pl": "Ile ryżu potrzebujemy?",
+     "ro": "Cât orez ne trebuie?"
+    },
+    {
+     "ru": "Десять мешков риса по десять килограммов.",
+     "ua": "Десять мішків рису по десять кілограмів.",
+     "pl": "Dziesięć worków ryżu po dziesięć kilogramów.",
+     "ro": "Zece saci de orez a câte zece kilograme."
+    },
+    {
+     "ru": "Нам нужно несколько яблок и немного молока.",
+     "ua": "Нам потрібно кілька яблук і трохи молока.",
+     "pl": "Potrzebujemy kilku jabłek i trochę mleka.",
+     "ro": "Ne trebuie câteva mere și puțin lapte."
+    },
+    {
+     "ru": "Двести килограммов курицы, пожалуйста.",
+     "ua": "Двісті кілограмів курки, будь ласка.",
+     "pl": "Dwieście kilogramów kurczaka, proszę.",
+     "ro": "Două sute de kilograme de pui, vă rog."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Reporting a problem with a delivery",
+     "ru": "Как сообщить о проблеме с поставкой",
+     "ua": "Як повідомити про проблему з поставкою",
+     "pl": "Zgłaszanie problemu z dostawą",
+     "ro": "Cum raportezi o problemă cu livrarea"
+    },
+    "body": {
+     "en": "Four short patterns cover most delivery problems:\n\n• **is / are missing**: Two cartons of eggs **are missing**. One box **is missing**.\n• **is / are damaged**: This carton **is damaged**. The tins **are dented**.\n• **too + adjective**: The chicken is **too warm**. The date is **too short**.\n• **too much / too many / not enough**: There are **too many** onions. There is **not enough** milk.\n\nUse **too many** with countable words (onions, eggs) and **too much** with uncountable ones (rice, milk). Then say what you want: \"Please take it back.\" \"Please bring two more cartons.\" ",
+     "ru": "Четыре короткие схемы покрывают почти все проблемы с поставкой:\n\n• **is / are missing** — не хватает: Two cartons of eggs **are missing**. One box **is missing**.\n• **is / are damaged** — повреждено: This carton **is damaged**. The tins **are dented** (мятые).\n• **too + прилагательное** — слишком: The chicken is **too warm**. The date is **too short**.\n• **too much / too many / not enough** — слишком много / недостаточно: There are **too many** onions. There is **not enough** milk.\n\n**Too many** — с исчисляемыми (onions, eggs), **too much** — с неисчисляемыми (rice, milk). Потом скажите, что вам нужно: «Please take it back». «Please bring two more cartons».",
+     "ua": "Чотири короткі схеми покривають майже всі проблеми з поставкою:\n\n• **is / are missing** — бракує: Two cartons of eggs **are missing**. One box **is missing**.\n• **is / are damaged** — пошкоджено: This carton **is damaged**. The tins **are dented** (пом'яті).\n• **too + прикметник** — надто: The chicken is **too warm**. The date is **too short**.\n• **too much / too many / not enough** — забагато / недостатньо: There are **too many** onions. There is **not enough** milk.\n\n**Too many** — зі злічуваними (onions, eggs), **too much** — з незлічуваними (rice, milk). Потім скажіть, що вам потрібно: «Please take it back». «Please bring two more cartons».",
+     "pl": "Cztery krótkie schematy obejmują większość problemów z dostawą:\n\n• **is / are missing** — brakuje: Two cartons of eggs **are missing**. One box **is missing**.\n• **is / are damaged** — uszkodzone: This carton **is damaged**. The tins **are dented** (wgniecione).\n• **too + przymiotnik** — za: The chicken is **too warm**. The date is **too short**.\n• **too much / too many / not enough** — za dużo / za mało: There are **too many** onions. There is **not enough** milk.\n\n**Too many** z policzalnymi (onions, eggs), **too much** z niepoliczalnymi (rice, milk). Potem powiedz, czego chcesz: „Please take it back”. „Please bring two more cartons”.",
+     "ro": "Patru tipare scurte acoperă majoritatea problemelor de livrare:\n\n• **is / are missing** — lipsește: Two cartons of eggs **are missing**. One box **is missing**.\n• **is / are damaged** — deteriorat: This carton **is damaged**. The tins **are dented** (lovite).\n• **too + adjectiv** — prea: The chicken is **too warm**. The date is **too short**.\n• **too much / too many / not enough** — prea mult / prea multe / nu destul: There are **too many** onions. There is **not enough** milk.\n\n**Too many** cu cele numărabile (onions, eggs), **too much** cu cele nenumărabile (rice, milk). Apoi spune ce vrei: „Please take it back”. „Please bring two more cartons”."
+    },
+    "examples": [
+     "Two cartons of eggs are missing.",
+     "This carton of milk is damaged.",
+     "The chicken is too warm.",
+     "There is not enough milk.",
+     "Please bring two more cartons."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Двух коробок яиц не хватает.",
+      "ua": "Двох коробок яєць бракує.",
+      "pl": "Brakuje dwóch kartonów jajek.",
+      "ro": "Lipsesc două cutii de ouă."
+     },
+     {
+      "ru": "Эта коробка молока повреждена.",
+      "ua": "Ця коробка молока пошкоджена.",
+      "pl": "Ten karton mleka jest uszkodzony.",
+      "ro": "Cutia asta de lapte e deteriorată."
+     },
+     {
+      "ru": "Курица слишком тёплая.",
+      "ua": "Курка надто тепла.",
+      "pl": "Kurczak jest za ciepły.",
+      "ro": "Puiul e prea cald."
+     },
+     {
+      "ru": "Молока недостаточно.",
+      "ua": "Молока недостатньо.",
+      "pl": "Mleka jest za mało.",
+      "ro": "Nu e destul lapte."
+     },
+     {
+      "ru": "Пожалуйста, привезите ещё две коробки.",
+      "ua": "Будь ласка, привезіть ще дві коробки.",
+      "pl": "Proszę przywieźć jeszcze dwa kartony.",
+      "ro": "Vă rog să aduceți încă două cutii."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "carton",
+    "options": [
+     "carton",
+     "curtain",
+     "cartoon",
+     "cotton"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Carton [ˈkɑːtn] — a box; cartoon [kɑːˈtuːn] is a funny drawing.",
+     "ru": "Carton [ˈkɑːtn] — коробка; cartoon [kɑːˈtuːn] — мультфильм.",
+     "ua": "Carton [ˈkɑːtn] — коробка; cartoon [kɑːˈtuːn] — мультфільм.",
+     "pl": "Carton [ˈkɑːtn] — karton; cartoon [kɑːˈtuːn] — kreskówka.",
+     "ro": "Carton [ˈkɑːtn] — cutie; cartoon [kɑːˈtuːn] — desen animat."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "frozen",
+    "options": [
+     "dozen",
+     "frozen",
+     "broken",
+     "chosen"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Two hundred kilograms of chicken.",
+    "options": [
+     "200 kg of chicken",
+     "2,000 kg of chicken",
+     "20 kg of chicken",
+     "120 kg of chicken"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "The freezer is at minus eighteen degrees.",
+    "options": [
+     "−8 °C",
+     "−80 °C",
+     "+18 °C",
+     "−18 °C"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "provisions",
+      "tr": {
+       "en": "food for the crew",
+       "ru": "провизия",
+       "ua": "провізія",
+       "pl": "prowiant",
+       "ro": "provizii"
+      }
+     },
+     {
+      "en": "delivery note",
+      "tr": {
+       "en": "the paper that lists what was delivered; you sign it",
+       "ru": "накладная",
+       "ua": "накладна",
+       "pl": "dowód dostawy (WZ)",
+       "ro": "aviz de livrare"
+      }
+     },
+     {
+      "en": "quantity",
+      "tr": {
+       "en": "how much or how many",
+       "ru": "количество",
+       "ua": "кількість",
+       "pl": "ilość",
+       "ro": "cantitate"
+      }
+     },
+     {
+      "en": "expiry date",
+      "tr": {
+       "en": "the last day the food may be used",
+       "ru": "срок годности",
+       "ua": "термін придатності",
+       "pl": "data ważności",
+       "ro": "data de expirare"
+      }
+     },
+     {
+      "en": "stock",
+      "tr": {
+       "en": "the food you have on board now",
+       "ru": "запас, остатки",
+       "ua": "запас, залишки",
+       "pl": "zapas, stan",
+       "ro": "stoc"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "dry store",
+      "tr": {
+       "en": "the room for rice, flour, tins and other dry food",
+       "ru": "сухая провизионная кладовая",
+       "ua": "суха провізійна комора",
+       "pl": "magazyn suchy",
+       "ro": "magazia de alimente uscate"
+      }
+     },
+     {
+      "en": "cold room",
+      "tr": {
+       "en": "a chilled room for meat, fish, vegetables and dairy",
+       "ru": "холодильная камера",
+       "ua": "холодильна камера",
+       "pl": "chłodnia",
+       "ro": "cameră frigorifică"
+      }
+     },
+     {
+      "en": "freezer",
+      "tr": {
+       "en": "the room or cabinet below zero for frozen food",
+       "ru": "морозильная камера",
+       "ua": "морозильна камера",
+       "pl": "zamrażarka (mroźnia)",
+       "ro": "congelator"
+      }
+     },
+     {
+      "en": "carton",
+      "tr": {
+       "en": "a cardboard box",
+       "ru": "картонная коробка",
+       "ua": "картонна коробка",
+       "pl": "karton",
+       "ro": "cutie de carton"
+      }
+     },
+     {
+      "en": "tin",
+      "tr": {
+       "en": "a metal container of food (a can)",
+       "ru": "консервная банка",
+       "ua": "консервна банка",
+       "pl": "puszka",
+       "ro": "conservă"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "freezer",
+    "answer": "freezer"
+   },
+   {
+    "type": "type",
+    "say": "Two cartons are missing.",
+    "answer": "two cartons are missing",
+    "alts": [
+     "2 cartons are missing"
+    ]
+   },
+   {
+    "type": "type",
+    "say": "How much rice do we need?",
+    "answer": "how much rice do we need"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask how many cartons of eggs are left",
+     "ru": "Спросите, сколько коробок яиц осталось",
+     "ua": "Спитайте, скільки коробок яєць залишилося",
+     "pl": "Zapytaj, ile kartonów jajek zostało",
+     "ro": "Întreabă câte cutii de ouă au rămas"
+    },
+    "options": [
+     "How many egg carton is left?",
+     "How many cartons of eggs are left?",
+     "How much cartons of eggs are left?",
+     "How much eggs left?"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Cartons can be counted: how many.",
+     "ru": "Коробки считаются: how many.",
+     "ua": "Коробки рахуються: how many.",
+     "pl": "Kartony się liczy: how many.",
+     "ro": "Cutiile se numără: how many."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Refuse a damaged carton politely",
+     "ru": "Вежливо откажитесь от повреждённой коробки",
+     "ua": "Ввічливо відмовтеся від пошкодженої коробки",
+     "pl": "Uprzejmie odmów przyjęcia uszkodzonego kartonu",
+     "ro": "Refuză politicos o cutie deteriorată"
+    },
+    "options": [
+     "This carton damage is, take.",
+     "I don't like this box.",
+     "This carton is damaged. I can't accept it.",
+     "Box broken. No."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Say what is wrong, then what you will do.",
+     "ru": "Скажите, что не так, потом что вы делаете.",
+     "ua": "Скажіть, що не так, потім що ви робите.",
+     "pl": "Powiedz, co jest nie tak, potem co robisz.",
+     "ro": "Spune ce e greșit, apoi ce faci."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask every new crew member about allergies",
+     "ru": "Спросите каждого нового члена экипажа об аллергиях",
+     "ua": "Спитайте кожного нового члена екіпажу про алергії",
+     "pl": "Zapytaj każdego nowego członka załogi o alergie",
+     "ro": "Întreabă fiecare membru nou al echipajului despre alergii"
+    },
+    "options": [
+     "Does anybody have an allergy or a special diet?",
+     "Do you eat everything or not?",
+     "Allergy you have?",
+     "Who is ill with food?"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A clear, polite question that covers allergies and diets.",
+     "ru": "Ясный вежливый вопрос и про аллергии, и про диеты.",
+     "ua": "Чітке ввічливе запитання і про алергії, і про дієти.",
+     "pl": "Jasne, uprzejme pytanie o alergie i diety.",
+     "ro": "O întrebare clară, politicoasă, despre alergii și diete."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "How ___ rice do we need?",
+    "options": [
+     "lot",
+     "much",
+     "few",
+     "many"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Rice is uncountable: how much.",
+     "ru": "Rice неисчисляемое: how much.",
+     "ua": "Rice незлічуване: how much.",
+     "pl": "Rice jest niepoliczalne: how much.",
+     "ro": "Rice e nenumărabil: how much."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "There are too ___ onions in this delivery.",
+    "options": [
+     "many",
+     "much",
+     "little",
+     "enough"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Onions can be counted: too many.",
+     "ru": "Луковицы считаются: too many.",
+     "ua": "Цибулини рахуються: too many.",
+     "pl": "Cebule się liczy: too many.",
+     "ro": "Cepele se numără: too many."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Frozen food must be at minus eighteen degrees or ___.",
+    "options": [
+     "warmer",
+     "colder",
+     "hotter",
+     "higher"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "−18 °C or colder.",
+     "ru": "−18 °C или холоднее.",
+     "ua": "−18 °C або холодніше.",
+     "pl": "−18 °C lub zimniej.",
+     "ro": "−18 °C sau mai rece."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Put the new tins behind the old ones: first in, first ___.",
+    "options": [
+     "away",
+     "out",
+     "up",
+     "off"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "First in, first out (FIFO).",
+     "ru": "Первым пришло — первым ушло (FIFO).",
+     "ua": "Першим прийшло — першим пішло (FIFO).",
+     "pl": "Pierwsze weszło, pierwsze wyszło (FIFO).",
+     "ro": "Primul intrat, primul ieșit (FIFO)."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Please write it on the delivery ___.",
+    "options": [
+     "tin",
+     "note",
+     "menu",
+     "stock"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The delivery note is the paper you sign.",
+     "ru": "Delivery note — накладная, которую подписывают.",
+     "ua": "Delivery note — накладна, яку підписують.",
+     "pl": "Delivery note to dokument, który się podpisuje.",
+     "ro": "Delivery note e hârtia pe care o semnezi."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "are",
+     "two cartons",
+     "missing",
+     "of eggs"
+    ],
+    "answer": "two cartons of eggs are missing",
+    "hint": {
+     "en": "Two cartons of eggs are missing.",
+     "ru": "Двух коробок яиц не хватает.",
+     "ua": "Двох коробок яєць бракує.",
+     "pl": "Brakuje dwóch kartonów jajek.",
+     "ro": "Lipsesc două cutii de ouă."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "do we need",
+     "how much",
+     "rice"
+    ],
+    "answer": "how much rice do we need",
+    "hint": {
+     "en": "How much rice do we need?",
+     "ru": "Сколько риса нам нужно?",
+     "ua": "Скільки рису нам потрібно?",
+     "pl": "Ile ryżu potrzebujemy?",
+     "ro": "Cât orez ne trebuie?"
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "with",
+     "I'll sign",
+     "a remark"
+    ],
+    "answer": "i'll sign with a remark",
+    "hint": {
+     "en": "I'll sign with a remark.",
+     "ru": "Распишусь с замечанием.",
+     "ua": "Розпишуся із зауваженням.",
+     "pl": "Podpiszę z uwagą.",
+     "ro": "Semnez cu o mențiune."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Under the MLC, food on board for seafarers is:",
+    "options": [
+     "paid from the salary",
+     "free of charge",
+     "paid by the cook",
+     "free only in port"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "MLC Regulation 3.2: food is provided free of charge.",
+     "ru": "MLC, правило 3.2: питание бесплатное.",
+     "ua": "MLC, правило 3.2: харчування безкоштовне.",
+     "pl": "MLC, prawidło 3.2: wyżywienie jest bezpłatne.",
+     "ro": "MLC, regula 3.2: hrana e gratuită."
+    }
+   },
+   {
+    "q": "Who makes frequent, documented inspections of food supplies and the galley?",
+    "options": [
+     "The agent",
+     "Nobody",
+     "The supplier",
+     "The Master or someone for him"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "MLC Standard A3.2: the Master, or a person he names.",
+     "ru": "MLC, стандарт A3.2: Master или назначенное им лицо.",
+     "ua": "MLC, стандарт A3.2: Master або призначена ним особа.",
+     "pl": "MLC, norma A3.2: Master lub osoba przez niego wyznaczona.",
+     "ro": "MLC, standardul A3.2: Master-ul sau persoana desemnată de el."
+    }
+   },
+   {
+    "q": "Frozen food should be delivered and kept at:",
+    "options": [
+     "−18 °C or colder",
+     "+5 °C",
+     "0 °C",
+     "−5 °C"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "−18 °C or colder; −5 °C is too warm.",
+     "ru": "−18 °C или холоднее; −5 °C — слишком тепло.",
+     "ua": "−18 °C або холодніше; −5 °C — надто тепло.",
+     "pl": "−18 °C lub zimniej; −5 °C to za ciepło.",
+     "ro": "−18 °C sau mai rece; −5 °C e prea cald."
+    }
+   },
+   {
+    "q": "How ___ eggs are left?",
+    "options": [
+     "lot",
+     "little",
+     "much",
+     "many"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Eggs are countable: how many.",
+     "ru": "Яйца исчисляемые: how many.",
+     "ua": "Яйця злічувані: how many.",
+     "pl": "Jajka są policzalne: how many.",
+     "ro": "Ouăle sunt numărabile: how many."
+    }
+   },
+   {
+    "q": "Where do you store raw meat in the cold room?",
+    "options": [
+     "On the floor",
+     "Next to the salad",
+     "Below cooked food and vegetables",
+     "Above everything"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Below, so nothing drips onto ready food.",
+     "ru": "Ниже, чтобы ничего не капало на готовое.",
+     "ua": "Нижче, щоб нічого не капало на готове.",
+     "pl": "Niżej, żeby nic nie kapało na gotowe.",
+     "ro": "Dedesubt, ca nimic să nu picure pe mâncarea gata."
+    }
+   },
+   {
+    "q": "A tin of fish is swollen but the date is good. You should:",
+    "options": [
+     "use it today",
+     "cook it longer",
+     "give it to the crew",
+     "throw it away"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "A swollen tin may hold dangerous bacteria.",
+     "ru": "Во вздутой банке могут быть опасные бактерии.",
+     "ua": "У здутій банці можуть бути небезпечні бактерії.",
+     "pl": "We wzdętej puszce mogą być groźne bakterie.",
+     "ro": "O conservă umflată poate avea bacterii periculoase."
+    }
+   },
+   {
+    "q": "\"First in, first out\" means:",
+    "options": [
+     "use the oldest stock first",
+     "count only once a year",
+     "order every week",
+     "use the newest stock first"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Old stock is used before new.",
+     "ru": "Старое используют раньше нового.",
+     "ua": "Старе використовують раніше за нове.",
+     "pl": "Stary towar zużywa się przed nowym.",
+     "ro": "Stocul vechi se folosește înaintea celui nou."
+    }
+   },
+   {
+    "q": "The supplier delivered too few eggs. You write on the delivery note:",
+    "options": [
+     "Two cartons of eggs missing",
+     "Nothing",
+     "Too much eggs",
+     "Eggs OK"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Missing items go on the note before you sign.",
+     "ru": "Недостачу вписывают в накладную до подписи.",
+     "ua": "Нестачу вписують у накладну до підпису.",
+     "pl": "Braki wpisuje się na dokumencie przed podpisem.",
+     "ro": "Lipsurile se trec pe aviz înainte de semnătură."
+    }
+   },
+   {
+    "q": "Twenty people for thirty days is:",
+    "options": [
+     "50 person-days",
+     "300 person-days",
+     "600 person-days",
+     "2,030 person-days"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "20 × 30 = 600.",
+     "ru": "20 × 30 = 600.",
+     "ua": "20 × 30 = 600.",
+     "pl": "20 × 30 = 600.",
+     "ro": "20 × 30 = 600."
+    }
+   },
+   {
+    "q": "Which word is uncountable?",
+    "options": [
+     "tin",
+     "carton",
+     "egg",
+     "rice"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "You measure rice, you don't count it: a bag of rice.",
+     "ru": "Рис измеряют, а не считают: a bag of rice.",
+     "ua": "Рис вимірюють, а не рахують: a bag of rice.",
+     "pl": "Ryż się mierzy, nie liczy: a bag of rice.",
+     "ro": "Orezul se măsoară, nu se numără: a bag of rice."
+    }
+   },
+   {
+    "q": "The MLC asks the menu to take into account the crew's:",
+    "options": [
+     "religious and cultural practices",
+     "home ports",
+     "ranks",
+     "salaries"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "MLC Regulation 3.2.",
+     "ru": "MLC, правило 3.2.",
+     "ua": "MLC, правило 3.2.",
+     "pl": "MLC, prawidło 3.2.",
+     "ro": "MLC, regula 3.2."
+    }
+   },
+   {
+    "q": "The yoghurt expires in two days; the voyage is thirty days. The date is too ___.",
+    "options": [
+     "short",
+     "long",
+     "many",
+     "warm"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Too short for the voyage.",
+     "ru": "Слишком короткий для рейса.",
+     "ua": "Надто короткий для рейсу.",
+     "pl": "Za krótka na podróż.",
+     "ro": "Prea scurtă pentru voiaj."
+    }
+   },
+   {
+    "q": "Chilled food usually arrives at:",
+    "options": [
+     "0–5 °C",
+     "−30 °C",
+     "20 °C",
+     "−18 °C"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Chilled: cold, but not frozen.",
+     "ru": "Охлаждённое: холодное, но не замороженное.",
+     "ua": "Охолоджене: холодне, але не заморожене.",
+     "pl": "Schłodzone: zimne, ale nie zamrożone.",
+     "ro": "Refrigerat: rece, dar nu congelat."
+    }
+   },
+   {
+    "q": "A new crew member is Muslim. The cook should offer:",
+    "options": [
+     "halal meat and no pork",
+     "the same as everyone, with pork",
+     "only rice",
+     "only fish"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Respecting religious practice is an MLC requirement.",
+     "ru": "Учитывать религию — требование MLC.",
+     "ua": "Враховувати релігію — вимога MLC.",
+     "pl": "Szacunek dla religii to wymóg MLC.",
+     "ro": "Respectarea religiei e o cerință MLC."
+    }
+   },
+   {
+    "q": "Which is the best order line?",
+    "options": [
+     "Rice many",
+     "Some rice please",
+     "Twenty rice",
+     "Twenty bags of rice, ten kilograms each"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Container, number and size: nothing to guess.",
+     "ru": "Упаковка, количество и размер — нечего угадывать.",
+     "ua": "Упаковка, кількість і розмір — нічого вгадувати.",
+     "pl": "Opakowanie, liczba i wielkość — nie ma co zgadywać.",
+     "ro": "Ambalaj, număr și mărime — nimic de ghicit."
+    }
+   }
+  ]
+ }
+}

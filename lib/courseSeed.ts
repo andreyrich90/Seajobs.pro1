@@ -9,6 +9,10 @@ import safetyFamiliarization from "@/content/course/safety-familiarization.json"
 import mooringStations from "@/content/course/mooring-stations.json";
 import bridgeHandover from "@/content/course/bridge-handover.json";
 import breakdownReport from "@/content/course/breakdown-report.json";
+import galleyProvisions from "@/content/course/galley-provisions.json";
+import galleyHygiene from "@/content/course/galley-hygiene.json";
+import gangwayWatch from "@/content/course/gangway-watch.json";
+import medicalEmergency from "@/content/course/medical-emergency.json";
 
 // Lessons kept in the repository (content/course/<slug>.json), written in a
 // Claude Code session. "Загрузить уроки из репозитория" on /admin/english-course
@@ -33,6 +37,10 @@ export const COURSE_SEED: SeedLesson[] = [
   mooringStations as unknown as SeedLesson,
   bridgeHandover as unknown as SeedLesson,
   breakdownReport as unknown as SeedLesson,
+  galleyProvisions as unknown as SeedLesson,
+  galleyHygiene as unknown as SeedLesson,
+  gangwayWatch as unknown as SeedLesson,
+  medicalEmergency as unknown as SeedLesson,
 ];
 
 /** What an audio key reads, so an edited sentence loses its old recording. */
