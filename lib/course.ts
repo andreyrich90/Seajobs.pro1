@@ -25,6 +25,8 @@ export type CourseWord = {
   tr: L5;
   /** an example sentence, voiced too */
   ex: string;
+  /** the example in the reader's language (no "en": the sentence is English) */
+  exTr?: Partial<L5>;
   /** single tokens that open this word when clicked in any English text */
   forms?: string[];
 };
@@ -39,8 +41,9 @@ export type CourseExercise =
 export type LessonContent = {
   goals: Partial<Record<Lang, string[]>> & { en: string[] };
   words: CourseWord[];
-  dialogue: { title: L5; scene: L5; lines: ClipLine[]; questions: CourseChoice[] };
-  rule: { title: L5; body: L5; examples: string[] };
+  /** lineTr[i] translates lines[i] (kept apart so `lines` stays what is voiced) */
+  dialogue: { title: L5; scene: L5; lines: ClipLine[]; lineTr?: Partial<L5>[]; questions: CourseChoice[] };
+  rule: { title: L5; body: L5; examples: string[]; exampleTr?: Partial<L5>[] };
   exercises: CourseExercise[];
   test: CourseChoice[];
 };
@@ -71,7 +74,7 @@ export function audioItems(c: LessonContent): AudioItem[] {
 // ---- what the page receives: one language, audio URLs filled in ----
 
 export type WordView = {
-  w: string; ipa: string; cyr?: string; tr: string; ex: string; forms: string[];
+  w: string; ipa: string; cyr?: string; tr: string; ex: string; exTr?: string; forms: string[];
   audio?: string; exAudio?: string;
 };
 export type ChoiceView = { q: string; options: string[]; correct: number; why?: string };
@@ -90,10 +93,10 @@ export type LessonView = {
   words: WordView[];
   dialogue: {
     title: string; scene: string; audio?: string;
-    lines: { speaker: string; text: string }[];
+    lines: { speaker: string; text: string; tr?: string }[];
     questions: ChoiceView[];
   };
-  rule: { title: string; body: string; examples: { text: string; audio?: string }[] };
+  rule: { title: string; body: string; examples: { text: string; audio?: string; tr?: string }[] };
   exercises: ExerciseView[];
   test: ChoiceView[];
 };
@@ -105,6 +108,9 @@ export function localizeLesson(
   const c = row.content;
   const a = row.audio ?? {};
   const cyrOk = lang === "ru" || lang === "ua";
+  // A translation only in the reader's own language: none on the English page,
+  // and no English stand-in where a language is missing.
+  const tr = (v?: Partial<L5>) => (lang === "en" || !v ? undefined : v[lang as keyof L5] || undefined);
   const choice = (x: CourseChoice): ChoiceView => ({ q: x.q, options: x.options, correct: x.correct, why: x.why ? pick(x.why, lang) : undefined });
   return {
     slug: row.slug,
@@ -114,7 +120,7 @@ export function localizeLesson(
     summary: pick(row.summary ?? undefined, lang),
     goals: c.goals[lang] ?? c.goals.en,
     words: c.words.map((w) => ({
-      w: w.w, ipa: w.ipa, cyr: cyrOk ? w.cyr : undefined, tr: pick(w.tr, lang), ex: w.ex,
+      w: w.w, ipa: w.ipa, cyr: cyrOk ? w.cyr : undefined, tr: pick(w.tr, lang), ex: w.ex, exTr: tr(w.exTr),
       forms: w.forms ?? [w.w.toLowerCase()],
       audio: a[wordKey(w.w)], exAudio: a[exampleKey(w.w)],
     })),
@@ -122,13 +128,13 @@ export function localizeLesson(
       title: pick(c.dialogue.title, lang),
       scene: pick(c.dialogue.scene, lang),
       audio: a["d:main"],
-      lines: c.dialogue.lines.map((l) => ({ speaker: l.speaker, text: l.text })),
+      lines: c.dialogue.lines.map((l, i) => ({ speaker: l.speaker, text: l.text, tr: tr(c.dialogue.lineTr?.[i]) })),
       questions: c.dialogue.questions.map(choice),
     },
     rule: {
       title: pick(c.rule.title, lang),
       body: pick(c.rule.body, lang),
-      examples: c.rule.examples.map((t, i) => ({ text: t, audio: a[`p:${i}`] })),
+      examples: c.rule.examples.map((t, i) => ({ text: t, audio: a[`p:${i}`], tr: tr(c.rule.exampleTr?.[i]) })),
     },
     exercises: c.exercises.map((x, i): ExerciseView => {
       if (x.type === "listen") return { type: "listen", options: x.options, correct: x.correct, prompt: x.prompt ? pick(x.prompt, lang) : undefined, audio: a[`x:${i}`], say: x.say };
