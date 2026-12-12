@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import {
   Volume2, Play, Pause, ChevronLeft, ChevronRight, CheckCircle2, XCircle, RotateCcw,
-  Eye, EyeOff, Gauge, X, Trophy, Headphones,
+  Eye, EyeOff, Gauge, X, Trophy, Headphones, RotateCw, Languages,
 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -153,10 +153,17 @@ function Card({ children }: { children: ReactNode }) {
 
 // ---------- the dialogue ----------
 
+const clock = (t: number) => {
+  const s = Math.max(0, Math.floor(t));
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+};
+
+/** The conversation: play, pause, seek, ±5 s and a slower speed — a lesson, not an exam. */
 function DialoguePlayer({ url, lines, c }: { url?: string; lines: { speaker: string; text: string }[]; c: CourseCopy }) {
   const ref = useRef<HTMLAudioElement>(null);
   const [playing, setPlaying] = useState(false);
-  const [pos, setPos] = useState(0);
+  const [time, setTime] = useState(0);
+  const [dur, setDur] = useState(0);
   const [slow, setSlow] = useState(false);
 
   useEffect(() => { if (ref.current) ref.current.playbackRate = slow ? 0.8 : 1; }, [slow]);
@@ -172,34 +179,65 @@ function DialoguePlayer({ url, lines, c }: { url?: string; lines: { speaker: str
     if (playing) { a.pause(); return; }
     void a.play();
   }
+  function seek(t: number) {
+    const a = ref.current;
+    if (!a || !Number.isFinite(t)) return;
+    a.currentTime = Math.max(0, Math.min(dur || a.duration || 0, t));
+    setTime(a.currentTime);
+  }
 
+  const skip = "flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/15 text-foam hover:border-brass/50 disabled:opacity-40";
   return (
-    <div className="rounded-xl border border-brass/30 bg-brass/5 px-4 py-3">
+    <div className="rounded-xl border border-brass/30 bg-brass/5 px-3 py-3 sm:px-4">
       {url && (
         <audio
           ref={ref} src={url} preload="auto"
           onPlay={(e) => { if (current && current !== e.currentTarget) stopAll(); current = e.currentTarget; e.currentTarget.playbackRate = slow ? 0.8 : 1; setPlaying(true); }}
           onPause={() => setPlaying(false)}
-          onEnded={() => { setPlaying(false); setPos(0); }}
-          onTimeUpdate={(e) => { const a = e.currentTarget; setPos(a.duration ? a.currentTime / a.duration : 0); }}
+          onEnded={() => setPlaying(false)}
+          onLoadedMetadata={(e) => setDur(e.currentTarget.duration || 0)}
+          onDurationChange={(e) => setDur(e.currentTarget.duration || 0)}
+          onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
         />
       )}
-      <div className="flex items-center gap-3">
+      <div className="flex items-center gap-2 sm:gap-3">
+        {url && (
+          <button type="button" onClick={() => seek(time - 5)} aria-label={c.back5} title={c.back5} className={skip}>
+            <RotateCcw size={15} />
+          </button>
+        )}
         <button
           type="button" onClick={toggle} aria-label={c.playDialogue}
           className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-brass to-brass2 text-[#061523]"
         >
           {playing ? <Pause size={20} /> : <Play size={20} />}
         </button>
+        {url && (
+          <button type="button" onClick={() => seek(time + 5)} aria-label={c.fwd5} title={c.fwd5} className={skip}>
+            <RotateCw size={15} />
+          </button>
+        )}
         <div className="min-w-0 flex-1">
-          <p className="flex items-center gap-1.5 text-sm font-semibold text-white"><Headphones size={15} className="text-brassInk" /> {c.playDialogue}</p>
-          <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-white/10">
-            <div className="h-full bg-brass" style={{ width: `${Math.round(pos * 100)}%` }} />
-          </div>
+          <p className="flex items-center gap-1.5 truncate text-sm font-semibold text-white"><Headphones size={15} className="shrink-0 text-brassInk" /> {c.playDialogue}</p>
+          {url ? (
+            <div className="mt-1 flex items-center gap-2">
+              <input
+                type="range" min={0} max={dur || 0} step={0.1} value={Math.min(time, dur || 0)}
+                onChange={(e) => seek(Number(e.target.value))}
+                aria-label={c.seek}
+                className="h-1.5 w-full cursor-pointer accent-[rgb(var(--c-brass))]"
+              />
+              <span className="shrink-0 text-xs tabular-nums text-mist">{clock(time)} / {clock(dur)}</span>
+            </div>
+          ) : (
+            <div className="mt-1.5 h-1.5 rounded-full bg-white/10" />
+          )}
         </div>
+      </div>
+      <div className="mt-2 flex justify-end">
         <button
           type="button" onClick={() => setSlow((s) => !s)}
-          className={`flex shrink-0 items-center gap-1 rounded-lg border px-2 py-1 text-xs ${slow ? "border-brass/60 text-brassInk" : "border-white/15 text-mist"}`}
+          className={`flex items-center gap-1 rounded-lg border px-2 py-1 text-xs ${slow ? "border-brass/60 text-brassInk" : "border-white/15 text-mist"}`}
         >
           <Gauge size={13} /> {slow ? c.normal : c.slower}
         </button>
@@ -259,6 +297,17 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
   const [step, setStep] = useState(0);
   const [picked, setPicked] = useState<Picked>(null);
   const [showText, setShowText] = useState(false);
+  // The translation under English sentences; on by default, remembered per browser.
+  const [showTr, setShowTr] = useState(true);
+  useEffect(() => {
+    try { if (localStorage.getItem("seajobs:course-tr") === "off") setShowTr(false); } catch { /* storage blocked */ }
+  }, []);
+  function toggleTr() {
+    setShowTr((v) => {
+      try { localStorage.setItem("seajobs:course-tr", v ? "off" : "on"); } catch { /* storage blocked */ }
+      return !v;
+    });
+  }
   const [dAns, setDAns] = useState<Record<number, number>>({});
   const [xAns, setXAns] = useState<Record<number, number>>({});
   const [tAns, setTAns] = useState<Record<number, number>>({});
@@ -274,6 +323,8 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
     for (const w of lesson.words) for (const f of w.forms) m.set(norm(f), w);
     return m;
   }, [lesson.words]);
+
+  const hasTr = lesson.words.some((w) => w.exTr) || lesson.dialogue.lines.some((l) => l.tr) || lesson.rule.examples.some((e) => e.tr);
 
   // Count the run (anonymous or not) once per visit.
   useEffect(() => {
@@ -359,6 +410,12 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
             ))}
           </nav>
 
+          {hasTr && (
+            <button type="button" onClick={toggleTr} className="mt-3 flex items-center gap-1.5 text-xs text-brassInk">
+              <Languages size={14} /> {showTr ? c.trHide : c.trShow}
+            </button>
+          )}
+
           <div className="mt-5 space-y-4">
             {step === 0 && (
               <>
@@ -382,7 +439,10 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
                       </div>
                       <div className="mt-3 flex items-start gap-2 border-t border-white/10 pt-3">
                         <button type="button" onClick={() => play(w.ex, w.exAudio)} aria-label={c.example} className="mt-0.5 text-brassInk"><Volume2 size={16} /></button>
-                        <p className="text-sm italic text-mist">{say(w.ex)}</p>
+                        <div>
+                          <p className="text-sm italic text-mist">{say(w.ex)}</p>
+                          {showTr && w.exTr && <p className="mt-1 text-xs text-mist/80">{w.exTr}</p>}
+                        </div>
                       </div>
                     </Card>
                   ))}
@@ -403,9 +463,12 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
                   {showText && (
                     <div className="mt-3 space-y-2">
                       {lesson.dialogue.lines.map((l, i) => (
-                        <p key={i} className="text-sm leading-relaxed text-foam">
-                          <span className="mr-1.5 font-semibold text-brassInk">{l.speaker}:</span>{say(l.text)}
-                        </p>
+                        <div key={i}>
+                          <p className="text-sm leading-relaxed text-foam">
+                            <span className="mr-1.5 font-semibold text-brassInk">{l.speaker}:</span>{say(l.text)}
+                          </p>
+                          {showTr && l.tr && <p className="mt-0.5 text-xs leading-relaxed text-mist">{l.tr}</p>}
+                        </div>
                       ))}
                     </div>
                   )}
@@ -432,7 +495,10 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
                     {lesson.rule.examples.map((e) => (
                       <li key={e.text} className="flex items-start gap-2.5">
                         <PlayBtn onClick={() => play(e.text, e.audio)} label={c.listenAll} />
-                        <p className="pt-1 text-foam">{say(e.text)}</p>
+                        <div className="pt-1">
+                          <p className="text-foam">{say(e.text)}</p>
+                          {showTr && e.tr && <p className="mt-0.5 text-xs text-mist">{e.tr}</p>}
+                        </div>
                       </li>
                     ))}
                   </ul>

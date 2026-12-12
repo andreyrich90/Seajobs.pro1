@@ -57,6 +57,11 @@ export type CourseCopy = {
   again: string;
   noAudio: string;
   browserVoice: string;
+  back5: string;
+  fwd5: string;
+  seek: string;
+  trShow: string;
+  trHide: string;
 };
 
 export const COURSE_COPY: Record<Lang, CourseCopy> = {
@@ -118,6 +123,11 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     again: "Repeat the lesson",
     noAudio: "The sound for this lesson is being recorded; your browser's voice reads it meanwhile.",
     browserVoice: "browser voice",
+    back5: "Back 5 seconds",
+    fwd5: "Forward 5 seconds",
+    seek: "Position in the recording",
+    trShow: "Show translation",
+    trHide: "Hide translation",
   },
   ru: {
     metaTitle: "Курс морского английского с аудио — бесплатный пробный урок | SeaJobs.pro",
@@ -177,6 +187,11 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     again: "Пройти урок ещё раз",
     noAudio: "Звук для этого урока ещё записывается; пока читает голос вашего браузера.",
     browserVoice: "голос браузера",
+    back5: "Назад на 5 секунд",
+    fwd5: "Вперёд на 5 секунд",
+    seek: "Место в записи",
+    trShow: "Показать перевод",
+    trHide: "Скрыть перевод",
   },
   ua: {
     metaTitle: "Курс морської англійської з аудіо — безкоштовний пробний урок | SeaJobs.pro",
@@ -236,6 +251,11 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     again: "Пройти урок ще раз",
     noAudio: "Звук для цього уроку ще записується; поки читає голос вашого браузера.",
     browserVoice: "голос браузера",
+    back5: "Назад на 5 секунд",
+    fwd5: "Вперед на 5 секунд",
+    seek: "Місце в записі",
+    trShow: "Показати переклад",
+    trHide: "Сховати переклад",
   },
   pl: {
     metaTitle: "Kurs angielskiego morskiego z audio — darmowa lekcja próbna | SeaJobs.pro",
@@ -295,6 +315,11 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     again: "Powtórz lekcję",
     noAudio: "Dźwięk do tej lekcji jest nagrywany; na razie czyta głos przeglądarki.",
     browserVoice: "głos przeglądarki",
+    back5: "5 sekund wstecz",
+    fwd5: "5 sekund do przodu",
+    seek: "Miejsce w nagraniu",
+    trShow: "Pokaż tłumaczenie",
+    trHide: "Ukryj tłumaczenie",
   },
   ro: {
     metaTitle: "Curs de engleză maritimă cu audio — lecție de probă gratuită | SeaJobs.pro",
@@ -354,5 +379,10 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     again: "Reluați lecția",
     noAudio: "Sunetul pentru această lecție se înregistrează; până atunci citește vocea browserului.",
     browserVoice: "vocea browserului",
+    back5: "Înapoi 5 secunde",
+    fwd5: "Înainte 5 secunde",
+    seek: "Poziția în înregistrare",
+    trShow: "Arată traducerea",
+    trHide: "Ascunde traducerea",
   },
 };
