@@ -4,7 +4,7 @@ export const dynamic = "force-dynamic";
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
-import { Plus, Trash2, Pencil, X, Eye, EyeOff, AlertCircle, CheckCircle, Languages } from "lucide-react";
+import { Plus, Trash2, Pencil, X, Eye, EyeOff, AlertCircle, CheckCircle, Languages, Anchor } from "lucide-react";
 import MarkdownEditor from "@/components/MarkdownEditor";
 import { supabase } from "@/lib/supabase/client";
 import type { NewsArticle } from "@/lib/supabase/types";
@@ -66,7 +66,44 @@ export default function AdminNewsPage() {
   const [translating, setTranslating] = useState(false);
   const [translateMsg, setTranslateMsg] = useState<string | null>(null);
 
+  const [ranking, setRanking] = useState(false);
+  const [rankMsg, setRankMsg] = useState<string | null>(null);
+
   useEffect(() => { load(); }, []);
+
+  // Rank names in the guides' and handbook's ru/ua/pl/ro texts become English
+  // (api/admin/article-ranks): a batch a request, repeated until none is left.
+  async function ranksToEnglish() {
+    const { data: { session } } = await supabase.auth.getSession();
+    const token = session?.access_token;
+    if (!token) { setRankMsg("Not signed in."); return; }
+    const headers = { "Content-Type": "application/json", Authorization: `Bearer ${token}` };
+    try {
+      const pre = await (await fetch("/api/admin/article-ranks", { headers })).json();
+      if (!pre.ok) { setRankMsg("Error: " + (pre.error ?? "failed")); return; }
+      if (pre.left === 0) { setRankMsg("Ranks are already in English in every article ✓"); return; }
+      if (!confirm(`Rewrite rank names in English in ${pre.left} article texts (guides and handbook, RU/UA/PL/RO)? Claude reads each text; only the rank names change.`)) return;
+    } catch (e) {
+      setRankMsg("Error: " + (e instanceof Error ? e.message : "failed")); return;
+    }
+    setRanking(true);
+    let total = 0;
+    try {
+      for (let g = 0; g < 60; g++) {
+        setRankMsg(`Ranks → English… ${total} names changed so far`);
+        const d = await (await fetch("/api/admin/article-ranks", { method: "POST", headers })).json();
+        if (!d.ok) { setRankMsg("Error: " + (d.error ?? "failed")); break; }
+        total += d.swaps ?? 0;
+        if (d.left === 0) { setRankMsg(`Done ✓ ${total} rank names changed`); break; }
+        if (!d.done) { setRankMsg(`Stopped: ${d.errors?.[0] ?? "nothing processed"} — ${d.left} left, press again`); break; }
+        setRankMsg(`Ranks → English… ${d.left} texts left, ${total} names changed`);
+      }
+    } catch (e) {
+      setRankMsg("Error: " + (e instanceof Error ? e.message : "failed"));
+    }
+    await load();
+    setRanking(false);
+  }
 
   async function translateExisting() {
     setTranslating(true);
@@ -213,12 +250,18 @@ export default function AdminNewsPage() {
               className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-white/10 disabled:opacity-50">
               <Languages size={16} /> {translating ? "Translating…" : "Translate existing"}
             </button>
+            <button onClick={ranksToEnglish} disabled={ranking}
+              title="Rewrite rank names in the guides and handbook (RU/UA/PL/RO) in English: Deck Cadet, Wiper, Chief Officer…"
+              className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-white/10 disabled:opacity-50">
+              <Anchor size={16} /> {ranking ? "Working…" : "Ranks → English"}
+            </button>
             <button onClick={openAdd}
               className="flex items-center gap-2 rounded-xl bg-gradient-to-br from-brass to-brass2 px-5 py-2.5 text-sm font-bold text-[#061523] transition hover:-translate-y-0.5">
               <Plus size={16} /> New Article
             </button>
           </div>
           {translateMsg && <span className="text-xs text-mist">{translateMsg}</span>}
+          {rankMsg && <span className="text-xs text-mist">{rankMsg}</span>}
         </div>
       </div>
 
