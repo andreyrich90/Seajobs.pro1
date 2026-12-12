@@ -52,6 +52,9 @@ export async function translateText(
         `Preserve meaning, tone and any Markdown formatting/headings. ` +
         `Keep every link target — the URL inside the parentheses — exactly as it is, ` +
         `and keep the markers some lines start with (::, !!, ??, =>) unchanged. ` +
+        `Write ship ranks in English, as the industry does, whatever the language: Master, Chief Officer, Second Officer, Third Officer, ` +
+        `Chief Engineer, Second Engineer, Third Engineer, Fourth Engineer, ETO, Electrician, Fitter, Bosun, AB, OS, Motorman, Oiler, Wiper, ` +
+        `Cook, Messman, Deck Cadet, Engine Cadet — never a local word for them. ` +
         `Output EXACTLY this format and nothing else (no preamble, no code fences):\n` +
         `<<<TITLE>>>\n{translated title on one line}\n<<<CONTENT>>>\n{translated body}`,
       messages: [{ role: "user", content: `<<<TITLE>>>\n${title}\n<<<CONTENT>>>\n${content}` }],

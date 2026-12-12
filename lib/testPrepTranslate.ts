@@ -46,6 +46,7 @@ Translate each explanation into Russian (ru), Ukrainian (ua), Polish (pl) and Ro
 Rules:
 - Keep the meaning exactly; add nothing and leave nothing out.
 - Keep convention and code names, abbreviations, rule numbers, units and figures as they are (COLREG, MARPOL, SOLAS, ISM, ISPS, MLC, STCW, Rule 19(d), Annex VI, 15 ppm, GM, KG, TPC, MCTC, VHF, DSC, EPIRB).
+- Write ship ranks in English, whatever the language: Master, Chief Officer, Chief Engineer, Bosun, AB, OS, Motorman, Wiper, Fitter, Cook, Deck Cadet, Engine Cadet and the rest — never a local word for them.
 - Where seafarers of that language normally use the English term (for example "ballast", "bosun", "chief officer"), use the usual term; give the English word in brackets only when it helps.
 - Quoted English radio phrases or quotes from a recording stay in English inside the quotes.
 - Plain, short sentences, as an instructor would say them.
