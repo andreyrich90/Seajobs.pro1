@@ -13,38 +13,43 @@
   "ro": "Predarea cartului de navigație"
  },
  "summary": {
-  "en": "The 0400 handover: position, course and heading, an overtaking ship and its CPA, the night orders — and when you may say \"I relieve you\".",
-  "ru": "Сдача вахты в 04:00: место, курс и курс по компасу, обгоняющее судно и его ДКС, ночные распоряжения — и когда можно сказать «I relieve you».",
-  "ua": "Здача вахти о 04:00: місце, курс і курс за компасом, судно, що обганяє, і його ДНЗ, нічні розпорядження — і коли можна сказати «I relieve you».",
-  "pl": "Przekazanie wachty o 04:00: pozycja, kurs i kurs dziobu, statek wyprzedzający i jego CPA, polecenia nocne — i kiedy wolno powiedzieć „I relieve you”.",
-  "ro": "Predarea cartului la 04:00: poziția, drumul și capul compas, o navă care depășește și CPA-ul ei, ordinele de noapte — și când poți spune „I relieve you”."
+  "en": "The 0400 handover and a night call to the Master: what STCW asks before \"I relieve you\", course and heading, CPA and TCPA, the steady bearing, and COLREG Rules 13 to 17.",
+  "ru": "Сдача вахты в 04:00 и ночной вызов Master: что требует ПДНВ перед «I relieve you», курс и курс по компасу, ДКС и время сближения, неизменный пеленг и правила 13–17 МППСС.",
+  "ua": "Здача вахти о 04:00 і нічний виклик Master: що вимагає ПДНВ перед «I relieve you», курс і курс за компасом, ДНЗ і час зближення, незмінний пеленг і правила 13–17 МППЗС.",
+  "pl": "Przekazanie wachty o 04:00 i nocne wezwanie Mastera: czego STCW wymaga przed „I relieve you”, kurs i kurs dziobu, CPA i TCPA, stały namiar i prawidła 13–17 COLREG.",
+  "ro": "Predarea cartului la 04:00 și chemarea Master-ului noaptea: ce cere STCW înainte de „I relieve you”, drumul și capul compas, CPA și TCPA, relevmentul constant și regulile 13–17 COLREG."
  },
  "content": {
   "goals": {
    "en": [
-    "learn 12 words of the bridge watch: heading, target, CPA, overtake, night orders, relieve…",
-    "follow a 0400 watch handover between the Second Officer and the Chief Officer by ear",
-    "report the past, the present and the next hours: Past Simple, Present Perfect, will"
+    "learn 24 words of the bridge watch and 12 phrases: heading, bearing, CPA, TCPA, give-way vessel, night orders, I relieve you…",
+    "know what STCW requires at a handover and what COLREG Rules 7, 13, 15, 16 and 17 say",
+    "follow a 0400 handover and a night call to the Master by ear",
+    "report the past, the present and the next hours, and report a target in the standard order"
    ],
    "ru": [
-    "выучите 12 слов ходовой вахты: heading, target, CPA, overtake, night orders, relieve…",
-    "поймёте на слух сдачу вахты в 04:00 от Second Officer к Chief Officer",
-    "научитесь докладывать о прошлом, настоящем и ближайших часах: Past Simple, Present Perfect, will"
+    "выучите 24 слова ходовой вахты и 12 фраз: heading, bearing, CPA, TCPA, give-way vessel, night orders, I relieve you…",
+    "узнаете, что требует ПДНВ при сдаче вахты и что говорят правила 7, 13, 15, 16 и 17 МППСС",
+    "поймёте на слух сдачу вахты в 04:00 и ночной вызов Master",
+    "научитесь докладывать о прошлом, настоящем и ближайших часах и докладывать о цели в стандартном порядке"
    ],
    "ua": [
-    "вивчите 12 слів ходової вахти: heading, target, CPA, overtake, night orders, relieve…",
-    "зрозумієте на слух здачу вахти о 04:00 від Second Officer до Chief Officer",
-    "навчитеся доповідати про минуле, теперішнє й найближчі години: Past Simple, Present Perfect, will"
+    "вивчите 24 слова ходової вахти й 12 фраз: heading, bearing, CPA, TCPA, give-way vessel, night orders, I relieve you…",
+    "дізнаєтеся, що вимагає ПДНВ під час здачі вахти й що кажуть правила 7, 13, 15, 16 і 17 МППЗС",
+    "зрозумієте на слух здачу вахти о 04:00 і нічний виклик Master",
+    "навчитеся доповідати про минуле, теперішнє й найближчі години та доповідати про ціль у стандартному порядку"
    ],
    "pl": [
-    "poznasz 12 słów z wachty nawigacyjnej: heading, target, CPA, overtake, night orders, relieve…",
-    "zrozumiesz ze słuchu przekazanie wachty o 04:00 od Second Officera do Chief Officera",
-    "nauczysz się meldować o przeszłości, teraźniejszości i najbliższych godzinach: Past Simple, Present Perfect, will"
+    "poznasz 24 słowa z wachty nawigacyjnej i 12 zwrotów: heading, bearing, CPA, TCPA, give-way vessel, night orders, I relieve you…",
+    "dowiesz się, czego STCW wymaga przy przekazaniu wachty i co mówią prawidła 7, 13, 15, 16 i 17 COLREG",
+    "zrozumiesz ze słuchu przekazanie wachty o 04:00 i nocne wezwanie Mastera",
+    "nauczysz się meldować o przeszłości, teraźniejszości i najbliższych godzinach oraz o echu w stałej kolejności"
    ],
    "ro": [
-    "învățați 12 cuvinte ale cartului de navigație: heading, target, CPA, overtake, night orders, relieve…",
-    "înțelegeți după ureche predarea cartului la 04:00 de la Second Officer la Chief Officer",
-    "raportați trecutul, prezentul și orele următoare: Past Simple, Present Perfect, will"
+    "învățați 24 de cuvinte ale cartului și 12 expresii: heading, bearing, CPA, TCPA, give-way vessel, night orders, I relieve you…",
+    "aflați ce cere STCW la predarea cartului și ce spun regulile 7, 13, 15, 16 și 17 COLREG",
+    "înțelegeți după ureche predarea de la 04:00 și chemarea Master-ului noaptea",
+    "raportați trecutul, prezentul și orele următoare și o țintă în ordinea standard"
    ]
   },
   "words": [
@@ -324,8 +329,544 @@
      "pl": "Ostatnią pozycję określono o 03:45.",
      "ro": "Ultimul punct observat a fost la 03:45."
     }
+   },
+   {
+    "w": "waypoint",
+    "ipa": "/ˈweɪpɔɪnt/",
+    "cyr": "уэ́йпойнт",
+    "tr": {
+     "en": "a point on the planned route where the course changes",
+     "ru": "путевая точка",
+     "ua": "путева точка",
+     "pl": "punkt drogi (waypoint)",
+     "ro": "punct de trasă (waypoint)"
+    },
+    "ex": "We will reach the next waypoint at oh five thirty.",
+    "forms": [
+     "waypoint",
+     "waypoints"
+    ],
+    "exTr": {
+     "ru": "К следующей путевой точке выйдем в 05:30.",
+     "ua": "До наступної путевої точки вийдемо о 05:30.",
+     "pl": "Do następnego punktu drogi dojdziemy o 05:30.",
+     "ro": "Ajungem la următorul waypoint la 05:30."
+    }
+   },
+   {
+    "w": "TCPA",
+    "ipa": "/ˌtiː siː piː ˈeɪ/",
+    "cyr": "ти си пи эй",
+    "tr": {
+     "en": "time to closest point of approach",
+     "ru": "время до кратчайшего сближения",
+     "ua": "час до найкоротшого зближення",
+     "pl": "czas do najbliższego zbliżenia",
+     "ro": "timpul până la apropierea minimă"
+    },
+    "ex": "CPA zero point two miles, TCPA eighteen minutes.",
+    "forms": [
+     "tcpa"
+    ],
+    "exTr": {
+     "ru": "ДКС ноль две мили, время до сближения — восемнадцать минут.",
+     "ua": "ДНЗ нуль дві милі, час до зближення — вісімнадцять хвилин.",
+     "pl": "CPA zero przecinek dwie mili, TCPA osiemnaście minut.",
+     "ro": "CPA zero virgulă două mile, TCPA optsprezece minute."
+    }
+   },
+   {
+    "w": "bearing",
+    "ipa": "/ˈbeərɪŋ/",
+    "cyr": "бэ́эрин",
+    "tr": {
+     "en": "the direction of an object from you, in degrees",
+     "ru": "пеленг",
+     "ua": "пеленг",
+     "pl": "namiar",
+     "ro": "relevment"
+    },
+    "ex": "Her bearing is not changing.",
+    "forms": [
+     "bearing",
+     "bearings"
+    ],
+    "exTr": {
+     "ru": "Её пеленг не меняется.",
+     "ua": "Її пеленг не змінюється.",
+     "pl": "Jej namiar się nie zmienia.",
+     "ro": "Relevmentul ei nu se schimbă."
+    }
+   },
+   {
+    "w": "range",
+    "ipa": "/reɪndʒ/",
+    "cyr": "рэйндж",
+    "tr": {
+     "en": "the distance to a target",
+     "ru": "дистанция (до цели)",
+     "ua": "дистанція (до цілі)",
+     "pl": "odległość (do echa)",
+     "ro": "distanța (până la țintă)"
+    },
+    "ex": "A tanker on the starboard bow, range four miles.",
+    "forms": [
+     "range"
+    ],
+    "exTr": {
+     "ru": "Танкер справа по носу, дистанция четыре мили.",
+     "ua": "Танкер праворуч по носі, дистанція чотири милі.",
+     "pl": "Tankowiec z prawej przed dziobem, odległość cztery mile.",
+     "ro": "Un tanc pe prova tribord, distanța patru mile."
+    }
+   },
+   {
+    "w": "give-way vessel",
+    "ipa": "/ˌɡɪv ˈweɪ ˈvesl/",
+    "cyr": "гив уэй вэсл",
+    "tr": {
+     "en": "the ship that must keep out of the way",
+     "ru": "судно, которое уступает дорогу",
+     "ua": "судно, що поступається дорогою",
+     "pl": "statek ustępujący drogi",
+     "ro": "nava care trebuie să se ferească"
+    },
+    "ex": "She is crossing from starboard, so we are the give-way vessel.",
+    "forms": [
+     "give-way"
+    ],
+    "exTr": {
+     "ru": "Она пересекает курс справа, значит уступать дорогу должны мы.",
+     "ua": "Вона перетинає курс праворуч, отже поступатися дорогою маємо ми.",
+     "pl": "Przecina kurs z prawej, więc to my ustępujemy drogi.",
+     "ro": "Ne taie drumul din tribord, deci noi trebuie să ne ferim."
+    }
+   },
+   {
+    "w": "stand-on vessel",
+    "ipa": "/ˌstænd ˈɒn ˈvesl/",
+    "cyr": "стэнд он вэсл",
+    "tr": {
+     "en": "the ship that keeps her course and speed",
+     "ru": "судно, которое сохраняет курс и скорость",
+     "ua": "судно, що зберігає курс і швидкість",
+     "pl": "statek uprzywilejowany (utrzymuje kurs i prędkość)",
+     "ro": "nava care își menține drumul și viteza"
+    },
+    "ex": "The stand-on vessel keeps her course and speed.",
+    "forms": [
+     "stand-on"
+    ],
+    "exTr": {
+     "ru": "Судно, которому уступают, сохраняет курс и скорость.",
+     "ua": "Судно, якому поступаються, зберігає курс і швидкість.",
+     "pl": "Statek uprzywilejowany utrzymuje kurs i prędkość.",
+     "ro": "Nava care nu se ferește își menține drumul și viteza."
+    }
+   },
+   {
+    "w": "quarter",
+    "ipa": "/ˈkwɔːtə/",
+    "cyr": "кво́:тэ",
+    "tr": {
+     "en": "the direction behind the beam, towards the stern",
+     "ru": "раковина (направление позади траверза)",
+     "ua": "раковина (напрямок позаду траверзу)",
+     "pl": "rufa (kierunek za trawersem)",
+     "ro": "pupa (direcția înapoia traversului)"
+    },
+    "ex": "A container ship is coming up on our starboard quarter.",
+    "forms": [
+     "quarter",
+     "quarters"
+    ],
+    "exTr": {
+     "ru": "Контейнеровоз подходит по нашей правой раковине.",
+     "ua": "Контейнеровоз підходить по нашій правій раковині.",
+     "pl": "Kontenerowiec zbliża się z naszej prawej rufy.",
+     "ro": "Un portcontainer se apropie pe pupa noastră tribord."
+    }
+   },
+   {
+    "w": "ECDIS",
+    "ipa": "/ˈekdɪs/",
+    "cyr": "э́кдис",
+    "tr": {
+     "en": "the electronic chart system",
+     "ru": "ЭКНИС — электронная картографическая система",
+     "ua": "ЕКНІС — електронна картографічна система",
+     "pl": "ECDIS — elektroniczny system map",
+     "ro": "ECDIS — sistemul de hărți electronice"
+    },
+    "ex": "Our position is on the ECDIS and in the logbook.",
+    "forms": [
+     "ecdis"
+    ],
+    "exTr": {
+     "ru": "Наше место — на ЭКНИС и в журнале.",
+     "ua": "Наше місце — на ЕКНІС і в журналі.",
+     "pl": "Nasza pozycja jest w ECDIS i w dzienniku.",
+     "ro": "Poziția noastră e pe ECDIS și în jurnal."
+    }
+   },
+   {
+    "w": "gyro error",
+    "ipa": "/ˈdʒaɪrəʊ ˈerə/",
+    "cyr": "джа́йроу э́рэ",
+    "tr": {
+     "en": "how many degrees the gyrocompass is wrong",
+     "ru": "поправка гирокомпаса",
+     "ua": "поправка гірокомпаса",
+     "pl": "poprawka żyrokompasu",
+     "ro": "eroarea girocompasului"
+    },
+    "ex": "The gyro error is one degree high.",
+    "forms": [
+     "gyro"
+    ],
+    "exTr": {
+     "ru": "Гирокомпас завышает на один градус.",
+     "ua": "Гірокомпас завищує на один градус.",
+     "pl": "Żyrokompas pokazuje o jeden stopień za dużo.",
+     "ro": "Girocompasul arată cu un grad mai mult."
+    }
+   },
+   {
+    "w": "autopilot",
+    "ipa": "/ˈɔːtəʊpaɪlət/",
+    "cyr": "о́:тоупайлэт",
+    "tr": {
+     "en": "automatic steering",
+     "ru": "авторулевой",
+     "ua": "авторульовий",
+     "pl": "autopilot",
+     "ro": "pilot automat"
+    },
+    "ex": "We are on autopilot. Switch to hand steering in traffic.",
+    "forms": [
+     "autopilot"
+    ],
+    "exTr": {
+     "ru": "Идём на авторулевом. В плотном движении переходи на ручное.",
+     "ua": "Ідемо на авторульовому. У щільному русі переходь на ручне.",
+     "pl": "Płyniemy na autopilocie. W ruchu przejdź na ręczne.",
+     "ro": "Mergem pe pilot automat. În trafic treci pe guvernare manuală."
+    }
+   },
+   {
+    "w": "lookout",
+    "ipa": "/ˈlʊkaʊt/",
+    "cyr": "лу́каут",
+    "tr": {
+     "en": "watching by sight and hearing; the person who does it",
+     "ru": "впередсмотрящий, наблюдение",
+     "ua": "впереддивлячий, спостереження",
+     "pl": "obserwator, obserwacja",
+     "ro": "veghea (omul de veghe)"
+    },
+    "ex": "Is the lookout on the bridge?",
+    "forms": [
+     "lookout",
+     "lookouts"
+    ],
+    "exTr": {
+     "ru": "Впередсмотрящий на мостике?",
+     "ua": "Впереддивлячий на містку?",
+     "pl": "Czy obserwator jest na mostku?",
+     "ro": "Omul de veghe e pe comandă?"
+    }
+   },
+   {
+    "w": "logbook",
+    "ipa": "/ˈlɒɡbʊk/",
+    "cyr": "ло́гбук",
+    "tr": {
+     "en": "the official book where the watch is recorded",
+     "ru": "судовой журнал",
+     "ua": "судновий журнал",
+     "pl": "dziennik okrętowy",
+     "ro": "jurnalul de bord"
+    },
+    "ex": "Write the alteration in the logbook.",
+    "forms": [
+     "logbook",
+     "logbooks",
+     "log"
+    ],
+    "exTr": {
+     "ru": "Запиши изменение курса в журнал.",
+     "ua": "Запиши зміну курсу в журнал.",
+     "pl": "Wpisz zmianę kursu do dziennika.",
+     "ro": "Notează schimbarea de drum în jurnal."
+    }
    }
   ],
+  "phrases": [
+   {
+    "en": "Are you ready to hand over?",
+    "tr": {
+     "ru": "Готов сдавать вахту?",
+     "ua": "Готовий здавати вахту?",
+     "pl": "Gotowy do przekazania wachty?",
+     "ro": "Ești gata să predai cartul?"
+    }
+   },
+   {
+    "en": "Course one eight five, speed twelve point five knots.",
+    "tr": {
+     "ru": "Курс сто восемьдесят пять, скорость двенадцать с половиной узлов.",
+     "ua": "Курс сто вісімдесят п'ять, швидкість дванадцять з половиною вузлів.",
+     "pl": "Kurs sto osiemdziesiąt pięć, prędkość dwanaście i pół węzła.",
+     "ro": "Drum o sută optzeci și cinci, viteză doisprezece noduri și jumătate."
+    },
+    "note": {
+     "en": "A course is said digit by digit, always three digits: \"zero eight five\", never \"eighty-five\".",
+     "ru": "Курс говорят по цифрам и всегда тремя цифрами: «zero eight five», а не «eighty-five».",
+     "ua": "Курс кажуть по цифрах і завжди трьома цифрами: «zero eight five», а не «eighty-five».",
+     "pl": "Kurs podaje się cyfra po cyfrze, zawsze trzema: „zero eight five”, nigdy „eighty-five”.",
+     "ro": "Drumul se spune cifră cu cifră, mereu trei cifre: „zero eight five”, niciodată „eighty-five”."
+    }
+   },
+   {
+    "en": "We are on autopilot.",
+    "tr": {
+     "ru": "Идём на авторулевом.",
+     "ua": "Ідемо на авторульовому.",
+     "pl": "Płyniemy na autopilocie.",
+     "ro": "Mergem pe pilot automat."
+    }
+   },
+   {
+    "en": "Two targets on the radar.",
+    "tr": {
+     "ru": "Две цели на радаре.",
+     "ua": "Дві цілі на радарі.",
+     "pl": "Dwa echa na radarze.",
+     "ro": "Două ținte pe radar."
+    }
+   },
+   {
+    "en": "CPA zero point eight miles, TCPA twelve minutes.",
+    "tr": {
+     "ru": "ДКС ноль восемь мили, до сближения двенадцать минут.",
+     "ua": "ДНЗ нуль вісім милі, до зближення дванадцять хвилин.",
+     "pl": "CPA zero przecinek osiem mili, TCPA dwanaście minut.",
+     "ro": "CPA zero virgulă opt mile, TCPA douăsprezece minute."
+    },
+    "note": {
+     "en": "Give both: how close (CPA) and how soon (TCPA). A close CPA in forty minutes is a different problem from one in five.",
+     "ru": "Называйте оба: насколько близко (CPA) и как скоро (TCPA). Малая ДКС через сорок минут и через пять — разные задачи.",
+     "ua": "Називайте обидва: наскільки близько (CPA) і як скоро (TCPA). Мала ДНЗ за сорок хвилин і за п'ять — різні задачі.",
+     "pl": "Podaj oba: jak blisko (CPA) i jak szybko (TCPA). Małe CPA za czterdzieści minut i za pięć to różne problemy.",
+     "ro": "Spune-le pe amândouă: cât de aproape (CPA) și cât de curând (TCPA). Un CPA mic peste patruzeci de minute e altă problemă decât peste cinci."
+    }
+   },
+   {
+    "en": "She is overtaking us on the starboard quarter.",
+    "tr": {
+     "ru": "Нас обгоняют по правой раковине.",
+     "ua": "Нас обганяють по правій раковині.",
+     "pl": "Wyprzedza nas z prawej rufy.",
+     "ro": "Ne depășește pe pupa tribord."
+    }
+   },
+   {
+    "en": "Her bearing is not changing.",
+    "tr": {
+     "ru": "Её пеленг не меняется.",
+     "ua": "Її пеленг не змінюється.",
+     "pl": "Jej namiar się nie zmienia.",
+     "ro": "Relevmentul ei nu se schimbă."
+    },
+    "note": {
+     "en": "The most important sentence on a bridge: a steady bearing with a closing range means risk of collision.",
+     "ru": "Самая важная фраза на мостике: пеленг не меняется, а дистанция сокращается — есть опасность столкновения.",
+     "ua": "Найважливіша фраза на містку: пеленг не змінюється, а дистанція скорочується — є небезпека зіткнення.",
+     "pl": "Najważniejsze zdanie na mostku: stały namiar i malejąca odległość to ryzyko zderzenia.",
+     "ro": "Cea mai importantă frază pe comandă: relevment constant și distanță în scădere înseamnă risc de coliziune."
+    }
+   },
+   {
+    "en": "We will reach the next waypoint at oh five thirty.",
+    "tr": {
+     "ru": "К следующей путевой точке выйдем в 05:30.",
+     "ua": "До наступної путевої точки вийдемо о 05:30.",
+     "pl": "Do następnego punktu drogi dojdziemy o 05:30.",
+     "ro": "Ajungem la următorul waypoint la 05:30."
+    }
+   },
+   {
+    "en": "Call the Master if visibility drops below three miles.",
+    "tr": {
+     "ru": "Вызвать Master, если видимость упадёт ниже трёх миль.",
+     "ua": "Викликати Master, якщо видимість упаде нижче трьох миль.",
+     "pl": "Wezwać Mastera, jeśli widzialność spadnie poniżej trzech mil.",
+     "ro": "Chemați-l pe Master dacă vizibilitatea scade sub trei mile."
+    }
+   },
+   {
+    "en": "My eyes are used to the dark.",
+    "tr": {
+     "ru": "Глаза привыкли к темноте.",
+     "ua": "Очі звикли до темряви.",
+     "pl": "Oczy przyzwyczaiły się do ciemności.",
+     "ro": "Ochii mi s-au obișnuit cu întunericul."
+    }
+   },
+   {
+    "en": "I relieve you.",
+    "tr": {
+     "ru": "Принимаю вахту.",
+     "ua": "Приймаю вахту.",
+     "pl": "Przejmuję wachtę.",
+     "ro": "Preiau cartul."
+    },
+    "note": {
+     "en": "Said by the officer taking over. From this moment the watch and its responsibility are theirs.",
+     "ru": "Говорит заступающий офицер. С этой минуты вахта и ответственность — его.",
+     "ua": "Каже офіцер, що заступає. З цієї хвилини вахта й відповідальність — його.",
+     "pl": "Mówi oficer obejmujący wachtę. Od tej chwili wachta i odpowiedzialność są jego.",
+     "ro": "O spune ofițerul care preia. Din acest moment cartul și răspunderea sunt ale lui."
+    }
+   },
+   {
+    "en": "You have the watch.",
+    "tr": {
+     "ru": "Вахта ваша.",
+     "ua": "Вахта ваша.",
+     "pl": "Wachta jest twoja.",
+     "ro": "Cartul e al tău."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "The watch handover: what STCW and COLREG expect",
+    "ru": "Сдача вахты: чего требуют ПДНВ и МППСС",
+    "ua": "Здача вахти: чого вимагають ПДНВ і МППЗС",
+    "pl": "Przekazanie wachty: czego wymagają STCW i COLREG",
+    "ro": "Predarea cartului: ce cer STCW și COLREG"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "What STCW says about taking over",
+      "ru": "Что говорит ПДНВ о приёме вахты",
+      "ua": "Що каже ПДНВ про приймання вахти",
+      "pl": "Co mówi STCW o przejmowaniu wachty",
+      "ro": "Ce spune STCW despre preluarea cartului"
+     },
+     "body": {
+      "en": "The rules for a navigational watch are in the **STCW Code, section A-VIII/2**. The main points:\n• The officer of the watch **must not hand over** if the relieving officer is clearly not fit for the watch — then the Master is told.\n• The relieving officer must **not take over until their vision is fully adjusted** to the light. At night that takes several minutes.\n• If a **manoeuvre** or an action to avoid a ship is under way, the handover waits until it is finished.\n• The relieving officer must be satisfied about the position, course, speed and draught, the Master's orders, the weather and visibility, hazards ahead, the equipment, and the traffic.",
+      "ru": "Правила ходовой вахты — в **Кодексе ПДНВ, раздел A-VIII/2**. Главное:\n• Вахтенный помощник **не должен сдавать вахту**, если заступающий явно не готов к ней, — тогда докладывают Master.\n• Заступающий **не принимает вахту, пока зрение полностью не привыкло** к освещению. Ночью на это уходит несколько минут.\n• Если идёт **маневр** или расхождение с судном, сдача ждёт, пока он не закончится.\n• Заступающий должен убедиться в месте, курсе, скорости и осадке, в распоряжениях Master, погоде и видимости, опасностях впереди, работе оборудования и обстановке.",
+      "ua": "Правила ходової вахти — у **Кодексі ПДНВ, розділ A-VIII/2**. Головне:\n• Вахтовий помічник **не повинен здавати вахту**, якщо той, хто заступає, явно не готовий до неї, — тоді доповідають Master.\n• Той, хто заступає, **не приймає вахту, поки зір повністю не звик** до освітлення. Уночі на це йде кілька хвилин.\n• Якщо триває **маневр** або розходження із судном, здача чекає, поки він не закінчиться.\n• Той, хто заступає, має переконатися в місці, курсі, швидкості й осадці, розпорядженнях Master, погоді й видимості, небезпеках попереду, роботі обладнання й обстановці.",
+      "pl": "Zasady wachty nawigacyjnej są w **Kodeksie STCW, sekcja A-VIII/2**. Najważniejsze:\n• Oficer wachtowy **nie przekazuje wachty**, jeśli zmiennik wyraźnie nie jest do niej zdolny — wtedy zawiadamia się Mastera.\n• Zmiennik **nie przejmuje wachty, dopóki wzrok w pełni nie przywyknie** do oświetlenia. W nocy trwa to kilka minut.\n• Jeśli trwa **manewr** lub mijanie innego statku, przekazanie czeka do jego zakończenia.\n• Zmiennik musi upewnić się co do pozycji, kursu, prędkości i zanurzenia, poleceń Mastera, pogody i widzialności, zagrożeń przed dziobem, sprzętu i ruchu statków.",
+      "ro": "Regulile cartului de navigație sunt în **Codul STCW, secțiunea A-VIII/2**. Pe scurt:\n• Ofițerul de cart **nu predă cartul** dacă cel care îl preia nu e în mod evident apt — atunci e anunțat Master-ul.\n• Cel care preia **nu preia cartul până nu i se adaptează complet vederea** la lumină. Noaptea durează câteva minute.\n• Dacă e în curs o **manevră** sau o evitare, predarea așteaptă până se termină.\n• Cel care preia trebuie să fie sigur de poziție, drum, viteză și pescaj, ordinele Master-ului, vreme și vizibilitate, pericolele din față, echipament și trafic."
+     },
+     "tip": {
+      "en": "Come to the bridge ten or fifteen minutes early at night. Your eyes need that time, and the handover should not be rushed.",
+      "ru": "Ночью приходите на мостик на 10–15 минут раньше. Глазам нужно это время, а сдачу не стоит торопить.",
+      "ua": "Уночі приходьте на місток на 10–15 хвилин раніше. Очам потрібен цей час, а здачу не варто квапити.",
+      "pl": "W nocy przychodź na mostek 10–15 minut wcześniej. Oczy potrzebują tego czasu, a przekazania nie należy poganiać.",
+      "ro": "Noaptea vino pe comandă cu 10–15 minute mai devreme. Ochii au nevoie de timp, iar predarea nu trebuie grăbită."
+     }
+    },
+    {
+     "h": {
+      "en": "Your checklist before \"I relieve you\"",
+      "ru": "Чек-лист перед «I relieve you»",
+      "ua": "Чек-лист перед «I relieve you»",
+      "pl": "Lista przed „I relieve you”",
+      "ro": "Lista ta înainte de „I relieve you”"
+     },
+     "body": {
+      "en": "• **Position**: the last **position fix** on the chart or **ECDIS** and how it was obtained.\n• **Course, heading and speed**; steering on **autopilot** or by hand; the **gyro error**.\n• **Traffic**: every target, its **range**, **bearing**, **CPA** and **TCPA**.\n• **The route ahead**: the next **waypoint**, the next alteration, shallow water, traffic separation schemes.\n• **Orders**: the Master's standing and **night orders** — read and sign them.\n• **Weather and visibility**; the **lookout** is on the bridge.\n• **Equipment**: radars, ECDIS, compass, navigation lights.",
+      "ru": "• **Место**: последняя **обсервация** на карте или **ЭКНИС** и чем она получена.\n• **Курс, курс по компасу и скорость**; руль на **авторулевом** или ручной; **поправка гирокомпаса**.\n• **Обстановка**: каждая цель, её **дистанция**, **пеленг**, **ДКС** и **время до сближения**.\n• **Маршрут впереди**: следующая **путевая точка**, ближайший поворот, мелководье, системы разделения движения.\n• **Распоряжения**: постоянные и **ночные распоряжения** Master — прочитать и подписать.\n• **Погода и видимость**; **впередсмотрящий** на мостике.\n• **Оборудование**: радары, ЭКНИС, компас, ходовые огни.",
+      "ua": "• **Місце**: остання **обсервація** на карті чи **ЕКНІС** і чим її отримано.\n• **Курс, курс за компасом і швидкість**; стерно на **авторульовому** чи ручне; **поправка гірокомпаса**.\n• **Обстановка**: кожна ціль, її **дистанція**, **пеленг**, **ДНЗ** і **час до зближення**.\n• **Маршрут попереду**: наступна **путева точка**, найближчий поворот, мілководдя, системи розділення руху.\n• **Розпорядження**: постійні й **нічні розпорядження** Master — прочитати й підписати.\n• **Погода й видимість**; **впереддивлячий** на містку.\n• **Обладнання**: радари, ЕКНІС, компас, ходові вогні.",
+      "pl": "• **Pozycja**: ostatnia **pozycja obserwowana** na mapie lub w **ECDIS** i jak ją uzyskano.\n• **Kurs, kurs dziobu i prędkość**; sterowanie na **autopilocie** czy ręczne; **poprawka żyrokompasu**.\n• **Ruch statków**: każde echo, jego **odległość**, **namiar**, **CPA** i **TCPA**.\n• **Trasa przed nami**: następny **punkt drogi**, najbliższa zmiana kursu, płytka woda, systemy rozgraniczenia ruchu.\n• **Polecenia**: stałe i **nocne polecenia** Mastera — przeczytać i podpisać.\n• **Pogoda i widzialność**; **obserwator** na mostku.\n• **Sprzęt**: radary, ECDIS, kompas, światła nawigacyjne.",
+      "ro": "• **Poziția**: ultimul **punct observat** pe hartă sau pe **ECDIS** și cum a fost obținut.\n• **Drumul, capul compas și viteza**; guvernare pe **pilot automat** sau manuală; **eroarea girocompasului**.\n• **Traficul**: fiecare țintă, **distanța**, **relevmentul**, **CPA** și **TCPA**.\n• **Traseul din față**: următorul **waypoint**, următoarea schimbare de drum, ape mici, scheme de separare a traficului.\n• **Ordinele**: ordinele permanente și **de noapte** ale Master-ului — citite și semnate.\n• **Vremea și vizibilitatea**; **omul de veghe** e pe comandă.\n• **Echipamentul**: radare, ECDIS, compas, lumini de navigație."
+     }
+    },
+    {
+     "h": {
+      "en": "Course and heading are not the same",
+      "ru": "Курс и курс по компасу — не одно и то же",
+      "ua": "Курс і курс за компасом — не одне й те саме",
+      "pl": "Kurs i kurs dziobu to nie to samo",
+      "ro": "Drumul și capul compas nu sunt același lucru"
+     },
+     "body": {
+      "en": "• **Heading** is where the bow points. **Course** is where you plan to go; on ECDIS you also see **COG** and **SOG** — course and speed over the ground, where the ship really goes.\n• Wind and current push the ship sideways. To keep the planned course, you steer a heading a few degrees into them. In the dialogue: course 185, heading 183, because the current sets the ship east.\n• So when you report, say which one you mean: \"Course one eight five, heading one eight three.\" ",
+      "ru": "• **Heading** — куда смотрит нос. **Course** — куда вы собираетесь идти; на ЭКНИС видны ещё **COG** и **SOG** — курс и скорость относительно грунта, то есть куда судно идёт на самом деле.\n• Ветер и течение сносят судно вбок. Чтобы держать заданный курс, рулят на несколько градусов против сноса. В диалоге: курс 185, по компасу 183, потому что течение сносит на восток.\n• Поэтому в докладе говорите, что именно называете: «Course one eight five, heading one eight three».",
+      "ua": "• **Heading** — куди дивиться ніс. **Course** — куди ви збираєтеся йти; на ЕКНІС видно ще **COG** і **SOG** — курс і швидкість відносно ґрунту, тобто куди судно йде насправді.\n• Вітер і течія зносять судно вбік. Щоб тримати заданий курс, кермують на кілька градусів проти зносу. У діалозі: курс 185, за компасом 183, бо течія зносить на схід.\n• Тому в доповіді кажіть, що саме називаєте: «Course one eight five, heading one eight three».",
+      "pl": "• **Heading** to kierunek dziobu. **Course** to kierunek, którym chcesz płynąć; w ECDIS widać jeszcze **COG** i **SOG** — kurs i prędkość nad dnem, czyli dokąd statek naprawdę płynie.\n• Wiatr i prąd znoszą statek w bok. Żeby utrzymać zaplanowany kurs, steruje się kilka stopni pod znos. W dialogu: kurs 185, kurs dziobu 183, bo prąd znosi na wschód.\n• Dlatego w meldunku mów, o który chodzi: „Course one eight five, heading one eight three”.",
+      "ro": "• **Heading** e direcția provei. **Course** e drumul pe care vrei să mergi; pe ECDIS vezi și **COG** și **SOG** — drumul și viteza față de fund, adică unde merge nava de fapt.\n• Vântul și curentul împing nava lateral. Ca să ții drumul planificat, guvernezi câteva grade împotriva derivei. În dialog: drum 185, cap compas 183, pentru că curentul derivă nava spre est.\n• De aceea în raport spune la care te referi: „Course one eight five, heading one eight three”."
+     }
+    },
+    {
+     "h": {
+      "en": "CPA, TCPA and the steady bearing",
+      "ru": "ДКС, время сближения и неизменный пеленг",
+      "ua": "ДНЗ, час зближення й незмінний пеленг",
+      "pl": "CPA, TCPA i stały namiar",
+      "ro": "CPA, TCPA și relevmentul constant"
+     },
+     "body": {
+      "en": "• **CPA** — how close a target will pass; **TCPA** — how many minutes until then. Both come from the radar's tracking (ARPA), and both depend on the target keeping its course and speed.\n• **COLREG Rule 7**: risk of collision exists if the **compass bearing** of an approaching ship **does not appreciably change**. A steady bearing with a closing range is the oldest warning at sea — check it with the radar and by eye.\n• Every company sets its own minimum CPA in the standing orders, often one or two miles in open sea. Below it, call the Master.",
+      "ru": "• **CPA (ДКС)** — насколько близко пройдёт цель; **TCPA** — через сколько минут. Оба считает радар при сопровождении цели (САРП), и оба верны, только пока цель держит курс и скорость.\n• **МППСС, правило 7**: опасность столкновения есть, если **компасный пеленг** приближающегося судна **заметно не меняется**. Неизменный пеленг при сокращающейся дистанции — самое старое предупреждение в море; проверяйте его по радару и глазами.\n• Каждая компания задаёт в постоянных распоряжениях свою минимальную ДКС, в открытом море часто одну-две мили. Меньше — вызывайте Master.",
+      "ua": "• **CPA (ДНЗ)** — наскільки близько пройде ціль; **TCPA** — за скільки хвилин. Обидва рахує радар під час супроводу цілі (САРП), і обидва правильні, лише поки ціль тримає курс і швидкість.\n• **МППЗС, правило 7**: небезпека зіткнення є, якщо **компасний пеленг** судна, що наближається, **помітно не змінюється**. Незмінний пеленг при скороченні дистанції — найстаріше попередження в морі; перевіряйте його за радаром і очима.\n• Кожна компанія задає в постійних розпорядженнях свою мінімальну ДНЗ, у відкритому морі часто одну-дві милі. Менше — викликайте Master.",
+      "pl": "• **CPA** — jak blisko przejdzie echo; **TCPA** — za ile minut. Oba podaje radar śledzący echo (ARPA) i oba są prawdziwe, dopóki echo utrzymuje kurs i prędkość.\n• **COLREG, prawidło 7**: ryzyko zderzenia istnieje, jeśli **namiar kompasowy** zbliżającego się statku **nie zmienia się wyraźnie**. Stały namiar przy malejącej odległości to najstarsze ostrzeżenie na morzu — sprawdzaj go radarem i wzrokiem.\n• Każdy armator podaje w stałych poleceniach własne minimalne CPA, na otwartym morzu często milę lub dwie. Poniżej — wezwij Mastera.",
+      "ro": "• **CPA** — cât de aproape trece ținta; **TCPA** — peste câte minute. Le calculează radarul care urmărește ținta (ARPA) și sunt corecte doar cât ținta își păstrează drumul și viteza.\n• **COLREG, regula 7**: riscul de coliziune există dacă **relevmentul la compas** al navei care se apropie **nu se schimbă vizibil**. Relevmentul constant cu distanța în scădere e cel mai vechi avertisment pe mare — verifică-l pe radar și cu ochii.\n• Fiecare companie fixează în ordinele permanente un CPA minim, în larg des una-două mile. Sub el — chemi Master-ul."
+     },
+     "tip": {
+      "en": "Take a compass bearing of the light, then another a few minutes later. If it has not moved, act — do not wait for the radar to agree.",
+      "ru": "Возьмите пеленг на огонь, через несколько минут — ещё раз. Если не изменился — действуйте, не дожидаясь, пока «согласится» радар.",
+      "ua": "Візьміть пеленг на вогонь, через кілька хвилин — ще раз. Якщо не змінився — дійте, не чекаючи, поки «погодиться» радар.",
+      "pl": "Weź namiar na światło, po kilku minutach drugi. Jeśli się nie zmienił — działaj, nie czekaj, aż radar się „zgodzi”.",
+      "ro": "Ia un relevment la lumină, apoi altul după câteva minute. Dacă nu s-a mișcat, acționează — nu aștepta să „fie de acord” radarul."
+     }
+    },
+    {
+     "h": {
+      "en": "Overtaking, give-way and stand-on",
+      "ru": "Обгон, уступающее и привилегированное судно",
+      "ua": "Обгін, судно, що поступається, і привілейоване",
+      "pl": "Wyprzedzanie, statek ustępujący i uprzywilejowany",
+      "ro": "Depășirea, nava care se ferește și cea care își menține drumul"
+     },
+     "body": {
+      "en": "• **Rule 13 — overtaking**: a ship coming up from more than 22.5° abaft your beam is overtaking, and she **keeps out of the way** until she is past and clear. In the dialogue the container ship overtaking on the starboard quarter must keep clear.\n• **Rule 15 — crossing**: when two power-driven ships cross, the one that has the other **on her own starboard side** keeps out of the way.\n• **Rule 16 — the give-way vessel** takes **early and substantial** action — a big alteration the other ship can see on her radar, not five degrees.\n• **Rule 17 — the stand-on vessel** keeps her course and speed, but may act if the other is clearly not doing so, and must act if a collision can no longer be avoided by the give-way vessel alone.",
+      "ru": "• **Правило 13 — обгон**: судно, которое подходит с направления более чем на 22,5° позади вашего траверза, — обгоняющее, и оно **уступает дорогу**, пока не пройдёт и не отойдёт. В диалоге контейнеровоз, обгоняющий по правой раковине, должен держаться в стороне.\n• **Правило 15 — пересечение курсов**: когда пересекаются два судна с механическим двигателем, уступает то, у которого другое **на его правом борту**.\n• **Правило 16 — уступающее судно** действует **заблаговременно и решительно** — крупным изменением, которое другое судно увидит на радаре, а не на пять градусов.\n• **Правило 17 — судно, которому уступают**, сохраняет курс и скорость, но может действовать, если другое явно не уступает, и обязано действовать, когда столкновения уже не избежать действиями одного уступающего.",
+      "ua": "• **Правило 13 — обгін**: судно, що підходить із напрямку понад 22,5° позаду вашого траверзу, — те, що обганяє, і воно **поступається дорогою**, поки не пройде й не відійде. У діалозі контейнеровоз, що обганяє по правій раковині, має триматися осторонь.\n• **Правило 15 — перетин курсів**: коли перетинаються два судна з механічним двигуном, поступається те, у якого інше **на його правому борту**.\n• **Правило 16 — судно, що поступається**, діє **завчасно й рішуче** — великою зміною, яку інше судно побачить на радарі, а не на п'ять градусів.\n• **Правило 17 — судно, якому поступаються**, зберігає курс і швидкість, але може діяти, якщо інше явно не поступається, і зобов'язане діяти, коли зіткнення вже не уникнути діями одного судна, що поступається.",
+      "pl": "• **Prawidło 13 — wyprzedzanie**: statek zbliżający się z kierunku ponad 22,5° za twoim trawersem wyprzedza i **schodzi z drogi**, dopóki nie minie i nie odejdzie. W dialogu kontenerowiec wyprzedzający z prawej rufy musi trzymać się z dala.\n• **Prawidło 15 — przecinanie kursów**: gdy kursy przecinają dwa statki o napędzie mechanicznym, ustępuje ten, który ma drugi **po swojej prawej burcie**.\n• **Prawidło 16 — statek ustępujący** działa **wcześnie i zdecydowanie** — dużą zmianą, którą drugi statek zobaczy na radarze, a nie o pięć stopni.\n• **Prawidło 17 — statek uprzywilejowany** utrzymuje kurs i prędkość, ale może działać, gdy drugi wyraźnie nie ustępuje, i musi działać, gdy zderzenia nie da się już uniknąć samym manewrem ustępującego.",
+      "ro": "• **Regula 13 — depășirea**: o navă care vine dintr-o direcție de peste 22,5° înapoia traversului tău depășește și **se ferește** până trece și se îndepărtează. În dialog, portcontainerul care depășește pe pupa tribord trebuie să se ferească.\n• **Regula 15 — drumuri care se încrucișează**: când două nave cu propulsie mecanică își taie drumul, se ferește cea care o are pe cealaltă **în tribordul ei**.\n• **Regula 16 — nava care se ferește** acționează **din timp și hotărât** — o schimbare mare, vizibilă pe radarul celeilalte, nu cinci grade.\n• **Regula 17 — nava care nu se ferește** își menține drumul și viteza, dar poate acționa dacă cealaltă în mod clar nu se ferește și trebuie să acționeze când coliziunea nu mai poate fi evitată doar de nava care se ferește."
+     }
+    },
+    {
+     "h": {
+      "en": "Night orders and calling the Master",
+      "ru": "Ночные распоряжения и вызов Master",
+      "ua": "Нічні розпорядження й виклик Master",
+      "pl": "Polecenia nocne i wzywanie Mastera",
+      "ro": "Ordinele de noapte și chemarea Master-ului"
+     },
+     "body": {
+      "en": "• The Master writes **standing orders** for the whole voyage and **night orders** for each night. Every officer reads and signs them before taking over.\n• STCW lists when the officer of the watch must call the Master at once — among them: **restricted visibility**, **traffic causing concern**, difficulty keeping the course, a landmark or depth not where expected, an equipment failure, heavy weather, any doubt.\n• Calling early is never a mistake. Masters are woken many times a contract; a collision happens once.\n• When you call, report like a handover: where you are, what is happening, what you have done, what you need.",
+      "ru": "• Master пишет **постоянные распоряжения** на весь рейс и **ночные распоряжения** на каждую ночь. Каждый помощник читает и подписывает их перед заступлением.\n• ПДНВ перечисляет, когда вахтенный обязан немедленно вызвать Master, — среди прочего: **ограниченная видимость**, **движение судов, вызывающее опасения**, трудности с удержанием курса, ориентир или глубина не там, где ожидались, отказ оборудования, шторм, любые сомнения.\n• Вызвать рано — никогда не ошибка. Master будят много раз за контракт; столкновение бывает один раз.\n• Вызывая, докладывайте как при сдаче вахты: где вы, что происходит, что вы сделали, что вам нужно.",
+      "ua": "• Master пише **постійні розпорядження** на весь рейс і **нічні розпорядження** на кожну ніч. Кожен помічник читає й підписує їх перед заступанням.\n• ПДНВ перелічує, коли вахтовий зобов'язаний негайно викликати Master, — серед іншого: **обмежена видимість**, **рух суден, що викликає занепокоєння**, труднощі з утриманням курсу, орієнтир чи глибина не там, де очікувалися, відмова обладнання, шторм, будь-які сумніви.\n• Викликати рано — ніколи не помилка. Master будять багато разів за контракт; зіткнення буває один раз.\n• Викликаючи, доповідайте як під час здачі вахти: де ви, що відбувається, що ви зробили, що вам потрібно.",
+      "pl": "• Master pisze **stałe polecenia** na całą podróż i **polecenia nocne** na każdą noc. Każdy oficer czyta je i podpisuje przed objęciem wachty.\n• STCW wylicza, kiedy oficer wachtowy musi natychmiast wezwać Mastera — m.in.: **ograniczona widzialność**, **ruch statków budzący niepokój**, kłopot z utrzymaniem kursu, znak lub głębokość nie tam, gdzie powinny, awaria sprzętu, sztorm, każda wątpliwość.\n• Wezwanie za wcześnie nigdy nie jest błędem. Mastera budzi się wiele razy na kontrakt; zderzenie zdarza się raz.\n• Wzywając, melduj jak przy przekazaniu: gdzie jesteś, co się dzieje, co zrobiłeś, czego potrzebujesz.",
+      "ro": "• Master-ul scrie **ordine permanente** pentru tot voiajul și **ordine de noapte** pentru fiecare noapte. Fiecare ofițer le citește și le semnează înainte să preia cartul.\n• STCW enumeră când ofițerul de cart trebuie să-l cheme imediat pe Master — printre altele: **vizibilitate redusă**, **trafic îngrijorător**, greutăți în a ține drumul, un reper sau o adâncime care nu sunt unde trebuie, o defecțiune, vreme grea, orice îndoială.\n• A chema devreme nu e niciodată o greșeală. Master-ul e trezit de multe ori într-un contract; o coliziune se întâmplă o dată.\n• Când chemi, raportează ca la predare: unde ești, ce se întâmplă, ce ai făcut, de ce ai nevoie."
+     },
+     "tip": {
+      "en": "Write the call in the logbook with the time. It protects you and shows the watch was kept properly.",
+      "ru": "Запишите вызов в журнал со временем. Это защищает вас и показывает, что вахта неслась правильно.",
+      "ua": "Запишіть виклик у журнал із часом. Це захищає вас і показує, що вахту несли правильно.",
+      "pl": "Wpisz wezwanie do dziennika z godziną. Chroni cię i pokazuje, że wachta była pełniona właściwie.",
+      "ro": "Notează chemarea în jurnal cu ora. Te protejează și arată că a fost făcut cartul corect."
+     }
+    }
+   ]
+  },
   "dialogue": {
    "title": {
     "en": "The 0400 handover",
@@ -534,7 +1075,14 @@
       "183",
       "085"
      ],
-     "correct": 0
+     "correct": 0,
+     "why": {
+      "en": "\"Course one eight five.\" 183 is the heading.",
+      "ru": "«Course one eight five». 183 — это курс по компасу.",
+      "ua": "«Course one eight five». 183 — це курс за компасом.",
+      "pl": "„Course one eight five”. 183 to kurs dziobu.",
+      "ro": "„Course one eight five”. 183 e capul compas."
+     }
     },
     {
      "q": "Why is the heading different from the course?",
@@ -544,7 +1092,14 @@
       "The current sets the ship to the east",
       "The wind is from the north"
      ],
-     "correct": 2
+     "correct": 2,
+     "why": {
+      "en": "\"Because the current sets us to the east.\"",
+      "ru": "«Because the current sets us to the east» — течение сносит на восток.",
+      "ua": "«Because the current sets us to the east» — течія зносить на схід.",
+      "pl": "„Because the current sets us to the east” — prąd znosi na wschód.",
+      "ro": "„Because the current sets us to the east” — curentul derivă spre est."
+     }
     },
     {
      "q": "Which ship is overtaking them?",
@@ -554,7 +1109,14 @@
       "A tug on the port quarter",
       "A fishing vessel on the port bow"
      ],
-     "correct": 1
+     "correct": 1,
+     "why": {
+      "en": "The fishing vessel is on the port bow and moving slowly; the container ship is overtaking.",
+      "ru": "Рыболовное судно слева по носу и идёт медленно; обгоняет контейнеровоз.",
+      "ua": "Риболовне судно ліворуч по носі й іде повільно; обганяє контейнеровоз.",
+      "pl": "Kuter jest z lewej przed dziobem i płynie wolno; wyprzedza kontenerowiec.",
+      "ro": "Pescadorul e pe prova babord și merge încet; depășește portcontainerul."
+     }
     },
     {
      "q": "When did the Second Officer alter course?",
@@ -564,7 +1126,14 @@
       "At 0345",
       "At 0530"
      ],
-     "correct": 0
+     "correct": 0,
+     "why": {
+      "en": "\"At oh two fifty I altered course.\" 0345 was the last fix, 0530 the next waypoint.",
+      "ru": "«At oh two fifty». 03:45 — последняя обсервация, 05:30 — следующая точка.",
+      "ua": "«At oh two fifty». 03:45 — остання обсервація, 05:30 — наступна точка.",
+      "pl": "„At oh two fifty”. 03:45 to ostatnia pozycja, 05:30 następny punkt.",
+      "ro": "„At oh two fifty”. 03:45 e ultimul punct, 05:30 următorul waypoint."
+     }
     },
     {
      "q": "When must they call the Master?",
@@ -574,7 +1143,14 @@
       "If a ship overtakes them",
       "If visibility drops below eight miles"
      ],
-     "correct": 1
+     "correct": 1,
+     "why": {
+      "en": "The night orders: call him if visibility drops below three miles.",
+      "ru": "Ночные распоряжения: вызвать, если видимость упадёт ниже трёх миль.",
+      "ua": "Нічні розпорядження: викликати, якщо видимість упаде нижче трьох миль.",
+      "pl": "Polecenia nocne: wezwać, gdy widzialność spadnie poniżej trzech mil.",
+      "ro": "Ordinele de noapte: chemat dacă vizibilitatea scade sub trei mile."
+     }
     },
     {
      "q": "Why does the Chief Officer take over only now?",
@@ -584,7 +1160,258 @@
       "The fishing vessel has passed",
       "Her eyes are used to the dark"
      ],
-     "correct": 3
+     "correct": 3,
+     "why": {
+      "en": "STCW: do not take over until your vision has adjusted.",
+      "ru": "ПДНВ: не принимать вахту, пока зрение не привыкло.",
+      "ua": "ПДНВ: не приймати вахту, поки зір не звик.",
+      "pl": "STCW: nie przejmuj wachty, dopóki wzrok nie przywyknie.",
+      "ro": "STCW: nu preiei cartul până nu ți se adaptează vederea."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "Calling the Master at night",
+    "ru": "Вызов Master ночью",
+    "ua": "Виклик Master уночі",
+    "pl": "Wezwanie Mastera w nocy",
+    "ro": "Chemarea Master-ului noaptea"
+   },
+   "scene": {
+    "en": "Later that night visibility falls and a tanker's bearing stops moving. The Third Officer calls the Master — and they act early, as COLREG asks.",
+    "ru": "Позже той же ночью видимость падает, а пеленг на танкер перестаёт меняться. Third Officer вызывает Master — и они действуют заранее, как требует МППСС.",
+    "ua": "Пізніше тієї ж ночі видимість падає, а пеленг на танкер перестає змінюватися. Third Officer викликає Master — і вони діють завчасно, як вимагає МППЗС.",
+    "pl": "Później tej nocy widzialność spada, a namiar na tankowiec przestaje się zmieniać. Third Officer wzywa Mastera — i działają wcześnie, jak wymaga COLREG.",
+    "ro": "Mai târziu în aceeași noapte vizibilitatea scade, iar relevmentul unui tanc nu se mai schimbă. Third Officer îl cheamă pe Master — și acționează din timp, cum cere COLREG."
+   },
+   "lines": [
+    {
+     "speaker": "Third Officer",
+     "accent": "polish",
+     "gender": "female",
+     "text": "Captain, this is the Third Officer on the bridge. Sorry to call you. Visibility is dropping. It is now about two and a half miles."
+    },
+    {
+     "speaker": "Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Understood. What is the traffic?"
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "polish",
+     "gender": "female",
+     "text": "A tanker on the starboard bow, range four miles. Her bearing is not changing. CPA zero point two miles, TCPA eighteen minutes."
+    },
+    {
+     "speaker": "Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Zero point two. That's too close. Who is the give-way vessel?"
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "polish",
+     "gender": "female",
+     "text": "She is crossing from starboard, Captain, so we are the give-way vessel."
+    },
+    {
+     "speaker": "Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Then we act now, and we make it big. Alter course to starboard, to two two zero, and pass astern of her."
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "polish",
+     "gender": "female",
+     "text": "Alter course to starboard, to two two zero, pass astern of her. I am switching to hand steering."
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "polish",
+     "gender": "female",
+     "text": "Course two two zero. The tanker's bearing is moving left now. The CPA is opening. One point eight miles."
+    },
+    {
+     "speaker": "Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Good. Keep watching her. If visibility drops below two miles, start the fog signal. I'm coming up to the bridge."
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "polish",
+     "gender": "female",
+     "text": "Fog signal below two miles. Thank you, Captain. I'll write it in the logbook."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Капитан, это Third Officer с мостика. Извините, что беспокою. Видимость падает. Сейчас около двух с половиной миль.",
+     "ua": "Капітане, це Third Officer з містка. Вибачте, що турбую. Видимість падає. Зараз близько двох з половиною миль.",
+     "pl": "Kapitanie, tu Third Officer z mostka. Przepraszam, że budzę. Widzialność spada. Teraz około dwóch i pół mili.",
+     "ro": "Căpitane, aici Third Officer de pe comandă. Scuze că vă deranjez. Vizibilitatea scade. Acum e cam două mile și jumătate."
+    },
+    {
+     "ru": "Понял. Что по обстановке?",
+     "ua": "Зрозумів. Що з обстановкою?",
+     "pl": "Rozumiem. Jaki ruch?",
+     "ro": "Am înțeles. Ce trafic avem?"
+    },
+    {
+     "ru": "Танкер справа по носу, дистанция четыре мили. Пеленг не меняется. ДКС ноль две мили, до сближения восемнадцать минут.",
+     "ua": "Танкер праворуч по носі, дистанція чотири милі. Пеленг не змінюється. ДНЗ нуль дві милі, до зближення вісімнадцять хвилин.",
+     "pl": "Tankowiec z prawej przed dziobem, odległość cztery mile. Namiar się nie zmienia. CPA zero przecinek dwie mili, TCPA osiemnaście minut.",
+     "ro": "Un tanc pe prova tribord, distanța patru mile. Relevmentul nu se schimbă. CPA zero virgulă două mile, TCPA optsprezece minute."
+    },
+    {
+     "ru": "Ноль две. Слишком близко. Кто уступает дорогу?",
+     "ua": "Нуль дві. Надто близько. Хто поступається дорогою?",
+     "pl": "Zero dwie. Za blisko. Kto ustępuje drogi?",
+     "ro": "Zero virgulă două. Prea aproape. Cine se ferește?"
+    },
+    {
+     "ru": "Он пересекает справа, капитан, значит уступаем мы.",
+     "ua": "Він перетинає праворуч, капітане, отже поступаємося ми.",
+     "pl": "Przecina z prawej, kapitanie, więc ustępujemy my.",
+     "ro": "Ne taie drumul din tribord, căpitane, deci ne ferim noi."
+    },
+    {
+     "ru": "Тогда действуем сейчас, и решительно. Изменить курс вправо, на двести двадцать, и пройти у него за кормой.",
+     "ua": "Тоді діємо зараз, і рішуче. Змінити курс праворуч, на двісті двадцять, і пройти в нього за кормою.",
+     "pl": "To działamy teraz i zdecydowanie. Zmiana kursu w prawo na dwieście dwadzieścia, przejdziemy za jego rufą.",
+     "ro": "Atunci acționăm acum, și hotărât. Schimbă drumul la tribord, la două sute douăzeci, și treci prin pupa lui."
+    },
+    {
+     "ru": "Изменить курс вправо, на двести двадцать, пройти за кормой. Перехожу на ручное управление.",
+     "ua": "Змінити курс праворуч, на двісті двадцять, пройти за кормою. Переходжу на ручне керування.",
+     "pl": "Zmiana kursu w prawo na dwieście dwadzieścia, przejście za rufą. Przechodzę na sterowanie ręczne.",
+     "ro": "Schimb drumul la tribord, la două sute douăzeci, trec prin pupa. Trec pe guvernare manuală."
+    },
+    {
+     "ru": "Курс двести двадцать. Пеленг танкера теперь уходит влево. ДКС увеличивается. Одна целая восемь десятых мили.",
+     "ua": "Курс двісті двадцять. Пеленг танкера тепер іде ліворуч. ДНЗ збільшується. Одна ціла вісім десятих милі.",
+     "pl": "Kurs dwieście dwadzieścia. Namiar tankowca przesuwa się teraz w lewo. CPA rośnie. Jedna przecinek osiem mili.",
+     "ro": "Drum două sute douăzeci. Relevmentul tancului se mișcă acum spre stânga. CPA crește. O virgulă opt mile."
+    },
+    {
+     "ru": "Хорошо. Следите за ним. Если видимость упадёт ниже двух миль, начинайте подавать туманный сигнал. Я поднимаюсь на мостик.",
+     "ua": "Добре. Стежте за ним. Якщо видимість упаде нижче двох миль, починайте подавати туманний сигнал. Я піднімаюся на місток.",
+     "pl": "Dobrze. Obserwujcie go. Jeśli widzialność spadnie poniżej dwóch mil, włączcie sygnał mgłowy. Idę na mostek.",
+     "ro": "Bine. Urmărește-l. Dacă vizibilitatea scade sub două mile, pornește semnalul de ceață. Urc pe comandă."
+    },
+    {
+     "ru": "Туманный сигнал ниже двух миль. Спасибо, капитан. Запишу в журнал.",
+     "ua": "Туманний сигнал нижче двох миль. Дякую, капітане. Запишу в журнал.",
+     "pl": "Sygnał mgłowy poniżej dwóch mil. Dziękuję, kapitanie. Wpiszę do dziennika.",
+     "ro": "Semnal de ceață sub două mile. Mulțumesc, căpitane. Notez în jurnal."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why does the Third Officer call the Master?",
+     "options": [
+      "It is the end of her watch",
+      "She wants to hand over",
+      "Visibility is dropping and a ship's bearing is not changing",
+      "The radar is broken"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "Two reasons from the night orders and STCW: falling visibility and worrying traffic.",
+      "ru": "Две причины из ночных распоряжений и ПДНВ: падает видимость и опасная обстановка.",
+      "ua": "Дві причини з нічних розпоряджень і ПДНВ: падає видимість і небезпечна обстановка.",
+      "pl": "Dwa powody z poleceń nocnych i STCW: spadająca widzialność i niepokojący ruch.",
+      "ro": "Două motive din ordinele de noapte și STCW: vizibilitatea scade și traficul e îngrijorător."
+     }
+    },
+    {
+     "q": "Where is the tanker?",
+     "options": [
+      "On the port quarter",
+      "On the port bow, range two miles",
+      "Astern",
+      "On the starboard bow, range four miles"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"A tanker on the starboard bow, range four miles.\"",
+      "ru": "«On the starboard bow, range four miles» — справа по носу, четыре мили.",
+      "ua": "«On the starboard bow, range four miles» — праворуч по носі, чотири милі.",
+      "pl": "„On the starboard bow, range four miles” — z prawej przed dziobem, cztery mile.",
+      "ro": "„On the starboard bow, range four miles” — pe prova tribord, patru mile."
+     }
+    },
+    {
+     "q": "What are the tanker's CPA and TCPA?",
+     "options": [
+      "0.2 miles, 18 minutes",
+      "0.8 miles, 12 minutes",
+      "2.5 miles, 18 minutes",
+      "2 miles, 8 minutes"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"CPA zero point two miles, TCPA eighteen minutes.\"",
+      "ru": "«CPA zero point two miles, TCPA eighteen minutes».",
+      "ua": "«CPA zero point two miles, TCPA eighteen minutes».",
+      "pl": "„CPA zero point two miles, TCPA eighteen minutes”.",
+      "ro": "„CPA zero point two miles, TCPA eighteen minutes”."
+     }
+    },
+    {
+     "q": "Why is their ship the give-way vessel?",
+     "options": [
+      "The tanker is overtaking",
+      "The tanker is crossing from their starboard side",
+      "The tanker is on their port side",
+      "Their ship is smaller"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Rule 15: the ship that has the other on her starboard side keeps out of the way.",
+      "ru": "Правило 15: уступает то судно, у которого другое на правом борту.",
+      "ua": "Правило 15: поступається те судно, в якого інше на правому борту.",
+      "pl": "Prawidło 15: ustępuje statek, który ma drugi po prawej burcie.",
+      "ro": "Regula 15: se ferește nava care o are pe cealaltă în tribord."
+     }
+    },
+    {
+     "q": "What does the Master order?",
+     "options": [
+      "Alter course to starboard, to 220, pass astern of her",
+      "Reduce speed to 5 knots",
+      "Sound five short blasts",
+      "Alter course to port"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "A big alteration to starboard, passing astern — early and substantial action (Rule 16).",
+      "ru": "Крупный поворот вправо с проходом за кормой — заблаговременно и решительно (правило 16).",
+      "ua": "Великий поворот праворуч із проходом за кормою — завчасно й рішуче (правило 16).",
+      "pl": "Duży zwrot w prawo i przejście za rufą — wcześnie i zdecydowanie (prawidło 16).",
+      "ro": "O schimbare mare la tribord, trecând prin pupa — din timp și hotărât (regula 16)."
+     }
+    },
+    {
+     "q": "How does she know the alteration is working?",
+     "options": [
+      "The bearing moves left and the CPA opens",
+      "The tanker calls on VHF",
+      "Visibility improves",
+      "The radar alarm stops"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "A changing bearing and a growing CPA mean the risk is going away.",
+      "ru": "Пеленг меняется, ДКС растёт — опасность уходит.",
+      "ua": "Пеленг змінюється, ДНЗ зростає — небезпека минає.",
+      "pl": "Namiar się zmienia, CPA rośnie — ryzyko maleje.",
+      "ro": "Relevmentul se schimbă și CPA crește — riscul dispare."
+     }
     }
    ]
   },
@@ -643,6 +1470,63 @@
     }
    ]
   },
+  "rules": [
+   {
+    "title": {
+     "en": "Reporting a target: where, how far, how close",
+     "ru": "Доклад о цели: где, как далеко, как близко",
+     "ua": "Доповідь про ціль: де, як далеко, як близько",
+     "pl": "Meldunek o echu: gdzie, jak daleko, jak blisko",
+     "ro": "Raportul despre o țintă: unde, cât de departe, cât de aproape"
+    },
+    "body": {
+     "en": "A target report has a fixed order: **what — where — range — CPA — TCPA — what it is doing**.\n\"A tanker **on the starboard bow**, **range** four miles, **CPA** zero point two miles, **TCPA** eighteen minutes. Her bearing is not changing.\"\n\n**Where**, from the bow round to the stern:\n• **ahead** — **on the port / starboard bow** — **on the port / starboard beam** — **on the port / starboard quarter** — **astern**\n\n**Numbers**:\n• courses and bearings in three digits, one by one: \"two two zero\", \"zero eight five\"\n• decimals with **point**: \"zero point eight miles\", \"twelve point five knots\"\n• times in four digits: \"oh five thirty\", \"fourteen hundred\" ",
+     "ru": "У доклада о цели постоянный порядок: **что — где — дистанция — ДКС — время до сближения — что делает**.\n«A tanker **on the starboard bow**, **range** four miles, **CPA** zero point two miles, **TCPA** eighteen minutes. Her bearing is not changing.»\n\n**Где** — от носа к корме:\n• **ahead** (прямо по носу) — **on the port / starboard bow** (слева / справа по носу) — **on the port / starboard beam** (на траверзе) — **on the port / starboard quarter** (по раковине) — **astern** (за кормой)\n\n**Числа**:\n• курсы и пеленги — тремя цифрами, по одной: «two two zero», «zero eight five»\n• десятичные — через **point**: «zero point eight miles», «twelve point five knots»\n• время — четырьмя цифрами: «oh five thirty» (05:30), «fourteen hundred» (14:00)",
+     "ua": "У доповіді про ціль сталий порядок: **що — де — дистанція — ДНЗ — час до зближення — що робить**.\n«A tanker **on the starboard bow**, **range** four miles, **CPA** zero point two miles, **TCPA** eighteen minutes. Her bearing is not changing.»\n\n**Де** — від носа до корми:\n• **ahead** (прямо по носі) — **on the port / starboard bow** (ліворуч / праворуч по носі) — **on the port / starboard beam** (на траверзі) — **on the port / starboard quarter** (по раковині) — **astern** (за кормою)\n\n**Числа**:\n• курси й пеленги — трьома цифрами, по одній: «two two zero», «zero eight five»\n• десяткові — через **point**: «zero point eight miles», «twelve point five knots»\n• час — чотирма цифрами: «oh five thirty» (05:30), «fourteen hundred» (14:00)",
+     "pl": "Meldunek o echu ma stałą kolejność: **co — gdzie — odległość — CPA — TCPA — co robi**.\n„A tanker **on the starboard bow**, **range** four miles, **CPA** zero point two miles, **TCPA** eighteen minutes. Her bearing is not changing.”\n\n**Gdzie** — od dziobu do rufy:\n• **ahead** (wprost przed dziobem) — **on the port / starboard bow** (z lewej / prawej przed dziobem) — **on the port / starboard beam** (na trawersie) — **on the port / starboard quarter** (z rufy) — **astern** (za rufą)\n\n**Liczby**:\n• kursy i namiary trzema cyframi, po jednej: „two two zero”, „zero eight five”\n• ułamki z **point**: „zero point eight miles”, „twelve point five knots”\n• godziny czterema cyframi: „oh five thirty” (05:30), „fourteen hundred” (14:00)",
+     "ro": "Raportul despre o țintă are ordinea fixă: **ce — unde — distanța — CPA — TCPA — ce face**.\n„A tanker **on the starboard bow**, **range** four miles, **CPA** zero point two miles, **TCPA** eighteen minutes. Her bearing is not changing.”\n\n**Unde** — de la prova spre pupa:\n• **ahead** (drept înainte) — **on the port / starboard bow** (pe prova babord / tribord) — **on the port / starboard beam** (la travers) — **on the port / starboard quarter** (pe pupa babord / tribord) — **astern** (în pupa)\n\n**Numerele**:\n• drumurile și relevmentele în trei cifre, una câte una: „two two zero”, „zero eight five”\n• zecimalele cu **point**: „zero point eight miles”, „twelve point five knots”\n• orele în patru cifre: „oh five thirty” (05:30), „fourteen hundred” (14:00)"
+    },
+    "examples": [
+     "A tanker on the starboard bow, range four miles.",
+     "CPA zero point two miles, TCPA eighteen minutes.",
+     "Alter course to starboard, to two two zero.",
+     "A fishing vessel on the port beam.",
+     "We will reach the waypoint at fourteen hundred."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Танкер справа по носу, дистанция четыре мили.",
+      "ua": "Танкер праворуч по носі, дистанція чотири милі.",
+      "pl": "Tankowiec z prawej przed dziobem, odległość cztery mile.",
+      "ro": "Un tanc pe prova tribord, distanța patru mile."
+     },
+     {
+      "ru": "ДКС ноль две мили, до сближения восемнадцать минут.",
+      "ua": "ДНЗ нуль дві милі, до зближення вісімнадцять хвилин.",
+      "pl": "CPA zero przecinek dwie mili, TCPA osiemnaście minut.",
+      "ro": "CPA zero virgulă două mile, TCPA optsprezece minute."
+     },
+     {
+      "ru": "Изменить курс вправо, на двести двадцать.",
+      "ua": "Змінити курс праворуч, на двісті двадцять.",
+      "pl": "Zmiana kursu w prawo na dwieście dwadzieścia.",
+      "ro": "Schimbă drumul la tribord, la două sute douăzeci."
+     },
+     {
+      "ru": "Рыболовное судно на левом траверзе.",
+      "ua": "Риболовне судно на лівому траверзі.",
+      "pl": "Kuter rybacki na lewym trawersie.",
+      "ro": "Un pescador la traversul babord."
+     },
+     {
+      "ru": "К путевой точке выйдем в 14:00.",
+      "ua": "До путевої точки вийдемо о 14:00.",
+      "pl": "Do punktu drogi dojdziemy o 14:00.",
+      "ro": "Ajungem la waypoint la 14:00."
+     }
+    ]
+   }
+  ],
   "exercises": [
    {
     "type": "listen",
@@ -660,6 +1544,13 @@
      "ua": "Послухайте й виберіть, що прозвучало",
      "pl": "Posłuchaj i wybierz, co usłyszałeś",
      "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Heading [ˈhedɪŋ] — short \"e\", like in \"head\".",
+     "ru": "Heading [ˈhedɪŋ] — короткое «э», как в head.",
+     "ua": "Heading [ˈhedɪŋ] — коротке «е», як у head.",
+     "pl": "Heading [ˈhedɪŋ] — krótkie „e”, jak w head.",
+     "ro": "Heading [ˈhedɪŋ] — „e” scurt, ca în head."
     }
    },
    {
@@ -696,6 +1587,13 @@
      "ua": "Послухайте й виберіть цифри, які прозвучали",
      "pl": "Posłuchaj i wybierz liczby, które usłyszałeś",
      "ro": "Ascultați și alegeți cifrele auzite"
+    },
+    "why": {
+     "en": "The course is read digit by digit: one-eight-five.",
+     "ru": "Курс читают по цифрам: один-восемь-пять.",
+     "ua": "Курс читають по цифрах: один-вісім-п'ять.",
+     "pl": "Kurs czyta się cyframi: jeden-osiem-pięć.",
+     "ro": "Drumul se citește cifră cu cifră: unu-opt-cinci."
     }
    },
    {
@@ -717,15 +1615,225 @@
     }
    },
    {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "heading",
+      "tr": {
+       "en": "the direction the bow is pointing",
+       "ru": "курс по компасу (куда смотрит нос)",
+       "ua": "курс за компасом (куди дивиться ніс)",
+       "pl": "kurs dziobu",
+       "ro": "cap compas (direcția provei)"
+      }
+     },
+     {
+      "en": "target",
+      "tr": {
+       "en": "a ship or object you track on the radar",
+       "ru": "цель (на радаре)",
+       "ua": "ціль (на радарі)",
+       "pl": "echo (cel na radarze)",
+       "ro": "țintă (pe radar)"
+      }
+     },
+     {
+      "en": "CPA",
+      "tr": {
+       "en": "closest point of approach: how near a target will pass",
+       "ru": "ДКС — дистанция кратчайшего сближения",
+       "ua": "ДНЗ — дистанція найкоротшого зближення",
+       "pl": "CPA — najbliższe zbliżenie",
+       "ro": "CPA — distanța minimă de apropiere"
+      }
+     },
+     {
+      "en": "waypoint",
+      "tr": {
+       "en": "a point on the planned route where the course changes",
+       "ru": "путевая точка",
+       "ua": "путева точка",
+       "pl": "punkt drogi (waypoint)",
+       "ro": "punct de trasă (waypoint)"
+      }
+     },
+     {
+      "en": "bearing",
+      "tr": {
+       "en": "the direction of an object from you, in degrees",
+       "ru": "пеленг",
+       "ua": "пеленг",
+       "pl": "namiar",
+       "ro": "relevment"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "give-way vessel",
+      "tr": {
+       "en": "the ship that must keep out of the way",
+       "ru": "судно, которое уступает дорогу",
+       "ua": "судно, що поступається дорогою",
+       "pl": "statek ustępujący drogi",
+       "ro": "nava care trebuie să se ferească"
+      }
+     },
+     {
+      "en": "stand-on vessel",
+      "tr": {
+       "en": "the ship that keeps her course and speed",
+       "ru": "судно, которое сохраняет курс и скорость",
+       "ua": "судно, що зберігає курс і швидкість",
+       "pl": "statek uprzywilejowany (utrzymuje kurs i prędkość)",
+       "ro": "nava care își menține drumul și viteza"
+      }
+     },
+     {
+      "en": "quarter",
+      "tr": {
+       "en": "the direction behind the beam, towards the stern",
+       "ru": "раковина (направление позади траверза)",
+       "ua": "раковина (напрямок позаду траверзу)",
+       "pl": "rufa (kierunek za trawersem)",
+       "ro": "pupa (direcția înapoia traversului)"
+      }
+     },
+     {
+      "en": "lookout",
+      "tr": {
+       "en": "watching by sight and hearing; the person who does it",
+       "ru": "впередсмотрящий, наблюдение",
+       "ua": "впереддивлячий, спостереження",
+       "pl": "obserwator, obserwacja",
+       "ro": "veghea (omul de veghe)"
+      }
+     },
+     {
+      "en": "logbook",
+      "tr": {
+       "en": "the official book where the watch is recorded",
+       "ru": "судовой журнал",
+       "ua": "судновий журнал",
+       "pl": "dziennik okrętowy",
+       "ro": "jurnalul de bord"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "waypoint",
+    "answer": "waypoint",
+    "alts": [
+     "way point"
+    ]
+   },
+   {
+    "type": "type",
+    "say": "I relieve you.",
+    "answer": "i relieve you",
+    "why": {
+     "en": "\"Relieve\" — i before e: r-e-l-i-e-v-e.",
+     "ru": "«Relieve» — сначала i, потом e: r-e-l-i-e-v-e.",
+     "ua": "«Relieve» — спочатку i, потім e: r-e-l-i-e-v-e.",
+     "pl": "„Relieve” — najpierw i, potem e: r-e-l-i-e-v-e.",
+     "ro": "„Relieve” — întâi i, apoi e: r-e-l-i-e-v-e."
+    }
+   },
+   {
+    "type": "type",
+    "say": "Her bearing is not changing.",
+    "answer": "her bearing is not changing",
+    "alts": [
+     "her bearing isn't changing"
+    ]
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report: a container ship is coming up from behind on the right",
+     "ru": "Доложите: контейнеровоз догоняет нас справа сзади",
+     "ua": "Доповідайте: контейнеровоз наздоганяє нас праворуч ззаду",
+     "pl": "Zamelduj: kontenerowiec dogania nas z prawej z tyłu",
+     "ro": "Raportează: un portcontainer ne ajunge din urmă, din dreapta"
+    },
+    "options": [
+     "A container ship is behind right side coming.",
+     "A container ship is overtaking us on the starboard quarter.",
+     "A container ship is passing us on the port bow.",
+     "A container ship is catching us from right back."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Coming up from behind = overtaking; right and behind the beam = starboard quarter.",
+     "ru": "Догоняет сзади — overtaking; справа позади траверза — starboard quarter.",
+     "ua": "Наздоганяє ззаду — overtaking; праворуч позаду траверзу — starboard quarter.",
+     "pl": "Dogania z tyłu — overtaking; z prawej za trawersem — starboard quarter.",
+     "ro": "Vine din urmă — overtaking; dreapta, înapoia traversului — starboard quarter."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Say you are taking over the watch",
+     "ru": "Скажите, что принимаете вахту",
+     "ua": "Скажіть, що приймаєте вахту",
+     "pl": "Powiedz, że przejmujesz wachtę",
+     "ro": "Spune că preiei cartul"
+    },
+    "options": [
+     "I take your place now.",
+     "I replace the watch.",
+     "I change you.",
+     "I relieve you."
+    ],
+    "correct": 3,
+    "why": {
+     "en": "The fixed phrase is \"I relieve you\"; the answer is \"You have the watch\".",
+     "ru": "Устойчивая фраза — «I relieve you»; ответ — «You have the watch».",
+     "ua": "Стала фраза — «I relieve you»; відповідь — «You have the watch».",
+     "pl": "Stały zwrot to „I relieve you”; odpowiedź — „You have the watch”.",
+     "ro": "Expresia fixă e „I relieve you”; răspunsul — „You have the watch”."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report the course 85 degrees the standard way",
+     "ru": "Назовите курс 85 градусов по правилам",
+     "ua": "Назвіть курс 85 градусів за правилами",
+     "pl": "Podaj kurs 85 stopni zgodnie z zasadami",
+     "ro": "Spune drumul 85 de grade după regulă"
+    },
+    "options": [
+     "Course zero eight five.",
+     "Course eighty and five.",
+     "Course eighty-five.",
+     "Course eight five."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Always three digits, one by one.",
+     "ru": "Всегда три цифры, по одной.",
+     "ua": "Завжди три цифри, по одній.",
+     "pl": "Zawsze trzy cyfry, po jednej.",
+     "ro": "Mereu trei cifre, una câte una."
+    }
+   },
+   {
     "type": "gap",
     "q": "At oh two fifty I ___ course to one eight five.",
     "options": [
      "alter",
-     "altered",
      "will alter",
-     "have altered"
+     "have altered",
+     "altered"
     ],
-    "correct": 1,
+    "correct": 3,
     "why": {
      "en": "A time is given: Past Simple.",
      "ru": "Названо время — Past Simple.",
@@ -739,8 +1847,8 @@
     "q": "We ___ course twice this watch.",
     "options": [
      "alter",
-     "are altered",
      "altered at",
+     "are altered",
      "have altered"
     ],
     "correct": 3,
@@ -754,11 +1862,47 @@
    },
    {
     "type": "gap",
+    "q": "A tanker ___ the starboard bow, range four miles.",
+    "options": [
+     "by",
+     "at",
+     "on",
+     "in"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Positions round the ship take \"on\": on the bow, on the beam, on the quarter.",
+     "ru": "Положение относительно судна — с «on»: on the bow, on the beam, on the quarter.",
+     "ua": "Положення відносно судна — з «on»: on the bow, on the beam, on the quarter.",
+     "pl": "Położenie względem statku z „on”: on the bow, on the beam, on the quarter.",
+     "ro": "Pozițiile față de navă cu „on”: on the bow, on the beam, on the quarter."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The ___ vessel keeps her course and speed.",
+    "options": [
+     "stand-on",
+     "overtaking",
+     "give-way",
+     "crossing"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Rule 17: the stand-on vessel keeps course and speed.",
+     "ru": "Правило 17: привилегированное судно сохраняет курс и скорость.",
+     "ua": "Правило 17: привілейоване судно зберігає курс і швидкість.",
+     "pl": "Prawidło 17: statek uprzywilejowany utrzymuje kurs i prędkość.",
+     "ro": "Regula 17: nava care nu se ferește își menține drumul și viteza."
+    }
+   },
+   {
+    "type": "gap",
     "q": "Call the Master if visibility drops ___ three miles.",
     "options": [
      "below",
-     "less",
      "under of",
+     "less",
      "down"
     ],
     "correct": 0,
@@ -768,24 +1912,6 @@
      "ua": "Drops below — падає нижче.",
      "pl": "Drops below — spada poniżej.",
      "ro": "Drops below — scade sub."
-    }
-   },
-   {
-    "type": "gap",
-    "q": "The ___ is how near a target will pass.",
-    "options": [
-     "course",
-     "fix",
-     "heading",
-     "CPA"
-    ],
-    "correct": 3,
-    "why": {
-     "en": "CPA = closest point of approach.",
-     "ru": "CPA — дистанция кратчайшего сближения.",
-     "ua": "CPA — дистанція найкоротшого зближення.",
-     "pl": "CPA — najbliższe zbliżenie.",
-     "ro": "CPA — distanța minimă de apropiere."
     }
    },
    {
@@ -821,6 +1947,22 @@
      "ua": "Нас обганяє контейнеровоз по правій раковині.",
      "pl": "Kontenerowiec wyprzedza nas z prawej rufy.",
      "ro": "Un portcontainer ne depășește pe pupa tribord."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "is not",
+     "her bearing",
+     "changing"
+    ],
+    "answer": "her bearing is not changing",
+    "hint": {
+     "en": "Her bearing is not changing.",
+     "ru": "Её пеленг не меняется.",
+     "ua": "Її пеленг не змінюється.",
+     "pl": "Jej namiar się nie zmienia.",
+     "ro": "Relevmentul ei nu se schimbă."
     }
    }
   ],
@@ -959,6 +2101,125 @@
      "ua": "Доповідайте кожну ціль: що, де, ДНЗ.",
      "pl": "Zamelduj każde echo: co, gdzie, CPA.",
      "ro": "Raportează fiecare țintă: ce, unde, CPA."
+    }
+   },
+   {
+    "q": "Under STCW, when must a handover be delayed?",
+    "options": [
+     "When the sea is calm",
+     "When the relieving officer is early",
+     "At midnight",
+     "While a manoeuvre or collision-avoiding action is under way"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "STCW A-VIII/2: finish the manoeuvre first, then hand over.",
+     "ru": "ПДНВ A-VIII/2: сначала закончить маневр, потом сдавать вахту.",
+     "ua": "ПДНВ A-VIII/2: спочатку закінчити маневр, потім здавати вахту.",
+     "pl": "STCW A-VIII/2: najpierw dokończ manewr, potem przekaż wachtę.",
+     "ro": "STCW A-VIII/2: întâi termini manevra, apoi predai."
+    }
+   },
+   {
+    "q": "Risk of collision exists when the compass bearing of an approaching ship ___.",
+    "options": [
+     "is astern",
+     "does not appreciably change",
+     "changes fast",
+     "is on the beam"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "COLREG Rule 7(d).",
+     "ru": "МППСС, правило 7(d).",
+     "ua": "МППЗС, правило 7(d).",
+     "pl": "COLREG, prawidło 7(d).",
+     "ro": "COLREG, regula 7(d)."
+    }
+   },
+   {
+    "q": "Two power-driven ships are crossing. Which one keeps out of the way?",
+    "options": [
+     "The one that has the other on her starboard side",
+     "The faster one",
+     "The one that has the other on her port side",
+     "The bigger one"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "COLREG Rule 15.",
+     "ru": "МППСС, правило 15.",
+     "ua": "МППЗС, правило 15.",
+     "pl": "COLREG, prawidło 15.",
+     "ro": "COLREG, regula 15."
+    }
+   },
+   {
+    "q": "The action of the give-way vessel must be:",
+    "options": [
+     "a speed increase",
+     "early and substantial",
+     "small and late",
+     "only a sound signal"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Rule 16: early and substantial, so the other ship can see it.",
+     "ru": "Правило 16: заблаговременно и решительно, чтобы другое судно это увидело.",
+     "ua": "Правило 16: завчасно й рішуче, щоб інше судно це побачило.",
+     "pl": "Prawidło 16: wcześnie i zdecydowanie, by drugi statek to zobaczył.",
+     "ro": "Regula 16: din timp și hotărât, ca cealaltă navă să vadă."
+    }
+   },
+   {
+    "q": "\"TCPA eighteen minutes\" means:",
+    "options": [
+     "The closest approach will be in 18 minutes",
+     "The watch ends in 18 minutes",
+     "The CPA is 18 cables",
+     "The target is 18 miles away"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "TCPA = time to closest point of approach.",
+     "ru": "TCPA — время до кратчайшего сближения.",
+     "ua": "TCPA — час до найкоротшого зближення.",
+     "pl": "TCPA — czas do najbliższego zbliżenia.",
+     "ro": "TCPA — timpul până la apropierea minimă."
+    }
+   },
+   {
+    "q": "A target bearing 135° relative, right and behind the beam, is on the ___.",
+    "options": [
+     "port quarter",
+     "starboard quarter",
+     "starboard bow",
+     "port bow"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Right of the bow and behind the beam: starboard quarter.",
+     "ru": "Справа и позади траверза — правая раковина.",
+     "ua": "Праворуч і позаду траверзу — права раковина.",
+     "pl": "Z prawej i za trawersem — prawa rufa.",
+     "ro": "Dreapta și înapoia traversului — pupa tribord."
+    }
+   },
+   {
+    "q": "Before taking over, the relieving officer must read and sign the Master's ___.",
+    "options": [
+     "cargo plan",
+     "crew list",
+     "menu",
+     "night orders"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "The night orders hold the Master's instructions for the watch, including when to call.",
+     "ru": "В ночных распоряжениях — указания Master на вахту, в том числе когда вызывать.",
+     "ua": "У нічних розпорядженнях — вказівки Master на вахту, зокрема коли викликати.",
+     "pl": "Polecenia nocne zawierają wskazówki Mastera na wachtę, także kiedy go wzywać.",
+     "ro": "Ordinele de noapte au instrucțiunile Master-ului pentru cart, inclusiv când să fie chemat."
     }
    }
   ]
