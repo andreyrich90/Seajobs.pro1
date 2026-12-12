@@ -1,0 +1,2256 @@
+{
+ "slug": "safety-familiarization",
+ "module": 5,
+ "position": 1,
+ "free": false,
+ "track": "common",
+ "audience": "all",
+ "title": {
+  "en": "Alarms and muster: the safety familiarization",
+  "ru": "Тревоги и сбор: ознакомление по безопасности",
+  "ua": "Тривоги та збір: ознайомлення з безпеки",
+  "pl": "Alarmy i zbiórka: szkolenie zapoznawcze",
+  "ro": "Alarme și adunare: instructajul de siguranță"
+ },
+ "summary": {
+  "en": "Your first day on board: the alarms and what the rules say, the muster list, lifejacket and immersion suit, a fire drill with a missing man, and how to report it.",
+  "ru": "Первый день на борту: сигналы тревог и что говорят правила, расписание по тревогам, жилет и гидрокостюм, пожарное учение, на котором не хватает человека, и как об этом доложить.",
+  "ua": "Перший день на борту: сигнали тривог і що кажуть правила, розписання за тривогами, жилет і гідрокостюм, пожежне навчання, на якому бракує людини, і як про це доповісти.",
+  "pl": "Pierwszy dzień na statku: alarmy i co mówią przepisy, rozkład alarmowy, kamizelka i kombinezon, ćwiczenia pożarowe, na których kogoś brakuje, i jak to zameldować.",
+  "ro": "Prima zi la bord: alarmele și ce spun regulile, rolul de apel, vesta și costumul de imersiune, un exercițiu de incendiu la care lipsește un om și cum raportezi."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 safety words and 12 phrases said on board: alarm, muster station, call point, EEBD, headcount…",
+    "know what the rules say: the alarms, the muster list, how fast a lifejacket and an immersion suit go on, how often drills are held",
+    "follow a familiarization and a fire drill with a missing man by ear",
+    "give safety rules with if, must and never; say where things are with on, in, at, next to"
+   ],
+   "ru": [
+    "выучите 24 слова по безопасности и 12 фраз, которые говорят на борту: alarm, muster station, call point, EEBD, headcount…",
+    "узнаете, что говорят правила: сигналы тревог, расписание по тревогам, за сколько надевают жилет и гидрокостюм, как часто учения",
+    "поймёте на слух ознакомление и пожарное учение, на котором не хватает человека",
+    "научитесь давать правила с if, must и never и говорить, где что находится: on, in, at, next to"
+   ],
+   "ua": [
+    "вивчите 24 слова з безпеки та 12 фраз, які кажуть на борту: alarm, muster station, call point, EEBD, headcount…",
+    "дізнаєтеся, що кажуть правила: сигнали тривог, розписання за тривогами, за скільки одягають жилет і гідрокостюм, як часто навчання",
+    "зрозумієте на слух ознайомлення й пожежне навчання, на якому бракує людини",
+    "навчитеся давати правила з if, must і never та казати, де що розташоване: on, in, at, next to"
+   ],
+   "pl": [
+    "poznasz 24 słowa o bezpieczeństwie i 12 zwrotów używanych na statku: alarm, muster station, call point, EEBD, headcount…",
+    "dowiesz się, co mówią przepisy: sygnały alarmowe, rozkład alarmowy, w jakim czasie zakłada się kamizelkę i kombinezon, jak często są ćwiczenia",
+    "zrozumiesz ze słuchu szkolenie zapoznawcze i ćwiczenia pożarowe, na których kogoś brakuje",
+    "nauczysz się podawać zasady z if, must i never i mówić, gdzie co jest: on, in, at, next to"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte de siguranță și 12 expresii folosite la bord: alarm, muster station, call point, EEBD, headcount…",
+    "aflați ce spun regulile: alarmele, rolul de apel, în cât timp se îmbracă vesta și costumul, cât de des sunt exercițiile",
+    "înțelegeți după ureche instructajul și un exercițiu de incendiu la care lipsește un om",
+    "dați reguli cu if, must și never și spuneți unde sunt lucrurile: on, in, at, next to"
+   ]
+  },
+  "words": [
+   {
+    "w": "alarm",
+    "ipa": "/əˈlɑːm/",
+    "cyr": "элá:м",
+    "tr": {
+     "en": "a loud signal that warns of danger",
+     "ru": "тревога, сигнал тревоги",
+     "ua": "тривога, сигнал тривоги",
+     "pl": "alarm",
+     "ro": "alarmă"
+    },
+    "ex": "When you hear the alarm, stop work at once.",
+    "forms": [
+     "alarm",
+     "alarms"
+    ],
+    "exTr": {
+     "ru": "Когда услышишь тревогу, сразу прекращай работу.",
+     "ua": "Коли почуєш тривогу, одразу припиняй роботу.",
+     "pl": "Gdy usłyszysz alarm, natychmiast przerwij pracę.",
+     "ro": "Când auzi alarma, oprești imediat lucrul."
+    }
+   },
+   {
+    "w": "general emergency alarm",
+    "ipa": "/ˈdʒenrəl ɪˈmɜːdʒənsi əˈlɑːm/",
+    "cyr": "джéнрэл имё:дженси элá:м",
+    "tr": {
+     "en": "the main alarm: seven short blasts and one long blast",
+     "ru": "общесудовая тревога",
+     "ua": "загальносуднова тривога",
+     "pl": "alarm ogólny",
+     "ro": "alarma generală de urgență"
+    },
+    "ex": "The general emergency alarm is seven short blasts and one long blast.",
+    "forms": [
+     "general",
+     "emergency"
+    ],
+    "exTr": {
+     "ru": "Общесудовая тревога — семь коротких и один длинный сигнал.",
+     "ua": "Загальносуднова тривога — сім коротких і один довгий сигнал.",
+     "pl": "Alarm ogólny to siedem krótkich i jeden długi sygnał.",
+     "ro": "Alarma generală este șapte semnale scurte și unul lung."
+    }
+   },
+   {
+    "w": "blast",
+    "ipa": "/blɑːst/",
+    "cyr": "бла:ст",
+    "tr": {
+     "en": "one sound of the whistle or horn",
+     "ru": "гудок (звук свистка)",
+     "ua": "гудок (звук свистка)",
+     "pl": "sygnał (dźwięk syreny)",
+     "ro": "semnal (sunet de fluier)"
+    },
+    "ex": "One long blast means the end of the drill.",
+    "forms": [
+     "blast",
+     "blasts"
+    ],
+    "exTr": {
+     "ru": "Один длинный гудок означает конец учения.",
+     "ua": "Один довгий гудок означає кінець навчання.",
+     "pl": "Jeden długi sygnał oznacza koniec ćwiczeń.",
+     "ro": "Un semnal lung înseamnă sfârșitul exercițiului."
+    }
+   },
+   {
+    "w": "muster station",
+    "ipa": "/ˈmʌstə ˈsteɪʃn/",
+    "cyr": "мáстэ стэ́йшн",
+    "tr": {
+     "en": "the place where you must go when the alarm sounds",
+     "ru": "место сбора",
+     "ua": "місце збору",
+     "pl": "miejsce zbiórki",
+     "ro": "punct de adunare"
+    },
+    "ex": "Your muster station is on the boat deck, starboard side.",
+    "forms": [
+     "muster",
+     "station",
+     "stations"
+    ],
+    "exTr": {
+     "ru": "Твоё место сбора — на шлюпочной палубе, правый борт.",
+     "ua": "Твоє місце збору — на шлюпковій палубі, правий борт.",
+     "pl": "Twoje miejsce zbiórki jest na pokładzie łodziowym, prawa burta.",
+     "ro": "Punctul tău de adunare e pe puntea bărcilor, tribord."
+    }
+   },
+   {
+    "w": "muster list",
+    "ipa": "/ˈmʌstə lɪst/",
+    "cyr": "мáстэ лист",
+    "tr": {
+     "en": "the list of everyone's duties in an emergency",
+     "ru": "судовое расписание по тревогам",
+     "ua": "суднове розписання за тривогами",
+     "pl": "rozkład alarmowy",
+     "ro": "rolul de apel"
+    },
+    "ex": "Find your name on the muster list and read your duty.",
+    "forms": [
+     "list"
+    ],
+    "exTr": {
+     "ru": "Найди своё имя в расписании по тревогам и прочитай свою обязанность.",
+     "ua": "Знайди своє ім'я в розписанні за тривогами й прочитай свій обов'язок.",
+     "pl": "Znajdź swoje nazwisko w rozkładzie alarmowym i przeczytaj swoje zadanie.",
+     "ro": "Găsește-ți numele în rolul de apel și citește-ți sarcina."
+    }
+   },
+   {
+    "w": "lifejacket",
+    "ipa": "/ˈlaɪfdʒækɪt/",
+    "cyr": "лáйфджэкит",
+    "tr": {
+     "en": "a jacket that keeps you floating in the water",
+     "ru": "спасательный жилет",
+     "ua": "рятувальний жилет",
+     "pl": "kamizelka ratunkowa",
+     "ro": "vestă de salvare"
+    },
+    "ex": "Your lifejacket is on top of the wardrobe.",
+    "forms": [
+     "lifejacket",
+     "lifejackets"
+    ],
+    "exTr": {
+     "ru": "Твой спасательный жилет — на шкафу.",
+     "ua": "Твій рятувальний жилет — на шафі.",
+     "pl": "Twoja kamizelka ratunkowa leży na szafie.",
+     "ro": "Vesta ta de salvare e deasupra dulapului."
+    }
+   },
+   {
+    "w": "immersion suit",
+    "ipa": "/ɪˈmɜːʃn suːt/",
+    "cyr": "имё:шн су:т",
+    "tr": {
+     "en": "a full suit that protects you from cold water",
+     "ru": "гидрокостюм",
+     "ua": "гідрокостюм",
+     "pl": "kombinezon ratunkowy",
+     "ro": "costum de imersiune"
+    },
+    "ex": "Check that the immersion suit is your size.",
+    "forms": [
+     "immersion",
+     "suit",
+     "suits"
+    ],
+    "exTr": {
+     "ru": "Проверь, что гидрокостюм твоего размера.",
+     "ua": "Перевір, що гідрокостюм твого розміру.",
+     "pl": "Sprawdź, czy kombinezon jest w twoim rozmiarze.",
+     "ro": "Verifică dacă costumul de imersiune e pe mărimea ta."
+    }
+   },
+   {
+    "w": "lifeboat",
+    "ipa": "/ˈlaɪfbəʊt/",
+    "cyr": "лáйфбоут",
+    "tr": {
+     "en": "the boat that takes the crew off the ship",
+     "ru": "спасательная шлюпка",
+     "ua": "рятувальна шлюпка",
+     "pl": "szalupa ratunkowa",
+     "ro": "barcă de salvare"
+    },
+    "ex": "Lifeboat number one is on the starboard side.",
+    "forms": [
+     "lifeboat",
+     "lifeboats",
+     "boat"
+    ],
+    "exTr": {
+     "ru": "Шлюпка номер один — по правому борту.",
+     "ua": "Шлюпка номер один — по правому борту.",
+     "pl": "Szalupa numer jeden jest na prawej burcie.",
+     "ro": "Barca de salvare numărul unu e la tribord."
+    }
+   },
+   {
+    "w": "abandon ship",
+    "ipa": "/əˈbændən ʃɪp/",
+    "cyr": "эбэ́ндэн шип",
+    "tr": {
+     "en": "to leave the ship in an emergency",
+     "ru": "оставить судно",
+     "ua": "залишити судно",
+     "pl": "opuścić statek",
+     "ro": "abandonarea navei"
+    },
+    "ex": "Only the Master gives the order to abandon ship.",
+    "forms": [
+     "abandon"
+    ],
+    "exTr": {
+     "ru": "Приказ оставить судно отдаёт только Master.",
+     "ua": "Наказ залишити судно віддає тільки Master.",
+     "pl": "Rozkaz opuszczenia statku wydaje tylko Master.",
+     "ro": "Doar Master-ul dă ordinul de abandonare a navei."
+    }
+   },
+   {
+    "w": "escape route",
+    "ipa": "/ɪˈskeɪp ruːt/",
+    "cyr": "искэ́йп ру:т",
+    "tr": {
+     "en": "the marked way out of a space in an emergency",
+     "ru": "путь эвакуации",
+     "ua": "шлях евакуації",
+     "pl": "droga ewakuacyjna",
+     "ro": "cale de evacuare"
+    },
+    "ex": "Learn the escape route from your cabin today.",
+    "forms": [
+     "escape",
+     "route",
+     "routes"
+    ],
+    "exTr": {
+     "ru": "Выучи сегодня путь эвакуации из своей каюты.",
+     "ua": "Вивчи сьогодні шлях евакуації зі своєї каюти.",
+     "pl": "Naucz się dziś drogi ewakuacyjnej ze swojej kabiny.",
+     "ro": "Învață azi calea de evacuare din cabina ta."
+    }
+   },
+   {
+    "w": "fire extinguisher",
+    "ipa": "/ˈfaɪər ɪkˈstɪŋɡwɪʃə/",
+    "cyr": "фáйэр икстúнгвишэ",
+    "tr": {
+     "en": "a red cylinder you use to put out a small fire",
+     "ru": "огнетушитель",
+     "ua": "вогнегасник",
+     "pl": "gaśnica",
+     "ro": "stingător"
+    },
+    "ex": "There is a fire extinguisher next to the galley door.",
+    "forms": [
+     "fire",
+     "extinguisher",
+     "extinguishers"
+    ],
+    "exTr": {
+     "ru": "У двери камбуза есть огнетушитель.",
+     "ua": "Біля дверей камбуза є вогнегасник.",
+     "pl": "Przy drzwiach kuchni jest gaśnica.",
+     "ro": "Lângă ușa bucătăriei este un stingător."
+    }
+   },
+   {
+    "w": "headcount",
+    "ipa": "/ˈhedkaʊnt/",
+    "cyr": "хэ́дкаунт",
+    "tr": {
+     "en": "counting everyone at the muster station",
+     "ru": "перекличка (подсчёт людей)",
+     "ua": "перекличка (підрахунок людей)",
+     "pl": "liczenie załogi",
+     "ro": "numărătoarea (apelul)"
+    },
+    "ex": "The officer makes a headcount at the muster station.",
+    "forms": [
+     "headcount",
+     "count"
+    ],
+    "exTr": {
+     "ru": "Офицер проводит перекличку на месте сбора.",
+     "ua": "Офіцер проводить перекличку на місці збору.",
+     "pl": "Oficer liczy załogę na miejscu zbiórki.",
+     "ro": "Ofițerul face numărătoarea la punctul de adunare."
+    }
+   },
+   {
+    "w": "call point",
+    "ipa": "/ˈkɔːl pɔɪnt/",
+    "cyr": "ко:л пойнт",
+    "tr": {
+     "en": "the red box on the wall you press to raise the fire alarm",
+     "ru": "ручной извещатель пожарной тревоги",
+     "ua": "ручний сповіщувач пожежної тривоги",
+     "pl": "ręczny ostrzegacz pożarowy",
+     "ro": "declanșator manual de alarmă la incendiu"
+    },
+    "ex": "Break the glass and press the call point.",
+    "forms": [
+     "point"
+    ],
+    "exTr": {
+     "ru": "Разбей стекло и нажми ручной извещатель.",
+     "ua": "Розбий скло й натисни ручний сповіщувач.",
+     "pl": "Zbij szybkę i naciśnij ostrzegacz.",
+     "ro": "Sparge sticla și apasă declanșatorul."
+    }
+   },
+   {
+    "w": "fire door",
+    "ipa": "/ˈfaɪə dɔː/",
+    "cyr": "фáйэ до:",
+    "tr": {
+     "en": "a heavy door that stops fire and smoke spreading",
+     "ru": "противопожарная дверь",
+     "ua": "протипожежні двері",
+     "pl": "drzwi przeciwpożarowe",
+     "ro": "ușă antifoc"
+    },
+    "ex": "Never tie a fire door open.",
+    "forms": [],
+    "exTr": {
+     "ru": "Никогда не подвязывай противопожарную дверь в открытом положении.",
+     "ua": "Ніколи не підв'язуй протипожежні двері відчиненими.",
+     "pl": "Nigdy nie blokuj drzwi przeciwpożarowych w pozycji otwartej.",
+     "ro": "Nu lega niciodată o ușă antifoc în poziția deschis."
+    }
+   },
+   {
+    "w": "breathing apparatus",
+    "ipa": "/ˈbriːðɪŋ ˌæpəˈreɪtəs/",
+    "cyr": "бри́:зин эпэрэ́йтэс",
+    "tr": {
+     "en": "a mask with an air bottle for working in smoke (BA)",
+     "ru": "дыхательный аппарат",
+     "ua": "дихальний апарат",
+     "pl": "aparat oddechowy",
+     "ro": "aparat de respirat"
+    },
+    "ex": "Two men in breathing apparatus will search the cabin.",
+    "forms": [
+     "breathing",
+     "apparatus"
+    ],
+    "exTr": {
+     "ru": "Двое в дыхательных аппаратах обыщут каюту.",
+     "ua": "Двоє в дихальних апаратах обшукають каюту.",
+     "pl": "Dwóch ludzi w aparatach oddechowych przeszuka kabinę.",
+     "ro": "Doi oameni cu aparate de respirat vor căuta în cabină."
+    }
+   },
+   {
+    "w": "EEBD",
+    "ipa": "/ˌiː iː biː ˈdiː/",
+    "cyr": "и: и: би: ди:",
+    "tr": {
+     "en": "emergency escape breathing device: a hood with air for about ten minutes, only to escape",
+     "ru": "аварийное дыхательное устройство для эвакуации (EEBD)",
+     "ua": "аварійний дихальний пристрій для евакуації (EEBD)",
+     "pl": "EEBD — ucieczkowy aparat oddechowy",
+     "ro": "EEBD — aparat de respirat pentru evacuare"
+    },
+    "ex": "The EEBD is for escape, not for fighting a fire.",
+    "forms": [
+     "eebd"
+    ],
+    "exTr": {
+     "ru": "EEBD — чтобы выйти, а не чтобы тушить пожар.",
+     "ua": "EEBD — щоб вийти, а не щоб гасити пожежу.",
+     "pl": "EEBD służy do ucieczki, nie do gaszenia pożaru.",
+     "ro": "EEBD e pentru evacuare, nu pentru stingerea incendiului."
+    }
+   },
+   {
+    "w": "fire hose",
+    "ipa": "/ˈfaɪə həʊz/",
+    "cyr": "фáйэ хоуз",
+    "tr": {
+     "en": "the long pipe you connect to the hydrant to put water on a fire",
+     "ru": "пожарный рукав",
+     "ua": "пожежний рукав",
+     "pl": "wąż pożarniczy",
+     "ro": "furtun de incendiu"
+    },
+    "ex": "Run out the fire hose and connect it to the hydrant.",
+    "forms": [
+     "hose",
+     "hoses"
+    ],
+    "exTr": {
+     "ru": "Раскатай пожарный рукав и подсоедини к гидранту.",
+     "ua": "Розкатай пожежний рукав і під'єднай до гідранта.",
+     "pl": "Rozwiń wąż i podłącz go do hydrantu.",
+     "ro": "Desfășoară furtunul și conectează-l la hidrant."
+    }
+   },
+   {
+    "w": "liferaft",
+    "ipa": "/ˈlaɪfrɑːft/",
+    "cyr": "лáйфра:фт",
+    "tr": {
+     "en": "an inflatable raft in a white canister",
+     "ru": "спасательный плот",
+     "ua": "рятувальний пліт",
+     "pl": "tratwa ratunkowa",
+     "ro": "plută de salvare"
+    },
+    "ex": "The liferaft opens automatically if the ship sinks.",
+    "forms": [
+     "liferaft",
+     "liferafts",
+     "raft"
+    ],
+    "exTr": {
+     "ru": "Спасательный плот раскрывается автоматически, если судно тонет.",
+     "ua": "Рятувальний пліт розкривається автоматично, якщо судно тоне.",
+     "pl": "Tratwa otwiera się automatycznie, gdy statek tonie.",
+     "ro": "Pluta se deschide automat dacă nava se scufundă."
+    }
+   },
+   {
+    "w": "lifebuoy",
+    "ipa": "/ˈlaɪfbɔɪ/",
+    "cyr": "лáйфбой",
+    "tr": {
+     "en": "a ring you throw to a person in the water",
+     "ru": "спасательный круг",
+     "ua": "рятувальний круг",
+     "pl": "koło ratunkowe",
+     "ro": "colac de salvare"
+    },
+    "ex": "Throw the lifebuoy and keep pointing at the man.",
+    "forms": [
+     "lifebuoy",
+     "lifebuoys",
+     "buoy"
+    ],
+    "exTr": {
+     "ru": "Брось спасательный круг и не переставай указывать на человека.",
+     "ua": "Кинь рятувальний круг і не переставай вказувати на людину.",
+     "pl": "Rzuć koło ratunkowe i nie przestawaj wskazywać człowieka.",
+     "ro": "Aruncă colacul și arată mereu spre om."
+    }
+   },
+   {
+    "w": "public address",
+    "ipa": "/ˌpʌblɪk əˈdres/",
+    "cyr": "пáблик эдрэ́с",
+    "tr": {
+     "en": "the loudspeakers all over the ship (PA)",
+     "ru": "судовая трансляция (громкоговорящая связь)",
+     "ua": "суднова трансляція (гучномовний зв'язок)",
+     "pl": "rozgłośnia statkowa",
+     "ro": "sistemul de anunțuri (difuzoare)"
+    },
+    "ex": "Listen to the Master on the public address.",
+    "forms": [
+     "public",
+     "address"
+    ],
+    "exTr": {
+     "ru": "Слушай Master по судовой трансляции.",
+     "ua": "Слухай Master по судновій трансляції.",
+     "pl": "Słuchaj Mastera przez rozgłośnię.",
+     "ro": "Ascultă-l pe Master la difuzoare."
+    }
+   },
+   {
+    "w": "embark",
+    "ipa": "/ɪmˈbɑːk/",
+    "cyr": "имба́:к",
+    "tr": {
+     "en": "to get into a boat or onto a ship",
+     "ru": "сесть (в шлюпку), посадка",
+     "ua": "сісти (у шлюпку), посадка",
+     "pl": "wsiąść (do szalupy)",
+     "ro": "a se îmbarca (în barcă)"
+    },
+    "ex": "Embark the lifeboat one by one.",
+    "forms": [
+     "embark",
+     "embarked",
+     "embarkation"
+    ],
+    "exTr": {
+     "ru": "Садитесь в шлюпку по одному.",
+     "ua": "Сідайте в шлюпку по одному.",
+     "pl": "Wsiadajcie do szalupy pojedynczo.",
+     "ro": "Urcați în barcă unul câte unul."
+    }
+   },
+   {
+    "w": "evacuate",
+    "ipa": "/ɪˈvækjueɪt/",
+    "cyr": "ивэ́кьюэйт",
+    "tr": {
+     "en": "to leave a dangerous place quickly",
+     "ru": "эвакуироваться, покинуть",
+     "ua": "евакуюватися, залишити",
+     "pl": "ewakuować się",
+     "ro": "a evacua"
+    },
+    "ex": "Evacuate the engine room now.",
+    "forms": [
+     "evacuate",
+     "evacuated",
+     "evacuation"
+    ],
+    "exTr": {
+     "ru": "Немедленно покиньте машинное отделение.",
+     "ua": "Негайно залиште машинне відділення.",
+     "pl": "Natychmiast ewakuujcie się z maszynowni.",
+     "ro": "Evacuați acum compartimentul mașini."
+    }
+   },
+   {
+    "w": "missing",
+    "ipa": "/ˈmɪsɪŋ/",
+    "cyr": "ми́син",
+    "tr": {
+     "en": "not there, nobody knows where",
+     "ru": "отсутствует, пропал",
+     "ua": "відсутній, зник",
+     "pl": "zaginiony, brakuje go",
+     "ro": "lipsă, dispărut"
+    },
+    "ex": "One man is missing at muster station one.",
+    "forms": [
+     "missing"
+    ],
+    "exTr": {
+     "ru": "На месте сбора номер один не хватает одного человека.",
+     "ua": "На місці збору номер один бракує однієї людини.",
+     "pl": "Na miejscu zbiórki numer jeden brakuje jednej osoby.",
+     "ro": "La punctul de adunare unu lipsește un om."
+    }
+   },
+   {
+    "w": "drill",
+    "ipa": "/drɪl/",
+    "cyr": "дрил",
+    "tr": {
+     "en": "a practice of what to do in an emergency",
+     "ru": "учение, учебная тревога",
+     "ua": "навчання, навчальна тривога",
+     "pl": "ćwiczenia (alarm ćwiczebny)",
+     "ro": "exercițiu (de alarmă)"
+    },
+    "ex": "This is a drill. All crew go to your muster stations.",
+    "forms": [
+     "drill",
+     "drills"
+    ],
+    "exTr": {
+     "ru": "Это учебная тревога. Всему экипажу — по местам сбора.",
+     "ua": "Це навчальна тривога. Усьому екіпажу — на місця збору.",
+     "pl": "To są ćwiczenia. Cała załoga na miejsca zbiórki.",
+     "ro": "Acesta e un exercițiu. Tot echipajul la punctele de adunare."
+    }
+   }
+  ],
+  "phrases": [
+   {
+    "en": "This is a drill, this is a drill.",
+    "tr": {
+     "ru": "Это учебная тревога, это учебная тревога.",
+     "ua": "Це навчальна тривога, це навчальна тривога.",
+     "pl": "To są ćwiczenia, to są ćwiczenia.",
+     "ro": "Acesta e un exercițiu, acesta e un exercițiu."
+    },
+    "note": {
+     "en": "Said twice at the start and at the end of every drill announcement, so nobody takes a drill for a real emergency.",
+     "ru": "Говорят дважды в начале и в конце каждого объявления, чтобы никто не принял учение за настоящую тревогу.",
+     "ua": "Кажуть двічі на початку й наприкінці кожного оголошення, щоб ніхто не сприйняв навчання за справжню тривогу.",
+     "pl": "Mówi się dwa razy na początku i na końcu ogłoszenia, żeby nikt nie wziął ćwiczeń za prawdziwy alarm.",
+     "ro": "Se spune de două ori la începutul și la sfârșitul anunțului, ca nimeni să nu creadă că e o urgență reală."
+    }
+   },
+   {
+    "en": "All crew go to your muster stations.",
+    "tr": {
+     "ru": "Всему экипажу — на места сбора.",
+     "ua": "Усьому екіпажу — на місця збору.",
+     "pl": "Cała załoga na miejsca zbiórki.",
+     "ro": "Tot echipajul la punctele de adunare."
+    }
+   },
+   {
+    "en": "Fire! Fire! Fire!",
+    "tr": {
+     "ru": "Пожар! Пожар! Пожар!",
+     "ua": "Пожежа! Пожежа! Пожежа!",
+     "pl": "Pożar! Pożar! Pożar!",
+     "ro": "Foc! Foc! Foc!"
+    },
+    "note": {
+     "en": "Shout it three times, loud. In English, whatever language the crew speaks.",
+     "ru": "Кричите трижды и громко. По-английски, на каком бы языке ни говорил экипаж.",
+     "ua": "Кричіть тричі й голосно. Англійською, хоч би якою мовою говорив екіпаж.",
+     "pl": "Krzycz trzy razy, głośno. Po angielsku, niezależnie od języka załogi.",
+     "ro": "Strigați de trei ori, tare. În engleză, indiferent de limba echipajului."
+    }
+   },
+   {
+    "en": "Man overboard! Man overboard on the port side!",
+    "tr": {
+     "ru": "Человек за бортом! Человек за бортом по левому борту!",
+     "ua": "Людина за бортом! Людина за бортом з лівого борту!",
+     "pl": "Człowiek za burtą! Człowiek za burtą z lewej burty!",
+     "ro": "Om la apă! Om la apă la babord!"
+    },
+    "note": {
+     "en": "Give the side: the bridge turns the stern away from the person.",
+     "ru": "Назовите борт: на мостике отведут корму от человека.",
+     "ua": "Назвіть борт: на містку відведуть корму від людини.",
+     "pl": "Podaj burtę: mostek odwróci rufę od człowieka.",
+     "ro": "Spuneți bordul: puntea întoarce pupa de la om."
+    }
+   },
+   {
+    "en": "Where is my muster station?",
+    "tr": {
+     "ru": "Где моё место сбора?",
+     "ua": "Де моє місце збору?",
+     "pl": "Gdzie jest moje miejsce zbiórki?",
+     "ro": "Unde e punctul meu de adunare?"
+    }
+   },
+   {
+    "en": "What is my duty in a fire?",
+    "tr": {
+     "ru": "Какая у меня обязанность при пожаре?",
+     "ua": "Який у мене обов'язок під час пожежі?",
+     "pl": "Jakie mam zadanie przy pożarze?",
+     "ro": "Care e sarcina mea la incendiu?"
+    }
+   },
+   {
+    "en": "Answer when I call your name.",
+    "tr": {
+     "ru": "Отвечайте, когда я назову ваше имя.",
+     "ua": "Відповідайте, коли я назву ваше ім'я.",
+     "pl": "Odpowiadajcie, gdy wyczytam nazwisko.",
+     "ro": "Răspundeți când vă strig numele."
+    }
+   },
+   {
+    "en": "Fourteen of fifteen present. One missing.",
+    "tr": {
+     "ru": "Четырнадцать из пятнадцати на месте. Одного нет.",
+     "ua": "Чотирнадцять із п'ятнадцяти на місці. Одного немає.",
+     "pl": "Czternastu z piętnastu obecnych. Jednego brak.",
+     "ro": "Paisprezece din cincisprezece prezenți. Unul lipsește."
+    },
+    "note": {
+     "en": "The headcount report: present, out of how many, who is missing and where they were last seen.",
+     "ru": "Доклад о перекличке: сколько на месте, из скольких, кого нет и где его видели последним.",
+     "ua": "Доповідь про перекличку: скільки на місці, зі скількох, кого немає і де його бачили востаннє.",
+     "pl": "Meldunek z liczenia: ilu obecnych, z ilu, kogo brak i gdzie go ostatnio widziano.",
+     "ro": "Raportul numărătorii: câți sunt prezenți, din câți, cine lipsește și unde a fost văzut ultima dată."
+    }
+   },
+   {
+    "en": "Last seen in the laundry ten minutes ago.",
+    "tr": {
+     "ru": "Последний раз его видели в прачечной десять минут назад.",
+     "ua": "Востаннє його бачили в пральні десять хвилин тому.",
+     "pl": "Ostatnio widziany w pralni dziesięć minut temu.",
+     "ro": "Văzut ultima dată în spălătorie acum zece minute."
+    }
+   },
+   {
+    "en": "Put on your lifejacket.",
+    "tr": {
+     "ru": "Надень спасательный жилет.",
+     "ua": "Одягни рятувальний жилет.",
+     "pl": "Załóż kamizelkę ratunkową.",
+     "ro": "Pune-ți vesta de salvare."
+    }
+   },
+   {
+    "en": "Close the door behind you.",
+    "tr": {
+     "ru": "Закрой за собой дверь.",
+     "ua": "Зачини за собою двері.",
+     "pl": "Zamknij za sobą drzwi.",
+     "ro": "Închide ușa în urma ta."
+    },
+    "note": {
+     "en": "A closed door holds smoke and fire back for minutes — time for everyone else to get out.",
+     "ru": "Закрытая дверь на минуты задерживает дым и огонь — это время, чтобы вышли остальные.",
+     "ua": "Зачинені двері на хвилини затримують дим і вогонь — це час, щоб вийшли інші.",
+     "pl": "Zamknięte drzwi na kilka minut zatrzymują dym i ogień — to czas dla innych na ucieczkę.",
+     "ro": "O ușă închisă oprește fumul și focul câteva minute — timp ca ceilalți să iasă."
+    }
+   },
+   {
+    "en": "This is the end of the drill.",
+    "tr": {
+     "ru": "Учебная тревога окончена.",
+     "ua": "Навчальну тривогу закінчено.",
+     "pl": "Koniec ćwiczeń.",
+     "ro": "Exercițiul s-a încheiat."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Safety on board: what you must know on day one",
+    "ru": "Безопасность на борту: что нужно знать в первый день",
+    "ua": "Безпека на борту: що треба знати в перший день",
+    "pl": "Bezpieczeństwo na statku: co musisz wiedzieć pierwszego dnia",
+    "ro": "Siguranța la bord: ce trebuie să știi din prima zi"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Familiarization comes before any work",
+      "ru": "Ознакомление — раньше любой работы",
+      "ua": "Ознайомлення — раніше за будь-яку роботу",
+      "pl": "Szkolenie zapoznawcze przed jakąkolwiek pracą",
+      "ro": "Instructajul vine înaintea oricărei munci"
+     },
+     "body": {
+      "en": "**STCW** requires every person on board to get **safety familiarization** before any duties are given. The **ISM Code** requires the company to have a written procedure for it, so on most ships it is a checklist you sign.\n\nWhat it covers:\n• the alarms and what each one means\n• your muster station and your duties on the **muster list**\n• where your **lifejacket** and **immersion suit** are, and how to put them on\n• the **escape routes** from your cabin and your workplace\n• where the nearest **fire extinguisher** and **call point** are",
+      "ru": "**ПДНВ (STCW)** требует, чтобы каждый на борту прошёл **ознакомление по безопасности** до того, как ему поручат любую работу. **Кодекс ISM** требует от компании письменную процедуру, поэтому на большинстве судов это чек-лист, который вы подписываете.\n\nЧто входит:\n• сигналы тревог и что означает каждый\n• ваше место сбора и ваша обязанность в **расписании по тревогам (muster list)**\n• где ваш **спасательный жилет** и **гидрокостюм** и как их надеть\n• **пути эвакуации** из каюты и с рабочего места\n• где ближайший **огнетушитель** и **ручной извещатель (call point)**",
+      "ua": "**ПДНВ (STCW)** вимагає, щоб кожен на борту пройшов **ознайомлення з безпеки** до того, як йому доручать будь-яку роботу. **Кодекс ISM** вимагає від компанії письмову процедуру, тому на більшості суден це чек-лист, який ви підписуєте.\n\nЩо входить:\n• сигнали тривог і що означає кожен\n• ваше місце збору й ваш обов'язок у **розписанні за тривогами (muster list)**\n• де ваш **рятувальний жилет** і **гідрокостюм** і як їх одягти\n• **шляхи евакуації** з каюти та з робочого місця\n• де найближчий **вогнегасник** і **ручний сповіщувач (call point)**",
+      "pl": "**STCW** wymaga, by każdy na statku przeszedł **szkolenie zapoznawcze z bezpieczeństwa**, zanim dostanie jakiekolwiek obowiązki. **Kodeks ISM** wymaga od armatora pisemnej procedury, więc na większości statków to lista kontrolna, którą podpisujesz.\n\nCo obejmuje:\n• sygnały alarmowe i znaczenie każdego z nich\n• twoje miejsce zbiórki i zadanie w **rozkładzie alarmowym (muster list)**\n• gdzie jest twoja **kamizelka** i **kombinezon ratunkowy** i jak je założyć\n• **drogi ewakuacyjne** z kabiny i z miejsca pracy\n• gdzie jest najbliższa **gaśnica** i **ręczny ostrzegacz (call point)**",
+      "ro": "**STCW** cere ca fiecare persoană de la bord să facă **instructajul de siguranță** înainte să primească orice sarcină. **Codul ISM** cere companiei o procedură scrisă, așa că pe majoritatea navelor e o listă de verificare pe care o semnezi.\n\nCe cuprinde:\n• alarmele și ce înseamnă fiecare\n• punctul tău de adunare și sarcina ta din **rolul de apel (muster list)**\n• unde sunt **vesta de salvare** și **costumul de imersiune** și cum se îmbracă\n• **căile de evacuare** din cabină și de la locul de muncă\n• unde sunt cel mai apropiat **stingător** și **declanșator manual (call point)**"
+     },
+     "tip": {
+      "en": "Ask for the familiarization yourself if nobody gives it on the first day. It protects you, and the PSC inspector may ask you about it.",
+      "ru": "Попросите ознакомление сами, если в первый день его никто не провёл. Это защищает вас, а инспектор PSC может спросить о нём.",
+      "ua": "Попросіть ознайомлення самі, якщо в перший день його ніхто не провів. Це захищає вас, а інспектор PSC може спитати про нього.",
+      "pl": "Poproś sam o szkolenie, jeśli nikt go nie przeprowadził pierwszego dnia. Chroni cię, a inspektor PSC może o nie zapytać.",
+      "ro": "Cere singur instructajul dacă nu ți-l face nimeni în prima zi. Te protejează, iar inspectorul PSC te poate întreba de el."
+     }
+    },
+    {
+     "h": {
+      "en": "The alarms",
+      "ru": "Сигналы тревог",
+      "ua": "Сигнали тривог",
+      "pl": "Sygnały alarmowe",
+      "ro": "Alarmele"
+     },
+     "body": {
+      "en": "• **General emergency alarm**: **seven or more short blasts and one long blast** on the ship's whistle and the alarm bells. It is the same on every ship (SOLAS). It means: go to your muster station.\n• **Fire alarm**: differs from ship to ship, often a continuous ring of the bells. Your ship's signal is written on the muster list.\n• **Abandon ship**: there is no special bell. The order is given by the **Master**, by voice or on the **public address**.\n• **Man overboard**: shout, throw a **lifebuoy**, keep pointing at the person and tell the bridge. The signal on your ship is on the muster list.",
+      "ru": "• **Общесудовая тревога**: **семь или более коротких сигналов и один длинный** судовым свистком и звонками громкого боя. На всех судах одинаково (SOLAS). Значит: идите на место сбора.\n• **Пожарная тревога**: на разных судах по-разному, часто непрерывный звонок. Сигнал вашего судна написан в расписании по тревогам.\n• **Оставление судна**: отдельного звонка нет. Приказ даёт **Master** — голосом или по **судовой трансляции**.\n• **Человек за бортом**: кричите, бросьте **спасательный круг**, не переставайте указывать на человека и сообщите на мостик. Сигнал вашего судна — в расписании по тревогам.",
+      "ua": "• **Загальносуднова тривога**: **сім або більше коротких сигналів і один довгий** судновим свистком і дзвонами громового бою. На всіх суднах однаково (SOLAS). Означає: ідіть на місце збору.\n• **Пожежна тривога**: на різних суднах по-різному, часто безперервний дзвоник. Сигнал вашого судна написаний у розписанні за тривогами.\n• **Залишення судна**: окремого дзвоника немає. Наказ дає **Master** — голосом або по **судновій трансляції**.\n• **Людина за бортом**: кричіть, киньте **рятувальний круг**, не переставайте вказувати на людину й повідомте на місток. Сигнал вашого судна — у розписанні за тривогами.",
+      "pl": "• **Alarm ogólny**: **siedem lub więcej krótkich sygnałów i jeden długi** syreną i dzwonkami alarmowymi. Na każdym statku taki sam (SOLAS). Znaczy: idź na miejsce zbiórki.\n• **Alarm pożarowy**: różny na różnych statkach, często ciągły dzwonek. Sygnał twojego statku jest w rozkładzie alarmowym.\n• **Opuszczenie statku**: nie ma osobnego dzwonka. Rozkaz wydaje **Master** — głosem albo przez **rozgłośnię**.\n• **Człowiek za burtą**: krzycz, rzuć **koło ratunkowe**, cały czas wskazuj człowieka i zawiadom mostek. Sygnał twojego statku jest w rozkładzie alarmowym.",
+      "ro": "• **Alarma generală de urgență**: **șapte sau mai multe semnale scurte și unul lung** la fluierul navei și la sonerii. E la fel pe toate navele (SOLAS). Înseamnă: mergi la punctul de adunare.\n• **Alarma de incendiu**: diferă de la navă la navă, des e un sunet continuu al soneriilor. Semnalul navei tale e scris în rolul de apel.\n• **Abandonarea navei**: nu există o sonerie separată. Ordinul îl dă **Master-ul**, prin viu grai sau la **difuzoare**.\n• **Om la apă**: strigă, aruncă un **colac de salvare**, arată mereu spre om și anunță puntea. Semnalul navei tale e în rolul de apel."
+     },
+     "tip": {
+      "en": "Ask which signal is a drill: the Master always says \"This is a drill\" on the PA. If nobody says it — it is real.",
+      "ru": "Уточните, как объявляют учение: Master всегда говорит по трансляции «This is a drill». Если этого не сказали — тревога настоящая.",
+      "ua": "Уточніть, як оголошують навчання: Master завжди каже по трансляції «This is a drill». Якщо цього не сказали — тривога справжня.",
+      "pl": "Zapamiętaj: przy ćwiczeniach Master zawsze mówi przez rozgłośnię „This is a drill”. Jeśli tego nie powiedział — alarm jest prawdziwy.",
+      "ro": "Reține: la exercițiu Master-ul spune mereu la difuzoare „This is a drill”. Dacă nu se spune — alarma e reală."
+     }
+    },
+    {
+     "h": {
+      "en": "The muster list",
+      "ru": "Расписание по тревогам (muster list)",
+      "ua": "Розписання за тривогами (muster list)",
+      "pl": "Rozkład alarmowy (muster list)",
+      "ro": "Rolul de apel (muster list)"
+     },
+     "body": {
+      "en": "The **muster list** is a table posted on the **bridge**, in the **engine control room** and in the **crew accommodation**. It shows:\n• the alarm signals and what to do for each\n• every crew member's **muster station** and **duty** (closing doors, preparing the lifeboat, carrying the stretcher, fire team…)\n• who replaces whom if a person is missing or injured\n\nMany ships also put a **muster card** in each cabin with your own duties. Read it on day one and ask if something is not clear.",
+      "ru": "**Расписание по тревогам** — таблица, которая висит на **мостике**, в **ЦПУ** и в **жилых помещениях экипажа**. В ней:\n• сигналы тревог и что делать по каждому\n• **место сбора** и **обязанность** каждого члена экипажа (задраить двери, готовить шлюпку, нести носилки, аварийная партия…)\n• кто кого заменяет, если человека нет или он ранен\n\nНа многих судах в каждой каюте есть ещё **карточка** с вашими личными обязанностями. Прочитайте её в первый день и спросите, если что-то непонятно.",
+      "ua": "**Розписання за тривогами** — таблиця, яка висить на **містку**, у **ЦПК** і в **житлових приміщеннях екіпажу**. У ній:\n• сигнали тривог і що робити за кожним\n• **місце збору** й **обов'язок** кожного члена екіпажу (задраїти двері, готувати шлюпку, нести ноші, аварійна партія…)\n• хто кого замінює, якщо людини немає або вона поранена\n\nНа багатьох суднах у кожній каюті є ще **картка** з вашими особистими обов'язками. Прочитайте її в перший день і спитайте, якщо щось незрозуміло.",
+      "pl": "**Rozkład alarmowy** to tabela wywieszona na **mostku**, w **centrali maszynowni** i w **pomieszczeniach załogi**. Zawiera:\n• sygnały alarmowe i co robić przy każdym\n• **miejsce zbiórki** i **zadanie** każdego członka załogi (zamknięcie drzwi, przygotowanie szalupy, noszenie noszy, drużyna pożarowa…)\n• kto kogo zastępuje, gdy ktoś jest nieobecny lub ranny\n\nNa wielu statkach w każdej kabinie jest też **karta** z twoimi zadaniami. Przeczytaj ją pierwszego dnia i pytaj, jeśli coś jest niejasne.",
+      "ro": "**Rolul de apel** e un tabel afișat pe **punte (comandă)**, în **camera de control a mașinii** și în **zona de locuit a echipajului**. Arată:\n• semnalele de alarmă și ce faci la fiecare\n• **punctul de adunare** și **sarcina** fiecărui membru al echipajului (închis uși, pregătit barca, dus targa, echipa de incendiu…)\n• cine pe cine înlocuiește dacă cineva lipsește sau e rănit\n\nPe multe nave fiecare cabină are și un **card** cu sarcinile tale. Citește-l în prima zi și întreabă dacă ceva nu e clar."
+     }
+    },
+    {
+     "h": {
+      "en": "Lifejacket and immersion suit",
+      "ru": "Спасательный жилет и гидрокостюм",
+      "ua": "Рятувальний жилет і гідрокостюм",
+      "pl": "Kamizelka i kombinezon ratunkowy",
+      "ro": "Vesta de salvare și costumul de imersiune"
+     },
+     "body": {
+      "en": "• A **lifejacket** must be possible to put on correctly **within one minute** without help (the LSA Code). Tie it tight: a loose lifejacket rides up over your face in the water.\n• An **immersion suit** must be possible to put on **within two minutes**. It keeps you alive in cold water; without it, people in water around 5 °C can lose the use of their hands in minutes.\n• Check **your size**, the **light** and the **whistle**. Keep both where you can reach them in the dark.\n• At a drill you wear warm clothes and a hat under the lifejacket, as you would in a real abandon ship.",
+      "ru": "• **Спасательный жилет** должен надеваться правильно **за одну минуту** без посторонней помощи (Кодекс LSA). Завязывайте туго: свободный жилет в воде задирается на лицо.\n• **Гидрокостюм** должен надеваться **за две минуты**. Он сохраняет жизнь в холодной воде: без него в воде около 5 °C руки перестают слушаться уже через несколько минут.\n• Проверьте **свой размер**, **огонь** и **свисток**. Держите оба там, где найдёте их в темноте.\n• На учении под жилетом тёплая одежда и шапка — как при настоящем оставлении судна.",
+      "ua": "• **Рятувальний жилет** має одягатися правильно **за одну хвилину** без сторонньої допомоги (Кодекс LSA). Зав'язуйте туго: вільний жилет у воді задирається на обличчя.\n• **Гідрокостюм** має одягатися **за дві хвилини**. Він зберігає життя в холодній воді: без нього у воді близько 5 °C руки перестають слухатися вже за кілька хвилин.\n• Перевірте **свій розмір**, **вогник** і **свисток**. Тримайте обидва там, де знайдете їх у темряві.\n• На навчанні під жилетом теплий одяг і шапка — як під час справжнього залишення судна.",
+      "pl": "• **Kamizelkę** trzeba umieć prawidłowo założyć **w ciągu jednej minuty** bez pomocy (Kodeks LSA). Zawiąż ją ciasno: luźna kamizelka w wodzie podjeżdża na twarz.\n• **Kombinezon ratunkowy** trzeba umieć założyć **w ciągu dwóch minut**. Ratuje życie w zimnej wodzie: bez niego w wodzie o temperaturze około 5 °C ręce przestają działać po kilku minutach.\n• Sprawdź **swój rozmiar**, **światełko** i **gwizdek**. Trzymaj oba tam, gdzie znajdziesz je po ciemku.\n• Na ćwiczeniach pod kamizelką ciepłe ubranie i czapka — jak przy prawdziwym opuszczaniu statku.",
+      "ro": "• **Vesta de salvare** trebuie să poată fi îmbrăcată corect **într-un minut** fără ajutor (Codul LSA). Leag-o strâns: o vestă largă urcă peste față în apă.\n• **Costumul de imersiune** trebuie să poată fi îmbrăcat **în două minute**. Te ține în viață în apă rece: fără el, în apă de vreo 5 °C mâinile nu mai ascultă după câteva minute.\n• Verifică **mărimea**, **lumina** și **fluierul**. Ține-le pe amândouă unde le găsești pe întuneric.\n• La exercițiu porți haine groase și căciulă sub vestă — ca la o abandonare reală."
+     },
+     "tip": {
+      "en": "Try your immersion suit on in the first week. A suit that is too small cannot be put on in two minutes.",
+      "ru": "Примерьте гидрокостюм в первую же неделю. Слишком маленький костюм за две минуты не надеть.",
+      "ua": "Приміряйте гідрокостюм у перший же тиждень. Замалий костюм за дві хвилини не одягнеш.",
+      "pl": "Przymierz kombinezon w pierwszym tygodniu. Za małego nie założysz w dwie minuty.",
+      "ro": "Probează costumul de imersiune în prima săptămână. Unul prea mic nu se îmbracă în două minute."
+     }
+    },
+    {
+     "h": {
+      "en": "Drills: how often and why",
+      "ru": "Учения: как часто и зачем",
+      "ua": "Навчання: як часто й навіщо",
+      "pl": "Ćwiczenia: jak często i po co",
+      "ro": "Exercițiile: cât de des și de ce"
+     },
+     "body": {
+      "en": "• Every crew member takes part in **at least one abandon ship drill and one fire drill every month** (SOLAS).\n• If **more than 25%** of the crew have not taken part in a drill on this ship in the last month, the drills are held **within 24 hours of leaving port**.\n• At the muster station the officer makes a **headcount**. A missing person means a **search party**, sometimes in **breathing apparatus**. That is why being late is never \"just a drill\".\n• After the drill there is usually a **debriefing**: what went well and what to do better.",
+      "ru": "• Каждый член экипажа участвует **минимум в одном учении по оставлению судна и одном пожарном учении каждый месяц** (SOLAS).\n• Если **больше 25%** экипажа не участвовали в учении на этом судне за последний месяц, учения проводят **в течение 24 часов после выхода из порта**.\n• На месте сбора офицер проводит **перекличку**. Если человека нет — идёт **поисковая партия**, иногда в **дыхательных аппаратах**. Поэтому опоздание — никогда не «просто учение».\n• После учения обычно **разбор**: что получилось и что сделать лучше.",
+      "ua": "• Кожен член екіпажу бере участь **щонайменше в одному навчанні із залишення судна та одному пожежному навчанні щомісяця** (SOLAS).\n• Якщо **понад 25%** екіпажу не брали участі в навчанні на цьому судні за останній місяць, навчання проводять **протягом 24 годин після виходу з порту**.\n• На місці збору офіцер проводить **перекличку**. Якщо людини немає — іде **пошукова партія**, іноді в **дихальних апаратах**. Тому запізнення — ніколи не «просто навчання».\n• Після навчання зазвичай **розбір**: що вдалося і що зробити краще.",
+      "pl": "• Każdy członek załogi bierze udział **co najmniej w jednych ćwiczeniach opuszczania statku i jednych ćwiczeniach pożarowych w miesiącu** (SOLAS).\n• Jeśli **ponad 25%** załogi nie brało udziału w ćwiczeniach na tym statku w ostatnim miesiącu, ćwiczenia odbywają się **w ciągu 24 godzin od wyjścia z portu**.\n• Na miejscu zbiórki oficer **liczy załogę**. Brak osoby oznacza **grupę poszukiwawczą**, czasem w **aparatach oddechowych**. Dlatego spóźnienie nigdy nie jest „tylko ćwiczeniem”.\n• Po ćwiczeniach zwykle jest **omówienie**: co poszło dobrze, a co poprawić.",
+      "ro": "• Fiecare membru al echipajului participă la **cel puțin un exercițiu de abandonare a navei și unul de incendiu pe lună** (SOLAS).\n• Dacă **peste 25%** din echipaj nu a participat la un exercițiu pe această navă în ultima lună, exercițiile se fac **în 24 de ore de la plecarea din port**.\n• La punctul de adunare ofițerul face **numărătoarea**. O persoană lipsă înseamnă o **echipă de căutare**, uneori cu **aparate de respirat**. De aceea întârzierea nu e niciodată „doar un exercițiu”.\n• După exercițiu de obicei urmează o **analiză**: ce a mers bine și ce se poate face mai bine."
+     }
+    },
+    {
+     "h": {
+      "en": "If you find a fire",
+      "ru": "Если вы обнаружили пожар",
+      "ua": "Якщо ви виявили пожежу",
+      "pl": "Jeśli zauważysz pożar",
+      "ro": "Dacă descoperi un incendiu"
+     },
+     "body": {
+      "en": "Four steps, in this order:\n• **Raise the alarm**: shout \"Fire! Fire! Fire!\" and press the nearest **call point**.\n• **Report** to the bridge: what is burning, where, how big.\n• **Fight it only if it is small and safe**: use the right **fire extinguisher**, keep your back to the escape route.\n• **Close the doors** and **evacuate**. Never use the lift. In smoke, keep low and use an **EEBD** to get out — it is for escape, not for fighting the fire.",
+      "ru": "Четыре шага, именно в таком порядке:\n• **Поднять тревогу**: кричите «Fire! Fire! Fire!» и нажмите ближайший **ручной извещатель**.\n• **Доложить** на мостик: что горит, где, насколько сильно.\n• **Тушить, только если очаг маленький и это безопасно**: подходящим **огнетушителем**, спиной к пути отхода.\n• **Закрыть двери** и **уйти**. Лифтом не пользоваться никогда. В дыму держитесь ниже и выходите в **EEBD** — он для эвакуации, не для тушения.",
+      "ua": "Чотири кроки, саме в такому порядку:\n• **Підняти тривогу**: кричіть «Fire! Fire! Fire!» і натисніть найближчий **ручний сповіщувач**.\n• **Доповісти** на місток: що горить, де, наскільки сильно.\n• **Гасити, лише якщо осередок малий і це безпечно**: відповідним **вогнегасником**, спиною до шляху відходу.\n• **Зачинити двері** й **вийти**. Ліфтом не користуватися ніколи. У диму тримайтеся нижче й виходьте в **EEBD** — він для евакуації, не для гасіння.",
+      "pl": "Cztery kroki, w tej kolejności:\n• **Ogłoś alarm**: krzycz „Fire! Fire! Fire!” i naciśnij najbliższy **ręczny ostrzegacz**.\n• **Zamelduj** na mostek: co się pali, gdzie, jak duży jest pożar.\n• **Gaś tylko mały pożar i tylko bezpiecznie**: właściwą **gaśnicą**, plecami do drogi ucieczki.\n• **Zamknij drzwi** i **ewakuuj się**. Nigdy nie używaj windy. W dymie trzymaj się nisko i wychodź w **EEBD** — służy do ucieczki, nie do gaszenia.",
+      "ro": "Patru pași, în această ordine:\n• **Dă alarma**: strigă „Fire! Fire! Fire!” și apasă cel mai apropiat **declanșator manual**.\n• **Raportează** pe punte: ce arde, unde, cât de mare e focul.\n• **Stinge doar dacă focul e mic și e sigur**: cu **stingătorul** potrivit, cu spatele spre calea de ieșire.\n• **Închide ușile** și **evacuează**. Nu folosi niciodată liftul. În fum stai jos și ieși cu un **EEBD** — e pentru evacuare, nu pentru stingere."
+     },
+     "tip": {
+      "en": "Know the way out with your eyes closed: in thick smoke you will not see the signs. Walk your escape routes in the first days.",
+      "ru": "Знайте путь наружу с закрытыми глазами: в густом дыму знаков не видно. Пройдите свои пути эвакуации в первые же дни.",
+      "ua": "Знайте шлях назовні із заплющеними очима: у густому диму знаків не видно. Пройдіть свої шляхи евакуації в перші ж дні.",
+      "pl": "Znaj drogę wyjścia z zamkniętymi oczami: w gęstym dymie nie zobaczysz znaków. Przejdź swoje drogi ewakuacyjne w pierwszych dniach.",
+      "ro": "Cunoaște ieșirea cu ochii închiși: în fum gros nu vezi semnele. Parcurge-ți căile de evacuare în primele zile."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "The safety familiarization",
+    "ru": "Ознакомление по безопасности",
+    "ua": "Ознайомлення з безпеки",
+    "pl": "Szkolenie zapoznawcze",
+    "ro": "Instructajul de siguranță"
+   },
+   "scene": {
+    "en": "Andrei, a new AB, has just joined. The Chief Officer explains the alarms, his muster station and what to do in a fire.",
+    "ru": "Андрей, новый AB, только что прибыл на судно. Chief Officer объясняет тревоги, его место сбора и что делать при пожаре.",
+    "ua": "Андрій, новий AB, щойно прибув на судно. Chief Officer пояснює тривоги, його місце збору й що робити під час пожежі.",
+    "pl": "Andrei, nowy AB, właśnie zamustrował. Chief Officer objaśnia alarmy, jego miejsce zbiórki i co robić przy pożarze.",
+    "ro": "Andrei, un AB nou, tocmai s-a îmbarcat. Chief Officer îi explică alarmele, punctul de adunare și ce face la incendiu."
+   },
+   "lines": [
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Welcome on board, Andrei. Before you start work, I'll give you your safety familiarization. It takes about thirty minutes."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Thank you, sir. I'm ready."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "male",
+     "text": "First, the alarms. The general emergency alarm is seven short blasts and one long blast, on the ship's whistle and on the alarm bells."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Seven short and one long. What do I do when I hear it?"
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Put on warm clothes and your lifejacket, take your immersion suit and go to your muster station. Your muster station is on the boat deck, starboard side, next to lifeboat number one."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Boat deck, starboard side, lifeboat number one."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Correct. Your duty is on the muster list. There's a copy on the bridge, in the engine control room and in the mess room."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Where is my lifejacket?"
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "male",
+     "text": "In your cabin, on top of the wardrobe. Your immersion suit is there too. Check that it's your size."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "And if I see a fire?"
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Shout fire, fire, fire. Press the nearest fire alarm button and call the bridge. Never use the lift in a fire."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Shout, press the button, call the bridge. No lift."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Good. At the muster station I make a headcount. If you are not there, people will go and look for you. So never be late."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Understood, sir. I'll walk my escape route today."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Добро пожаловать на борт, Андрей. Прежде чем начнёшь работать, я проведу ознакомление по безопасности. Это займёт около тридцати минут.",
+     "ua": "Ласкаво просимо на борт, Андрію. Перш ніж почнеш працювати, я проведу ознайомлення з безпеки. Це займе близько тридцяти хвилин.",
+     "pl": "Witaj na pokładzie, Andrei. Zanim zaczniesz pracę, przeprowadzę szkolenie zapoznawcze z bezpieczeństwa. Zajmie około trzydziestu minut.",
+     "ro": "Bine ai venit la bord, Andrei. Înainte să începi lucrul, îți fac instructajul de siguranță. Durează cam treizeci de minute."
+    },
+    {
+     "ru": "Спасибо, сэр. Я готов.",
+     "ua": "Дякую, сер. Я готовий.",
+     "pl": "Dziękuję. Jestem gotowy.",
+     "ro": "Mulțumesc, domnule. Sunt gata."
+    },
+    {
+     "ru": "Сначала тревоги. Общесудовая тревога — семь коротких и один длинный сигнал судовым свистком и звонками громкого боя.",
+     "ua": "Спочатку тривоги. Загальносуднова тривога — сім коротких і один довгий сигнал судновим свистком і дзвонами громового бою.",
+     "pl": "Najpierw alarmy. Alarm ogólny to siedem krótkich i jeden długi sygnał syreną statku i dzwonkami alarmowymi.",
+     "ro": "Întâi alarmele. Alarma generală de urgență este șapte semnale scurte și unul lung, la fluierul navei și la soneriile de alarmă."
+    },
+    {
+     "ru": "Семь коротких и один длинный. Что мне делать, когда я его услышу?",
+     "ua": "Сім коротких і один довгий. Що мені робити, коли я його почую?",
+     "pl": "Siedem krótkich i jeden długi. Co mam robić, kiedy go usłyszę?",
+     "ro": "Șapte scurte și unul lung. Ce fac când îl aud?"
+    },
+    {
+     "ru": "Надень тёплую одежду и спасательный жилет, возьми гидрокостюм и иди на место сбора. Твоё место сбора — на шлюпочной палубе, правый борт, у шлюпки номер один.",
+     "ua": "Одягни теплий одяг і рятувальний жилет, візьми гідрокостюм і йди на місце збору. Твоє місце збору — на шлюпковій палубі, правий борт, біля шлюпки номер один.",
+     "pl": "Załóż ciepłe ubranie i kamizelkę, weź kombinezon i idź na miejsce zbiórki. Twoje miejsce zbiórki jest na pokładzie łodziowym, prawa burta, przy szalupie numer jeden.",
+     "ro": "Pune-ți haine groase și vesta de salvare, ia costumul de imersiune și mergi la punctul de adunare. Punctul tău e pe puntea bărcilor, tribord, lângă barca de salvare numărul unu."
+    },
+    {
+     "ru": "Шлюпочная палуба, правый борт, шлюпка номер один.",
+     "ua": "Шлюпкова палуба, правий борт, шлюпка номер один.",
+     "pl": "Pokład łodziowy, prawa burta, szalupa numer jeden.",
+     "ro": "Puntea bărcilor, tribord, barca numărul unu."
+    },
+    {
+     "ru": "Верно. Твоя обязанность — в расписании по тревогам. Копии висят на мостике, в ЦПУ и в столовой команды.",
+     "ua": "Правильно. Твій обов'язок — у розписанні за тривогами. Копії висять на містку, в ЦПК і в їдальні команди.",
+     "pl": "Zgadza się. Twoje zadanie jest w rozkładzie alarmowym. Kopie wiszą na mostku, w centrali maszynowni i w mesie.",
+     "ro": "Corect. Sarcina ta e în rolul de apel. Există copii pe punte, în camera de control a mașinii și în sala de mese."
+    },
+    {
+     "ru": "Где мой спасательный жилет?",
+     "ua": "Де мій рятувальний жилет?",
+     "pl": "Gdzie jest moja kamizelka?",
+     "ro": "Unde e vesta mea de salvare?"
+    },
+    {
+     "ru": "В твоей каюте, на шкафу. Гидрокостюм там же. Проверь, что он твоего размера.",
+     "ua": "У твоїй каюті, на шафі. Гідрокостюм там само. Перевір, що він твого розміру.",
+     "pl": "W twojej kabinie, na szafie. Kombinezon też tam jest. Sprawdź, czy to twój rozmiar.",
+     "ro": "În cabina ta, deasupra dulapului. Și costumul de imersiune e acolo. Verifică să fie pe mărimea ta."
+    },
+    {
+     "ru": "А если я увижу пожар?",
+     "ua": "А якщо я побачу пожежу?",
+     "pl": "A jeśli zobaczę pożar?",
+     "ro": "Și dacă văd un incendiu?"
+    },
+    {
+     "ru": "Кричи «пожар, пожар, пожар». Нажми ближайшую кнопку пожарной тревоги и позвони на мостик. Никогда не пользуйся лифтом при пожаре.",
+     "ua": "Кричи «пожежа, пожежа, пожежа». Натисни найближчу кнопку пожежної тривоги й зателефонуй на місток. Ніколи не користуйся ліфтом під час пожежі.",
+     "pl": "Krzycz „pożar, pożar, pożar”. Naciśnij najbliższy przycisk alarmu pożarowego i zadzwoń na mostek. Nigdy nie używaj windy podczas pożaru.",
+     "ro": "Strigă „foc, foc, foc”. Apasă cel mai apropiat buton de alarmă de incendiu și sună pe punte. Nu folosi niciodată liftul la incendiu."
+    },
+    {
+     "ru": "Кричать, нажать кнопку, позвонить на мостик. Без лифта.",
+     "ua": "Кричати, натиснути кнопку, зателефонувати на місток. Без ліфта.",
+     "pl": "Krzyczeć, nacisnąć przycisk, zadzwonić na mostek. Bez windy.",
+     "ro": "Strig, apăs butonul, sun pe punte. Fără lift."
+    },
+    {
+     "ru": "Хорошо. На месте сбора я провожу перекличку. Если тебя нет, люди пойдут тебя искать. Так что никогда не опаздывай.",
+     "ua": "Добре. На місці збору я проводжу перекличку. Якщо тебе немає, люди підуть тебе шукати. Тож ніколи не запізнюйся.",
+     "pl": "Dobrze. Na miejscu zbiórki liczę załogę. Jeśli cię nie ma, ludzie pójdą cię szukać. Więc nigdy się nie spóźniaj.",
+     "ro": "Bine. La punctul de adunare fac numărătoarea. Dacă nu ești acolo, oamenii vor merge să te caute. Deci nu întârzia niciodată."
+    },
+    {
+     "ru": "Понял, сэр. Сегодня пройду свой путь эвакуации.",
+     "ua": "Зрозумів, сер. Сьогодні пройду свій шлях евакуації.",
+     "pl": "Zrozumiałem. Dziś przejdę swoją drogę ewakuacyjną.",
+     "ro": "Am înțeles, domnule. Azi îmi parcurg calea de evacuare."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the general emergency alarm?",
+     "options": [
+      "One long blast",
+      "Seven long blasts and one short blast",
+      "Seven short blasts and one long blast",
+      "A continuous ring of the bells"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "The Chief Officer says: seven short and one long, on the whistle and the bells.",
+      "ru": "Chief Officer говорит: семь коротких и один длинный — свистком и звонками.",
+      "ua": "Chief Officer каже: сім коротких і один довгий — свистком і дзвонами.",
+      "pl": "Chief Officer mówi: siedem krótkich i jeden długi — syreną i dzwonkami.",
+      "ro": "Chief Officer spune: șapte scurte și unul lung — la fluier și la sonerii."
+     }
+    },
+    {
+     "q": "Where is Andrei's muster station?",
+     "options": [
+      "Boat deck, starboard side, near lifeboat No. 1",
+      "On the bridge",
+      "Boat deck, port side, near lifeboat No. 2",
+      "In the mess room"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"On the boat deck, starboard side, next to lifeboat number one.\"",
+      "ru": "«On the boat deck, starboard side, next to lifeboat number one» — шлюпочная палуба, правый борт, у шлюпки №1.",
+      "ua": "«On the boat deck, starboard side, next to lifeboat number one» — шлюпкова палуба, правий борт, біля шлюпки №1.",
+      "pl": "„On the boat deck, starboard side, next to lifeboat number one” — pokład łodziowy, prawa burta, przy szalupie nr 1.",
+      "ro": "„On the boat deck, starboard side, next to lifeboat number one” — puntea bărcilor, tribord, lângă barca nr. 1."
+     }
+    },
+    {
+     "q": "Where can he find the muster list?",
+     "options": [
+      "In the lifeboat",
+      "Only on the bridge",
+      "Only in his cabin",
+      "On the bridge, in the engine control room and in the mess room"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "Three copies: bridge, engine control room, mess room.",
+      "ru": "Три копии: мостик, ЦПУ, столовая.",
+      "ua": "Три копії: місток, ЦПК, їдальня.",
+      "pl": "Trzy kopie: mostek, centrala maszynowni, mesa.",
+      "ro": "Trei copii: punte, camera de control, sala de mese."
+     }
+    },
+    {
+     "q": "Where is his lifejacket?",
+     "options": [
+      "At the muster station",
+      "Under his bed",
+      "On top of the wardrobe in his cabin",
+      "In the lifeboat"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"In your cabin, on top of the wardrobe.\"",
+      "ru": "«In your cabin, on top of the wardrobe» — в каюте, на шкафу.",
+      "ua": "«In your cabin, on top of the wardrobe» — у каюті, на шафі.",
+      "pl": "„In your cabin, on top of the wardrobe” — w kabinie, na szafie.",
+      "ro": "„In your cabin, on top of the wardrobe” — în cabină, deasupra dulapului."
+     }
+    },
+    {
+     "q": "What must he never use in a fire?",
+     "options": [
+      "The fire extinguisher",
+      "The lift",
+      "The stairs",
+      "The phone"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "A lift can stop between decks or open on the burning deck.",
+      "ru": "Лифт может застрять между палубами или открыться на горящей палубе.",
+      "ua": "Ліфт може застрягти між палубами або відчинитися на палубі, що горить.",
+      "pl": "Winda może utknąć między pokładami albo otworzyć się na płonącym pokładzie.",
+      "ro": "Liftul se poate bloca între punți sau se poate deschide pe puntea care arde."
+     }
+    },
+    {
+     "q": "Why must he never be late at the muster station?",
+     "options": [
+      "He will lose his job",
+      "People will go and look for him",
+      "The drill will start again",
+      "The ship will leave without him"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "A missing person at the headcount means a search party.",
+      "ru": "Отсутствие на перекличке — это поисковая партия.",
+      "ua": "Відсутність на перекличці — це пошукова партія.",
+      "pl": "Brak na liczeniu oznacza grupę poszukiwawczą.",
+      "ro": "Lipsa la numărătoare înseamnă echipă de căutare."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "A fire drill and a missing man",
+    "ru": "Пожарное учение: одного нет",
+    "ua": "Пожежне навчання: одного немає",
+    "pl": "Ćwiczenia pożarowe: jednego brakuje",
+    "ro": "Exercițiu de incendiu: lipsește un om"
+   },
+   "scene": {
+    "en": "The Master announces a fire drill on the PA. At muster station one the Bosun calls the names — and one man does not answer.",
+    "ru": "Master объявляет пожарное учение по трансляции. На месте сбора номер один Bosun называет имена — и один человек не отвечает.",
+    "ua": "Master оголошує пожежне навчання по трансляції. На місці збору номер один Bosun називає імена — і одна людина не відповідає.",
+    "pl": "Master ogłasza przez rozgłośnię ćwiczenia pożarowe. Na miejscu zbiórki numer jeden Bosun wyczytuje nazwiska — i jeden człowiek nie odpowiada.",
+    "ro": "Master-ul anunță la difuzoare un exercițiu de incendiu. La punctul de adunare unu Bosun-ul strigă numele — și un om nu răspunde."
+   },
+   "lines": [
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Attention, all crew. This is the Master speaking. This is a drill, this is a drill. Fire in the engine room workshop. All crew go to your muster stations."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Muster station one, headcount. Answer when I call your name. Andrei?"
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Here, Bosun."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Cook Maria?"
+    },
+    {
+     "speaker": "Cook",
+     "accent": "ukrainian",
+     "gender": "female",
+     "text": "Here."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Wiper Petro? Petro? Does anybody know where Petro is?"
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "I saw him in the laundry about ten minutes ago."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Bridge, muster station one. Fourteen of fifteen present. Wiper Petro is missing. Last seen in the laundry ten minutes ago."
+    },
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Muster station one, bridge. Understood, one missing, last seen in the laundry. The search party will go to the laundry now."
+    },
+    {
+     "speaker": "Petro",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Sorry, Bosun! I was in the shower. I didn't hear the alarm at first."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Put on your lifejacket, Petro. Bridge, muster station one. Wiper Petro is here now. All fifteen present."
+    },
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "All fifteen present. Thank you. Search party, stand down. This is the end of the drill. All crew to the mess room for the debriefing."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Внимание всему экипажу. Говорит Master. Это учебная тревога, это учебная тревога. Пожар в мастерской машинного отделения. Всему экипажу — на места сбора.",
+     "ua": "Увага всьому екіпажу. Говорить Master. Це навчальна тривога, це навчальна тривога. Пожежа в майстерні машинного відділення. Усьому екіпажу — на місця збору.",
+     "pl": "Uwaga, cała załoga. Mówi Master. To są ćwiczenia, to są ćwiczenia. Pożar w warsztacie maszynowni. Cała załoga na miejsca zbiórki.",
+     "ro": "Atenție, tot echipajul. Vorbește Master-ul. Acesta e un exercițiu, acesta e un exercițiu. Incendiu în atelierul compartimentului mașini. Tot echipajul la punctele de adunare."
+    },
+    {
+     "ru": "Место сбора номер один, перекличка. Отвечайте, когда назову имя. Андрей?",
+     "ua": "Місце збору номер один, перекличка. Відповідайте, коли назву ім'я. Андрію?",
+     "pl": "Miejsce zbiórki numer jeden, liczenie. Odpowiadajcie, gdy wyczytam imię. Andrei?",
+     "ro": "Punctul de adunare unu, numărătoarea. Răspundeți când vă strig numele. Andrei?"
+    },
+    {
+     "ru": "Здесь, Bosun.",
+     "ua": "Тут, Bosun.",
+     "pl": "Jestem, Bosun.",
+     "ro": "Prezent, Bosun."
+    },
+    {
+     "ru": "Cook Мария?",
+     "ua": "Cook Марія?",
+     "pl": "Cook Maria?",
+     "ro": "Cook Maria?"
+    },
+    {
+     "ru": "Здесь.",
+     "ua": "Тут.",
+     "pl": "Jestem.",
+     "ro": "Prezent."
+    },
+    {
+     "ru": "Wiper Петро? Петро? Кто-нибудь знает, где Петро?",
+     "ua": "Wiper Петро? Петре? Хтось знає, де Петро?",
+     "pl": "Wiper Petro? Petro? Czy ktoś wie, gdzie jest Petro?",
+     "ro": "Wiper Petro? Petro? Știe cineva unde e Petro?"
+    },
+    {
+     "ru": "Я видел его в прачечной минут десять назад.",
+     "ua": "Я бачив його в пральні хвилин десять тому.",
+     "pl": "Widziałem go w pralni jakieś dziesięć minut temu.",
+     "ro": "L-am văzut în spălătorie acum vreo zece minute."
+    },
+    {
+     "ru": "Мостик, место сбора номер один. Четырнадцать из пятнадцати на месте. Нет Wiper Петро. Последний раз его видели в прачечной десять минут назад.",
+     "ua": "Місток, місце збору номер один. Чотирнадцять із п'ятнадцяти на місці. Немає Wiper Петро. Востаннє його бачили в пральні десять хвилин тому.",
+     "pl": "Mostek, miejsce zbiórki numer jeden. Czternastu z piętnastu obecnych. Brak Wipera Petro. Ostatnio widziany w pralni dziesięć minut temu.",
+     "ro": "Puntea, punctul de adunare unu. Paisprezece din cincisprezece prezenți. Lipsește Wiper Petro. Văzut ultima dată în spălătorie acum zece minute."
+    },
+    {
+     "ru": "Место сбора номер один, мостик. Понял, одного нет, последний раз видели в прачечной. Поисковая партия идёт в прачечную.",
+     "ua": "Місце збору номер один, місток. Зрозумів, одного немає, востаннє бачили в пральні. Пошукова партія йде до пральні.",
+     "pl": "Miejsce zbiórki numer jeden, mostek. Zrozumiałem, jednego brak, ostatnio widziany w pralni. Grupa poszukiwawcza idzie do pralni.",
+     "ro": "Punctul de adunare unu, puntea. Am înțeles, unul lipsă, văzut ultima dată în spălătorie. Echipa de căutare merge acum la spălătorie."
+    },
+    {
+     "ru": "Извините, Bosun! Я был в душе. Сначала не услышал тревогу.",
+     "ua": "Вибачте, Bosun! Я був у душі. Спочатку не почув тривогу.",
+     "pl": "Przepraszam, Bosun! Byłem pod prysznicem. Najpierw nie usłyszałem alarmu.",
+     "ro": "Scuze, Bosun! Eram la duș. La început n-am auzit alarma."
+    },
+    {
+     "ru": "Надень жилет, Петро. Мостик, место сбора номер один. Wiper Петро здесь. Все пятнадцать на месте.",
+     "ua": "Одягни жилет, Петро. Місток, місце збору номер один. Wiper Петро тут. Усі п'ятнадцять на місці.",
+     "pl": "Załóż kamizelkę, Petro. Mostek, miejsce zbiórki numer jeden. Wiper Petro jest. Wszystkich piętnastu obecnych.",
+     "ro": "Pune-ți vesta, Petro. Puntea, punctul de adunare unu. Wiper Petro e aici. Toți cincisprezece prezenți."
+    },
+    {
+     "ru": "Все пятнадцать на месте. Спасибо. Поисковой партии — отбой. Учебная тревога окончена. Всему экипажу — в столовую на разбор.",
+     "ua": "Усі п'ятнадцять на місці. Дякую. Пошуковій партії — відбій. Навчальну тривогу закінчено. Усьому екіпажу — до їдальні на розбір.",
+     "pl": "Wszystkich piętnastu obecnych. Dziękuję. Grupa poszukiwawcza — odwołana. Koniec ćwiczeń. Cała załoga do mesy na omówienie.",
+     "ro": "Toți cincisprezece prezenți. Mulțumesc. Echipa de căutare se retrage. Exercițiul s-a încheiat. Tot echipajul în sala de mese pentru analiză."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the fire in the drill?",
+     "options": [
+      "In the laundry",
+      "In the galley",
+      "In the engine room workshop",
+      "On the bridge"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Fire in the engine room workshop.\"",
+      "ru": "«Fire in the engine room workshop» — пожар в мастерской МО.",
+      "ua": "«Fire in the engine room workshop» — пожежа в майстерні МВ.",
+      "pl": "„Fire in the engine room workshop” — pożar w warsztacie maszynowni.",
+      "ro": "„Fire in the engine room workshop” — incendiu în atelierul mașinii."
+     }
+    },
+    {
+     "q": "How many people are present at first?",
+     "options": [
+      "13 of 15",
+      "15 of 15",
+      "4 of 5",
+      "14 of 15"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Fourteen of fifteen present\" — one missing.",
+      "ru": "«Fourteen of fifteen present» — одного нет.",
+      "ua": "«Fourteen of fifteen present» — одного немає.",
+      "pl": "„Fourteen of fifteen present” — jednego brak.",
+      "ro": "„Fourteen of fifteen present” — unul lipsește."
+     }
+    },
+    {
+     "q": "Where was Petro last seen?",
+     "options": [
+      "In the galley",
+      "In the laundry",
+      "In his cabin",
+      "In the engine room"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Andrei saw him in the laundry about ten minutes ago.",
+      "ru": "Андрей видел его в прачечной минут десять назад.",
+      "ua": "Андрій бачив його в пральні хвилин десять тому.",
+      "pl": "Andrei widział go w pralni około dziesięciu minut temu.",
+      "ro": "Andrei l-a văzut în spălătorie acum vreo zece minute."
+     }
+    },
+    {
+     "q": "What does the bridge do about the missing man?",
+     "options": [
+      "Nothing — it is only a drill",
+      "Calls the agent",
+      "Stops the drill at once",
+      "Sends the search party to the laundry"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "A missing person means a search party, even at a drill.",
+      "ru": "Человек не найден — значит, идёт поисковая партия, даже на учении.",
+      "ua": "Людину не знайдено — отже, іде пошукова партія, навіть на навчанні.",
+      "pl": "Brak człowieka oznacza grupę poszukiwawczą, nawet na ćwiczeniach.",
+      "ro": "O persoană lipsă înseamnă echipă de căutare, chiar și la exercițiu."
+     }
+    },
+    {
+     "q": "Why was Petro late?",
+     "options": [
+      "He did not know his muster station",
+      "He was in the shower and did not hear the alarm at first",
+      "He was on watch",
+      "He was asleep"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"I was in the shower. I didn't hear the alarm at first.\"",
+      "ru": "«I was in the shower. I didn't hear the alarm at first» — был в душе, сначала не услышал.",
+      "ua": "«I was in the shower. I didn't hear the alarm at first» — був у душі, спочатку не почув.",
+      "pl": "„I was in the shower” — był pod prysznicem i najpierw nie usłyszał.",
+      "ro": "„I was in the shower” — era la duș și la început n-a auzit."
+     }
+    },
+    {
+     "q": "Where does the crew go after the drill?",
+     "options": [
+      "To the bridge",
+      "To the lifeboats",
+      "Back to their cabins",
+      "To the mess room for the debriefing"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"All crew to the mess room for the debriefing.\"",
+      "ru": "«All crew to the mess room for the debriefing» — в столовую на разбор.",
+      "ua": "«All crew to the mess room for the debriefing» — до їдальні на розбір.",
+      "pl": "„All crew to the mess room for the debriefing” — do mesy na omówienie.",
+      "ro": "„All crew to the mess room for the debriefing” — în sala de mese pentru analiză."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Safety rules: if, must, never",
+    "ru": "Правила безопасности: if, must, never",
+    "ua": "Правила безпеки: if, must, never",
+    "pl": "Zasady bezpieczeństwa: if, must, never",
+    "ro": "Reguli de siguranță: if, must, never"
+   },
+   "body": {
+    "en": "Safety instructions use three simple patterns.\n\n**1. If + Present Simple, + order** — what to do when something happens:\n• **If you hear** the general alarm, **go** to your muster station.\n• **If you see** a fire, **shout** and **press** the alarm button.\n\nAfter **if** we use the Present Simple, not **will**: \"If you will hear\" is wrong.\n\n**2. must / must not** — a rule you cannot break:\n• You **must** wear your lifejacket at the drill.\n• You **must not** use the lift in a fire.\n\n**3. never / always + order** — the same rule, shorter:\n• **Never** be late at the muster station.\n• **Always** check your immersion suit.",
+    "ru": "Инструкции по безопасности строятся по трём простым схемам.\n\n**1. If + Present Simple, + приказ** — что делать, когда что-то случилось:\n• **If you hear** the general alarm, **go** to your muster station. — Если услышишь общесудовую тревогу, иди на место сбора.\n• **If you see** a fire, **shout** and **press** the alarm button. — Если увидишь пожар, кричи и нажми кнопку тревоги.\n\nПосле **if** ставим Present Simple, а не **will**: «If you will hear» — ошибка.\n\n**2. must / must not** — правило, которое нельзя нарушать:\n• You **must** wear your lifejacket at the drill. — На учении нужно быть в спасательном жилете.\n• You **must not** use the lift in a fire. — При пожаре нельзя пользоваться лифтом.\n\n**3. never / always + приказ** — то же правило, короче:\n• **Never** be late at the muster station. — Никогда не опаздывай на место сбора.\n• **Always** check your immersion suit. — Всегда проверяй свой гидрокостюм.",
+    "ua": "Інструкції з безпеки будуються за трьома простими схемами.\n\n**1. If + Present Simple, + наказ** — що робити, коли щось сталося:\n• **If you hear** the general alarm, **go** to your muster station. — Якщо почуєш загальносуднову тривогу, іди на місце збору.\n• **If you see** a fire, **shout** and **press** the alarm button. — Якщо побачиш пожежу, кричи й натисни кнопку тривоги.\n\nПісля **if** ставимо Present Simple, а не **will**: «If you will hear» — помилка.\n\n**2. must / must not** — правило, яке не можна порушувати:\n• You **must** wear your lifejacket at the drill. — На навчанні треба бути в рятувальному жилеті.\n• You **must not** use the lift in a fire. — Під час пожежі не можна користуватися ліфтом.\n\n**3. never / always + наказ** — те саме правило, коротше:\n• **Never** be late at the muster station. — Ніколи не запізнюйся на місце збору.\n• **Always** check your immersion suit. — Завжди перевіряй свій гідрокостюм.",
+    "pl": "Instrukcje bezpieczeństwa mają trzy proste schematy.\n\n**1. If + Present Simple, + polecenie** — co robić, gdy coś się dzieje:\n• **If you hear** the general alarm, **go** to your muster station. — Jeśli usłyszysz alarm ogólny, idź na miejsce zbiórki.\n• **If you see** a fire, **shout** and **press** the alarm button. — Jeśli zobaczysz pożar, krzycz i naciśnij przycisk alarmu.\n\nPo **if** używamy Present Simple, nie **will**: „If you will hear” to błąd.\n\n**2. must / must not** — zasada, której nie wolno złamać:\n• You **must** wear your lifejacket at the drill. — Na ćwiczeniach musisz mieć kamizelkę.\n• You **must not** use the lift in a fire. — Podczas pożaru nie wolno używać windy.\n\n**3. never / always + polecenie** — ta sama zasada, krócej:\n• **Never** be late at the muster station. — Nigdy nie spóźniaj się na zbiórkę.\n• **Always** check your immersion suit. — Zawsze sprawdzaj swój kombinezon.",
+    "ro": "Instrucțiunile de siguranță folosesc trei tipare simple.\n\n**1. If + Present Simple, + ordin** — ce faci când se întâmplă ceva:\n• **If you hear** the general alarm, **go** to your muster station. — Dacă auzi alarma generală, mergi la punctul de adunare.\n• **If you see** a fire, **shout** and **press** the alarm button. — Dacă vezi un incendiu, strigă și apasă butonul de alarmă.\n\nDupă **if** folosim Present Simple, nu **will**: „If you will hear” e greșit.\n\n**2. must / must not** — o regulă care nu se încalcă:\n• You **must** wear your lifejacket at the drill. — La exercițiu trebuie să porți vesta de salvare.\n• You **must not** use the lift in a fire. — La incendiu nu ai voie să folosești liftul.\n\n**3. never / always + ordin** — aceeași regulă, mai scurt:\n• **Never** be late at the muster station. — Nu întârzia niciodată la punctul de adunare.\n• **Always** check your immersion suit. — Verifică-ți mereu costumul de imersiune."
+   },
+   "examples": [
+    "If you hear the general alarm, go to your muster station.",
+    "If you see a fire, shout and press the alarm button.",
+    "You must wear your lifejacket at the drill.",
+    "You must not use the lift in a fire.",
+    "Never be late at the muster station."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Если услышишь общесудовую тревогу, иди на место сбора.",
+     "ua": "Якщо почуєш загальносуднову тривогу, іди на місце збору.",
+     "pl": "Jeśli usłyszysz alarm ogólny, idź na miejsce zbiórki.",
+     "ro": "Dacă auzi alarma generală, mergi la punctul de adunare."
+    },
+    {
+     "ru": "Если увидишь пожар, кричи и нажми кнопку тревоги.",
+     "ua": "Якщо побачиш пожежу, кричи й натисни кнопку тривоги.",
+     "pl": "Jeśli zobaczysz pożar, krzycz i naciśnij przycisk alarmu.",
+     "ro": "Dacă vezi un incendiu, strigă și apasă butonul de alarmă."
+    },
+    {
+     "ru": "На учении нужно быть в спасательном жилете.",
+     "ua": "На навчанні треба бути в рятувальному жилеті.",
+     "pl": "Na ćwiczeniach musisz mieć kamizelkę ratunkową.",
+     "ro": "La exercițiu trebuie să porți vesta de salvare."
+    },
+    {
+     "ru": "При пожаре нельзя пользоваться лифтом.",
+     "ua": "Під час пожежі не можна користуватися ліфтом.",
+     "pl": "Podczas pożaru nie wolno używać windy.",
+     "ro": "La incendiu nu ai voie să folosești liftul."
+    },
+    {
+     "ru": "Никогда не опаздывай на место сбора.",
+     "ua": "Ніколи не запізнюйся на місце збору.",
+     "pl": "Nigdy nie spóźniaj się na miejsce zbiórki.",
+     "ro": "Nu întârzia niciodată la punctul de adunare."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Where is it? Prepositions of place on board",
+     "ru": "Где это? Предлоги места на судне",
+     "ua": "Де це? Прийменники місця на судні",
+     "pl": "Gdzie to jest? Przyimki miejsca na statku",
+     "ro": "Unde este? Prepozițiile de loc la bord"
+    },
+    "body": {
+     "en": "Half of a safety familiarization is telling people **where** things are. Learn these as fixed pairs:\n\n• **on** a deck: **on** the boat deck, **on** the bridge, **on** deck\n• **in** a room or space: **in** your cabin, **in** the engine room, **in** the mess room\n• **at** a point where people meet: **at** the muster station, **at** the gangway\n• **next to** / **near**: **next to** lifeboat number one\n• **on top of** / **under**: **on top of** the wardrobe, **under** the bed\n• **behind** / **in front of**: **behind** the door\n\nSides of the ship take **on**: **on** the starboard side, **on** the port side. You can also say just \"starboard side\" in short reports.",
+     "ru": "Половина ознакомления по безопасности — объяснить, **где** что находится. Учите эти пары целиком:\n\n• **on** — палуба: **on** the boat deck (на шлюпочной палубе), **on** the bridge (на мостике), **on** deck (на палубе)\n• **in** — помещение: **in** your cabin (в каюте), **in** the engine room (в машинном отделении), **in** the mess room (в столовой)\n• **at** — точка, где собираются: **at** the muster station (на месте сбора), **at** the gangway (у трапа)\n• **next to** / **near** — рядом: **next to** lifeboat number one (у шлюпки №1)\n• **on top of** / **under** — на / под: **on top of** the wardrobe (на шкафу), **under** the bed (под кроватью)\n• **behind** / **in front of** — за / перед: **behind** the door (за дверью)\n\nС бортом — **on**: **on** the starboard side (по правому борту), **on** the port side (по левому). В коротком докладе можно просто «starboard side».",
+     "ua": "Половина ознайомлення з безпеки — пояснити, **де** що розташоване. Вчіть ці пари цілком:\n\n• **on** — палуба: **on** the boat deck (на шлюпковій палубі), **on** the bridge (на містку), **on** deck (на палубі)\n• **in** — приміщення: **in** your cabin (у каюті), **in** the engine room (у машинному відділенні), **in** the mess room (в їдальні)\n• **at** — точка, де збираються: **at** the muster station (на місці збору), **at** the gangway (біля трапа)\n• **next to** / **near** — поруч: **next to** lifeboat number one (біля шлюпки №1)\n• **on top of** / **under** — на / під: **on top of** the wardrobe (на шафі), **under** the bed (під ліжком)\n• **behind** / **in front of** — за / перед: **behind** the door (за дверима)\n\nЗ бортом — **on**: **on** the starboard side (по правому борту), **on** the port side (по лівому). У короткій доповіді можна просто «starboard side».",
+     "pl": "Połowa szkolenia zapoznawczego to mówienie, **gdzie** co jest. Ucz się tych par w całości:\n\n• **on** — pokład: **on** the boat deck (na pokładzie łodziowym), **on** the bridge (na mostku), **on** deck (na pokładzie)\n• **in** — pomieszczenie: **in** your cabin (w kabinie), **in** the engine room (w maszynowni), **in** the mess room (w mesie)\n• **at** — punkt, gdzie się zbieramy: **at** the muster station (na miejscu zbiórki), **at** the gangway (przy trapie)\n• **next to** / **near** — obok: **next to** lifeboat number one (przy szalupie nr 1)\n• **on top of** / **under** — na / pod: **on top of** the wardrobe (na szafie), **under** the bed (pod łóżkiem)\n• **behind** / **in front of** — za / przed: **behind** the door (za drzwiami)\n\nZ burtą — **on**: **on** the starboard side (na prawej burcie), **on** the port side (na lewej). W krótkim meldunku wystarczy „starboard side”.",
+     "ro": "Jumătate din instructajul de siguranță înseamnă să spui **unde** sunt lucrurile. Învățați aceste perechi întregi:\n\n• **on** — puntea: **on** the boat deck (pe puntea bărcilor), **on** the bridge (pe comandă), **on** deck (pe punte)\n• **in** — o încăpere: **in** your cabin (în cabină), **in** the engine room (în compartimentul mașini), **in** the mess room (în sala de mese)\n• **at** — un punct unde se adună oamenii: **at** the muster station (la punctul de adunare), **at** the gangway (la scară)\n• **next to** / **near** — lângă: **next to** lifeboat number one (lângă barca nr. 1)\n• **on top of** / **under** — pe / sub: **on top of** the wardrobe (deasupra dulapului), **under** the bed (sub pat)\n• **behind** / **in front of** — după / în fața: **behind** the door (după ușă)\n\nCu bordul — **on**: **on** the starboard side (la tribord), **on** the port side (la babord). Într-un raport scurt poți spune doar „starboard side”."
+    },
+    "examples": [
+     "Your muster station is on the boat deck.",
+     "The fire extinguisher is next to the galley door.",
+     "The immersion suit is in your cabin, on top of the wardrobe.",
+     "Meet me at the muster station.",
+     "The liferaft is on the port side."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Твоё место сбора — на шлюпочной палубе.",
+      "ua": "Твоє місце збору — на шлюпковій палубі.",
+      "pl": "Twoje miejsce zbiórki jest na pokładzie łodziowym.",
+      "ro": "Punctul tău de adunare e pe puntea bărcilor."
+     },
+     {
+      "ru": "Огнетушитель — у двери камбуза.",
+      "ua": "Вогнегасник — біля дверей камбуза.",
+      "pl": "Gaśnica jest przy drzwiach kuchni.",
+      "ro": "Stingătorul e lângă ușa bucătăriei."
+     },
+     {
+      "ru": "Гидрокостюм — в твоей каюте, на шкафу.",
+      "ua": "Гідрокостюм — у твоїй каюті, на шафі.",
+      "pl": "Kombinezon jest w twojej kabinie, na szafie.",
+      "ro": "Costumul de imersiune e în cabina ta, deasupra dulapului."
+     },
+     {
+      "ru": "Встретимся на месте сбора.",
+      "ua": "Зустрінемося на місці збору.",
+      "pl": "Spotkajmy się na miejscu zbiórki.",
+      "ro": "Ne vedem la punctul de adunare."
+     },
+     {
+      "ru": "Спасательный плот — по левому борту.",
+      "ua": "Рятувальний пліт — по лівому борту.",
+      "pl": "Tratwa jest na lewej burcie.",
+      "ro": "Pluta e la babord."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "muster",
+    "options": [
+     "mustard",
+     "mister",
+     "muster",
+     "master"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Muster [ˈmʌstə] — a short \"a\", like in \"must\". Master is [ˈmɑːstə], a long \"a\".",
+     "ru": "Muster [ˈmʌstə] — короткое «а», как в must. Master — [ˈmɑːstə], долгое «а».",
+     "ua": "Muster [ˈmʌstə] — коротке «а», як у must. Master — [ˈmɑːstə], довге «а».",
+     "pl": "Muster [ˈmʌstə] — krótkie „a”, jak w must. Master to [ˈmɑːstə], długie „a”.",
+     "ro": "Muster [ˈmʌstə] — „a” scurt, ca în must. Master e [ˈmɑːstə], „a” lung."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "drill",
+    "options": [
+     "drill",
+     "drip",
+     "grill",
+     "trill"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Seven short blasts and one long blast.",
+    "options": [
+     "6 short + 1 long",
+     "7 short + 1 long",
+     "7 long + 1 short",
+     "1 short + 7 long"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Lifeboat number two, port side.",
+    "options": [
+     "Lifeboat No. 1, port side",
+     "Lifeboat No. 12, port side",
+     "Lifeboat No. 2, port side",
+     "Lifeboat No. 2, starboard side"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "lifejacket",
+      "tr": {
+       "en": "a jacket that keeps you floating in the water",
+       "ru": "спасательный жилет",
+       "ua": "рятувальний жилет",
+       "pl": "kamizelka ratunkowa",
+       "ro": "vestă de salvare"
+      }
+     },
+     {
+      "en": "immersion suit",
+      "tr": {
+       "en": "a full suit that protects you from cold water",
+       "ru": "гидрокостюм",
+       "ua": "гідрокостюм",
+       "pl": "kombinezon ratunkowy",
+       "ro": "costum de imersiune"
+      }
+     },
+     {
+      "en": "muster station",
+      "tr": {
+       "en": "the place where you must go when the alarm sounds",
+       "ru": "место сбора",
+       "ua": "місце збору",
+       "pl": "miejsce zbiórki",
+       "ro": "punct de adunare"
+      }
+     },
+     {
+      "en": "escape route",
+      "tr": {
+       "en": "the marked way out of a space in an emergency",
+       "ru": "путь эвакуации",
+       "ua": "шлях евакуації",
+       "pl": "droga ewakuacyjna",
+       "ro": "cale de evacuare"
+      }
+     },
+     {
+      "en": "headcount",
+      "tr": {
+       "en": "counting everyone at the muster station",
+       "ru": "перекличка (подсчёт людей)",
+       "ua": "перекличка (підрахунок людей)",
+       "pl": "liczenie załogi",
+       "ro": "numărătoarea (apelul)"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "call point",
+      "tr": {
+       "en": "fire alarm button",
+       "ru": "ручной извещатель",
+       "ua": "ручний сповіщувач",
+       "pl": "ręczny ostrzegacz",
+       "ro": "declanșator manual"
+      }
+     },
+     {
+      "en": "lifebuoy",
+      "tr": {
+       "en": "ring for a person in the water",
+       "ru": "спасательный круг",
+       "ua": "рятувальний круг",
+       "pl": "koło ratunkowe",
+       "ro": "colac de salvare"
+      }
+     },
+     {
+      "en": "liferaft",
+      "tr": {
+       "en": "inflatable raft",
+       "ru": "спасательный плот",
+       "ua": "рятувальний пліт",
+       "pl": "tratwa ratunkowa",
+       "ro": "plută de salvare"
+      }
+     },
+     {
+      "en": "fire hose",
+      "tr": {
+       "en": "hose for water",
+       "ru": "пожарный рукав",
+       "ua": "пожежний рукав",
+       "pl": "wąż pożarniczy",
+       "ro": "furtun de incendiu"
+      }
+     },
+     {
+      "en": "EEBD",
+      "tr": {
+       "en": "escape hood",
+       "ru": "дыхательное устройство для эвакуации",
+       "ua": "дихальний пристрій для евакуації",
+       "pl": "ucieczkowy aparat oddechowy",
+       "ro": "aparat de respirat pentru evacuare"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "lifeboat",
+    "answer": "lifeboat",
+    "alts": [
+     "life boat"
+    ],
+    "why": {
+     "en": "One word: life + boat.",
+     "ru": "Одно слово: life + boat.",
+     "ua": "Одне слово: life + boat.",
+     "pl": "Jedno słowo: life + boat.",
+     "ro": "Un singur cuvânt: life + boat."
+    }
+   },
+   {
+    "type": "type",
+    "say": "muster station",
+    "answer": "muster station"
+   },
+   {
+    "type": "type",
+    "say": "Fire in the galley.",
+    "answer": "fire in the galley",
+    "why": {
+     "en": "Report the place with \"in\": in the galley.",
+     "ru": "Место — с «in»: in the galley (на камбузе).",
+     "ua": "Місце — з «in»: in the galley (на камбузі).",
+     "pl": "Miejsce z „in”: in the galley (w kuchni).",
+     "ro": "Locul cu „in”: in the galley (în bucătărie)."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report: one person is missing",
+     "ru": "Доложите: одного человека нет",
+     "ua": "Доповідайте: однієї людини немає",
+     "pl": "Zamelduj: brakuje jednej osoby",
+     "ro": "Raportează: lipsește o persoană"
+    },
+    "options": [
+     "One person is not.",
+     "One person is absent of.",
+     "One person is missing.",
+     "One person is lost."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "\"Missing\" is the word for a person not found at the muster.",
+     "ru": "«Missing» — так говорят о человеке, которого нет на сборе.",
+     "ua": "«Missing» — так кажуть про людину, якої немає на збиранні.",
+     "pl": "„Missing” mówi się o osobie, której nie ma na zbiórce.",
+     "ro": "„Missing” se spune despre cineva care nu e la adunare."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell a new crew member to put on the lifejacket",
+     "ru": "Скажите новичку надеть спасательный жилет",
+     "ua": "Скажіть новачкові одягти рятувальний жилет",
+     "pl": "Powiedz nowemu, żeby założył kamizelkę",
+     "ro": "Spune-i unui nou să-și pună vesta"
+    },
+    "options": [
+     "Dress your lifejacket.",
+     "Put on your lifejacket.",
+     "Wear on your lifejacket.",
+     "Put in your lifejacket."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The action is \"put on\"; \"wear\" is the state (you are wearing it).",
+     "ru": "Действие — «put on»; «wear» — состояние (уже надет).",
+     "ua": "Дія — «put on»; «wear» — стан (уже одягнений).",
+     "pl": "Czynność to „put on”; „wear” to stan (masz ją na sobie).",
+     "ro": "Acțiunea e „put on”; „wear” e starea (o porți deja)."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Announce on the PA that it is not a real emergency",
+     "ru": "Объявите по трансляции, что тревога учебная",
+     "ua": "Оголосіть по трансляції, що тривога навчальна",
+     "pl": "Ogłoś przez rozgłośnię, że to ćwiczenia",
+     "ro": "Anunță la difuzoare că e doar exercițiu"
+    },
+    "options": [
+     "This is a training, this is a training.",
+     "This is a drill, this is a drill.",
+     "This is an exercise alarm.",
+     "This is a test alarm."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The fixed phrase on board is \"This is a drill\", said twice.",
+     "ru": "На борту говорят именно так: «This is a drill», дважды.",
+     "ua": "На борту кажуть саме так: «This is a drill», двічі.",
+     "pl": "Na statku mówi się właśnie tak: „This is a drill”, dwa razy.",
+     "ro": "La bord se spune exact așa: „This is a drill”, de două ori."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "If you ___ the general alarm, go to your muster station.",
+    "options": [
+     "hearing",
+     "hear",
+     "heard",
+     "will hear"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "After 'if' we use the Present Simple, not 'will'.",
+     "ru": "После «if» — Present Simple, не «will».",
+     "ua": "Після «if» — Present Simple, не «will».",
+     "pl": "Po „if” — Present Simple, nie „will”.",
+     "ro": "După „if” — Present Simple, nu „will”."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "You ___ use the lift in a fire.",
+    "options": [
+     "must not",
+     "must",
+     "have to",
+     "can"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A rule against something: must not.",
+     "ru": "Запрет: must not.",
+     "ua": "Заборона: must not.",
+     "pl": "Zakaz: must not.",
+     "ro": "O interdicție: must not."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Your muster station is ___ the boat deck.",
+    "options": [
+     "into",
+     "in",
+     "at",
+     "on"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "A deck takes \"on\".",
+     "ru": "С палубой — «on».",
+     "ua": "З палубою — «on».",
+     "pl": "Z pokładem — „on”.",
+     "ro": "Cu puntea — „on”."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The fire extinguisher is ___ to the galley door.",
+    "options": [
+     "next",
+     "beside of",
+     "near of",
+     "close"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "\"Next to\" — always with \"to\".",
+     "ru": "«Next to» — всегда с «to».",
+     "ua": "«Next to» — завжди з «to».",
+     "pl": "„Next to” — zawsze z „to”.",
+     "ro": "„Next to” — mereu cu „to”."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Find your duty on the muster ___.",
+    "options": [
+     "drill",
+     "station",
+     "list",
+     "boat"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "The muster list shows everyone's duty.",
+     "ru": "Muster list — расписание по тревогам, там обязанности.",
+     "ua": "Muster list — розписання за тривогами, там обов'язки.",
+     "pl": "Muster list — rozkład alarmowy z zadaniami.",
+     "ro": "Muster list — rolul de apel, cu sarcinile tuturor."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "use",
+     "the lift",
+     "you",
+     "must not"
+    ],
+    "answer": "you must not use the lift",
+    "hint": {
+     "en": "You must not use the lift.",
+     "ru": "Нельзя пользоваться лифтом.",
+     "ua": "Не можна користуватися ліфтом.",
+     "pl": "Nie wolno używać windy.",
+     "ro": "Nu ai voie să folosești liftul."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "on top of",
+     "is",
+     "your lifejacket",
+     "the wardrobe"
+    ],
+    "answer": "your lifejacket is on top of the wardrobe",
+    "hint": {
+     "en": "Your lifejacket is on top of the wardrobe.",
+     "ru": "Твой жилет на шкафу.",
+     "ua": "Твій жилет на шафі.",
+     "pl": "Twoja kamizelka jest na szafie.",
+     "ro": "Vesta ta e deasupra dulapului."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "present",
+     "of",
+     "fourteen",
+     "fifteen"
+    ],
+    "answer": "fourteen of fifteen present",
+    "hint": {
+     "en": "Fourteen of fifteen present.",
+     "ru": "Четырнадцать из пятнадцати на месте.",
+     "ua": "Чотирнадцять із п'ятнадцяти на місці.",
+     "pl": "Czternastu z piętnastu obecnych.",
+     "ro": "Paisprezece din cincisprezece prezenți."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Which signal is the general emergency alarm?",
+    "options": [
+     "Seven short blasts and one long blast",
+     "One short blast",
+     "Three long blasts",
+     "Two long blasts and one short blast"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Seven short and one long: the general emergency alarm (SOLAS).",
+     "ru": "Семь коротких и один длинный — общесудовая тревога (SOLAS).",
+     "ua": "Сім коротких і один довгий — загальносуднова тривога (SOLAS).",
+     "pl": "Siedem krótkich i jeden długi — alarm ogólny (SOLAS).",
+     "ro": "Șapte scurte și unul lung — alarma generală (SOLAS)."
+    }
+   },
+   {
+    "q": "Who gives the order to abandon ship?",
+    "options": [
+     "Any crew member",
+     "The Master",
+     "The Bosun",
+     "The Cook"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Only the Master orders to abandon ship.",
+     "ru": "Приказ оставить судно отдаёт только Master.",
+     "ua": "Наказ залишити судно віддає тільки Master.",
+     "pl": "Rozkaz opuszczenia statku wydaje tylko Master.",
+     "ro": "Doar Master-ul ordonă abandonarea navei."
+    }
+   },
+   {
+    "q": "Where do you find your duty in an emergency?",
+    "options": [
+     "In the logbook",
+     "On the muster list",
+     "On the menu",
+     "In the cargo plan"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The muster list gives each person's duty and station.",
+     "ru": "В расписании по тревогам — обязанность и место каждого.",
+     "ua": "У розписанні за тривогами — обов'язок і місце кожного.",
+     "pl": "Rozkład alarmowy podaje zadanie i miejsce każdego.",
+     "ro": "Rolul de apel arată sarcina și postul fiecăruia."
+    }
+   },
+   {
+    "q": "If you ___ smoke, call the bridge.",
+    "options": [
+     "will smell",
+     "smelling",
+     "smelled",
+     "smell"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "If + Present Simple.",
+     "ru": "If + Present Simple.",
+     "ua": "If + Present Simple.",
+     "pl": "If + Present Simple.",
+     "ro": "If + Present Simple."
+    }
+   },
+   {
+    "q": "A suit that protects you from cold water is an ___.",
+    "options": [
+     "lifebuoy",
+     "boiler suit",
+     "immersion suit",
+     "survival kit"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "A boiler suit is work overalls; an immersion suit is for cold water.",
+     "ru": "Boiler suit — рабочий комбинезон; immersion suit — гидрокостюм.",
+     "ua": "Boiler suit — робочий комбінезон; immersion suit — гідрокостюм.",
+     "pl": "Boiler suit to kombinezon roboczy; immersion suit — kombinezon ratunkowy.",
+     "ro": "Boiler suit e salopeta de lucru; immersion suit e costumul de imersiune."
+    }
+   },
+   {
+    "q": "Counting everyone at the muster station is a ___.",
+    "options": [
+     "handover",
+     "briefing",
+     "sounding",
+     "headcount"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "A headcount shows if someone is missing.",
+     "ru": "Перекличка показывает, кого не хватает.",
+     "ua": "Перекличка показує, кого бракує.",
+     "pl": "Liczenie pokazuje, kogo brakuje.",
+     "ro": "Numărătoarea arată cine lipsește."
+    }
+   },
+   {
+    "q": "You ___ wear your lifejacket at the boat drill.",
+    "options": [
+     "can't",
+     "must not",
+     "must",
+     "needn't"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "It is a rule: must.",
+     "ru": "Это правило: must.",
+     "ua": "Це правило: must.",
+     "pl": "To zasada: must.",
+     "ro": "Este o regulă: must."
+    }
+   },
+   {
+    "q": "Chief Officer: \"Where is your muster station?\" The best answer is:",
+    "options": [
+     "Yes, I know.",
+     "At seven short blasts.",
+     "My muster list.",
+     "Boat deck, starboard side, lifeboat number one."
+    ],
+    "correct": 3,
+    "why": {
+     "en": "'Where' needs a place.",
+     "ru": "На «Where» отвечают местом.",
+     "ua": "На «Where» відповідають місцем.",
+     "pl": "Na „Where” odpowiada się miejscem.",
+     "ro": "La „Where” se răspunde cu un loc."
+    }
+   },
+   {
+    "q": "How quickly must you be able to put on a lifejacket without help?",
+    "options": [
+     "Within one minute",
+     "Within two minutes",
+     "Within ten seconds",
+     "Within five minutes"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "LSA Code: a lifejacket within one minute, an immersion suit within two.",
+     "ru": "Кодекс LSA: жилет — за минуту, гидрокостюм — за две.",
+     "ua": "Кодекс LSA: жилет — за хвилину, гідрокостюм — за дві.",
+     "pl": "Kodeks LSA: kamizelka w minutę, kombinezon w dwie.",
+     "ro": "Codul LSA: vesta într-un minut, costumul în două."
+    }
+   },
+   {
+    "q": "How often must every crew member take part in a fire drill?",
+    "options": [
+     "At least once a month",
+     "Once a year",
+     "Once a contract",
+     "Every day"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "SOLAS: at least one abandon ship drill and one fire drill every month.",
+     "ru": "SOLAS: минимум одно учение по оставлению судна и одно пожарное в месяц.",
+     "ua": "SOLAS: щонайменше одне навчання із залишення судна й одне пожежне на місяць.",
+     "pl": "SOLAS: co najmniej jedne ćwiczenia opuszczania statku i jedne pożarowe w miesiącu.",
+     "ro": "SOLAS: cel puțin un exercițiu de abandonare și unul de incendiu pe lună."
+    }
+   },
+   {
+    "q": "What is an EEBD for?",
+    "options": [
+     "To fight a fire",
+     "To escape through smoke",
+     "To work in a tank",
+     "To dive under the ship"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Emergency Escape Breathing Device — only for getting out, about ten minutes of air.",
+     "ru": "Emergency Escape Breathing Device — только чтобы выйти, воздуха примерно на десять минут.",
+     "ua": "Emergency Escape Breathing Device — лише щоб вийти, повітря приблизно на десять хвилин.",
+     "pl": "Emergency Escape Breathing Device — tylko do ucieczki, powietrza na około dziesięć minut.",
+     "ro": "Emergency Escape Breathing Device — doar pentru ieșire, aer pentru vreo zece minute."
+    }
+   },
+   {
+    "q": "The fire extinguisher is ___ the galley door.",
+    "options": [
+     "on top",
+     "at next",
+     "in front",
+     "next to"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "\"Next to\" = beside.",
+     "ru": "«Next to» — рядом с.",
+     "ua": "«Next to» — поруч із.",
+     "pl": "„Next to” — obok.",
+     "ro": "„Next to” — lângă."
+    }
+   },
+   {
+    "q": "You find a small fire in a cabin. What do you do first?",
+    "options": [
+     "Raise the alarm",
+     "Open the window",
+     "Go to your cabin",
+     "Fight it alone without telling anyone"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Alarm first, then report, then fight it if small and safe.",
+     "ru": "Сначала тревога, потом доклад, потом тушить — если очаг маленький и это безопасно.",
+     "ua": "Спочатку тривога, потім доповідь, потім гасити — якщо осередок малий і це безпечно.",
+     "pl": "Najpierw alarm, potem meldunek, potem gaszenie — jeśli pożar jest mały i to bezpieczne.",
+     "ro": "Întâi alarma, apoi raportul, apoi stingi — dacă focul e mic și e sigur."
+    }
+   },
+   {
+    "q": "Bosun at the muster: \"Petro?\" — no answer. What is the right report?",
+    "options": [
+     "\"Petro is lost.\"",
+     "\"All present.\"",
+     "\"Petro is sleeping, no problem.\"",
+     "\"Fourteen of fifteen present. Petro is missing.\""
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Say how many are present, out of how many, and who is missing.",
+     "ru": "Скажите, сколько на месте, из скольких и кого нет.",
+     "ua": "Скажіть, скільки на місці, зі скількох і кого немає.",
+     "pl": "Podaj, ilu jest, z ilu i kogo brak.",
+     "ro": "Spune câți sunt, din câți și cine lipsește."
+    }
+   },
+   {
+    "q": "On the PA you hear the alarm but nobody says \"This is a drill\". It is:",
+    "options": [
+     "A mistake",
+     "Not for you",
+     "Probably a test",
+     "A real emergency"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "A drill is always announced as a drill. Without those words, treat it as real.",
+     "ru": "Учение всегда объявляют как учение. Без этих слов — тревога настоящая.",
+     "ua": "Навчання завжди оголошують як навчання. Без цих слів — тривога справжня.",
+     "pl": "Ćwiczenia zawsze się zapowiada. Bez tych słów — alarm jest prawdziwy.",
+     "ro": "Exercițiul e anunțat mereu ca exercițiu. Fără aceste cuvinte, alarma e reală."
+    }
+   }
+  ]
+ }
+}

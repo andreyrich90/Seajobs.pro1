@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import {
   Volume2, Play, Pause, ChevronLeft, ChevronRight, CheckCircle2, XCircle, RotateCcw,
-  Eye, EyeOff, Gauge, X, Trophy, Headphones, RotateCw, Languages,
+  Eye, EyeOff, Gauge, X, Trophy, Headphones, RotateCw, Languages, Lightbulb, BookOpen,
 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -11,11 +11,12 @@ import { Link } from "@/i18n/navigation";
 import { supabase } from "@/lib/supabase/client";
 import type { Lang } from "@/lib/langs";
 import type { CourseCopy } from "@/lib/courseCopy";
-import type { ChoiceView, ExerciseView, LessonView, WordView } from "@/lib/course";
+import type { ChoiceView, DialogueView, ExerciseView, LessonView, RuleView, WordView } from "@/lib/course";
 import { trackLine } from "@/lib/coursePlan";
 
-// One lesson of the maritime English course, in five steps: words, listening,
-// grammar, practice, test. Every English word on the page can be tapped: a
+// One lesson of the maritime English course, in up to seven steps: words,
+// phrases, theory, listening, grammar, practice, test (phrases and theory only
+// when the lesson has them). Every English word on the page can be tapped: a
 // lesson word shows its reading and meaning and plays its recording; any other
 // word is read by the browser's own voice. Answers are checked here — this is
 // practice, not an exam — and the run is counted through api/english-course.
@@ -290,6 +291,157 @@ function OrderTask({ x, c }: { x: Extract<ExerciseView, { type: "order" }>; c: C
   );
 }
 
+// ---------- a scene with its questions, a rule with its examples ----------
+
+type SayFn = (t: string) => ReactNode;
+
+function DialogueBlock({ d, c, say, showTr, showText, setShowText, ans, setAns, round, tag }: {
+  d: DialogueView; c: CourseCopy; say: SayFn; showTr: boolean; showText: boolean; setShowText: (f: (v: boolean) => boolean) => void;
+  ans: Record<number, number>; setAns: (f: (s: Record<number, number>) => Record<number, number>) => void; round: number; tag: string;
+}) {
+  return (
+    <>
+      <Card>
+        <p className="text-xs font-semibold uppercase tracking-wide text-mist">{c.scene}</p>
+        <h2 className="mt-1 font-display text-xl font-bold text-white">{d.title}</h2>
+        <p className="mt-1 text-sm text-foam">{d.scene}</p>
+        <div className="mt-4"><DialoguePlayer url={d.audio} lines={d.lines} c={c} /></div>
+        <button type="button" onClick={() => setShowText((v) => !v)} className="mt-3 flex items-center gap-1.5 text-sm text-brassInk">
+          {showText ? <EyeOff size={15} /> : <Eye size={15} />} {showText ? c.hideText : c.showText}
+        </button>
+        {showText && (
+          <div className="mt-3 space-y-2">
+            {d.lines.map((l, i) => (
+              <div key={i}>
+                <p className="text-sm leading-relaxed text-foam">
+                  <span className="mr-1.5 font-semibold text-brassInk">{l.speaker}:</span>{say(l.text)}
+                </p>
+                {showTr && l.tr && <p className="mt-0.5 text-xs leading-relaxed text-mist">{l.tr}</p>}
+              </div>
+            ))}
+          </div>
+        )}
+      </Card>
+      <h3 className="pt-2 font-display text-lg font-bold text-white">{c.questions}</h3>
+      {d.questions.map((q, i) => (
+        <Card key={`${round}-${tag}${i}`}>
+          <p className="text-white"><span className="mr-1.5 text-mist">{i + 1}.</span>{q.q}</p>
+          <Choices item={q} picked={ans[i]} onPick={(k) => setAns((s) => ({ ...s, [i]: k }))} reveal c={c} />
+        </Card>
+      ))}
+    </>
+  );
+}
+
+function RuleBlock({ r, c, say, showTr }: { r: RuleView; c: CourseCopy; say: SayFn; showTr: boolean }) {
+  return (
+    <>
+      <Card>
+        <h2 className="font-display text-xl font-bold text-white">{r.title}</h2>
+        <div className="mt-3"><RichText text={r.body} /></div>
+      </Card>
+      <Card>
+        <p className="text-sm font-semibold text-white">{c.examples}</p>
+        <ul className="mt-3 space-y-2.5">
+          {r.examples.map((e) => (
+            <li key={e.text} className="flex items-start gap-2.5">
+              <PlayBtn onClick={() => play(e.text, e.audio)} label={c.listenAll} />
+              <div className="pt-1">
+                <p className="text-foam">{say(e.text)}</p>
+                {showTr && e.tr && <p className="mt-0.5 text-xs text-mist">{e.tr}</p>}
+              </div>
+            </li>
+          ))}
+        </ul>
+      </Card>
+    </>
+  );
+}
+
+// ---------- match words to meanings ----------
+
+function MatchTask({ x, c }: { x: Extract<ExerciseView, { type: "match" }>; c: CourseCopy }) {
+  // The meanings in a fixed shuffled order (stable per pair list).
+  const order = useMemo(() => {
+    const idx = x.pairs.map((_, i) => i);
+    let seed = x.pairs.reduce((n, p) => n + p.en.length * 7 + p.tr.length, 13);
+    for (let i = idx.length - 1; i > 0; i--) {
+      seed = (seed * 9301 + 49297) % 233280;
+      const j = Math.floor((seed / 233280) * (i + 1));
+      [idx[i], idx[j]] = [idx[j], idx[i]];
+    }
+    return idx;
+  }, [x.pairs]);
+  const [left, setLeft] = useState<number | null>(null);
+  const [done, setDone] = useState<number[]>([]);
+  const [miss, setMiss] = useState<number | null>(null);
+  function tryRight(k: number) {
+    if (left === null) return;
+    if (k === left) { setDone((d) => [...d, k]); setLeft(null); setMiss(null); }
+    else { setMiss(k); }
+  }
+  const all = done.length === x.pairs.length;
+  const btn = "w-full rounded-xl border px-3 py-2 text-left text-sm";
+  return (
+    <div>
+      <div className="mt-3 grid grid-cols-2 gap-2">
+        <div className="space-y-2">
+          {x.pairs.map((p, i) => (
+            <button key={i} type="button" disabled={done.includes(i)} onClick={() => { setLeft(i); setMiss(null); }}
+              className={`${btn} ${done.includes(i) ? "border-teal/50 bg-teal/10 text-white" : left === i ? "border-brass bg-brass/15 text-white" : "border-white/15 text-foam"}`}>
+              {p.en}
+            </button>
+          ))}
+        </div>
+        <div className="space-y-2">
+          {order.map((k) => (
+            <button key={k} type="button" disabled={done.includes(k)} onClick={() => tryRight(k)}
+              className={`${btn} ${done.includes(k) ? "border-teal/50 bg-teal/10 text-white" : miss === k ? "border-coral/50 bg-coral/10 text-white" : "border-white/15 text-foam"}`}>
+              {x.pairs[k].tr}
+            </button>
+          ))}
+        </div>
+      </div>
+      {all ? (
+        <p className="mt-2 flex items-center gap-1.5 text-sm text-teal"><CheckCircle2 size={16} /> {c.right}</p>
+      ) : (
+        done.length > 0 && <button type="button" onClick={() => { setDone([]); setLeft(null); setMiss(null); }} className="mt-2 flex items-center gap-1 text-xs text-mist hover:text-foam"><RotateCcw size={13} /> {c.reset}</button>
+      )}
+    </div>
+  );
+}
+
+// ---------- hear and type ----------
+
+function TypeTask({ x, c }: { x: Extract<ExerciseView, { type: "type" }>; c: CourseCopy }) {
+  const [val, setVal] = useState("");
+  const [shown, setShown] = useState(false);
+  const clean = (t: string) => t.toLowerCase().replace(/[’']/g, "'").replace(/[.,!?;:]/g, "").replace(/\s+/g, " ").trim();
+  const ok = [x.answer, ...x.alts].some((a) => clean(a) === clean(val));
+  return (
+    <div>
+      <div className="mt-2 flex items-center gap-3">
+        <PlayBtn big onClick={() => play(x.say, x.audio)} label={c.listenAll} />
+        <p className="text-white">{c.typePrompt}</p>
+      </div>
+      <form className="mt-3 flex gap-2" onSubmit={(e) => { e.preventDefault(); if (val.trim()) setShown(true); }}>
+        <input
+          value={val} onChange={(e) => { setVal(e.target.value); setShown(false); }}
+          placeholder={c.typePlaceholder} autoCapitalize="off" autoCorrect="off" spellCheck={false}
+          className={`min-w-0 flex-1 rounded-xl border bg-navy2 px-3 py-2.5 text-sm text-white outline-none ${shown ? (ok ? "border-teal/60" : "border-coral/50") : "border-white/15 focus:border-brass/60"}`}
+        />
+        <button type="submit" className="shrink-0 rounded-xl bg-gradient-to-br from-brass to-brass2 px-4 text-sm font-bold text-[#061523]">{c.check}</button>
+      </form>
+      {shown && (
+        <p className={`mt-2 flex items-start gap-1.5 text-sm ${ok ? "text-teal" : "text-coral"}`}>
+          {ok ? <CheckCircle2 size={16} className="mt-0.5 shrink-0" /> : <XCircle size={16} className="mt-0.5 shrink-0" />}
+          <span>{ok ? c.right : `${c.wrong}: ${x.answer}`}{x.why ? <span className="text-mist"> — {x.why}</span> : null}</span>
+        </p>
+      )}
+    </div>
+  );
+}
+
 // ---------- the lesson ----------
 
 type Picked = { tok: string; w?: WordView } | null;
@@ -310,6 +462,8 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
     });
   }
   const [dAns, setDAns] = useState<Record<number, number>>({});
+  const [d2Ans, setD2Ans] = useState<Record<number, number>>({});
+  const [showText2, setShowText2] = useState(false);
   const [xAns, setXAns] = useState<Record<number, number>>({});
   const [tAns, setTAns] = useState<Record<number, number>>({});
   const [checked, setChecked] = useState(false);
@@ -325,7 +479,19 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
     return m;
   }, [lesson.words]);
 
-  const hasTr = lesson.words.some((w) => w.exTr) || lesson.dialogue.lines.some((l) => l.tr) || lesson.rule.examples.some((e) => e.tr);
+  const hasTr = lesson.words.some((w) => w.exTr) || lesson.phrases.some((f) => f.tr) || lesson.dialogue.lines.some((l) => l.tr) || lesson.rule.examples.some((e) => e.tr);
+
+  type StepId = "words" | "phrases" | "theory" | "listen" | "grammar" | "practice" | "test";
+  const steps: { id: StepId; label: string }[] = [
+    { id: "words", label: c.steps[0] },
+    ...(lesson.phrases.length ? [{ id: "phrases" as const, label: c.stepPhrases }] : []),
+    ...(lesson.theory ? [{ id: "theory" as const, label: c.stepTheory }] : []),
+    { id: "listen", label: c.steps[1] },
+    { id: "grammar", label: c.steps[2] },
+    { id: "practice", label: c.steps[3] },
+    { id: "test", label: c.steps[4] },
+  ];
+  const sid = steps[step]?.id ?? "words";
 
   // Count the run (anonymous or not) once per visit.
   useEffect(() => {
@@ -378,7 +544,7 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
   }
 
   function again() {
-    setDAns({}); setXAns({}); setTAns({}); setChecked(false); setWarn(false); setShowText(false);
+    setDAns({}); setD2Ans({}); setXAns({}); setTAns({}); setChecked(false); setWarn(false); setShowText(false); setShowText2(false);
     setRound((r) => r + 1);
     go(0);
   }
@@ -401,7 +567,7 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
 
           {/* steps */}
           <nav className="mt-5 flex gap-1.5 overflow-x-auto pb-1">
-            {c.steps.map((s, i) => (
+            {steps.map(({ label: s }, i) => (
               <button
                 key={s} type="button" onClick={() => go(i)}
                 className={`shrink-0 rounded-full border px-3 py-1.5 text-xs font-semibold ${i === step ? "border-brass bg-brass text-[#061523]" : i < step ? "border-brass/40 text-brassInk" : "border-white/15 text-mist"}`}
@@ -418,7 +584,7 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
           )}
 
           <div className="mt-5 space-y-4">
-            {step === 0 && (
+            {sid === "words" && (
               <>
                 <Card>
                   <p className="text-sm font-semibold text-white">{c.goalsTitle}:</p>
@@ -451,54 +617,18 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
               </>
             )}
 
-            {step === 1 && (
+            {sid === "phrases" && (
               <>
+                <p className="text-sm text-mist">{c.phrasesIntro}</p>
                 <Card>
-                  <p className="text-xs font-semibold uppercase tracking-wide text-mist">{c.scene}</p>
-                  <h2 className="mt-1 font-display text-xl font-bold text-white">{lesson.dialogue.title}</h2>
-                  <p className="mt-1 text-sm text-foam">{lesson.dialogue.scene}</p>
-                  <div className="mt-4"><DialoguePlayer url={lesson.dialogue.audio} lines={lesson.dialogue.lines} c={c} /></div>
-                  <button type="button" onClick={() => setShowText((s) => !s)} className="mt-3 flex items-center gap-1.5 text-sm text-brassInk">
-                    {showText ? <EyeOff size={15} /> : <Eye size={15} />} {showText ? c.hideText : c.showText}
-                  </button>
-                  {showText && (
-                    <div className="mt-3 space-y-2">
-                      {lesson.dialogue.lines.map((l, i) => (
-                        <div key={i}>
-                          <p className="text-sm leading-relaxed text-foam">
-                            <span className="mr-1.5 font-semibold text-brassInk">{l.speaker}:</span>{say(l.text)}
-                          </p>
-                          {showTr && l.tr && <p className="mt-0.5 text-xs leading-relaxed text-mist">{l.tr}</p>}
-                        </div>
-                      ))}
-                    </div>
-                  )}
-                </Card>
-                <h3 className="pt-2 font-display text-lg font-bold text-white">{c.questions}</h3>
-                {lesson.dialogue.questions.map((q, i) => (
-                  <Card key={`${round}-d${i}`}>
-                    <p className="text-white"><span className="mr-1.5 text-mist">{i + 1}.</span>{q.q}</p>
-                    <Choices item={q} picked={dAns[i]} onPick={(k) => setDAns((s) => ({ ...s, [i]: k }))} reveal c={c} />
-                  </Card>
-                ))}
-              </>
-            )}
-
-            {step === 2 && (
-              <>
-                <Card>
-                  <h2 className="font-display text-xl font-bold text-white">{lesson.rule.title}</h2>
-                  <div className="mt-3"><RichText text={lesson.rule.body} /></div>
-                </Card>
-                <Card>
-                  <p className="text-sm font-semibold text-white">{c.examples}</p>
-                  <ul className="mt-3 space-y-2.5">
-                    {lesson.rule.examples.map((e) => (
-                      <li key={e.text} className="flex items-start gap-2.5">
-                        <PlayBtn onClick={() => play(e.text, e.audio)} label={c.listenAll} />
-                        <div className="pt-1">
-                          <p className="text-foam">{say(e.text)}</p>
-                          {showTr && e.tr && <p className="mt-0.5 text-xs text-mist">{e.tr}</p>}
+                  <ul className="divide-y divide-white/10">
+                    {lesson.phrases.map((f) => (
+                      <li key={f.en} className="flex items-start gap-3 py-3 first:pt-0 last:pb-0">
+                        <PlayBtn onClick={() => play(f.en, f.audio)} label={c.listenAll} />
+                        <div className="min-w-0 pt-0.5">
+                          <p className="font-semibold text-white">{say(f.en)}</p>
+                          {showTr && f.tr && <p className="mt-0.5 text-sm text-foam/85">{f.tr}</p>}
+                          {f.note && <p className="mt-1 text-xs leading-relaxed text-mist">{f.note}</p>}
                         </div>
                       </li>
                     ))}
@@ -507,7 +637,52 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
               </>
             )}
 
-            {step === 3 && (
+            {sid === "theory" && lesson.theory && (
+              <>
+                <p className="text-sm text-mist">{c.theoryIntro}</p>
+                <h2 className="flex items-center gap-2 font-display text-xl font-bold text-white"><BookOpen size={20} className="text-brassInk" /> {lesson.theory.title}</h2>
+                {lesson.theory.sections.map((x, i) => (
+                  <Card key={i}>
+                    <h3 className="font-display text-lg font-bold text-white">{x.h}</h3>
+                    <div className="mt-2"><RichText text={x.body} /></div>
+                    {x.tip && (
+                      <div className="mt-3 flex items-start gap-2 rounded-xl border border-brass/30 bg-brass/5 px-3 py-2.5 text-sm text-foam">
+                        <Lightbulb size={16} className="mt-0.5 shrink-0 text-brassInk" />
+                        <span><span className="font-semibold text-brassInk">{c.tip}: </span><Bold text={x.tip} /></span>
+                      </div>
+                    )}
+                  </Card>
+                ))}
+              </>
+            )}
+
+            {sid === "listen" && (
+              <>
+                <DialogueBlock d={lesson.dialogue} c={c} say={say} showTr={showTr} showText={showText} setShowText={setShowText}
+                  ans={dAns} setAns={setDAns} round={round} tag="d" />
+                {lesson.dialogue2 && (
+                  <>
+                    <h2 className="pt-4 font-display text-xl font-bold text-white">{c.moreListening}</h2>
+                    <DialogueBlock d={lesson.dialogue2} c={c} say={say} showTr={showTr} showText={showText2} setShowText={setShowText2}
+                      ans={d2Ans} setAns={setD2Ans} round={round} tag="e" />
+                  </>
+                )}
+              </>
+            )}
+
+            {sid === "grammar" && (
+              <>
+                <RuleBlock r={lesson.rule} c={c} say={say} showTr={showTr} />
+                {lesson.rules.map((r, i) => (
+                  <div key={i} className="space-y-4 pt-4">
+                    <p className="text-xs font-semibold uppercase tracking-wide text-brassInk">{c.moreGrammar}</p>
+                    <RuleBlock r={r} c={c} say={say} showTr={showTr} />
+                  </div>
+                ))}
+              </>
+            )}
+
+            {sid === "practice" && (
               <>
                 <p className="text-sm text-mist">{c.practiceIntro}</p>
                 {lesson.exercises.map((x, i) => (
@@ -536,12 +711,26 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
                         <OrderTask x={x} c={c} />
                       </>
                     )}
+                    {x.type === "match" && (
+                      <>
+                        <p className="mt-1 text-white">{c.matchPrompt}</p>
+                        <MatchTask x={x} c={c} />
+                      </>
+                    )}
+                    {x.type === "pick" && (
+                      <>
+                        <p className="mt-1 text-xs uppercase tracking-wide text-mist">{c.pickPrompt}</p>
+                        <p className="mt-1 text-white">{x.q}</p>
+                        <Choices item={x} picked={xAns[i]} onPick={(k) => setXAns((s) => ({ ...s, [i]: k }))} reveal c={c} />
+                      </>
+                    )}
+                    {x.type === "type" && <TypeTask x={x} c={c} />}
                   </Card>
                 ))}
               </>
             )}
 
-            {step === 4 && (
+            {sid === "test" && (
               <>
                 <p className="text-sm text-mist">{c.testIntro}</p>
                 {lesson.test.map((q: ChoiceView, i) => (
@@ -602,9 +791,9 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
                 <ChevronLeft size={16} /> {c.prev}
               </button>
             ) : <span />}
-            {step < 4 && (
+            {step < steps.length - 1 && (
               <button type="button" onClick={() => go(step + 1)} className="flex items-center gap-1 rounded-xl bg-gradient-to-br from-brass to-brass2 px-5 py-2.5 text-sm font-bold text-[#061523]">
-                {c.next}: {c.steps[step + 1]} <ChevronRight size={16} />
+                {c.next}: {steps[step + 1].label} <ChevronRight size={16} />
               </button>
             )}
           </div>

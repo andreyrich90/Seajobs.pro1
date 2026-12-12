@@ -34,16 +34,38 @@ export type CourseWord = {
 export type CourseChoice = { q: string; options: string[]; correct: number; why?: L5 };
 
 export type CourseExercise =
-  | { type: "listen"; say: string; options: string[]; correct: number; prompt?: L5 }
+  | { type: "listen"; say: string; options: string[]; correct: number; prompt?: L5; why?: L5 }
   | { type: "gap"; q: string; options: string[]; correct: number; why?: L5 }
-  | { type: "order"; words: string[]; answer: string; hint?: L5 };
+  | { type: "order"; words: string[]; answer: string; hint?: L5 }
+  /** pair each English word with its meaning */
+  | { type: "match"; pairs: { en: string; tr: L5 }[] }
+  /** a sentence in the reader's language (q.en: an English description); choose the English */
+  | { type: "pick"; q: L5; options: string[]; correct: number; why?: L5 }
+  /** hear it and type it */
+  | { type: "type"; say: string; answer: string; alts?: string[]; why?: L5 };
+
+/** A phrase to learn whole ("Stand clear of the snap-back zone"), voiced. */
+export type CoursePhrase = { en: string; tr: Partial<L5>; note?: L5 };
+
+/** Background the seafarer needs, written in the reader's language: what the
+ *  procedure is, why it is done that way, what the rules say. */
+export type CourseTheory = { title: L5; sections: { h: L5; body: L5; tip?: L5 }[] };
+
+export type CourseRule = { title: L5; body: L5; examples: string[]; exampleTr?: Partial<L5>[] };
+export type CourseDialogue = { title: L5; scene: L5; lines: ClipLine[]; lineTr?: Partial<L5>[]; questions: CourseChoice[] };
 
 export type LessonContent = {
   goals: Partial<Record<Lang, string[]>> & { en: string[] };
   words: CourseWord[];
+  phrases?: CoursePhrase[];
+  theory?: CourseTheory;
   /** lineTr[i] translates lines[i] (kept apart so `lines` stays what is voiced) */
-  dialogue: { title: L5; scene: L5; lines: ClipLine[]; lineTr?: Partial<L5>[]; questions: CourseChoice[] };
-  rule: { title: L5; body: L5; examples: string[]; exampleTr?: Partial<L5>[] };
+  dialogue: CourseDialogue;
+  /** a second, longer scene for more listening */
+  dialogue2?: CourseDialogue;
+  rule: CourseRule;
+  /** further grammar points after the main one */
+  rules?: CourseRule[];
   exercises: CourseExercise[];
   test: CourseChoice[];
 };
@@ -65,9 +87,12 @@ export function audioItems(c: LessonContent): AudioItem[] {
     out.push({ key: wordKey(w.w), kind: "text", text: w.w });
     out.push({ key: exampleKey(w.w), kind: "text", text: w.ex });
   }
+  (c.phrases ?? []).forEach((f, i) => out.push({ key: `f:${i}`, kind: "text", text: f.en }));
   out.push({ key: "d:main", kind: "dialogue", lines: c.dialogue.lines });
+  if (c.dialogue2) out.push({ key: "d:2", kind: "dialogue", lines: c.dialogue2.lines });
   c.rule.examples.forEach((t, i) => out.push({ key: `p:${i}`, kind: "text", text: t }));
-  c.exercises.forEach((x, i) => { if (x.type === "listen") out.push({ key: `x:${i}`, kind: "text", text: x.say }); });
+  (c.rules ?? []).forEach((r, k) => r.examples.forEach((t, i) => out.push({ key: `p${k + 1}:${i}`, kind: "text", text: t })));
+  c.exercises.forEach((x, i) => { if (x.type === "listen" || x.type === "type") out.push({ key: `x:${i}`, kind: "text", text: x.say }); });
   return out;
 }
 
@@ -79,9 +104,19 @@ export type WordView = {
 };
 export type ChoiceView = { q: string; options: string[]; correct: number; why?: string };
 export type ExerciseView =
-  | { type: "listen"; options: string[]; correct: number; prompt?: string; audio?: string; say: string }
+  | { type: "listen"; options: string[]; correct: number; prompt?: string; audio?: string; say: string; why?: string }
   | { type: "gap"; q: string; options: string[]; correct: number; why?: string }
-  | { type: "order"; words: string[]; answer: string; hint?: string };
+  | { type: "order"; words: string[]; answer: string; hint?: string }
+  | { type: "match"; pairs: { en: string; tr: string }[] }
+  | { type: "pick"; q: string; options: string[]; correct: number; why?: string }
+  | { type: "type"; say: string; answer: string; alts: string[]; audio?: string; why?: string };
+
+export type DialogueView = {
+  title: string; scene: string; audio?: string;
+  lines: { speaker: string; text: string; tr?: string }[];
+  questions: ChoiceView[];
+};
+export type RuleView = { title: string; body: string; examples: { text: string; audio?: string; tr?: string }[] };
 
 export type LessonView = {
   slug: string;
@@ -94,12 +129,12 @@ export type LessonView = {
   summary: string;
   goals: string[];
   words: WordView[];
-  dialogue: {
-    title: string; scene: string; audio?: string;
-    lines: { speaker: string; text: string; tr?: string }[];
-    questions: ChoiceView[];
-  };
-  rule: { title: string; body: string; examples: { text: string; audio?: string; tr?: string }[] };
+  phrases: { en: string; tr?: string; note?: string; audio?: string }[];
+  theory?: { title: string; sections: { h: string; body: string; tip?: string }[] };
+  dialogue: DialogueView;
+  dialogue2?: DialogueView;
+  rule: RuleView;
+  rules: RuleView[];
   exercises: ExerciseView[];
   test: ChoiceView[];
 };
@@ -115,6 +150,18 @@ export function localizeLesson(
   // and no English stand-in where a language is missing.
   const tr = (v?: Partial<L5>) => (lang === "en" || !v ? undefined : v[lang as keyof L5] || undefined);
   const choice = (x: CourseChoice): ChoiceView => ({ q: x.q, options: x.options, correct: x.correct, why: x.why ? pick(x.why, lang) : undefined });
+  const dialogueView = (d: CourseDialogue, audio?: string): DialogueView => ({
+    title: pick(d.title, lang),
+    scene: pick(d.scene, lang),
+    audio,
+    lines: d.lines.map((l, i) => ({ speaker: l.speaker, text: l.text, tr: tr(d.lineTr?.[i]) })),
+    questions: d.questions.map(choice),
+  });
+  const ruleView = (r: CourseRule, key: string): RuleView => ({
+    title: pick(r.title, lang),
+    body: pick(r.body, lang),
+    examples: r.examples.map((t, i) => ({ text: t, audio: a[`${key}:${i}`], tr: tr(r.exampleTr?.[i]) })),
+  });
   return {
     slug: row.slug,
     free: row.free ?? false,
@@ -130,21 +177,22 @@ export function localizeLesson(
       forms: w.forms ?? [w.w.toLowerCase()],
       audio: a[wordKey(w.w)], exAudio: a[exampleKey(w.w)],
     })),
-    dialogue: {
-      title: pick(c.dialogue.title, lang),
-      scene: pick(c.dialogue.scene, lang),
-      audio: a["d:main"],
-      lines: c.dialogue.lines.map((l, i) => ({ speaker: l.speaker, text: l.text, tr: tr(c.dialogue.lineTr?.[i]) })),
-      questions: c.dialogue.questions.map(choice),
-    },
-    rule: {
-      title: pick(c.rule.title, lang),
-      body: pick(c.rule.body, lang),
-      examples: c.rule.examples.map((t, i) => ({ text: t, audio: a[`p:${i}`], tr: tr(c.rule.exampleTr?.[i]) })),
-    },
+    phrases: (c.phrases ?? []).map((f, i) => ({ en: f.en, tr: tr(f.tr), note: f.note ? pick(f.note, lang) : undefined, audio: a[`f:${i}`] })),
+    theory: c.theory ? {
+      title: pick(c.theory.title, lang),
+      sections: c.theory.sections.map((x) => ({ h: pick(x.h, lang), body: pick(x.body, lang), tip: x.tip ? pick(x.tip, lang) : undefined })),
+    } : undefined,
+    dialogue: dialogueView(c.dialogue, a["d:main"]),
+    dialogue2: c.dialogue2 ? dialogueView(c.dialogue2, a["d:2"]) : undefined,
+    rule: ruleView(c.rule, "p"),
+    rules: (c.rules ?? []).map((r, k) => ruleView(r, `p${k + 1}`)),
     exercises: c.exercises.map((x, i): ExerciseView => {
-      if (x.type === "listen") return { type: "listen", options: x.options, correct: x.correct, prompt: x.prompt ? pick(x.prompt, lang) : undefined, audio: a[`x:${i}`], say: x.say };
-      if (x.type === "gap") return { type: "gap", q: x.q, options: x.options, correct: x.correct, why: x.why ? pick(x.why, lang) : undefined };
+      const why = "why" in x && x.why ? pick(x.why, lang) : undefined;
+      if (x.type === "listen") return { type: "listen", options: x.options, correct: x.correct, prompt: x.prompt ? pick(x.prompt, lang) : undefined, audio: a[`x:${i}`], say: x.say, why };
+      if (x.type === "gap") return { type: "gap", q: x.q, options: x.options, correct: x.correct, why };
+      if (x.type === "match") return { type: "match", pairs: x.pairs.map((p) => ({ en: p.en, tr: pick(p.tr, lang) })) };
+      if (x.type === "pick") return { type: "pick", q: pick(x.q, lang), options: x.options, correct: x.correct, why };
+      if (x.type === "type") return { type: "type", say: x.say, answer: x.answer, alts: x.alts ?? [], audio: a[`x:${i}`], why };
       return { type: "order", words: x.words, answer: x.answer, hint: x.hint ? pick(x.hint, lang) : undefined };
     }),
     test: c.test.map(choice),
