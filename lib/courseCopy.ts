@@ -20,6 +20,17 @@ export type CourseCopy = {
   // lesson
   back: string;
   steps: [string, string, string, string, string];
+  stepPhrases: string;
+  stepTheory: string;
+  phrasesIntro: string;
+  theoryIntro: string;
+  tip: string;
+  matchPrompt: string;
+  pickPrompt: string;
+  typePrompt: string;
+  typePlaceholder: string;
+  moreListening: string;
+  moreGrammar: string;
   next: string;
   prev: string;
   goalsTitle: string;
@@ -94,6 +105,17 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     note: "A SeaJobs.pro study course. It is not the official Marlins test or a Marlins product, and it gives no certificate.",
     back: "Course",
     steps: ["Words", "Listening", "Grammar", "Practice", "Test"],
+    stepPhrases: 'Phrases',
+    stepTheory: 'Theory',
+    phrasesIntro: 'Learn these whole: this is how they are said on board. Tap to listen.',
+    theoryIntro: 'What you need to know on board — read it before the dialogue.',
+    tip: 'On board',
+    matchPrompt: 'Match each English word with its meaning',
+    pickPrompt: 'How do you say it in English?',
+    typePrompt: 'Listen and type what you hear',
+    typePlaceholder: 'Type here…',
+    moreListening: 'One more scene',
+    moreGrammar: 'One more rule',
     next: "Next",
     prev: "Back",
     goalsTitle: "In this lesson you will",
@@ -166,6 +188,17 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     note: "Учебный курс SeaJobs.pro. Это не официальный тест Marlins и не продукт Marlins, сертификата он не даёт.",
     back: "Курс",
     steps: ["Слова", "Аудирование", "Грамматика", "Практика", "Тест"],
+    stepPhrases: 'Фразы',
+    stepTheory: 'Теория',
+    phrasesIntro: 'Учите целиком — так говорят на борту. Нажмите, чтобы послушать.',
+    theoryIntro: 'Что нужно знать на борту — прочитайте перед диалогом.',
+    tip: 'На практике',
+    matchPrompt: 'Соедините английское слово с его значением',
+    pickPrompt: 'Как это сказать по-английски?',
+    typePrompt: 'Послушайте и напишите, что услышали',
+    typePlaceholder: 'Пишите здесь…',
+    moreListening: 'Ещё одна сцена',
+    moreGrammar: 'Ещё одно правило',
     next: "Дальше",
     prev: "Назад",
     goalsTitle: "На этом уроке вы",
@@ -238,6 +271,17 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     note: "Навчальний курс SeaJobs.pro. Це не офіційний тест Marlins і не продукт Marlins, сертифіката він не дає.",
     back: "Курс",
     steps: ["Слова", "Аудіювання", "Граматика", "Практика", "Тест"],
+    stepPhrases: 'Фрази',
+    stepTheory: 'Теорія',
+    phrasesIntro: 'Вчіть цілком — так говорять на борту. Натисніть, щоб послухати.',
+    theoryIntro: 'Що треба знати на борту — прочитайте перед діалогом.',
+    tip: 'На практиці',
+    matchPrompt: "З'єднайте англійське слово з його значенням",
+    pickPrompt: 'Як це сказати англійською?',
+    typePrompt: 'Послухайте й напишіть, що почули',
+    typePlaceholder: 'Пишіть тут…',
+    moreListening: 'Ще одна сцена',
+    moreGrammar: 'Ще одне правило',
     next: "Далі",
     prev: "Назад",
     goalsTitle: "На цьому уроці ви",
@@ -310,6 +354,17 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     note: "Kurs SeaJobs.pro do nauki. To nie jest oficjalny test Marlins ani produkt Marlins i nie daje certyfikatu.",
     back: "Kurs",
     steps: ["Słowa", "Słuchanie", "Gramatyka", "Ćwiczenia", "Test"],
+    stepPhrases: 'Zwroty',
+    stepTheory: 'Teoria',
+    phrasesIntro: 'Ucz się ich w całości — tak mówi się na statku. Dotknij, aby posłuchać.',
+    theoryIntro: 'Co trzeba wiedzieć na statku — przeczytaj przed dialogiem.',
+    tip: 'W praktyce',
+    matchPrompt: 'Połącz angielskie słowo z jego znaczeniem',
+    pickPrompt: 'Jak to powiedzieć po angielsku?',
+    typePrompt: 'Posłuchaj i wpisz, co usłyszałeś',
+    typePlaceholder: 'Wpisz tutaj…',
+    moreListening: 'Jeszcze jedna scena',
+    moreGrammar: 'Jeszcze jedna zasada',
     next: "Dalej",
     prev: "Wstecz",
     goalsTitle: "Na tej lekcji",
@@ -382,6 +437,17 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     note: "Un curs de studiu SeaJobs.pro. Nu este testul oficial Marlins și nici un produs Marlins și nu oferă certificat.",
     back: "Curs",
     steps: ["Cuvinte", "Ascultare", "Gramatică", "Exerciții", "Test"],
+    stepPhrases: 'Expresii',
+    stepTheory: 'Teorie',
+    phrasesIntro: 'Învățați-le întregi — așa se spun la bord. Atingeți pentru a asculta.',
+    theoryIntro: 'Ce trebuie să știți la bord — citiți înainte de dialog.',
+    tip: 'În practică',
+    matchPrompt: 'Potriviți fiecare cuvânt englezesc cu sensul lui',
+    pickPrompt: 'Cum se spune în engleză?',
+    typePrompt: 'Ascultați și scrieți ce auziți',
+    typePlaceholder: 'Scrieți aici…',
+    moreListening: 'Încă o scenă',
+    moreGrammar: 'Încă o regulă',
     next: "Înainte",
     prev: "Înapoi",
     goalsTitle: "În această lecție veți",
