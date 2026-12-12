@@ -3,6 +3,8 @@
  "module": 2,
  "position": 1,
  "free": false,
+ "track": "common",
+ "audience": "all",
  "title": {
   "en": "Numbers by ear: courses, times, positions and speed",
   "ru": "Числа на слух: курс, время, координаты и скорость",

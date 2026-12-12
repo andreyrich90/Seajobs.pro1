@@ -3,6 +3,8 @@
  "module": 3,
  "position": 1,
  "free": false,
+ "track": "deck",
+ "audience": "all",
  "title": {
   "en": "The pilot on board: helm and engine orders",
   "ru": "Лоцман на борту: команды на руль и в машину",

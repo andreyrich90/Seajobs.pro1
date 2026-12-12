@@ -70,14 +70,14 @@ export async function GET(req: Request) {
   if (db instanceof NextResponse) return db;
   const { data, error } = await db
     .from("course_lessons")
-    .select("id, slug, module, position, free, status, title, content, audio, voice_error, updated_at")
+    .select("id, slug, module, position, free, track, audience, status, title, content, audio, voice_error, updated_at")
     .order("module").order("position");
   if (error) return NextResponse.json({ ok: false, error: error.message, unavailable: true });
   const lessons = (data ?? []).map((l: any) => {
     const items = audioItems(l.content as LessonContent);
     const have = items.filter((i) => l.audio?.[i.key]).length;
     return {
-      id: l.id, slug: l.slug, module: l.module, position: l.position, free: l.free, status: l.status,
+      id: l.id, slug: l.slug, module: l.module, position: l.position, free: l.free, track: l.track, audience: l.audience, status: l.status,
       title: l.title?.en ?? l.slug, audioDone: have, audioTotal: items.length,
       dialogue: l.audio?.["d:main"] ?? null, voiceError: l.voice_error, updatedAt: l.updated_at,
     };

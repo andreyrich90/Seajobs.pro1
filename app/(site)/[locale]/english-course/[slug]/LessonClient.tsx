@@ -12,6 +12,7 @@ import { supabase } from "@/lib/supabase/client";
 import type { Lang } from "@/lib/langs";
 import type { CourseCopy } from "@/lib/courseCopy";
 import type { ChoiceView, ExerciseView, LessonView, WordView } from "@/lib/course";
+import { trackLine } from "@/lib/coursePlan";
 
 // One lesson of the maritime English course, in five steps: words, listening,
 // grammar, practice, test. Every English word on the page can be tapped: a
@@ -395,7 +396,7 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
           <Link href="/english-course" className="inline-flex items-center gap-1 text-sm text-mist hover:text-foam">
             <ChevronLeft size={15} /> {c.back}
           </Link>
-          <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-brassInk">{c.module} {lesson.module} · {c.lesson} {lesson.position} · {lesson.free ? c.free : c.paid}</p>
+          <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-brassInk">{trackLine(lesson.track, lesson.audience, locale)} · {lesson.free ? c.free : c.paid}</p>
           <h1 className="mt-1 font-display text-2xl font-bold text-white sm:text-3xl">{lesson.title}</h1>
 
           {/* steps */}

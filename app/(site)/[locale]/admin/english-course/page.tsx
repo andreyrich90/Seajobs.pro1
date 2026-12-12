@@ -3,13 +3,14 @@
 import { useCallback, useEffect, useState } from "react";
 import { BookOpen, Headphones, RefreshCw, BarChart3, ExternalLink } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
+import { trackLine } from "@/lib/coursePlan";
 
 // /admin/english-course — the maritime English course (lib/course.ts,
 // api/admin/english-course): each lesson's audio (ElevenLabs, voiced here) and
 // how many people start, finish and ask for the next lessons.
 
 type Lesson = {
-  id: string; slug: string; module: number; position: number; free: boolean; status: "live" | "draft";
+  id: string; slug: string; module: number; position: number; free: boolean; track: string; audience: string; status: "live" | "draft";
   title: string; audioDone: number; audioTotal: number; dialogue: string | null; voiceError: string | null;
 };
 type Agg = { started: number; signedIn: number; finished: number; avgPct: number | null; more: number; byLang: [string, number][]; bySource: [string, number][] };
@@ -105,7 +106,7 @@ export default function AdminEnglishCourse() {
           <div key={l.id} className="rounded-xl border border-white/10 bg-card p-4">
             <div className="flex flex-wrap items-start justify-between gap-3">
               <div>
-                <p className="text-xs text-mist">Модуль {l.module} · урок {l.position} · {l.free ? "бесплатный" : "по подписке"} · {l.status === "live" ? "опубликован" : "черновик"}</p>
+                <p className="text-xs text-mist">{trackLine(l.track, l.audience, "ru")} · {l.free ? "бесплатный" : "по подписке"} · {l.status === "live" ? "опубликован" : "черновик"}</p>
                 <p className="font-semibold text-white">{l.title}</p>
                 <p className="mt-1 flex items-center gap-1.5 text-sm text-foam">
                   <Headphones size={14} className="text-brassInk" /> Звук: {l.audioDone} из {l.audioTotal}
