@@ -13,38 +13,43 @@
   "ro": "Numere după ureche: drum, oră, poziție și viteză"
  },
  "summary": {
-  "en": "A VTS call full of figures, the SMCP way to say them, and the fifteen-or-fifty trap.",
-  "ru": "Переговоры с VTS, полные цифр, правила SMCP, как их говорить, и ловушка «fifteen или fifty».",
-  "ua": "Переговори з VTS, повні цифр, правила SMCP, як їх казати, і пастка «fifteen чи fifty».",
-  "pl": "Rozmowa z VTS pełna liczb, zasady SMCP ich wymawiania i pułapka „fifteen czy fifty”.",
-  "ro": "O convorbire cu VTS plină de cifre, regulile SMCP pentru rostirea lor și capcana „fifteen sau fifty”."
+  "en": "Two VHF calls: position, course, speed, ETA and draught, then traffic by bearing and distance and a correction — figures the SMCP way and the procedure words that carry them.",
+  "ru": "Два переговора по УКВ: место, курс, скорость, ETA и осадка, затем движение пеленгом и дистанцией и поправка — цифры по SMCP и процедурные слова.",
+  "ua": "Дві перемовини по УКХ: місце, курс, швидкість, ETA й осадка, потім рух пеленгом і дистанцією та поправка — цифри за SMCP і процедурні слова.",
+  "pl": "Dwie rozmowy UKF: pozycja, kurs, prędkość, ETA i zanurzenie, potem ruch namiarem i odległością i poprawka — liczby według SMCP i słowa proceduralne.",
+  "ro": "Două apeluri VHF: poziție, drum, viteză, ETA și pescaj, apoi traficul prin relevment și distanță și o corecție — cifrele după SMCP și cuvintele de procedură."
  },
  "content": {
   "goals": {
    "en": [
-    "learn 12 words for numbers, times and positions",
-    "catch a VTS call by ear: position, course, speed, times",
-    "say any number on the radio the SMCP way"
+    "learn 24 words and 12 phrases for figures on the radio: ETA, draught, nautical mile, roger, over, out, correction…",
+    "know the SMCP rules for courses, bearings, positions, times and units, and how a radio call runs",
+    "catch positions, courses, times and a correction by ear in two VHF calls",
+    "say figures digit by digit and use the procedure words correctly"
    ],
    "ru": [
-    "выучите 12 слов для чисел, времени и координат",
-    "поймёте на слух переговоры с VTS: место, курс, скорость, время",
-    "научитесь говорить любые числа по радио по правилам SMCP"
+    "выучите 24 слова и 12 фраз для цифр по радио: ETA, draught, nautical mile, roger, over, out, correction…",
+    "узнаете правила SMCP для курсов, пеленгов, координат, времени и единиц и как идёт радиообмен",
+    "на слух поймаете координаты, курсы, время и поправку в двух переговорах по УКВ",
+    "научитесь говорить цифры по одной и правильно пользоваться процедурными словами"
    ],
    "ua": [
-    "вивчите 12 слів для чисел, часу й координат",
-    "зрозумієте на слух переговори з VTS: місце, курс, швидкість, час",
-    "навчитеся казати будь-які числа по радіо за правилами SMCP"
+    "вивчите 24 слова й 12 фраз для цифр по радіо: ETA, draught, nautical mile, roger, over, out, correction…",
+    "дізнаєтеся правила SMCP для курсів, пеленгів, координат, часу й одиниць і як іде радіообмін",
+    "на слух упіймаєте координати, курси, час і поправку у двох перемовинах по УКХ",
+    "навчитеся казати цифри по одній і правильно користуватися процедурними словами"
    ],
    "pl": [
-    "poznasz 12 słów do liczb, czasu i pozycji",
-    "zrozumiesz ze słuchu rozmowę z VTS: pozycja, kurs, prędkość, czas",
-    "nauczysz się mówić liczby przez radio według SMCP"
+    "poznasz 24 słowa i 12 zwrotów do liczb w radiu: ETA, draught, nautical mile, roger, over, out, correction…",
+    "poznasz zasady SMCP dla kursów, namiarów, pozycji, czasu i jednostek oraz przebieg rozmowy radiowej",
+    "wyłapiesz ze słuchu pozycje, kursy, godziny i poprawkę w dwóch rozmowach UKF",
+    "nauczysz się mówić liczby cyfra po cyfrze i poprawnie używać słów proceduralnych"
    ],
    "ro": [
-    "învățați 12 cuvinte pentru numere, ore și poziții",
-    "înțelegeți după ureche o convorbire cu VTS: poziție, drum, viteză, ore",
-    "rostiți orice număr la radio după regulile SMCP"
+    "învățați 24 de cuvinte și 12 expresii pentru cifrele la radio: ETA, draught, nautical mile, roger, over, out, correction…",
+    "aflați regulile SMCP pentru drumuri, relevmente, poziții, ore și unități și cum decurge un apel radio",
+    "prindeți după ureche poziții, drumuri, ore și o corecție în două convorbiri VHF",
+    "spuneți cifrele una câte una și folosiți corect cuvintele de procedură"
    ]
   },
   "words": [
@@ -322,6 +327,273 @@
      "pl": "Przejdź na kanał UKF czternaście.",
      "ro": "Treceți pe canalul VHF paisprezece."
     }
+   },
+   {
+    "w": "ETA",
+    "ipa": "/ˌiː tiː ˈeɪ/",
+    "cyr": "и ти эй",
+    "tr": {
+     "en": "estimated time of arrival",
+     "ru": "расчётное время прибытия",
+     "ua": "розрахунковий час прибуття",
+     "pl": "przewidywany czas przybycia",
+     "ro": "ora estimată de sosire"
+    },
+    "ex": "My ETA at the pilot station is one-four-three-zero hours.",
+    "forms": [
+     "eta"
+    ],
+    "exTr": {
+     "ru": "Расчётное время прибытия к лоцманской станции — 14:30.",
+     "ua": "Розрахунковий час прибуття до лоцманської станції — 14:30.",
+     "pl": "Przewidywany czas przybycia do stacji pilotowej to 14:30.",
+     "ro": "Ora estimată de sosire la stația de pilotaj e 14:30."
+    }
+   },
+   {
+    "w": "draught",
+    "ipa": "/drɑːft/",
+    "cyr": "дра:фт",
+    "tr": {
+     "en": "how deep the ship is in the water",
+     "ru": "осадка",
+     "ua": "осадка",
+     "pl": "zanurzenie",
+     "ro": "pescaj"
+    },
+    "ex": "My maximum draught is nine decimal six metres.",
+    "forms": [
+     "draught",
+     "draft"
+    ],
+    "exTr": {
+     "ru": "Моя максимальная осадка — девять и шесть десятых метра.",
+     "ua": "Моя максимальна осадка — дев'ять і шість десятих метра.",
+     "pl": "Moje maksymalne zanurzenie to dziewięć przecinek sześć metra.",
+     "ro": "Pescajul meu maxim e nouă virgulă șase metri."
+    }
+   },
+   {
+    "w": "minutes",
+    "ipa": "/ˈmɪnɪts/",
+    "cyr": "ми́нитс",
+    "tr": {
+     "en": "parts of a degree in a position (60 in one degree); also of time",
+     "ru": "минуты (дуги в координатах; времени)",
+     "ua": "хвилини (дуги в координатах; часу)",
+     "pl": "minuty (kątowe w pozycji; czasu)",
+     "ro": "minute (de arc în poziție; de timp)"
+    },
+    "ex": "Two-four decimal five minutes north.",
+    "forms": [
+     "minutes",
+     "minute"
+    ],
+    "exTr": {
+     "ru": "Двадцать четыре и пять десятых минуты северной.",
+     "ua": "Двадцять чотири й п'ять десятих хвилини північної.",
+     "pl": "Dwadzieścia cztery przecinek pięć minuty północnej.",
+     "ro": "Douăzeci și patru virgulă cinci minute nord."
+    }
+   },
+   {
+    "w": "nautical mile",
+    "ipa": "/ˈnɔːtɪkl maɪl/",
+    "cyr": "но́:тикл майл",
+    "tr": {
+     "en": "1,852 metres; one minute of latitude",
+     "ru": "морская миля (1852 м)",
+     "ua": "морська миля (1852 м)",
+     "pl": "mila morska (1852 m)",
+     "ro": "milă marină (1852 m)"
+    },
+    "ex": "Distance one decimal two nautical miles.",
+    "forms": [
+     "mile",
+     "miles",
+     "nautical"
+    ],
+    "exTr": {
+     "ru": "Дистанция одна и две десятых мили.",
+     "ua": "Дистанція одна й дві десятих милі.",
+     "pl": "Odległość jedna przecinek dwie mili.",
+     "ro": "Distanța unu virgulă două mile marine."
+    }
+   },
+   {
+    "w": "position",
+    "ipa": "/pəˈzɪʃn/",
+    "cyr": "пэзи́шн",
+    "tr": {
+     "en": "where the ship is",
+     "ru": "место (координаты) судна",
+     "ua": "місце (координати) судна",
+     "pl": "pozycja statku",
+     "ro": "poziția navei"
+    },
+    "ex": "Report your position, course and speed.",
+    "forms": [
+     "position",
+     "positions"
+    ],
+    "exTr": {
+     "ru": "Сообщите ваше место, курс и скорость.",
+     "ua": "Повідомте ваше місце, курс і швидкість.",
+     "pl": "Podaj pozycję, kurs i prędkość.",
+     "ro": "Raportați poziția, drumul și viteza."
+    }
+   },
+   {
+    "w": "roger",
+    "ipa": "/ˈrɒdʒə/",
+    "cyr": "ро́джэ",
+    "tr": {
+     "en": "on the radio: I have received your message",
+     "ru": "понял (принял сообщение)",
+     "ua": "зрозумів (прийняв повідомлення)",
+     "pl": "zrozumiałem (odebrałem)",
+     "ro": "recepționat"
+    },
+    "ex": "Roger, nine decimal six metres.",
+    "forms": [
+     "roger"
+    ],
+    "exTr": {
+     "ru": "Понял, девять и шесть десятых метра.",
+     "ua": "Зрозумів, дев'ять і шість десятих метра.",
+     "pl": "Zrozumiałem, dziewięć przecinek sześć metra.",
+     "ro": "Recepționat, nouă virgulă șase metri."
+    }
+   },
+   {
+    "w": "over",
+    "ipa": "/ˈəʊvə/",
+    "cyr": "о́увэ",
+    "tr": {
+     "en": "on the radio: I have finished, please answer",
+     "ru": "приём (жду ответа)",
+     "ua": "прийом (чекаю відповіді)",
+     "pl": "odbiór (czekam na odpowiedź)",
+     "ro": "recepție (aștept răspuns)"
+    },
+    "ex": "Ocean Star, this is Harbour Control. Over.",
+    "forms": [
+     "over"
+    ],
+    "exTr": {
+     "ru": "«Ocean Star», я Harbour Control. Приём.",
+     "ua": "«Ocean Star», я Harbour Control. Прийом.",
+     "pl": "„Ocean Star”, tu Harbour Control. Odbiór.",
+     "ro": "„Ocean Star”, aici Harbour Control. Recepție."
+    }
+   },
+   {
+    "w": "out",
+    "ipa": "/aʊt/",
+    "cyr": "аут",
+    "tr": {
+     "en": "on the radio: the conversation is finished, no answer needed",
+     "ru": "конец связи",
+     "ua": "кінець зв'язку",
+     "pl": "koniec (bez odpowiedzi)",
+     "ro": "terminat (fără răspuns)"
+    },
+    "ex": "Harbour Control out.",
+    "forms": [
+     "out"
+    ],
+    "exTr": {
+     "ru": "Harbour Control, конец связи.",
+     "ua": "Harbour Control, кінець зв'язку.",
+     "pl": "Harbour Control, koniec.",
+     "ro": "Harbour Control, terminat."
+    }
+   },
+   {
+    "w": "correction",
+    "ipa": "/kəˈrekʃn/",
+    "cyr": "кэрэ́кшн",
+    "tr": {
+     "en": "on the radio: I made a mistake, the right figure follows",
+     "ru": "поправка (исправляю ошибку)",
+     "ua": "поправка (виправляю помилку)",
+     "pl": "poprawka (poprawiam błąd)",
+     "ro": "corecție (corectez greșeala)"
+    },
+    "ex": "One-five-zero-zero hours, correction, one-five-one-five hours.",
+    "forms": [
+     "correction"
+    ],
+    "exTr": {
+     "ru": "В 15:00, поправка, в 15:15.",
+     "ua": "О 15:00, поправка, о 15:15.",
+     "pl": "O 15:00, poprawka, o 15:15.",
+     "ro": "La 15:00, corecție, la 15:15."
+    }
+   },
+   {
+    "w": "say again",
+    "ipa": "/ˌseɪ əˈɡen/",
+    "cyr": "сэй эгэ́н",
+    "tr": {
+     "en": "on the radio: please repeat",
+     "ru": "повторите",
+     "ua": "повторіть",
+     "pl": "powtórz",
+     "ro": "repetați"
+    },
+    "ex": "Say again the pilot boarding time.",
+    "forms": [
+     "say"
+    ],
+    "exTr": {
+     "ru": "Повторите время посадки лоцмана.",
+     "ua": "Повторіть час посадки лоцмана.",
+     "pl": "Powtórz czas wejścia pilota.",
+     "ro": "Repetați ora de îmbarcare a pilotului."
+    }
+   },
+   {
+    "w": "VTS",
+    "ipa": "/ˌviː tiː ˈes/",
+    "cyr": "ви ти эс",
+    "tr": {
+     "en": "Vessel Traffic Service: the shore station that watches and guides traffic",
+     "ru": "СУДС — служба управления движением судов",
+     "ua": "СКРС — служба керування рухом суден",
+     "pl": "VTS — służba kontroli ruchu statków",
+     "ro": "VTS — serviciul de trafic naval"
+    },
+    "ex": "Delta VTS, this is Ocean Star.",
+    "forms": [
+     "vts"
+    ],
+    "exTr": {
+     "ru": "Delta VTS, я «Ocean Star».",
+     "ua": "Delta VTS, я «Ocean Star».",
+     "pl": "Delta VTS, tu „Ocean Star”.",
+     "ro": "Delta VTS, aici „Ocean Star”."
+    }
+   },
+   {
+    "w": "call sign",
+    "ipa": "/ˈkɔːl saɪn/",
+    "cyr": "ко:л сайн",
+    "tr": {
+     "en": "the ship's radio identity, letters and figures",
+     "ru": "позывной",
+     "ua": "позивний",
+     "pl": "sygnał wywoławczy",
+     "ro": "indicativ de apel"
+    },
+    "ex": "Our call sign is nine-hotel-alpha-bravo-four.",
+    "forms": [],
+    "exTr": {
+     "ru": "Наш позывной — 9HAB4.",
+     "ua": "Наш позивний — 9HAB4.",
+     "pl": "Nasz sygnał wywoławczy to 9HAB4.",
+     "ro": "Indicativul nostru e 9HAB4."
+    }
    }
   ],
   "dialogue": {
@@ -484,7 +756,14 @@
       "15° 24.5′ N",
       "51° 24.5′ N"
      ],
-     "correct": 3
+     "correct": 3,
+     "why": {
+      "en": "\"Five-one degrees, two-four decimal five minutes north\": 51° 24.5' N.",
+      "ru": "«Five-one degrees, two-four decimal five minutes north» — 51° 24,5' N.",
+      "ua": "«Five-one degrees, two-four decimal five minutes north» — 51° 24,5' N.",
+      "pl": "„Five-one degrees, two-four decimal five minutes north” — 51° 24,5' N.",
+      "ro": "„Five-one degrees, two-four decimal five minutes north” — 51° 24,5' N."
+     }
     },
     {
      "q": "What is the ship's course?",
@@ -494,7 +773,14 @@
       "045°",
       "145°"
      ],
-     "correct": 2
+     "correct": 2,
+     "why": {
+      "en": "\"Course zero-four-five degrees\": 045°.",
+      "ru": "«Course zero-four-five degrees» — 045°.",
+      "ua": "«Course zero-four-five degrees» — 045°.",
+      "pl": "„Course zero-four-five degrees” — 045°.",
+      "ro": "„Course zero-four-five degrees” — 045°."
+     }
     },
     {
      "q": "What is the ship's speed?",
@@ -504,7 +790,14 @@
       "12 knots",
       "2 knots"
      ],
-     "correct": 2
+     "correct": 2,
+     "why": {
+      "en": "\"Speed one-two knots\": 12 knots.",
+      "ru": "«Speed one-two knots» — 12 узлов.",
+      "ua": "«Speed one-two knots» — 12 вузлів.",
+      "pl": "„Speed one-two knots” — 12 węzłów.",
+      "ro": "„Speed one-two knots” — 12 noduri."
+     }
     },
     {
      "q": "What is the ETA at the pilot station?",
@@ -514,7 +807,14 @@
       "14:30",
       "14:45"
      ],
-     "correct": 2
+     "correct": 2,
+     "why": {
+      "en": "\"One-four-three-zero hours local time\": 14:30.",
+      "ru": "«One-four-three-zero hours» — 14:30.",
+      "ua": "«One-four-three-zero hours» — 14:30.",
+      "pl": "„One-four-three-zero hours” — 14:30.",
+      "ro": "„One-four-three-zero hours” — 14:30."
+     }
     },
     {
      "q": "When will the pilot board?",
@@ -524,7 +824,14 @@
       "14:54",
       "14:45"
      ],
-     "correct": 3
+     "correct": 3,
+     "why": {
+      "en": "\"One-four-four-five hours\": 14:45, fifteen minutes after the ETA.",
+      "ru": "«One-four-four-five hours» — 14:45, через пятнадцать минут после ETA.",
+      "ua": "«One-four-four-five hours» — 14:45, за п'ятнадцять хвилин після ETA.",
+      "pl": "„One-four-four-five hours” — 14:45, piętnaście minut po ETA.",
+      "ro": "„One-four-four-five hours” — 14:45, la cincisprezece minute după ETA."
+     }
     },
     {
      "q": "What is the maximum draught?",
@@ -534,7 +841,14 @@
       "9.16 m",
       "96 m"
      ],
-     "correct": 0
+     "correct": 0,
+     "why": {
+      "en": "\"Nine decimal six metres\": 9.6 m.",
+      "ru": "«Nine decimal six metres» — 9,6 м.",
+      "ua": "«Nine decimal six metres» — 9,6 м.",
+      "pl": "„Nine decimal six metres” — 9,6 m.",
+      "ro": "„Nine decimal six metres” — 9,6 m."
+     }
     }
    ]
   },
@@ -685,6 +999,242 @@
     }
    },
    {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "knots",
+      "tr": {
+       "en": "speed: nautical miles per hour",
+       "ru": "узлы (скорость)",
+       "ua": "вузли (швидкість)",
+       "pl": "węzły (prędkość)",
+       "ro": "noduri (viteză)"
+      }
+     },
+     {
+      "en": "cables",
+      "tr": {
+       "en": "a tenth of a nautical mile",
+       "ru": "кабельтовы (десятая мили)",
+       "ua": "кабельтови (десята частина милі)",
+       "pl": "kable (jedna dziesiąta mili)",
+       "ro": "cabluri (a zecea parte dintr-o milă)"
+      }
+     },
+     {
+      "en": "draught",
+      "tr": {
+       "en": "how deep the ship is in the water",
+       "ru": "осадка",
+       "ua": "осадка",
+       "pl": "zanurzenie",
+       "ro": "pescaj"
+      }
+     },
+     {
+      "en": "latitude",
+      "tr": {
+       "en": "how far north or south of the equator",
+       "ru": "широта",
+       "ua": "широта",
+       "pl": "szerokość geograficzna",
+       "ro": "latitudine"
+      }
+     },
+     {
+      "en": "channel",
+      "tr": {
+       "en": "a VHF radio frequency",
+       "ru": "канал (УКВ)",
+       "ua": "канал (УКХ)",
+       "pl": "kanał (UKF)",
+       "ro": "canal (VHF)"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "over",
+      "tr": {
+       "en": "on the radio: I have finished, please answer",
+       "ru": "приём (жду ответа)",
+       "ua": "прийом (чекаю відповіді)",
+       "pl": "odbiór (czekam na odpowiedź)",
+       "ro": "recepție (aștept răspuns)"
+      }
+     },
+     {
+      "en": "out",
+      "tr": {
+       "en": "on the radio: the conversation is finished, no answer needed",
+       "ru": "конец связи",
+       "ua": "кінець зв'язку",
+       "pl": "koniec (bez odpowiedzi)",
+       "ro": "terminat (fără răspuns)"
+      }
+     },
+     {
+      "en": "roger",
+      "tr": {
+       "en": "on the radio: I have received your message",
+       "ru": "понял (принял сообщение)",
+       "ua": "зрозумів (прийняв повідомлення)",
+       "pl": "zrozumiałem (odebrałem)",
+       "ro": "recepționat"
+      }
+     },
+     {
+      "en": "correction",
+      "tr": {
+       "en": "on the radio: I made a mistake, the right figure follows",
+       "ru": "поправка (исправляю ошибку)",
+       "ua": "поправка (виправляю помилку)",
+       "pl": "poprawka (poprawiam błąd)",
+       "ro": "corecție (corectez greșeala)"
+      }
+     },
+     {
+      "en": "say again",
+      "tr": {
+       "en": "on the radio: please repeat",
+       "ru": "повторите",
+       "ua": "повторіть",
+       "pl": "powtórz",
+       "ro": "repetați"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "Course one-three-five degrees.",
+    "answer": "135",
+    "alts": [
+     "135°",
+     "135 degrees",
+     "course 135",
+     "course 135 degrees"
+    ],
+    "why": {
+     "en": "Write the figures you hear: one-three-five is 135.",
+     "ru": "Запишите цифры: one-three-five — это 135.",
+     "ua": "Запишіть цифри: one-three-five — це 135.",
+     "pl": "Zapisz cyfry: one-three-five to 135.",
+     "ro": "Scrie cifrele: one-three-five e 135."
+    }
+   },
+   {
+    "type": "type",
+    "say": "E-T-A one-six-two-zero hours.",
+    "answer": "1620",
+    "alts": [
+     "16:20",
+     "1620 hours",
+     "eta 1620",
+     "16.20"
+    ],
+    "why": {
+     "en": "Four figures, 24-hour clock: 16:20.",
+     "ru": "Четыре цифры, 24-часовое время: 16:20.",
+     "ua": "Чотири цифри, 24-годинний час: 16:20.",
+     "pl": "Cztery cyfry, zegar 24-godzinny: 16:20.",
+     "ro": "Patru cifre, ceasul de 24 de ore: 16:20."
+    }
+   },
+   {
+    "type": "type",
+    "say": "Draught eight decimal four metres.",
+    "answer": "8.4",
+    "alts": [
+     "8,4",
+     "8.4 m",
+     "8.4 metres",
+     "8,4 m"
+    ],
+    "why": {
+     "en": "\"Decimal\" is the point: 8.4.",
+     "ru": "«Decimal» — это точка: 8,4.",
+     "ua": "«Decimal» — це крапка: 8,4.",
+     "pl": "„Decimal” to przecinek: 8,4.",
+     "ro": "„Decimal” e virgula: 8,4."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Say the course 090° the SMCP way",
+     "ru": "Назовите курс 090° по SMCP",
+     "ua": "Назвіть курс 090° за SMCP",
+     "pl": "Podaj kurs 090° według SMCP",
+     "ro": "Spune drumul 090° după SMCP"
+    },
+    "options": [
+     "Course ninety degrees.",
+     "Course nine-zero.",
+     "Course nine-ty degrees.",
+     "Course zero-nine-zero degrees."
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Three digits, one at a time, and \"degrees\".",
+     "ru": "Три цифры по одной и «degrees».",
+     "ua": "Три цифри по одній і «degrees».",
+     "pl": "Trzy cyfry osobno i „degrees”.",
+     "ro": "Trei cifre, una câte una, și „degrees”."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "You made a mistake in a figure. Correct it",
+     "ru": "Вы ошиблись в цифре. Исправьте",
+     "ua": "Ви помилилися в цифрі. Виправте",
+     "pl": "Pomyliłeś się w liczbie. Popraw",
+     "ro": "Ai greșit o cifră. Corecteaz-o"
+    },
+    "options": [
+     "Sorry, no, wrong, one-four-four-five.",
+     "Correction: one-four-four-five hours.",
+     "Delete that, one-four-four-five.",
+     "Mistake. Again one-four-four-five."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The procedure word is \"correction\".",
+     "ru": "Процедурное слово — «correction».",
+     "ua": "Процедурне слово — «correction».",
+     "pl": "Słowo proceduralne to „correction”.",
+     "ro": "Cuvântul de procedură e „correction”."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "End the whole radio conversation",
+     "ru": "Завершите весь радиообмен",
+     "ua": "Завершіть увесь радіообмін",
+     "pl": "Zakończ całą rozmowę radiową",
+     "ro": "Încheie toată convorbirea radio"
+    },
+    "options": [
+     "Ocean Star over and out.",
+     "Ocean Star finish.",
+     "Ocean Star out.",
+     "Ocean Star goodbye over."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "\"Out\" ends the conversation; \"over\" asks for an answer — never both.",
+     "ru": "«Out» завершает разговор, «over» просит ответа — никогда вместе.",
+     "ua": "«Out» завершує розмову, «over» просить відповіді — ніколи разом.",
+     "pl": "„Out” kończy rozmowę, „over” prosi o odpowiedź — nigdy razem.",
+     "ro": "„Out” încheie convorbirea, „over” cere răspuns — niciodată împreună."
+    }
+   },
+   {
     "type": "gap",
     "q": "A ship's speed is measured in ___.",
     "options": [
@@ -739,6 +1289,24 @@
     }
    },
    {
+    "type": "gap",
+    "q": "A bearing in a position is given ___ the mark to the ship.",
+    "options": [
+     "by",
+     "at",
+     "to",
+     "from"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "\"Bearing two-seven-zero degrees from Breakwater Light.\"",
+     "ru": "«Bearing … from Breakwater Light» — от ориентира.",
+     "ua": "«Bearing … from Breakwater Light» — від орієнтира.",
+     "pl": "„Bearing … from Breakwater Light” — od znaku.",
+     "ro": "„Bearing … from Breakwater Light” — de la reper."
+    }
+   },
+   {
     "type": "order",
     "words": [
      "channel",
@@ -772,6 +1340,22 @@
      "ua": "Мій розрахунковий час прибуття 14:30.",
      "pl": "Mój ETA to 14:30.",
      "ro": "ETA-ul meu este 14:30."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the pilot boarding time",
+     "say again",
+     "over"
+    ],
+    "answer": "say again the pilot boarding time over",
+    "hint": {
+     "en": "Say again the pilot boarding time. Over.",
+     "ru": "Повторите время посадки лоцмана. Приём.",
+     "ua": "Повторіть час посадки лоцмана. Прийом.",
+     "pl": "Powtórz czas wejścia pilota. Odbiór.",
+     "ro": "Repetați ora de îmbarcare a pilotului. Recepție."
     }
    }
   ],
@@ -911,6 +1495,683 @@
      "pl": "„Decimal” to przecinek: 9,6.",
      "ro": "„Decimal” este virgula: 9,6."
     }
+   },
+   {
+    "q": "On the radio, which word ends the whole conversation?",
+    "options": [
+     "stand by",
+     "out",
+     "roger",
+     "over"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "\"Out\" — finished, no answer expected.",
+     "ru": "«Out» — конец, ответа не ждут.",
+     "ua": "«Out» — кінець, відповіді не чекають.",
+     "pl": "„Out” — koniec, bez odpowiedzi.",
+     "ro": "„Out” — gata, fără răspuns."
+    }
+   },
+   {
+    "q": "\"Roger\" means:",
+    "options": [
+     "Wait",
+     "I have received your message",
+     "I agree and will do it",
+     "Please repeat"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Received — nothing more.",
+     "ru": "Сообщение принято — и только.",
+     "ua": "Повідомлення прийнято — і лише.",
+     "pl": "Odebrane — nic więcej.",
+     "ro": "Recepționat — nimic mai mult."
+    }
+   },
+   {
+    "q": "One nautical mile is:",
+    "options": [
+     "1,852 metres",
+     "1,000 metres",
+     "185 metres",
+     "1,609 metres"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "1,852 m — one minute of latitude. 185 m is a cable.",
+     "ru": "1852 м — одна минута широты. 185 м — кабельтов.",
+     "ua": "1852 м — одна хвилина широти. 185 м — кабельтов.",
+     "pl": "1852 m — jedna minuta szerokości. 185 m to kabel.",
+     "ro": "1852 m — un minut de latitudine. 185 m e un cablu."
+    }
+   },
+   {
+    "q": "\"Bearing 270° from Breakwater Light\" means the ship is:",
+    "options": [
+     "north of the light",
+     "west of the light",
+     "east of the light",
+     "on the light"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A bearing from the mark: 270° points west.",
+     "ru": "Пеленг от ориентира: 270° — на запад.",
+     "ua": "Пеленг від орієнтира: 270° — на захід.",
+     "pl": "Namiar od znaku: 270° wskazuje zachód.",
+     "ro": "Relevment de la reper: 270° arată spre vest."
+    }
+   },
+   {
+    "q": "Which channel is used for distress, safety and calling?",
+    "options": [
+     "16",
+     "06",
+     "14",
+     "70"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "VHF channel 16. (Channel 70 is for DSC alerts, not voice.)",
+     "ru": "УКВ канал 16. (70-й — для ЦИВ, не для голоса.)",
+     "ua": "УКХ канал 16. (70-й — для ЦВВ, не для голосу.)",
+     "pl": "Kanał 16 UKF. (Kanał 70 służy DSC, nie mowie.)",
+     "ro": "Canalul VHF 16. (Canalul 70 e pentru DSC, nu pentru voce.)"
+    }
+   },
+   {
+    "q": "VTS: \"Pilot at one-five-zero-zero, correction, one-five-one-five.\" The pilot boards at:",
+    "options": [
+     "15:50",
+     "15:00",
+     "15:15",
+     "both times"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "After \"correction\" the new figure replaces the old one.",
+     "ru": "После «correction» новая цифра заменяет старую.",
+     "ua": "Після «correction» нова цифра замінює стару.",
+     "pl": "Po „correction” nowa liczba zastępuje starą.",
+     "ro": "După „correction” cifra nouă o înlocuiește pe cea veche."
+    }
+   },
+   {
+    "q": "In SMCP a course is true unless you add:",
+    "options": [
+     "over",
+     "magnetic",
+     "degrees",
+     "decimal"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Say \"magnetic\" for a magnetic figure; otherwise it is true.",
+     "ru": "Для магнитного курса скажите «magnetic»; иначе курс истинный.",
+     "ua": "Для магнітного курсу скажіть «magnetic»; інакше курс істинний.",
+     "pl": "Dla kursu magnetycznego powiedz „magnetic”; w przeciwnym razie jest rzeczywisty.",
+     "ro": "Pentru un drum magnetic spune „magnetic”; altfel e adevărat."
+    }
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Report your position, course and speed. Over.",
+    "tr": {
+     "ru": "Сообщите место, курс и скорость. Приём.",
+     "ua": "Повідомте місце, курс і швидкість. Прийом.",
+     "pl": "Podaj pozycję, kurs i prędkość. Odbiór.",
+     "ro": "Raportați poziția, drumul și viteza. Recepție."
+    }
+   },
+   {
+    "en": "My position: five-one degrees, two-four decimal five minutes north.",
+    "tr": {
+     "ru": "Моё место: пятьдесят один градус, двадцать четыре и пять десятых минуты северной.",
+     "ua": "Моє місце: п'ятдесят один градус, двадцять чотири й п'ять десятих хвилини північної.",
+     "pl": "Moja pozycja: pięćdziesiąt jeden stopni, dwadzieścia cztery przecinek pięć minuty północnej.",
+     "ro": "Poziția mea: cincizeci și unu de grade, douăzeci și patru virgulă cinci minute nord."
+    },
+    "note": {
+     "en": "Latitude first, with north or south; then longitude, with east or west.",
+     "ru": "Сначала широта с «north/south», потом долгота с «east/west».",
+     "ua": "Спочатку широта з «north/south», потім довгота з «east/west».",
+     "pl": "Najpierw szerokość z „north/south”, potem długość z „east/west”.",
+     "ro": "Întâi latitudinea cu „north/south”, apoi longitudinea cu „east/west”."
+    }
+   },
+   {
+    "en": "Course zero-four-five degrees.",
+    "tr": {
+     "ru": "Курс сорок пять градусов.",
+     "ua": "Курс сорок п'ять градусів.",
+     "pl": "Kurs czterdzieści pięć stopni.",
+     "ro": "Drum patruzeci și cinci de grade."
+    },
+    "note": {
+     "en": "Always three figures: zero-four-five, not forty-five.",
+     "ru": "Всегда три цифры: zero-four-five, а не forty-five.",
+     "ua": "Завжди три цифри: zero-four-five, а не forty-five.",
+     "pl": "Zawsze trzy cyfry: zero-four-five, nie forty-five.",
+     "ro": "Mereu trei cifre: zero-four-five, nu forty-five."
+    }
+   },
+   {
+    "en": "Speed one-two knots.",
+    "tr": {
+     "ru": "Скорость двенадцать узлов.",
+     "ua": "Швидкість дванадцять вузлів.",
+     "pl": "Prędkość dwanaście węzłów.",
+     "ro": "Viteza doisprezece noduri."
+    }
+   },
+   {
+    "en": "My ETA at the pilot station is one-four-three-zero hours local time.",
+    "tr": {
+     "ru": "Прибытие к лоцманской станции — в 14:30 по местному.",
+     "ua": "Прибуття до лоцманської станції — о 14:30 за місцевим.",
+     "pl": "Przybycie do stacji pilotowej o 14:30 czasu lokalnego.",
+     "ro": "Sosirea la stația de pilotaj la 14:30, ora locală."
+    }
+   },
+   {
+    "en": "Change to VHF channel one-four.",
+    "tr": {
+     "ru": "Перейдите на 14-й канал УКВ.",
+     "ua": "Перейдіть на 14-й канал УКХ.",
+     "pl": "Przejdź na kanał 14 UKF.",
+     "ro": "Treceți pe canalul VHF 14."
+    }
+   },
+   {
+    "en": "My maximum draught is nine decimal six metres.",
+    "tr": {
+     "ru": "Моя максимальная осадка — 9,6 метра.",
+     "ua": "Моя максимальна осадка — 9,6 метра.",
+     "pl": "Moje maksymalne zanurzenie to 9,6 metra.",
+     "ro": "Pescajul meu maxim e 9,6 metri."
+    }
+   },
+   {
+    "en": "Say again. Over.",
+    "tr": {
+     "ru": "Повторите. Приём.",
+     "ua": "Повторіть. Прийом.",
+     "pl": "Powtórz. Odbiór.",
+     "ro": "Repetați. Recepție."
+    },
+    "note": {
+     "en": "Never guess a figure on the radio. Ask for it again.",
+     "ru": "Никогда не угадывайте цифру по радио — переспросите.",
+     "ua": "Ніколи не вгадуйте цифру по радіо — перепитайте.",
+     "pl": "Nigdy nie zgaduj liczby przez radio — dopytaj.",
+     "ro": "Nu ghici niciodată o cifră la radio — cere-o din nou."
+    }
+   },
+   {
+    "en": "Correction: one-five-one-five hours.",
+    "tr": {
+     "ru": "Поправка: в 15:15.",
+     "ua": "Поправка: о 15:15.",
+     "pl": "Poprawka: 15:15.",
+     "ro": "Corecție: 15:15."
+    }
+   },
+   {
+    "en": "Roger.",
+    "tr": {
+     "ru": "Понял.",
+     "ua": "Зрозумів.",
+     "pl": "Zrozumiałem.",
+     "ro": "Recepționat."
+    }
+   },
+   {
+    "en": "Stand by on channel one-six.",
+    "tr": {
+     "ru": "Ждите на 16-м канале.",
+     "ua": "Чекайте на 16-му каналі.",
+     "pl": "Czekaj na kanale 16.",
+     "ro": "Rămâneți în ascultare pe canalul 16."
+    }
+   },
+   {
+    "en": "Harbour Control out.",
+    "tr": {
+     "ru": "Harbour Control, конец связи.",
+     "ua": "Harbour Control, кінець зв'язку.",
+     "pl": "Harbour Control, koniec.",
+     "ro": "Harbour Control, terminat."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Numbers on the radio: the SMCP way",
+    "ru": "Цифры по радио: как в SMCP",
+    "ua": "Цифри по радіо: як у SMCP",
+    "pl": "Liczby przez radio: według SMCP",
+    "ro": "Numerele la radio: după SMCP"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Why digit by digit",
+      "ru": "Почему по одной цифре",
+      "ua": "Чому по одній цифрі",
+      "pl": "Dlaczego cyfra po cyfrze",
+      "ro": "De ce cifră cu cifră"
+     },
+     "body": {
+      "en": "The **IMO Standard Marine Communication Phrases** (SMCP, resolution A.918(22)) say numbers on the radio **one digit at a time**: 145 is \"one-four-five\", not \"a hundred and forty-five\".\n\n• It survives noise: one lost syllable cannot turn **fifteen** into **fifty**.\n• Every listener, whatever their first language, hears the same digits.\n• The decimal point is **decimal**: 9.6 is \"nine decimal six\".\n\nSome radio operators use the ITU figure spelling — \"**tree**\" for 3, \"**fower**\" for 4, \"**fife**\" for 5, \"**niner**\" for 9. You do not have to use it, but you must understand it.",
+      "ru": "**Стандартные фразы ИМО для общения на море** (SMCP, резолюция A.918(22)) требуют называть числа по радио **по одной цифре**: 145 — «one-four-five», а не «a hundred and forty-five».\n\n• Так число выживает в помехах: потерянный слог не превратит **fifteen** в **fifty**.\n• Любой слушатель, какой бы ни был его родной язык, слышит одни и те же цифры.\n• Десятичная точка — **decimal**: 9,6 — «nine decimal six».\n\nНекоторые радисты используют произношение цифр МСЭ: «**tree**» для 3, «**fower**» для 4, «**fife**» для 5, «**niner**» для 9. Самому так говорить не обязательно, но понимать нужно.",
+      "ua": "**Стандартні фрази ІМО для спілкування на морі** (SMCP, резолюція A.918(22)) вимагають називати числа по радіо **по одній цифрі**: 145 — «one-four-five», а не «a hundred and forty-five».\n\n• Так число виживає в перешкодах: загублений склад не перетворить **fifteen** на **fifty**.\n• Будь-який слухач, хоч би якою була його рідна мова, чує ті самі цифри.\n• Десяткова крапка — **decimal**: 9,6 — «nine decimal six».\n\nДеякі радисти використовують вимову цифр МСЕ: «**tree**» для 3, «**fower**» для 4, «**fife**» для 5, «**niner**» для 9. Самому так казати не обов'язково, але розуміти треба.",
+      "pl": "**Standardowe zwroty IMO w łączności morskiej** (SMCP, rezolucja A.918(22)) każą podawać liczby przez radio **cyfra po cyfrze**: 145 to „one-four-five”, nie „a hundred and forty-five”.\n\n• Liczba przetrwa zakłócenia: zgubiona sylaba nie zamieni **fifteen** w **fifty**.\n• Każdy słuchacz, bez względu na ojczysty język, słyszy te same cyfry.\n• Przecinek dziesiętny to **decimal**: 9,6 to „nine decimal six”.\n\nNiektórzy radiooperatorzy używają wymowy cyfr ITU: „**tree**” dla 3, „**fower**” dla 4, „**fife**” dla 5, „**niner**” dla 9. Nie musisz tak mówić, ale musisz to rozumieć.",
+      "ro": "**Frazele standard IMO pentru comunicații maritime** (SMCP, rezoluția A.918(22)) cer ca numerele la radio să fie spuse **cifră cu cifră**: 145 e „one-four-five”, nu „a hundred and forty-five”.\n\n• Numărul rezistă la zgomot: o silabă pierdută nu transformă **fifteen** în **fifty**.\n• Orice ascultător, oricare i-ar fi limba maternă, aude aceleași cifre.\n• Virgula zecimală e **decimal**: 9,6 e „nine decimal six”.\n\nUnii operatori folosesc pronunția cifrelor ITU — „**tree**” pentru 3, „**fower**” pentru 4, „**fife**” pentru 5, „**niner**” pentru 9. Nu ești obligat s-o folosești, dar trebuie s-o înțelegi."
+     }
+    },
+    {
+     "h": {
+      "en": "Courses and bearings",
+      "ru": "Курсы и пеленги",
+      "ua": "Курси й пеленги",
+      "pl": "Kursy i namiary",
+      "ro": "Drumuri și relevmente"
+     },
+     "body": {
+      "en": "• Always **three figures**: 045 is \"zero-four-five\", 270 is \"two-seven-zero\".\n• In SMCP a course or bearing is **true** unless you say otherwise; for a compass or magnetic figure, add \"**magnetic**\".\n• Add \"**degrees**\": \"course zero-four-five degrees\".\n• A **bearing** given in a position is **from the mark to the ship**: \"bearing two-seven-zero degrees from Breakwater Light\" puts the ship west of the light.",
+      "ru": "• Всегда **три цифры**: 045 — «zero-four-five», 270 — «two-seven-zero».\n• В SMCP курс и пеленг — **истинные**, если не сказано иное; для магнитного добавьте «**magnetic**».\n• Добавляйте «**degrees**»: «course zero-four-five degrees».\n• **Пеленг** в координатах — **от ориентира на судно**: «bearing two-seven-zero degrees from Breakwater Light» — судно к западу от маяка.",
+      "ua": "• Завжди **три цифри**: 045 — «zero-four-five», 270 — «two-seven-zero».\n• У SMCP курс і пеленг — **істинні**, якщо не сказано інше; для магнітного додайте «**magnetic**».\n• Додавайте «**degrees**»: «course zero-four-five degrees».\n• **Пеленг** у координатах — **від орієнтира на судно**: «bearing two-seven-zero degrees from Breakwater Light» — судно на захід від маяка.",
+      "pl": "• Zawsze **trzy cyfry**: 045 to „zero-four-five”, 270 to „two-seven-zero”.\n• W SMCP kurs i namiar są **rzeczywiste**, chyba że powiesz inaczej; dla magnetycznego dodaj „**magnetic**”.\n• Dodaj „**degrees**”: „course zero-four-five degrees”.\n• **Namiar** w pozycji podaje się **od znaku do statku**: „bearing two-seven-zero degrees from Breakwater Light” — statek jest na zachód od światła.",
+      "ro": "• Mereu **trei cifre**: 045 e „zero-four-five”, 270 e „two-seven-zero”.\n• În SMCP drumul și relevmentul sunt **adevărate**, dacă nu spui altfel; pentru magnetic adaugă „**magnetic**”.\n• Adaugă „**degrees**”: „course zero-four-five degrees”.\n• **Relevmentul** dintr-o poziție se dă **de la reper spre navă**: „bearing two-seven-zero degrees from Breakwater Light” — nava e la vest de far."
+     }
+    },
+    {
+     "h": {
+      "en": "Positions",
+      "ru": "Координаты",
+      "ua": "Координати",
+      "pl": "Pozycje",
+      "ro": "Pozițiile"
+     },
+     "body": {
+      "en": "Two ways to give a position:\n• **Latitude and longitude**: latitude first, with **north** or **south**; then longitude with **east** or **west**. Degrees, then **minutes** with a decimal: \"five-one degrees, two-four decimal five minutes north; zero-zero-three degrees, one-two decimal eight minutes east.\"\n• **Bearing and distance from a mark**: \"bearing two-seven-zero degrees from Breakwater Light, distance one decimal two nautical miles.\"\n\nA **minute** of latitude is one **nautical mile**: 1,852 metres. There are 60 minutes in a degree.",
+      "ru": "Координаты дают двумя способами:\n• **Широта и долгота**: сначала широта с **north** или **south**, потом долгота с **east** или **west**. Градусы, затем **минуты** с десятыми: «five-one degrees, two-four decimal five minutes north; zero-zero-three degrees, one-two decimal eight minutes east».\n• **Пеленг и дистанция от ориентира**: «bearing two-seven-zero degrees from Breakwater Light, distance one decimal two nautical miles».\n\n**Минута** широты — одна **морская миля**: 1852 метра. В градусе 60 минут.",
+      "ua": "Координати дають двома способами:\n• **Широта й довгота**: спочатку широта з **north** чи **south**, потім довгота з **east** чи **west**. Градуси, потім **хвилини** з десятими: «five-one degrees, two-four decimal five minutes north; zero-zero-three degrees, one-two decimal eight minutes east».\n• **Пеленг і дистанція від орієнтира**: «bearing two-seven-zero degrees from Breakwater Light, distance one decimal two nautical miles».\n\n**Хвилина** широти — одна **морська миля**: 1852 метри. У градусі 60 хвилин.",
+      "pl": "Pozycję podaje się na dwa sposoby:\n• **Szerokość i długość**: najpierw szerokość z **north** lub **south**, potem długość z **east** lub **west**. Stopnie, potem **minuty** z dziesiątymi: „five-one degrees, two-four decimal five minutes north; zero-zero-three degrees, one-two decimal eight minutes east”.\n• **Namiar i odległość od znaku**: „bearing two-seven-zero degrees from Breakwater Light, distance one decimal two nautical miles”.\n\n**Minuta** szerokości to jedna **mila morska**: 1852 metry. Stopień ma 60 minut.",
+      "ro": "Poziția se dă în două feluri:\n• **Latitudine și longitudine**: întâi latitudinea cu **north** sau **south**, apoi longitudinea cu **east** sau **west**. Grade, apoi **minute** cu zecimale: „five-one degrees, two-four decimal five minutes north; zero-zero-three degrees, one-two decimal eight minutes east”.\n• **Relevment și distanță de la un reper**: „bearing two-seven-zero degrees from Breakwater Light, distance one decimal two nautical miles”.\n\nUn **minut** de latitudine e o **milă marină**: 1852 de metri. Un grad are 60 de minute."
+     }
+    },
+    {
+     "h": {
+      "en": "Time",
+      "ru": "Время",
+      "ua": "Час",
+      "pl": "Czas",
+      "ro": "Ora"
+     },
+     "body": {
+      "en": "• Use the **24-hour clock** in four figures, said digit by digit, with \"**hours**\": 14:30 is \"one-four-three-zero hours\"; 06:45 is \"zero-six-four-five hours\".\n• Say which time you mean: **UTC** or **local time**. A one-hour mistake can send the pilot boat out at the wrong time.\n• **ETA** is the estimated time of arrival, **ETD** of departure.",
+      "ru": "• **24-часовое время** четырьмя цифрами, по одной, со словом «**hours**»: 14:30 — «one-four-three-zero hours», 06:45 — «zero-six-four-five hours».\n• Уточняйте, какое время: **UTC** или **местное (local time)**. Ошибка на час может отправить лоцманский катер не вовремя.\n• **ETA** — расчётное время прибытия, **ETD** — отхода.",
+      "ua": "• **24-годинний час** чотирма цифрами, по одній, зі словом «**hours**»: 14:30 — «one-four-three-zero hours», 06:45 — «zero-six-four-five hours».\n• Уточнюйте, який час: **UTC** чи **місцевий (local time)**. Помилка на годину може відправити лоцманський катер не вчасно.\n• **ETA** — розрахунковий час прибуття, **ETD** — відходу.",
+      "pl": "• **Zegar 24-godzinny**, cztery cyfry, każda osobno, ze słowem „**hours**”: 14:30 to „one-four-three-zero hours”, 06:45 to „zero-six-four-five hours”.\n• Mów, o który czas chodzi: **UTC** czy **lokalny (local time)**. Pomyłka o godzinę może wysłać łódź pilotową o złej porze.\n• **ETA** to przewidywany czas przybycia, **ETD** — wyjścia.",
+      "ro": "• **Ceasul de 24 de ore**, patru cifre spuse una câte una, cu „**hours**”: 14:30 e „one-four-three-zero hours”, 06:45 e „zero-six-four-five hours”.\n• Spune ce oră: **UTC** sau **ora locală (local time)**. O greșeală de o oră poate trimite pilotina la ora greșită.\n• **ETA** e ora estimată de sosire, **ETD** de plecare."
+     }
+    },
+    {
+     "h": {
+      "en": "Speed, distance, depth, weight",
+      "ru": "Скорость, расстояние, глубина, вес",
+      "ua": "Швидкість, відстань, глибина, вага",
+      "pl": "Prędkość, odległość, głębokość, masa",
+      "ro": "Viteza, distanța, adâncimea, greutatea"
+     },
+     "body": {
+      "en": "• **Speed** in **knots**: one knot is one nautical mile per hour. \"Speed one-two knots.\"\n• **Distance** in **nautical miles** (1,852 m), short distances in **cables**: one cable is a tenth of a mile, about 185 metres.\n• **Draught** and depth in **metres**: \"draught nine decimal six metres\".\n• Cargo and displacement in **tonnes**: \"two-five-thousand tonnes\".\n\nSay the unit every time. \"Six\" on its own could be knots, cables or metres.",
+      "ru": "• **Скорость** — в **узлах**: узел — одна морская миля в час. «Speed one-two knots».\n• **Расстояние** — в **морских милях** (1852 м), короткое — в **кабельтовых**: кабельтов — десятая часть мили, около 185 метров.\n• **Осадка** и глубина — в **метрах**: «draught nine decimal six metres».\n• Груз и водоизмещение — в **тоннах**: «two-five-thousand tonnes».\n\nНазывайте единицу каждый раз. Просто «six» может быть узлами, кабельтовыми или метрами.",
+      "ua": "• **Швидкість** — у **вузлах**: вузол — одна морська миля на годину. «Speed one-two knots».\n• **Відстань** — у **морських милях** (1852 м), коротка — у **кабельтових**: кабельтов — десята частина милі, близько 185 метрів.\n• **Осадка** й глибина — у **метрах**: «draught nine decimal six metres».\n• Вантаж і водотоннажність — у **тоннах**: «two-five-thousand tonnes».\n\nНазивайте одиницю щоразу. Просто «six» може бути вузлами, кабельтовими чи метрами.",
+      "pl": "• **Prędkość** w **węzłach**: węzeł to jedna mila morska na godzinę. „Speed one-two knots”.\n• **Odległość** w **milach morskich** (1852 m), krótka w **kablach**: kabel to dziesiąta część mili, około 185 metrów.\n• **Zanurzenie** i głębokość w **metrach**: „draught nine decimal six metres”.\n• Ładunek i wyporność w **tonach**: „two-five-thousand tonnes”.\n\nPodawaj jednostkę za każdym razem. Samo „six” może oznaczać węzły, kable albo metry.",
+      "ro": "• **Viteza** în **noduri**: un nod e o milă marină pe oră. „Speed one-two knots”.\n• **Distanța** în **mile marine** (1852 m), distanțele scurte în **cabluri**: un cablu e o zecime de milă, cam 185 de metri.\n• **Pescajul** și adâncimea în **metri**: „draught nine decimal six metres”.\n• Marfa și deplasamentul în **tone**: „two-five-thousand tonnes”.\n\nSpune unitatea de fiecare dată. Doar „six” poate fi noduri, cabluri sau metri."
+     }
+    },
+    {
+     "h": {
+      "en": "How a radio call works",
+      "ru": "Как идёт радиообмен",
+      "ua": "Як іде радіообмін",
+      "pl": "Jak przebiega rozmowa radiowa",
+      "ro": "Cum decurge un apel radio"
+     },
+     "body": {
+      "en": "• **Call**: the station you call, usually twice, then \"**this is**\" and your name: \"Harbour Control, Harbour Control, this is Ocean Star.\"\n• End every turn with \"**over**\" — your turn is finished, please answer. End the whole conversation with \"**out**\". Never \"over and out\".\n• \"**Roger**\" — I have received your message.\n• \"**Say again**\" — please repeat. \"**Correction**\" — I made a mistake; the right figure follows.\n• **Read back** every figure you are given — the other station hears that you have it right.\n• **Channel 16** is for distress, safety and calling; you then **change to** a working channel.",
+      "ru": "• **Вызов**: кого вызываете, обычно дважды, затем «**this is**» и своё название: «Harbour Control, Harbour Control, this is Ocean Star».\n• Каждую реплику заканчивайте «**over**» — я закончил, отвечайте. Весь разговор — «**out**». Никогда «over and out».\n• «**Roger**» — сообщение принял.\n• «**Say again**» — повторите. «**Correction**» — я ошибся, дальше правильная цифра.\n• **Повторяйте** каждую полученную цифру — другая станция слышит, что вы поняли правильно.\n• **16-й канал** — для бедствия, безопасности и вызова; потом **переходят** на рабочий канал.",
+      "ua": "• **Виклик**: кого викликаєте, зазвичай двічі, потім «**this is**» і свою назву: «Harbour Control, Harbour Control, this is Ocean Star».\n• Кожну репліку закінчуйте «**over**» — я закінчив, відповідайте. Усю розмову — «**out**». Ніколи «over and out».\n• «**Roger**» — повідомлення прийняв.\n• «**Say again**» — повторіть. «**Correction**» — я помилився, далі правильна цифра.\n• **Повторюйте** кожну отриману цифру — інша станція чує, що ви зрозуміли правильно.\n• **16-й канал** — для лиха, безпеки й виклику; потім **переходять** на робочий канал.",
+      "pl": "• **Wywołanie**: stacja, którą wołasz, zwykle dwa razy, potem „**this is**” i twoja nazwa: „Harbour Control, Harbour Control, this is Ocean Star”.\n• Każdą wypowiedź kończ „**over**” — skończyłem, odpowiedz. Całą rozmowę kończ „**out**”. Nigdy „over and out”.\n• „**Roger**” — odebrałem wiadomość.\n• „**Say again**” — powtórz. „**Correction**” — pomyliłem się, dalej właściwa liczba.\n• **Powtarzaj** każdą otrzymaną liczbę — druga stacja słyszy, że zrozumiałeś dobrze.\n• **Kanał 16** służy do wezwań w niebezpieczeństwie, bezpieczeństwa i wywołania; potem **przechodzi się** na kanał roboczy.",
+      "ro": "• **Apelul**: stația pe care o chemi, de obicei de două ori, apoi „**this is**” și numele tău: „Harbour Control, Harbour Control, this is Ocean Star”.\n• Încheie fiecare replică cu „**over**” — am terminat, răspunde. Încheie toată convorbirea cu „**out**”. Niciodată „over and out”.\n• „**Roger**” — am recepționat mesajul.\n• „**Say again**” — repetă. „**Correction**” — am greșit, urmează cifra corectă.\n• **Repetă** fiecare cifră primită — cealaltă stație aude că ai înțeles corect.\n• **Canalul 16** e pentru pericol, siguranță și apel; apoi **treci** pe un canal de lucru."
+     },
+     "tip": {
+      "en": "Write figures down as you hear them, then read them back. Memory fails; a pencil does not.",
+      "ru": "Записывайте цифры, пока слушаете, потом повторяйте. Память подводит, карандаш — нет.",
+      "ua": "Записуйте цифри, поки слухаєте, потім повторюйте. Пам'ять підводить, олівець — ні.",
+      "pl": "Zapisuj liczby, gdy ich słuchasz, potem je powtarzaj. Pamięć zawodzi, ołówek nie.",
+      "ro": "Notează cifrele în timp ce asculți, apoi repetă-le. Memoria te poate trăda, creionul nu."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "VTS traffic information and a correction",
+    "ru": "Информация VTS и поправка",
+    "ua": "Інформація VTS і поправка",
+    "pl": "Informacja VTS i poprawka",
+    "ro": "Informații VTS și o corecție"
+   },
+   "scene": {
+    "en": "Closer to port, the VTS gives Ocean Star a tanker's position by bearing and distance — and corrects the pilot's time in the middle of a sentence.",
+    "ru": "Ближе к порту VTS даёт «Ocean Star» место танкера пеленгом и дистанцией — и поправляет время лоцмана посреди фразы.",
+    "ua": "Ближче до порту VTS дає «Ocean Star» місце танкера пеленгом і дистанцією — і виправляє час лоцмана посеред фрази.",
+    "pl": "Bliżej portu VTS podaje „Ocean Star” pozycję tankowca namiarem i odległością — i poprawia czas pilota w połowie zdania.",
+    "ro": "Mai aproape de port, VTS îi dă navei „Ocean Star” poziția unui tanc prin relevment și distanță — și corectează ora pilotului în mijlocul frazei."
+   },
+   "lines": [
+    {
+     "speaker": "Delta VTS",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Ocean Star, this is Delta VTS on channel one-four. Traffic information. Over."
+    },
+    {
+     "speaker": "Ocean Star",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Delta VTS, this is Ocean Star. Go ahead. Over."
+    },
+    {
+     "speaker": "Delta VTS",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Outbound tanker Nordic Sun, bearing two-seven-zero degrees from Breakwater Light, distance one decimal two nautical miles. Speed eight knots. Over."
+    },
+    {
+     "speaker": "Ocean Star",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Tanker Nordic Sun, bearing two-seven-zero from Breakwater Light, one decimal two miles, speed eight knots. Over."
+    },
+    {
+     "speaker": "Delta VTS",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Correct. Pilot boarding time is now one-five-zero-zero hours, correction, one-five-one-five hours. Over."
+    },
+    {
+     "speaker": "Ocean Star",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Say again the pilot boarding time. Over."
+    },
+    {
+     "speaker": "Delta VTS",
+     "accent": "irish",
+     "gender": "male",
+     "text": "I say again: one-five-one-five hours. Pilot ladder on the starboard side, one metre above the water. Over."
+    },
+    {
+     "speaker": "Ocean Star",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Pilot at one-five-one-five hours. Ladder on the starboard side, one metre above the water. Over."
+    },
+    {
+     "speaker": "Delta VTS",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Reduce speed to six knots and keep south of the fairway buoy. Over."
+    },
+    {
+     "speaker": "Ocean Star",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Reduce speed to six knots, keep south of the fairway buoy. Ocean Star. Over."
+    },
+    {
+     "speaker": "Delta VTS",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Roger. Delta VTS out."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "«Ocean Star», я Delta VTS, 14-й канал. Информация о движении. Приём.",
+     "ua": "«Ocean Star», я Delta VTS, 14-й канал. Інформація про рух. Прийом.",
+     "pl": "„Ocean Star”, tu Delta VTS na kanale 14. Informacja o ruchu. Odbiór.",
+     "ro": "„Ocean Star”, aici Delta VTS pe canalul 14. Informații de trafic. Recepție."
+    },
+    {
+     "ru": "Delta VTS, я «Ocean Star». Слушаю. Приём.",
+     "ua": "Delta VTS, я «Ocean Star». Слухаю. Прийом.",
+     "pl": "Delta VTS, tu „Ocean Star”. Słucham. Odbiór.",
+     "ro": "Delta VTS, aici „Ocean Star”. Vă ascult. Recepție."
+    },
+    {
+     "ru": "Выходящий танкер «Nordic Sun», пеленг двести семьдесят от маяка Breakwater, дистанция одна и две десятых мили. Скорость восемь узлов. Приём.",
+     "ua": "Вихідний танкер «Nordic Sun», пеленг двісті сімдесят від маяка Breakwater, дистанція одна й дві десятих милі. Швидкість вісім вузлів. Прийом.",
+     "pl": "Wychodzący tankowiec „Nordic Sun”, namiar dwieście siedemdziesiąt od światła Breakwater, odległość jedna przecinek dwie mili. Prędkość osiem węzłów. Odbiór.",
+     "ro": "Tancul „Nordic Sun”, la ieșire, relevment două sute șaptezeci de la farul Breakwater, distanța unu virgulă două mile. Viteza opt noduri. Recepție."
+    },
+    {
+     "ru": "Танкер «Nordic Sun», пеленг двести семьдесят от маяка Breakwater, одна и две десятых мили, скорость восемь узлов. Приём.",
+     "ua": "Танкер «Nordic Sun», пеленг двісті сімдесят від маяка Breakwater, одна й дві десятих милі, швидкість вісім вузлів. Прийом.",
+     "pl": "Tankowiec „Nordic Sun”, namiar dwieście siedemdziesiąt od światła Breakwater, jedna przecinek dwie mili, prędkość osiem węzłów. Odbiór.",
+     "ro": "Tancul „Nordic Sun”, relevment două sute șaptezeci de la farul Breakwater, unu virgulă două mile, viteza opt noduri. Recepție."
+    },
+    {
+     "ru": "Верно. Время посадки лоцмана теперь 15:00, поправка, 15:15. Приём.",
+     "ua": "Правильно. Час посадки лоцмана тепер 15:00, поправка, 15:15. Прийом.",
+     "pl": "Zgadza się. Czas wejścia pilota to teraz 15:00, poprawka, 15:15. Odbiór.",
+     "ro": "Corect. Ora de îmbarcare a pilotului e acum 15:00, corecție, 15:15. Recepție."
+    },
+    {
+     "ru": "Повторите время посадки лоцмана. Приём.",
+     "ua": "Повторіть час посадки лоцмана. Прийом.",
+     "pl": "Powtórz czas wejścia pilota. Odbiór.",
+     "ro": "Repetați ora de îmbarcare a pilotului. Recepție."
+    },
+    {
+     "ru": "Повторяю: 15:15. Лоцманский трап по правому борту, в одном метре над водой. Приём.",
+     "ua": "Повторюю: 15:15. Лоцманський трап по правому борту, за метр над водою. Прийом.",
+     "pl": "Powtarzam: 15:15. Sztormtrap na prawej burcie, metr nad wodą. Odbiór.",
+     "ro": "Repet: 15:15. Scara de pilot la tribord, la un metru deasupra apei. Recepție."
+    },
+    {
+     "ru": "Лоцман в 15:15. Трап по правому борту, в метре над водой. Приём.",
+     "ua": "Лоцман о 15:15. Трап по правому борту, за метр над водою. Прийом.",
+     "pl": "Pilot o 15:15. Sztormtrap na prawej burcie, metr nad wodą. Odbiór.",
+     "ro": "Pilotul la 15:15. Scara la tribord, la un metru deasupra apei. Recepție."
+    },
+    {
+     "ru": "Снизьте скорость до шести узлов и держитесь южнее приёмного буя. Приём.",
+     "ua": "Знизьте швидкість до шести вузлів і тримайтеся південніше приймального буя. Прийом.",
+     "pl": "Zmniejsz prędkość do sześciu węzłów i trzymaj się na południe od pławy podejściowej. Odbiór.",
+     "ro": "Reduceți viteza la șase noduri și țineți-vă la sud de geamandura de acces. Recepție."
+    },
+    {
+     "ru": "Снизить скорость до шести узлов, держаться южнее приёмного буя. «Ocean Star». Приём.",
+     "ua": "Знизити швидкість до шести вузлів, триматися південніше приймального буя. «Ocean Star». Прийом.",
+     "pl": "Zmniejszyć prędkość do sześciu węzłów, trzymać się na południe od pławy podejściowej. „Ocean Star”. Odbiór.",
+     "ro": "Reduc viteza la șase noduri, mă țin la sud de geamandura de acces. „Ocean Star”. Recepție."
+    },
+    {
+     "ru": "Понял. Delta VTS, конец связи.",
+     "ua": "Зрозумів. Delta VTS, кінець зв'язку.",
+     "pl": "Zrozumiałem. Delta VTS, koniec.",
+     "ro": "Recepționat. Delta VTS, terminat."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the tanker Nordic Sun?",
+     "options": [
+      "Bearing 027° from Breakwater Light, 2.1 miles",
+      "Bearing 270° from Breakwater Light, 1.2 miles",
+      "Bearing 090° from Breakwater Light, 1.2 miles",
+      "Bearing 270° from the fairway buoy, 12 miles"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Bearing two-seven-zero degrees from Breakwater Light, distance one decimal two nautical miles.\"",
+      "ru": "«Bearing two-seven-zero … one decimal two nautical miles» — 270°, 1,2 мили.",
+      "ua": "«Bearing two-seven-zero … one decimal two nautical miles» — 270°, 1,2 милі.",
+      "pl": "„Bearing two-seven-zero … one decimal two nautical miles” — 270°, 1,2 mili.",
+      "ro": "„Bearing two-seven-zero … one decimal two nautical miles” — 270°, 1,2 mile."
+     }
+    },
+    {
+     "q": "What is the tanker's speed?",
+     "options": [
+      "6 knots",
+      "80 knots",
+      "8 knots",
+      "18 knots"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Speed eight knots.\" Six knots is the speed VTS gives Ocean Star.",
+      "ru": "«Speed eight knots». Шесть узлов — это скорость, которую VTS даёт «Ocean Star».",
+      "ua": "«Speed eight knots». Шість вузлів — це швидкість, яку VTS дає «Ocean Star».",
+      "pl": "„Speed eight knots”. Sześć węzłów to prędkość, którą VTS daje „Ocean Star”.",
+      "ro": "„Speed eight knots”. Șase noduri e viteza dată de VTS navei „Ocean Star”."
+     }
+    },
+    {
+     "q": "What is the pilot boarding time after the correction?",
+     "options": [
+      "14:45",
+      "15:00",
+      "15:15",
+      "15:50"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"One-five-zero-zero hours, correction, one-five-one-five hours\" — the figure after \"correction\" counts.",
+      "ru": "После «correction» действует новая цифра: 15:15.",
+      "ua": "Після «correction» чинна нова цифра: 15:15.",
+      "pl": "Po „correction” liczy się nowa liczba: 15:15.",
+      "ro": "După „correction” contează cifra nouă: 15:15."
+     }
+    },
+    {
+     "q": "Why does Ocean Star say \"Say again\"?",
+     "options": [
+      "To change channel",
+      "To be sure of the corrected time",
+      "Because VTS made a second mistake",
+      "To end the call"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "A corrected figure is easy to mishear, so the ship asks for it again.",
+      "ru": "Исправленную цифру легко не расслышать — судно переспрашивает.",
+      "ua": "Виправлену цифру легко не розчути — судно перепитує.",
+      "pl": "Poprawioną liczbę łatwo źle usłyszeć — statek dopytuje.",
+      "ro": "O cifră corectată se aude ușor greșit — nava o cere din nou."
+     }
+    },
+    {
+     "q": "Where must the pilot ladder be?",
+     "options": [
+      "Starboard side, 10 metres above the water",
+      "Aft, on the stern",
+      "Starboard side, 1 metre above the water",
+      "Port side, 1 metre above the water"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Pilot ladder on the starboard side, one metre above the water.\"",
+      "ru": "«On the starboard side, one metre above the water» — правый борт, метр над водой.",
+      "ua": "«On the starboard side, one metre above the water» — правий борт, метр над водою.",
+      "pl": "„On the starboard side, one metre above the water” — prawa burta, metr nad wodą.",
+      "ro": "„On the starboard side, one metre above the water” — tribord, un metru deasupra apei."
+     }
+    },
+    {
+     "q": "What does VTS tell Ocean Star to do?",
+     "options": [
+      "Stop engines",
+      "Reduce speed to 6 knots and keep south of the fairway buoy",
+      "Anchor and wait",
+      "Keep north of the buoy at 8 knots"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Reduce speed to six knots and keep south of the fairway buoy.\"",
+      "ru": "«Reduce speed to six knots and keep south of the fairway buoy».",
+      "ua": "«Reduce speed to six knots and keep south of the fairway buoy».",
+      "pl": "„Reduce speed to six knots and keep south of the fairway buoy”.",
+      "ro": "„Reduce speed to six knots and keep south of the fairway buoy”."
+     }
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Radio procedure words",
+     "ru": "Процедурные слова радиообмена",
+     "ua": "Процедурні слова радіообміну",
+     "pl": "Słowa proceduralne w radiu",
+     "ro": "Cuvintele de procedură radio"
+    },
+    "body": {
+     "en": "A few fixed words run every radio conversation. Each has one meaning, so nobody has to guess.\n\n• **this is** — before your own name: \"Harbour Control, this is Ocean Star.\"\n• **over** — I have finished; your turn.\n• **out** — the conversation is finished. Never \"over and out\".\n• **roger** — I have received your message. It does not mean \"I agree\" or \"I will do it\".\n• **say again** — please repeat. Not \"repeat\", which in some navies means \"fire again\".\n• **I say again** — I am repeating.\n• **correction** — I made a mistake; the right version follows.\n• **stand by** — wait; I will call you back.",
+     "ru": "Несколько постоянных слов управляют любым радиообменом. У каждого одно значение — никому не приходится угадывать.\n\n• **this is** — перед своим названием: «Harbour Control, this is Ocean Star».\n• **over** — я закончил, ваша очередь (приём).\n• **out** — разговор окончен (конец связи). Никогда «over and out».\n• **roger** — сообщение принял. Это не «согласен» и не «выполню».\n• **say again** — повторите. Не «repeat», которое в некоторых флотах значит «повторить огонь».\n• **I say again** — повторяю.\n• **correction** — я ошибся, дальше правильный вариант.\n• **stand by** — ждите, я вызову.",
+     "ua": "Кілька сталих слів керують будь-яким радіообміном. Кожне має одне значення — нікому не доводиться вгадувати.\n\n• **this is** — перед своєю назвою: «Harbour Control, this is Ocean Star».\n• **over** — я закінчив, ваша черга (прийом).\n• **out** — розмову закінчено (кінець зв'язку). Ніколи «over and out».\n• **roger** — повідомлення прийняв. Це не «згоден» і не «виконаю».\n• **say again** — повторіть. Не «repeat», яке в деяких флотах означає «повторити вогонь».\n• **I say again** — повторюю.\n• **correction** — я помилився, далі правильний варіант.\n• **stand by** — чекайте, я викличу.",
+     "pl": "Kilka stałych słów prowadzi każdą rozmowę radiową. Każde ma jedno znaczenie, więc nikt nie musi zgadywać.\n\n• **this is** — przed własną nazwą: „Harbour Control, this is Ocean Star”.\n• **over** — skończyłem, twoja kolej (odbiór).\n• **out** — rozmowa zakończona (koniec). Nigdy „over and out”.\n• **roger** — odebrałem wiadomość. Nie znaczy „zgadzam się” ani „wykonam”.\n• **say again** — powtórz. Nie „repeat”, które w niektórych marynarkach znaczy „ponów ogień”.\n• **I say again** — powtarzam.\n• **correction** — pomyliłem się, dalej właściwa wersja.\n• **stand by** — czekaj, wywołam cię.",
+     "ro": "Câteva cuvinte fixe conduc orice convorbire radio. Fiecare are un singur sens, ca nimeni să nu ghicească.\n\n• **this is** — înaintea numelui tău: „Harbour Control, this is Ocean Star”.\n• **over** — am terminat, e rândul tău (recepție).\n• **out** — convorbirea s-a terminat. Niciodată „over and out”.\n• **roger** — am recepționat mesajul. Nu înseamnă „sunt de acord” sau „execut”.\n• **say again** — repetă. Nu „repeat”, care în unele marine militare înseamnă „trage din nou”.\n• **I say again** — repet.\n• **correction** — am greșit, urmează varianta corectă.\n• **stand by** — așteaptă, te chem eu."
+    },
+    "examples": [
+     "Harbour Control, this is Ocean Star. Over.",
+     "Say again the pilot boarding time. Over.",
+     "I say again: one-five-one-five hours.",
+     "One-five-zero-zero hours, correction, one-five-one-five hours.",
+     "Roger. Delta VTS out."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Harbour Control, я «Ocean Star». Приём.",
+      "ua": "Harbour Control, я «Ocean Star». Прийом.",
+      "pl": "Harbour Control, tu „Ocean Star”. Odbiór.",
+      "ro": "Harbour Control, aici „Ocean Star”. Recepție."
+     },
+     {
+      "ru": "Повторите время посадки лоцмана. Приём.",
+      "ua": "Повторіть час посадки лоцмана. Прийом.",
+      "pl": "Powtórz czas wejścia pilota. Odbiór.",
+      "ro": "Repetați ora de îmbarcare a pilotului. Recepție."
+     },
+     {
+      "ru": "Повторяю: 15:15.",
+      "ua": "Повторюю: 15:15.",
+      "pl": "Powtarzam: 15:15.",
+      "ro": "Repet: 15:15."
+     },
+     {
+      "ru": "15:00, поправка, 15:15.",
+      "ua": "15:00, поправка, 15:15.",
+      "pl": "15:00, poprawka, 15:15.",
+      "ro": "15:00, corecție, 15:15."
+     },
+     {
+      "ru": "Понял. Delta VTS, конец связи.",
+      "ua": "Зрозумів. Delta VTS, кінець зв'язку.",
+      "pl": "Zrozumiałem. Delta VTS, koniec.",
+      "ro": "Recepționat. Delta VTS, terminat."
+     }
+    ]
    }
   ]
  }

@@ -1,0 +1,2176 @@
+{
+ "slug": "joining-the-ship",
+ "module": 1,
+ "position": 1,
+ "free": true,
+ "track": "common",
+ "audience": "all",
+ "title": {
+  "en": "Joining the ship: your first hour on board",
+  "ru": "Прибытие на судно: первый час на борту",
+  "ua": "Прибуття на судно: перша година на борту",
+  "pl": "Zaokrętowanie: pierwsza godzina na statku",
+  "ro": "Îmbarcarea: prima oră la bord"
+ },
+ "summary": {
+  "en": "Meet the Bosun at the gangway, take over from the AB you relieve, and learn which documents to carry, who is who on board, the watches and your hours of rest.",
+  "ru": "Встреча с Bosun у трапа, передача дел от AB, которого вы сменяете, какие документы везти, кто есть кто на борту, вахты и часы отдыха.",
+  "ua": "Зустріч із Bosun біля трапа, передача справ від AB, якого ви змінюєте, які документи везти, хто є хто на борту, вахти й години відпочинку.",
+  "pl": "Spotkanie z Bosunem przy trapie, przekazanie obowiązków od AB, którego zmieniasz, jakie dokumenty wieźć, kto jest kim na statku, wachty i godziny odpoczynku.",
+  "ro": "Întâlnirea cu Bosun-ul la scară, predarea de la AB-ul pe care îl înlocuiți, ce documente să aveți, cine e cine la bord, carturile și orele de odihnă."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for your first day: gangway, relieve, seaman's book, muster station, sign on, sign off…",
+    "know which documents to carry, what happens at the gangway, who is who on board, the watches and your hours of rest",
+    "follow your first meeting with the Bosun and the handover from the AB you relieve by ear",
+    "talk about your experience with the Present Perfect and the Past Simple, and ask the questions a newcomer needs"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз для первого дня: gangway, relieve, seaman's book, muster station, sign on, sign off…",
+    "узнаете, какие документы везти, что происходит у трапа, кто есть кто на борту, какие бывают вахты и сколько вам положено отдыхать",
+    "поймёте на слух первую встречу с Bosun и передачу дел от AB, которого вы сменяете",
+    "научитесь рассказывать о своём опыте (Present Perfect и Past Simple) и задавать вопросы, нужные новичку"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз для першого дня: gangway, relieve, seaman's book, muster station, sign on, sign off…",
+    "дізнаєтеся, які документи везти, що відбувається біля трапа, хто є хто на борту, які бувають вахти й скільки вам належить відпочивати",
+    "зрозумієте на слух першу зустріч із Bosun і передачу справ від AB, якого ви змінюєте",
+    "навчитеся розповідати про свій досвід (Present Perfect і Past Simple) і ставити запитання, потрібні новачкові"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów na pierwszy dzień: gangway, relieve, seaman's book, muster station, sign on, sign off…",
+    "dowiesz się, jakie dokumenty wieźć, co dzieje się przy trapie, kto jest kim na statku, jakie są wachty i ile przysługuje ci odpoczynku",
+    "zrozumiesz ze słuchu pierwsze spotkanie z Bosunem i przekazanie obowiązków od AB, którego zmieniasz",
+    "nauczysz się mówić o swoim doświadczeniu (Present Perfect i Past Simple) i zadawać pytania potrzebne nowemu"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii pentru prima zi: gangway, relieve, seaman's book, muster station, sign on, sign off…",
+    "aflați ce documente să aveți, ce se întâmplă la scară, cine e cine la bord, ce carturi există și câtă odihnă vi se cuvine",
+    "înțelegeți după ureche prima întâlnire cu Bosun-ul și predarea de la AB-ul pe care îl înlocuiți",
+    "vorbiți despre experiența voastră (Present Perfect și Past Simple) și puneți întrebările de care are nevoie un nou-venit"
+   ]
+  },
+  "words": [
+   {
+    "w": "gangway",
+    "ipa": "/ˈɡæŋweɪ/",
+    "cyr": "гэ́нгуэй",
+    "tr": {
+     "en": "the ladder or bridge between the ship and the quay",
+     "ru": "трап",
+     "ua": "трап",
+     "pl": "trap",
+     "ro": "pasarela (scara navei)"
+    },
+    "ex": "Wait at the gangway, please. The duty AB will check your documents.",
+    "forms": [
+     "gangway",
+     "gangways"
+    ],
+    "exTr": {
+     "pl": "Proszę zaczekać przy trapie. Wachtowy sprawdzi dokumenty.",
+     "ro": "Așteptați la pasarelă, vă rog. Marinarul de cart vă va verifica documentele.",
+     "ru": "Подождите у трапа, пожалуйста. Вахтенный матрос проверит ваши документы.",
+     "ua": "Зачекайте біля трапа, будь ласка. Вахтовий матрос перевірить ваші документи."
+    }
+   },
+   {
+    "w": "join a vessel",
+    "ipa": "/dʒɔɪn ə ˈvesl/",
+    "cyr": "джойн э вэсл",
+    "tr": {
+     "en": "to arrive on a ship and start your contract",
+     "ru": "прибыть на судно, начать контракт",
+     "ua": "прибути на судно, почати контракт",
+     "pl": "zaokrętować się, dołączyć do statku",
+     "ro": "a se îmbarca, a veni la bord"
+    },
+    "ex": "I will join the vessel in Rotterdam on Monday.",
+    "forms": [
+     "join",
+     "joins",
+     "joined",
+     "joining",
+     "vessel",
+     "vessels"
+    ],
+    "exTr": {
+     "pl": "W poniedziałek zaokrętuję się w Rotterdamie.",
+     "ro": "Mă voi îmbarca pe navă la Rotterdam luni.",
+     "ru": "Я прибуду на судно в Роттердаме в понедельник.",
+     "ua": "Я прибуду на судно в Роттердамі в понеділок."
+    }
+   },
+   {
+    "w": "relieve",
+    "ipa": "/rɪˈliːv/",
+    "cyr": "рили́в",
+    "tr": {
+     "en": "to take over someone's job or watch so they can go",
+     "ru": "сменить (на вахте, по контракту)",
+     "ua": "змінити (на вахті, за контрактом)",
+     "pl": "zmienić (na wachcie, na kontrakcie)",
+     "ro": "a înlocui (la cart, la contract)"
+    },
+    "ex": "I'm here to relieve the Second Officer.",
+    "forms": [
+     "relieve",
+     "relieves",
+     "relieved",
+     "relieving"
+    ],
+    "exTr": {
+     "pl": "Przyjechałem zmienić Second Officera.",
+     "ro": "Am venit să-l înlocuiesc pe Second Officer.",
+     "ru": "Я прибыл сменить Second Officer.",
+     "ua": "Я прибув змінити Second Officer."
+    }
+   },
+   {
+    "w": "rank",
+    "ipa": "/ræŋk/",
+    "cyr": "рэнк",
+    "tr": {
+     "en": "your position in the crew",
+     "ru": "должность на судне",
+     "ua": "посада на судні",
+     "pl": "stanowisko na statku",
+     "ro": "funcția la bord"
+    },
+    "ex": "What is your rank? I'm an Able Seaman.",
+    "forms": [
+     "rank",
+     "ranks"
+    ],
+    "exTr": {
+     "pl": "Jakie masz stanowisko? Jestem Able Seaman.",
+     "ro": "Ce funcție aveți? Sunt Able Seaman.",
+     "ru": "Какая у вас должность? Я Able Seaman.",
+     "ua": "Яка у вас посада? Я Able Seaman."
+    }
+   },
+   {
+    "w": "crew",
+    "ipa": "/kruː/",
+    "cyr": "кру",
+    "tr": {
+     "en": "all the people who work on a ship",
+     "ru": "экипаж",
+     "ua": "екіпаж",
+     "pl": "załoga",
+     "ro": "echipaj"
+    },
+    "ex": "The whole crew meets in the mess room at five.",
+    "forms": [
+     "crew",
+     "crews"
+    ],
+    "exTr": {
+     "pl": "Cała załoga spotyka się w mesie o piątej.",
+     "ro": "Tot echipajul se adună în sala de mese la ora cinci.",
+     "ru": "Весь экипаж собирается в столовой в пять.",
+     "ua": "Увесь екіпаж збирається в їдальні о п'ятій."
+    }
+   },
+   {
+    "w": "cabin",
+    "ipa": "/ˈkæbɪn/",
+    "cyr": "кэ́бин",
+    "tr": {
+     "en": "your room on board",
+     "ru": "каюта",
+     "ua": "каюта",
+     "pl": "kabina",
+     "ro": "cabină"
+    },
+    "ex": "Your cabin is on B deck.",
+    "forms": [
+     "cabin",
+     "cabins"
+    ],
+    "exTr": {
+     "pl": "Twoja kabina jest na pokładzie B.",
+     "ro": "Cabina dumneavoastră este pe puntea B.",
+     "ru": "Ваша каюта на палубе B.",
+     "ua": "Ваша каюта на палубі B."
+    }
+   },
+   {
+    "w": "mess room",
+    "ipa": "/ˈmes ruːm/",
+    "cyr": "мэс рум",
+    "tr": {
+     "en": "the room where the crew eats",
+     "ru": "столовая команды",
+     "ua": "їдальня команди",
+     "pl": "mesa",
+     "ro": "sala de mese"
+    },
+    "ex": "Lunch is at half past eleven in the mess room.",
+    "forms": [
+     "mess"
+    ],
+    "exTr": {
+     "pl": "Obiad jest o wpół do dwunastej w mesie.",
+     "ro": "Prânzul este la unsprezece și jumătate, în sala de mese.",
+     "ru": "Обед в половине двенадцатого в столовой.",
+     "ua": "Обід о пів на дванадцяту в їдальні."
+    }
+   },
+   {
+    "w": "muster station",
+    "ipa": "/ˈmʌstə ˌsteɪʃn/",
+    "cyr": "ма́стэ стэйшн",
+    "tr": {
+     "en": "the place you go to when the alarm sounds",
+     "ru": "место сбора по тревоге",
+     "ua": "місце збору за тривогою",
+     "pl": "miejsce zbiórki",
+     "ro": "punct de adunare"
+    },
+    "ex": "Your muster station is number two, on the starboard side.",
+    "forms": [
+     "muster"
+    ],
+    "exTr": {
+     "pl": "Twoje miejsce zbiórki to numer dwa, na prawej burcie.",
+     "ro": "Punctul dumneavoastră de adunare este numărul doi, la tribord.",
+     "ru": "Ваше место сбора — номер два, по правому борту.",
+     "ua": "Ваше місце збору — номер два, по правому борту."
+    }
+   },
+   {
+    "w": "lifejacket",
+    "ipa": "/ˈlaɪfˌdʒækɪt/",
+    "cyr": "ла́йфджэкит",
+    "tr": {
+     "en": "a jacket that keeps you afloat in the water",
+     "ru": "спасательный жилет",
+     "ua": "рятувальний жилет",
+     "pl": "kamizelka ratunkowa",
+     "ro": "vestă de salvare"
+    },
+    "ex": "Your lifejacket is in your cabin.",
+    "forms": [
+     "lifejacket",
+     "lifejackets"
+    ],
+    "exTr": {
+     "pl": "Twoja kamizelka ratunkowa jest w kabinie.",
+     "ro": "Vesta dumneavoastră de salvare este în cabină.",
+     "ru": "Ваш спасательный жилет у вас в каюте.",
+     "ua": "Ваш рятувальний жилет у вашій каюті."
+    }
+   },
+   {
+    "w": "familiarization",
+    "ipa": "/fəˌmɪliəraɪˈzeɪʃn/",
+    "cyr": "фэмилиэрайзэ́йшн",
+    "tr": {
+     "en": "the first safety tour of the ship for a new crew member",
+     "ru": "ознакомление с судном по безопасности",
+     "ua": "ознайомлення із судном з безпеки",
+     "pl": "szkolenie zapoznawcze ze statkiem",
+     "ro": "instructajul de familiarizare cu nava"
+    },
+    "ex": "The Chief Officer will do your safety familiarization first.",
+    "forms": [
+     "familiarization",
+     "familiarisation"
+    ],
+    "exTr": {
+     "pl": "Najpierw Chief Officer przeprowadzi z tobą szkolenie zapoznawcze z bezpieczeństwa.",
+     "ro": "Mai întâi, Chief Officer vă va face instructajul de siguranță.",
+     "ru": "Сначала Chief Officer проведёт с вами ознакомление по безопасности.",
+     "ua": "Спочатку Chief Officer проведе з вами ознайомлення з безпеки."
+    }
+   },
+   {
+    "w": "watch",
+    "ipa": "/wɒtʃ/",
+    "cyr": "уо́тч",
+    "tr": {
+     "en": "your period of duty",
+     "ru": "вахта",
+     "ua": "вахта",
+     "pl": "wachta",
+     "ro": "cart"
+    },
+    "ex": "You will be on the eight-to-twelve watch.",
+    "forms": [
+     "watch",
+     "watches"
+    ],
+    "exTr": {
+     "pl": "Będziesz na wachcie od ósmej do dwunastej.",
+     "ro": "Veți fi în cartul de la opt la douăsprezece.",
+     "ru": "Вы будете стоять вахту с восьми до двенадцати.",
+     "ua": "Ви стоятимете вахту з восьмої до дванадцятої."
+    }
+   },
+   {
+    "w": "sign on",
+    "ipa": "/ˌsaɪn ˈɒn/",
+    "cyr": "сайн о́н",
+    "tr": {
+     "en": "to be officially added to the crew list",
+     "ru": "оформиться в судовую роль",
+     "ua": "оформитися в суднову роль",
+     "pl": "wpisać się na listę załogi",
+     "ro": "a fi înscris în rolul de echipaj"
+    },
+    "ex": "You will sign on in the Master's office after lunch.",
+    "forms": [
+     "sign",
+     "signed",
+     "signing"
+    ],
+    "exTr": {
+     "pl": "Po obiedzie wpiszesz się na listę załogi w biurze Mastera.",
+     "ro": "După prânz veți fi înscris în rolul de echipaj, în biroul Masterului.",
+     "ru": "После обеда вы оформитесь в судовую роль в кабинете Master.",
+     "ua": "Після обіду ви оформитеся в суднову роль у кабінеті Master."
+    }
+   },
+   {
+    "w": "seaman's book",
+    "ipa": "/ˈsiːmənz bʊk/",
+    "cyr": "си́:мэнз бук",
+    "tr": {
+     "en": "the seafarer's identity and service record book",
+     "ru": "мореходная (послужная) книжка",
+     "ua": "послужна книжка моряка",
+     "pl": "książeczka żeglarska",
+     "ro": "carnet de marinar"
+    },
+    "ex": "Can I see your seaman's book, please?",
+    "forms": [
+     "seaman"
+    ],
+    "exTr": {
+     "ru": "Можно вашу мореходную книжку?",
+     "ua": "Можна вашу послужну книжку?",
+     "pl": "Mogę zobaczyć książeczkę żeglarską?",
+     "ro": "Pot să văd carnetul de marinar, vă rog?"
+    }
+   },
+   {
+    "w": "passport",
+    "ipa": "/ˈpɑːspɔːt/",
+    "cyr": "па́:спо:т",
+    "tr": {
+     "en": "your travel document",
+     "ru": "паспорт",
+     "ua": "паспорт",
+     "pl": "paszport",
+     "ro": "pașaport"
+    },
+    "ex": "Keep your passport in your hand luggage.",
+    "forms": [
+     "passport",
+     "passports"
+    ],
+    "exTr": {
+     "ru": "Держите паспорт в ручной клади.",
+     "ua": "Тримайте паспорт у ручній поклажі.",
+     "pl": "Trzymaj paszport w bagażu podręcznym.",
+     "ro": "Ține pașaportul în bagajul de mână."
+    }
+   },
+   {
+    "w": "certificate",
+    "ipa": "/səˈtɪfɪkət/",
+    "cyr": "сэти́фикэт",
+    "tr": {
+     "en": "an official document that shows your training or competence",
+     "ru": "сертификат, диплом",
+     "ua": "сертифікат, диплом",
+     "pl": "certyfikat, świadectwo",
+     "ro": "certificat"
+    },
+    "ex": "Bring the originals of all your certificates.",
+    "forms": [
+     "certificate",
+     "certificates",
+     "coc"
+    ],
+    "exTr": {
+     "ru": "Возьмите оригиналы всех сертификатов.",
+     "ua": "Візьміть оригінали всіх сертифікатів.",
+     "pl": "Zabierz oryginały wszystkich certyfikatów.",
+     "ro": "Adu originalele tuturor certificatelor."
+    }
+   },
+   {
+    "w": "medical certificate",
+    "ipa": "/ˈmedɪkl səˈtɪfɪkət/",
+    "cyr": "мэ́дикл сэти́фикэт",
+    "tr": {
+     "en": "the document that says you are fit for work at sea",
+     "ru": "медицинское свидетельство",
+     "ua": "медичне свідоцтво",
+     "pl": "świadectwo zdrowia",
+     "ro": "certificat medical"
+    },
+    "ex": "My medical certificate is valid until next June.",
+    "forms": [
+     "medical"
+    ],
+    "exTr": {
+     "ru": "Моё медицинское свидетельство действует до следующего июня.",
+     "ua": "Моє медичне свідоцтво дійсне до наступного червня.",
+     "pl": "Moje świadectwo zdrowia jest ważne do czerwca przyszłego roku.",
+     "ro": "Certificatul meu medical e valabil până în iunie anul viitor."
+    }
+   },
+   {
+    "w": "visa",
+    "ipa": "/ˈviːzə/",
+    "cyr": "ви́:зэ",
+    "tr": {
+     "en": "permission to enter a country",
+     "ru": "виза",
+     "ua": "віза",
+     "pl": "wiza",
+     "ro": "viză"
+    },
+    "ex": "Do I need a visa to join in Rotterdam?",
+    "forms": [
+     "visa",
+     "visas"
+    ],
+    "exTr": {
+     "ru": "Нужна ли мне виза, чтобы прибыть на судно в Роттердаме?",
+     "ua": "Чи потрібна мені віза, щоб прибути на судно в Роттердамі?",
+     "pl": "Czy potrzebuję wizy, żeby zaokrętować w Rotterdamie?",
+     "ro": "Am nevoie de viză ca să mă îmbarc la Rotterdam?"
+    }
+   },
+   {
+    "w": "agent",
+    "ipa": "/ˈeɪdʒənt/",
+    "cyr": "э́йджэнт",
+    "tr": {
+     "en": "the company that looks after the ship and the crew in port",
+     "ru": "агент (судовой)",
+     "ua": "агент (судновий)",
+     "pl": "agent (statkowy)",
+     "ro": "agent (naval)"
+    },
+    "ex": "The agent will meet you at the airport.",
+    "forms": [
+     "agent",
+     "agents"
+    ],
+    "exTr": {
+     "ru": "Агент встретит вас в аэропорту.",
+     "ua": "Агент зустріне вас в аеропорту.",
+     "pl": "Agent spotka cię na lotnisku.",
+     "ro": "Agentul vă va aștepta la aeroport."
+    }
+   },
+   {
+    "w": "crew change",
+    "ipa": "/ˈkruː tʃeɪndʒ/",
+    "cyr": "кру: чейндж",
+    "tr": {
+     "en": "when new crew join and others go home",
+     "ru": "смена экипажа",
+     "ua": "зміна екіпажу",
+     "pl": "wymiana załogi",
+     "ro": "schimbul de echipaj"
+    },
+    "ex": "The crew change is planned for Monday in Rotterdam.",
+    "forms": [],
+    "exTr": {
+     "ru": "Смена экипажа запланирована на понедельник в Роттердаме.",
+     "ua": "Зміну екіпажу заплановано на понеділок у Роттердамі.",
+     "pl": "Wymiana załogi jest zaplanowana na poniedziałek w Rotterdamie.",
+     "ro": "Schimbul de echipaj e planificat luni la Rotterdam."
+    }
+   },
+   {
+    "w": "sign off",
+    "ipa": "/ˌsaɪn ˈɒf/",
+    "cyr": "сайн оф",
+    "tr": {
+     "en": "to finish your contract and leave the ship",
+     "ru": "списаться с судна",
+     "ua": "списатися із судна",
+     "pl": "wyokrętować",
+     "ro": "a debarca (a ieși din rol)"
+    },
+    "ex": "Juan will sign off tomorrow and fly home.",
+    "forms": [],
+    "exTr": {
+     "ru": "Хуан завтра спишется с судна и улетит домой.",
+     "ua": "Хуан завтра спишеться із судна й полетить додому.",
+     "pl": "Juan jutro się wyokrętuje i poleci do domu.",
+     "ro": "Juan debarcă mâine și zboară acasă."
+    }
+   },
+   {
+    "w": "accommodation",
+    "ipa": "/əˌkɒməˈdeɪʃn/",
+    "cyr": "экомэдэ́йшн",
+    "tr": {
+     "en": "the part of the ship where the crew live",
+     "ru": "надстройка, жилые помещения",
+     "ua": "надбудова, житлові приміщення",
+     "pl": "nadbudówka, część mieszkalna",
+     "ro": "suprastructura, zona de locuit"
+    },
+    "ex": "No smoking in the accommodation.",
+    "forms": [
+     "accommodation"
+    ],
+    "exTr": {
+     "ru": "В жилых помещениях не курить.",
+     "ua": "У житлових приміщеннях не палити.",
+     "pl": "Zakaz palenia w części mieszkalnej.",
+     "ro": "Fumatul interzis în zona de locuit."
+    }
+   },
+   {
+    "w": "boiler suit",
+    "ipa": "/ˈbɔɪlə suːt/",
+    "cyr": "бо́йлэ су:т",
+    "tr": {
+     "en": "work overalls",
+     "ru": "рабочий комбинезон",
+     "ua": "робочий комбінезон",
+     "pl": "kombinezon roboczy",
+     "ro": "salopetă de lucru"
+    },
+    "ex": "Your boiler suit and gloves are in the locker.",
+    "forms": [
+     "boiler"
+    ],
+    "exTr": {
+     "ru": "Комбинезон и перчатки — в шкафчике.",
+     "ua": "Комбінезон і рукавиці — у шафці.",
+     "pl": "Kombinezon i rękawice są w szafce.",
+     "ro": "Salopeta și mănușile sunt în dulăpior."
+    }
+   },
+   {
+    "w": "hard hat",
+    "ipa": "/ˈhɑːd hæt/",
+    "cyr": "ха:д хэт",
+    "tr": {
+     "en": "a safety helmet",
+     "ru": "каска",
+     "ua": "каска",
+     "pl": "kask",
+     "ro": "cască de protecție"
+    },
+    "ex": "Always wear your hard hat on deck.",
+    "forms": [
+     "hat",
+     "hats"
+    ],
+    "exTr": {
+     "ru": "На палубе всегда носи каску.",
+     "ua": "На палубі завжди носи каску.",
+     "pl": "Na pokładzie zawsze noś kask.",
+     "ro": "Pe punte poartă mereu casca."
+    }
+   },
+   {
+    "w": "deck",
+    "ipa": "/dek/",
+    "cyr": "дэк",
+    "tr": {
+     "en": "a floor of the ship; also the open area outside",
+     "ru": "палуба",
+     "ua": "палуба",
+     "pl": "pokład",
+     "ro": "punte"
+    },
+    "ex": "Your cabin is on B deck.",
+    "forms": [
+     "deck",
+     "decks"
+    ],
+    "exTr": {
+     "ru": "Ваша каюта на палубе B.",
+     "ua": "Ваша каюта на палубі B.",
+     "pl": "Twoja kabina jest na pokładzie B.",
+     "ro": "Cabina ta e pe puntea B."
+    }
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Good morning. I'm the new AB, Marko Kovalenko.",
+    "tr": {
+     "ru": "Доброе утро. Я новый AB, Марко Коваленко.",
+     "ua": "Доброго ранку. Я новий AB, Марко Коваленко.",
+     "pl": "Dzień dobry. Jestem nowym AB, Marko Kovalenko.",
+     "ro": "Bună dimineața. Sunt noul AB, Marko Kovalenko."
+    },
+    "note": {
+     "en": "Rank first, then your name: the gangway watch needs to know who you are for the ship.",
+     "ru": "Сначала должность, потом имя: вахтенному у трапа важно, кто вы для судна.",
+     "ua": "Спочатку посада, потім ім'я: вахтовому біля трапа важливо, хто ви для судна.",
+     "pl": "Najpierw stanowisko, potem nazwisko: wachtowy przy trapie musi wiedzieć, kim jesteś dla statku.",
+     "ro": "Întâi funcția, apoi numele: marinarul de la scară trebuie să știe cine ești pentru navă."
+    }
+   },
+   {
+    "en": "I'm here to relieve Juan.",
+    "tr": {
+     "ru": "Я прибыл сменить Хуана.",
+     "ua": "Я прибув змінити Хуана.",
+     "pl": "Przyjechałem zmienić Juana.",
+     "ro": "Am venit să-l înlocuiesc pe Juan."
+    }
+   },
+   {
+    "en": "Here are my seaman's book and passport.",
+    "tr": {
+     "ru": "Вот моя мореходная книжка и паспорт.",
+     "ua": "Ось моя послужна книжка й паспорт.",
+     "pl": "Oto moja książeczka żeglarska i paszport.",
+     "ro": "Poftiți carnetul de marinar și pașaportul."
+    }
+   },
+   {
+    "en": "Nice to meet you.",
+    "tr": {
+     "ru": "Приятно познакомиться.",
+     "ua": "Приємно познайомитися.",
+     "pl": "Miło cię poznać.",
+     "ro": "Încântat de cunoștință."
+    }
+   },
+   {
+    "en": "Where is my cabin?",
+    "tr": {
+     "ru": "Где моя каюта?",
+     "ua": "Де моя каюта?",
+     "pl": "Gdzie jest moja kabina?",
+     "ro": "Unde e cabina mea?"
+    }
+   },
+   {
+    "en": "Where is my muster station?",
+    "tr": {
+     "ru": "Где моё место сбора?",
+     "ua": "Де моє місце збору?",
+     "pl": "Gdzie jest moje miejsce zbiórki?",
+     "ro": "Unde e punctul meu de adunare?"
+    }
+   },
+   {
+    "en": "When does my watch start?",
+    "tr": {
+     "ru": "Когда начинается моя вахта?",
+     "ua": "Коли починається моя вахта?",
+     "pl": "Kiedy zaczyna się moja wachta?",
+     "ro": "Când începe cartul meu?"
+    }
+   },
+   {
+    "en": "Who do I report to?",
+    "tr": {
+     "ru": "Кому я подчиняюсь (кому докладываю)?",
+     "ua": "Кому я підпорядковуюся (кому доповідаю)?",
+     "pl": "Komu podlegam (komu melduję)?",
+     "ro": "Cui raportez?"
+    },
+    "note": {
+     "en": "Ask it on day one. An AB usually reports to the Bosun, an engine rating to the engineer of the watch.",
+     "ru": "Спросите в первый же день. AB обычно подчиняется Bosun, рядовой машинной команды — вахтенному механику.",
+     "ua": "Спитайте в перший же день. AB зазвичай підпорядковується Bosun, рядовий машинної команди — вахтовому механіку.",
+     "pl": "Zapytaj pierwszego dnia. AB zwykle podlega Bosunowi, załoga maszynowa — mechanikowi wachtowemu.",
+     "ro": "Întreabă din prima zi. Un AB raportează de obicei Bosun-ului, un motorist ofițerului mecanic de cart."
+    }
+   },
+   {
+    "en": "I have worked on bulk carriers for six years.",
+    "tr": {
+     "ru": "Я работаю на балкерах шесть лет.",
+     "ua": "Я працюю на балкерах шість років.",
+     "pl": "Pracuję na masowcach od sześciu lat.",
+     "ro": "Lucrez pe vrachiere de șase ani."
+    }
+   },
+   {
+    "en": "This is my first container ship.",
+    "tr": {
+     "ru": "Это мой первый контейнеровоз.",
+     "ua": "Це мій перший контейнеровоз.",
+     "pl": "To mój pierwszy kontenerowiec.",
+     "ro": "E prima mea navă portcontainer."
+    }
+   },
+   {
+    "en": "Say again, please.",
+    "tr": {
+     "ru": "Повторите, пожалуйста.",
+     "ua": "Повторіть, будь ласка.",
+     "pl": "Proszę powtórzyć.",
+     "ro": "Repetați, vă rog."
+    },
+    "note": {
+     "en": "The standard way to ask someone to repeat on board and on the radio. Saying it is professional; guessing is dangerous.",
+     "ru": "Стандартная просьба повторить — на борту и по радио. Переспросить — профессионально, угадывать — опасно.",
+     "ua": "Стандартне прохання повторити — на борту й по радіо. Перепитати — професійно, вгадувати — небезпечно.",
+     "pl": "Standardowa prośba o powtórzenie — na statku i przez radio. Dopytać to profesjonalizm, zgadywać — niebezpiecznie.",
+     "ro": "Felul standard de a cere repetarea — la bord și la radio. A întreba e profesionist, a ghici e periculos."
+    }
+   },
+   {
+    "en": "Could you speak more slowly, please?",
+    "tr": {
+     "ru": "Не могли бы вы говорить медленнее?",
+     "ua": "Чи не могли б ви говорити повільніше?",
+     "pl": "Czy mógłbyś mówić wolniej?",
+     "ro": "Ați putea vorbi mai rar, vă rog?"
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Joining a ship: what to know before and on day one",
+    "ru": "Прибытие на судно: что знать до и в первый день",
+    "ua": "Прибуття на судно: що знати до та в перший день",
+    "pl": "Zaokrętowanie: co wiedzieć przed i pierwszego dnia",
+    "ro": "Îmbarcarea: ce trebuie să știi înainte și în prima zi"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Documents in your hand luggage",
+      "ru": "Документы — в ручной клади",
+      "ua": "Документи — у ручній поклажі",
+      "pl": "Dokumenty w bagażu podręcznym",
+      "ro": "Documentele în bagajul de mână"
+     },
+     "body": {
+      "en": "Carry the **originals** with you, never in checked luggage:\n• **passport** and **seaman's book**\n• your **certificate of competency** (CoC) and its flag endorsement, if your rank needs one\n• STCW **certificates**: Basic Safety Training and the others your rank needs\n• **medical certificate** — under STCW and the MLC it is valid for **at most two years** (one year under 18)\n• a **visa**, if the country of joining or transit needs one\n• your **employment agreement** (SEA) or the joining letter from the crewing agency\n\nThe **agent** often meets the crew at the airport and takes them to the ship.",
+      "ru": "Везите **оригиналы** с собой, никогда не в сданном багаже:\n• **паспорт** и **мореходную книжку**\n• **диплом (CoC)** и его подтверждение флагом, если оно нужно для вашей должности\n• **сертификаты** ПДНВ: начальная подготовка по безопасности (Basic Safety Training) и другие для вашей должности\n• **медицинское свидетельство** — по ПДНВ и MLC оно действует **не больше двух лет** (до 18 лет — год)\n• **визу**, если её требует страна прибытия или транзита\n• **трудовой договор (SEA)** или направление от крюинга\n\nВ порту экипаж часто встречает **агент** и отвозит на судно.",
+      "ua": "Везіть **оригінали** із собою, ніколи не в зданому багажі:\n• **паспорт** і **послужну книжку**\n• **диплом (CoC)** і його підтвердження прапором, якщо воно потрібне для вашої посади\n• **сертифікати** ПДНВ: початкова підготовка з безпеки (Basic Safety Training) та інші для вашої посади\n• **медичне свідоцтво** — за ПДНВ і MLC воно дійсне **не довше двох років** (до 18 років — рік)\n• **візу**, якщо її вимагає країна прибуття чи транзиту\n• **трудовий договір (SEA)** або направлення від крюїнгу\n\nУ порту екіпаж часто зустрічає **агент** і везе на судно.",
+      "pl": "Wieź **oryginały** przy sobie, nigdy w bagażu rejestrowanym:\n• **paszport** i **książeczkę żeglarską**\n• **dyplom (CoC)** i jego uznanie przez banderę, jeśli twoje stanowisko go wymaga\n• **certyfikaty** STCW: podstawowe szkolenie z bezpieczeństwa (Basic Safety Training) i inne dla twojego stanowiska\n• **świadectwo zdrowia** — według STCW i MLC ważne **najwyżej dwa lata** (poniżej 18 lat — rok)\n• **wizę**, jeśli wymaga jej kraj zaokrętowania lub tranzytu\n• **umowę o pracę (SEA)** lub skierowanie z agencji crewingowej\n\nW porcie załogę często odbiera **agent** i zawozi na statek.",
+      "ro": "Ține **originalele** la tine, niciodată în bagajul de cală:\n• **pașaportul** și **carnetul de marinar**\n• **brevetul (CoC)** și recunoașterea de pavilion, dacă funcția ta o cere\n• **certificatele** STCW: instruirea de bază în siguranță (Basic Safety Training) și celelalte pentru funcția ta\n• **certificatul medical** — după STCW și MLC e valabil **cel mult doi ani** (un an sub 18 ani)\n• **viza**, dacă o cere țara de îmbarcare sau de tranzit\n• **contractul de muncă (SEA)** sau scrisoarea de îmbarcare de la agenția de crewing\n\nÎn port echipajul e adesea așteptat de **agent** și dus la navă."
+     },
+     "tip": {
+      "en": "Check the expiry dates before you fly. A certificate that runs out during the contract can stop you at the gangway or at a PSC inspection.",
+      "ru": "Проверьте сроки до вылета. Сертификат, который истекает во время контракта, может остановить вас у трапа или на проверке PSC.",
+      "ua": "Перевірте терміни до вильоту. Сертифікат, що спливає під час контракту, може зупинити вас біля трапа або на перевірці PSC.",
+      "pl": "Sprawdź daty ważności przed wylotem. Certyfikat, który wygaśnie w trakcie kontraktu, może cię zatrzymać przy trapie lub na kontroli PSC.",
+      "ro": "Verifică datele de expirare înainte de zbor. Un certificat care expiră în timpul contractului te poate opri la scară sau la o inspecție PSC."
+     }
+    },
+    {
+     "h": {
+      "en": "At the gangway",
+      "ru": "У трапа",
+      "ua": "Біля трапа",
+      "pl": "Przy trapie",
+      "ro": "La scară"
+     },
+     "body": {
+      "en": "Under the **ISPS Code** every ship controls who comes on board. At the **gangway** the duty AB:\n• asks who you are and why you are there\n• checks your identity document against the crew list or the agent's message\n• writes you in the gangway log and calls the officer of the watch\n\nSay your rank and name clearly, show your passport or seaman's book, and wait. Do not walk on board until you are told to — the gangway watch is doing their job.",
+      "ru": "По **Кодексу ОСПС (ISPS)** каждое судно контролирует, кто поднимается на борт. У **трапа** вахтенный матрос:\n• спрашивает, кто вы и зачем пришли\n• сверяет ваш документ со списком экипажа или сообщением агента\n• записывает вас в журнал у трапа и вызывает вахтенного помощника\n\nЧётко назовите должность и имя, покажите паспорт или мореходную книжку и подождите. Не проходите на борт, пока не скажут, — вахтенный делает свою работу.",
+      "ua": "За **Кодексом ОСПЗ (ISPS)** кожне судно контролює, хто піднімається на борт. Біля **трапа** вахтовий матрос:\n• питає, хто ви й навіщо прийшли\n• звіряє ваш документ зі списком екіпажу чи повідомленням агента\n• записує вас у журнал біля трапа й викликає вахтового помічника\n\nЧітко назвіть посаду й ім'я, покажіть паспорт або послужну книжку й зачекайте. Не проходьте на борт, поки не скажуть, — вахтовий робить свою роботу.",
+      "pl": "Zgodnie z **Kodeksem ISPS** każdy statek kontroluje, kto wchodzi na pokład. Przy **trapie** wachtowy AB:\n• pyta, kim jesteś i po co przyszedłeś\n• sprawdza dokument z listą załogi lub wiadomością od agenta\n• wpisuje cię do dziennika trapowego i wzywa oficera wachtowego\n\nWyraźnie podaj stanowisko i nazwisko, pokaż paszport lub książeczkę i poczekaj. Nie wchodź na pokład, dopóki ci nie powiedzą — wachtowy wykonuje swoją pracę.",
+      "ro": "După **Codul ISPS** fiecare navă controlează cine urcă la bord. La **scară** marinarul de cart:\n• te întreabă cine ești și de ce ai venit\n• îți verifică actul cu lista de echipaj sau mesajul agentului\n• te trece în jurnalul de la scară și îl cheamă pe ofițerul de cart\n\nSpune clar funcția și numele, arată pașaportul sau carnetul de marinar și așteaptă. Nu urca la bord până nu ți se spune — marinarul își face treaba."
+     }
+    },
+    {
+     "h": {
+      "en": "Your first hours",
+      "ru": "Первые часы",
+      "ua": "Перші години",
+      "pl": "Pierwsze godziny",
+      "ro": "Primele ore"
+     },
+     "body": {
+      "en": "• You report to the **Master** or the **Chief Officer** and hand in your documents.\n• You **sign on**: your name goes on the crew list and your agreement is checked.\n• You get your **safety familiarization** before any work (STCW) — alarms, muster station, lifejacket, escape routes. The lesson \"Alarms and muster\" covers it in full.\n• The person you **relieve** gives you a **handover**: your duties, tools, locker, the watch, anything unusual. Ask everything now — tomorrow they will be on a plane.",
+      "ru": "• Вы представляетесь **Master** или **Chief Officer** и сдаёте документы.\n• Вас **оформляют в судовую роль (sign on)**: имя вносят в список экипажа, проверяют договор.\n• До любой работы — **ознакомление по безопасности** (ПДНВ): тревоги, место сбора, жилет, пути эвакуации. Подробно — в уроке «Тревоги и сбор».\n• Тот, кого вы **сменяете**, **передаёт дела**: обязанности, инструмент, шкафчик, вахта, всё необычное. Спрашивайте всё сейчас — завтра он будет в самолёте.",
+      "ua": "• Ви представляєтеся **Master** або **Chief Officer** і здаєте документи.\n• Вас **оформлюють у суднову роль (sign on)**: ім'я вносять у список екіпажу, перевіряють договір.\n• До будь-якої роботи — **ознайомлення з безпеки** (ПДНВ): тривоги, місце збору, жилет, шляхи евакуації. Докладно — в уроці «Тривоги та збір».\n• Той, кого ви **змінюєте**, **передає справи**: обов'язки, інструмент, шафку, вахту, усе незвичне. Питайте все зараз — завтра він буде в літаку.",
+      "pl": "• Meldujesz się u **Mastera** lub **Chief Officera** i oddajesz dokumenty.\n• Zostajesz **zaokrętowany (sign on)**: nazwisko trafia na listę załogi, umowa jest sprawdzana.\n• Przed jakąkolwiek pracą — **szkolenie zapoznawcze** (STCW): alarmy, miejsce zbiórki, kamizelka, drogi ewakuacyjne. Dokładnie w lekcji „Alarmy i zbiórka”.\n• Osoba, którą **zmieniasz**, **przekazuje obowiązki**: zadania, narzędzia, szafkę, wachtę, wszystko nietypowe. Pytaj teraz — jutro będzie w samolocie.",
+      "ro": "• Te prezinți la **Master** sau la **Chief Officer** și predai documentele.\n• Ești **înscris în rol (sign on)**: numele intră pe lista de echipaj, contractul e verificat.\n• Înainte de orice muncă — **instructajul de siguranță** (STCW): alarme, punct de adunare, vestă, căi de evacuare. Pe larg în lecția „Alarme și adunare”.\n• Cel pe care îl **înlocuiești** îți face **predarea**: sarcini, scule, dulăpior, cart, orice e neobișnuit. Întreabă totul acum — mâine va fi în avion."
+     }
+    },
+    {
+     "h": {
+      "en": "Who is who on board",
+      "ru": "Кто есть кто на борту",
+      "ua": "Хто є хто на борту",
+      "pl": "Kto jest kim na statku",
+      "ro": "Cine e cine la bord"
+     },
+     "body": {
+      "en": "Ranks are said in English on every ship:\n• **Deck**: Master, Chief Officer, Second Officer, Third Officer, Bosun, AB (Able Seaman), OS (Ordinary Seaman), Deck Cadet\n• **Engine**: Chief Engineer, Second, Third and Fourth Engineer, ETO (Electro-Technical Officer), Fitter, Motorman (Oiler), Wiper, Engine Cadet\n• **Catering**: Chief Cook, Messman\n\nAn AB works under the **Bosun** in day work and with the officer of the watch on the bridge. The Bosun reports to the Chief Officer, who runs the deck department.",
+      "ru": "Должности на любом судне называют по-английски:\n• **Палуба**: Master, Chief Officer, Second Officer, Third Officer, Bosun, AB (Able Seaman), OS (Ordinary Seaman), Deck Cadet\n• **Машина**: Chief Engineer, Second, Third и Fourth Engineer, ETO (электромеханик), Fitter, Motorman (Oiler), Wiper, Engine Cadet\n• **Камбуз**: Chief Cook, Messman\n\nAB на дневных работах подчиняется **Bosun**, а на вахте работает с вахтенным помощником на мостике. Bosun докладывает Chief Officer, который руководит палубной командой.",
+      "ua": "Посади на будь-якому судні називають англійською:\n• **Палуба**: Master, Chief Officer, Second Officer, Third Officer, Bosun, AB (Able Seaman), OS (Ordinary Seaman), Deck Cadet\n• **Машина**: Chief Engineer, Second, Third і Fourth Engineer, ETO (електромеханік), Fitter, Motorman (Oiler), Wiper, Engine Cadet\n• **Камбуз**: Chief Cook, Messman\n\nAB на денних роботах підпорядковується **Bosun**, а на вахті працює з вахтовим помічником на містку. Bosun доповідає Chief Officer, який керує палубною командою.",
+      "pl": "Stanowiska na każdym statku nazywa się po angielsku:\n• **Pokład**: Master, Chief Officer, Second Officer, Third Officer, Bosun, AB (Able Seaman), OS (Ordinary Seaman), Deck Cadet\n• **Maszyna**: Chief Engineer, Second, Third i Fourth Engineer, ETO (elektroautomatyk), Fitter, Motorman (Oiler), Wiper, Engine Cadet\n• **Kuchnia**: Chief Cook, Messman\n\nAB w pracach dziennych podlega **Bosunowi**, a na wachcie pracuje z oficerem wachtowym na mostku. Bosun melduje się Chief Officerowi, który kieruje działem pokładowym.",
+      "ro": "Funcțiile se spun în engleză pe orice navă:\n• **Punte**: Master, Chief Officer, Second Officer, Third Officer, Bosun, AB (Able Seaman), OS (Ordinary Seaman), Deck Cadet\n• **Mașină**: Chief Engineer, Second, Third și Fourth Engineer, ETO (ofițer electrotehnist), Fitter, Motorman (Oiler), Wiper, Engine Cadet\n• **Bucătărie**: Chief Cook, Messman\n\nUn AB lucrează ziua sub **Bosun**, iar în cart cu ofițerul de cart pe comandă. Bosun-ul raportează Chief Officer-ului, care conduce departamentul punte."
+     }
+    },
+    {
+     "h": {
+      "en": "Watches and hours of rest",
+      "ru": "Вахты и часы отдыха",
+      "ua": "Вахти та години відпочинку",
+      "pl": "Wachty i godziny odpoczynku",
+      "ro": "Carturile și orele de odihnă"
+     },
+     "body": {
+      "en": "On most ships at sea the bridge watches are four hours on, eight off:\n• **00–04 and 12–16** — usually the Second Officer\n• **04–08 and 16–20** — usually the Chief Officer\n• **08–12 and 20–24** — usually the Third Officer\n\nAn AB keeps the same hours as an officer. In port the rhythm changes — for example **six on, six off** at the gangway.\n\nThe **MLC and STCW** set the minimum **hours of rest**: at least **10 hours in any 24** and **77 in any 7 days**. Rest may be split into no more than two periods, one of them at least **6 hours** long. Your hours are recorded — check the record before you sign it.",
+      "ru": "На большинстве судов в море ходовые вахты — четыре часа через восемь:\n• **00–04 и 12–16** — обычно Second Officer\n• **04–08 и 16–20** — обычно Chief Officer\n• **08–12 и 20–24** — обычно Third Officer\n\nAB стоит те же часы, что и его помощник. В порту ритм другой — например, **шесть через шесть** у трапа.\n\n**MLC и ПДНВ** устанавливают минимум **отдыха**: не меньше **10 часов за любые 24** и **77 за любые 7 дней**. Отдых можно делить не больше чем на два периода, один из них — не короче **6 часов**. Ваши часы записывают — проверяйте запись, прежде чем подписать.",
+      "ua": "На більшості суден у морі ходові вахти — чотири години через вісім:\n• **00–04 і 12–16** — зазвичай Second Officer\n• **04–08 і 16–20** — зазвичай Chief Officer\n• **08–12 і 20–24** — зазвичай Third Officer\n\nAB стоїть ті самі години, що і його помічник. У порту ритм інший — наприклад, **шість через шість** біля трапа.\n\n**MLC і ПДНВ** встановлюють мінімум **відпочинку**: не менше **10 годин за будь-які 24** і **77 за будь-які 7 днів**. Відпочинок можна ділити не більше ніж на два періоди, один із них — не коротший за **6 годин**. Ваші години записують — перевіряйте запис, перш ніж підписати.",
+      "pl": "Na większości statków na morzu wachty nawigacyjne trwają cztery godziny co osiem:\n• **00–04 i 12–16** — zwykle Second Officer\n• **04–08 i 16–20** — zwykle Chief Officer\n• **08–12 i 20–24** — zwykle Third Officer\n\nAB pełni te same godziny co jego oficer. W porcie rytm się zmienia — na przykład **sześć na sześć** przy trapie.\n\n**MLC i STCW** ustalają minimum **odpoczynku**: co najmniej **10 godzin w każdej dobie** i **77 w każdych 7 dniach**. Odpoczynek można podzielić najwyżej na dwa okresy, z których jeden trwa co najmniej **6 godzin**. Twoje godziny są zapisywane — sprawdź zapis, zanim go podpiszesz.",
+      "ro": "Pe majoritatea navelor, pe mare carturile de navigație sunt patru ore din opt:\n• **00–04 și 12–16** — de obicei Second Officer\n• **04–08 și 16–20** — de obicei Chief Officer\n• **08–12 și 20–24** — de obicei Third Officer\n\nUn AB face aceleași ore ca ofițerul lui. În port ritmul se schimbă — de exemplu **șase cu șase** la scară.\n\n**MLC și STCW** fixează minimul de **odihnă**: cel puțin **10 ore în orice 24** și **77 în orice 7 zile**. Odihna poate fi împărțită în cel mult două perioade, una de cel puțin **6 ore**. Orele tale sunt înregistrate — verifică înregistrarea înainte s-o semnezi."
+     }
+    },
+    {
+     "h": {
+      "en": "Talking about your experience",
+      "ru": "Как рассказывать о своём опыте",
+      "ua": "Як розповідати про свій досвід",
+      "pl": "Jak mówić o swoim doświadczeniu",
+      "ro": "Cum vorbești despre experiența ta"
+     },
+     "body": {
+      "en": "On board, at a crewing interview and in the Marlins test you will be asked: **\"How long have you been at sea?\"**, **\"What ships have you worked on?\"**\n\n• Give exact numbers and vessel types: \"**I have worked on bulk carriers for six years.**\"\n• Say what is new for you — it is honest and helps the people who train you: \"**This is my first container ship.**\"\n• If you do not understand, say \"**Say again, please**\" or \"**Could you speak more slowly?**\" Nobody expects perfect English; everybody expects you to check.\n\nThe grammar is in step 5: **Present Perfect** for experience up to now, **Past Simple** for a finished contract.",
+      "ru": "На борту, на собеседовании в крюинге и в тесте Marlins вас спросят: **«How long have you been at sea?»**, **«What ships have you worked on?»**\n\n• Называйте точные цифры и типы судов: «**I have worked on bulk carriers for six years.**»\n• Говорите, что для вас ново, — это честно и помогает тем, кто будет вас учить: «**This is my first container ship.**»\n• Если не поняли, скажите «**Say again, please**» или «**Could you speak more slowly?**» Идеального английского никто не ждёт; ждут, что вы переспросите.\n\nГрамматика — в шаге 5: **Present Perfect** для опыта до сегодняшнего дня, **Past Simple** для законченного контракта.",
+      "ua": "На борту, на співбесіді в крюїнгу й у тесті Marlins вас спитають: **«How long have you been at sea?»**, **«What ships have you worked on?»**\n\n• Називайте точні цифри й типи суден: «**I have worked on bulk carriers for six years.**»\n• Кажіть, що для вас нове, — це чесно й допомагає тим, хто вас навчатиме: «**This is my first container ship.**»\n• Якщо не зрозуміли, скажіть «**Say again, please**» або «**Could you speak more slowly?**» Ідеальної англійської ніхто не чекає; чекають, що ви перепитаєте.\n\nГраматика — у кроці 5: **Present Perfect** для досвіду до сьогодні, **Past Simple** для закінченого контракту.",
+      "pl": "Na statku, na rozmowie w crewingu i w teście Marlins zapytają cię: **„How long have you been at sea?”**, **„What ships have you worked on?”**\n\n• Podawaj dokładne liczby i typy statków: „**I have worked on bulk carriers for six years.**”\n• Mów, co jest dla ciebie nowe — to uczciwe i pomaga tym, którzy będą cię uczyć: „**This is my first container ship.**”\n• Jeśli nie rozumiesz, powiedz „**Say again, please**” albo „**Could you speak more slowly?**” Nikt nie oczekuje idealnego angielskiego; oczekuje się, że dopytasz.\n\nGramatyka jest w kroku 5: **Present Perfect** dla doświadczenia do dziś, **Past Simple** dla zakończonego kontraktu.",
+      "ro": "La bord, la interviul de crewing și în testul Marlins vei fi întrebat: **„How long have you been at sea?”**, **„What ships have you worked on?”**\n\n• Dă cifre exacte și tipuri de nave: „**I have worked on bulk carriers for six years.**”\n• Spune ce e nou pentru tine — e cinstit și îi ajută pe cei care te vor învăța: „**This is my first container ship.**”\n• Dacă nu înțelegi, spune „**Say again, please**” sau „**Could you speak more slowly?**” Nimeni nu așteaptă o engleză perfectă; toți așteaptă să întrebi.\n\nGramatica e la pasul 5: **Present Perfect** pentru experiența până azi, **Past Simple** pentru un contract încheiat."
+     },
+     "tip": {
+      "en": "Prepare three sentences about yourself — rank, years at sea, ship types — and say them aloud until they come without thinking.",
+      "ru": "Подготовьте три фразы о себе — должность, годы в море, типы судов — и проговаривайте вслух, пока не станут получаться не задумываясь.",
+      "ua": "Підготуйте три фрази про себе — посада, роки в морі, типи суден — і проговорюйте вголос, поки не виходитимуть не замислюючись.",
+      "pl": "Przygotuj trzy zdania o sobie — stanowisko, lata na morzu, typy statków — i powtarzaj na głos, aż będą płynąć bez zastanowienia.",
+      "ro": "Pregătește trei propoziții despre tine — funcția, anii pe mare, tipurile de nave — și spune-le cu voce tare până ies fără să te gândești."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "Meeting the Bosun at the gangway",
+    "ru": "Встреча с боцманом у трапа",
+    "ua": "Зустріч із боцманом біля трапа",
+    "pl": "Spotkanie z bosmanem przy trapie",
+    "ro": "Întâlnirea cu boțmanul la pasarelă"
+   },
+   "scene": {
+    "en": "Marko, a new AB, arrives at the gangway of a container ship. Ramon, the Bosun, meets him. Listen first without the text, then answer the questions.",
+    "ru": "Марко, новый AB, прибывает к трапу контейнеровоза. Его встречает Рамон, Bosun. Сначала послушайте без текста, потом ответьте на вопросы.",
+    "ua": "Марко, новий AB, прибуває до трапа контейнеровоза. Його зустрічає Рамон, Bosun. Спершу послухайте без тексту, потім дайте відповіді на питання.",
+    "pl": "Marko, nowy AB, przychodzi do trapu kontenerowca. Wita go Ramon, Bosun. Najpierw posłuchaj bez tekstu, potem odpowiedz na pytania.",
+    "ro": "Marko, noul AB, ajunge la pasarela unei nave portcontainer. Îl întâmpină Ramon, Bosun. Ascultați întâi fără text, apoi răspundeți la întrebări."
+   },
+   "lines": [
+    {
+     "speaker": "Ramon",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Good morning! Welcome on board. Are you the new AB?"
+    },
+    {
+     "speaker": "Marko",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Good morning. Yes, I'm Marko Kovalenko, the new Able Seaman. I'm here to relieve Juan."
+    },
+    {
+     "speaker": "Ramon",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Nice to meet you, Marko. I'm Ramon, the Bosun. Can I see your seaman's book and your passport, please?"
+    },
+    {
+     "speaker": "Marko",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Here you are. I have worked on bulk carriers for six years, but this is my first container ship."
+    },
+    {
+     "speaker": "Ramon",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "No problem. First, the Chief Officer will do your safety familiarization. Then I'll show you your cabin. It's on B deck, cabin two-one-four."
+    },
+    {
+     "speaker": "Marko",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Two-one-four, on B deck. Got it. And where is my muster station?"
+    },
+    {
+     "speaker": "Ramon",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Number two, on the starboard side, next to the lifeboat. Your lifejacket is in your cabin."
+    },
+    {
+     "speaker": "Marko",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Thank you. When do I start my watch?"
+    },
+    {
+     "speaker": "Ramon",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "You'll be on the eight-to-twelve watch. You start tomorrow at oh-eight-hundred."
+    },
+    {
+     "speaker": "Marko",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Eight to twelve, from tomorrow. Understood."
+    },
+    {
+     "speaker": "Ramon",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Lunch is at half past eleven in the mess room. See you there!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who is Marko going to relieve?",
+     "options": [
+      "Ramon",
+      "Juan",
+      "the Chief Officer",
+      "the Second Officer"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"I'm here to relieve Juan.\" Ramon is the Bosun.",
+      "ru": "«I'm here to relieve Juan». Рамон — это Bosun.",
+      "ua": "«I'm here to relieve Juan». Рамон — це Bosun.",
+      "pl": "„I'm here to relieve Juan”. Ramon to Bosun.",
+      "ro": "„I'm here to relieve Juan”. Ramon e Bosun-ul."
+     }
+    },
+    {
+     "q": "Where is Marko's cabin?",
+     "options": [
+      "241, on B deck",
+      "214, on D deck",
+      "214, on B deck",
+      "204, on B deck"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"On B deck, cabin two-one-four\": 214, said digit by digit.",
+      "ru": "«On B deck, cabin two-one-four» — 214, по цифрам.",
+      "ua": "«On B deck, cabin two-one-four» — 214, по цифрах.",
+      "pl": "„On B deck, cabin two-one-four” — 214, cyfra po cyfrze.",
+      "ro": "„On B deck, cabin two-one-four” — 214, cifră cu cifră."
+     }
+    },
+    {
+     "q": "Where is his muster station?",
+     "options": [
+      "Number two, port side",
+      "Number two, starboard side",
+      "Number four, starboard side",
+      "In the mess room"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Number two, on the starboard side, next to the lifeboat.\"",
+      "ru": "«Number two, on the starboard side» — номер два, правый борт.",
+      "ua": "«Number two, on the starboard side» — номер два, правий борт.",
+      "pl": "„Number two, on the starboard side” — numer dwa, prawa burta.",
+      "ro": "„Number two, on the starboard side” — numărul doi, tribord."
+     }
+    },
+    {
+     "q": "What happens first?",
+     "options": [
+      "Lunch in the mess room",
+      "The Bosun shows him his cabin",
+      "The safety familiarization",
+      "His first watch"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"First, the Chief Officer will do your safety familiarization.\"",
+      "ru": "«First, the Chief Officer will do your safety familiarization» — сначала ознакомление.",
+      "ua": "«First, the Chief Officer will do your safety familiarization» — спочатку ознайомлення.",
+      "pl": "„First… safety familiarization” — najpierw szkolenie zapoznawcze.",
+      "ro": "„First… safety familiarization” — întâi instructajul."
+     }
+    },
+    {
+     "q": "When does his first watch start?",
+     "options": [
+      "Today at 08:00",
+      "Tomorrow at 08:00",
+      "Tomorrow at 12:00",
+      "Today at 11:30"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"You start tomorrow at oh-eight-hundred.\"",
+      "ru": "«You start tomorrow at oh-eight-hundred» — завтра в 08:00.",
+      "ua": "«You start tomorrow at oh-eight-hundred» — завтра о 08:00.",
+      "pl": "„You start tomorrow at oh-eight-hundred” — jutro o 08:00.",
+      "ro": "„You start tomorrow at oh-eight-hundred” — mâine la 08:00."
+     }
+    },
+    {
+     "q": "What experience does Marko have?",
+     "options": [
+      "Six years on container ships",
+      "Six years on bulk carriers",
+      "Six months on bulk carriers",
+      "Sixteen years on tankers"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Six years on bulk carriers, but this is my first container ship.\"",
+      "ru": "Шесть лет на балкерах, а контейнеровоз — первый.",
+      "ua": "Шість років на балкерах, а контейнеровоз — перший.",
+      "pl": "Sześć lat na masowcach, a kontenerowiec jest pierwszy.",
+      "ro": "Șase ani pe vrachiere, iar portcontainerul e primul."
+     }
+    }
+   ],
+   "lineTr": [
+    {
+     "pl": "Dzień dobry! Witamy na pokładzie. Jesteś nowym AB?",
+     "ro": "Bună dimineața! Bine ați venit la bord. Sunteți noul AB?",
+     "ru": "Доброе утро! Добро пожаловать на борт. Вы новый AB?",
+     "ua": "Доброго ранку! Ласкаво просимо на борт. Ви новий AB?"
+    },
+    {
+     "pl": "Dzień dobry. Tak, jestem Marko Kovalenko, nowy Able Seaman. Przyjechałem zmienić Juana.",
+     "ro": "Bună dimineața. Da, sunt Marko Kovalenko, noul Able Seaman. Am venit să-l înlocuiesc pe Juan.",
+     "ru": "Доброе утро. Да, я Марко Коваленко, новый Able Seaman. Я прибыл сменить Хуана.",
+     "ua": "Доброго ранку. Так, я Марко Коваленко, новий Able Seaman. Я прибув змінити Хуана."
+    },
+    {
+     "pl": "Miło cię poznać, Marko. Jestem Ramon, Bosun. Mogę zobaczyć twoją książeczkę żeglarską i paszport?",
+     "ro": "Încântat de cunoștință, Marko. Sunt Ramon, Bosun. Pot să văd carnetul de marinar și pașaportul, vă rog?",
+     "ru": "Приятно познакомиться, Марко. Я Рамон, Bosun. Можно взглянуть на вашу мореходную книжку и паспорт?",
+     "ua": "Приємно познайомитися, Марко. Я Рамон, Bosun. Можна подивитися вашу послужну книжку моряка й паспорт?"
+    },
+    {
+     "pl": "Proszę bardzo. Pracuję na masowcach od sześciu lat, ale to mój pierwszy kontenerowiec.",
+     "ro": "Poftiți. Lucrez pe vrachiere de șase ani, dar aceasta este prima mea navă portcontainer.",
+     "ru": "Вот, пожалуйста. Я работаю на балкерах шесть лет, но это мой первый контейнеровоз.",
+     "ua": "Ось, будь ласка. Я працюю на балкерах шість років, але це мій перший контейнеровоз."
+    },
+    {
+     "pl": "Nie ma problemu. Najpierw Chief Officer przeprowadzi szkolenie zapoznawcze z bezpieczeństwa. Potem pokażę ci kabinę. Jest na pokładzie B, kabina dwieście czternaście.",
+     "ro": "Nicio problemă. Mai întâi, Chief Officer vă va face instructajul de siguranță. Apoi vă arăt cabina. E pe puntea B, cabina două sute paisprezece.",
+     "ru": "Не проблема. Сначала Chief Officer проведёт с вами ознакомление по безопасности. Потом я покажу вам каюту. Она на палубе B, каюта двести четырнадцать.",
+     "ua": "Не проблема. Спочатку Chief Officer проведе з вами ознайомлення з безпеки. Потім я покажу вам каюту. Вона на палубі B, каюта двісті чотирнадцять."
+    },
+    {
+     "pl": "Dwieście czternaście, pokład B. Jasne. A gdzie jest moje miejsce zbiórki?",
+     "ro": "Două sute paisprezece, puntea B. Am înțeles. Și unde este punctul meu de adunare?",
+     "ru": "Двести четырнадцать, палуба B. Понял. А где моё место сбора по тревоге?",
+     "ua": "Двісті чотирнадцять, палуба B. Зрозумів. А де моє місце збору за тривогою?"
+    },
+    {
+     "pl": "Numer dwa, na prawej burcie, obok łodzi ratunkowej. Twoja kamizelka ratunkowa jest w kabinie.",
+     "ro": "Numărul doi, la tribord, lângă barca de salvare. Vesta de salvare e în cabină.",
+     "ru": "Номер два, по правому борту, рядом со спасательной шлюпкой. Ваш спасательный жилет в каюте.",
+     "ua": "Номер два, по правому борту, поруч із рятувальною шлюпкою. Ваш рятувальний жилет у каюті."
+    },
+    {
+     "pl": "Dziękuję. Kiedy zaczynam wachtę?",
+     "ro": "Mulțumesc. Când încep cartul?",
+     "ru": "Спасибо. Когда я заступаю на вахту?",
+     "ua": "Дякую. Коли я заступаю на вахту?"
+    },
+    {
+     "pl": "Będziesz na wachcie od ósmej do dwunastej. Zaczynasz jutro o 08:00.",
+     "ro": "Veți fi în cartul de la opt la douăsprezece. Începeți mâine la 08:00.",
+     "ru": "Вы будете на вахте с восьми до двенадцати. Начинаете завтра в 08:00.",
+     "ua": "Ви будете на вахті з восьмої до дванадцятої. Починаєте завтра о 08:00."
+    },
+    {
+     "pl": "Od ósmej do dwunastej, od jutra. Zrozumiałem.",
+     "ro": "De la opt la douăsprezece, de mâine. Am înțeles.",
+     "ru": "С восьми до двенадцати, с завтрашнего дня. Понял.",
+     "ua": "З восьмої до дванадцятої, із завтрашнього дня. Зрозумів."
+    },
+    {
+     "pl": "Obiad jest o wpół do dwunastej w mesie. Do zobaczenia!",
+     "ro": "Prânzul este la unsprezece și jumătate în sala de mese. Ne vedem acolo!",
+     "ru": "Обед в половине двенадцатого в столовой. Увидимся там!",
+     "ua": "Обід о пів на дванадцяту в їдальні. Побачимося там!"
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "The handover from Juan",
+    "ru": "Передача дел от Хуана",
+    "ua": "Передача справ від Хуана",
+    "pl": "Przekazanie obowiązków od Juana",
+    "ro": "Predarea de la Juan"
+   },
+   "scene": {
+    "en": "Juan, the AB Marko relieves, shows him the job before signing off: the watch, day work, his locker — and one piece of advice.",
+    "ru": "Хуан, AB, которого сменяет Марко, показывает ему работу перед списанием: вахта, дневные работы, шкафчик — и один совет.",
+    "ua": "Хуан, AB, якого змінює Марко, показує йому роботу перед списанням: вахта, денні роботи, шафка — і одна порада.",
+    "pl": "Juan, AB, którego zmienia Marko, pokazuje mu pracę przed wyokrętowaniem: wachta, prace dzienne, szafka — i jedna rada.",
+    "ro": "Juan, AB-ul pe care îl înlocuiește Marko, îi arată treaba înainte să debarce: cartul, munca de zi, dulăpiorul — și un sfat."
+   },
+   "lines": [
+    {
+     "speaker": "Juan",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Hi, you must be Marko. I'm Juan. You're relieving me, so let me show you everything before I sign off."
+    },
+    {
+     "speaker": "Marko",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Thanks, Juan. How long have you been on board?"
+    },
+    {
+     "speaker": "Juan",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Nine months. I signed on in March, in Singapore. My flight home is tomorrow at six in the morning."
+    },
+    {
+     "speaker": "Marko",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Nine months! What do I need to know first?"
+    },
+    {
+     "speaker": "Juan",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "At sea you keep the eight-to-twelve watch with the Third Officer. You are the lookout, and you steer when he asks. In port you do gangway watch, six hours on, six hours off."
+    },
+    {
+     "speaker": "Marko",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Six on, six off in port. OK. And day work?"
+    },
+    {
+     "speaker": "Juan",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Day work is with the Bosun, from eight to five. We are chipping and painting the main deck now. Your boiler suit, hard hat and gloves are in the locker next to the paint store."
+    },
+    {
+     "speaker": "Marko",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Which locker is mine?"
+    },
+    {
+     "speaker": "Juan",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Number seven. Here's the key. The laundry is on A deck, and the Third Officer has the internet password."
+    },
+    {
+     "speaker": "Marko",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Have you got any advice for me?"
+    },
+    {
+     "speaker": "Juan",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Yes. If you don't understand an order, say: say again, please. Nobody laughs. And always wear your hard hat on deck."
+    },
+    {
+     "speaker": "Marko",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Say again, please. I'll remember that. Thank you, Juan, and have a good trip home!"
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Привет, ты, наверное, Марко. Я Хуан. Ты меня сменяешь, так что давай я всё покажу, пока не списался.",
+     "ua": "Привіт, ти, мабуть, Марко. Я Хуан. Ти мене змінюєш, тож давай я все покажу, поки не списався.",
+     "pl": "Cześć, ty pewnie jesteś Marko. Jestem Juan. Zmieniasz mnie, więc pokażę ci wszystko, zanim się wyokrętuję.",
+     "ro": "Salut, tu trebuie să fii Marko. Sunt Juan. Mă înlocuiești, așa că îți arăt tot înainte să debarc."
+    },
+    {
+     "ru": "Спасибо, Хуан. Сколько ты уже на борту?",
+     "ua": "Дякую, Хуане. Скільки ти вже на борту?",
+     "pl": "Dzięki, Juan. Jak długo jesteś na pokładzie?",
+     "ro": "Mulțumesc, Juan. De cât timp ești la bord?"
+    },
+    {
+     "ru": "Девять месяцев. Сел на судно в марте, в Сингапуре. Мой рейс домой — завтра в шесть утра.",
+     "ua": "Дев'ять місяців. Сів на судно в березні, у Сінгапурі. Мій рейс додому — завтра о шостій ранку.",
+     "pl": "Dziewięć miesięcy. Zaokrętowałem w marcu, w Singapurze. Mój lot do domu jest jutro o szóstej rano.",
+     "ro": "Nouă luni. M-am îmbarcat în martie, în Singapore. Zborul meu spre casă e mâine la șase dimineața."
+    },
+    {
+     "ru": "Девять месяцев! Что мне нужно знать в первую очередь?",
+     "ua": "Дев'ять місяців! Що мені треба знати насамперед?",
+     "pl": "Dziewięć miesięcy! Co muszę wiedzieć najpierw?",
+     "ro": "Nouă luni! Ce trebuie să știu mai întâi?"
+    },
+    {
+     "ru": "В море стоишь вахту с восьми до двенадцати с Third Officer. Ты впередсмотрящий и рулевой, когда он попросит. В порту — вахта у трапа, шесть через шесть.",
+     "ua": "У морі стоїш вахту з восьмої до дванадцятої з Third Officer. Ти впереддивлячий і стерновий, коли він попросить. У порту — вахта біля трапа, шість через шість.",
+     "pl": "Na morzu masz wachtę od ósmej do dwunastej z Third Officerem. Jesteś obserwatorem i sternikiem, kiedy poprosi. W porcie — wachta przy trapie, sześć na sześć.",
+     "ro": "Pe mare faci cartul opt–douăsprezece cu Third Officer. Ești om de veghe și timonier când îți cere. În port faci cart la scară, șase cu șase."
+    },
+    {
+     "ru": "В порту шесть через шесть. Понятно. А дневные работы?",
+     "ua": "У порту шість через шість. Зрозуміло. А денні роботи?",
+     "pl": "W porcie sześć na sześć. Jasne. A prace dzienne?",
+     "ro": "În port șase cu șase. Bine. Și munca de zi?"
+    },
+    {
+     "ru": "Дневные работы — с Bosun, с восьми до пяти. Сейчас обиваем ржавчину и красим главную палубу. Твой комбинезон, каска и перчатки — в шкафчике рядом с малярной кладовой.",
+     "ua": "Денні роботи — з Bosun, з восьмої до п'ятої. Зараз оббиваємо іржу й фарбуємо головну палубу. Твій комбінезон, каска й рукавиці — у шафці поруч із малярною коморою.",
+     "pl": "Prace dzienne z Bosunem, od ósmej do piątej. Teraz skuwamy rdzę i malujemy pokład główny. Twój kombinezon, kask i rękawice są w szafce obok magazynu farb.",
+     "ro": "Munca de zi e cu Bosun-ul, de la opt la cinci. Acum ciocănim rugina și vopsim puntea principală. Salopeta, casca și mănușile tale sunt în dulăpiorul de lângă magazia de vopsea."
+    },
+    {
+     "ru": "Какой шкафчик мой?",
+     "ua": "Яка шафка моя?",
+     "pl": "Która szafka jest moja?",
+     "ro": "Care dulăpior e al meu?"
+    },
+    {
+     "ru": "Номер семь. Вот ключ. Прачечная на палубе A, а пароль от интернета — у Third Officer.",
+     "ua": "Номер сім. Ось ключ. Пральня на палубі A, а пароль від інтернету — у Third Officer.",
+     "pl": "Numer siedem. Masz klucz. Pralnia jest na pokładzie A, a hasło do internetu ma Third Officer.",
+     "ro": "Numărul șapte. Uite cheia. Spălătoria e pe puntea A, iar parola de internet o are Third Officer."
+    },
+    {
+     "ru": "Есть совет для меня?",
+     "ua": "Є порада для мене?",
+     "pl": "Masz dla mnie jakąś radę?",
+     "ro": "Ai vreun sfat pentru mine?"
+    },
+    {
+     "ru": "Да. Если не понял приказ, скажи: «Say again, please». Никто не смеётся. И на палубе всегда носи каску.",
+     "ua": "Так. Якщо не зрозумів наказ, скажи: «Say again, please». Ніхто не сміється. І на палубі завжди носи каску.",
+     "pl": "Tak. Jeśli nie rozumiesz polecenia, powiedz: „Say again, please”. Nikt się nie śmieje. I na pokładzie zawsze noś kask.",
+     "ro": "Da. Dacă nu înțelegi un ordin, spune: „Say again, please”. Nimeni nu râde. Și pe punte poartă mereu casca."
+    },
+    {
+     "ru": "«Say again, please». Запомню. Спасибо, Хуан, и счастливой дороги домой!",
+     "ua": "«Say again, please». Запам'ятаю. Дякую, Хуане, і щасливої дороги додому!",
+     "pl": "„Say again, please”. Zapamiętam. Dzięki, Juan, i szczęśliwej podróży do domu!",
+     "ro": "„Say again, please”. Țin minte. Mulțumesc, Juan, și drum bun acasă!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How long has Juan been on board?",
+     "options": [
+      "Nine weeks",
+      "Five months",
+      "Six months",
+      "Nine months"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Nine months. I signed on in March.\"",
+      "ru": "«Nine months» — девять месяцев.",
+      "ua": "«Nine months» — дев'ять місяців.",
+      "pl": "„Nine months” — dziewięć miesięcy.",
+      "ro": "„Nine months” — nouă luni."
+     }
+    },
+    {
+     "q": "When is Juan's flight home?",
+     "options": [
+      "Tomorrow at 06:00",
+      "Today at 18:00",
+      "Next Monday",
+      "Tomorrow at 16:00"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Tomorrow at six in the morning.\"",
+      "ru": "«Tomorrow at six in the morning» — завтра в шесть утра.",
+      "ua": "«Tomorrow at six in the morning» — завтра о шостій ранку.",
+      "pl": "„Tomorrow at six in the morning” — jutro o szóstej rano.",
+      "ro": "„Tomorrow at six in the morning” — mâine la șase dimineața."
+     }
+    },
+    {
+     "q": "What does Marko do on watch at sea?",
+     "options": [
+      "Only paints the deck",
+      "Lookout, and steers when asked",
+      "Keeps the gangway",
+      "Works in the galley"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"You are the lookout, and you steer when he asks.\"",
+      "ru": "«You are the lookout, and you steer» — впередсмотрящий и рулевой.",
+      "ua": "«You are the lookout, and you steer» — впереддивлячий і стерновий.",
+      "pl": "„You are the lookout, and you steer” — obserwator i sternik.",
+      "ro": "„You are the lookout, and you steer” — om de veghe și timonier."
+     }
+    },
+    {
+     "q": "What is the watch in port?",
+     "options": [
+      "Gangway watch, six on, six off",
+      "No watch in port",
+      "Eight to twelve on the bridge",
+      "Four on, eight off in the engine room"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"In port you do gangway watch, six hours on, six hours off.\"",
+      "ru": "«Six hours on, six hours off» — шесть через шесть у трапа.",
+      "ua": "«Six hours on, six hours off» — шість через шість біля трапа.",
+      "pl": "„Six hours on, six hours off” — sześć na sześć przy trapie.",
+      "ro": "„Six hours on, six hours off” — șase cu șase la scară."
+     }
+    },
+    {
+     "q": "Where is Marko's work gear?",
+     "options": [
+      "On A deck, in the laundry",
+      "In locker number seven, next to the paint store",
+      "In his cabin",
+      "On the bridge"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Boiler suit, hard hat and gloves are in locker seven, next to the paint store.",
+      "ru": "Комбинезон, каска и перчатки — в шкафчике номер семь у малярной кладовой.",
+      "ua": "Комбінезон, каска й рукавиці — у шафці номер сім біля малярної комори.",
+      "pl": "Kombinezon, kask i rękawice są w szafce numer siedem obok magazynu farb.",
+      "ro": "Salopeta, casca și mănușile sunt în dulăpiorul șapte, lângă magazia de vopsea."
+     }
+    },
+    {
+     "q": "What is Juan's advice?",
+     "options": [
+      "Always agree with the Bosun",
+      "Never ask questions",
+      "Say \"Say again, please\" if you don't understand, and wear a hard hat",
+      "Work fast and don't talk"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "Asking again is normal and safe; guessing an order is not.",
+      "ru": "Переспросить — нормально и безопасно; угадывать приказ — нет.",
+      "ua": "Перепитати — нормально й безпечно; вгадувати наказ — ні.",
+      "pl": "Dopytać jest normalne i bezpieczne; zgadywać polecenie — nie.",
+      "ro": "A întreba din nou e normal și sigur; a ghici un ordin — nu."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Talking about your experience: Present Perfect or Past Simple",
+    "ru": "Как рассказать об опыте: Present Perfect или Past Simple",
+    "ua": "Як розповісти про досвід: Present Perfect чи Past Simple",
+    "pl": "Jak mówić o doświadczeniu: Present Perfect czy Past Simple",
+    "ro": "Cum vorbiți despre experiență: Present Perfect sau Past Simple"
+   },
+   "body": {
+    "en": "**Present Perfect** (have / has + the third form of the verb): your experience goes on until now, or the time does not matter.\n• I **have worked** on bulk carriers **for** six years. (and I still do)\n• I **have been** at sea **since** 2018.\n• I **have never worked** on a container ship.\n\n**Past Simple** (the second form): the thing is finished and you say when.\n• I **worked** on a tanker **in** 2021.\n• My last contract **finished in** March.\n\n**for** + a period (for six years, for three months). **since** + the start (since 2018, since March).\n\nAt the interview you hear \"How long have you worked as AB?\" Answer in the Present Perfect: \"I have worked as AB for four years.\" ",
+    "ru": "**Present Perfect** (have / has + 3-я форма глагола) — опыт продолжается до сих пор или время не важно:\n• I **have worked** on bulk carriers **for** six years. — Я работаю на балкерах шесть лет (и сейчас тоже).\n• I **have been** at sea **since** 2018. — Я в море с 2018 года.\n• I **have never worked** on a container ship. — Я никогда не работал на контейнеровозе.\n\n**Past Simple** (2-я форма глагола) — дело закончено и названо время:\n• I **worked** on a tanker **in** 2021. — В 2021 году я работал на танкере.\n• My last contract **finished in** March. — Мой последний контракт закончился в марте.\n\n**for** + срок (for six years, for three months). **since** + с какого момента (since 2018, since March).\n\nНа собеседовании спросят «How long have you worked as AB?» — отвечайте в Present Perfect: «I have worked as AB for four years.»",
+    "ua": "**Present Perfect** (have / has + 3-тя форма дієслова) — досвід триває досі або час не важливий:\n• I **have worked** on bulk carriers **for** six years. — Я працюю на балкерах шість років (і зараз теж).\n• I **have been** at sea **since** 2018. — Я в морі з 2018 року.\n• I **have never worked** on a container ship. — Я ніколи не працював на контейнеровозі.\n\n**Past Simple** (2-га форма дієслова) — справу завершено й названо час:\n• I **worked** on a tanker **in** 2021. — У 2021 році я працював на танкері.\n• My last contract **finished in** March. — Мій останній контракт закінчився в березні.\n\n**for** + строк (for six years, for three months). **since** + з якого моменту (since 2018, since March).\n\nНа співбесіді запитають «How long have you worked as AB?» — відповідайте в Present Perfect: «I have worked as AB for four years.»",
+    "pl": "**Present Perfect** (have / has + trzecia forma czasownika) — doświadczenie trwa do teraz albo czas nie jest ważny:\n• I **have worked** on bulk carriers **for** six years. — Pracuję na masowcach od sześciu lat (i nadal pracuję).\n• I **have been** at sea **since** 2018. — Pływam od 2018 roku.\n• I **have never worked** on a container ship. — Nigdy nie pracowałem na kontenerowcu.\n\n**Past Simple** (druga forma) — rzecz jest zakończona i podajesz, kiedy:\n• I **worked** on a tanker **in** 2021. — W 2021 roku pracowałem na tankowcu.\n• My last contract **finished in** March. — Mój ostatni kontrakt skończył się w marcu.\n\n**for** + okres (for six years, for three months). **since** + od kiedy (since 2018, since March).\n\nNa rozmowie usłyszysz „How long have you worked as AB?” — odpowiadaj w Present Perfect: „I have worked as AB for four years.”",
+    "ro": "**Present Perfect** (have / has + forma a treia a verbului) — experiența continuă până acum sau momentul nu contează:\n• I **have worked** on bulk carriers **for** six years. — Lucrez pe vrachiere de șase ani (și acum).\n• I **have been** at sea **since** 2018. — Sunt pe mare din 2018.\n• I **have never worked** on a container ship. — Nu am lucrat niciodată pe o navă portcontainer.\n\n**Past Simple** (forma a doua) — lucrul s-a încheiat și spuneți când:\n• I **worked** on a tanker **in** 2021. — În 2021 am lucrat pe un tanc petrolier.\n• My last contract **finished in** March. — Ultimul meu contract s-a încheiat în martie.\n\n**for** + o durată (for six years, for three months). **since** + începutul (since 2018, since March).\n\nLa interviu veți auzi „How long have you worked as AB?” — răspundeți la Present Perfect: „I have worked as AB for four years.”"
+   },
+   "examples": [
+    "I have worked on bulk carriers for six years.",
+    "I have been at sea since 2018.",
+    "I have never worked on a container ship.",
+    "I worked on a tanker in 2021.",
+    "My last contract finished in March."
+   ],
+   "exampleTr": [
+    {
+     "pl": "Pracuję na masowcach od sześciu lat.",
+     "ro": "Lucrez pe vrachiere de șase ani.",
+     "ru": "Я работаю на балкерах шесть лет.",
+     "ua": "Я працюю на балкерах шість років."
+    },
+    {
+     "pl": "Pływam od 2018 roku.",
+     "ro": "Sunt pe mare din 2018.",
+     "ru": "Я в море с 2018 года.",
+     "ua": "Я в морі з 2018 року."
+    },
+    {
+     "pl": "Nigdy nie pracowałem na kontenerowcu.",
+     "ro": "Nu am lucrat niciodată pe o navă portcontainer.",
+     "ru": "Я никогда не работал на контейнеровозе.",
+     "ua": "Я ніколи не працював на контейнеровозі."
+    },
+    {
+     "pl": "W 2021 roku pracowałem na tankowcu.",
+     "ro": "În 2021 am lucrat pe un tanc petrolier.",
+     "ru": "В 2021 году я работал на танкере.",
+     "ua": "У 2021 році я працював на танкері."
+    },
+    {
+     "pl": "Mój ostatni kontrakt skończył się w marcu.",
+     "ro": "Ultimul meu contract s-a încheiat în martie.",
+     "ru": "Мой последний контракт закончился в марте.",
+     "ua": "Мій останній контракт закінчився в березні."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Asking questions on board",
+     "ru": "Как задавать вопросы на борту",
+     "ua": "Як ставити запитання на борту",
+     "pl": "Jak zadawać pytania na statku",
+     "ro": "Cum pui întrebări la bord"
+    },
+    "body": {
+     "en": "A newcomer asks many questions. Three patterns cover most of them.\n\n**Where / Who + is / are** — a place or a person:\n• **Where is** my muster station? **Where are** the gloves?\n• **Who is** the Bosun?\n\n**When / What time + does / do + verb** — a routine or a timetable:\n• **When does** my watch start? **What time does** lunch start?\n• Not \"When starts my watch?\" — the verb needs **does** before it.\n\n**Could you + verb, please?** — a polite request:\n• **Could you** show me the paint store, **please**?\n• **Could you** speak more slowly, **please**?\n\nAnd when you do not catch something: **Say again, please.**",
+     "ru": "Новичок задаёт много вопросов. Три схемы покрывают почти все.\n\n**Where / Who + is / are** — место или человек:\n• **Where is** my muster station? — Где моё место сбора? **Where are** the gloves? — Где перчатки?\n• **Who is** the Bosun? — Кто здесь Bosun?\n\n**When / What time + does / do + глагол** — распорядок, расписание:\n• **When does** my watch start? — Когда начинается моя вахта? **What time does** lunch start? — Во сколько обед?\n• Не «When starts my watch?» — перед глаголом нужен **does**.\n\n**Could you + глагол, please?** — вежливая просьба:\n• **Could you** show me the paint store, **please**? — Покажите, пожалуйста, малярную кладовую.\n• **Could you** speak more slowly, **please**? — Говорите, пожалуйста, медленнее.\n\nА если не расслышали: **Say again, please.**",
+     "ua": "Новачок ставить багато запитань. Три схеми покривають майже всі.\n\n**Where / Who + is / are** — місце чи людина:\n• **Where is** my muster station? — Де моє місце збору? **Where are** the gloves? — Де рукавиці?\n• **Who is** the Bosun? — Хто тут Bosun?\n\n**When / What time + does / do + дієслово** — розпорядок, розклад:\n• **When does** my watch start? — Коли починається моя вахта? **What time does** lunch start? — О котрій обід?\n• Не «When starts my watch?» — перед дієсловом потрібне **does**.\n\n**Could you + дієслово, please?** — ввічливе прохання:\n• **Could you** show me the paint store, **please**? — Покажіть, будь ласка, малярну комору.\n• **Could you** speak more slowly, **please**? — Говоріть, будь ласка, повільніше.\n\nА якщо не розчули: **Say again, please.**",
+     "pl": "Nowy na statku zadaje wiele pytań. Trzy schematy obejmują prawie wszystkie.\n\n**Where / Who + is / are** — miejsce lub osoba:\n• **Where is** my muster station? — Gdzie jest moje miejsce zbiórki? **Where are** the gloves? — Gdzie są rękawice?\n• **Who is** the Bosun? — Kto jest Bosunem?\n\n**When / What time + does / do + czasownik** — rozkład dnia:\n• **When does** my watch start? — Kiedy zaczyna się moja wachta? **What time does** lunch start? — O której jest obiad?\n• Nie „When starts my watch?” — przed czasownikiem potrzebne jest **does**.\n\n**Could you + czasownik, please?** — uprzejma prośba:\n• **Could you** show me the paint store, **please**? — Pokażesz mi magazyn farb?\n• **Could you** speak more slowly, **please**? — Możesz mówić wolniej?\n\nA gdy czegoś nie dosłyszysz: **Say again, please.**",
+     "ro": "Un nou-venit pune multe întrebări. Trei tipare acoperă aproape tot.\n\n**Where / Who + is / are** — un loc sau o persoană:\n• **Where is** my muster station? — Unde e punctul meu de adunare? **Where are** the gloves? — Unde sunt mănușile?\n• **Who is** the Bosun? — Cine e Bosun-ul?\n\n**When / What time + does / do + verb** — un program, un orar:\n• **When does** my watch start? — Când începe cartul meu? **What time does** lunch start? — La ce oră e prânzul?\n• Nu „When starts my watch?” — verbul are nevoie de **does** înainte.\n\n**Could you + verb, please?** — o rugăminte politicoasă:\n• **Could you** show me the paint store, **please**? — Îmi arătați magazia de vopsea, vă rog?\n• **Could you** speak more slowly, **please**? — Puteți vorbi mai rar, vă rog?\n\nIar când nu prinzi ceva: **Say again, please.**"
+    },
+    "examples": [
+     "Where is my muster station?",
+     "Who is the Bosun?",
+     "When does my watch start?",
+     "Could you show me the paint store, please?",
+     "Say again, please."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Где моё место сбора?",
+      "ua": "Де моє місце збору?",
+      "pl": "Gdzie jest moje miejsce zbiórki?",
+      "ro": "Unde e punctul meu de adunare?"
+     },
+     {
+      "ru": "Кто здесь Bosun?",
+      "ua": "Хто тут Bosun?",
+      "pl": "Kto jest Bosunem?",
+      "ro": "Cine e Bosun-ul?"
+     },
+     {
+      "ru": "Когда начинается моя вахта?",
+      "ua": "Коли починається моя вахта?",
+      "pl": "Kiedy zaczyna się moja wachta?",
+      "ro": "Când începe cartul meu?"
+     },
+     {
+      "ru": "Покажите, пожалуйста, малярную кладовую.",
+      "ua": "Покажіть, будь ласка, малярну комору.",
+      "pl": "Pokażesz mi magazyn farb?",
+      "ro": "Îmi arătați magazia de vopsea, vă rog?"
+     },
+     {
+      "ru": "Повторите, пожалуйста.",
+      "ua": "Повторіть, будь ласка.",
+      "pl": "Proszę powtórzyć.",
+      "ro": "Repetați, vă rog."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "relieve",
+    "options": [
+     "relieve",
+     "receive",
+     "release",
+     "leave"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "crew",
+    "options": [
+     "cruise",
+     "crew",
+     "screw",
+     "crane"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Your cabin is three-one-five, on C deck.",
+    "options": [
+     "315, C deck",
+     "350, C deck",
+     "315, D deck",
+     "513, C deck"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose the numbers you heard",
+     "ru": "Послушайте и выберите цифры, которые прозвучали",
+     "ua": "Послухайте й виберіть цифри, які прозвучали",
+     "pl": "Posłuchaj i wybierz liczby, które usłyszałeś",
+     "ro": "Ascultați și alegeți numerele auzite"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Your watch starts at oh-four-hundred.",
+    "options": [
+     "14:00",
+     "00:40",
+     "04:00",
+     "04:40"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose the numbers you heard",
+     "ru": "Послушайте и выберите цифры, которые прозвучали",
+     "ua": "Послухайте й виберіть цифри, які прозвучали",
+     "pl": "Posłuchaj i wybierz liczby, które usłyszałeś",
+     "ro": "Ascultați și alegeți numerele auzite"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "gangway",
+      "tr": {
+       "en": "the ladder or bridge between the ship and the quay",
+       "ru": "трап",
+       "ua": "трап",
+       "pl": "trap",
+       "ro": "pasarela (scara navei)"
+      }
+     },
+     {
+      "en": "cabin",
+      "tr": {
+       "en": "your room on board",
+       "ru": "каюта",
+       "ua": "каюта",
+       "pl": "kabina",
+       "ro": "cabină"
+      }
+     },
+     {
+      "en": "mess room",
+      "tr": {
+       "en": "the room where the crew eats",
+       "ru": "столовая команды",
+       "ua": "їдальня команди",
+       "pl": "mesa",
+       "ro": "sala de mese"
+      }
+     },
+     {
+      "en": "muster station",
+      "tr": {
+       "en": "the place you go to when the alarm sounds",
+       "ru": "место сбора по тревоге",
+       "ua": "місце збору за тривогою",
+       "pl": "miejsce zbiórki",
+       "ro": "punct de adunare"
+      }
+     },
+     {
+      "en": "watch",
+      "tr": {
+       "en": "your period of duty",
+       "ru": "вахта",
+       "ua": "вахта",
+       "pl": "wachta",
+       "ro": "cart"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "seaman's book",
+      "tr": {
+       "en": "the seafarer's identity and service record book",
+       "ru": "мореходная (послужная) книжка",
+       "ua": "послужна книжка моряка",
+       "pl": "książeczka żeglarska",
+       "ro": "carnet de marinar"
+      }
+     },
+     {
+      "en": "medical certificate",
+      "tr": {
+       "en": "the document that says you are fit for work at sea",
+       "ru": "медицинское свидетельство",
+       "ua": "медичне свідоцтво",
+       "pl": "świadectwo zdrowia",
+       "ro": "certificat medical"
+      }
+     },
+     {
+      "en": "agent",
+      "tr": {
+       "en": "the company that looks after the ship and the crew in port",
+       "ru": "агент (судовой)",
+       "ua": "агент (судновий)",
+       "pl": "agent (statkowy)",
+       "ro": "agent (naval)"
+      }
+     },
+     {
+      "en": "sign off",
+      "tr": {
+       "en": "to finish your contract and leave the ship",
+       "ru": "списаться с судна",
+       "ua": "списатися із судна",
+       "pl": "wyokrętować",
+       "ro": "a debarca (a ieși din rol)"
+      }
+     },
+     {
+      "en": "boiler suit",
+      "tr": {
+       "en": "work overalls",
+       "ru": "рабочий комбинезон",
+       "ua": "робочий комбінезон",
+       "pl": "kombinezon roboczy",
+       "ro": "salopetă de lucru"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "cabin",
+    "answer": "cabin"
+   },
+   {
+    "type": "type",
+    "say": "Where is my muster station?",
+    "answer": "where is my muster station",
+    "alts": [
+     "where's my muster station"
+    ]
+   },
+   {
+    "type": "type",
+    "say": "Say again, please.",
+    "answer": "say again please",
+    "why": {
+     "en": "The standard request to repeat.",
+     "ru": "Стандартная просьба повторить.",
+     "ua": "Стандартне прохання повторити.",
+     "pl": "Standardowa prośba o powtórzenie.",
+     "ro": "Cererea standard de a repeta."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask the Bosun to repeat what he said",
+     "ru": "Попросите Bosun повторить",
+     "ua": "Попросіть Bosun повторити",
+     "pl": "Poproś Bosuna, żeby powtórzył",
+     "ro": "Cere-i Bosun-ului să repete"
+    },
+    "options": [
+     "Say again, please.",
+     "What you said?",
+     "Repeat me.",
+     "Again talk, please."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "\"Say again, please\" is the fixed phrase on board and on the radio.",
+     "ru": "«Say again, please» — устойчивая фраза на борту и по радио.",
+     "ua": "«Say again, please» — стала фраза на борту й по радіо.",
+     "pl": "„Say again, please” to stały zwrot na statku i przez radio.",
+     "ro": "„Say again, please” e expresia fixă la bord și la radio."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask when your watch starts",
+     "ru": "Спросите, когда начинается ваша вахта",
+     "ua": "Спитайте, коли починається ваша вахта",
+     "pl": "Zapytaj, kiedy zaczyna się twoja wachta",
+     "ro": "Întreabă când începe cartul tău"
+    },
+    "options": [
+     "When my watch starts?",
+     "When does my watch start?",
+     "When is start my watch?",
+     "When starts my watch?"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "When + does + subject + verb.",
+     "ru": "When + does + подлежащее + глагол.",
+     "ua": "When + does + підмет + дієслово.",
+     "pl": "When + does + podmiot + czasownik.",
+     "ro": "When + does + subiect + verb."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell the gangway watch who you are",
+     "ru": "Скажите вахтенному у трапа, кто вы",
+     "ua": "Скажіть вахтовому біля трапа, хто ви",
+     "pl": "Powiedz wachtowemu przy trapie, kim jesteś",
+     "ro": "Spune-i marinarului de la scară cine ești"
+    },
+    "options": [
+     "Good morning. I'm the new AB, Marko Kovalenko.",
+     "My name Marko Kovalenko AB new is.",
+     "Hello, me Marko, new.",
+     "I am coming for work, open please."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Greeting, rank, name — clear and complete.",
+     "ru": "Приветствие, должность, имя — ясно и полно.",
+     "ua": "Привітання, посада, ім'я — ясно й повно.",
+     "pl": "Powitanie, stanowisko, nazwisko — jasno i w całości.",
+     "ro": "Salut, funcție, nume — clar și complet."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Please wait at the ___. The duty AB will check your documents.",
+    "options": [
+     "galley",
+     "gangway",
+     "bridge",
+     "hatch"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The gangway is where you come on board; the duty AB checks everyone there.",
+     "ru": "Gangway — трап: там поднимаются на борт, и вахтенный матрос проверяет всех.",
+     "ua": "Gangway — трап: там піднімаються на борт, і вахтовий матрос перевіряє всіх.",
+     "pl": "Gangway to trap: tam wchodzi się na statek, a wachtowy sprawdza każdego.",
+     "ro": "Gangway este pasarela: pe acolo se urcă la bord, iar marinarul de cart verifică pe toată lumea."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "When the alarm sounds, go to your ___.",
+    "options": [
+     "mess room",
+     "cabin",
+     "muster station",
+     "store room"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "On an alarm everyone goes to their muster station.",
+     "ru": "По тревоге все идут на место сбора — muster station.",
+     "ua": "За тривогою всі йдуть до місця збору — muster station.",
+     "pl": "Na alarm wszyscy idą do miejsca zbiórki — muster station.",
+     "ro": "La alarmă toți merg la punctul de adunare — muster station."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "I ___ on tankers since 2019.",
+    "options": [
+     "worked",
+     "work",
+     "have worked",
+     "am working"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "'since' means it goes on until now: Present Perfect.",
+     "ru": "«since» — с какого-то момента и до сих пор, значит Present Perfect.",
+     "ua": "«since» — з якогось моменту й досі, отже Present Perfect.",
+     "pl": "„since” — od jakiegoś momentu do teraz, więc Present Perfect.",
+     "ro": "„since” înseamnă de atunci până acum, deci Present Perfect."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "I ___ my last contract in May.",
+    "options": [
+     "finished",
+     "have finished",
+     "finish",
+     "was finish"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "The time is named ('in May') and it is over: Past Simple.",
+     "ru": "Время названо («in May») и дело закончено — Past Simple.",
+     "ua": "Час названо («in May») і справу завершено — Past Simple.",
+     "pl": "Czas jest podany („in May”) i sprawa zakończona — Past Simple.",
+     "ro": "Momentul este numit („in May”) și s-a încheiat — Past Simple."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "___ is the Bosun? — Ramon.",
+    "options": [
+     "Where",
+     "Who",
+     "When",
+     "What time"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A person: who.",
+     "ru": "Человек — who.",
+     "ua": "Людина — who.",
+     "pl": "Osoba — who.",
+     "ro": "O persoană — who."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "for",
+     "worked",
+     "I",
+     "six years",
+     "have",
+     "on bulk carriers"
+    ],
+    "answer": "I have worked on bulk carriers for six years",
+    "hint": {
+     "en": "I have worked on bulk carriers for six years.",
+     "ru": "Я работаю на балкерах шесть лет.",
+     "ua": "Я працюю на балкерах шість років.",
+     "pl": "Pracuję na masowcach od sześciu lat.",
+     "ro": "Lucrez pe vrachiere de șase ani."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "relieve",
+     "I'm",
+     "the Second Officer",
+     "to",
+     "here"
+    ],
+    "answer": "I'm here to relieve the Second Officer",
+    "hint": {
+     "en": "I'm here to relieve the Second Officer.",
+     "ru": "Я прибыл сменить второго помощника (Second Officer).",
+     "ua": "Я прибув змінити другого помічника (Second Officer).",
+     "pl": "Przyjechałem zmienić Second Officera.",
+     "ro": "Am venit să-l înlocuiesc pe Second Officer."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "start",
+     "when",
+     "my watch",
+     "does"
+    ],
+    "answer": "when does my watch start",
+    "hint": {
+     "en": "When does my watch start?",
+     "ru": "Когда начинается моя вахта?",
+     "ua": "Коли починається моя вахта?",
+     "pl": "Kiedy zaczyna się moja wachta?",
+     "ro": "Când începe cartul meu?"
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Welcome ___ board!",
+    "options": [
+     "in",
+     "on",
+     "at",
+     "to"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "'On board' is a fixed phrase.",
+     "ru": "On board — устойчивое выражение: «на борту».",
+     "ua": "On board — сталий вираз: «на борту».",
+     "pl": "On board to stałe wyrażenie: „na pokładzie”.",
+     "ro": "On board este o expresie fixă: „la bord”."
+    }
+   },
+   {
+    "q": "What is your ___? — I'm the Third Officer.",
+    "options": [
+     "crew",
+     "cabin",
+     "rank",
+     "watch"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Rank is your position on board.",
+     "ru": "Rank — должность на судне.",
+     "ua": "Rank — посада на судні.",
+     "pl": "Rank to stanowisko na statku.",
+     "ro": "Rank este funcția la bord."
+    }
+   },
+   {
+    "q": "How long ___ at sea?",
+    "options": [
+     "are you",
+     "have you been",
+     "did you be",
+     "you have been"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "'How long' about something that goes on until now: Present Perfect, with the question order 'have you been'.",
+     "ru": "«How long» о том, что длится до сих пор, — Present Perfect, в вопросе порядок «have you been».",
+     "ua": "«How long» про те, що триває досі, — Present Perfect, у питанні порядок «have you been».",
+     "pl": "„How long” o czymś, co trwa do teraz — Present Perfect, w pytaniu szyk „have you been”.",
+     "ro": "„How long” despre ceva ce durează până acum — Present Perfect, în întrebare ordinea „have you been”."
+    }
+   },
+   {
+    "q": "The new cook will ___ the old cook tomorrow.",
+    "options": [
+     "relieve",
+     "relief",
+     "release",
+     "leave"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "'Relieve' is the verb; 'relief' is the noun.",
+     "ru": "Relieve — глагол «сменить»; relief — существительное «смена».",
+     "ua": "Relieve — дієслово «змінити»; relief — іменник «зміна».",
+     "pl": "Relieve to czasownik „zmienić”; relief to rzeczownik „zmiana”.",
+     "ro": "Relieve este verbul „a înlocui”; relief este substantivul „înlocuire”."
+    }
+   },
+   {
+    "q": "Lunch is served in the ___.",
+    "options": [
+     "engine room",
+     "mess room",
+     "chain locker",
+     "bridge"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The crew eats in the mess room.",
+     "ru": "Экипаж ест в mess room — столовой команды.",
+     "ua": "Екіпаж їсть у mess room — їдальні команди.",
+     "pl": "Załoga je w mesie — mess room.",
+     "ro": "Echipajul mănâncă în mess room — sala de mese."
+    }
+   },
+   {
+    "q": "I have been a seafarer ___ 2015.",
+    "options": [
+     "for",
+     "since",
+     "from",
+     "during"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "'Since' with the starting point; 'for' with a period.",
+     "ru": "Since + с какого момента (2015); for + срок (for ten years).",
+     "ua": "Since + з якого моменту (2015); for + строк (for ten years).",
+     "pl": "Since + od kiedy (2015); for + okres (for ten years).",
+     "ro": "Since + momentul de început (2015); for + o durată (for ten years)."
+    }
+   },
+   {
+    "q": "Choose the correct answer to: \"Can I see your seaman's book, please?\"",
+    "options": [
+     "Here are you.",
+     "Yes, you can see.",
+     "Here you are.",
+     "I see it."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "'Here you are' is what you say when you hand something over.",
+     "ru": "«Here you are» — так говорят, когда что-то протягивают: «вот, пожалуйста».",
+     "ua": "«Here you are» — так кажуть, коли щось подають: «ось, будь ласка».",
+     "pl": "„Here you are” mówi się, podając coś: „proszę bardzo”.",
+     "ro": "„Here you are” se spune când întinzi ceva: „poftiți”."
+    }
+   },
+   {
+    "q": "Every new crew member must have a safety ___ before starting work.",
+    "options": [
+     "familiarization",
+     "family",
+     "familiar",
+     "famous"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Safety familiarization is the first safety tour every new crew member gets.",
+     "ru": "Safety familiarization — ознакомление по безопасности, которое проходит каждый новый член экипажа.",
+     "ua": "Safety familiarization — ознайомлення з безпеки, яке проходить кожен новий член екіпажу.",
+     "pl": "Safety familiarization to szkolenie zapoznawcze, które przechodzi każdy nowy członek załogi.",
+     "ro": "Safety familiarization este instructajul de siguranță pe care îl face fiecare membru nou al echipajului."
+    }
+   },
+   {
+    "q": "Under STCW and the MLC, a seafarer's medical certificate is valid for at most:",
+    "options": [
+     "ten years",
+     "two years",
+     "five years",
+     "six months"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Two years (one year for seafarers under 18).",
+     "ru": "Два года (до 18 лет — один год).",
+     "ua": "Два роки (до 18 років — один рік).",
+     "pl": "Dwa lata (poniżej 18 lat — rok).",
+     "ro": "Doi ani (sub 18 ani — un an)."
+    }
+   },
+   {
+    "q": "Which code makes the gangway watch check everyone who comes on board?",
+    "options": [
+     "IMDG",
+     "ISPS",
+     "COLREG",
+     "MARPOL"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The ISPS Code: access control to the ship.",
+     "ru": "Кодекс ОСПС (ISPS): контроль доступа на судно.",
+     "ua": "Кодекс ОСПЗ (ISPS): контроль доступу на судно.",
+     "pl": "Kodeks ISPS: kontrola dostępu na statek.",
+     "ro": "Codul ISPS: controlul accesului la bord."
+    }
+   },
+   {
+    "q": "The minimum rest under the MLC and STCW is:",
+    "options": [
+     "12 hours a day",
+     "10 hours in any 24 and 77 in any 7 days",
+     "8 hours in any 24 and 56 a week",
+     "6 hours a day"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "10 hours in any 24-hour period and 77 in any 7 days.",
+     "ru": "10 часов за любые 24 и 77 за любые 7 дней.",
+     "ua": "10 годин за будь-які 24 і 77 за будь-які 7 днів.",
+     "pl": "10 godzin w każdej dobie i 77 w każdych 7 dniach.",
+     "ro": "10 ore în orice 24 și 77 în orice 7 zile."
+    }
+   },
+   {
+    "q": "___ does lunch start? — At half past eleven.",
+    "options": [
+     "How long",
+     "Where",
+     "What time",
+     "Who"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "A time: what time / when.",
+     "ru": "Время — what time / when.",
+     "ua": "Час — what time / when.",
+     "pl": "Godzina — what time / when.",
+     "ro": "O oră — what time / when."
+    }
+   },
+   {
+    "q": "Where should you carry your original certificates when you travel to join?",
+    "options": [
+     "Leave them at home",
+     "In checked luggage",
+     "In your hand luggage",
+     "Send them by post to the ship"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Checked luggage can be lost; without originals you cannot sign on.",
+     "ru": "Сданный багаж может потеряться, а без оригиналов вас не оформят.",
+     "ua": "Зданий багаж може загубитися, а без оригіналів вас не оформлять.",
+     "pl": "Bagaż rejestrowany może zaginąć, a bez oryginałów nie zaokrętujesz.",
+     "ro": "Bagajul de cală se poate pierde, iar fără originale nu ești înscris în rol."
+    }
+   },
+   {
+    "q": "An AB in day work usually works under the:",
+    "options": [
+     "agent",
+     "Bosun",
+     "Chief Cook",
+     "Chief Engineer"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The Bosun runs day work on deck and reports to the Chief Officer.",
+     "ru": "Bosun руководит дневными работами на палубе и докладывает Chief Officer.",
+     "ua": "Bosun керує денними роботами на палубі й доповідає Chief Officer.",
+     "pl": "Bosun prowadzi prace dzienne na pokładzie i melduje Chief Officerowi.",
+     "ro": "Bosun-ul conduce munca de zi pe punte și raportează Chief Officer-ului."
+    }
+   },
+   {
+    "q": "You did not understand an order. The best thing to say is:",
+    "options": [
+     "\"Yes, OK.\"",
+     "\"No.\"",
+     "\"Say again, please.\"",
+     "Nothing — just guess."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Never guess an order. Asking again is professional.",
+     "ru": "Никогда не угадывайте приказ. Переспросить — профессионально.",
+     "ua": "Ніколи не вгадуйте наказ. Перепитати — професійно.",
+     "pl": "Nigdy nie zgaduj polecenia. Dopytać to profesjonalizm.",
+     "ro": "Nu ghici niciodată un ordin. A întreba din nou e profesionist."
+    }
+   }
+  ]
+ }
+}
