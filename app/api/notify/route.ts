@@ -3,7 +3,6 @@ import { createClient } from "@supabase/supabase-js";
 import { sendEmail } from "@/lib/email";
 import { buildCvHtml } from "@/lib/cvHtml";
 import { dispatchJobAlerts } from "@/lib/jobAlerts";
-import { postVacancyToChannel } from "@/lib/telegramFeed";
 import { mayUseVacancy } from "@/lib/freeUnlocks";
 
 function getAdmin() {
@@ -167,9 +166,8 @@ ${cv.html}
       }
 
       const result = await dispatchJobAlerts(admin, vacancyId);
-      // …and mirror it to the public channel, same as an imported posting.
-      const channel = await postVacancyToChannel(admin, vacancyId);
-      return NextResponse.json({ ok: true, ...result, channel });
+      // The public channel gets it in its next digest (api/cron/telegram-channel).
+      return NextResponse.json({ ok: true, ...result });
     }
 
     // ── A chat message was sent → notify the other participant ───────────────

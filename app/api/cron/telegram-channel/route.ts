@@ -1,23 +1,18 @@
 import { NextResponse } from "next/server";
 import { createClient } from "@supabase/supabase-js";
-import { sweepChannel } from "@/lib/telegramFeed";
+import { postChannelDigests } from "@/lib/telegramFeed";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
 
-// Hourly Vercel cron: mirror to the Telegram channel any vacancy that went live
-// but is not in the channel yet.
+// Every 15 minutes: send the public Telegram channel a digest of the vacancies
+// not in it yet, once DIGEST_MIN (7) have gathered or the oldest has waited
+// DIGEST_WAIT_H (3) hours — at most DIGEST_MAX (10) a message, nothing at night
+// in Kyiv. See lib/telegramFeed.ts. Most runs find nothing due and end after one
+// query.
 //
-// Publishing already posts to the channel directly, so on a healthy day this
-// finds nothing. It exists for the days that aren't healthy — Telegram down,
-// a rate limit, a deploy mid-import — where the alternative is a vacancy that
-// silently never reaches the channel.
-//
-// Query overrides (both bounded by the 60s function budget):
-//   ?days=3650&limit=15   seed the channel from the existing board, a run at a
-//                         time. Without it the sweep only looks two days back,
-//                         so switching the feature on doesn't dump the whole
-//                         archive into a fresh channel at once.
+// ?days=N widens how far back unposted vacancies are looked for (2 by default),
+// so switching the channel on does not dump the whole archive into it.
 
 export async function GET(req: Request) {
   const secret = process.env.CRON_SECRET;
@@ -42,7 +37,6 @@ export async function GET(req: Request) {
     return Number.isFinite(n) && n > 0 ? Math.min(n, max) : fallback;
   };
 
-  // 15 posts × 3.5s pacing ≈ 52s, inside maxDuration with room to spare.
-  const result = await sweepChannel(admin, { limit: num("limit", 15, 15), days: num("days", 2, 3650) });
+  const result = await postChannelDigests(admin, { days: num("days", 2, 3650) });
   return NextResponse.json({ ok: true, ...result });
 }

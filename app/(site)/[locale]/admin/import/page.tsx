@@ -343,17 +343,9 @@ export default function ImportVacancyPage() {
   /** One line for the "Just imported" log. */
   function describeSaved(data: {
     refreshed?: boolean; contactEmailInherited?: boolean; contactEmail?: string | null;
-    channel?: { posted: boolean; reason?: string };
   }, title: string): string {
     return `${data.refreshed ? `${title} — refreshed (duplicate)` : title}`
-      + (data.contactEmailInherited ? ` · ✉ email auto-filled from this company: ${data.contactEmail}` : "")
-      // Whether it reached the Telegram channel. A failure here is recoverable
-      // (the hourly sweeper retries) but invisible unless it is said out loud.
-      + (data.channel
-          ? data.channel.posted
-            ? " · 📣 posted to the Telegram channel"
-            : ` · 📣 not in the channel yet (${data.channel.reason}) — the hourly sweep will retry`
-          : "");
+      + (data.contactEmailInherited ? ` · ✉ email auto-filled from this company: ${data.contactEmail}` : "");
   }
 
   /**
