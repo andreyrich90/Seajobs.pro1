@@ -19,6 +19,7 @@ const BY_TAG: Record<string, { test: TestKind; topic: string | null }> = {
   mlc: { test: "ces", topic: null },
   stability: { test: "ces", topic: "ces_stability" },
   psc: { test: "ces", topic: "ces_ism" },
+  "enclosed spaces": { test: "ces", topic: "ces_safety" },
   cadets: { test: "ces", topic: null },
 };
 
