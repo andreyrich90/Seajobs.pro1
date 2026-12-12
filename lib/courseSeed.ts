@@ -2,6 +2,7 @@ import type { L5, LessonContent } from "@/lib/course";
 import { audioItems } from "@/lib/course";
 import crewingInterview from "@/content/course/crewing-interview.json";
 import numbersByEar from "@/content/course/numbers-by-ear.json";
+import pilotOnBoard from "@/content/course/pilot-on-board.json";
 
 // Lessons kept in the repository (content/course/<slug>.json), written in a
 // Claude Code session. "Загрузить уроки из репозитория" on /admin/english-course
@@ -17,6 +18,7 @@ export type SeedLesson = {
 export const COURSE_SEED: SeedLesson[] = [
   crewingInterview as unknown as SeedLesson,
   numbersByEar as unknown as SeedLesson,
+  pilotOnBoard as unknown as SeedLesson,
 ];
 
 /** What an audio key reads, so an edited sentence loses its old recording. */
