@@ -23,6 +23,9 @@ const BY_TAG: Record<string, { test: TestKind; topic: string | null }> = {
   "load line": { test: "ces", topic: "ces_stability" },
   bwm: { test: "ces", topic: "ces_marpol" },
   sopep: { test: "ces", topic: "ces_marpol" },
+  mooring: { test: "ces", topic: "ces_seamanship" },
+  "passage planning": { test: "ces", topic: "ces_navigation" },
+  "fire fighting": { test: "ces", topic: "ces_safety" },
   cadets: { test: "ces", topic: null },
 };
 
