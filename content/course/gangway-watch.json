@@ -1,0 +1,2162 @@
+{
+ "slug": "gangway-watch",
+ "module": 11,
+ "position": 1,
+ "free": false,
+ "track": "deck",
+ "audience": "ratings",
+ "title": {
+  "en": "Gangway watch and ship security (ISPS)",
+  "ru": "Вахта у трапа и охрана судна (ISPS)",
+  "ua": "Вахта біля трапа й охорона судна (ISPS)",
+  "pl": "Wachta trapowa i ochrona statku (ISPS)",
+  "ro": "Cartul la scară și securitatea navei (ISPS)"
+ },
+ "summary": {
+  "en": "A visitor who is not on the list and a night security report: the ISPS Code and security levels, access control, restricted areas, a safe gangway, stowaways and suspicious items.",
+  "ru": "Посетитель не из списка и ночной доклад об охране: Кодекс ОСПС и уровни охраны, контроль доступа, зоны ограниченного доступа, безопасный трап, безбилетники и подозрительные предметы.",
+  "ua": "Відвідувач не зі списку й нічна доповідь про охорону: Кодекс ОСПЗ і рівні охорони, контроль доступу, зони обмеженого доступу, безпечний трап, безбілетники й підозрілі предмети.",
+  "pl": "Odwiedzający spoza listy i nocny meldunek o ochronie: Kodeks ISPS i poziomy ochrony, kontrola dostępu, strefy ograniczone, bezpieczny trap, pasażerowie na gapę i podejrzane przedmioty.",
+  "ro": "Un vizitator care nu e pe listă și un raport de securitate noaptea: Codul ISPS și nivelurile de securitate, controlul accesului, zonele restricționate, o scară sigură, clandestini și obiecte suspecte."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for the gangway: visitor, identification, badge, gangway log, escort, security level, stowaway, unattended…",
+    "know the ISPS Code, the three security levels, access control step by step, restricted areas and what SOLAS asks of a safe gangway",
+    "follow a visitor without an appointment and a night security report by ear",
+    "be polite and firm with visitors, and report what you saw with the Past Simple and a description"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз для вахты у трапа: visitor, identification, badge, gangway log, escort, security level, stowaway, unattended…",
+    "узнаете Кодекс ОСПС, три уровня охраны, контроль доступа по шагам, зоны ограниченного доступа и что SOLAS требует от безопасного трапа",
+    "поймёте на слух посетителя без записи и ночной доклад об охране",
+    "научитесь быть вежливым и твёрдым с посетителями и докладывать об увиденном в Past Simple с описанием"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз для вахти біля трапа: visitor, identification, badge, gangway log, escort, security level, stowaway, unattended…",
+    "дізнаєтеся Кодекс ОСПЗ, три рівні охорони, контроль доступу по кроках, зони обмеженого доступу й що SOLAS вимагає від безпечного трапа",
+    "зрозумієте на слух відвідувача без запису й нічну доповідь про охорону",
+    "навчитеся бути ввічливим і твердим із відвідувачами й доповідати про побачене в Past Simple з описом"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów na wachtę trapową: visitor, identification, badge, gangway log, escort, security level, stowaway, unattended…",
+    "poznasz Kodeks ISPS, trzy poziomy ochrony, kontrolę dostępu krok po kroku, strefy ograniczone i wymagania SOLAS dla bezpiecznego trapu",
+    "zrozumiesz ze słuchu odwiedzającego bez umówienia i nocny meldunek o ochronie",
+    "nauczysz się być uprzejmym i stanowczym wobec odwiedzających i meldować w Past Simple z opisem"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii pentru cartul la scară: visitor, identification, badge, gangway log, escort, security level, stowaway, unattended…",
+    "aflați Codul ISPS, cele trei niveluri de securitate, controlul accesului pas cu pas, zonele restricționate și ce cere SOLAS pentru o scară sigură",
+    "înțelegeți după ureche un vizitator fără programare și un raport de securitate noaptea",
+    "fiți politicoși și fermi cu vizitatorii și raportați ce ați văzut cu Past Simple și o descriere"
+   ]
+  },
+  "words": [
+   {
+    "w": "gangway",
+    "ipa": "/ˈɡæŋweɪ/",
+    "cyr": "гэ́нуэй",
+    "tr": {
+     "en": "the ladder or bridge between the ship and the quay",
+     "ru": "трап (сходня)",
+     "ua": "трап (сходня)",
+     "pl": "trap",
+     "ro": "pasarelă (scara de bord)"
+    },
+    "ex": "Stay at the gangway until you are relieved.",
+    "exTr": {
+     "ru": "Оставайся у трапа, пока тебя не сменят.",
+     "ua": "Залишайся біля трапа, поки тебе не змінять.",
+     "pl": "Zostań przy trapie, dopóki cię nie zmienią.",
+     "ro": "Rămâi la scară până ești schimbat."
+    },
+    "forms": [
+     "gangway",
+     "gangways"
+    ]
+   },
+   {
+    "w": "visitor",
+    "ipa": "/ˈvɪzɪtə/",
+    "cyr": "ви́зитэ",
+    "tr": {
+     "en": "a person who comes on board but is not crew",
+     "ru": "посетитель",
+     "ua": "відвідувач",
+     "pl": "odwiedzający",
+     "ro": "vizitator"
+    },
+    "ex": "Every visitor must show identification.",
+    "exTr": {
+     "ru": "Каждый посетитель должен показать документ.",
+     "ua": "Кожен відвідувач має показати документ.",
+     "pl": "Każdy odwiedzający musi pokazać dokument.",
+     "ro": "Fiecare vizitator trebuie să arate un act."
+    },
+    "forms": [
+     "visitor",
+     "visitors"
+    ]
+   },
+   {
+    "w": "identification",
+    "ipa": "/aɪˌdentɪfɪˈkeɪʃn/",
+    "cyr": "айдэнтификэ́йшн",
+    "tr": {
+     "en": "a document that shows who you are (ID)",
+     "ru": "удостоверение личности",
+     "ua": "посвідчення особи",
+     "pl": "dokument tożsamości",
+     "ro": "act de identitate"
+    },
+    "ex": "May I see your identification, please?",
+    "exTr": {
+     "ru": "Можно ваш документ, пожалуйста?",
+     "ua": "Можна ваш документ, будь ласка?",
+     "pl": "Mogę zobaczyć dokument tożsamości?",
+     "ro": "Pot să văd actul de identitate, vă rog?"
+    },
+    "forms": [
+     "identification",
+     "id"
+    ]
+   },
+   {
+    "w": "badge",
+    "ipa": "/bædʒ/",
+    "cyr": "бэдж",
+    "tr": {
+     "en": "a card a visitor wears while on board",
+     "ru": "пропуск (бейдж)",
+     "ua": "перепустка (бейдж)",
+     "pl": "identyfikator",
+     "ro": "ecuson"
+    },
+    "ex": "Please wear the visitor's badge at all times.",
+    "exTr": {
+     "ru": "Пожалуйста, всё время носите пропуск.",
+     "ua": "Будь ласка, весь час носіть перепустку.",
+     "pl": "Proszę cały czas nosić identyfikator.",
+     "ro": "Purtați ecusonul tot timpul, vă rog."
+    },
+    "forms": [
+     "badge",
+     "badges"
+    ]
+   },
+   {
+    "w": "gangway log",
+    "ipa": "/ˈɡæŋweɪ lɒɡ/",
+    "cyr": "гэ́нуэй лог",
+    "tr": {
+     "en": "the book where everyone coming and going is written",
+     "ru": "журнал у трапа (вахтенный журнал посетителей)",
+     "ua": "журнал біля трапа (журнал відвідувачів)",
+     "pl": "dziennik trapowy",
+     "ro": "registrul de la scară"
+    },
+    "ex": "Write the time in and the time out in the gangway log.",
+    "exTr": {
+     "ru": "Запиши время прихода и ухода в журнал у трапа.",
+     "ua": "Запиши час приходу й виходу в журнал біля трапа.",
+     "pl": "Wpisz godzinę wejścia i wyjścia do dziennika trapowego.",
+     "ro": "Notează ora de intrare și de ieșire în registrul de la scară."
+    },
+    "forms": [
+     "log"
+    ]
+   },
+   {
+    "w": "duty officer",
+    "ipa": "/ˈdjuːti ˌɒfɪsə/",
+    "cyr": "дью́:ти о́фисэ",
+    "tr": {
+     "en": "the officer in charge of the watch in port",
+     "ru": "вахтенный помощник",
+     "ua": "вахтовий помічник",
+     "pl": "oficer wachtowy",
+     "ro": "ofițerul de serviciu"
+    },
+    "ex": "Call the duty officer on the radio.",
+    "exTr": {
+     "ru": "Вызови вахтенного помощника по рации.",
+     "ua": "Виклич вахтового помічника по рації.",
+     "pl": "Wezwij oficera wachtowego przez radio.",
+     "ro": "Cheamă ofițerul de serviciu pe stație."
+    },
+    "forms": [
+     "duty"
+    ]
+   },
+   {
+    "w": "appointment",
+    "ipa": "/əˈpɔɪntmənt/",
+    "cyr": "эпо́йнтмэнт",
+    "tr": {
+     "en": "an agreed time to meet someone",
+     "ru": "договорённая встреча",
+     "ua": "домовлена зустріч",
+     "pl": "umówione spotkanie",
+     "ro": "programare (întâlnire stabilită)"
+    },
+    "ex": "I have an appointment with the Chief Engineer.",
+    "exTr": {
+     "ru": "У меня назначена встреча с Chief Engineer.",
+     "ua": "У мене призначена зустріч із Chief Engineer.",
+     "pl": "Jestem umówiony z Chief Engineerem.",
+     "ro": "Am o programare cu Chief Engineer."
+    },
+    "forms": [
+     "appointment",
+     "appointments"
+    ]
+   },
+   {
+    "w": "escort",
+    "ipa": "/ɪˈskɔːt/",
+    "cyr": "искo:т",
+    "tr": {
+     "en": "to go with someone to show the way and watch them",
+     "ru": "сопровождать",
+     "ua": "супроводжувати",
+     "pl": "eskortować, odprowadzać",
+     "ro": "a însoți"
+    },
+    "ex": "The Fourth Engineer will escort you to the engine room.",
+    "exTr": {
+     "ru": "Fourth Engineer проводит вас в машинное отделение.",
+     "ua": "Fourth Engineer проведе вас у машинне відділення.",
+     "pl": "Fourth Engineer zaprowadzi pana do maszynowni.",
+     "ro": "Fourth Engineer vă va însoți la compartimentul mașini."
+    },
+    "forms": [
+     "escort",
+     "escorted",
+     "escorting"
+    ]
+   },
+   {
+    "w": "contractor",
+    "ipa": "/kənˈtræktə/",
+    "cyr": "кэнтрэ́ктэ",
+    "tr": {
+     "en": "a person from a company hired to do a job on board",
+     "ru": "подрядчик",
+     "ua": "підрядник",
+     "pl": "pracownik firmy zewnętrznej",
+     "ro": "contractor"
+    },
+    "ex": "Two contractors are coming to repair the crane.",
+    "exTr": {
+     "ru": "Двое подрядчиков придут ремонтировать кран.",
+     "ua": "Двоє підрядників прийдуть ремонтувати кран.",
+     "pl": "Dwóch pracowników firmy przyjdzie naprawić dźwig.",
+     "ro": "Doi contractori vin să repare macaraua."
+    },
+    "forms": [
+     "contractor",
+     "contractors"
+    ]
+   },
+   {
+    "w": "ISPS Code",
+    "ipa": "/ˌaɪ es piː ˈes kəʊd/",
+    "cyr": "ай эс пи эс коуд",
+    "tr": {
+     "en": "the International Ship and Port Facility Security Code",
+     "ru": "Кодекс ОСПС (ISPS)",
+     "ua": "Кодекс ОСПЗ (ISPS)",
+     "pl": "Kodeks ISPS",
+     "ro": "Codul ISPS"
+    },
+    "ex": "The ISPS Code requires access control at the gangway.",
+    "exTr": {
+     "ru": "Кодекс ОСПС требует контроля доступа у трапа.",
+     "ua": "Кодекс ОСПЗ вимагає контролю доступу біля трапа.",
+     "pl": "Kodeks ISPS wymaga kontroli dostępu przy trapie.",
+     "ro": "Codul ISPS cere controlul accesului la scară."
+    },
+    "forms": [
+     "isps"
+    ]
+   },
+   {
+    "w": "security level",
+    "ipa": "/sɪˈkjʊərəti ˌlevl/",
+    "cyr": "сикью́эрэти лэвл",
+    "tr": {
+     "en": "the threat level: 1 normal, 2 heightened, 3 exceptional",
+     "ru": "уровень охраны",
+     "ua": "рівень охорони",
+     "pl": "poziom ochrony",
+     "ro": "nivel de securitate"
+    },
+    "ex": "The port is at security level two.",
+    "exTr": {
+     "ru": "В порту второй уровень охраны.",
+     "ua": "У порту другий рівень охорони.",
+     "pl": "Port jest na drugim poziomie ochrony.",
+     "ro": "Portul e la nivelul doi de securitate."
+    },
+    "forms": [
+     "level",
+     "levels"
+    ]
+   },
+   {
+    "w": "Ship Security Officer",
+    "ipa": "/ˈʃɪp sɪˈkjʊərəti ˌɒfɪsə/",
+    "cyr": "шип сикью́эрэти о́фисэ",
+    "tr": {
+     "en": "the officer responsible for the ship's security plan (SSO)",
+     "ru": "лицо командного состава, ответственное за охрану судна (SSO)",
+     "ua": "особа командного складу, відповідальна за охорону судна (SSO)",
+     "pl": "oficer ochrony statku (SSO)",
+     "ro": "ofițerul de securitate al navei (SSO)"
+    },
+    "ex": "I'm informing the Ship Security Officer.",
+    "exTr": {
+     "ru": "Сообщаю ответственному за охрану судна.",
+     "ua": "Повідомляю відповідального за охорону судна.",
+     "pl": "Informuję oficera ochrony statku.",
+     "ro": "Îl anunț pe ofițerul de securitate al navei."
+    },
+    "forms": [
+     "sso"
+    ]
+   },
+   {
+    "w": "restricted area",
+    "ipa": "/rɪˈstrɪktɪd ˈeəriə/",
+    "cyr": "ристри́ктид э́эриэ",
+    "tr": {
+     "en": "a part of the ship where visitors may not go alone",
+     "ru": "зона ограниченного доступа",
+     "ua": "зона обмеженого доступу",
+     "pl": "strefa ograniczonego dostępu",
+     "ro": "zonă cu acces restricționat"
+    },
+    "ex": "The engine room is a restricted area.",
+    "exTr": {
+     "ru": "Машинное отделение — зона ограниченного доступа.",
+     "ua": "Машинне відділення — зона обмеженого доступу.",
+     "pl": "Maszynownia to strefa ograniczonego dostępu.",
+     "ro": "Compartimentul mașini e o zonă cu acces restricționat."
+    },
+    "forms": [
+     "restricted"
+    ]
+   },
+   {
+    "w": "search",
+    "ipa": "/sɜːtʃ/",
+    "cyr": "сё:ч",
+    "tr": {
+     "en": "to look carefully through a person, bag or space",
+     "ru": "досмотр; досматривать, обыскивать",
+     "ua": "огляд; оглядати, обшукувати",
+     "pl": "przeszukanie; przeszukać",
+     "ro": "percheziție; a căuta, a controla"
+    },
+    "ex": "At level two we search every bag.",
+    "exTr": {
+     "ru": "На втором уровне досматриваем каждую сумку.",
+     "ua": "На другому рівні оглядаємо кожну сумку.",
+     "pl": "Na poziomie drugim przeszukujemy każdą torbę.",
+     "ro": "La nivelul doi controlăm fiecare geantă."
+    },
+    "forms": [
+     "search",
+     "searched",
+     "searching"
+    ]
+   },
+   {
+    "w": "stowaway",
+    "ipa": "/ˈstəʊəweɪ/",
+    "cyr": "сто́уэуэй",
+    "tr": {
+     "en": "a person hiding on board to travel without permission",
+     "ru": "безбилетник",
+     "ua": "безбілетник",
+     "pl": "pasażer na gapę",
+     "ro": "pasager clandestin"
+    },
+    "ex": "Search the ship for stowaways before departure.",
+    "exTr": {
+     "ru": "Перед отходом осмотрите судно на наличие безбилетников.",
+     "ua": "Перед відходом огляньте судно на наявність безбілетників.",
+     "pl": "Przed wyjściem przeszukajcie statek w poszukiwaniu pasażerów na gapę.",
+     "ro": "Căutați clandestini pe navă înainte de plecare."
+    },
+    "forms": [
+     "stowaway",
+     "stowaways"
+    ]
+   },
+   {
+    "w": "suspicious",
+    "ipa": "/səˈspɪʃəs/",
+    "cyr": "сэспи́шэс",
+    "tr": {
+     "en": "strange in a way that may be dangerous",
+     "ru": "подозрительный",
+     "ua": "підозрілий",
+     "pl": "podejrzany",
+     "ro": "suspect"
+    },
+    "ex": "Report anything suspicious at once.",
+    "exTr": {
+     "ru": "О любом подозрительном докладывай сразу.",
+     "ua": "Про будь-що підозріле доповідай одразу.",
+     "pl": "Wszystko podejrzane zgłaszaj od razu.",
+     "ro": "Raportează imediat orice e suspect."
+    },
+    "forms": [
+     "suspicious"
+    ]
+   },
+   {
+    "w": "unattended",
+    "ipa": "/ˌʌnəˈtendɪd/",
+    "cyr": "анэтэ́ндид",
+    "tr": {
+     "en": "left alone, with nobody watching it",
+     "ru": "без присмотра, бесхозный",
+     "ua": "без нагляду, безхазяйний",
+     "pl": "pozostawiony bez opieki",
+     "ro": "nesupravegheat"
+    },
+    "ex": "There is an unattended bag on the quay.",
+    "exTr": {
+     "ru": "На причале бесхозная сумка.",
+     "ua": "На причалі безхазяйна сумка.",
+     "pl": "Na nabrzeżu jest torba bez opieki.",
+     "ro": "Pe cheu e o geantă nesupravegheată."
+    },
+    "forms": [
+     "unattended"
+    ]
+   },
+   {
+    "w": "safety net",
+    "ipa": "/ˈseɪfti net/",
+    "cyr": "сэ́йфти нэт",
+    "tr": {
+     "en": "the net rigged under the gangway",
+     "ru": "страховочная сетка",
+     "ua": "страхувальна сітка",
+     "pl": "siatka asekuracyjna",
+     "ro": "plasă de siguranță"
+    },
+    "ex": "Is the safety net rigged under the gangway?",
+    "exTr": {
+     "ru": "Страховочная сетка под трапом натянута?",
+     "ua": "Страхувальна сітка під трапом натягнута?",
+     "pl": "Czy siatka pod trapem jest rozpięta?",
+     "ro": "E montată plasa de siguranță sub scară?"
+    },
+    "forms": [
+     "net",
+     "nets"
+    ]
+   },
+   {
+    "w": "lifebuoy",
+    "ipa": "/ˈlaɪfbɔɪ/",
+    "cyr": "ла́йфбой",
+    "tr": {
+     "en": "a ring with a line, kept near the gangway",
+     "ru": "спасательный круг",
+     "ua": "рятувальний круг",
+     "pl": "koło ratunkowe",
+     "ro": "colac de salvare"
+    },
+    "ex": "A lifebuoy with a line is ready at the gangway.",
+    "exTr": {
+     "ru": "У трапа готов спасательный круг с линём.",
+     "ua": "Біля трапа готовий рятувальний круг із линвою.",
+     "pl": "Przy trapie jest koło ratunkowe z linką.",
+     "ro": "La scară e pregătit un colac cu parâmă."
+    },
+    "forms": [
+     "lifebuoy",
+     "lifebuoys"
+    ]
+   },
+   {
+    "w": "tide",
+    "ipa": "/taɪd/",
+    "cyr": "тайд",
+    "tr": {
+     "en": "the rise and fall of the sea",
+     "ru": "прилив и отлив",
+     "ua": "приплив і відплив",
+     "pl": "pływ",
+     "ro": "maree"
+    },
+    "ex": "Adjust the gangway with the tide.",
+    "exTr": {
+     "ru": "Регулируй трап по приливу.",
+     "ua": "Регулюй трап за припливом.",
+     "pl": "Reguluj trap zgodnie z pływem.",
+     "ro": "Reglează scara după maree."
+    },
+    "forms": [
+     "tide",
+     "tides"
+    ]
+   },
+   {
+    "w": "radio",
+    "ipa": "/ˈreɪdiəʊ/",
+    "cyr": "рэ́йдиоу",
+    "tr": {
+     "en": "a portable two-way radio (walkie-talkie)",
+     "ru": "рация",
+     "ua": "рація",
+     "pl": "radiotelefon",
+     "ro": "stație radio"
+    },
+    "ex": "Keep your radio on channel two.",
+    "exTr": {
+     "ru": "Держи рацию на втором канале.",
+     "ua": "Тримай рацію на другому каналі.",
+     "pl": "Trzymaj radio na kanale drugim.",
+     "ro": "Ține stația pe canalul doi."
+    },
+    "forms": [
+     "radio",
+     "radios"
+    ]
+   },
+   {
+    "w": "permission",
+    "ipa": "/pəˈmɪʃn/",
+    "cyr": "пэми́шн",
+    "tr": {
+     "en": "being allowed to do something",
+     "ru": "разрешение",
+     "ua": "дозвіл",
+     "pl": "pozwolenie",
+     "ro": "permisiune"
+    },
+    "ex": "Nobody comes on board without permission.",
+    "exTr": {
+     "ru": "Без разрешения на борт никто не поднимается.",
+     "ua": "Без дозволу на борт ніхто не піднімається.",
+     "pl": "Nikt nie wchodzi na statek bez pozwolenia.",
+     "ro": "Nimeni nu urcă la bord fără permisiune."
+    },
+    "forms": [
+     "permission"
+    ]
+   },
+   {
+    "w": "drugs",
+    "ipa": "/drʌɡz/",
+    "cyr": "драгз",
+    "tr": {
+     "en": "illegal narcotics",
+     "ru": "наркотики",
+     "ua": "наркотики",
+     "pl": "narkotyki",
+     "ro": "droguri"
+    },
+    "ex": "Never carry a package for a stranger: it may contain drugs.",
+    "exTr": {
+     "ru": "Никогда не бери посылку у незнакомца: там могут быть наркотики.",
+     "ua": "Ніколи не бери посилку від незнайомця: там можуть бути наркотики.",
+     "pl": "Nigdy nie bierz paczki od obcego: mogą w niej być narkotyki.",
+     "ro": "Nu lua niciodată un pachet de la un străin: poate conține droguri."
+    },
+    "forms": [
+     "drugs",
+     "drug"
+    ]
+   },
+   {
+    "w": "port facility",
+    "ipa": "/ˈpɔːt fəˌsɪləti/",
+    "cyr": "по:т фэси́лэти",
+    "tr": {
+     "en": "the terminal and its security, under the ISPS Code",
+     "ru": "портовое средство (терминал)",
+     "ua": "портовий засіб (термінал)",
+     "pl": "obiekt portowy",
+     "ro": "instalație portuară"
+    },
+    "ex": "The port facility security officer was informed.",
+    "exTr": {
+     "ru": "Ответственное лицо портового средства проинформировано.",
+     "ua": "Відповідальну особу портового засобу поінформовано.",
+     "pl": "Oficer ochrony obiektu portowego został poinformowany.",
+     "ro": "Ofițerul de securitate al instalației portuare a fost anunțat."
+    },
+    "forms": [
+     "facility",
+     "facilities"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Good morning. Can I help you?",
+    "tr": {
+     "ru": "Доброе утро. Чем могу помочь?",
+     "ua": "Доброго ранку. Чим можу допомогти?",
+     "pl": "Dzień dobry. W czym mogę pomóc?",
+     "ro": "Bună dimineața. Cu ce vă pot ajuta?"
+    }
+   },
+   {
+    "en": "May I see your identification, please?",
+    "tr": {
+     "ru": "Можно ваш документ, пожалуйста?",
+     "ua": "Можна ваш документ, будь ласка?",
+     "pl": "Mogę zobaczyć dokument?",
+     "ro": "Pot să văd actul de identitate, vă rog?"
+    },
+    "note": {
+     "en": "Ask everyone, even people in uniform. A uniform is easy to buy.",
+     "ru": "Спрашивайте у всех, даже у людей в форме: форму легко купить.",
+     "ua": "Питайте в усіх, навіть у людей у формі: форму легко купити.",
+     "pl": "Pytaj wszystkich, nawet ludzi w mundurze — mundur łatwo kupić.",
+     "ro": "Întreabă pe toată lumea, chiar și pe cei în uniformă — o uniformă se cumpără ușor."
+    }
+   },
+   {
+    "en": "Who are you visiting?",
+    "tr": {
+     "ru": "К кому вы пришли?",
+     "ua": "До кого ви прийшли?",
+     "pl": "Do kogo pan przyszedł?",
+     "ro": "Pe cine vizitați?"
+    }
+   },
+   {
+    "en": "Please wait here. I'll call the duty officer.",
+    "tr": {
+     "ru": "Подождите здесь, пожалуйста. Я вызову вахтенного помощника.",
+     "ua": "Зачекайте тут, будь ласка. Я викличу вахтового помічника.",
+     "pl": "Proszę tu zaczekać. Wezwę oficera wachtowego.",
+     "ro": "Așteptați aici, vă rog. Îl chem pe ofițerul de serviciu."
+    }
+   },
+   {
+    "en": "Please sign the gangway log: your name, company and time in.",
+    "tr": {
+     "ru": "Распишитесь в журнале у трапа: имя, компания и время прихода.",
+     "ua": "Розпишіться в журналі біля трапа: ім'я, компанія й час приходу.",
+     "pl": "Proszę wpisać się do dziennika: nazwisko, firma i godzina wejścia.",
+     "ro": "Semnați în registru: numele, compania și ora de intrare."
+    }
+   },
+   {
+    "en": "Here is your badge. Please wear it at all times.",
+    "tr": {
+     "ru": "Вот ваш пропуск. Носите его всё время.",
+     "ua": "Ось ваша перепустка. Носіть її весь час.",
+     "pl": "Oto identyfikator. Proszę go cały czas nosić.",
+     "ro": "Iată ecusonul. Purtați-l tot timpul."
+    }
+   },
+   {
+    "en": "I'm sorry, you can't go there alone. It's a restricted area.",
+    "tr": {
+     "ru": "Извините, туда одному нельзя. Это зона ограниченного доступа.",
+     "ua": "Вибачте, туди самому не можна. Це зона обмеженого доступу.",
+     "pl": "Przykro mi, nie może pan tam iść sam. To strefa ograniczonego dostępu.",
+     "ro": "Îmi pare rău, nu puteți merge acolo singur. E zonă restricționată."
+    }
+   },
+   {
+    "en": "Please return the badge when you leave.",
+    "tr": {
+     "ru": "Пожалуйста, верните пропуск, когда будете уходить.",
+     "ua": "Будь ласка, поверніть перепустку, коли йтимете.",
+     "pl": "Proszę oddać identyfikator przy wyjściu.",
+     "ro": "Vă rog să returnați ecusonul la plecare."
+    }
+   },
+   {
+    "en": "There is an unattended bag on the quay.",
+    "tr": {
+     "ru": "На причале бесхозная сумка.",
+     "ua": "На причалі безхазяйна сумка.",
+     "pl": "Na nabrzeżu jest torba bez opieki.",
+     "ro": "Pe cheu e o geantă nesupravegheată."
+    }
+   },
+   {
+    "en": "Don't touch it. Keep people away.",
+    "tr": {
+     "ru": "Не трогай. Не подпускай людей.",
+     "ua": "Не чіпай. Не підпускай людей.",
+     "pl": "Nie dotykaj. Trzymaj ludzi z daleka.",
+     "ro": "Nu o atinge. Ține oamenii departe."
+    },
+    "note": {
+     "en": "Never open, move or kick an unknown bag. Keep watching it from a distance and report.",
+     "ru": "Никогда не открывайте, не двигайте и не пинайте незнакомую сумку. Наблюдайте издалека и докладывайте.",
+     "ua": "Ніколи не відкривайте, не рухайте й не штовхайте незнайому сумку. Спостерігайте здалеку й доповідайте.",
+     "pl": "Nigdy nie otwieraj, nie przesuwaj i nie kop nieznanej torby. Obserwuj z daleka i melduj.",
+     "ro": "Nu deschide, nu muta și nu lovi niciodată o geantă necunoscută. Urmărește-o de departe și raportează."
+    }
+   },
+   {
+    "en": "A small boat stopped near the stern at two fifteen.",
+    "tr": {
+     "ru": "В 02:15 у кормы остановилась маленькая лодка.",
+     "ua": "О 02:15 біля корми зупинився маленький човен.",
+     "pl": "O 02:15 przy rufie zatrzymała się mała łódź.",
+     "ro": "La 02:15 o barcă mică s-a oprit lângă pupa."
+    }
+   },
+   {
+    "en": "Nobody comes on board without permission.",
+    "tr": {
+     "ru": "Без разрешения на борт никто не поднимается.",
+     "ua": "Без дозволу на борт ніхто не піднімається.",
+     "pl": "Nikt nie wchodzi na statek bez pozwolenia.",
+     "ro": "Nimeni nu urcă la bord fără permisiune."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "The gangway watch: security and safety",
+    "ru": "Вахта у трапа: охрана и безопасность",
+    "ua": "Вахта біля трапа: охорона й безпека",
+    "pl": "Wachta trapowa: ochrona i bezpieczeństwo",
+    "ro": "Cartul la scară: securitate și siguranță"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "The ISPS Code in a few words",
+      "ru": "Кодекс ОСПС в двух словах",
+      "ua": "Кодекс ОСПЗ коротко",
+      "pl": "Kodeks ISPS w kilku słowach",
+      "ro": "Codul ISPS pe scurt"
+     },
+     "body": {
+      "en": "After the attacks of 2001, the IMO added **SOLAS chapter XI-2** and the **ISPS Code**, in force since **2004**. Every ship on international voyages has:\n• an approved **Ship Security Plan** — who does what at each security level\n• a **Ship Security Officer** (SSO) on board, usually the Chief Officer\n• a **Company Security Officer** ashore\n\nTerminals have their own plan and a **Port Facility Security Officer**. The gangway watch is the ship's **first line** of this system.",
+      "ru": "После терактов 2001 года ИМО добавила **главу XI-2 SOLAS** и **Кодекс ОСПС (ISPS)**, действующий с **2004 года**. У каждого судна в международных рейсах есть:\n• одобренный **план охраны судна** — кто что делает на каждом уровне охраны\n• **ответственный за охрану судна** (SSO) на борту, обычно Chief Officer\n• **ответственный за охрану в компании** на берегу\n\nУ терминалов свой план и **ответственный за охрану портового средства**. Вахта у трапа — **первая линия** этой системы.",
+      "ua": "Після терактів 2001 року ІМО додала **главу XI-2 SOLAS** і **Кодекс ОСПЗ (ISPS)**, чинний з **2004 року**. Кожне судно в міжнародних рейсах має:\n• схвалений **план охорони судна** — хто що робить на кожному рівні охорони\n• **відповідального за охорону судна** (SSO) на борту, зазвичай Chief Officer\n• **відповідального за охорону в компанії** на березі\n\nТермінали мають свій план і **відповідального за охорону портового засобу**. Вахта біля трапа — **перша лінія** цієї системи.",
+      "pl": "Po zamachach z 2001 roku IMO dodała **rozdział XI-2 SOLAS** i **Kodeks ISPS**, obowiązujący od **2004 roku**. Każdy statek w żegludze międzynarodowej ma:\n• zatwierdzony **plan ochrony statku** — kto co robi na każdym poziomie ochrony\n• **oficera ochrony statku** (SSO) na pokładzie, zwykle Chief Officera\n• **oficera ochrony armatora** na lądzie\n\nTerminale mają własny plan i **oficera ochrony obiektu portowego**. Wachta trapowa to **pierwsza linia** tego systemu.",
+      "ro": "După atacurile din 2001, IMO a adăugat **capitolul XI-2 din SOLAS** și **Codul ISPS**, în vigoare din **2004**. Fiecare navă în voiaje internaționale are:\n• un **Plan de securitate al navei** aprobat — cine ce face la fiecare nivel de securitate\n• un **ofițer de securitate al navei** (SSO) la bord, de obicei Chief Officer\n• un **ofițer de securitate al companiei** la uscat\n\nTerminalele au propriul plan și un **ofițer de securitate al instalației portuare**. Cartul la scară e **prima linie** a acestui sistem."
+     }
+    },
+    {
+     "h": {
+      "en": "Security levels",
+      "ru": "Уровни охраны",
+      "ua": "Рівні охорони",
+      "pl": "Poziomy ochrony",
+      "ro": "Nivelurile de securitate"
+     },
+     "body": {
+      "en": "• **Level 1 — normal**: basic measures all the time: access control, restricted areas locked or watched, deliveries checked.\n• **Level 2 — heightened**: a higher risk for a period. More checks — for example, more bags searched, fewer ways on board, more patrols.\n• **Level 3 — exceptional**: an incident is probable or imminent; follow the authorities' orders.\n\nThe flag State sets the ship's level; the port State sets the port's. Ask the duty officer the level at the start of every watch — it changes what you do.",
+      "ru": "• **Уровень 1 — обычный**: базовые меры постоянно: контроль доступа, зоны ограниченного доступа заперты или под наблюдением, поставки проверяются.\n• **Уровень 2 — повышенный**: на время риск выше. Больше проверок — например, досматривают больше сумок, меньше проходов на борт, больше обходов.\n• **Уровень 3 — исключительный**: инцидент вероятен или неизбежен; выполняйте указания властей.\n\nУровень судна устанавливает государство флага, уровень порта — государство порта. Уточняйте уровень у вахтенного помощника в начале каждой вахты — от него зависит, что вы делаете.",
+      "ua": "• **Рівень 1 — звичайний**: базові заходи постійно: контроль доступу, зони обмеженого доступу замкнені чи під наглядом, поставки перевіряються.\n• **Рівень 2 — підвищений**: на певний час ризик вищий. Більше перевірок — наприклад, оглядають більше сумок, менше проходів на борт, більше обходів.\n• **Рівень 3 — винятковий**: інцидент імовірний чи неминучий; виконуйте вказівки влади.\n\nРівень судна встановлює держава прапора, рівень порту — держава порту. Уточнюйте рівень у вахтового помічника на початку кожної вахти — від нього залежить, що ви робите.",
+      "pl": "• **Poziom 1 — normalny**: podstawowe środki cały czas: kontrola dostępu, strefy ograniczone zamknięte lub pilnowane, dostawy sprawdzane.\n• **Poziom 2 — podwyższony**: przez pewien czas ryzyko jest wyższe. Więcej kontroli — np. przeszukuje się więcej toreb, mniej wejść na statek, więcej obchodów.\n• **Poziom 3 — wyjątkowy**: incydent jest prawdopodobny lub bliski; wykonuj polecenia władz.\n\nPoziom statku ustala państwo bandery, poziom portu — państwo portu. Pytaj oficera wachtowego o poziom na początku każdej wachty — od niego zależy, co robisz.",
+      "ro": "• **Nivelul 1 — normal**: măsuri de bază tot timpul: controlul accesului, zone restricționate încuiate sau supravegheate, livrări verificate.\n• **Nivelul 2 — ridicat**: un risc mai mare pentru o perioadă. Mai multe controale — de exemplu, mai multe genți percheziționate, mai puține căi de acces, mai multe patrule.\n• **Nivelul 3 — excepțional**: un incident e probabil sau iminent; urmezi ordinele autorităților.\n\nNivelul navei îl stabilește statul pavilionului, pe al portului statul portului. Întreabă ofițerul de serviciu nivelul la începutul fiecărui cart — schimbă ce faci."
+     }
+    },
+    {
+     "h": {
+      "en": "Access control step by step",
+      "ru": "Контроль доступа по шагам",
+      "ua": "Контроль доступу по кроках",
+      "pl": "Kontrola dostępu krok po kroku",
+      "ro": "Controlul accesului pas cu pas"
+     },
+     "body": {
+      "en": "For every person who wants to come on board:\n• **Ask** who they are and who they are visiting.\n• **Check** their **identification** against the visitors' list, the agent's message or the duty officer.\n• **Write** them in the **gangway log**: name, company, who they visit, time in — and time out when they leave.\n• Give a **visitor's badge** and arrange an **escort** if the plan says so.\n• **Search** people and bags as the security plan requires — more at level 2.\n• If you cannot identify someone, they **do not come on board**. Be polite and firm, and call the duty officer.",
+      "ru": "Для каждого, кто хочет подняться на борт:\n• **Спросите**, кто он и к кому пришёл.\n• **Сверьте** **документ** со списком посетителей, сообщением агента или с вахтенным помощником.\n• **Запишите** его в **журнал у трапа**: имя, компания, к кому, время прихода — и время ухода.\n• Выдайте **пропуск** и организуйте **сопровождение**, если так требует план.\n• **Досматривайте** людей и сумки, как требует план охраны, — на втором уровне больше.\n• Если человека нельзя установить, он **на борт не поднимается**. Вежливо и твёрдо — и вызовите вахтенного помощника.",
+      "ua": "Для кожного, хто хоче піднятися на борт:\n• **Спитайте**, хто він і до кого прийшов.\n• **Звірте** **документ** зі списком відвідувачів, повідомленням агента або з вахтовим помічником.\n• **Запишіть** його в **журнал біля трапа**: ім'я, компанія, до кого, час приходу — і час виходу.\n• Видайте **перепустку** й організуйте **супровід**, якщо так вимагає план.\n• **Оглядайте** людей і сумки, як вимагає план охорони, — на другому рівні більше.\n• Якщо людину не можна встановити, вона **на борт не піднімається**. Ввічливо й твердо — і викличте вахтового помічника.",
+      "pl": "Dla każdej osoby, która chce wejść na statek:\n• **Zapytaj**, kim jest i do kogo przyszła.\n• **Sprawdź** **dokument** z listą odwiedzających, wiadomością od agenta lub z oficerem wachtowym.\n• **Wpisz** ją do **dziennika trapowego**: nazwisko, firma, do kogo, godzina wejścia — i wyjścia.\n• Daj **identyfikator** i zorganizuj **eskortę**, jeśli plan tego wymaga.\n• **Przeszukuj** ludzi i torby zgodnie z planem ochrony — na poziomie 2 więcej.\n• Jeśli nie da się kogoś zidentyfikować, **nie wchodzi na statek**. Uprzejmie i stanowczo — i wezwij oficera wachtowego.",
+      "ro": "Pentru fiecare persoană care vrea să urce la bord:\n• **Întreabă** cine e și pe cine vizitează.\n• **Verifică** **actul de identitate** cu lista de vizitatori, mesajul agentului sau cu ofițerul de serviciu.\n• **Notează-l** în **registrul de la scară**: nume, companie, pe cine vizitează, ora de intrare — și ora de ieșire.\n• Dă-i un **ecuson** și organizează **însoțirea**, dacă planul o cere.\n• **Percheziționează** persoanele și gențile cum cere planul de securitate — mai mult la nivelul 2.\n• Dacă nu poți identifica pe cineva, **nu urcă la bord**. Politicos și ferm — și cheamă ofițerul de serviciu."
+     },
+     "tip": {
+      "en": "Being polite and being strict are not opposites. \"I'm sorry, sir, I can't let you on board without identification\" is both.",
+      "ru": "Вежливость и строгость не противоречат друг другу. «I'm sorry, sir, I can't let you on board without identification» — это и то и другое.",
+      "ua": "Ввічливість і суворість не суперечать одна одній. «I'm sorry, sir, I can't let you on board without identification» — це і те, і те.",
+      "pl": "Uprzejmość i stanowczość to nie przeciwieństwa. „I'm sorry, sir, I can't let you on board without identification” to jedno i drugie.",
+      "ro": "Politețea și fermitatea nu sunt opuse. „I'm sorry, sir, I can't let you on board without identification” e și una, și alta."
+     }
+    },
+    {
+     "h": {
+      "en": "Restricted areas",
+      "ru": "Зоны ограниченного доступа",
+      "ua": "Зони обмеженого доступу",
+      "pl": "Strefy ograniczonego dostępu",
+      "ro": "Zonele restricționate"
+     },
+     "body": {
+      "en": "The security plan lists **restricted areas** — usually the **bridge**, the **engine room**, the **steering gear room**, the cargo control room, the security equipment and some stores. Visitors go there only with permission and an **escort**.\n\nDoors to restricted areas are locked or watched, but escape routes must stay usable in an emergency — never block an emergency exit to keep people out.",
+      "ru": "В плане охраны перечислены **зоны ограниченного доступа** — обычно **мостик**, **машинное отделение**, **румпельное отделение**, пост управления грузовыми операциями, оборудование охраны и некоторые кладовые. Посетители попадают туда только с разрешения и с **сопровождением**.\n\nДвери в эти зоны заперты или под наблюдением, но пути эвакуации должны оставаться доступными в аварии — никогда не блокируйте аварийный выход, чтобы не пускать людей.",
+      "ua": "У плані охорони перелічено **зони обмеженого доступу** — зазвичай **місток**, **машинне відділення**, **румпельне відділення**, пост керування вантажними операціями, обладнання охорони й деякі комори. Відвідувачі потрапляють туди лише з дозволу й із **супроводом**.\n\nДвері в ці зони замкнені чи під наглядом, але шляхи евакуації мають лишатися доступними в аварії — ніколи не блокуйте аварійний вихід, щоб не пускати людей.",
+      "pl": "Plan ochrony wymienia **strefy ograniczonego dostępu** — zwykle **mostek**, **maszynownię**, **pomieszczenie maszyny sterowej**, centralę ładunkową, sprzęt ochrony i niektóre magazyny. Odwiedzający wchodzą tam tylko za zgodą i z **eskortą**.\n\nDrzwi do tych stref są zamknięte lub pilnowane, ale drogi ewakuacyjne muszą być dostępne w razie zagrożenia — nigdy nie blokuj wyjścia awaryjnego, żeby kogoś nie wpuścić.",
+      "ro": "Planul de securitate enumeră **zonele restricționate** — de obicei **comanda**, **compartimentul mașini**, **compartimentul mașinii de cârmă**, camera de control a mărfii, echipamentul de securitate și unele magazii. Vizitatorii merg acolo doar cu permisiune și **însoțiți**.\n\nUșile spre aceste zone sunt încuiate sau supravegheate, dar căile de evacuare trebuie să rămână utilizabile în caz de urgență — nu bloca niciodată o ieșire de urgență ca să ții oamenii afară."
+     }
+    },
+    {
+     "h": {
+      "en": "A safe gangway",
+      "ru": "Безопасный трап",
+      "ua": "Безпечний трап",
+      "pl": "Bezpieczny trap",
+      "ro": "O scară sigură"
+     },
+     "body": {
+      "en": "SOLAS (regulation II-1/3-9) requires safe **means of embarkation**. At the gangway this means:\n• rigged and secured properly, with handrails, and checked before use\n• a **safety net** under it where someone could fall between the ship and the quay\n• a **lifebuoy** with a line ready nearby\n• good **lighting** at night\n• adjusted with the **tide** and as cargo changes the draught — a gangway that lifts off the quay or jams against it can collapse\n\nKeep the area clear and dry, and stop people climbing over the rails.",
+      "ru": "SOLAS (правило II-1/3-9) требует безопасных **средств посадки**. У трапа это значит:\n• трап правильно установлен и закреплён, с поручнями, проверен перед использованием\n• под ним **страховочная сетка** там, где можно упасть между бортом и причалом\n• рядом готов **спасательный круг** с линём\n• хорошее **освещение** ночью\n• трап регулируют по **приливу** и по мере изменения осадки от груза — трап, который отрывается от причала или упирается в него, может обрушиться\n\nДержите площадку свободной и сухой и не давайте лазить через поручни.",
+      "ua": "SOLAS (правило II-1/3-9) вимагає безпечних **засобів посадки**. Біля трапа це означає:\n• трап правильно встановлений і закріплений, із поручнями, перевірений перед використанням\n• під ним **страхувальна сітка** там, де можна впасти між бортом і причалом\n• поруч готовий **рятувальний круг** із линвою\n• добре **освітлення** вночі\n• трап регулюють за **припливом** і в міру зміни осадки від вантажу — трап, що відривається від причалу чи впирається в нього, може обвалитися\n\nТримайте майданчик вільним і сухим і не давайте лазити через поручні.",
+      "pl": "SOLAS (prawidło II-1/3-9) wymaga bezpiecznych **środków wejścia**. Przy trapie oznacza to:\n• trap prawidłowo wystawiony i zamocowany, z poręczami, sprawdzony przed użyciem\n• pod nim **siatka asekuracyjna** tam, gdzie można wpaść między burtę a nabrzeże\n• w pobliżu gotowe **koło ratunkowe** z linką\n• dobre **oświetlenie** w nocy\n• trap regulowany zgodnie z **pływem** i zmianą zanurzenia przy ładunku — trap, który odrywa się od nabrzeża lub w nie wbija, może się zawalić\n\nUtrzymuj miejsce wolne i suche i nie pozwalaj przechodzić przez poręcze.",
+      "ro": "SOLAS (regula II-1/3-9) cere **mijloace de îmbarcare** sigure. La scară asta înseamnă:\n• scara montată și asigurată corect, cu balustrade, verificată înainte de folosire\n• o **plasă de siguranță** sub ea, unde cineva ar putea cădea între navă și cheu\n• un **colac de salvare** cu parâmă pregătit alături\n• **iluminat** bun noaptea\n• reglată după **maree** și după cum marfa schimbă pescajul — o scară care se ridică de pe cheu sau se înțepenește în el se poate prăbuși\n\nȚine zona liberă și uscată și nu lăsa oamenii să treacă peste balustradă."
+     }
+    },
+    {
+     "h": {
+      "en": "Stowaways, suspicious items and drugs",
+      "ru": "Безбилетники, подозрительные предметы и наркотики",
+      "ua": "Безбілетники, підозрілі предмети й наркотики",
+      "pl": "Pasażerowie na gapę, podejrzane przedmioty i narkotyki",
+      "ro": "Clandestini, obiecte suspecte și droguri"
+     },
+     "body": {
+      "en": "• **Stowaways** hide in stores, holds, the funnel or the rudder trunk. The ship is **searched before departure** in many ports; report any stranger on board at once.\n• A **suspicious** or **unattended** item: do not touch it, keep people away, report it to the duty officer — what, where, since when.\n• **Drugs**: smugglers use crew and ships. Never carry a package for anyone, and report anything hidden in stores, spare parts or on the hull.\n• Report people and boats that watch the ship: what you saw, **when**, and a **description** — size, colour, number of people.",
+      "ru": "• **Безбилетники** прячутся в кладовых, трюмах, дымовой трубе, баллерной шахте. Во многих портах судно **осматривают перед отходом**; о любом постороннем на борту докладывайте сразу.\n• **Подозрительный** или **бесхозный** предмет: не трогайте, не подпускайте людей, доложите вахтенному помощнику — что, где, с какого времени.\n• **Наркотики**: контрабандисты используют экипажи и суда. Никогда не берите посылки ни для кого и докладывайте обо всём спрятанном в снабжении, запчастях или на корпусе.\n• Докладывайте о людях и лодках, которые наблюдают за судном: что видели, **когда**, и **описание** — размер, цвет, сколько людей.",
+      "ua": "• **Безбілетники** ховаються в коморах, трюмах, димовій трубі, баллерній шахті. У багатьох портах судно **оглядають перед відходом**; про будь-кого стороннього на борту доповідайте одразу.\n• **Підозрілий** чи **безхазяйний** предмет: не чіпайте, не підпускайте людей, доповідайте вахтовому помічникові — що, де, з якого часу.\n• **Наркотики**: контрабандисти використовують екіпажі й судна. Ніколи не беріть посилки ні для кого й доповідайте про все сховане в постачанні, запчастинах чи на корпусі.\n• Доповідайте про людей і човни, що спостерігають за судном: що бачили, **коли**, і **опис** — розмір, колір, скільки людей.",
+      "pl": "• **Pasażerowie na gapę** chowają się w magazynach, ładowniach, kominie, szybie trzonu sterowego. W wielu portach statek **przeszukuje się przed wyjściem**; każdą obcą osobę na statku zgłaszaj od razu.\n• **Podejrzany** lub **pozostawiony bez opieki** przedmiot: nie dotykaj, trzymaj ludzi z daleka, zamelduj oficerowi wachtowemu — co, gdzie, od kiedy.\n• **Narkotyki**: przemytnicy wykorzystują załogi i statki. Nigdy nie bierz paczki dla nikogo i zgłaszaj wszystko ukryte w zaopatrzeniu, częściach czy na kadłubie.\n• Zgłaszaj ludzi i łodzie obserwujące statek: co widziałeś, **kiedy** i **opis** — wielkość, kolor, liczba osób.",
+      "ro": "• **Clandestinii** se ascund în magazii, magazii de marfă, coș, puțul axului cârmei. În multe porturi nava e **căutată înainte de plecare**; raportează imediat orice străin de la bord.\n• Un obiect **suspect** sau **nesupravegheat**: nu-l atinge, ține oamenii departe, raportează ofițerului de serviciu — ce, unde, de când.\n• **Drogurile**: traficanții folosesc echipaje și nave. Nu lua niciodată un pachet pentru nimeni și raportează orice ascuns în provizii, piese sau pe corp.\n• Raportează oamenii și bărcile care urmăresc nava: ce ai văzut, **când** și o **descriere** — mărime, culoare, câți oameni."
+     },
+     "tip": {
+      "en": "Write every report in the gangway log with the time, even if it turns out to be nothing.",
+      "ru": "Записывайте каждый доклад в журнал у трапа со временем, даже если потом окажется, что ничего не было.",
+      "ua": "Записуйте кожну доповідь у журнал біля трапа з часом, навіть якщо згодом виявиться, що нічого не було.",
+      "pl": "Wpisuj każdy meldunek do dziennika trapowego z godziną, nawet jeśli okaże się, że to nic.",
+      "ro": "Notează fiecare raport în registrul de la scară cu ora, chiar dacă se dovedește că nu era nimic."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "A visitor without an appointment",
+    "ru": "Посетитель, которого нет в списке",
+    "ua": "Відвідувач, якого немає в списку",
+    "pl": "Odwiedzający spoza listy",
+    "ro": "Un vizitator care nu e pe listă"
+   },
+   "scene": {
+    "en": "In port, Andrei is on gangway watch. A surveyor arrives who is not on the visitors' list — Andrei checks, calls the duty officer and follows the procedure.",
+    "ru": "В порту Андрей на вахте у трапа. Приходит сюрвейер, которого нет в списке посетителей, — Андрей проверяет, вызывает вахтенного помощника и действует по процедуре.",
+    "ua": "У порту Андрій на вахті біля трапа. Приходить сюрвеєр, якого немає в списку відвідувачів, — Андрій перевіряє, викликає вахтового помічника й діє за процедурою.",
+    "pl": "W porcie Andrei ma wachtę trapową. Przychodzi inspektor spoza listy odwiedzających — Andrei sprawdza, wzywa oficera wachtowego i postępuje zgodnie z procedurą.",
+    "ro": "În port, Andrei e de cart la scară. Vine un inspector care nu e pe lista de vizitatori — Andrei verifică, îl cheamă pe ofițerul de serviciu și urmează procedura."
+   },
+   "lines": [
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Good morning. Can I help you?"
+    },
+    {
+     "speaker": "Visitor",
+     "accent": "american",
+     "gender": "male",
+     "text": "Good morning. I'm John Miller, a surveyor from the class society. I have an appointment with the Chief Engineer."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "May I see your identification, please?"
+    },
+    {
+     "speaker": "Visitor",
+     "accent": "american",
+     "gender": "male",
+     "text": "Here's my ID card and a letter from the agent."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Thank you. You are not on my visitors' list. Please wait here. I'll call the duty officer."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Duty officer, gangway. A surveyor, Mr John Miller, is here for the Chief Engineer. He is not on the list. Over."
+    },
+    {
+     "speaker": "Duty officer",
+     "accent": "filipino",
+     "gender": "female",
+     "text": "Gangway, duty officer. The Chief Engineer confirms. Let him in, give him a visitor's badge and write him in the gangway log. Someone will escort him. Over."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Let him in, badge, gangway log, escort. Understood."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Mr Miller, please sign the gangway log: your name, company and time in. Here is your badge. Please wear it at all times."
+    },
+    {
+     "speaker": "Visitor",
+     "accent": "american",
+     "gender": "male",
+     "text": "Thank you. Can I go down to the engine room?"
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Not alone, sir. The engine room is a restricted area. The Fourth Engineer will take you there."
+    },
+    {
+     "speaker": "Visitor",
+     "accent": "american",
+     "gender": "male",
+     "text": "No problem."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "And please return the badge when you leave."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Доброе утро. Чем могу помочь?",
+     "ua": "Доброго ранку. Чим можу допомогти?",
+     "pl": "Dzień dobry. W czym mogę pomóc?",
+     "ro": "Bună dimineața. Cu ce vă pot ajuta?"
+    },
+    {
+     "ru": "Доброе утро. Я Джон Миллер, сюрвейер классификационного общества. У меня встреча с Chief Engineer.",
+     "ua": "Доброго ранку. Я Джон Міллер, сюрвеєр класифікаційного товариства. У мене зустріч із Chief Engineer.",
+     "pl": "Dzień dobry. Nazywam się John Miller, jestem inspektorem towarzystwa klasyfikacyjnego. Jestem umówiony z Chief Engineerem.",
+     "ro": "Bună dimineața. Sunt John Miller, inspector de la societatea de clasificare. Am o programare cu Chief Engineer."
+    },
+    {
+     "ru": "Можно ваш документ, пожалуйста?",
+     "ua": "Можна ваш документ, будь ласка?",
+     "pl": "Mogę zobaczyć dokument?",
+     "ro": "Pot să văd actul de identitate, vă rog?"
+    },
+    {
+     "ru": "Вот удостоверение и письмо от агента.",
+     "ua": "Ось посвідчення й лист від агента.",
+     "pl": "Oto legitymacja i list od agenta.",
+     "ro": "Iată legitimația și o scrisoare de la agent."
+    },
+    {
+     "ru": "Спасибо. Вас нет в моём списке посетителей. Подождите здесь, пожалуйста. Я вызову вахтенного помощника.",
+     "ua": "Дякую. Вас немає в моєму списку відвідувачів. Зачекайте тут, будь ласка. Я викличу вахтового помічника.",
+     "pl": "Dziękuję. Nie ma pana na mojej liście. Proszę tu zaczekać. Wezwę oficera wachtowego.",
+     "ro": "Mulțumesc. Nu sunteți pe lista mea de vizitatori. Așteptați aici, vă rog. Îl chem pe ofițerul de serviciu."
+    },
+    {
+     "ru": "Вахтенный помощник, трап. Здесь сюрвейер, мистер Джон Миллер, к Chief Engineer. В списке его нет. Приём.",
+     "ua": "Вахтовий помічник, трап. Тут сюрвеєр, містер Джон Міллер, до Chief Engineer. У списку його немає. Прийом.",
+     "pl": "Oficer wachtowy, trap. Jest tu inspektor, pan John Miller, do Chief Engineera. Nie ma go na liście. Odbiór.",
+     "ro": "Ofițer de serviciu, scara. E aici un inspector, domnul John Miller, pentru Chief Engineer. Nu e pe listă. Recepție."
+    },
+    {
+     "ru": "Трап, вахтенный помощник. Chief Engineer подтверждает. Пропусти его, выдай пропуск и запиши в журнал. Его проводят. Приём.",
+     "ua": "Трап, вахтовий помічник. Chief Engineer підтверджує. Пропусти його, видай перепустку й запиши в журнал. Його проведуть. Прийом.",
+     "pl": "Trap, oficer wachtowy. Chief Engineer potwierdza. Wpuść go, daj identyfikator i wpisz do dziennika. Ktoś go odprowadzi. Odbiór.",
+     "ro": "Scara, ofițerul de serviciu. Chief Engineer confirmă. Lasă-l să urce, dă-i ecuson și trece-l în registru. Cineva îl va însoți. Recepție."
+    },
+    {
+     "ru": "Пропустить, пропуск, журнал, сопровождение. Понял.",
+     "ua": "Пропустити, перепустка, журнал, супровід. Зрозумів.",
+     "pl": "Wpuścić, identyfikator, dziennik, eskorta. Zrozumiałem.",
+     "ro": "Să urce, ecuson, registru, însoțitor. Am înțeles."
+    },
+    {
+     "ru": "Мистер Миллер, распишитесь в журнале у трапа: имя, компания, время прихода. Вот ваш пропуск. Носите его всё время, пожалуйста.",
+     "ua": "Містере Міллер, розпишіться в журналі біля трапа: ім'я, компанія, час приходу. Ось ваша перепустка. Носіть її весь час, будь ласка.",
+     "pl": "Panie Miller, proszę wpisać się do dziennika: nazwisko, firma, godzina wejścia. Oto identyfikator. Proszę go nosić cały czas.",
+     "ro": "Domnule Miller, semnați în registru: numele, compania și ora de intrare. Iată ecusonul. Purtați-l tot timpul, vă rog."
+    },
+    {
+     "ru": "Спасибо. Можно спуститься в машинное отделение?",
+     "ua": "Дякую. Можна спуститися в машинне відділення?",
+     "pl": "Dziękuję. Mogę zejść do maszynowni?",
+     "ro": "Mulțumesc. Pot coborî la compartimentul mașini?"
+    },
+    {
+     "ru": "Одному нельзя, сэр. Машинное отделение — зона ограниченного доступа. Вас проводит Fourth Engineer.",
+     "ua": "Самому не можна, сер. Машинне відділення — зона обмеженого доступу. Вас проведе Fourth Engineer.",
+     "pl": "Nie sam, proszę pana. Maszynownia to strefa ograniczonego dostępu. Zaprowadzi pana Fourth Engineer.",
+     "ro": "Nu singur, domnule. Compartimentul mașini e zonă restricționată. Vă duce Fourth Engineer."
+    },
+    {
+     "ru": "Без проблем.",
+     "ua": "Без проблем.",
+     "pl": "Nie ma problemu.",
+     "ro": "Nicio problemă."
+    },
+    {
+     "ru": "И, пожалуйста, верните пропуск, когда будете уходить.",
+     "ua": "І, будь ласка, поверніть перепустку, коли йтимете.",
+     "pl": "I proszę oddać identyfikator przy wyjściu.",
+     "ro": "Și vă rog să returnați ecusonul la plecare."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who is the visitor?",
+     "options": [
+      "The agent",
+      "A new AB",
+      "A port health inspector",
+      "A surveyor from the class society"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"I'm John Miller, a surveyor from the class society.\"",
+      "ru": "«A surveyor from the class society» — сюрвейер классификационного общества.",
+      "ua": "«A surveyor from the class society» — сюрвеєр класифікаційного товариства.",
+      "pl": "„A surveyor from the class society” — inspektor towarzystwa klasyfikacyjnego.",
+      "ro": "„A surveyor from the class society” — inspector de la societatea de clasificare."
+     }
+    },
+    {
+     "q": "Who does he want to see?",
+     "options": [
+      "The cook",
+      "The Chief Engineer",
+      "The Bosun",
+      "The Master"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"I have an appointment with the Chief Engineer.\"",
+      "ru": "«An appointment with the Chief Engineer».",
+      "ua": "«An appointment with the Chief Engineer».",
+      "pl": "„An appointment with the Chief Engineer”.",
+      "ro": "„An appointment with the Chief Engineer”."
+     }
+    },
+    {
+     "q": "Why does Andrei call the duty officer?",
+     "options": [
+      "It is the end of his watch",
+      "The visitor is not on the list",
+      "The visitor has no ID",
+      "The gangway is broken"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"You are not on my visitors' list.\"",
+      "ru": "«You are not on my visitors' list» — нет в списке.",
+      "ua": "«You are not on my visitors' list» — немає в списку.",
+      "pl": "„You are not on my visitors' list” — nie ma go na liście.",
+      "ro": "„You are not on my visitors' list” — nu e pe listă."
+     }
+    },
+    {
+     "q": "What does the duty officer tell Andrei to do?",
+     "options": [
+      "Search the ship",
+      "Send him away",
+      "Let him in, give a badge, log him, arrange an escort",
+      "Call the agent"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "Badge, gangway log and escort, after the Chief Engineer confirmed.",
+      "ru": "Пропуск, журнал и сопровождение — после подтверждения Chief Engineer.",
+      "ua": "Перепустка, журнал і супровід — після підтвердження Chief Engineer.",
+      "pl": "Identyfikator, dziennik i eskorta — po potwierdzeniu Chief Engineera.",
+      "ro": "Ecuson, registru și însoțitor — după confirmarea Chief Engineer-ului."
+     }
+    },
+    {
+     "q": "What must the visitor write in the gangway log?",
+     "options": [
+      "His passport number",
+      "Nothing",
+      "Name, company and time in",
+      "Only his name"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Your name, company and time in.\"",
+      "ru": "«Your name, company and time in» — имя, компания, время.",
+      "ua": "«Your name, company and time in» — ім'я, компанія, час.",
+      "pl": "„Your name, company and time in” — nazwisko, firma, godzina.",
+      "ro": "„Your name, company and time in” — nume, companie, ora."
+     }
+    },
+    {
+     "q": "Why can't he go to the engine room alone?",
+     "options": [
+      "It is a restricted area",
+      "The engine is running",
+      "It is dirty",
+      "The Chief Engineer is on the bridge"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Restricted areas only with an escort.",
+      "ru": "В зоны ограниченного доступа — только с сопровождением.",
+      "ua": "У зони обмеженого доступу — лише із супроводом.",
+      "pl": "Do stref ograniczonych tylko z eskortą.",
+      "ro": "În zonele restricționate doar însoțit."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "A night security report",
+    "ru": "Ночной доклад об охране",
+    "ua": "Нічна доповідь про охорону",
+    "pl": "Nocny meldunek o ochronie",
+    "ro": "Un raport de securitate noaptea"
+   },
+   "scene": {
+    "en": "At night Andrei reports an unattended bag on the quay and a small boat that watched the ship — and learns the port has gone to security level two.",
+    "ru": "Ночью Андрей докладывает о бесхозной сумке на причале и лодке, которая наблюдала за судном, — и узнаёт, что в порту второй уровень охраны.",
+    "ua": "Уночі Андрій доповідає про безхазяйну сумку на причалі й човен, що спостерігав за судном, — і дізнається, що в порту другий рівень охорони.",
+    "pl": "W nocy Andrei melduje o torbie bez opieki na nabrzeżu i łodzi, która obserwowała statek — i dowiaduje się, że port jest na drugim poziomie ochrony.",
+    "ro": "Noaptea, Andrei raportează o geantă nesupravegheată pe cheu și o barcă ce urmărea nava — și află că portul a trecut la nivelul doi de securitate."
+   },
+   "lines": [
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Duty officer, gangway. There is an unattended bag on the quay, next to the gangway. Nobody has come back for it for fifteen minutes. Over."
+    },
+    {
+     "speaker": "Duty officer",
+     "accent": "filipino",
+     "gender": "female",
+     "text": "Gangway, duty officer. Don't touch it. Keep people away from it. I'm informing the Ship Security Officer and the port facility. Over."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Don't touch it, keep people away. Understood. One more thing. Over."
+    },
+    {
+     "speaker": "Duty officer",
+     "accent": "filipino",
+     "gender": "female",
+     "text": "Go ahead. Over."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "At two fifteen a small boat stopped near the stern. Two men looked at the ship for about five minutes, then they left towards the north. Over."
+    },
+    {
+     "speaker": "Duty officer",
+     "accent": "filipino",
+     "gender": "female",
+     "text": "Did you see the boat's name? Over."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "No. It was white with a blue stripe, about six metres long. No lights. Over."
+    },
+    {
+     "speaker": "Duty officer",
+     "accent": "filipino",
+     "gender": "female",
+     "text": "Good report. Write both in the gangway log with the times. The port is at security level two from midnight, so search every bag that comes on board. Over."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Both in the log with the times. Search every bag. Security level two. Gangway. Over."
+    },
+    {
+     "speaker": "Duty officer",
+     "accent": "filipino",
+     "gender": "female",
+     "text": "Correct. Port security is coming for the bag. Stay at the gangway. Out."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Вахтенный помощник, трап. На причале у трапа бесхозная сумка. За ней никто не вернулся уже пятнадцать минут. Приём.",
+     "ua": "Вахтовий помічник, трап. На причалі біля трапа безхазяйна сумка. По неї ніхто не повернувся вже п'ятнадцять хвилин. Прийом.",
+     "pl": "Oficer wachtowy, trap. Na nabrzeżu przy trapie jest torba bez opieki. Nikt po nią nie wrócił od piętnastu minut. Odbiór.",
+     "ro": "Ofițer de serviciu, scara. Pe cheu, lângă scară, e o geantă nesupravegheată. Nimeni nu s-a întors după ea de cincisprezece minute. Recepție."
+    },
+    {
+     "ru": "Трап, вахтенный помощник. Не трогай её. Не подпускай людей. Сообщаю ответственному за охрану судна и портовому средству. Приём.",
+     "ua": "Трап, вахтовий помічник. Не чіпай її. Не підпускай людей. Повідомляю відповідального за охорону судна й портовий засіб. Прийом.",
+     "pl": "Trap, oficer wachtowy. Nie dotykaj jej. Trzymaj ludzi z daleka. Informuję oficera ochrony statku i obiekt portowy. Odbiór.",
+     "ro": "Scara, ofițerul de serviciu. Nu o atinge. Ține oamenii departe. Anunț ofițerul de securitate al navei și instalația portuară. Recepție."
+    },
+    {
+     "ru": "Не трогать, не подпускать людей. Понял. Ещё одно. Приём.",
+     "ua": "Не чіпати, не підпускати людей. Зрозумів. Ще одне. Прийом.",
+     "pl": "Nie dotykać, trzymać ludzi z daleka. Zrozumiałem. Jeszcze jedno. Odbiór.",
+     "ro": "Să nu o ating, să țin oamenii departe. Am înțeles. Încă ceva. Recepție."
+    },
+    {
+     "ru": "Слушаю. Приём.",
+     "ua": "Слухаю. Прийом.",
+     "pl": "Słucham. Odbiór.",
+     "ro": "Spune. Recepție."
+    },
+    {
+     "ru": "В 02:15 у кормы остановилась маленькая лодка. Двое мужчин минут пять смотрели на судно, потом ушли на север. Приём.",
+     "ua": "О 02:15 біля корми зупинився маленький човен. Двоє чоловіків хвилин п'ять дивилися на судно, потім пішли на північ. Прийом.",
+     "pl": "O 02:15 przy rufie zatrzymała się mała łódź. Dwóch mężczyzn patrzyło na statek przez około pięć minut, potem odpłynęli na północ. Odbiór.",
+     "ro": "La 02:15 o barcă mică s-a oprit lângă pupa. Doi bărbați s-au uitat la navă cam cinci minute, apoi au plecat spre nord. Recepție."
+    },
+    {
+     "ru": "Название лодки видел? Приём.",
+     "ua": "Назву човна бачив? Прийом.",
+     "pl": "Widziałeś nazwę łodzi? Odbiór.",
+     "ro": "Ai văzut numele bărcii? Recepție."
+    },
+    {
+     "ru": "Нет. Белая с синей полосой, метров шесть. Без огней. Приём.",
+     "ua": "Ні. Білий із синьою смугою, метрів шість. Без вогнів. Прийом.",
+     "pl": "Nie. Biała z niebieskim pasem, około sześciu metrów. Bez świateł. Odbiór.",
+     "ro": "Nu. Albă cu o dungă albastră, cam șase metri. Fără lumini. Recepție."
+    },
+    {
+     "ru": "Хороший доклад. Запиши оба случая в журнал у трапа со временем. С полуночи в порту второй уровень охраны, так что досматривай каждую сумку, которую проносят на борт. Приём.",
+     "ua": "Гарна доповідь. Запиши обидва випадки в журнал біля трапа з часом. Від півночі в порту другий рівень охорони, тож оглядай кожну сумку, яку проносять на борт. Прийом.",
+     "pl": "Dobry meldunek. Wpisz oba zdarzenia do dziennika z godzinami. Od północy port jest na drugim poziomie ochrony, więc przeszukuj każdą torbę wnoszoną na statek. Odbiór.",
+     "ro": "Raport bun. Trece amândouă în registru cu orele. De la miezul nopții portul e la nivelul doi de securitate, deci controlează fiecare geantă care urcă la bord. Recepție."
+    },
+    {
+     "ru": "Оба случая в журнал со временем. Досматривать каждую сумку. Второй уровень охраны. Трап. Приём.",
+     "ua": "Обидва випадки в журнал із часом. Оглядати кожну сумку. Другий рівень охорони. Трап. Прийом.",
+     "pl": "Oba zdarzenia do dziennika z godzinami. Przeszukiwać każdą torbę. Drugi poziom ochrony. Trap. Odbiór.",
+     "ro": "Amândouă în registru cu orele. Controlez fiecare geantă. Nivelul doi. Scara. Recepție."
+    },
+    {
+     "ru": "Верно. Охрана порта едет за сумкой. Оставайся у трапа. Конец связи.",
+     "ua": "Правильно. Охорона порту їде по сумку. Залишайся біля трапа. Кінець зв'язку.",
+     "pl": "Zgadza się. Ochrona portu jedzie po torbę. Zostań przy trapie. Koniec.",
+     "ro": "Corect. Securitatea portului vine după geantă. Rămâi la scară. Terminat."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the unattended bag?",
+     "options": [
+      "On the main deck",
+      "On the quay next to the gangway",
+      "On the bridge",
+      "In the mess room"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"On the quay, next to the gangway.\"",
+      "ru": "«On the quay, next to the gangway» — на причале у трапа.",
+      "ua": "«On the quay, next to the gangway» — на причалі біля трапа.",
+      "pl": "„On the quay, next to the gangway” — na nabrzeżu przy trapie.",
+      "ro": "„On the quay, next to the gangway” — pe cheu, lângă scară."
+     }
+    },
+    {
+     "q": "What must Andrei do about the bag?",
+     "options": [
+      "Throw it in the sea",
+      "Bring it on board",
+      "Not touch it and keep people away",
+      "Open it"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Don't touch it. Keep people away from it.\"",
+      "ru": "«Don't touch it. Keep people away».",
+      "ua": "«Don't touch it. Keep people away».",
+      "pl": "„Don't touch it. Keep people away”.",
+      "ro": "„Don't touch it. Keep people away”."
+     }
+    },
+    {
+     "q": "When did the small boat stop near the stern?",
+     "options": [
+      "At 02:50",
+      "At 02:15",
+      "At 00:00",
+      "At 15:02"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"At two fifteen.\"",
+      "ru": "«At two fifteen» — в 02:15.",
+      "ua": "«At two fifteen» — о 02:15.",
+      "pl": "„At two fifteen” — o 02:15.",
+      "ro": "„At two fifteen” — la 02:15."
+     }
+    },
+    {
+     "q": "How does he describe the boat?",
+     "options": [
+      "He didn't see it",
+      "Blue with a white stripe, 16 m",
+      "White with a blue stripe, about 6 m, no lights",
+      "Red, with lights"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "A good description: colour, size, lights.",
+      "ru": "Хорошее описание: цвет, размер, огни.",
+      "ua": "Добрий опис: колір, розмір, вогні.",
+      "pl": "Dobry opis: kolor, wielkość, światła.",
+      "ro": "O descriere bună: culoare, mărime, lumini."
+     }
+    },
+    {
+     "q": "What is the port's security level from midnight?",
+     "options": [
+      "Level 0",
+      "Level 2",
+      "Level 1",
+      "Level 3"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"The port is at security level two from midnight.\"",
+      "ru": "«Security level two» — второй уровень.",
+      "ua": "«Security level two» — другий рівень.",
+      "pl": "„Security level two” — poziom drugi.",
+      "ro": "„Security level two” — nivelul doi."
+     }
+    },
+    {
+     "q": "What changes at the gangway because of the new level?",
+     "options": [
+      "Every bag is searched",
+      "Nothing",
+      "Visitors need no ID",
+      "The gangway is closed"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "At level 2, more checks: every bag searched.",
+      "ru": "На втором уровне больше проверок: каждая сумка досматривается.",
+      "ua": "На другому рівні більше перевірок: кожна сумка оглядається.",
+      "pl": "Na poziomie 2 więcej kontroli: każda torba przeszukiwana.",
+      "ro": "La nivelul 2 mai multe controale: fiecare geantă percheziționată."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Polite and firm: requests, instructions, refusals",
+    "ru": "Вежливо и твёрдо: просьбы, указания, отказы",
+    "ua": "Ввічливо й твердо: прохання, вказівки, відмови",
+    "pl": "Uprzejmie i stanowczo: prośby, polecenia, odmowy",
+    "ro": "Politicos și ferm: rugăminți, instrucțiuni, refuzuri"
+   },
+   "body": {
+    "en": "At the gangway you must be polite **and** firm. These patterns do both.\n\n**Asking politely**:\n• **May I** see your identification, please?\n• **Could you** sign the gangway log, please?\n• **Who** are you visiting?\n\n**Giving instructions**:\n• **Please** wait here.\n• **Please** wear the badge at all times.\n\n**Saying no without being rude**:\n• **I'm sorry**, you **can't** go there alone.\n• **I'm afraid** I **can't** let you on board without identification.\n\n\"I'm sorry\" and \"I'm afraid\" soften a no — they do not change it.",
+    "ru": "У трапа нужно быть вежливым **и** твёрдым. Эти схемы дают и то и другое.\n\n**Вежливая просьба**:\n• **May I** see your identification, please? — Можно ваш документ?\n• **Could you** sign the gangway log, please? — Распишитесь в журнале, пожалуйста.\n• **Who** are you visiting? — К кому вы пришли?\n\n**Указание**:\n• **Please** wait here. — Подождите здесь, пожалуйста.\n• **Please** wear the badge at all times. — Носите пропуск всё время.\n\n**Отказ без грубости**:\n• **I'm sorry**, you **can't** go there alone. — Извините, туда одному нельзя.\n• **I'm afraid** I **can't** let you on board without identification. — Боюсь, без документа я не могу пустить вас на борт.\n\n«I'm sorry» и «I'm afraid» смягчают отказ, но не меняют его.",
+    "ua": "Біля трапа треба бути ввічливим **і** твердим. Ці схеми дають і те, і те.\n\n**Ввічливе прохання**:\n• **May I** see your identification, please? — Можна ваш документ?\n• **Could you** sign the gangway log, please? — Розпишіться в журналі, будь ласка.\n• **Who** are you visiting? — До кого ви прийшли?\n\n**Вказівка**:\n• **Please** wait here. — Зачекайте тут, будь ласка.\n• **Please** wear the badge at all times. — Носіть перепустку весь час.\n\n**Відмова без грубості**:\n• **I'm sorry**, you **can't** go there alone. — Вибачте, туди самому не можна.\n• **I'm afraid** I **can't** let you on board without identification. — Боюся, без документа я не можу пустити вас на борт.\n\n«I'm sorry» і «I'm afraid» пом'якшують відмову, але не змінюють її.",
+    "pl": "Przy trapie trzeba być uprzejmym **i** stanowczym. Te schematy dają jedno i drugie.\n\n**Uprzejma prośba**:\n• **May I** see your identification, please? — Mogę zobaczyć dokument?\n• **Could you** sign the gangway log, please? — Proszę wpisać się do dziennika.\n• **Who** are you visiting? — Do kogo pan przyszedł?\n\n**Polecenie**:\n• **Please** wait here. — Proszę tu zaczekać.\n• **Please** wear the badge at all times. — Proszę cały czas nosić identyfikator.\n\n**Odmowa bez niegrzeczności**:\n• **I'm sorry**, you **can't** go there alone. — Przykro mi, nie może pan tam iść sam.\n• **I'm afraid** I **can't** let you on board without identification. — Obawiam się, że bez dokumentu nie mogę pana wpuścić.\n\n„I'm sorry” i „I'm afraid” łagodzą odmowę, ale jej nie zmieniają.",
+    "ro": "La scară trebuie să fii politicos **și** ferm. Aceste tipare fac ambele.\n\n**Rugămintea politicoasă**:\n• **May I** see your identification, please? — Pot să văd actul de identitate?\n• **Could you** sign the gangway log, please? — Semnați în registru, vă rog.\n• **Who** are you visiting? — Pe cine vizitați?\n\n**Instrucțiunea**:\n• **Please** wait here. — Așteptați aici, vă rog.\n• **Please** wear the badge at all times. — Purtați ecusonul tot timpul.\n\n**Refuzul fără grosolănie**:\n• **I'm sorry**, you **can't** go there alone. — Îmi pare rău, nu puteți merge acolo singur.\n• **I'm afraid** I **can't** let you on board without identification. — Mă tem că nu vă pot lăsa la bord fără act de identitate.\n\n„I'm sorry” și „I'm afraid” înmoaie un refuz — nu îl schimbă."
+   },
+   "examples": [
+    "May I see your identification, please?",
+    "Who are you visiting?",
+    "Please wait here.",
+    "I'm sorry, you can't go there alone.",
+    "I'm afraid I can't let you on board without identification."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Можно ваш документ, пожалуйста?",
+     "ua": "Можна ваш документ, будь ласка?",
+     "pl": "Mogę zobaczyć dokument?",
+     "ro": "Pot să văd actul de identitate, vă rog?"
+    },
+    {
+     "ru": "К кому вы пришли?",
+     "ua": "До кого ви прийшли?",
+     "pl": "Do kogo pan przyszedł?",
+     "ro": "Pe cine vizitați?"
+    },
+    {
+     "ru": "Подождите здесь, пожалуйста.",
+     "ua": "Зачекайте тут, будь ласка.",
+     "pl": "Proszę tu zaczekać.",
+     "ro": "Așteptați aici, vă rog."
+    },
+    {
+     "ru": "Извините, туда одному нельзя.",
+     "ua": "Вибачте, туди самому не можна.",
+     "pl": "Przykro mi, nie może pan tam iść sam.",
+     "ro": "Îmi pare rău, nu puteți merge acolo singur."
+    },
+    {
+     "ru": "Боюсь, без документа я не могу пустить вас на борт.",
+     "ua": "Боюся, без документа я не можу пустити вас на борт.",
+     "pl": "Obawiam się, że bez dokumentu nie mogę pana wpuścić na statek.",
+     "ro": "Mă tem că nu vă pot lăsa la bord fără act de identitate."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Reporting what you saw: Past Simple and a description",
+     "ru": "Доклад о том, что видели: Past Simple и описание",
+     "ua": "Доповідь про те, що бачили: Past Simple та опис",
+     "pl": "Meldunek o tym, co widziałeś: Past Simple i opis",
+     "ro": "Raportul despre ce ai văzut: Past Simple și o descriere"
+    },
+    "body": {
+     "en": "A security report says **what happened**, **when**, **where** and **what it looked like**.\n\n**Past Simple + a time** for what happened:\n• At two fifteen a small boat **stopped** near the stern.\n• Two men **looked** at the ship and **left** towards the north.\n\n**There is / there are** for what is there now:\n• **There is** an unattended bag on the quay.\n\n**A description**: size, colour, number, lights — adjectives go **before** the noun:\n• a **small white** boat with a **blue** stripe, about **six metres** long\n• **two** men, **no** lights\n\nThen say what you did: \"I **kept** people away.\" \"I **wrote** it in the log.\" ",
+     "ru": "Доклад об охране говорит, **что случилось**, **когда**, **где** и **как это выглядело**.\n\n**Past Simple + время** — что случилось:\n• At two fifteen a small boat **stopped** near the stern. — В 02:15 у кормы остановилась маленькая лодка.\n• Two men **looked** at the ship and **left** towards the north. — Двое смотрели на судно и ушли на север.\n\n**There is / there are** — что есть сейчас:\n• **There is** an unattended bag on the quay. — На причале бесхозная сумка.\n\n**Описание**: размер, цвет, количество, огни — прилагательные ставят **перед** существительным:\n• a **small white** boat with a **blue** stripe, about **six metres** long\n• **two** men, **no** lights\n\nПотом скажите, что сделали: «I **kept** people away». «I **wrote** it in the log».",
+     "ua": "Доповідь про охорону каже, **що сталося**, **коли**, **де** і **як це виглядало**.\n\n**Past Simple + час** — що сталося:\n• At two fifteen a small boat **stopped** near the stern. — О 02:15 біля корми зупинився маленький човен.\n• Two men **looked** at the ship and **left** towards the north. — Двоє дивилися на судно й пішли на північ.\n\n**There is / there are** — що є зараз:\n• **There is** an unattended bag on the quay. — На причалі безхазяйна сумка.\n\n**Опис**: розмір, колір, кількість, вогні — прикметники ставлять **перед** іменником:\n• a **small white** boat with a **blue** stripe, about **six metres** long\n• **two** men, **no** lights\n\nПотім скажіть, що зробили: «I **kept** people away». «I **wrote** it in the log».",
+     "pl": "Meldunek o ochronie mówi, **co się stało**, **kiedy**, **gdzie** i **jak to wyglądało**.\n\n**Past Simple + godzina** — co się stało:\n• At two fifteen a small boat **stopped** near the stern. — O 02:15 przy rufie zatrzymała się mała łódź.\n• Two men **looked** at the ship and **left** towards the north. — Dwóch mężczyzn patrzyło na statek i odpłynęło na północ.\n\n**There is / there are** — co jest teraz:\n• **There is** an unattended bag on the quay. — Na nabrzeżu jest torba bez opieki.\n\n**Opis**: wielkość, kolor, liczba, światła — przymiotniki stoją **przed** rzeczownikiem:\n• a **small white** boat with a **blue** stripe, about **six metres** long\n• **two** men, **no** lights\n\nPotem powiedz, co zrobiłeś: „I **kept** people away”. „I **wrote** it in the log”.",
+     "ro": "Un raport de securitate spune **ce s-a întâmplat**, **când**, **unde** și **cum arăta**.\n\n**Past Simple + ora** — ce s-a întâmplat:\n• At two fifteen a small boat **stopped** near the stern. — La 02:15 o barcă mică s-a oprit lângă pupa.\n• Two men **looked** at the ship and **left** towards the north. — Doi bărbați s-au uitat la navă și au plecat spre nord.\n\n**There is / there are** — ce e acolo acum:\n• **There is** an unattended bag on the quay. — Pe cheu e o geantă nesupravegheată.\n\n**Descrierea**: mărime, culoare, număr, lumini — adjectivele stau **înaintea** substantivului:\n• a **small white** boat with a **blue** stripe, about **six metres** long\n• **two** men, **no** lights\n\nApoi spune ce ai făcut: „I **kept** people away”. „I **wrote** it in the log”."
+    },
+    "examples": [
+     "At two fifteen a small boat stopped near the stern.",
+     "Two men looked at the ship and left towards the north.",
+     "There is an unattended bag on the quay.",
+     "It was a small white boat with a blue stripe.",
+     "I kept people away and wrote it in the log."
+    ],
+    "exampleTr": [
+     {
+      "ru": "В 02:15 у кормы остановилась маленькая лодка.",
+      "ua": "О 02:15 біля корми зупинився маленький човен.",
+      "pl": "O 02:15 przy rufie zatrzymała się mała łódź.",
+      "ro": "La 02:15 o barcă mică s-a oprit lângă pupa."
+     },
+     {
+      "ru": "Двое мужчин посмотрели на судно и ушли на север.",
+      "ua": "Двоє чоловіків подивилися на судно й пішли на північ.",
+      "pl": "Dwóch mężczyzn popatrzyło na statek i odpłynęło na północ.",
+      "ro": "Doi bărbați s-au uitat la navă și au plecat spre nord."
+     },
+     {
+      "ru": "На причале бесхозная сумка.",
+      "ua": "На причалі безхазяйна сумка.",
+      "pl": "Na nabrzeżu jest torba bez opieki.",
+      "ro": "Pe cheu e o geantă nesupravegheată."
+     },
+     {
+      "ru": "Это была маленькая белая лодка с синей полосой.",
+      "ua": "Це був маленький білий човен із синьою смугою.",
+      "pl": "To była mała biała łódź z niebieskim pasem.",
+      "ro": "Era o barcă mică, albă, cu o dungă albastră."
+     },
+     {
+      "ru": "Я не подпускал людей и записал это в журнал.",
+      "ua": "Я не підпускав людей і записав це в журнал.",
+      "pl": "Trzymałem ludzi z daleka i wpisałem to do dziennika.",
+      "ro": "Am ținut oamenii departe și am notat în registru."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "badge",
+    "options": [
+     "badge",
+     "budge",
+     "bag",
+     "batch"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Badge [bædʒ] ends in a soft \"dzh\"; bag [bæɡ] in a hard \"g\".",
+     "ru": "Badge [bædʒ] кончается мягким «дж», bag [bæɡ] — твёрдым «г».",
+     "ua": "Badge [bædʒ] закінчується м'яким «дж», bag [bæɡ] — твердим «ґ».",
+     "pl": "Badge [bædʒ] kończy się miękkim „dż”, bag [bæɡ] twardym „g”.",
+     "ro": "Badge [bædʒ] se termină în „gi” moale, bag [bæɡ] în „g” tare."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "search",
+    "options": [
+     "surge",
+     "such",
+     "church",
+     "search"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "At two fifteen a small boat stopped near the stern.",
+    "options": [
+     "12:15, near the stern",
+     "02:15, near the stern",
+     "02:15, near the gangway",
+     "02:50, near the bow"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "The port is at security level two.",
+    "options": [
+     "security level 12",
+     "security level 1",
+     "security level 3",
+     "security level 2"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "visitor",
+      "tr": {
+       "en": "a person who comes on board but is not crew",
+       "ru": "посетитель",
+       "ua": "відвідувач",
+       "pl": "odwiedzający",
+       "ro": "vizitator"
+      }
+     },
+     {
+      "en": "identification",
+      "tr": {
+       "en": "a document that shows who you are (ID)",
+       "ru": "удостоверение личности",
+       "ua": "посвідчення особи",
+       "pl": "dokument tożsamości",
+       "ro": "act de identitate"
+      }
+     },
+     {
+      "en": "badge",
+      "tr": {
+       "en": "a card a visitor wears while on board",
+       "ru": "пропуск (бейдж)",
+       "ua": "перепустка (бейдж)",
+       "pl": "identyfikator",
+       "ro": "ecuson"
+      }
+     },
+     {
+      "en": "gangway log",
+      "tr": {
+       "en": "the book where everyone coming and going is written",
+       "ru": "журнал у трапа (вахтенный журнал посетителей)",
+       "ua": "журнал біля трапа (журнал відвідувачів)",
+       "pl": "dziennik trapowy",
+       "ro": "registrul de la scară"
+      }
+     },
+     {
+      "en": "escort",
+      "tr": {
+       "en": "to go with someone to show the way and watch them",
+       "ru": "сопровождать",
+       "ua": "супроводжувати",
+       "pl": "eskortować, odprowadzać",
+       "ro": "a însoți"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "stowaway",
+      "tr": {
+       "en": "a person hiding on board to travel without permission",
+       "ru": "безбилетник",
+       "ua": "безбілетник",
+       "pl": "pasażer na gapę",
+       "ro": "pasager clandestin"
+      }
+     },
+     {
+      "en": "suspicious",
+      "tr": {
+       "en": "strange in a way that may be dangerous",
+       "ru": "подозрительный",
+       "ua": "підозрілий",
+       "pl": "podejrzany",
+       "ro": "suspect"
+      }
+     },
+     {
+      "en": "unattended",
+      "tr": {
+       "en": "left alone, with nobody watching it",
+       "ru": "без присмотра, бесхозный",
+       "ua": "без нагляду, безхазяйний",
+       "pl": "pozostawiony bez opieki",
+       "ro": "nesupravegheat"
+      }
+     },
+     {
+      "en": "safety net",
+      "tr": {
+       "en": "the net rigged under the gangway",
+       "ru": "страховочная сетка",
+       "ua": "страхувальна сітка",
+       "pl": "siatka asekuracyjna",
+       "ro": "plasă de siguranță"
+      }
+     },
+     {
+      "en": "restricted area",
+      "tr": {
+       "en": "a part of the ship where visitors may not go alone",
+       "ru": "зона ограниченного доступа",
+       "ua": "зона обмеженого доступу",
+       "pl": "strefa ograniczonego dostępu",
+       "ro": "zonă cu acces restricționat"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "badge",
+    "answer": "badge"
+   },
+   {
+    "type": "type",
+    "say": "Please wait here.",
+    "answer": "please wait here"
+   },
+   {
+    "type": "type",
+    "say": "There is an unattended bag on the quay.",
+    "answer": "there is an unattended bag on the quay",
+    "alts": [
+     "there's an unattended bag on the quay"
+    ]
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask a visitor for ID politely",
+     "ru": "Вежливо попросите у посетителя документ",
+     "ua": "Ввічливо попросіть у відвідувача документ",
+     "pl": "Uprzejmie poproś odwiedzającego o dokument",
+     "ro": "Cere politicos actul de identitate unui vizitator"
+    },
+    "options": [
+     "May I see your identification, please?",
+     "You have ID or not?",
+     "ID! Now.",
+     "Give me your ID."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "May I … please? — polite and clear.",
+     "ru": "May I … please? — вежливо и ясно.",
+     "ua": "May I … please? — ввічливо й ясно.",
+     "pl": "May I … please? — uprzejmie i jasno.",
+     "ro": "May I … please? — politicos și clar."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Refuse to let a person without ID on board",
+     "ru": "Откажите человеку без документа в проходе на борт",
+     "ua": "Відмовте людині без документа в проході на борт",
+     "pl": "Odmów wpuszczenia osoby bez dokumentu",
+     "ro": "Refuză urcarea la bord a unei persoane fără act"
+    },
+    "options": [
+     "Go away.",
+     "I'm afraid I can't let you on board without identification.",
+     "No ID, no ship, bye.",
+     "Maybe you can come later, I don't know."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Polite, firm and gives the reason.",
+     "ru": "Вежливо, твёрдо и с причиной.",
+     "ua": "Ввічливо, твердо й із причиною.",
+     "pl": "Uprzejmie, stanowczo i z powodem.",
+     "ro": "Politicos, ferm și cu motivul."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report an unattended bag on the radio",
+     "ru": "Доложите по рации о бесхозной сумке",
+     "ua": "Доповідайте по рації про безхазяйну сумку",
+     "pl": "Zamelduj przez radio o torbie bez opieki",
+     "ro": "Raportează pe stație o geantă nesupravegheată"
+    },
+    "options": [
+     "Duty officer, gangway. There is an unattended bag on the quay next to the gangway. Over.",
+     "I found a bag and opened it. Over.",
+     "Hello, there is something. Over.",
+     "Bag! Bag on quay!"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Who you call, who you are, what and where — and never open it.",
+     "ru": "Кого вызываете, кто вы, что и где — и никогда не открывать.",
+     "ua": "Кого викликаєте, хто ви, що й де — і ніколи не відкривати.",
+     "pl": "Kogo wołasz, kim jesteś, co i gdzie — i nigdy nie otwieraj.",
+     "ro": "Pe cine chemi, cine ești, ce și unde — și nu o deschide niciodată."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "___ I see your identification, please?",
+    "options": [
+     "Will",
+     "Do",
+     "Must",
+     "May"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "A polite request: May I …?",
+     "ru": "Вежливая просьба: May I …?",
+     "ua": "Ввічливе прохання: May I …?",
+     "pl": "Uprzejma prośba: May I …?",
+     "ro": "O rugăminte politicoasă: May I …?"
+    }
+   },
+   {
+    "type": "gap",
+    "q": "At two fifteen a small boat ___ near the stern.",
+    "options": [
+     "stops",
+     "stopped",
+     "is stopping",
+     "has stopped at"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A time is given: Past Simple.",
+     "ru": "Названо время — Past Simple.",
+     "ua": "Названо час — Past Simple.",
+     "pl": "Podana godzina — Past Simple.",
+     "ro": "E dată ora — Past Simple."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The engine room is a ___ area.",
+    "options": [
+     "restricted",
+     "restored",
+     "resting",
+     "restful"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Restricted = visitors only with permission and an escort.",
+     "ru": "Restricted — посетители только с разрешения и сопровождения.",
+     "ua": "Restricted — відвідувачі лише з дозволу й супроводу.",
+     "pl": "Restricted — odwiedzający tylko za zgodą i z eskortą.",
+     "ro": "Restricted — vizitatorii doar cu permisiune și însoțiți."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "It was a ___ boat with a blue stripe.",
+    "options": [
+     "whitely small",
+     "white small",
+     "small and white of",
+     "small white"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Size comes before colour: a small white boat.",
+     "ru": "Размер раньше цвета: a small white boat.",
+     "ua": "Розмір раніше за колір: a small white boat.",
+     "pl": "Wielkość przed kolorem: a small white boat.",
+     "ro": "Mărimea înaintea culorii: a small white boat."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Adjust the gangway with the ___.",
+    "options": [
+     "tidy",
+     "tide",
+     "time",
+     "tie"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The gangway moves as the tide and the draught change.",
+     "ru": "Трап смещается при изменении прилива и осадки.",
+     "ua": "Трап зміщується зі зміною припливу й осадки.",
+     "pl": "Trap przesuwa się wraz z pływem i zanurzeniem.",
+     "ro": "Scara se mișcă odată cu mareea și pescajul."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "your identification",
+     "may I see",
+     "please"
+    ],
+    "answer": "may i see your identification please",
+    "hint": {
+     "en": "May I see your identification, please?",
+     "ru": "Можно ваш документ, пожалуйста?",
+     "ua": "Можна ваш документ, будь ласка?",
+     "pl": "Mogę zobaczyć dokument?",
+     "ro": "Pot să văd actul de identitate, vă rog?"
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "go there",
+     "you can't",
+     "alone",
+     "I'm sorry"
+    ],
+    "answer": "i'm sorry you can't go there alone",
+    "hint": {
+     "en": "I'm sorry, you can't go there alone.",
+     "ru": "Извините, туда одному нельзя.",
+     "ua": "Вибачте, туди самому не можна.",
+     "pl": "Przykro mi, nie może pan tam iść sam.",
+     "ro": "Îmi pare rău, nu puteți merge acolo singur."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "an unattended bag",
+     "there is",
+     "on the quay"
+    ],
+    "answer": "there is an unattended bag on the quay",
+    "hint": {
+     "en": "There is an unattended bag on the quay.",
+     "ru": "На причале бесхозная сумка.",
+     "ua": "На причалі безхазяйна сумка.",
+     "pl": "Na nabrzeżu jest torba bez opieki.",
+     "ro": "Pe cheu e o geantă nesupravegheată."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "The ISPS Code has been in force since:",
+    "options": [
+     "1994",
+     "2014",
+     "1974",
+     "2004"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "SOLAS chapter XI-2 and the ISPS Code: 1 July 2004.",
+     "ru": "Глава XI-2 SOLAS и Кодекс ОСПС — с 1 июля 2004 года.",
+     "ua": "Глава XI-2 SOLAS і Кодекс ОСПЗ — з 1 липня 2004 року.",
+     "pl": "Rozdział XI-2 SOLAS i Kodeks ISPS — od 1 lipca 2004.",
+     "ro": "Capitolul XI-2 SOLAS și Codul ISPS — din 1 iulie 2004."
+    }
+   },
+   {
+    "q": "Security level 2 means:",
+    "options": [
+     "an incident is imminent",
+     "heightened risk, more security measures",
+     "normal operations",
+     "no security"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "1 normal, 2 heightened, 3 exceptional.",
+     "ru": "1 — обычный, 2 — повышенный, 3 — исключительный.",
+     "ua": "1 — звичайний, 2 — підвищений, 3 — винятковий.",
+     "pl": "1 normalny, 2 podwyższony, 3 wyjątkowy.",
+     "ro": "1 normal, 2 ridicat, 3 excepțional."
+    }
+   },
+   {
+    "q": "On board, who is responsible for the Ship Security Plan?",
+    "options": [
+     "The pilot",
+     "The agent",
+     "The cook",
+     "The Ship Security Officer"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "The SSO, often the Chief Officer.",
+     "ru": "SSO, часто Chief Officer.",
+     "ua": "SSO, часто Chief Officer.",
+     "pl": "SSO, często Chief Officer.",
+     "ro": "SSO, adesea Chief Officer."
+    }
+   },
+   {
+    "q": "A visitor has no identification and is not on the list. You:",
+    "options": [
+     "let him in if he is friendly",
+     "ask him to climb over the rail",
+     "don't let him on board and call the duty officer",
+     "let him in with a badge"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "No identification, no access.",
+     "ru": "Нет документа — нет доступа.",
+     "ua": "Немає документа — немає доступу.",
+     "pl": "Brak dokumentu — brak wstępu.",
+     "ro": "Fără act — fără acces."
+    }
+   },
+   {
+    "q": "You find an unattended bag near the gangway. You should:",
+    "options": [
+     "not touch it, keep people away and report",
+     "move it away from the ship",
+     "ignore it",
+     "open it to check"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Never open or move an unknown item.",
+     "ru": "Никогда не открывайте и не двигайте незнакомый предмет.",
+     "ua": "Ніколи не відкривайте й не рухайте незнайомий предмет.",
+     "pl": "Nigdy nie otwieraj ani nie przesuwaj nieznanego przedmiotu.",
+     "ro": "Nu deschide și nu muta niciodată un obiect necunoscut."
+    }
+   },
+   {
+    "q": "Which is usually a restricted area?",
+    "options": [
+     "The mess room at lunch",
+     "The quay",
+     "The engine room",
+     "The gangway"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Bridge, engine room, steering gear room and others in the security plan.",
+     "ru": "Мостик, машинное, румпельное и другие из плана охраны.",
+     "ua": "Місток, машинне, румпельне та інші з плану охорони.",
+     "pl": "Mostek, maszynownia, pomieszczenie maszyny sterowej i inne z planu ochrony.",
+     "ro": "Comanda, compartimentul mașini, compartimentul cârmei și altele din plan."
+    }
+   },
+   {
+    "q": "Under SOLAS, what should be ready near the gangway?",
+    "options": [
+     "A barbecue",
+     "A fire hose only",
+     "A lifebuoy with a line",
+     "Nothing"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "A lifebuoy with a line, a safety net and lighting.",
+     "ru": "Спасательный круг с линём, сетка и освещение.",
+     "ua": "Рятувальний круг із линвою, сітка й освітлення.",
+     "pl": "Koło ratunkowe z linką, siatka i oświetlenie.",
+     "ro": "Un colac cu parâmă, plasa și iluminatul."
+    }
+   },
+   {
+    "q": "Why must the gangway be adjusted during cargo work?",
+    "options": [
+     "Because visitors ask",
+     "To look nice",
+     "It doesn't need adjusting",
+     "The draught and the tide change its position"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "A gangway that lifts off or jams can collapse.",
+     "ru": "Трап, который отрывается или упирается, может обрушиться.",
+     "ua": "Трап, що відривається чи впирається, може обвалитися.",
+     "pl": "Trap, który się odrywa lub klinuje, może się zawalić.",
+     "ro": "O scară care se ridică sau se înțepenește se poate prăbuși."
+    }
+   },
+   {
+    "q": "A stranger asks you to take a small package to a friend in the next port. You:",
+    "options": [
+     "take it — it's a favour",
+     "take it if he pays",
+     "refuse and tell the duty officer",
+     "open it later"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Packages from strangers are a common way to smuggle drugs.",
+     "ru": "Посылки от незнакомцев — частый способ контрабанды наркотиков.",
+     "ua": "Посилки від незнайомців — поширений спосіб контрабанди наркотиків.",
+     "pl": "Paczki od obcych to częsty sposób przemytu narkotyków.",
+     "ro": "Pachetele de la străini sunt o metodă des folosită pentru droguri."
+    }
+   },
+   {
+    "q": "___ are you visiting?",
+    "options": [
+     "What",
+     "How much",
+     "When",
+     "Who"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "A person: who.",
+     "ru": "Человек — who.",
+     "ua": "Людина — who.",
+     "pl": "Osoba — who.",
+     "ro": "O persoană — who."
+    }
+   },
+   {
+    "q": "Two men ___ at the ship and then left.",
+    "options": [
+     "are looking",
+     "have look",
+     "looked",
+     "look"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Finished actions in a report: Past Simple.",
+     "ru": "Законченные действия в докладе — Past Simple.",
+     "ua": "Завершені дії в доповіді — Past Simple.",
+     "pl": "Zakończone czynności w meldunku — Past Simple.",
+     "ro": "Acțiuni încheiate în raport — Past Simple."
+    }
+   },
+   {
+    "q": "What is written in the gangway log?",
+    "options": [
+     "Name, company, who they visit, time in and out",
+     "Only the weather",
+     "The cargo plan",
+     "The menu"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Everyone coming and going, with times.",
+     "ru": "Все приходящие и уходящие, со временем.",
+     "ua": "Усі, хто приходить і йде, із часом.",
+     "pl": "Wszyscy wchodzący i wychodzący, z godzinami.",
+     "ro": "Toți cei care vin și pleacă, cu orele."
+    }
+   },
+   {
+    "q": "\"I'm afraid I can't let you on board\" is:",
+    "options": [
+     "rude",
+     "a polite but firm no",
+     "a yes",
+     "a question"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "\"I'm afraid\" softens the no; it stays a no.",
+     "ru": "«I'm afraid» смягчает отказ, но это отказ.",
+     "ua": "«I'm afraid» пом'якшує відмову, але це відмова.",
+     "pl": "„I'm afraid” łagodzi odmowę, ale to odmowa.",
+     "ro": "„I'm afraid” înmoaie refuzul, dar rămâne refuz."
+    }
+   },
+   {
+    "q": "Stowaways are most often found:",
+    "options": [
+     "hidden in stores, holds or the funnel",
+     "nowhere — they don't exist",
+     "in the Master's cabin",
+     "on the bridge during the day"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "They hide where people rarely go; search before departure.",
+     "ru": "Прячутся там, где редко бывают люди; осмотр перед отходом.",
+     "ua": "Ховаються там, де рідко бувають люди; огляд перед відходом.",
+     "pl": "Chowają się tam, gdzie rzadko ktoś bywa; przeszukanie przed wyjściem.",
+     "ro": "Se ascund unde merg rar oameni; căutare înainte de plecare."
+    }
+   },
+   {
+    "q": "Who sets the security level of the ship?",
+    "options": [
+     "The flag State",
+     "The visitor",
+     "The agent",
+     "The cook"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "The flag State sets the ship's level, the port State the port's.",
+     "ru": "Уровень судна — государство флага, порта — государство порта.",
+     "ua": "Рівень судна — держава прапора, порту — держава порту.",
+     "pl": "Poziom statku ustala państwo bandery, portu — państwo portu.",
+     "ro": "Nivelul navei îl stabilește statul pavilionului, al portului statul portului."
+    }
+   }
+  ]
+ }
+}

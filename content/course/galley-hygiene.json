@@ -1,0 +1,2202 @@
+{
+ "slug": "galley-hygiene",
+ "module": 10,
+ "position": 1,
+ "free": false,
+ "track": "galley",
+ "audience": "all",
+ "title": {
+  "en": "Galley hygiene and the inspector's questions",
+  "ru": "Гигиена камбуза и вопросы инспектора",
+  "ua": "Гігієна камбуза й запитання інспектора",
+  "pl": "Higiena kuchni i pytania inspektora",
+  "ro": "Igiena bucătăriei și întrebările inspectorului"
+ },
+ "summary": {
+  "en": "The Master's weekly inspection and a port health inspector's questions: personal hygiene, safe temperatures, cross-contamination, an oil fire and garbage under MARPOL Annex V.",
+  "ru": "Еженедельная проверка Master и вопросы санитарного инспектора: личная гигиена, безопасные температуры, перекрёстное заражение, горящее масло и мусор по MARPOL, Приложение V.",
+  "ua": "Щотижнева перевірка Master і запитання санітарного інспектора: особиста гігієна, безпечні температури, перехресне забруднення, палаюча олія й сміття за MARPOL, Додаток V.",
+  "pl": "Cotygodniowa kontrola Mastera i pytania inspektora sanitarnego: higiena osobista, bezpieczne temperatury, zanieczyszczenie krzyżowe, płonący olej i śmieci według MARPOL, załącznik V.",
+  "ro": "Inspecția săptămânală a Master-ului și întrebările inspectorului sanitar: igiena personală, temperaturi sigure, contaminarea încrucișată, uleiul aprins și gunoiul după MARPOL, Anexa V."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for galley hygiene: cross-contamination, probe thermometer, core temperature, danger zone, comminuter, Garbage Record Book…",
+    "know who inspects the galley, the temperatures that keep food safe, how to stop cross-contamination, fight an oil fire and handle garbage under MARPOL",
+    "follow the Master's weekly inspection and a port health inspector's questions by ear",
+    "use must, must not, should and don't have to, and describe routines with the passive"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз по гигиене камбуза: cross-contamination, probe thermometer, core temperature, danger zone, comminuter, Garbage Record Book…",
+    "узнаете, кто проверяет камбуз, при каких температурах еда безопасна, как не допустить перекрёстного заражения, тушить горящее масло и обращаться с мусором по MARPOL",
+    "поймёте на слух еженедельную проверку Master и вопросы санитарного инспектора порта",
+    "научитесь пользоваться must, must not, should и don't have to и описывать порядок работы пассивом"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз із гігієни камбуза: cross-contamination, probe thermometer, core temperature, danger zone, comminuter, Garbage Record Book…",
+    "дізнаєтеся, хто перевіряє камбуз, за яких температур їжа безпечна, як не допустити перехресного забруднення, гасити палаючу олію й поводитися зі сміттям за MARPOL",
+    "зрозумієте на слух щотижневу перевірку Master і запитання санітарного інспектора порту",
+    "навчитеся користуватися must, must not, should і don't have to та описувати порядок роботи пасивом"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów o higienie kuchni: cross-contamination, probe thermometer, core temperature, danger zone, comminuter, Garbage Record Book…",
+    "dowiesz się, kto kontroluje kuchnię, jakie temperatury chronią żywność, jak zapobiegać zanieczyszczeniu krzyżowemu, gasić płonący olej i postępować ze śmieciami według MARPOL",
+    "zrozumiesz ze słuchu cotygodniową kontrolę Mastera i pytania inspektora sanitarnego",
+    "nauczysz się używać must, must not, should i don't have to oraz opisywać rutyny stroną bierną"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii de igienă în bucătărie: cross-contamination, probe thermometer, core temperature, danger zone, comminuter, Garbage Record Book…",
+    "aflați cine inspectează bucătăria, temperaturile sigure, cum previi contaminarea încrucișată, cum stingi uleiul aprins și ce face MARPOL cu gunoiul",
+    "înțelegeți după ureche inspecția săptămânală a Master-ului și întrebările inspectorului sanitar",
+    "folosiți must, must not, should și don't have to și descrieți rutinele cu pasivul"
+   ]
+  },
+  "words": [
+   {
+    "w": "hygiene",
+    "ipa": "/ˈhaɪdʒiːn/",
+    "cyr": "ха́йджи:н",
+    "tr": {
+     "en": "keeping people and food clean and safe",
+     "ru": "гигиена",
+     "ua": "гігієна",
+     "pl": "higiena",
+     "ro": "igienă"
+    },
+    "ex": "Good hygiene stops food poisoning.",
+    "exTr": {
+     "ru": "Хорошая гигиена предотвращает пищевые отравления.",
+     "ua": "Добра гігієна запобігає харчовим отруєнням.",
+     "pl": "Dobra higiena zapobiega zatruciom pokarmowym.",
+     "ro": "Igiena bună previne intoxicațiile alimentare."
+    },
+    "forms": [
+     "hygiene",
+     "hygienic"
+    ]
+   },
+   {
+    "w": "wash basin",
+    "ipa": "/ˈwɒʃ ˌbeɪsn/",
+    "cyr": "уош бэйсн",
+    "tr": {
+     "en": "a sink only for washing hands",
+     "ru": "раковина для мытья рук",
+     "ua": "раковина для миття рук",
+     "pl": "umywalka do rąk",
+     "ro": "chiuvetă pentru mâini"
+    },
+    "ex": "The wash basin has no soap.",
+    "exTr": {
+     "ru": "У раковины для рук нет мыла.",
+     "ua": "Біля раковини для рук немає мила.",
+     "pl": "Przy umywalce nie ma mydła.",
+     "ro": "La chiuveta pentru mâini nu e săpun."
+    },
+    "forms": [
+     "basin",
+     "basins"
+    ]
+   },
+   {
+    "w": "cross-contamination",
+    "ipa": "/ˌkrɒs kənˌtæmɪˈneɪʃn/",
+    "cyr": "крос кэнтэминэ́йшн",
+    "tr": {
+     "en": "bacteria passing from raw food to ready food",
+     "ru": "перекрёстное заражение",
+     "ua": "перехресне забруднення",
+     "pl": "zanieczyszczenie krzyżowe",
+     "ro": "contaminare încrucișată"
+    },
+    "ex": "Separate boards prevent cross-contamination.",
+    "exTr": {
+     "ru": "Отдельные доски предотвращают перекрёстное заражение.",
+     "ua": "Окремі дошки запобігають перехресному забрудненню.",
+     "pl": "Osobne deski zapobiegają zanieczyszczeniu krzyżowemu.",
+     "ro": "Plăcile separate previn contaminarea încrucișată."
+    },
+    "forms": [
+     "cross-contamination",
+     "contamination"
+    ]
+   },
+   {
+    "w": "raw",
+    "ipa": "/rɔː/",
+    "cyr": "ро:",
+    "tr": {
+     "en": "not cooked",
+     "ru": "сырой",
+     "ua": "сирий",
+     "pl": "surowy",
+     "ro": "crud"
+    },
+    "ex": "Keep raw chicken on the bottom shelf.",
+    "exTr": {
+     "ru": "Держи сырую курицу на нижней полке.",
+     "ua": "Тримай сиру курку на нижній полиці.",
+     "pl": "Trzymaj surowego kurczaka na dolnej półce.",
+     "ro": "Ține puiul crud pe raftul de jos."
+    },
+    "forms": [
+     "raw"
+    ]
+   },
+   {
+    "w": "cooked",
+    "ipa": "/kʊkt/",
+    "cyr": "кукт",
+    "tr": {
+     "en": "made ready by heat",
+     "ru": "приготовленный",
+     "ua": "приготований",
+     "pl": "ugotowany",
+     "ro": "gătit"
+    },
+    "ex": "Cooked food goes above raw food.",
+    "exTr": {
+     "ru": "Готовая еда — выше сырой.",
+     "ua": "Готова їжа — вище за сиру.",
+     "pl": "Ugotowane jedzenie trzyma się nad surowym.",
+     "ro": "Mâncarea gătită stă deasupra celei crude."
+    },
+    "forms": [
+     "cooked"
+    ]
+   },
+   {
+    "w": "chopping board",
+    "ipa": "/ˈtʃɒpɪŋ bɔːd/",
+    "cyr": "чо́пин бо:д",
+    "tr": {
+     "en": "a board for cutting food on",
+     "ru": "разделочная доска",
+     "ua": "обробна дошка",
+     "pl": "deska do krojenia",
+     "ro": "tocător"
+    },
+    "ex": "Use the red chopping board for raw meat.",
+    "exTr": {
+     "ru": "Для сырого мяса бери красную доску.",
+     "ua": "Для сирого м'яса бери червону дошку.",
+     "pl": "Do surowego mięsa używaj czerwonej deski.",
+     "ro": "Pentru carne crudă folosește tocătorul roșu."
+    },
+    "forms": [
+     "chopping",
+     "board",
+     "boards"
+    ]
+   },
+   {
+    "w": "probe thermometer",
+    "ipa": "/ˈprəʊb θəˈmɒmɪtə/",
+    "cyr": "проуб сэмо́митэ",
+    "tr": {
+     "en": "a thermometer you push into food",
+     "ru": "щуп-термометр",
+     "ua": "щуп-термометр",
+     "pl": "termometr szpilkowy",
+     "ro": "termometru cu sondă"
+    },
+    "ex": "Check the chicken with the probe thermometer.",
+    "exTr": {
+     "ru": "Проверь курицу щуп-термометром.",
+     "ua": "Перевір курку щуп-термометром.",
+     "pl": "Sprawdź kurczaka termometrem szpilkowym.",
+     "ro": "Verifică puiul cu termometrul cu sondă."
+    },
+    "forms": [
+     "probe",
+     "thermometer"
+    ]
+   },
+   {
+    "w": "core temperature",
+    "ipa": "/ˈkɔː ˌtemprətʃə/",
+    "cyr": "ко: тэ́мпрэчэ",
+    "tr": {
+     "en": "the temperature in the thickest part of the food",
+     "ru": "температура в толще продукта",
+     "ua": "температура в товщі продукту",
+     "pl": "temperatura wewnątrz produktu",
+     "ro": "temperatura din miezul alimentului"
+    },
+    "ex": "The core temperature must reach seventy-five degrees.",
+    "exTr": {
+     "ru": "Температура в толще должна достигнуть семидесяти пяти градусов.",
+     "ua": "Температура в товщі має досягти сімдесяти п'яти градусів.",
+     "pl": "Temperatura wewnątrz musi osiągnąć siedemdziesiąt pięć stopni.",
+     "ro": "Temperatura din miez trebuie să ajungă la șaptezeci și cinci de grade."
+    },
+    "forms": [
+     "core"
+    ]
+   },
+   {
+    "w": "danger zone",
+    "ipa": "/ˈdeɪndʒə zəʊn/",
+    "cyr": "дэ́йнджэ зоун",
+    "tr": {
+     "en": "about 5 to 63 °C, where bacteria grow fast",
+     "ru": "опасная зона (примерно 5–63 °C)",
+     "ua": "небезпечна зона (приблизно 5–63 °C)",
+     "pl": "strefa zagrożenia (ok. 5–63 °C)",
+     "ro": "zona de pericol (cam 5–63 °C)"
+    },
+    "ex": "Don't leave food in the danger zone.",
+    "exTr": {
+     "ru": "Не оставляй еду в опасной зоне температур.",
+     "ua": "Не залишай їжу в небезпечній зоні температур.",
+     "pl": "Nie zostawiaj jedzenia w strefie zagrożenia.",
+     "ro": "Nu lăsa mâncarea în zona de pericol."
+    },
+    "forms": [
+     "danger"
+    ]
+   },
+   {
+    "w": "reheat",
+    "ipa": "/ˌriːˈhiːt/",
+    "cyr": "ри:хи́:т",
+    "tr": {
+     "en": "to heat cooked food again",
+     "ru": "разогреть",
+     "ua": "розігріти",
+     "pl": "odgrzać",
+     "ro": "a reîncălzi"
+    },
+    "ex": "Reheat soup only once, until it is very hot.",
+    "exTr": {
+     "ru": "Суп разогревают только один раз, до сильного нагрева.",
+     "ua": "Суп розігрівають лише раз, до сильного нагрівання.",
+     "pl": "Zupę odgrzewa się tylko raz, aż będzie bardzo gorąca.",
+     "ro": "Supa se reîncălzește o singură dată, până e foarte fierbinte."
+    },
+    "forms": [
+     "reheat",
+     "reheated",
+     "reheating"
+    ]
+   },
+   {
+    "w": "label",
+    "ipa": "/ˈleɪbl/",
+    "cyr": "лэйбл",
+    "tr": {
+     "en": "a sticker with the name and date; to put one on",
+     "ru": "этикетка; подписать",
+     "ua": "етикетка; підписати",
+     "pl": "etykieta; oznaczyć",
+     "ro": "etichetă; a eticheta"
+    },
+    "ex": "Every container needs a label with the date.",
+    "exTr": {
+     "ru": "На каждой ёмкости нужна этикетка с датой.",
+     "ua": "На кожній ємності потрібна етикетка з датою.",
+     "pl": "Każdy pojemnik potrzebuje etykiety z datą.",
+     "ro": "Fiecare recipient are nevoie de o etichetă cu data."
+    },
+    "forms": [
+     "label",
+     "labels",
+     "labelled"
+    ]
+   },
+   {
+    "w": "sanitiser",
+    "ipa": "/ˈsænɪtaɪzə/",
+    "cyr": "сэ́нитайзэ",
+    "tr": {
+     "en": "a liquid that kills bacteria on clean surfaces",
+     "ru": "дезинфицирующее средство",
+     "ua": "дезінфекційний засіб",
+     "pl": "środek dezynfekujący",
+     "ro": "dezinfectant"
+    },
+    "ex": "Clean with detergent first, then use sanitiser.",
+    "exTr": {
+     "ru": "Сначала моющее средство, потом дезинфекция.",
+     "ua": "Спочатку мийний засіб, потім дезінфекція.",
+     "pl": "Najpierw detergent, potem środek dezynfekujący.",
+     "ro": "Întâi detergent, apoi dezinfectant."
+    },
+    "forms": [
+     "sanitiser",
+     "sanitizer",
+     "sanitise"
+    ]
+   },
+   {
+    "w": "cleaning schedule",
+    "ipa": "/ˈkliːnɪŋ ˈʃedjuːl/",
+    "cyr": "кли́:нин шэ́дью:л",
+    "tr": {
+     "en": "the plan of what is cleaned and when",
+     "ru": "график уборки",
+     "ua": "графік прибирання",
+     "pl": "harmonogram sprzątania",
+     "ro": "programul de curățenie"
+    },
+    "ex": "Show me the cleaning schedule, please.",
+    "exTr": {
+     "ru": "Покажите, пожалуйста, график уборки.",
+     "ua": "Покажіть, будь ласка, графік прибирання.",
+     "pl": "Proszę pokazać harmonogram sprzątania.",
+     "ro": "Arătați-mi programul de curățenie, vă rog."
+    },
+    "forms": [
+     "schedule",
+     "cleaning"
+    ]
+   },
+   {
+    "w": "pest",
+    "ipa": "/pest/",
+    "cyr": "пэст",
+    "tr": {
+     "en": "an insect or animal in food areas: cockroaches, rats",
+     "ru": "вредитель (тараканы, грызуны)",
+     "ua": "шкідник (таргани, гризуни)",
+     "pl": "szkodnik (karaluchy, gryzonie)",
+     "ro": "dăunător (gândaci, rozătoare)"
+    },
+    "ex": "Report any sign of pests to the Master.",
+    "exTr": {
+     "ru": "О любых признаках вредителей докладывай Master.",
+     "ua": "Про будь-які ознаки шкідників доповідай Master.",
+     "pl": "Każdy ślad szkodników zgłaszaj Masterowi.",
+     "ro": "Raportează Master-ului orice semn de dăunători."
+    },
+    "forms": [
+     "pest",
+     "pests"
+    ]
+   },
+   {
+    "w": "apron",
+    "ipa": "/ˈeɪprən/",
+    "cyr": "э́йпрэн",
+    "tr": {
+     "en": "cloth worn over clothes while cooking",
+     "ru": "фартук",
+     "ua": "фартух",
+     "pl": "fartuch",
+     "ro": "șorț"
+    },
+    "ex": "Wear a clean apron in the galley.",
+    "exTr": {
+     "ru": "На камбузе носи чистый фартук.",
+     "ua": "На камбузі носи чистий фартух.",
+     "pl": "W kuchni noś czysty fartuch.",
+     "ro": "În bucătărie poartă un șorț curat."
+    },
+    "forms": [
+     "apron",
+     "aprons"
+    ]
+   },
+   {
+    "w": "hairnet",
+    "ipa": "/ˈheənet/",
+    "cyr": "хэ́энэт",
+    "tr": {
+     "en": "a net that keeps hair out of food",
+     "ru": "сеточка для волос",
+     "ua": "сіточка для волосся",
+     "pl": "siateczka na włosy",
+     "ro": "plasă de păr"
+    },
+    "ex": "Put on a hat or a hairnet before work.",
+    "exTr": {
+     "ru": "Перед работой надень колпак или сеточку для волос.",
+     "ua": "Перед роботою надінь ковпак чи сіточку для волосся.",
+     "pl": "Przed pracą załóż czapkę lub siateczkę.",
+     "ro": "Înainte de lucru pune-ți boneta sau plasa de păr."
+    },
+    "forms": [
+     "hairnet",
+     "hairnets"
+    ]
+   },
+   {
+    "w": "sick",
+    "ipa": "/sɪk/",
+    "cyr": "сик",
+    "tr": {
+     "en": "ill; with diarrhoea or vomiting you must not handle food",
+     "ru": "больной",
+     "ua": "хворий",
+     "pl": "chory",
+     "ro": "bolnav"
+    },
+    "ex": "If you are sick, tell the Master and stay out of the galley.",
+    "exTr": {
+     "ru": "Если заболел — скажи Master и не заходи на камбуз.",
+     "ua": "Якщо захворів — скажи Master і не заходь на камбуз.",
+     "pl": "Jeśli jesteś chory, powiedz Masterowi i nie wchodź do kuchni.",
+     "ro": "Dacă ești bolnav, spune-i Master-ului și nu intra în bucătărie."
+    },
+    "forms": [
+     "sick",
+     "ill",
+     "illness"
+    ]
+   },
+   {
+    "w": "garbage",
+    "ipa": "/ˈɡɑːbɪdʒ/",
+    "cyr": "га́:бидж",
+    "tr": {
+     "en": "rubbish; under MARPOL, all ship waste",
+     "ru": "мусор, отходы",
+     "ua": "сміття, відходи",
+     "pl": "śmieci, odpady",
+     "ro": "gunoi"
+    },
+    "ex": "Separate the garbage into plastics, food waste and the rest.",
+    "exTr": {
+     "ru": "Сортируй мусор: пластик, пищевые отходы и остальное.",
+     "ua": "Сортуй сміття: пластик, харчові відходи та решта.",
+     "pl": "Segreguj śmieci: plastik, odpady żywności i reszta.",
+     "ro": "Separă gunoiul: plastic, resturi de mâncare și restul."
+    },
+    "forms": [
+     "garbage",
+     "rubbish"
+    ]
+   },
+   {
+    "w": "food waste",
+    "ipa": "/ˈfuːd weɪst/",
+    "cyr": "фу:д уэйст",
+    "tr": {
+     "en": "leftover food thrown away",
+     "ru": "пищевые отходы",
+     "ua": "харчові відходи",
+     "pl": "odpady żywności",
+     "ro": "resturi alimentare"
+    },
+    "ex": "Food waste goes through the comminuter.",
+    "exTr": {
+     "ru": "Пищевые отходы пропускают через измельчитель.",
+     "ua": "Харчові відходи пропускають через подрібнювач.",
+     "pl": "Odpady żywności przechodzą przez rozdrabniacz.",
+     "ro": "Resturile de mâncare trec prin tocător."
+    },
+    "forms": [
+     "waste"
+    ]
+   },
+   {
+    "w": "comminuter",
+    "ipa": "/kəˈmɪnjuːtə/",
+    "cyr": "кэми́нью:тэ",
+    "tr": {
+     "en": "a machine that grinds food waste into small pieces",
+     "ru": "измельчитель пищевых отходов",
+     "ua": "подрібнювач харчових відходів",
+     "pl": "rozdrabniacz odpadów",
+     "ro": "mărunțitor de resturi"
+    },
+    "ex": "The comminuter grinds food waste to less than twenty-five millimetres.",
+    "exTr": {
+     "ru": "Измельчитель перемалывает отходы до кусочков меньше двадцати пяти миллиметров.",
+     "ua": "Подрібнювач перемелює відходи до шматочків менше двадцяти п'яти міліметрів.",
+     "pl": "Rozdrabniacz miele odpady na kawałki poniżej dwudziestu pięciu milimetrów.",
+     "ro": "Mărunțitorul macină resturile la sub douăzeci și cinci de milimetri."
+    },
+    "forms": [
+     "comminuter",
+     "comminuted"
+    ]
+   },
+   {
+    "w": "Garbage Record Book",
+    "ipa": "/ˈɡɑːbɪdʒ ˈrekɔːd bʊk/",
+    "cyr": "га́:бидж рэ́ко:д бук",
+    "tr": {
+     "en": "the book where every garbage disposal is written",
+     "ru": "журнал операций с мусором",
+     "ua": "журнал операцій зі сміттям",
+     "pl": "Książka zapisów odpadów",
+     "ro": "Registrul de gunoi"
+    },
+    "ex": "The officer writes it in the Garbage Record Book.",
+    "exTr": {
+     "ru": "Помощник записывает это в журнал операций с мусором.",
+     "ua": "Помічник записує це в журнал операцій зі сміттям.",
+     "pl": "Oficer wpisuje to do Książki zapisów odpadów.",
+     "ro": "Ofițerul o notează în Registrul de gunoi."
+    },
+    "forms": [
+     "record"
+    ]
+   },
+   {
+    "w": "drinking water",
+    "ipa": "/ˈdrɪŋkɪŋ ˌwɔːtə/",
+    "cyr": "дри́нкин уо́:тэ",
+    "tr": {
+     "en": "water safe to drink (potable water)",
+     "ru": "питьевая вода",
+     "ua": "питна вода",
+     "pl": "woda pitna",
+     "ro": "apă potabilă"
+    },
+    "ex": "The drinking water is tested for chlorine every week.",
+    "exTr": {
+     "ru": "Питьевую воду каждую неделю проверяют на хлор.",
+     "ua": "Питну воду щотижня перевіряють на хлор.",
+     "pl": "Wodę pitną co tydzień bada się na chlor.",
+     "ro": "Apa potabilă e testată săptămânal pentru clor."
+    },
+    "forms": [
+     "drinking",
+     "potable"
+    ]
+   },
+   {
+    "w": "deep fryer",
+    "ipa": "/ˌdiːp ˈfraɪə/",
+    "cyr": "ди:п фра́йэ",
+    "tr": {
+     "en": "a pot or machine of hot oil for frying",
+     "ru": "фритюрница",
+     "ua": "фритюрниця",
+     "pl": "frytownica",
+     "ro": "friteuză"
+    },
+    "ex": "Never leave the deep fryer alone.",
+    "exTr": {
+     "ru": "Никогда не оставляй фритюрницу без присмотра.",
+     "ua": "Ніколи не залишай фритюрницю без нагляду.",
+     "pl": "Nigdy nie zostawiaj frytownicy bez nadzoru.",
+     "ro": "Nu lăsa niciodată friteuza nesupravegheată."
+    },
+    "forms": [
+     "fryer",
+     "fryers"
+    ]
+   },
+   {
+    "w": "fire blanket",
+    "ipa": "/ˈfaɪə ˌblæŋkɪt/",
+    "cyr": "фа́йэ блэ́нкит",
+    "tr": {
+     "en": "a blanket that smothers a small fire, such as burning oil",
+     "ru": "противопожарное покрывало (кошма)",
+     "ua": "протипожежне покривало (кошма)",
+     "pl": "koc gaśniczy",
+     "ro": "pătură antifoc"
+    },
+    "ex": "Cover the burning pan with the fire blanket.",
+    "exTr": {
+     "ru": "Накрой горящую сковороду противопожарным покрывалом.",
+     "ua": "Накрий палаючу сковорідку протипожежним покривалом.",
+     "pl": "Przykryj płonącą patelnię kocem gaśniczym.",
+     "ro": "Acoperă tigaia care arde cu pătura antifoc."
+    },
+    "forms": [
+     "blanket",
+     "blankets"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "It's time for the weekly galley inspection.",
+    "tr": {
+     "ru": "Пора еженедельной проверки камбуза.",
+     "ua": "Час щотижневої перевірки камбуза.",
+     "pl": "Czas na cotygodniową kontrolę kuchni.",
+     "ro": "E timpul pentru inspecția săptămânală a bucătăriei."
+    }
+   },
+   {
+    "en": "The cold room is at three degrees. I record it twice a day.",
+    "tr": {
+     "ru": "В холодильной камере три градуса. Записываю два раза в день.",
+     "ua": "У холодильній камері три градуси. Записую двічі на день.",
+     "pl": "W chłodni są trzy stopnie. Zapisuję dwa razy dziennie.",
+     "ro": "Camera frigorifică are trei grade. Notez de două ori pe zi."
+    }
+   },
+   {
+    "en": "Raw meat always goes below cooked food.",
+    "tr": {
+     "ru": "Сырое мясо всегда ниже готовой еды.",
+     "ua": "Сире м'ясо завжди нижче за готову їжу.",
+     "pl": "Surowe mięso zawsze pod gotowym jedzeniem.",
+     "ro": "Carnea crudă stă mereu sub mâncarea gătită."
+    }
+   },
+   {
+    "en": "Every container has a label with the date.",
+    "tr": {
+     "ru": "На каждой ёмкости этикетка с датой.",
+     "ua": "На кожній ємності етикетка з датою.",
+     "pl": "Każdy pojemnik ma etykietę z datą.",
+     "ro": "Fiecare recipient are o etichetă cu data."
+    }
+   },
+   {
+    "en": "Red for raw meat, blue for raw fish, green for salad.",
+    "tr": {
+     "ru": "Красная — для сырого мяса, синяя — для сырой рыбы, зелёная — для салата.",
+     "ua": "Червона — для сирого м'яса, синя — для сирої риби, зелена — для салату.",
+     "pl": "Czerwona do surowego mięsa, niebieska do surowych ryb, zielona do sałatek.",
+     "ro": "Roșu pentru carne crudă, albastru pentru pește crud, verde pentru salată."
+    },
+    "note": {
+     "en": "A common colour code for chopping boards. Check the one your ship uses — it is often on a poster in the galley.",
+     "ru": "Распространённый цветовой код досок. Уточните, какой принят на вашем судне: часто он на плакате в камбузе.",
+     "ua": "Поширений колірний код дошок. Уточніть, який прийнятий на вашому судні: часто він на плакаті в камбузі.",
+     "pl": "Popularny kod kolorów desek. Sprawdź, jakiego używa twój statek — często wisi na plakacie w kuchni.",
+     "ro": "Un cod de culori obișnuit pentru tocătoare. Verifică ce folosește nava ta — adesea e pe un afiș în bucătărie."
+    }
+   },
+   {
+    "en": "I check it with the probe thermometer: seventy-five degrees in the core.",
+    "tr": {
+     "ru": "Проверяю щуп-термометром: семьдесят пять градусов в толще.",
+     "ua": "Перевіряю щуп-термометром: сімдесят п'ять градусів у товщі.",
+     "pl": "Sprawdzam termometrem szpilkowym: siedemdziesiąt pięć stopni w środku.",
+     "ro": "Verific cu termometrul cu sondă: șaptezeci și cinci de grade în miez."
+    }
+   },
+   {
+    "en": "Hot food is kept above sixty-three degrees.",
+    "tr": {
+     "ru": "Горячую еду держат выше шестидесяти трёх градусов.",
+     "ua": "Гарячу їжу тримають вище шістдесяти трьох градусів.",
+     "pl": "Gorące jedzenie trzyma się powyżej sześćdziesięciu trzech stopni.",
+     "ro": "Mâncarea caldă se ține peste șaizeci și trei de grade."
+    }
+   },
+   {
+    "en": "Nobody with diarrhoea or vomiting works with food.",
+    "tr": {
+     "ru": "Никто с диареей или рвотой не работает с едой.",
+     "ua": "Ніхто з діареєю чи блюванням не працює з їжею.",
+     "pl": "Nikt z biegunką lub wymiotami nie pracuje z jedzeniem.",
+     "ro": "Nimeni cu diaree sau vărsături nu lucrează cu mâncarea."
+    },
+    "note": {
+     "en": "One sick food handler can make the whole crew ill. Tell the Master — it is not a weakness.",
+     "ru": "Один больной на камбузе может заразить весь экипаж. Скажите Master — это не слабость.",
+     "ua": "Один хворий на камбузі може заразити весь екіпаж. Скажіть Master — це не слабкість.",
+     "pl": "Jeden chory w kuchni może zarazić całą załogę. Powiedz Masterowi — to nie słabość.",
+     "ro": "Un singur bolnav în bucătărie poate îmbolnăvi tot echipajul. Spune-i Master-ului — nu e o slăbiciune."
+    }
+   },
+   {
+    "en": "Plastic never goes overboard.",
+    "tr": {
+     "ru": "Пластик никогда не выбрасывают за борт.",
+     "ua": "Пластик ніколи не викидають за борт.",
+     "pl": "Plastik nigdy nie idzie za burtę.",
+     "ro": "Plasticul nu se aruncă niciodată peste bord."
+    }
+   },
+   {
+    "en": "Show me the cleaning schedule, please.",
+    "tr": {
+     "ru": "Покажите, пожалуйста, график уборки.",
+     "ua": "Покажіть, будь ласка, графік прибирання.",
+     "pl": "Proszę pokazać harmonogram sprzątania.",
+     "ro": "Arătați-mi programul de curățenie, vă rog."
+    }
+   },
+   {
+    "en": "Never put water on burning oil.",
+    "tr": {
+     "ru": "Никогда не лей воду на горящее масло.",
+     "ua": "Ніколи не лий воду на палаючу олію.",
+     "pl": "Nigdy nie lej wody na płonący olej.",
+     "ro": "Nu turna niciodată apă pe uleiul care arde."
+    },
+    "note": {
+     "en": "Water turns to steam at once and throws burning oil everywhere. Switch off, cover with a lid or fire blanket.",
+     "ru": "Вода мгновенно превращается в пар и разбрасывает горящее масло. Выключите, накройте крышкой или покрывалом.",
+     "ua": "Вода миттєво перетворюється на пару й розкидає палаючу олію. Вимкніть, накрийте кришкою чи покривалом.",
+     "pl": "Woda natychmiast zmienia się w parę i rozrzuca płonący olej. Wyłącz, przykryj pokrywką lub kocem.",
+     "ro": "Apa se face instantaneu abur și împrăștie uleiul aprins. Oprește, acoperă cu un capac sau cu pătura."
+    }
+   },
+   {
+    "en": "I'll fix it today.",
+    "tr": {
+     "ru": "Исправлю сегодня.",
+     "ua": "Виправлю сьогодні.",
+     "pl": "Poprawię to dzisiaj.",
+     "ro": "Rezolv azi."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Galley hygiene: the rules and who checks them",
+    "ru": "Гигиена камбуза: правила и кто их проверяет",
+    "ua": "Гігієна камбуза: правила й хто їх перевіряє",
+    "pl": "Higiena kuchni: zasady i kto je sprawdza",
+    "ro": "Igiena bucătăriei: regulile și cine le verifică"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Who inspects the galley",
+      "ru": "Кто проверяет камбуз",
+      "ua": "Хто перевіряє камбуз",
+      "pl": "Kto kontroluje kuchnię",
+      "ro": "Cine inspectează bucătăria"
+     },
+     "body": {
+      "en": "• **The Master** (or someone for him) inspects the galley and stores **frequently**, with written records — the **MLC** requires it; on most ships it is weekly.\n• **Port State Control** inspectors check food, the galley and those records under the MLC.\n• **Port health** officers issue the **Ship Sanitation Control Certificate** (or Exemption Certificate) under the WHO International Health Regulations. It is valid for **six months**, and the galley, stores and drinking water are part of the inspection.\n\nInspectors look, and they ask the cook questions. Short, exact answers with figures show you know your job.",
+      "ru": "• **Master** (или его представитель) **регулярно** проверяет камбуз и кладовые с записью — этого требует **MLC**; на большинстве судов раз в неделю.\n• Инспекторы **PSC** по MLC проверяют продукты, камбуз и эти записи.\n• Санитарные власти порта выдают **свидетельство о прохождении санитарного контроля** (или об освобождении) по Международным медико-санитарным правилам ВОЗ. Оно действует **шесть месяцев**, и камбуз, кладовые и питьевая вода входят в проверку.\n\nИнспекторы смотрят и задают повару вопросы. Короткие точные ответы с цифрами показывают, что вы знаете своё дело.",
+      "ua": "• **Master** (або його представник) **регулярно** перевіряє камбуз і комори із записом — цього вимагає **MLC**; на більшості суден щотижня.\n• Інспектори **PSC** за MLC перевіряють продукти, камбуз і ці записи.\n• Санітарна влада порту видає **свідоцтво про проходження санітарного контролю** (або про звільнення) за Міжнародними медико-санітарними правилами ВООЗ. Воно чинне **шість місяців**, і камбуз, комори й питна вода входять у перевірку.\n\nІнспектори дивляться й ставлять кухареві запитання. Короткі точні відповіді з цифрами показують, що ви знаєте свою справу.",
+      "pl": "• **Master** (lub jego zastępca) **często** kontroluje kuchnię i magazyny i zapisuje to — wymaga tego **MLC**; na większości statków co tydzień.\n• Inspektorzy **PSC** sprawdzają według MLC żywność, kuchnię i te zapisy.\n• Służby sanitarne portu wydają **świadectwo kontroli sanitarnej statku** (lub zwolnienia) według Międzynarodowych Przepisów Zdrowotnych WHO. Jest ważne **sześć miesięcy**, a kuchnia, magazyny i woda pitna są częścią kontroli.\n\nInspektorzy patrzą i zadają kucharzowi pytania. Krótkie, dokładne odpowiedzi z liczbami pokazują, że znasz swoją pracę.",
+      "ro": "• **Master-ul** (sau cineva din partea lui) inspectează **frecvent** bucătăria și magaziile, cu înregistrări scrise — o cere **MLC**; pe majoritatea navelor săptămânal.\n• Inspectorii **PSC** verifică după MLC hrana, bucătăria și aceste înregistrări.\n• Autoritatea sanitară a portului emite **Certificatul de control sanitar al navei** (sau de scutire) după Regulamentul Sanitar Internațional al OMS. E valabil **șase luni**, iar bucătăria, magaziile și apa potabilă fac parte din inspecție.\n\nInspectorii se uită și îi pun întrebări bucătarului. Răspunsurile scurte și exacte, cu cifre, arată că îți știi meseria."
+     }
+    },
+    {
+     "h": {
+      "en": "Personal hygiene",
+      "ru": "Личная гигиена",
+      "ua": "Особиста гігієна",
+      "pl": "Higiena osobista",
+      "ro": "Igiena personală"
+     },
+     "body": {
+      "en": "• **Wash your hands** at the wash basin: before work, after the toilet, after raw meat or fish, after garbage, after touching your face or phone.\n• Clean **apron** and clothes, hair covered with a hat or **hairnet**, no rings or watches.\n• Cover cuts with a **blue plaster** — easy to see if it falls into food.\n• Anyone with **diarrhoea or vomiting** tells the Master and stays away from food — usually until 48 hours after the symptoms stop.",
+      "ru": "• **Мойте руки** в раковине для рук: перед работой, после туалета, после сырого мяса или рыбы, после мусора, после того как трогали лицо или телефон.\n• Чистый **фартук** и одежда, волосы под колпаком или **сеточкой**, без колец и часов.\n• Порезы закрывайте **синим пластырем** — его легко заметить, если упадёт в еду.\n• Любой с **диареей или рвотой** говорит Master и не работает с едой — обычно до 48 часов после прекращения симптомов.",
+      "ua": "• **Мийте руки** в раковині для рук: перед роботою, після туалету, після сирого м'яса чи риби, після сміття, після того як торкалися обличчя чи телефона.\n• Чистий **фартух** і одяг, волосся під ковпаком чи **сіточкою**, без каблучок і годинника.\n• Порізи закривайте **синім пластирем** — його легко помітити, якщо впаде в їжу.\n• Будь-хто з **діареєю чи блюванням** каже Master і не працює з їжею — зазвичай до 48 годин після зникнення симптомів.",
+      "pl": "• **Myj ręce** przy umywalce: przed pracą, po toalecie, po surowym mięsie lub rybie, po śmieciach, po dotknięciu twarzy czy telefonu.\n• Czysty **fartuch** i ubranie, włosy pod czapką lub **siateczką**, bez pierścionków i zegarka.\n• Skaleczenia zaklejaj **niebieskim plastrem** — łatwo go zauważyć, jeśli wpadnie do jedzenia.\n• Każdy z **biegunką lub wymiotami** mówi Masterowi i nie pracuje z jedzeniem — zwykle do 48 godzin po ustąpieniu objawów.",
+      "ro": "• **Spală-te pe mâini** la chiuveta pentru mâini: înainte de lucru, după toaletă, după carne sau pește crud, după gunoi, după ce ți-ai atins fața sau telefonul.\n• **Șorț** și haine curate, părul acoperit cu bonetă sau **plasă**, fără inele sau ceas.\n• Acoperă tăieturile cu un **plasture albastru** — se vede ușor dacă cade în mâncare.\n• Oricine are **diaree sau vărsături** îi spune Master-ului și nu lucrează cu mâncarea — de obicei până la 48 de ore după ce trec simptomele."
+     }
+    },
+    {
+     "h": {
+      "en": "Temperatures that keep food safe",
+      "ru": "Температуры, при которых еда безопасна",
+      "ua": "Температури, за яких їжа безпечна",
+      "pl": "Temperatury bezpiecznej żywności",
+      "ro": "Temperaturile care țin hrana în siguranță"
+     },
+     "body": {
+      "en": "Common food-safety guidance (HACCP) uses these figures:\n• **Danger zone**: about **5–63 °C** — bacteria grow fast. Keep food out of it.\n• **Cook** meat and poultry until the **core temperature** reaches at least **75 °C** — check with a **probe thermometer**.\n• **Hot holding**: above **63 °C**.\n• **Cool** cooked food quickly (within about 90 minutes), then into the fridge at **5 °C or below**.\n• **Reheat** only once, to at least 75 °C in the core.\n• **Freezer**: −18 °C or colder.\n\nYour company's food safety plan may give slightly different figures — follow it, and record the checks.",
+      "ru": "Распространённые правила безопасности пищи (HACCP) используют такие цифры:\n• **Опасная зона**: примерно **5–63 °C** — бактерии быстро размножаются. Не держите еду в этой зоне.\n• **Готовьте** мясо и птицу, пока **температура в толще** не достигнет минимум **75 °C**, — проверяйте **щуп-термометром**.\n• **Горячее хранение**: выше **63 °C**.\n• **Охлаждайте** готовую еду быстро (примерно за 90 минут), потом в холодильник при **5 °C и ниже**.\n• **Разогревайте** только один раз, минимум до 75 °C в толще.\n• **Морозилка**: −18 °C или холоднее.\n\nВ плане безопасности пищи вашей компании цифры могут немного отличаться — следуйте ему и записывайте проверки.",
+      "ua": "Поширені правила безпеки їжі (HACCP) використовують такі цифри:\n• **Небезпечна зона**: приблизно **5–63 °C** — бактерії швидко розмножуються. Не тримайте їжу в цій зоні.\n• **Готуйте** м'ясо й птицю, поки **температура в товщі** не досягне щонайменше **75 °C**, — перевіряйте **щуп-термометром**.\n• **Гаряче зберігання**: вище **63 °C**.\n• **Охолоджуйте** готову їжу швидко (приблизно за 90 хвилин), потім у холодильник за **5 °C і нижче**.\n• **Розігрівайте** лише раз, щонайменше до 75 °C у товщі.\n• **Морозилка**: −18 °C або холодніше.\n\nУ плані безпеки їжі вашої компанії цифри можуть трохи відрізнятися — дотримуйтеся його й записуйте перевірки.",
+      "pl": "Popularne zasady bezpieczeństwa żywności (HACCP) używają takich liczb:\n• **Strefa zagrożenia**: około **5–63 °C** — bakterie szybko się mnożą. Trzymaj jedzenie poza nią.\n• **Gotuj** mięso i drób, aż **temperatura wewnątrz** osiągnie co najmniej **75 °C** — sprawdzaj **termometrem szpilkowym**.\n• **Utrzymywanie na ciepło**: powyżej **63 °C**.\n• **Schładzaj** ugotowane jedzenie szybko (w ok. 90 minut), potem do lodówki w **5 °C lub mniej**.\n• **Odgrzewaj** tylko raz, do co najmniej 75 °C w środku.\n• **Zamrażarka**: −18 °C lub zimniej.\n\nPlan bezpieczeństwa żywności twojego armatora może podawać nieco inne liczby — stosuj go i zapisuj kontrole.",
+      "ro": "Regulile obișnuite de siguranță alimentară (HACCP) folosesc aceste cifre:\n• **Zona de pericol**: cam **5–63 °C** — bacteriile cresc repede. Ține mâncarea în afara ei.\n• **Gătește** carnea și păsările până când **temperatura din miez** ajunge la cel puțin **75 °C** — verifică cu **termometrul cu sondă**.\n• **Menținerea la cald**: peste **63 °C**.\n• **Răcește** repede mâncarea gătită (în cam 90 de minute), apoi în frigider la **5 °C sau mai puțin**.\n• **Reîncălzește** o singură dată, la cel puțin 75 °C în miez.\n• **Congelatorul**: −18 °C sau mai rece.\n\nPlanul de siguranță alimentară al companiei poate da cifre puțin diferite — urmează-l și notează verificările."
+     }
+    },
+    {
+     "h": {
+      "en": "Stopping cross-contamination",
+      "ru": "Как не допустить перекрёстного заражения",
+      "ua": "Як не допустити перехресного забруднення",
+      "pl": "Jak zapobiegać zanieczyszczeniu krzyżowemu",
+      "ro": "Cum previi contaminarea încrucișată"
+     },
+     "body": {
+      "en": "Bacteria from raw meat, fish and eggs must not reach food that will not be cooked again.\n• In the fridge: **raw below, cooked and ready food above**.\n• Separate **chopping boards** and knives. A common colour code: **red** raw meat, **blue** raw fish, **yellow** cooked meat, **green** salad and fruit, **brown** vegetables, **white** bread and dairy.\n• Wash boards and knives with **detergent**, then use **sanitiser** — after raw food and between tasks.\n• Keep **allergens** apart too: separate utensils for nut-free or gluten-free dishes, and **label** them.",
+      "ru": "Бактерии с сырого мяса, рыбы и яиц не должны попасть на еду, которую больше не будут готовить.\n• В холодильнике: **сырое ниже, готовое выше**.\n• Отдельные **разделочные доски** и ножи. Распространённый цветовой код: **красная** — сырое мясо, **синяя** — сырая рыба, **жёлтая** — готовое мясо, **зелёная** — салат и фрукты, **коричневая** — овощи, **белая** — хлеб и молочное.\n• Доски и ножи моют **моющим средством**, потом обрабатывают **дезинфектантом** — после сырого и между задачами.\n• **Аллергены** тоже держите отдельно: отдельная посуда для блюд без орехов или глютена, и **этикетки**.",
+      "ua": "Бактерії із сирого м'яса, риби та яєць не повинні потрапити на їжу, яку більше не готуватимуть.\n• У холодильнику: **сире нижче, готове вище**.\n• Окремі **обробні дошки** й ножі. Поширений колірний код: **червона** — сире м'ясо, **синя** — сира риба, **жовта** — готове м'ясо, **зелена** — салат і фрукти, **коричнева** — овочі, **біла** — хліб і молочне.\n• Дошки й ножі миють **мийним засобом**, потім обробляють **дезінфектантом** — після сирого й між завданнями.\n• **Алергени** теж тримайте окремо: окремий посуд для страв без горіхів чи глютену, і **етикетки**.",
+      "pl": "Bakterie z surowego mięsa, ryb i jajek nie mogą trafić na jedzenie, którego już się nie ugotuje.\n• W lodówce: **surowe niżej, gotowe wyżej**.\n• Osobne **deski** i noże. Popularny kod kolorów: **czerwona** surowe mięso, **niebieska** surowe ryby, **żółta** gotowane mięso, **zielona** sałatki i owoce, **brązowa** warzywa, **biała** pieczywo i nabiał.\n• Deski i noże myj **detergentem**, potem **środkiem dezynfekującym** — po surowym i między zadaniami.\n• **Alergeny** też trzymaj osobno: osobne naczynia do dań bez orzechów czy glutenu i **etykiety**.",
+      "ro": "Bacteriile din carnea, peștele și ouăle crude nu trebuie să ajungă la mâncarea care nu se mai gătește.\n• În frigider: **crud jos, gătit și gata sus**.\n• **Tocătoare** și cuțite separate. Un cod de culori obișnuit: **roșu** carne crudă, **albastru** pește crud, **galben** carne gătită, **verde** salată și fructe, **maro** legume, **alb** pâine și lactate.\n• Spală tocătoarele și cuțitele cu **detergent**, apoi cu **dezinfectant** — după crud și între sarcini.\n• Ține și **alergenii** separat: ustensile separate pentru mâncăruri fără nuci sau gluten și **etichete**."
+     }
+    },
+    {
+     "h": {
+      "en": "Cleaning, pests and drinking water",
+      "ru": "Уборка, вредители и питьевая вода",
+      "ua": "Прибирання, шкідники й питна вода",
+      "pl": "Sprzątanie, szkodniki i woda pitna",
+      "ro": "Curățenie, dăunători și apă potabilă"
+     },
+     "body": {
+      "en": "• Follow a written **cleaning schedule**: daily surfaces and floors, weekly fridges and hoods, monthly deep cleaning — and sign it.\n• Clean in two steps: **detergent** removes dirt and grease, **sanitiser** kills bacteria.\n• **Pests**: cockroaches and rodents come on board with stores. Keep food closed and off the floor, and report droppings or insects at once.\n• **Drinking water** is treated on board and its **chlorine** level is tested regularly; tanks and hoses are cleaned. Use only the drinking water hose for drinking water.",
+      "ru": "• Следуйте письменному **графику уборки**: ежедневно поверхности и пол, еженедельно холодильники и вытяжки, ежемесячно генеральная уборка — и расписывайтесь.\n• Убирайте в два шага: **моющее средство** снимает грязь и жир, **дезинфектант** убивает бактерии.\n• **Вредители**: тараканы и грызуны попадают на борт со снабжением. Держите продукты закрытыми и не на полу, о помёте и насекомых сообщайте сразу.\n• **Питьевую воду** обрабатывают на борту и регулярно проверяют на **хлор**; танки и шланги чистят. Для питьевой воды — только шланг для питьевой воды.",
+      "ua": "• Дотримуйтеся письмового **графіка прибирання**: щодня поверхні й підлога, щотижня холодильники й витяжки, щомісяця генеральне прибирання — і розписуйтеся.\n• Прибирайте у два кроки: **мийний засіб** знімає бруд і жир, **дезінфектант** убиває бактерії.\n• **Шкідники**: таргани й гризуни потрапляють на борт із постачанням. Тримайте продукти закритими й не на підлозі, про послід і комах повідомляйте одразу.\n• **Питну воду** обробляють на борту й регулярно перевіряють на **хлор**; танки й шланги чистять. Для питної води — лише шланг для питної води.",
+      "pl": "• Stosuj pisemny **harmonogram sprzątania**: codziennie blaty i podłogi, co tydzień lodówki i okapy, co miesiąc gruntowne sprzątanie — i podpisuj.\n• Sprzątaj w dwóch krokach: **detergent** usuwa brud i tłuszcz, **środek dezynfekujący** zabija bakterie.\n• **Szkodniki**: karaluchy i gryzonie wchodzą na statek z zaopatrzeniem. Trzymaj żywność zamkniętą i nie na podłodze, odchody czy owady zgłaszaj od razu.\n• **Wodę pitną** uzdatnia się na statku i regularnie bada **chlor**; zbiorniki i węże się czyści. Do wody pitnej tylko wąż do wody pitnej.",
+      "ro": "• Urmează un **program de curățenie** scris: zilnic suprafețele și podeaua, săptămânal frigiderele și hotele, lunar curățenia generală — și semnează.\n• Curăță în doi pași: **detergentul** scoate murdăria și grăsimea, **dezinfectantul** omoară bacteriile.\n• **Dăunătorii**: gândacii și rozătoarele vin la bord cu proviziile. Ține hrana închisă și nu pe jos, iar excrementele sau insectele raportează-le imediat.\n• **Apa potabilă** e tratată la bord și nivelul de **clor** e testat regulat; tancurile și furtunurile se curăță. Pentru apă potabilă folosește doar furtunul de apă potabilă."
+     }
+    },
+    {
+     "h": {
+      "en": "Galley fires and garbage",
+      "ru": "Пожар на камбузе и мусор",
+      "ua": "Пожежа на камбузі й сміття",
+      "pl": "Pożar w kuchni i śmieci",
+      "ro": "Incendiul în bucătărie și gunoiul"
+     },
+     "body": {
+      "en": "• **Burning oil**: switch off the heat, cover with a lid or **fire blanket**, use the right extinguisher (wet chemical, if fitted). **Never water.**\n• Clean the grease filters of the extractor hood on schedule: a greasy duct carries a fire into the accommodation.\n• **Garbage** under **MARPOL Annex V**: **plastics never go overboard**. Food waste may go overboard only en route and far enough from land — outside special areas at least **3 nautical miles** if it has passed through the **comminuter** (pieces under 25 mm), otherwise 12; inside special areas only comminuted and at least 12 miles.\n• Every disposal is written in the **Garbage Record Book**; separate the garbage by type in the galley.",
+      "ru": "• **Горящее масло**: выключите нагрев, накройте крышкой или **противопожарным покрывалом**, используйте правильный огнетушитель (жидкостный для жиров, если есть). **Никогда не водой.**\n• Чистите жировые фильтры вытяжки по графику: промасленный воздуховод несёт огонь в жилые помещения.\n• **Мусор** по **MARPOL, Приложение V**: **пластик за борт не выбрасывают никогда**. Пищевые отходы — только в пути и достаточно далеко от берега: вне особых районов не ближе **3 миль**, если пропущены через **измельчитель** (кусочки меньше 25 мм), иначе 12; в особых районах — только измельчённые и не ближе 12 миль.\n• Каждую операцию записывают в **журнал операций с мусором**; на камбузе мусор сортируют по видам.",
+      "ua": "• **Палаюча олія**: вимкніть нагрів, накрийте кришкою чи **протипожежним покривалом**, використайте правильний вогнегасник (рідинний для жирів, якщо є). **Ніколи не водою.**\n• Чистіть жирові фільтри витяжки за графіком: промаслений повітровід несе вогонь у житлові приміщення.\n• **Сміття** за **MARPOL, Додаток V**: **пластик за борт не викидають ніколи**. Харчові відходи — лише в дорозі й досить далеко від берега: поза особливими районами не ближче **3 миль**, якщо пропущені через **подрібнювач** (шматочки менше 25 мм), інакше 12; в особливих районах — лише подрібнені й не ближче 12 миль.\n• Кожну операцію записують у **журнал операцій зі сміттям**; на камбузі сміття сортують за видами.",
+      "pl": "• **Płonący olej**: wyłącz grzanie, przykryj pokrywką lub **kocem gaśniczym**, użyj właściwej gaśnicy (na tłuszcze, jeśli jest). **Nigdy wody.**\n• Czyść filtry tłuszczowe okapu według harmonogramu: zatłuszczony kanał przenosi ogień do części mieszkalnej.\n• **Śmieci** według **MARPOL, załącznik V**: **plastiku nigdy za burtę**. Odpady żywności tylko w drodze i dość daleko od lądu — poza obszarami specjalnymi co najmniej **3 mile**, jeśli przeszły przez **rozdrabniacz** (kawałki poniżej 25 mm), inaczej 12; w obszarach specjalnych tylko rozdrobnione i co najmniej 12 mil.\n• Każdą operację wpisuje się do **Książki zapisów odpadów**; w kuchni segreguj śmieci według rodzaju.",
+      "ro": "• **Uleiul care arde**: oprește focul, acoperă cu un capac sau cu **pătura antifoc**, folosește stingătorul potrivit (cu agent umed, dacă există). **Niciodată apă.**\n• Curăță filtrele de grăsime ale hotei după program: o tubulatură plină de grăsime duce focul în zona de locuit.\n• **Gunoiul** după **MARPOL, Anexa V**: **plasticul nu se aruncă niciodată peste bord**. Resturile de mâncare doar în marș și destul de departe de uscat — în afara zonelor speciale la cel puțin **3 mile marine** dacă au trecut prin **mărunțitor** (bucăți sub 25 mm), altfel 12; în zonele speciale doar mărunțite și la cel puțin 12 mile.\n• Fiecare operațiune se trece în **Registrul de gunoi**; în bucătărie gunoiul se separă pe tipuri."
+     },
+     "tip": {
+      "en": "Ask the officer before food waste goes overboard: only the bridge knows the distance from land and whether you are in a special area.",
+      "ru": "Спросите помощника, прежде чем выбрасывать пищевые отходы: только мостик знает расстояние до берега и особый ли это район.",
+      "ua": "Спитайте помічника, перш ніж викидати харчові відходи: лише місток знає відстань до берега й чи це особливий район.",
+      "pl": "Zapytaj oficera, zanim wyrzucisz odpady za burtę: tylko mostek zna odległość od lądu i czy to obszar specjalny.",
+      "ro": "Întreabă ofițerul înainte să arunci resturi peste bord: doar puntea știe distanța față de uscat și dacă ești într-o zonă specială."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "The Master's weekly inspection",
+    "ru": "Еженедельная проверка Master",
+    "ua": "Щотижнева перевірка Master",
+    "pl": "Cotygodniowa kontrola Mastera",
+    "ro": "Inspecția săptămânală a Master-ului"
+   },
+   "scene": {
+    "en": "The Master inspects the galley with the Chief Cook: temperatures, the cold room, labels, chopping boards — and two things to fix today.",
+    "ru": "Master проверяет камбуз с Chief Cook: температуры, холодильная камера, этикетки, доски — и два замечания на сегодня.",
+    "ua": "Master перевіряє камбуз із Chief Cook: температури, холодильна камера, етикетки, дошки — і два зауваження на сьогодні.",
+    "pl": "Master kontroluje kuchnię z Chief Cookiem: temperatury, chłodnia, etykiety, deski — i dwie rzeczy do poprawy na dziś.",
+    "ro": "Master-ul inspectează bucătăria cu Chief Cook: temperaturi, camera frigorifică, etichete, tocătoare — și două lucruri de rezolvat azi."
+   },
+   "lines": [
+    {
+     "speaker": "Master",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Good morning, Rodel. It's time for the weekly galley inspection."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Good morning, Captain. Everything is ready."
+    },
+    {
+     "speaker": "Master",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Let's start with the cold room. What's the temperature?"
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Three degrees, Captain. The freezer is at minus twenty. I record them twice a day."
+    },
+    {
+     "speaker": "Master",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Good. But why is the raw chicken on the top shelf, above the salad?"
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Sorry, Captain. It was put there this morning. I'll move it to the bottom shelf now."
+    },
+    {
+     "speaker": "Master",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Please do. Raw meat always goes below. Are opened foods labelled?"
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Yes. Every container has a label with the date."
+    },
+    {
+     "speaker": "Master",
+     "accent": "polish",
+     "gender": "male",
+     "text": "And the chopping boards?"
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Red for raw meat, blue for raw fish, green for salad and fruit, and yellow for cooked meat."
+    },
+    {
+     "speaker": "Master",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Good. The wash basin has no soap, though."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "You're right. I'll fill it at once."
+    },
+    {
+     "speaker": "Master",
+     "accent": "polish",
+     "gender": "male",
+     "text": "So, two remarks: the raw chicken and the soap. Please fix them today. Otherwise the galley is very clean. Well done."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Доброе утро, Родел. Пора еженедельной проверки камбуза.",
+     "ua": "Доброго ранку, Роделе. Час щотижневої перевірки камбуза.",
+     "pl": "Dzień dobry, Rodel. Czas na cotygodniową kontrolę kuchni.",
+     "ro": "Bună dimineața, Rodel. E timpul pentru inspecția săptămânală a bucătăriei."
+    },
+    {
+     "ru": "Доброе утро, капитан. Всё готово.",
+     "ua": "Доброго ранку, капітане. Усе готово.",
+     "pl": "Dzień dobry, kapitanie. Wszystko gotowe.",
+     "ro": "Bună dimineața, căpitane. Totul e pregătit."
+    },
+    {
+     "ru": "Начнём с холодильной камеры. Какая температура?",
+     "ua": "Почнімо з холодильної камери. Яка температура?",
+     "pl": "Zacznijmy od chłodni. Jaka temperatura?",
+     "ro": "Să începem cu camera frigorifică. Ce temperatură are?"
+    },
+    {
+     "ru": "Три градуса, капитан. В морозилке минус двадцать. Записываю два раза в день.",
+     "ua": "Три градуси, капітане. У морозилці мінус двадцять. Записую двічі на день.",
+     "pl": "Trzy stopnie, kapitanie. Zamrażarka minus dwadzieścia. Zapisuję dwa razy dziennie.",
+     "ro": "Trei grade, căpitane. Congelatorul e la minus douăzeci. Notez de două ori pe zi."
+    },
+    {
+     "ru": "Хорошо. Но почему сырая курица на верхней полке, над салатом?",
+     "ua": "Добре. Але чому сира курка на верхній полиці, над салатом?",
+     "pl": "Dobrze. Ale dlaczego surowy kurczak jest na górnej półce, nad sałatą?",
+     "ro": "Bine. Dar de ce e puiul crud pe raftul de sus, deasupra salatei?"
+    },
+    {
+     "ru": "Извините, капитан. Её туда поставили утром. Сейчас переложу на нижнюю полку.",
+     "ua": "Вибачте, капітане. Її туди поставили зранку. Зараз перекладу на нижню полицю.",
+     "pl": "Przepraszam, kapitanie. Odłożono go tam rano. Zaraz przełożę na dolną półkę.",
+     "ro": "Scuze, căpitane. A fost pus acolo azi-dimineață. Îl mut acum pe raftul de jos."
+    },
+    {
+     "ru": "Сделай. Сырое мясо всегда ниже. Вскрытые продукты подписаны?",
+     "ua": "Зроби. Сире м'ясо завжди нижче. Відкриті продукти підписані?",
+     "pl": "Proszę. Surowe mięso zawsze niżej. Otwarte produkty są oznaczone?",
+     "ro": "Te rog. Carnea crudă stă mereu jos. Alimentele deschise sunt etichetate?"
+    },
+    {
+     "ru": "Да. На каждой ёмкости этикетка с датой.",
+     "ua": "Так. На кожній ємності етикетка з датою.",
+     "pl": "Tak. Każdy pojemnik ma etykietę z datą.",
+     "ro": "Da. Fiecare recipient are o etichetă cu data."
+    },
+    {
+     "ru": "А разделочные доски?",
+     "ua": "А обробні дошки?",
+     "pl": "A deski do krojenia?",
+     "ro": "Și tocătoarele?"
+    },
+    {
+     "ru": "Красная — для сырого мяса, синяя — для сырой рыбы, зелёная — для салата и фруктов, жёлтая — для готового мяса.",
+     "ua": "Червона — для сирого м'яса, синя — для сирої риби, зелена — для салату й фруктів, жовта — для готового м'яса.",
+     "pl": "Czerwona do surowego mięsa, niebieska do surowych ryb, zielona do sałatek i owoców, żółta do gotowanego mięsa.",
+     "ro": "Roșu pentru carne crudă, albastru pentru pește crud, verde pentru salată și fructe și galben pentru carne gătită."
+    },
+    {
+     "ru": "Хорошо. Только у раковины для рук нет мыла.",
+     "ua": "Добре. Тільки біля раковини для рук немає мила.",
+     "pl": "Dobrze. Tyle że przy umywalce nie ma mydła.",
+     "ro": "Bine. Doar că la chiuveta pentru mâini nu e săpun."
+    },
+    {
+     "ru": "Вы правы. Сейчас же налью.",
+     "ua": "Ви маєте рацію. Зараз же наллю.",
+     "pl": "Ma pan rację. Zaraz uzupełnię.",
+     "ro": "Aveți dreptate. Pun imediat."
+    },
+    {
+     "ru": "Итак, два замечания: сырая курица и мыло. Исправь сегодня. В остальном камбуз очень чистый. Молодец.",
+     "ua": "Отже, два зауваження: сира курка й мило. Виправ сьогодні. Решта — камбуз дуже чистий. Молодець.",
+     "pl": "Więc dwie uwagi: surowy kurczak i mydło. Popraw to dzisiaj. Poza tym kuchnia jest bardzo czysta. Dobra robota.",
+     "ro": "Deci două observații: puiul crud și săpunul. Rezolvă-le azi. În rest, bucătăria e foarte curată. Bravo."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the cold room temperature?",
+     "options": [
+      "3 °C",
+      "−3 °C",
+      "−20 °C",
+      "13 °C"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Three degrees; minus twenty is the freezer.",
+      "ru": "Три градуса; минус двадцать — это морозилка.",
+      "ua": "Три градуси; мінус двадцять — це морозилка.",
+      "pl": "Trzy stopnie; minus dwadzieścia to zamrażarka.",
+      "ro": "Trei grade; minus douăzeci e congelatorul."
+     }
+    },
+    {
+     "q": "How often does the cook record the temperatures?",
+     "options": [
+      "Twice a day",
+      "Once a month",
+      "Never",
+      "Once a week"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"I record them twice a day.\"",
+      "ru": "«Twice a day» — два раза в день.",
+      "ua": "«Twice a day» — двічі на день.",
+      "pl": "„Twice a day” — dwa razy dziennie.",
+      "ro": "„Twice a day” — de două ori pe zi."
+     }
+    },
+    {
+     "q": "What is wrong in the cold room?",
+     "options": [
+      "The door is open",
+      "Raw chicken is above the salad",
+      "There is no label",
+      "The salad is frozen"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Raw meat must go below ready food so it cannot drip on it.",
+      "ru": "Сырое мясо должно быть ниже готового, чтобы не капало.",
+      "ua": "Сире м'ясо має бути нижче за готове, щоб не капало.",
+      "pl": "Surowe mięso musi być niżej, żeby nie kapało na gotowe.",
+      "ro": "Carnea crudă trebuie să fie sub mâncarea gata, ca să nu picure."
+     }
+    },
+    {
+     "q": "Which board is used for raw fish?",
+     "options": [
+      "Red",
+      "Blue",
+      "Green",
+      "Yellow"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Red raw meat, blue raw fish, green salad and fruit, yellow cooked meat.",
+      "ru": "Красная — сырое мясо, синяя — сырая рыба, зелёная — салат и фрукты, жёлтая — готовое мясо.",
+      "ua": "Червона — сире м'ясо, синя — сира риба, зелена — салат і фрукти, жовта — готове м'ясо.",
+      "pl": "Czerwona surowe mięso, niebieska surowe ryby, zielona sałatki, żółta gotowane mięso.",
+      "ro": "Roșu carne crudă, albastru pește crud, verde salată și fructe, galben carne gătită."
+     }
+    },
+    {
+     "q": "What is missing at the wash basin?",
+     "options": [
+      "Soap",
+      "A mirror",
+      "Towels",
+      "Water"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"The wash basin has no soap.\"",
+      "ru": "«The wash basin has no soap» — нет мыла.",
+      "ua": "«The wash basin has no soap» — немає мила.",
+      "pl": "„The wash basin has no soap” — brak mydła.",
+      "ro": "„The wash basin has no soap” — lipsește săpunul."
+     }
+    },
+    {
+     "q": "How many remarks does the Master make?",
+     "options": [
+      "Two",
+      "Three",
+      "One",
+      "None"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "The raw chicken and the soap.",
+      "ru": "Сырая курица и мыло.",
+      "ua": "Сира курка й мило.",
+      "pl": "Surowy kurczak i mydło.",
+      "ro": "Puiul crud și săpunul."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "The port health inspector's questions",
+    "ru": "Вопросы санитарного инспектора",
+    "ua": "Запитання санітарного інспектора",
+    "pl": "Pytania inspektora sanitarnego",
+    "ro": "Întrebările inspectorului sanitar"
+   },
+   "scene": {
+    "en": "For the ship sanitation certificate, a port health inspector questions the Chief Cook: cooking temperatures, hot food, food waste, sickness and an oil fire.",
+    "ru": "Для санитарного свидетельства инспектор санитарной службы порта спрашивает Chief Cook: температура готовки, горячая еда, пищевые отходы, болезнь, горящее масло.",
+    "ua": "Для санітарного свідоцтва інспектор санітарної служби порту питає Chief Cook: температура готування, гаряча їжа, харчові відходи, хвороба, палаюча олія.",
+    "pl": "Do świadectwa sanitarnego inspektor służby sanitarnej pyta Chief Cooka: temperatury gotowania, gorące jedzenie, odpady, choroba, płonący olej.",
+    "ro": "Pentru certificatul sanitar, inspectorul autorității sanitare îl întreabă pe Chief Cook: temperaturi de gătire, mâncare caldă, resturi, boală, ulei aprins."
+   },
+   "lines": [
+    {
+     "speaker": "Port health inspector",
+     "accent": "irish",
+     "gender": "female",
+     "text": "Good afternoon. I'm from port health, for your ship sanitation certificate. Can I ask you a few questions?"
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Of course. Good afternoon."
+    },
+    {
+     "speaker": "Port health inspector",
+     "accent": "irish",
+     "gender": "female",
+     "text": "How do you know the chicken is cooked?"
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "I check it with the probe thermometer. The core temperature must be at least seventy-five degrees."
+    },
+    {
+     "speaker": "Port health inspector",
+     "accent": "irish",
+     "gender": "female",
+     "text": "And how do you keep hot food before lunch?"
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "In the bain-marie, above sixty-three degrees."
+    },
+    {
+     "speaker": "Port health inspector",
+     "accent": "irish",
+     "gender": "female",
+     "text": "What do you do with food waste?"
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "It goes through the comminuter. It goes overboard only when the bridge says we are far enough from land. The officer writes it in the Garbage Record Book. Plastic never goes overboard."
+    },
+    {
+     "speaker": "Port health inspector",
+     "accent": "irish",
+     "gender": "female",
+     "text": "What happens if one of your galley staff is sick?"
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Nobody with diarrhoea or vomiting works with food. We tell the Master, and he stays in his cabin."
+    },
+    {
+     "speaker": "Port health inspector",
+     "accent": "irish",
+     "gender": "female",
+     "text": "Good. Last question: a pan of oil catches fire. What do you do?"
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Switch off the heat and cover it with a lid or the fire blanket. Never water."
+    },
+    {
+     "speaker": "Port health inspector",
+     "accent": "irish",
+     "gender": "female",
+     "text": "Excellent answers. Now please show me the cleaning schedule."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Добрый день. Я из санитарной службы порта, по вашему санитарному свидетельству. Можно задать несколько вопросов?",
+     "ua": "Добрий день. Я із санітарної служби порту, щодо вашого санітарного свідоцтва. Можна поставити кілька запитань?",
+     "pl": "Dzień dobry. Jestem ze służby sanitarnej portu, w sprawie świadectwa sanitarnego statku. Mogę zadać kilka pytań?",
+     "ro": "Bună ziua. Sunt de la autoritatea sanitară a portului, pentru certificatul sanitar al navei. Pot să vă pun câteva întrebări?"
+    },
+    {
+     "ru": "Конечно. Добрый день.",
+     "ua": "Звісно. Добрий день.",
+     "pl": "Oczywiście. Dzień dobry.",
+     "ro": "Desigur. Bună ziua."
+    },
+    {
+     "ru": "Как вы узнаёте, что курица готова?",
+     "ua": "Як ви знаєте, що курка готова?",
+     "pl": "Skąd wiesz, że kurczak jest ugotowany?",
+     "ro": "De unde știți că puiul e gătit?"
+    },
+    {
+     "ru": "Проверяю щуп-термометром. Температура в толще должна быть не меньше семидесяти пяти градусов.",
+     "ua": "Перевіряю щуп-термометром. Температура в товщі має бути не менше сімдесяти п'яти градусів.",
+     "pl": "Sprawdzam termometrem szpilkowym. Temperatura w środku musi wynosić co najmniej siedemdziesiąt pięć stopni.",
+     "ro": "Verific cu termometrul cu sondă. Temperatura din miez trebuie să fie de cel puțin șaptezeci și cinci de grade."
+    },
+    {
+     "ru": "А как вы держите горячую еду до обеда?",
+     "ua": "А як ви тримаєте гарячу їжу до обіду?",
+     "pl": "A jak trzymasz gorące jedzenie przed obiadem?",
+     "ro": "Și cum țineți mâncarea caldă până la prânz?"
+    },
+    {
+     "ru": "На мармите, выше шестидесяти трёх градусов.",
+     "ua": "На мармиті, вище шістдесяти трьох градусів.",
+     "pl": "W bemarze, powyżej sześćdziesięciu trzech stopni.",
+     "ro": "În bain-marie, peste șaizeci și trei de grade."
+    },
+    {
+     "ru": "Что вы делаете с пищевыми отходами?",
+     "ua": "Що ви робите з харчовими відходами?",
+     "pl": "Co robisz z odpadami żywności?",
+     "ro": "Ce faceți cu resturile de mâncare?"
+    },
+    {
+     "ru": "Пропускаем через измельчитель. За борт — только когда мостик говорит, что мы достаточно далеко от берега. Помощник записывает это в журнал операций с мусором. Пластик за борт никогда.",
+     "ua": "Пропускаємо через подрібнювач. За борт — лише коли місток каже, що ми досить далеко від берега. Помічник записує це в журнал операцій зі сміттям. Пластик за борт ніколи.",
+     "pl": "Przechodzą przez rozdrabniacz. Za burtę tylko wtedy, gdy mostek powie, że jesteśmy dość daleko od lądu. Oficer wpisuje to do Książki zapisów odpadów. Plastik nigdy za burtę.",
+     "ro": "Trec prin mărunțitor. Peste bord doar când puntea spune că suntem destul de departe de uscat. Ofițerul notează în Registrul de gunoi. Plasticul niciodată peste bord."
+    },
+    {
+     "ru": "Что будет, если кто-то из работников камбуза заболеет?",
+     "ua": "Що буде, якщо хтось із працівників камбуза захворіє?",
+     "pl": "Co się dzieje, gdy ktoś z pracowników kuchni zachoruje?",
+     "ro": "Ce se întâmplă dacă cineva din bucătărie se îmbolnăvește?"
+    },
+    {
+     "ru": "Никто с диареей или рвотой не работает с едой. Сообщаем Master, и человек остаётся в каюте.",
+     "ua": "Ніхто з діареєю чи блюванням не працює з їжею. Повідомляємо Master, і людина лишається в каюті.",
+     "pl": "Nikt z biegunką lub wymiotami nie pracuje z jedzeniem. Mówimy Masterowi i ta osoba zostaje w kabinie.",
+     "ro": "Nimeni cu diaree sau vărsături nu lucrează cu mâncarea. Îi spunem Master-ului, iar el rămâne în cabină."
+    },
+    {
+     "ru": "Хорошо. Последний вопрос: загорелась сковорода с маслом. Что вы делаете?",
+     "ua": "Добре. Останнє запитання: загорілася сковорідка з олією. Що ви робите?",
+     "pl": "Dobrze. Ostatnie pytanie: zapala się patelnia z olejem. Co robisz?",
+     "ro": "Bine. Ultima întrebare: ia foc o tigaie cu ulei. Ce faceți?"
+    },
+    {
+     "ru": "Выключаю нагрев и накрываю крышкой или противопожарным покрывалом. Никогда не водой.",
+     "ua": "Вимикаю нагрів і накриваю кришкою чи протипожежним покривалом. Ніколи не водою.",
+     "pl": "Wyłączam grzanie i przykrywam pokrywką lub kocem gaśniczym. Nigdy wodą.",
+     "ro": "Opresc focul și acopăr cu un capac sau cu pătura antifoc. Niciodată apă."
+    },
+    {
+     "ru": "Отличные ответы. А теперь покажите, пожалуйста, график уборки.",
+     "ua": "Чудові відповіді. А тепер покажіть, будь ласка, графік прибирання.",
+     "pl": "Świetne odpowiedzi. Teraz proszę pokazać harmonogram sprzątania.",
+     "ro": "Răspunsuri excelente. Acum arătați-mi, vă rog, programul de curățenie."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why is the inspector on board?",
+     "options": [
+      "To check passports",
+      "For the ship sanitation certificate",
+      "For a fire drill",
+      "For the provisions order"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Port health issues the ship sanitation certificate.",
+      "ru": "Санитарная служба порта выдаёт санитарное свидетельство судна.",
+      "ua": "Санітарна служба порту видає санітарне свідоцтво судна.",
+      "pl": "Służba sanitarna wydaje świadectwo sanitarne statku.",
+      "ro": "Autoritatea sanitară emite certificatul sanitar al navei."
+     }
+    },
+    {
+     "q": "What core temperature does the cook give for chicken?",
+     "options": [
+      "At least 63 °C",
+      "At least 75 °C",
+      "Exactly 100 °C",
+      "At least 50 °C"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "75 °C in the core; 63 °C is for hot holding.",
+      "ru": "75 °C в толще; 63 °C — для горячего хранения.",
+      "ua": "75 °C у товщі; 63 °C — для гарячого зберігання.",
+      "pl": "75 °C w środku; 63 °C to utrzymywanie na ciepło.",
+      "ro": "75 °C în miez; 63 °C e pentru menținerea la cald."
+     }
+    },
+    {
+     "q": "Where is hot food kept before lunch?",
+     "options": [
+      "On the deck",
+      "In the cold room",
+      "In the freezer",
+      "In the bain-marie above 63 °C"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"In the bain-marie, above sixty-three degrees.\"",
+      "ru": "«In the bain-marie, above sixty-three degrees».",
+      "ua": "«In the bain-marie, above sixty-three degrees».",
+      "pl": "„In the bain-marie, above sixty-three degrees”.",
+      "ro": "„In the bain-marie, above sixty-three degrees”."
+     }
+    },
+    {
+     "q": "Who decides when food waste can go overboard?",
+     "options": [
+      "The inspector",
+      "The cook",
+      "The messman",
+      "The bridge"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "Only the bridge knows the distance from land and special areas.",
+      "ru": "Только мостик знает расстояние до берега и особые районы.",
+      "ua": "Лише місток знає відстань до берега й особливі райони.",
+      "pl": "Tylko mostek zna odległość od lądu i obszary specjalne.",
+      "ro": "Doar puntea știe distanța față de uscat și zonele speciale."
+     }
+    },
+    {
+     "q": "What happens to a sick galley worker?",
+     "options": [
+      "He works with gloves",
+      "He stops working with food and stays in his cabin",
+      "Nothing",
+      "He only washes dishes"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Nobody with diarrhoea or vomiting works with food.",
+      "ru": "Никто с диареей или рвотой не работает с едой.",
+      "ua": "Ніхто з діареєю чи блюванням не працює з їжею.",
+      "pl": "Nikt z biegunką lub wymiotami nie pracuje z jedzeniem.",
+      "ro": "Nimeni cu diaree sau vărsături nu lucrează cu mâncarea."
+     }
+    },
+    {
+     "q": "What does the inspector ask to see at the end?",
+     "options": [
+      "The cargo plan",
+      "The crew list",
+      "The menu",
+      "The cleaning schedule"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Now please show me the cleaning schedule.\"",
+      "ru": "«Show me the cleaning schedule» — график уборки.",
+      "ua": "«Show me the cleaning schedule» — графік прибирання.",
+      "pl": "„Show me the cleaning schedule” — harmonogram sprzątania.",
+      "ro": "„Show me the cleaning schedule” — programul de curățenie."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Rules and advice: must, must not, should, don't have to",
+    "ru": "Правила и советы: must, must not, should, don't have to",
+    "ua": "Правила й поради: must, must not, should, don't have to",
+    "pl": "Zasady i rady: must, must not, should, don't have to",
+    "ro": "Reguli și sfaturi: must, must not, should, don't have to"
+   },
+   "body": {
+    "en": "Hygiene rules use three words with different strength:\n\n• **must** — a rule; there is no choice: Raw meat **must** go below cooked food.\n• **must not** (mustn't) — it is forbidden: You **must not** put water on burning oil.\n• **should** — good practice, strong advice: You **should** label opened food with the date.\n\n**Have to** means the same as must and is very common in speech: \"We **have to** record the temperatures twice a day.\"\n\nBe careful: **don't have to** is not \"must not\" — it means \"it is not necessary\": \"You **don't have to** wear gloves to wash vegetables.\" ",
+    "ru": "Правила гигиены пользуются тремя словами разной силы:\n\n• **must** — правило, выбора нет: Raw meat **must** go below cooked food. — Сырое мясо должно быть ниже готового.\n• **must not** (mustn't) — запрещено: You **must not** put water on burning oil. — Нельзя лить воду на горящее масло.\n• **should** — хорошая практика, настоятельный совет: You **should** label opened food with the date. — Вскрытые продукты стоит подписывать датой.\n\n**Have to** значит то же, что must, и очень часто звучит в речи: «We **have to** record the temperatures twice a day».\n\nОсторожно: **don't have to** — это не «нельзя», а «не обязательно»: «You **don't have to** wear gloves to wash vegetables» — мыть овощи в перчатках не обязательно.",
+    "ua": "Правила гігієни користуються трьома словами різної сили:\n\n• **must** — правило, вибору немає: Raw meat **must** go below cooked food. — Сире м'ясо має бути нижче за готове.\n• **must not** (mustn't) — заборонено: You **must not** put water on burning oil. — Не можна лити воду на палаючу олію.\n• **should** — добра практика, наполеглива порада: You **should** label opened food with the date. — Відкриті продукти варто підписувати датою.\n\n**Have to** означає те саме, що must, і дуже часто звучить у мовленні: «We **have to** record the temperatures twice a day».\n\nОбережно: **don't have to** — це не «не можна», а «не обов'язково»: «You **don't have to** wear gloves to wash vegetables» — мити овочі в рукавицях не обов'язково.",
+    "pl": "Zasady higieny używają trzech słów o różnej sile:\n\n• **must** — zasada, nie ma wyboru: Raw meat **must** go below cooked food. — Surowe mięso musi być pod gotowym.\n• **must not** (mustn't) — zakazane: You **must not** put water on burning oil. — Nie wolno lać wody na płonący olej.\n• **should** — dobra praktyka, mocna rada: You **should** label opened food with the date. — Otwarte produkty warto oznaczać datą.\n\n**Have to** znaczy to samo co must i jest bardzo częste w mowie: „We **have to** record the temperatures twice a day”.\n\nUwaga: **don't have to** to nie „nie wolno”, tylko „nie trzeba”: „You **don't have to** wear gloves to wash vegetables” — do mycia warzyw nie trzeba rękawic.",
+    "ro": "Regulile de igienă folosesc trei cuvinte cu putere diferită:\n\n• **must** — o regulă, nu ai de ales: Raw meat **must** go below cooked food. — Carnea crudă trebuie să stea sub cea gătită.\n• **must not** (mustn't) — e interzis: You **must not** put water on burning oil. — Nu ai voie să torni apă pe uleiul care arde.\n• **should** — practică bună, sfat ferm: You **should** label opened food with the date. — E bine să etichetezi alimentele deschise cu data.\n\n**Have to** înseamnă același lucru ca must și e foarte des în vorbire: „We **have to** record the temperatures twice a day”.\n\nAtenție: **don't have to** nu e „nu ai voie”, ci „nu e nevoie”: „You **don't have to** wear gloves to wash vegetables” — nu e nevoie de mănuși ca să speli legume."
+   },
+   "examples": [
+    "Raw meat must go below cooked food.",
+    "You must not put water on burning oil.",
+    "You should label opened food with the date.",
+    "We have to record the temperatures twice a day.",
+    "You don't have to wear gloves to wash vegetables."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Сырое мясо должно быть ниже готовой еды.",
+     "ua": "Сире м'ясо має бути нижче за готову їжу.",
+     "pl": "Surowe mięso musi być pod gotowym jedzeniem.",
+     "ro": "Carnea crudă trebuie să stea sub mâncarea gătită."
+    },
+    {
+     "ru": "Нельзя лить воду на горящее масло.",
+     "ua": "Не можна лити воду на палаючу олію.",
+     "pl": "Nie wolno lać wody na płonący olej.",
+     "ro": "Nu ai voie să torni apă pe uleiul care arde."
+    },
+    {
+     "ru": "Вскрытые продукты стоит подписывать датой.",
+     "ua": "Відкриті продукти варто підписувати датою.",
+     "pl": "Otwarte produkty warto oznaczać datą.",
+     "ro": "E bine să etichetezi alimentele deschise cu data."
+    },
+    {
+     "ru": "Мы должны записывать температуру два раза в день.",
+     "ua": "Ми маємо записувати температуру двічі на день.",
+     "pl": "Musimy zapisywać temperatury dwa razy dziennie.",
+     "ro": "Trebuie să notăm temperaturile de două ori pe zi."
+    },
+    {
+     "ru": "Мыть овощи в перчатках не обязательно.",
+     "ua": "Мити овочі в рукавицях не обов'язково.",
+     "pl": "Do mycia warzyw nie trzeba rękawic.",
+     "ro": "Nu e nevoie de mănuși ca să speli legume."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Describing routines: the passive",
+     "ru": "Описываем порядок работы: пассив",
+     "ua": "Описуємо порядок роботи: пасив",
+     "pl": "Opis rutyn: strona bierna",
+     "ro": "Descrierea rutinelor: pasivul"
+    },
+    "body": {
+     "en": "When an inspector asks how the galley works, the person who does it matters less than the job. Use the **Present Simple passive**: **is / are + past participle**.\n\n• The temperatures **are recorded** twice a day.\n• Chopping boards **are washed** and **sanitised** after use.\n• Food waste **is comminuted** before it goes overboard.\n• The drinking water **is tested** for chlorine every week.\n\nAdd **how often** at the end: every day, twice a day, once a week, after every use.",
+     "ru": "Когда инспектор спрашивает, как работает камбуз, важнее работа, а не тот, кто её делает. Используйте **пассив в Present Simple**: **is / are + третья форма**.\n\n• The temperatures **are recorded** twice a day. — Температуру записывают два раза в день.\n• Chopping boards **are washed** and **sanitised** after use. — Доски моют и дезинфицируют после использования.\n• Food waste **is comminuted** before it goes overboard. — Пищевые отходы измельчают перед сбросом.\n• The drinking water **is tested** for chlorine every week. — Питьевую воду проверяют на хлор каждую неделю.\n\nВ конце добавьте, **как часто**: every day, twice a day, once a week, after every use.",
+     "ua": "Коли інспектор питає, як працює камбуз, важливіша робота, а не той, хто її робить. Використовуйте **пасив у Present Simple**: **is / are + третя форма**.\n\n• The temperatures **are recorded** twice a day. — Температуру записують двічі на день.\n• Chopping boards **are washed** and **sanitised** after use. — Дошки миють і дезінфікують після використання.\n• Food waste **is comminuted** before it goes overboard. — Харчові відходи подрібнюють перед скиданням.\n• The drinking water **is tested** for chlorine every week. — Питну воду щотижня перевіряють на хлор.\n\nНаприкінці додайте, **як часто**: every day, twice a day, once a week, after every use.",
+     "pl": "Gdy inspektor pyta, jak działa kuchnia, ważniejsza jest praca niż osoba. Użyj **strony biernej w Present Simple**: **is / are + trzecia forma**.\n\n• The temperatures **are recorded** twice a day. — Temperatury zapisuje się dwa razy dziennie.\n• Chopping boards **are washed** and **sanitised** after use. — Deski myje się i dezynfekuje po użyciu.\n• Food waste **is comminuted** before it goes overboard. — Odpady rozdrabnia się przed zrzutem.\n• The drinking water **is tested** for chlorine every week. — Wodę pitną bada się na chlor co tydzień.\n\nNa końcu dodaj, **jak często**: every day, twice a day, once a week, after every use.",
+     "ro": "Când inspectorul întreabă cum funcționează bucătăria, contează munca, nu cine o face. Folosește **pasivul la Present Simple**: **is / are + forma a treia**.\n\n• The temperatures **are recorded** twice a day. — Temperaturile sunt notate de două ori pe zi.\n• Chopping boards **are washed** and **sanitised** after use. — Tocătoarele sunt spălate și dezinfectate după folosire.\n• Food waste **is comminuted** before it goes overboard. — Resturile sunt mărunțite înainte de a merge peste bord.\n• The drinking water **is tested** for chlorine every week. — Apa potabilă e testată pentru clor în fiecare săptămână.\n\nAdaugă la final **cât de des**: every day, twice a day, once a week, after every use."
+    },
+    "examples": [
+     "The temperatures are recorded twice a day.",
+     "Chopping boards are washed and sanitised after use.",
+     "Food waste is comminuted before it goes overboard.",
+     "The drinking water is tested for chlorine every week.",
+     "The fridges are cleaned once a week."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Температуру записывают два раза в день.",
+      "ua": "Температуру записують двічі на день.",
+      "pl": "Temperatury zapisuje się dwa razy dziennie.",
+      "ro": "Temperaturile sunt notate de două ori pe zi."
+     },
+     {
+      "ru": "Доски моют и дезинфицируют после использования.",
+      "ua": "Дошки миють і дезінфікують після використання.",
+      "pl": "Deski myje się i dezynfekuje po użyciu.",
+      "ro": "Tocătoarele sunt spălate și dezinfectate după folosire."
+     },
+     {
+      "ru": "Пищевые отходы измельчают перед сбросом за борт.",
+      "ua": "Харчові відходи подрібнюють перед скиданням за борт.",
+      "pl": "Odpady rozdrabnia się przed zrzutem za burtę.",
+      "ro": "Resturile sunt mărunțite înainte de a merge peste bord."
+     },
+     {
+      "ru": "Питьевую воду проверяют на хлор каждую неделю.",
+      "ua": "Питну воду щотижня перевіряють на хлор.",
+      "pl": "Wodę pitną bada się na chlor co tydzień.",
+      "ro": "Apa potabilă e testată pentru clor în fiecare săptămână."
+     },
+     {
+      "ru": "Холодильники моют раз в неделю.",
+      "ua": "Холодильники миють раз на тиждень.",
+      "pl": "Lodówki myje się raz w tygodniu.",
+      "ro": "Frigiderele sunt curățate o dată pe săptămână."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "raw",
+    "options": [
+     "raw",
+     "row",
+     "rare",
+     "ray"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Raw [rɔː] — not cooked. Row [rəʊ] is a line.",
+     "ru": "Raw [rɔː] — сырой. Row [rəʊ] — ряд.",
+     "ua": "Raw [rɔː] — сирий. Row [rəʊ] — ряд.",
+     "pl": "Raw [rɔː] — surowy. Row [rəʊ] — rząd.",
+     "ro": "Raw [rɔː] — crud. Row [rəʊ] — rând."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "label",
+    "options": [
+     "level",
+     "label",
+     "table",
+     "able"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "The core temperature is seventy-five degrees.",
+    "options": [
+     "25 °C",
+     "57 °C",
+     "75 °C",
+     "65 °C"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Keep hot food above sixty-three degrees.",
+    "options": [
+     "below 63 °C",
+     "above 73 °C",
+     "above 36 °C",
+     "above 63 °C"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "raw",
+      "tr": {
+       "en": "not cooked",
+       "ru": "сырой",
+       "ua": "сирий",
+       "pl": "surowy",
+       "ro": "crud"
+      }
+     },
+     {
+      "en": "cooked",
+      "tr": {
+       "en": "made ready by heat",
+       "ru": "приготовленный",
+       "ua": "приготований",
+       "pl": "ugotowany",
+       "ro": "gătit"
+      }
+     },
+     {
+      "en": "chopping board",
+      "tr": {
+       "en": "a board for cutting food on",
+       "ru": "разделочная доска",
+       "ua": "обробна дошка",
+       "pl": "deska do krojenia",
+       "ro": "tocător"
+      }
+     },
+     {
+      "en": "probe thermometer",
+      "tr": {
+       "en": "a thermometer you push into food",
+       "ru": "щуп-термометр",
+       "ua": "щуп-термометр",
+       "pl": "termometr szpilkowy",
+       "ro": "termometru cu sondă"
+      }
+     },
+     {
+      "en": "label",
+      "tr": {
+       "en": "a sticker with the name and date; to put one on",
+       "ru": "этикетка; подписать",
+       "ua": "етикетка; підписати",
+       "pl": "etykieta; oznaczyć",
+       "ro": "etichetă; a eticheta"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "garbage",
+      "tr": {
+       "en": "rubbish; under MARPOL, all ship waste",
+       "ru": "мусор, отходы",
+       "ua": "сміття, відходи",
+       "pl": "śmieci, odpady",
+       "ro": "gunoi"
+      }
+     },
+     {
+      "en": "food waste",
+      "tr": {
+       "en": "leftover food thrown away",
+       "ru": "пищевые отходы",
+       "ua": "харчові відходи",
+       "pl": "odpady żywności",
+       "ro": "resturi alimentare"
+      }
+     },
+     {
+      "en": "comminuter",
+      "tr": {
+       "en": "a machine that grinds food waste into small pieces",
+       "ru": "измельчитель пищевых отходов",
+       "ua": "подрібнювач харчових відходів",
+       "pl": "rozdrabniacz odpadów",
+       "ro": "mărunțitor de resturi"
+      }
+     },
+     {
+      "en": "drinking water",
+      "tr": {
+       "en": "water safe to drink (potable water)",
+       "ru": "питьевая вода",
+       "ua": "питна вода",
+       "pl": "woda pitna",
+       "ro": "apă potabilă"
+      }
+     },
+     {
+      "en": "fire blanket",
+      "tr": {
+       "en": "a blanket that smothers a small fire, such as burning oil",
+       "ru": "противопожарное покрывало (кошма)",
+       "ua": "протипожежне покривало (кошма)",
+       "pl": "koc gaśniczy",
+       "ro": "pătură antifoc"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "hygiene",
+    "answer": "hygiene"
+   },
+   {
+    "type": "type",
+    "say": "Raw meat goes below cooked food.",
+    "answer": "raw meat goes below cooked food"
+   },
+   {
+    "type": "type",
+    "say": "Plastic never goes overboard.",
+    "answer": "plastic never goes overboard"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell a new messman not to put water on burning oil",
+     "ru": "Скажите новому мессмену не лить воду на горящее масло",
+     "ua": "Скажіть новому месменові не лити воду на палаючу олію",
+     "pl": "Powiedz nowemu messmanowi, żeby nie lał wody na płonący olej",
+     "ro": "Spune-i noului messman să nu toarne apă pe uleiul care arde"
+    },
+    "options": [
+     "You must not put water on burning oil.",
+     "You should water the oil.",
+     "You don't have to put water on burning oil.",
+     "You mustn't to put water."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Forbidden = must not. \"Don't have to\" only means not necessary.",
+     "ru": "Запрет — must not. «Don't have to» значит лишь «не обязательно».",
+     "ua": "Заборона — must not. «Don't have to» означає лише «не обов'язково».",
+     "pl": "Zakaz to must not. „Don't have to” znaczy tylko „nie trzeba”.",
+     "ro": "Interdicție = must not. „Don't have to” înseamnă doar „nu e nevoie”."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell the inspector how often temperatures are recorded",
+     "ru": "Скажите инспектору, как часто записывают температуру",
+     "ua": "Скажіть інспекторові, як часто записують температуру",
+     "pl": "Powiedz inspektorowi, jak często zapisuje się temperatury",
+     "ro": "Spune-i inspectorului cât de des se notează temperaturile"
+    },
+    "options": [
+     "The temperatures record twice a day.",
+     "We are recorded twice a day.",
+     "The temperatures are recorded twice a day.",
+     "Temperatures is recorded twice."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Present Simple passive: are recorded.",
+     "ru": "Пассив в Present Simple: are recorded.",
+     "ua": "Пасив у Present Simple: are recorded.",
+     "pl": "Strona bierna w Present Simple: are recorded.",
+     "ro": "Pasiv la Present Simple: are recorded."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Answer: how do you check that chicken is cooked?",
+     "ru": "Ответьте: как проверить, что курица готова?",
+     "ua": "Відповідайте: як перевірити, що курка готова?",
+     "pl": "Odpowiedz: jak sprawdzasz, że kurczak jest ugotowany?",
+     "ro": "Răspunde: cum verifici că puiul e gătit?"
+    },
+    "options": [
+     "With a probe thermometer: at least seventy-five degrees in the core.",
+     "I taste it.",
+     "After one hour it is always ready.",
+     "I look at the colour."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Only a thermometer shows the core temperature.",
+     "ru": "Только термометр показывает температуру в толще.",
+     "ua": "Лише термометр показує температуру в товщі.",
+     "pl": "Tylko termometr pokazuje temperaturę wewnątrz.",
+     "ro": "Doar termometrul arată temperatura din miez."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Raw meat ___ go below cooked food.",
+    "options": [
+     "must",
+     "shouldn't",
+     "mustn't",
+     "doesn't have to"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A rule: must.",
+     "ru": "Правило — must.",
+     "ua": "Правило — must.",
+     "pl": "Zasada — must.",
+     "ro": "O regulă — must."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Chopping boards are ___ after use.",
+    "options": [
+     "wash",
+     "washes",
+     "washed",
+     "washing"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Passive: are + past participle (washed).",
+     "ru": "Пассив: are + третья форма (washed).",
+     "ua": "Пасив: are + третя форма (washed).",
+     "pl": "Strona bierna: are + trzecia forma (washed).",
+     "ro": "Pasiv: are + forma a treia (washed)."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Use the ___ board for raw fish.",
+    "options": [
+     "red",
+     "white",
+     "green",
+     "blue"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "In the common colour code, blue is raw fish.",
+     "ru": "В распространённом коде синяя — сырая рыба.",
+     "ua": "У поширеному коді синя — сира риба.",
+     "pl": "W popularnym kodzie niebieska to surowe ryby.",
+     "ro": "În codul obișnuit, albastru e pentru pește crud."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Bacteria grow fast in the danger ___, about 5 to 63 degrees.",
+    "options": [
+     "room",
+     "zone",
+     "area",
+     "range"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The danger zone.",
+     "ru": "Опасная зона — danger zone.",
+     "ua": "Небезпечна зона — danger zone.",
+     "pl": "Strefa zagrożenia — danger zone.",
+     "ro": "Zona de pericol — danger zone."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Cover the burning pan with a lid or a fire ___.",
+    "options": [
+     "board",
+     "basin",
+     "label",
+     "blanket"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "A fire blanket smothers the flames.",
+     "ru": "Покрывало (fire blanket) перекрывает доступ воздуха.",
+     "ua": "Покривало (fire blanket) перекриває доступ повітря.",
+     "pl": "Koc gaśniczy odcina dopływ powietrza.",
+     "ro": "Pătura antifoc înăbușă flăcările."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "must not",
+     "you",
+     "water",
+     "put",
+     "on burning oil"
+    ],
+    "answer": "you must not put water on burning oil",
+    "hint": {
+     "en": "You must not put water on burning oil.",
+     "ru": "Нельзя лить воду на горящее масло.",
+     "ua": "Не можна лити воду на палаючу олію.",
+     "pl": "Nie wolno lać wody na płonący olej.",
+     "ro": "Nu ai voie să torni apă pe uleiul care arde."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "are recorded",
+     "the temperatures",
+     "twice a day"
+    ],
+    "answer": "the temperatures are recorded twice a day",
+    "hint": {
+     "en": "The temperatures are recorded twice a day.",
+     "ru": "Температуру записывают два раза в день.",
+     "ua": "Температуру записують двічі на день.",
+     "pl": "Temperatury zapisuje się dwa razy dziennie.",
+     "ro": "Temperaturile sunt notate de două ori pe zi."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "goes",
+     "never",
+     "plastic",
+     "overboard"
+    ],
+    "answer": "plastic never goes overboard",
+    "hint": {
+     "en": "Plastic never goes overboard.",
+     "ru": "Пластик никогда не выбрасывают за борт.",
+     "ua": "Пластик ніколи не викидають за борт.",
+     "pl": "Plastik nigdy nie idzie za burtę.",
+     "ro": "Plasticul nu se aruncă niciodată peste bord."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "How long is a Ship Sanitation Control Certificate valid?",
+    "options": [
+     "Ten years",
+     "Five years",
+     "One month",
+     "Six months"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Under the WHO International Health Regulations: six months.",
+     "ru": "По ММСП ВОЗ — шесть месяцев.",
+     "ua": "За ММСП ВООЗ — шість місяців.",
+     "pl": "Według MPZ WHO — sześć miesięcy.",
+     "ro": "După RSI al OMS — șase luni."
+    }
+   },
+   {
+    "q": "Under MARPOL Annex V, plastics may be discharged overboard:",
+    "options": [
+     "after comminuting",
+     "only at night",
+     "more than 12 miles from land",
+     "never"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Plastics are never discharged into the sea.",
+     "ru": "Пластик в море не сбрасывают никогда.",
+     "ua": "Пластик у море не скидають ніколи.",
+     "pl": "Plastiku nigdy nie zrzuca się do morza.",
+     "ro": "Plasticul nu se deversează niciodată în mare."
+    }
+   },
+   {
+    "q": "Outside special areas, comminuted food waste may go overboard at least ___ from land.",
+    "options": [
+     "200 metres",
+     "3 nautical miles",
+     "50 nautical miles",
+     "1 nautical mile"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "3 nm if comminuted, 12 nm if not; in special areas only comminuted and 12 nm.",
+     "ru": "3 мили, если измельчено, 12 — если нет; в особых районах только измельчённое и 12 миль.",
+     "ua": "3 милі, якщо подрібнено, 12 — якщо ні; в особливих районах лише подрібнене й 12 миль.",
+     "pl": "3 mile, jeśli rozdrobnione, 12, jeśli nie; w obszarach specjalnych tylko rozdrobnione i 12 mil.",
+     "ro": "3 mile dacă e mărunțit, 12 dacă nu; în zone speciale doar mărunțit și 12 mile."
+    }
+   },
+   {
+    "q": "A pan of oil catches fire. You must never use:",
+    "options": [
+     "a fire blanket",
+     "the right extinguisher",
+     "a lid",
+     "water"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Water turns to steam and spreads burning oil.",
+     "ru": "Вода превращается в пар и разбрасывает горящее масло.",
+     "ua": "Вода перетворюється на пару й розкидає палаючу олію.",
+     "pl": "Woda zamienia się w parę i rozrzuca płonący olej.",
+     "ro": "Apa se face abur și împrăștie uleiul aprins."
+    }
+   },
+   {
+    "q": "The danger zone, where bacteria grow fast, is about:",
+    "options": [
+     "5–63 °C",
+     "0–5 °C",
+     "−18–0 °C",
+     "63–100 °C"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Common food-safety guidance: about 5 to 63 °C.",
+     "ru": "Распространённые правила: примерно 5–63 °C.",
+     "ua": "Поширені правила: приблизно 5–63 °C.",
+     "pl": "Popularne zasady: około 5–63 °C.",
+     "ro": "Ghidurile obișnuite: cam 5–63 °C."
+    }
+   },
+   {
+    "q": "In the fridge, raw meat is stored:",
+    "options": [
+     "below cooked food",
+     "in the freezer only",
+     "above cooked food",
+     "with the salad"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "So it cannot drip onto ready food.",
+     "ru": "Чтобы не капало на готовую еду.",
+     "ua": "Щоб не капало на готову їжу.",
+     "pl": "Żeby nie kapało na gotowe jedzenie.",
+     "ro": "Ca să nu picure pe mâncarea gata."
+    }
+   },
+   {
+    "q": "You ___ wear gloves to wash vegetables — it is not necessary.",
+    "options": [
+     "must",
+     "must not",
+     "don't have to",
+     "have to"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Not necessary = don't have to.",
+     "ru": "Не обязательно — don't have to.",
+     "ua": "Не обов'язково — don't have to.",
+     "pl": "Nie trzeba — don't have to.",
+     "ro": "Nu e nevoie — don't have to."
+    }
+   },
+   {
+    "q": "Food waste ___ before it goes overboard.",
+    "options": [
+     "is comminute",
+     "is comminuted",
+     "comminutes",
+     "comminuted"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Present Simple passive.",
+     "ru": "Пассив в Present Simple.",
+     "ua": "Пасив у Present Simple.",
+     "pl": "Strona bierna w Present Simple.",
+     "ro": "Pasiv la Present Simple."
+    }
+   },
+   {
+    "q": "A galley worker has diarrhoea. He should:",
+    "options": [
+     "work with gloves",
+     "wash hands more often and continue",
+     "tell the Master and stop handling food",
+     "work only in the morning"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Sick food handlers must stay away from food.",
+     "ru": "Больной не должен работать с едой.",
+     "ua": "Хворий не повинен працювати з їжею.",
+     "pl": "Chory nie może pracować z jedzeniem.",
+     "ro": "Un bolnav nu trebuie să lucreze cu mâncarea."
+    }
+   },
+   {
+    "q": "How do you clean a chopping board after raw chicken?",
+    "options": [
+     "Detergent, then sanitiser",
+     "Only water",
+     "Nothing until evening",
+     "Only a dry cloth"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Detergent removes dirt and grease; sanitiser kills bacteria.",
+     "ru": "Моющее снимает грязь и жир, дезинфектант убивает бактерии.",
+     "ua": "Мийний засіб знімає бруд і жир, дезінфектант убиває бактерії.",
+     "pl": "Detergent usuwa brud i tłuszcz, środek dezynfekujący zabija bakterie.",
+     "ro": "Detergentul scoate murdăria și grăsimea, dezinfectantul omoară bacteriile."
+    }
+   },
+   {
+    "q": "Where is every garbage disposal recorded?",
+    "options": [
+     "In the cleaning schedule",
+     "In the menu",
+     "In the Garbage Record Book",
+     "On the delivery note"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "MARPOL Annex V requires the Garbage Record Book.",
+     "ru": "MARPOL, Приложение V требует журнал операций с мусором.",
+     "ua": "MARPOL, Додаток V вимагає журнал операцій зі сміттям.",
+     "pl": "MARPOL, załącznik V wymaga Książki zapisów odpadów.",
+     "ro": "MARPOL, Anexa V cere Registrul de gunoi."
+    }
+   },
+   {
+    "q": "Why are cuts covered with a blue plaster?",
+    "options": [
+     "It is easy to see if it falls into food",
+     "It is cheaper",
+     "It heals faster",
+     "The MLC says blue"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Few foods are blue, so a lost plaster is found.",
+     "ru": "Синих продуктов мало, и потерянный пластырь найдут.",
+     "ua": "Синіх продуктів мало, і загублений пластир знайдуть.",
+     "pl": "Mało jedzenia jest niebieskiego, więc zgubiony plaster się znajdzie.",
+     "ro": "Puține alimente sunt albastre, deci un plasture pierdut se găsește."
+    }
+   },
+   {
+    "q": "Hot food waiting to be served should be kept:",
+    "options": [
+     "below 5 °C",
+     "at room temperature",
+     "above 63 °C",
+     "between 20 and 40 °C"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Hot holding: above 63 °C.",
+     "ru": "Горячее хранение — выше 63 °C.",
+     "ua": "Гаряче зберігання — вище 63 °C.",
+     "pl": "Utrzymywanie na ciepło — powyżej 63 °C.",
+     "ro": "Menținerea la cald — peste 63 °C."
+    }
+   },
+   {
+    "q": "The MLC requires the Master's inspections of the galley to be:",
+    "options": [
+     "only by phone",
+     "done by the cook alone",
+     "once a year",
+     "frequent and documented"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "MLC Standard A3.2: frequent, documented inspections.",
+     "ru": "MLC, стандарт A3.2: регулярные проверки с записью.",
+     "ua": "MLC, стандарт A3.2: регулярні перевірки із записом.",
+     "pl": "MLC, norma A3.2: częste, udokumentowane kontrole.",
+     "ro": "MLC, standardul A3.2: inspecții frecvente, documentate."
+    }
+   },
+   {
+    "q": "You see cockroach droppings in the dry store. You should:",
+    "options": [
+     "wait for the inspector",
+     "clean it and say nothing",
+     "close the door",
+     "report it at once"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Pests must be dealt with before they spread.",
+     "ru": "С вредителями нужно разобраться, пока не расплодились.",
+     "ua": "Зі шкідниками треба розібратися, поки не розплодилися.",
+     "pl": "Szkodnikami trzeba się zająć, zanim się rozmnożą.",
+     "ro": "Dăunătorii trebuie tratați înainte să se înmulțească."
+    }
+   }
+  ]
+ }
+}

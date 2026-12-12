@@ -1,0 +1,2180 @@
+{
+ "slug": "medical-emergency",
+ "module": 12,
+ "position": 1,
+ "free": false,
+ "track": "common",
+ "audience": "all",
+ "title": {
+  "en": "Injuries and medical help by radio",
+  "ru": "Травмы и медицинская помощь по радио",
+  "ua": "Травми й медична допомога по радіо",
+  "pl": "Urazy i pomoc medyczna przez radio",
+  "ro": "Răniri și ajutor medical prin radio"
+ },
+ "summary": {
+  "en": "A fall on deck and a call to a radio doctor: first actions, common injuries, who gives medical care on board, radio medical advice, PAN-PAN and a medevac.",
+  "ru": "Падение на палубе и звонок врачу по радио: первые действия, частые травмы, кто оказывает медпомощь на борту, консультация по радио, PAN-PAN и медэвакуация.",
+  "ua": "Падіння на палубі й дзвінок лікареві по радіо: перші дії, часті травми, хто надає медичну допомогу на борту, консультація по радіо, PAN-PAN і медична евакуація.",
+  "pl": "Upadek na pokładzie i rozmowa z lekarzem przez radio: pierwsze działania, częste urazy, kto udziela pomocy na statku, porada przez radio, PAN-PAN i ewakuacja medyczna.",
+  "ro": "O cădere pe punte și un apel către medicul de la radio: primele acțiuni, răniri frecvente, cine acordă îngrijire la bord, consultația prin radio, PAN-PAN și evacuarea medicală."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for injuries and medical help: bleeding, fracture, unconscious, pulse, recovery position, CPR, medevac, PAN-PAN…",
+    "know the first actions, who gives medical care on board, how to treat common injuries, how to call for radio medical advice and prepare a medevac",
+    "follow an injury on deck and a call to a radio doctor by ear",
+    "describe pain and symptoms, and report what happened, what has happened since and what was given"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз о травмах и медпомощи: bleeding, fracture, unconscious, pulse, recovery position, CPR, medevac, PAN-PAN…",
+    "узнаете первые действия, кто оказывает медпомощь на борту, как помочь при частых травмах, как вызвать медконсультацию по радио и подготовить эвакуацию",
+    "поймёте на слух травму на палубе и звонок врачу по радио",
+    "научитесь описывать боль и симптомы и докладывать, что случилось, что произошло с тех пор и что дали"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз про травми й медичну допомогу: bleeding, fracture, unconscious, pulse, recovery position, CPR, medevac, PAN-PAN…",
+    "дізнаєтеся перші дії, хто надає медичну допомогу на борту, як допомогти при частих травмах, як викликати медконсультацію по радіо й підготувати евакуацію",
+    "зрозумієте на слух травму на палубі й дзвінок лікареві по радіо",
+    "навчитеся описувати біль і симптоми й доповідати, що сталося, що відбулося відтоді й що дали"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów o urazach i pomocy medycznej: bleeding, fracture, unconscious, pulse, recovery position, CPR, medevac, PAN-PAN…",
+    "poznasz pierwsze działania, kto udziela pomocy medycznej na statku, jak pomóc przy częstych urazach, jak wezwać poradę medyczną przez radio i przygotować ewakuację",
+    "zrozumiesz ze słuchu uraz na pokładzie i rozmowę z lekarzem przez radio",
+    "nauczysz się opisywać ból i objawy oraz meldować, co się stało, co od tego czasu i co podano"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii despre răniri și ajutor medical: bleeding, fracture, unconscious, pulse, recovery position, CPR, medevac, PAN-PAN…",
+    "aflați primele acțiuni, cine acordă îngrijire medicală la bord, cum ajuți la rănirile frecvente, cum ceri consultație prin radio și pregătești o evacuare",
+    "înțelegeți după ureche o rănire pe punte și un apel către medicul de la radio",
+    "descrieți durerea și simptomele și raportați ce s-a întâmplat, ce s-a petrecut de atunci și ce s-a dat"
+   ]
+  },
+  "words": [
+   {
+    "w": "injury",
+    "ipa": "/ˈɪndʒəri/",
+    "cyr": "и́нджэри",
+    "tr": {
+     "en": "harm to the body; injured — hurt",
+     "ru": "травма; injured — травмированный",
+     "ua": "травма; injured — травмований",
+     "pl": "uraz; injured — ranny",
+     "ro": "rănire; injured — rănit"
+    },
+    "ex": "Man injured on the main deck.",
+    "exTr": {
+     "ru": "Травмирован человек на главной палубе.",
+     "ua": "Травмована людина на головній палубі.",
+     "pl": "Ranny człowiek na pokładzie głównym.",
+     "ro": "Om rănit pe puntea principală."
+    },
+    "forms": [
+     "injury",
+     "injuries",
+     "injured"
+    ]
+   },
+   {
+    "w": "first aid",
+    "ipa": "/ˌfɜːst ˈeɪd/",
+    "cyr": "фё:ст эйд",
+    "tr": {
+     "en": "the first help given to an injured or ill person",
+     "ru": "первая помощь",
+     "ua": "перша допомога",
+     "pl": "pierwsza pomoc",
+     "ro": "prim ajutor"
+    },
+    "ex": "Bring the first aid kit to the main deck.",
+    "exTr": {
+     "ru": "Принесите аптечку первой помощи на главную палубу.",
+     "ua": "Принесіть аптечку першої допомоги на головну палубу.",
+     "pl": "Przynieś apteczkę pierwszej pomocy na pokład główny.",
+     "ro": "Aduceți trusa de prim ajutor pe puntea principală."
+    },
+    "forms": [
+     "aid"
+    ]
+   },
+   {
+    "w": "bleeding",
+    "ipa": "/ˈbliːdɪŋ/",
+    "cyr": "бли́:дин",
+    "tr": {
+     "en": "blood coming out of the body",
+     "ru": "кровотечение",
+     "ua": "кровотеча",
+     "pl": "krwawienie",
+     "ro": "sângerare"
+    },
+    "ex": "Stop the bleeding with pressure.",
+    "exTr": {
+     "ru": "Останови кровотечение давлением.",
+     "ua": "Зупини кровотечу тиском.",
+     "pl": "Zatamuj krwawienie uciskiem.",
+     "ro": "Oprește sângerarea prin apăsare."
+    },
+    "forms": [
+     "bleeding",
+     "bleed",
+     "bleeds",
+     "blood"
+    ]
+   },
+   {
+    "w": "bandage",
+    "ipa": "/ˈbændɪdʒ/",
+    "cyr": "бэ́ндидж",
+    "tr": {
+     "en": "a strip of cloth to cover or press a wound",
+     "ru": "бинт, повязка",
+     "ua": "бинт, пов'язка",
+     "pl": "bandaż",
+     "ro": "bandaj"
+    },
+    "ex": "Press a clean bandage on the cut.",
+    "exTr": {
+     "ru": "Прижми к порезу чистую повязку.",
+     "ua": "Притисни до порізу чисту пов'язку.",
+     "pl": "Przyciśnij czysty bandaż do rany.",
+     "ro": "Apasă un bandaj curat pe tăietură."
+    },
+    "forms": [
+     "bandage",
+     "bandages"
+    ]
+   },
+   {
+    "w": "burn",
+    "ipa": "/bɜːn/",
+    "cyr": "бё:н",
+    "tr": {
+     "en": "an injury from heat, fire, steam or chemicals",
+     "ru": "ожог",
+     "ua": "опік",
+     "pl": "oparzenie",
+     "ro": "arsură"
+    },
+    "ex": "Cool the burn under running water for twenty minutes.",
+    "exTr": {
+     "ru": "Охлаждай ожог под проточной водой двадцать минут.",
+     "ua": "Охолоджуй опік під проточною водою двадцять хвилин.",
+     "pl": "Chłodź oparzenie pod bieżącą wodą przez dwadzieścia minut.",
+     "ro": "Răcește arsura sub apă curgătoare douăzeci de minute."
+    },
+    "forms": [
+     "burn",
+     "burns",
+     "burned",
+     "burnt"
+    ]
+   },
+   {
+    "w": "fracture",
+    "ipa": "/ˈfræktʃə/",
+    "cyr": "фрэ́кчэ",
+    "tr": {
+     "en": "a broken bone",
+     "ru": "перелом",
+     "ua": "перелом",
+     "pl": "złamanie",
+     "ro": "fractură"
+    },
+    "ex": "I think he has a fracture of the left arm.",
+    "exTr": {
+     "ru": "Думаю, у него перелом левой руки.",
+     "ua": "Думаю, у нього перелом лівої руки.",
+     "pl": "Myślę, że ma złamaną lewą rękę.",
+     "ro": "Cred că are o fractură la brațul stâng."
+    },
+    "forms": [
+     "fracture",
+     "fractured",
+     "broken"
+    ]
+   },
+   {
+    "w": "unconscious",
+    "ipa": "/ʌnˈkɒnʃəs/",
+    "cyr": "анко́ншэс",
+    "tr": {
+     "en": "not awake, does not answer; conscious — awake",
+     "ru": "без сознания; conscious — в сознании",
+     "ua": "непритомний; conscious — при свідомості",
+     "pl": "nieprzytomny; conscious — przytomny",
+     "ro": "inconștient; conscious — conștient"
+    },
+    "ex": "If he is unconscious but breathing, put him in the recovery position.",
+    "exTr": {
+     "ru": "Если он без сознания, но дышит, уложи в восстановительное положение.",
+     "ua": "Якщо він непритомний, але дихає, поклади в стабільне положення.",
+     "pl": "Jeśli jest nieprzytomny, ale oddycha, ułóż go w pozycji bocznej.",
+     "ro": "Dacă e inconștient dar respiră, pune-l în poziția laterală de siguranță."
+    },
+    "forms": [
+     "unconscious",
+     "conscious"
+    ]
+   },
+   {
+    "w": "breathing",
+    "ipa": "/ˈbriːðɪŋ/",
+    "cyr": "бри́:зин",
+    "tr": {
+     "en": "taking air in and out",
+     "ru": "дыхание; дышит",
+     "ua": "дихання; дихає",
+     "pl": "oddychanie; oddycha",
+     "ro": "respirație; respiră"
+    },
+    "ex": "He is conscious and breathing.",
+    "exTr": {
+     "ru": "Он в сознании и дышит.",
+     "ua": "Він при свідомості й дихає.",
+     "pl": "Jest przytomny i oddycha.",
+     "ro": "E conștient și respiră."
+    },
+    "forms": [
+     "breathing",
+     "breathe",
+     "breathes"
+    ]
+   },
+   {
+    "w": "pulse",
+    "ipa": "/pʌls/",
+    "cyr": "палс",
+    "tr": {
+     "en": "the heartbeat you feel at the wrist or neck",
+     "ru": "пульс",
+     "ua": "пульс",
+     "pl": "tętno",
+     "ro": "puls"
+    },
+    "ex": "His pulse is ninety-two per minute.",
+    "exTr": {
+     "ru": "Пульс — девяносто два в минуту.",
+     "ua": "Пульс — дев'яносто два за хвилину.",
+     "pl": "Tętno dziewięćdziesiąt dwa na minutę.",
+     "ro": "Pulsul e nouăzeci și doi pe minut."
+    },
+    "forms": [
+     "pulse"
+    ]
+   },
+   {
+    "w": "stretcher",
+    "ipa": "/ˈstretʃə/",
+    "cyr": "стрэ́чэ",
+    "tr": {
+     "en": "a frame for carrying an injured person",
+     "ru": "носилки",
+     "ua": "ноші",
+     "pl": "nosze",
+     "ro": "targă"
+    },
+    "ex": "We'll carry him to the hospital on the stretcher.",
+    "exTr": {
+     "ru": "Отнесём его в лазарет на носилках.",
+     "ua": "Віднесемо його в лазарет на ношах.",
+     "pl": "Zaniesiemy go do szpitalika na noszach.",
+     "ro": "Îl ducem la infirmerie pe targă."
+    },
+    "forms": [
+     "stretcher",
+     "stretchers"
+    ]
+   },
+   {
+    "w": "medical chest",
+    "ipa": "/ˈmedɪkl tʃest/",
+    "cyr": "мэ́дикл чест",
+    "tr": {
+     "en": "the ship's store of medicines and medical equipment",
+     "ru": "судовая аптечка (медицинский шкаф)",
+     "ua": "суднова аптечка (медична шафа)",
+     "pl": "apteczka okrętowa",
+     "ro": "farmacia navei"
+    },
+    "ex": "The medical chest list shows what medicines we have.",
+    "exTr": {
+     "ru": "По списку судовой аптечки видно, какие лекарства есть.",
+     "ua": "За списком суднової аптечки видно, які ліки є.",
+     "pl": "Lista apteczki pokazuje, jakie mamy leki.",
+     "ro": "Lista farmaciei arată ce medicamente avem."
+    },
+    "forms": []
+   },
+   {
+    "w": "medicine",
+    "ipa": "/ˈmedsn/",
+    "cyr": "мэ́дсн",
+    "tr": {
+     "en": "a drug to treat illness or pain",
+     "ru": "лекарство",
+     "ua": "ліки",
+     "pl": "lek",
+     "ro": "medicament"
+    },
+    "ex": "Write down every medicine you give and the time.",
+    "exTr": {
+     "ru": "Записывай каждое лекарство, которое даёшь, и время.",
+     "ua": "Записуй кожні ліки, які даєш, і час.",
+     "pl": "Zapisuj każdy podany lek i godzinę.",
+     "ro": "Notează fiecare medicament dat și ora."
+    },
+    "forms": [
+     "medicine",
+     "medicines",
+     "medication"
+    ]
+   },
+   {
+    "w": "dose",
+    "ipa": "/dəʊs/",
+    "cyr": "доус",
+    "tr": {
+     "en": "how much of a medicine is given at one time",
+     "ru": "доза",
+     "ua": "доза",
+     "pl": "dawka",
+     "ro": "doză"
+    },
+    "ex": "The dose is one gram every six hours.",
+    "exTr": {
+     "ru": "Доза — один грамм каждые шесть часов.",
+     "ua": "Доза — один грам кожні шість годин.",
+     "pl": "Dawka to jeden gram co sześć godzin.",
+     "ro": "Doza e un gram la fiecare șase ore."
+    },
+    "forms": [
+     "dose",
+     "doses"
+    ]
+   },
+   {
+    "w": "symptom",
+    "ipa": "/ˈsɪmptəm/",
+    "cyr": "си́мптэм",
+    "tr": {
+     "en": "a sign of illness: pain, fever, vomiting",
+     "ru": "симптом",
+     "ua": "симптом",
+     "pl": "objaw",
+     "ro": "simptom"
+    },
+    "ex": "Describe his symptoms to the doctor.",
+    "exTr": {
+     "ru": "Опиши врачу его симптомы.",
+     "ua": "Опиши лікареві його симптоми.",
+     "pl": "Opisz lekarzowi jego objawy.",
+     "ro": "Descrie-i doctorului simptomele lui."
+    },
+    "forms": [
+     "symptom",
+     "symptoms"
+    ]
+   },
+   {
+    "w": "pain",
+    "ipa": "/peɪn/",
+    "cyr": "пэйн",
+    "tr": {
+     "en": "the feeling when part of the body hurts",
+     "ru": "боль; hurt — болеть",
+     "ua": "біль; hurt — боліти",
+     "pl": "ból; hurt — boleć",
+     "ro": "durere; hurt — a durea"
+    },
+    "ex": "Where is the pain? — My arm hurts here.",
+    "exTr": {
+     "ru": "Где болит? — Вот здесь болит рука.",
+     "ua": "Де болить? — Ось тут болить рука.",
+     "pl": "Gdzie boli? — Tu boli mnie ręka.",
+     "ro": "Unde te doare? — Mă doare brațul aici."
+    },
+    "forms": [
+     "pain",
+     "painful",
+     "hurt",
+     "hurts"
+    ]
+   },
+   {
+    "w": "fever",
+    "ipa": "/ˈfiːvə/",
+    "cyr": "фи́:вэ",
+    "tr": {
+     "en": "a body temperature higher than normal",
+     "ru": "жар, повышенная температура",
+     "ua": "жар, підвищена температура",
+     "pl": "gorączka",
+     "ro": "febră"
+    },
+    "ex": "He has a fever of thirty-nine degrees.",
+    "exTr": {
+     "ru": "У него температура тридцать девять.",
+     "ua": "У нього температура тридцять дев'ять.",
+     "pl": "Ma gorączkę trzydzieści dziewięć stopni.",
+     "ro": "Are febră de treizeci și nouă de grade."
+    },
+    "forms": [
+     "fever"
+    ]
+   },
+   {
+    "w": "vomit",
+    "ipa": "/ˈvɒmɪt/",
+    "cyr": "во́мит",
+    "tr": {
+     "en": "to bring food up from the stomach; feel sick — want to vomit",
+     "ru": "рвота; рвать; feel sick — тошнит",
+     "ua": "блювання; блювати; feel sick — нудить",
+     "pl": "wymiotować; feel sick — mieć mdłości",
+     "ro": "a vomita; feel sick — a-i fi greață"
+    },
+    "ex": "He has vomited once since the accident.",
+    "exTr": {
+     "ru": "После травмы его один раз вырвало.",
+     "ua": "Після травми його один раз знудило.",
+     "pl": "Od wypadku raz wymiotował.",
+     "ro": "A vomitat o dată de la accident."
+    },
+    "forms": [
+     "vomit",
+     "vomited",
+     "vomiting"
+    ]
+   },
+   {
+    "w": "recovery position",
+    "ipa": "/rɪˈkʌvəri pəˈzɪʃn/",
+    "cyr": "рика́вэри пэзи́шн",
+    "tr": {
+     "en": "on the side, so an unconscious person can breathe",
+     "ru": "восстановительное (устойчивое боковое) положение",
+     "ua": "стабільне (бокове) положення",
+     "pl": "pozycja boczna ustalona",
+     "ro": "poziția laterală de siguranță"
+    },
+    "ex": "Put him in the recovery position and watch his breathing.",
+    "exTr": {
+     "ru": "Уложи его в восстановительное положение и следи за дыханием.",
+     "ua": "Поклади його в стабільне положення й стеж за диханням.",
+     "pl": "Ułóż go w pozycji bocznej i obserwuj oddech.",
+     "ro": "Pune-l în poziția laterală de siguranță și urmărește-i respirația."
+    },
+    "forms": [
+     "recovery"
+    ]
+   },
+   {
+    "w": "CPR",
+    "ipa": "/ˌsiː piː ˈɑː/",
+    "cyr": "си пи а:",
+    "tr": {
+     "en": "chest compressions and rescue breaths when someone is not breathing",
+     "ru": "СЛР — сердечно-лёгочная реанимация",
+     "ua": "СЛР — серцево-легенева реанімація",
+     "pl": "RKO — resuscytacja krążeniowo-oddechowa",
+     "ro": "RCP — resuscitare cardio-pulmonară"
+    },
+    "ex": "He is not breathing. Start CPR.",
+    "exTr": {
+     "ru": "Он не дышит. Начинай СЛР.",
+     "ua": "Він не дихає. Починай СЛР.",
+     "pl": "Nie oddycha. Zacznij RKO.",
+     "ro": "Nu respiră. Începe RCP."
+    },
+    "forms": [
+     "cpr"
+    ]
+   },
+   {
+    "w": "defibrillator",
+    "ipa": "/diːˈfɪbrɪleɪtə/",
+    "cyr": "ди:фи́брилэйтэ",
+    "tr": {
+     "en": "a device that gives the heart an electric shock (AED)",
+     "ru": "дефибриллятор",
+     "ua": "дефібрилятор",
+     "pl": "defibrylator",
+     "ro": "defibrilator"
+    },
+    "ex": "Bring the defibrillator from the hospital.",
+    "exTr": {
+     "ru": "Принеси дефибриллятор из лазарета.",
+     "ua": "Принеси дефібрилятор із лазарету.",
+     "pl": "Przynieś defibrylator ze szpitalika.",
+     "ro": "Adu defibrilatorul de la infirmerie."
+    },
+    "forms": [
+     "defibrillator",
+     "aed"
+    ]
+   },
+   {
+    "w": "radio medical advice",
+    "ipa": "/ˈreɪdiəʊ ˈmedɪkl ədˈvaɪs/",
+    "cyr": "рэ́йдиоу мэ́дикл эдва́йс",
+    "tr": {
+     "en": "a doctor's advice by radio or phone (TMAS), free for ships",
+     "ru": "медицинская консультация по радио (TMAS)",
+     "ua": "медична консультація по радіо (TMAS)",
+     "pl": "porada medyczna przez radio (TMAS)",
+     "ro": "consultație medicală prin radio (TMAS)"
+    },
+    "ex": "I'll call for radio medical advice.",
+    "exTr": {
+     "ru": "Я вызову медицинскую консультацию по радио.",
+     "ua": "Я викличу медичну консультацію по радіо.",
+     "pl": "Wezwę poradę medyczną przez radio.",
+     "ro": "Cer consultație medicală prin radio."
+    },
+    "forms": [
+     "tmas"
+    ]
+   },
+   {
+    "w": "medevac",
+    "ipa": "/ˈmedɪvæk/",
+    "cyr": "мэ́дивэк",
+    "tr": {
+     "en": "taking a patient off the ship by helicopter or boat",
+     "ru": "медицинская эвакуация",
+     "ua": "медична евакуація",
+     "pl": "ewakuacja medyczna",
+     "ro": "evacuare medicală"
+    },
+    "ex": "If he gets worse, we will ask for a medevac.",
+    "exTr": {
+     "ru": "Если ему станет хуже, запросим эвакуацию.",
+     "ua": "Якщо йому стане гірше, запросимо евакуацію.",
+     "pl": "Jeśli mu się pogorszy, poprosimy o ewakuację medyczną.",
+     "ro": "Dacă se înrăutățește, cerem evacuare medicală."
+    },
+    "forms": [
+     "medevac",
+     "evacuation",
+     "evacuate"
+    ]
+   },
+   {
+    "w": "helicopter",
+    "ipa": "/ˈhelɪkɒptə/",
+    "cyr": "хэ́ликоптэ",
+    "tr": {
+     "en": "the aircraft that can lift a patient from the deck",
+     "ru": "вертолёт",
+     "ua": "гелікоптер",
+     "pl": "śmigłowiec",
+     "ro": "elicopter"
+    },
+    "ex": "Clear the deck for the helicopter.",
+    "exTr": {
+     "ru": "Освободите палубу для вертолёта.",
+     "ua": "Звільніть палубу для гелікоптера.",
+     "pl": "Przygotujcie pokład dla śmigłowca.",
+     "ro": "Eliberați puntea pentru elicopter."
+    },
+    "forms": [
+     "helicopter",
+     "helicopters"
+    ]
+   },
+   {
+    "w": "PAN-PAN",
+    "ipa": "/ˌpæn ˈpæn/",
+    "cyr": "пэн пэн",
+    "tr": {
+     "en": "the urgency signal on the radio, used for medical help",
+     "ru": "сигнал срочности (PAN-PAN)",
+     "ua": "сигнал терміновості (PAN-PAN)",
+     "pl": "sygnał pilności (PAN-PAN)",
+     "ro": "semnalul de urgență (PAN-PAN)"
+    },
+    "ex": "PAN-PAN is used for urgent medical help; MAYDAY is for grave and imminent danger.",
+    "exTr": {
+     "ru": "PAN-PAN — для срочной медицинской помощи; MAYDAY — для серьёзной и неминуемой опасности.",
+     "ua": "PAN-PAN — для термінової медичної допомоги; MAYDAY — для серйозної й неминучої небезпеки.",
+     "pl": "PAN-PAN służy do pilnej pomocy medycznej; MAYDAY do poważnego i bezpośredniego zagrożenia.",
+     "ro": "PAN-PAN e pentru ajutor medical urgent; MAYDAY pentru pericol grav și iminent."
+    },
+    "forms": [
+     "pan-pan"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Bridge, Bosun. Man injured on the main deck. Over.",
+    "tr": {
+     "ru": "Мостик, Bosun. Травмирован человек на главной палубе. Приём.",
+     "ua": "Місток, Bosun. Травмована людина на головній палубі. Прийом.",
+     "pl": "Mostek, Bosun. Ranny człowiek na pokładzie głównym. Odbiór.",
+     "ro": "Puntea, Bosun. Om rănit pe puntea principală. Recepție."
+    },
+    "note": {
+     "en": "First say what and where. The bridge sends help and the medical officer at once.",
+     "ru": "Сначала — что и где. Мостик сразу отправит помощь и того, кто отвечает за медпомощь.",
+     "ua": "Спочатку — що й де. Місток одразу надішле допомогу й відповідального за медичну допомогу.",
+     "pl": "Najpierw co i gdzie. Mostek od razu wyśle pomoc i oficera odpowiedzialnego za opiekę medyczną.",
+     "ro": "Întâi ce și unde. Puntea trimite imediat ajutor și ofițerul responsabil de îngrijirea medicală."
+    }
+   },
+   {
+    "en": "Is he conscious? Is he breathing?",
+    "tr": {
+     "ru": "Он в сознании? Дышит?",
+     "ua": "Він при свідомості? Дихає?",
+     "pl": "Czy jest przytomny? Czy oddycha?",
+     "ro": "E conștient? Respiră?"
+    }
+   },
+   {
+    "en": "Don't move him if his neck or back hurts.",
+    "tr": {
+     "ru": "Не двигайте его, если болит шея или спина.",
+     "ua": "Не рухайте його, якщо болить шия чи спина.",
+     "pl": "Nie ruszaj go, jeśli boli go szyja lub plecy.",
+     "ro": "Nu-l mișca dacă îl doare gâtul sau spatele."
+    }
+   },
+   {
+    "en": "Put pressure on the cut with a clean bandage.",
+    "tr": {
+     "ru": "Прижми порез чистой повязкой.",
+     "ua": "Притисни поріз чистою пов'язкою.",
+     "pl": "Uciśnij ranę czystym bandażem.",
+     "ro": "Apasă tăietura cu un bandaj curat."
+    }
+   },
+   {
+    "en": "Keep him warm and still.",
+    "tr": {
+     "ru": "Держи его в тепле и не давай двигаться.",
+     "ua": "Тримай його в теплі й не давай рухатися.",
+     "pl": "Trzymaj go w cieple i nieruchomo.",
+     "ro": "Ține-l la căldură și nemișcat."
+    }
+   },
+   {
+    "en": "Where does it hurt?",
+    "tr": {
+     "ru": "Где болит?",
+     "ua": "Де болить?",
+     "pl": "Gdzie boli?",
+     "ro": "Unde te doare?"
+    }
+   },
+   {
+    "en": "Can you move your fingers?",
+    "tr": {
+     "ru": "Можешь пошевелить пальцами?",
+     "ua": "Можеш поворушити пальцями?",
+     "pl": "Możesz poruszać palcami?",
+     "ro": "Poți să miști degetele?"
+    }
+   },
+   {
+    "en": "I feel sick and dizzy.",
+    "tr": {
+     "ru": "Меня тошнит и кружится голова.",
+     "ua": "Мене нудить і паморочиться в голові.",
+     "pl": "Mam mdłości i zawroty głowy.",
+     "ro": "Mi-e greață și amețesc."
+    }
+   },
+   {
+    "en": "I'll call for radio medical advice.",
+    "tr": {
+     "ru": "Я вызову медицинскую консультацию по радио.",
+     "ua": "Я викличу медичну консультацію по радіо.",
+     "pl": "Wezwę poradę medyczną przez radio.",
+     "ro": "Cer consultație medicală prin radio."
+    }
+   },
+   {
+    "en": "The patient is a thirty-two-year-old man.",
+    "tr": {
+     "ru": "Пациент — мужчина тридцати двух лет.",
+     "ua": "Пацієнт — чоловік тридцяти двох років.",
+     "pl": "Pacjent to mężczyzna w wieku trzydziestu dwóch lat.",
+     "ro": "Pacientul e un bărbat de treizeci și doi de ani."
+    },
+    "note": {
+     "en": "The doctor's first facts: age and sex, then what happened, then the symptoms and figures.",
+     "ru": "Первое, что нужно врачу: возраст и пол, затем что случилось, затем симптомы и цифры.",
+     "ua": "Перше, що потрібно лікареві: вік і стать, потім що сталося, потім симптоми й цифри.",
+     "pl": "Pierwsze fakty dla lekarza: wiek i płeć, potem co się stało, potem objawy i liczby.",
+     "ro": "Primele date pentru doctor: vârsta și sexul, apoi ce s-a întâmplat, apoi simptomele și cifrele."
+    }
+   },
+   {
+    "en": "His pulse is ninety-two and he is breathing eighteen times a minute.",
+    "tr": {
+     "ru": "Пульс девяносто два, дыхание восемнадцать в минуту.",
+     "ua": "Пульс дев'яносто два, дихання вісімнадцять за хвилину.",
+     "pl": "Tętno dziewięćdziesiąt dwa, oddech osiemnaście na minutę.",
+     "ro": "Pulsul e nouăzeci și doi și respiră de optsprezece ori pe minut."
+    }
+   },
+   {
+    "en": "He was given one gram of paracetamol at eleven hundred.",
+    "tr": {
+     "ru": "В 11:00 ему дали один грамм парацетамола.",
+     "ua": "Об 11:00 йому дали один грам парацетамолу.",
+     "pl": "O 11:00 podano mu jeden gram paracetamolu.",
+     "ro": "La 11:00 i s-a dat un gram de paracetamol."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Medical emergencies on board: first actions and getting help",
+    "ru": "Медицинские ситуации на борту: первые действия и где взять помощь",
+    "ua": "Медичні ситуації на борту: перші дії і де взяти допомогу",
+    "pl": "Nagłe przypadki medyczne na statku: pierwsze działania i pomoc",
+    "ro": "Urgențele medicale la bord: primele acțiuni și ajutorul"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "The first minutes",
+      "ru": "Первые минуты",
+      "ua": "Перші хвилини",
+      "pl": "Pierwsze minuty",
+      "ro": "Primele minute"
+     },
+     "body": {
+      "en": "Check in this order:\n• **Danger** — is it safe for you? Never enter an enclosed space or touch someone on a live cable to help: you become the second casualty.\n• **Response** — talk to the person: are they **conscious**?\n• **Call for help** — the bridge, by radio or alarm: what happened and where.\n• **Airway and breathing** — open the airway, look, listen and feel for **breathing** for up to ten seconds.\n• Not breathing: start **CPR** — 30 chest compressions, 2 breaths — and send for the **defibrillator**.\n• **Unconscious but breathing**: put them in the **recovery position** and keep watching.\n• **Severe bleeding**: press hard on the wound with a clean **bandage**.",
+      "ru": "Проверяйте в таком порядке:\n• **Опасность** — безопасно ли вам? Никогда не входите в замкнутое помещение и не трогайте человека под напряжением, чтобы помочь: станете вторым пострадавшим.\n• **Реакция** — заговорите с человеком: он **в сознании**?\n• **Позовите помощь** — мостик, по рации или тревогой: что случилось и где.\n• **Дыхательные пути и дыхание** — откройте дыхательные пути, смотрите, слушайте и чувствуйте **дыхание** до десяти секунд.\n• Не дышит — начинайте **СЛР**: 30 нажатий на грудь, 2 вдоха — и пошлите за **дефибриллятором**.\n• **Без сознания, но дышит** — **восстановительное положение** и наблюдение.\n• **Сильное кровотечение** — сильно прижмите рану чистой **повязкой**.",
+      "ua": "Перевіряйте в такому порядку:\n• **Небезпека** — чи безпечно вам? Ніколи не входьте в замкнений простір і не торкайтеся людини під напругою, щоб допомогти: станете другим потерпілим.\n• **Реакція** — заговоріть із людиною: вона **при свідомості**?\n• **Покличте допомогу** — місток, по рації чи тривогою: що сталося й де.\n• **Дихальні шляхи й дихання** — відкрийте дихальні шляхи, дивіться, слухайте й відчувайте **дихання** до десяти секунд.\n• Не дихає — починайте **СЛР**: 30 натискань на груди, 2 вдихи — і пошліть по **дефібрилятор**.\n• **Непритомний, але дихає** — **стабільне положення** й спостереження.\n• **Сильна кровотеча** — сильно притисніть рану чистою **пов'язкою**.",
+      "pl": "Sprawdzaj w tej kolejności:\n• **Niebezpieczeństwo** — czy jest bezpiecznie dla ciebie? Nigdy nie wchodź do przestrzeni zamkniętej ani nie dotykaj osoby pod napięciem, żeby pomóc: staniesz się drugą ofiarą.\n• **Reakcja** — mów do poszkodowanego: czy jest **przytomny**?\n• **Wezwij pomoc** — mostek, przez radio lub alarm: co się stało i gdzie.\n• **Drogi oddechowe i oddech** — udrożnij drogi oddechowe, patrz, słuchaj i wyczuwaj **oddech** do dziesięciu sekund.\n• Nie oddycha — zacznij **RKO**: 30 uciśnięć klatki, 2 oddechy — i poślij po **defibrylator**.\n• **Nieprzytomny, ale oddycha** — **pozycja boczna** i obserwacja.\n• **Silne krwawienie** — mocno uciśnij ranę czystym **bandażem**.",
+      "ro": "Verifică în această ordine:\n• **Pericolul** — e sigur pentru tine? Nu intra niciodată într-un spațiu închis și nu atinge pe cineva aflat sub tensiune ca să ajuți: devii a doua victimă.\n• **Reacția** — vorbește cu persoana: e **conștientă**?\n• **Cheamă ajutor** — puntea, prin stație sau alarmă: ce s-a întâmplat și unde.\n• **Căile respiratorii și respirația** — deschide căile respiratorii, privește, ascultă și simte **respirația** până la zece secunde.\n• Nu respiră — începe **RCP**: 30 de compresii toracice, 2 respirații — și trimite după **defibrilator**.\n• **Inconștient dar respiră** — **poziția laterală de siguranță** și supraveghere.\n• **Sângerare puternică** — apasă tare rana cu un **bandaj** curat."
+     },
+     "tip": {
+      "en": "Take a first aid course seriously: on a ship there is no ambulance coming in ten minutes.",
+      "ru": "Относитесь к курсу первой помощи серьёзно: на судне скорая не приедет через десять минут.",
+      "ua": "Ставтеся до курсу першої допомоги серйозно: на судні швидка не приїде за десять хвилин.",
+      "pl": "Traktuj kurs pierwszej pomocy poważnie: na statku karetka nie przyjedzie za dziesięć minut.",
+      "ro": "Ia cursul de prim ajutor în serios: pe navă nu vine nicio ambulanță în zece minute."
+     }
+    },
+    {
+     "h": {
+      "en": "Who gives medical care on board",
+      "ru": "Кто оказывает медпомощь на борту",
+      "ua": "Хто надає медичну допомогу на борту",
+      "pl": "Kto udziela pomocy medycznej na statku",
+      "ro": "Cine acordă îngrijire medicală la bord"
+     },
+     "body": {
+      "en": "Most ships carry no doctor. Under **STCW** (section A-VI/4) some officers hold **medical first aid** or **medical care** certificates; one of them — often the Second Officer, the Chief Officer or the Master — is in charge of medical care.\n\nThe **MLC** (Regulation 4.1) requires a **medical chest**, medical equipment and a **medical guide** on board — usually the WHO **International Medical Guide for Ships** — and access to **radio medical advice** at any time, free of charge.\n\nKnow who your ship's medical officer is, where the hospital and the stretcher are, and where the first aid kits hang.",
+      "ru": "На большинстве судов врача нет. По **ПДНВ** (раздел A-VI/4) у части офицеров есть свидетельства по **первой медицинской помощи** или **медицинскому уходу**; один из них — часто Second Officer, Chief Officer или Master — отвечает за медпомощь.\n\n**MLC** (правило 4.1) требует на борту **судовую аптечку**, медицинское оборудование и **медицинское руководство** — обычно **Международное медицинское руководство для судов** ВОЗ — и доступ к **медицинской консультации по радио** в любое время бесплатно.\n\nЗнайте, кто на вашем судне отвечает за медпомощь, где лазарет и носилки и где висят аптечки первой помощи.",
+      "ua": "На більшості суден лікаря немає. За **ПДНВ** (розділ A-VI/4) частина офіцерів має свідоцтва з **першої медичної допомоги** чи **медичного догляду**; один із них — часто Second Officer, Chief Officer або Master — відповідає за медичну допомогу.\n\n**MLC** (правило 4.1) вимагає на борту **суднову аптечку**, медичне обладнання й **медичний посібник** — зазвичай **Міжнародний медичний посібник для суден** ВООЗ — і доступ до **медичної консультації по радіо** будь-коли безкоштовно.\n\nЗнайте, хто на вашому судні відповідає за медичну допомогу, де лазарет і ноші та де висять аптечки першої допомоги.",
+      "pl": "Większość statków nie ma lekarza. Według **STCW** (sekcja A-VI/4) część oficerów ma świadectwa z **pierwszej pomocy medycznej** lub **opieki medycznej**; jeden z nich — często Second Officer, Chief Officer lub Master — odpowiada za opiekę medyczną.\n\n**MLC** (prawidło 4.1) wymaga na statku **apteczki okrętowej**, sprzętu medycznego i **poradnika medycznego** — zwykle **Międzynarodowego poradnika medycznego dla statków** WHO — oraz dostępu do **porady medycznej przez radio** o każdej porze, bezpłatnie.\n\nWiedz, kto na twoim statku odpowiada za opiekę medyczną, gdzie jest szpitalik i nosze i gdzie wiszą apteczki.",
+      "ro": "Majoritatea navelor nu au medic. După **STCW** (secțiunea A-VI/4) unii ofițeri au certificate de **prim ajutor medical** sau de **îngrijire medicală**; unul dintre ei — des Second Officer, Chief Officer sau Master-ul — răspunde de îngrijirea medicală.\n\n**MLC** (regula 4.1) cere la bord o **farmacie a navei**, echipament medical și un **ghid medical** — de obicei **Ghidul medical internațional pentru nave** al OMS — și acces la **consultație medicală prin radio** oricând, gratuit.\n\nSă știi cine e ofițerul medical al navei, unde sunt infirmeria și targa și unde stau trusele de prim ajutor."
+     }
+    },
+    {
+     "h": {
+      "en": "Common injuries",
+      "ru": "Частые травмы",
+      "ua": "Часті травми",
+      "pl": "Częste urazy",
+      "ro": "Rănirile frecvente"
+     },
+     "body": {
+      "en": "• **Bleeding**: firm pressure with a clean **bandage**; raise the limb if possible.\n• **Burns**: cool under cool running water for **20 minutes**; cover loosely with clean film or a dressing; no creams, no ice.\n• **Fracture**: do not straighten it; support and immobilise it with a splint; check the fingers or toes still move and feel.\n• **Head injury**: watch for drowsiness, confusion, **vomiting** or a headache that gets worse — these are danger signs.\n• **Back or neck pain after a fall**: do not move the person unless they are in danger.\n• **Chemicals in the eye**: rinse with clean water for at least 15 minutes.",
+      "ru": "• **Кровотечение**: плотное давление чистой **повязкой**; если можно, поднимите конечность.\n• **Ожоги**: охлаждайте под прохладной проточной водой **20 минут**; накройте свободно чистой плёнкой или повязкой; без кремов и льда.\n• **Перелом**: не выпрямляйте; зафиксируйте шиной; проверьте, двигаются ли и чувствуют ли пальцы.\n• **Травма головы**: следите за сонливостью, спутанностью, **рвотой**, усиливающейся головной болью — это опасные признаки.\n• **Боль в спине или шее после падения**: не двигайте человека, если ему ничто не угрожает.\n• **Химикаты в глазу**: промывайте чистой водой минимум 15 минут.",
+      "ua": "• **Кровотеча**: щільний тиск чистою **пов'язкою**; якщо можна, підніміть кінцівку.\n• **Опіки**: охолоджуйте під прохолодною проточною водою **20 хвилин**; накрийте вільно чистою плівкою чи пов'язкою; без кремів і льоду.\n• **Перелом**: не випрямляйте; зафіксуйте шиною; перевірте, чи рухаються й відчувають пальці.\n• **Травма голови**: стежте за сонливістю, сплутаністю, **блюванням**, посиленням головного болю — це небезпечні ознаки.\n• **Біль у спині чи шиї після падіння**: не рухайте людину, якщо їй ніщо не загрожує.\n• **Хімікати в оці**: промивайте чистою водою щонайменше 15 хвилин.",
+      "pl": "• **Krwawienie**: mocny ucisk czystym **bandażem**; jeśli można, unieś kończynę.\n• **Oparzenia**: chłodź chłodną bieżącą wodą przez **20 minut**; przykryj luźno czystą folią lub opatrunkiem; bez kremów i lodu.\n• **Złamanie**: nie prostuj; podeprzyj i unieruchom szyną; sprawdź, czy palce się ruszają i czują.\n• **Uraz głowy**: obserwuj senność, splątanie, **wymioty** lub narastający ból głowy — to groźne objawy.\n• **Ból pleców lub szyi po upadku**: nie ruszaj poszkodowanego, chyba że grozi mu niebezpieczeństwo.\n• **Chemikalia w oku**: płucz czystą wodą co najmniej 15 minut.",
+      "ro": "• **Sângerare**: apăsare fermă cu un **bandaj** curat; ridică membrul dacă se poate.\n• **Arsuri**: răcește sub apă rece curgătoare **20 de minute**; acoperă lejer cu folie curată sau un pansament; fără creme, fără gheață.\n• **Fractură**: nu o îndrepta; susține și imobilizează cu o atelă; verifică dacă degetele se mișcă și simt.\n• **Rănire la cap**: urmărește somnolența, confuzia, **vărsăturile** sau o durere de cap care se agravează — sunt semne de pericol.\n• **Durere de spate sau de gât după o cădere**: nu muta persoana decât dacă e în pericol.\n• **Chimicale în ochi**: clătește cu apă curată cel puțin 15 minute."
+     }
+    },
+    {
+     "h": {
+      "en": "Radio medical advice (TMAS)",
+      "ru": "Медицинская консультация по радио (TMAS)",
+      "ua": "Медична консультація по радіо (TMAS)",
+      "pl": "Porada medyczna przez radio (TMAS)",
+      "ro": "Consultația medicală prin radio (TMAS)"
+     },
+     "body": {
+      "en": "Doctors at **Telemedical Assistance Services** (TMAS) — for example CIRM in Rome — give ships advice free, day and night. You reach them directly or through the nearest rescue centre (MRCC).\n\nBefore you call, have ready:\n• the ship's name, call sign, **position**, course, speed and the ETA at the nearest port\n• the patient: **age**, sex, rank, any illness or **allergy** they already have\n• what happened and when; the **symptoms**\n• the figures: **pulse**, breathing rate, **temperature**, blood pressure, level of consciousness\n• what you have done and every **medicine** given, with the **dose** and the time\n\nWrite the doctor's advice down and read it back.",
+      "ru": "Врачи служб **телемедицинской помощи** (TMAS) — например, CIRM в Риме — консультируют суда бесплатно, круглосуточно. Связываются с ними напрямую или через ближайший спасательный центр (MRCC).\n\nДо звонка подготовьте:\n• название судна, позывной, **координаты**, курс, скорость и время прихода в ближайший порт\n• пациента: **возраст**, пол, должность, имеющиеся болезни или **аллергии**\n• что и когда случилось; **симптомы**\n• цифры: **пульс**, частота дыхания, **температура**, давление, уровень сознания\n• что вы сделали и каждое **лекарство** — с **дозой** и временем\n\nЗапишите совет врача и повторите его вслух.",
+      "ua": "Лікарі служб **телемедичної допомоги** (TMAS) — наприклад, CIRM у Римі — консультують судна безкоштовно, цілодобово. Зв'язуються з ними напряму чи через найближчий рятувальний центр (MRCC).\n\nДо дзвінка підготуйте:\n• назву судна, позивний, **координати**, курс, швидкість і час приходу в найближчий порт\n• пацієнта: **вік**, стать, посаду, наявні хвороби чи **алергії**\n• що й коли сталося; **симптоми**\n• цифри: **пульс**, частота дихання, **температура**, тиск, рівень свідомості\n• що ви зробили й кожні **ліки** — з **дозою** й часом\n\nЗапишіть пораду лікаря й повторіть її вголос.",
+      "pl": "Lekarze służb **pomocy telemedycznej** (TMAS) — np. CIRM w Rzymie — doradzają statkom bezpłatnie, całą dobę. Łączy się z nimi bezpośrednio lub przez najbliższe centrum ratownictwa (MRCC).\n\nPrzed rozmową przygotuj:\n• nazwę statku, sygnał wywoławczy, **pozycję**, kurs, prędkość i ETA do najbliższego portu\n• pacjenta: **wiek**, płeć, stanowisko, choroby lub **alergie**\n• co i kiedy się stało; **objawy**\n• liczby: **tętno**, częstość oddechu, **temperaturę**, ciśnienie, stan przytomności\n• co zrobiłeś i każdy podany **lek** — z **dawką** i godziną\n\nZapisz radę lekarza i powtórz ją na głos.",
+      "ro": "Medicii **serviciilor de asistență telemedicală** (TMAS) — de exemplu CIRM la Roma — sfătuiesc navele gratuit, zi și noapte. Îi contactezi direct sau prin cel mai apropiat centru de salvare (MRCC).\n\nÎnainte de apel pregătește:\n• numele navei, indicativul, **poziția**, drumul, viteza și ETA în cel mai apropiat port\n• pacientul: **vârsta**, sexul, funcția, boli sau **alergii** existente\n• ce s-a întâmplat și când; **simptomele**\n• cifrele: **pulsul**, frecvența respirației, **temperatura**, tensiunea, starea de conștiență\n• ce ai făcut și fiecare **medicament** dat — cu **doza** și ora\n\nNotează sfatul doctorului și repetă-l cu voce tare."
+     },
+     "tip": {
+      "en": "Fill in the medical form from the medical guide before the call — it puts the facts in the order the doctor asks for them.",
+      "ru": "Перед звонком заполните медицинский бланк из руководства — в нём факты стоят в том порядке, в котором спросит врач.",
+      "ua": "Перед дзвінком заповніть медичний бланк із посібника — у ньому факти стоять у тому порядку, в якому спитає лікар.",
+      "pl": "Przed rozmową wypełnij formularz z poradnika medycznego — fakty są w nim w kolejności pytań lekarza.",
+      "ro": "Înainte de apel completează formularul medical din ghid — pune faptele în ordinea în care întreabă doctorul."
+     }
+    },
+    {
+     "h": {
+      "en": "When the patient must leave the ship",
+      "ru": "Когда пациента нужно эвакуировать",
+      "ua": "Коли пацієнта треба евакуювати",
+      "pl": "Kiedy pacjent musi opuścić statek",
+      "ro": "Când pacientul trebuie să părăsească nava"
+     },
+     "body": {
+      "en": "If the doctor advises it, the rescue centre arranges a **medevac** — by **helicopter**, by boat, or by the ship changing course to a port.\n• On the radio, urgent medical help is called with **PAN-PAN** (urgency). **MAYDAY** is only for grave and imminent danger.\n• For a helicopter: clear and secure the winching area, take down aerials and loose items, follow the course and speed the pilot asks for.\n• Let the helicopter's winch hook touch the deck before anyone holds it — it carries a static charge.\n• Send the patient's passport, seaman's book, a written medical summary and the medicines given.",
+      "ru": "Если врач рекомендует, спасательный центр организует **медэвакуацию** — **вертолётом**, катером или изменив курс судна к порту.\n• По радио срочную медпомощь вызывают сигналом **PAN-PAN** (срочность). **MAYDAY** — только для серьёзной и неминуемой опасности.\n• Для вертолёта: освободите и закрепите площадку для подъёма, снимите антенны и незакреплённые предметы, держите курс и скорость, которые попросит пилот.\n• Дайте крюку вертолётной лебёдки коснуться палубы, прежде чем кто-то возьмётся за него, — на нём статический заряд.\n• Отправьте паспорт пациента, мореходную книжку, письменную медицинскую справку и данные о лекарствах.",
+      "ua": "Якщо лікар радить, рятувальний центр організовує **медичну евакуацію** — **гелікоптером**, катером або змінивши курс судна до порту.\n• По радіо термінову медичну допомогу викликають сигналом **PAN-PAN** (терміновість). **MAYDAY** — лише для серйозної й неминучої небезпеки.\n• Для гелікоптера: звільніть і закріпіть майданчик для підйому, зніміть антени й незакріплені предмети, тримайте курс і швидкість, які попросить пілот.\n• Дайте гаку лебідки гелікоптера торкнутися палуби, перш ніж хтось візьметься за нього, — на ньому статичний заряд.\n• Надішліть паспорт пацієнта, послужну книжку, письмову медичну довідку й дані про ліки.",
+      "pl": "Jeśli lekarz tak zaleci, centrum ratownictwa organizuje **ewakuację medyczną** — **śmigłowcem**, łodzią lub zmianą kursu statku do portu.\n• Przez radio pilną pomoc medyczną wzywa się sygnałem **PAN-PAN** (pilność). **MAYDAY** tylko przy poważnym i bezpośrednim zagrożeniu.\n• Dla śmigłowca: oczyść i zabezpiecz miejsce podejmowania, zdejmij anteny i luźne przedmioty, trzymaj kurs i prędkość, o które poprosi pilot.\n• Pozwól, by hak wyciągarki śmigłowca dotknął pokładu, zanim ktoś go chwyci — ma ładunek elektrostatyczny.\n• Wyślij paszport pacjenta, książeczkę żeglarską, pisemne podsumowanie medyczne i informację o lekach.",
+      "ro": "Dacă doctorul o recomandă, centrul de salvare organizează o **evacuare medicală** — cu **elicopterul**, cu o barcă sau schimbând drumul navei spre un port.\n• La radio, ajutorul medical urgent se cere cu **PAN-PAN** (urgență). **MAYDAY** e doar pentru pericol grav și iminent.\n• Pentru elicopter: eliberează și asigură zona de ridicare, strânge antenele și obiectele libere, ține drumul și viteza cerute de pilot.\n• Lasă cârligul troliului elicopterului să atingă puntea înainte ca cineva să-l apuce — are sarcină electrostatică.\n• Trimite pașaportul pacientului, carnetul de marinar, un rezumat medical scris și medicamentele date."
+     }
+    },
+    {
+     "h": {
+      "en": "Records and privacy",
+      "ru": "Записи и врачебная тайна",
+      "ua": "Записи й лікарська таємниця",
+      "pl": "Dokumentacja i poufność",
+      "ro": "Evidența și confidențialitatea"
+     },
+     "body": {
+      "en": "• Write everything in the **medical log**: the time of the accident, the **symptoms**, what you did, every **medicine** with **dose** and time, and the doctor's advice.\n• The MLC gives a standard **medical report form** for exchanging information between the ship and doctors ashore.\n• Medical information is **confidential**: share it only with the people who need it to treat the patient.\n• Report the accident under the company's safety system — near misses too. That is how the next one is prevented.",
+      "ru": "• Записывайте всё в **медицинский журнал**: время травмы, **симптомы**, что сделали, каждое **лекарство** с **дозой** и временем, советы врача.\n• В MLC есть стандартный **бланк медицинского отчёта** для обмена информацией между судном и врачами на берегу.\n• Медицинская информация **конфиденциальна**: делитесь ею только с теми, кому она нужна для лечения.\n• Сообщайте о несчастном случае по системе безопасности компании — и о том, что едва не случилось, тоже. Так предотвращают следующий.",
+      "ua": "• Записуйте все в **медичний журнал**: час травми, **симптоми**, що зробили, кожні **ліки** з **дозою** й часом, поради лікаря.\n• У MLC є стандартний **бланк медичного звіту** для обміну інформацією між судном і лікарями на березі.\n• Медична інформація **конфіденційна**: діліться нею лише з тими, кому вона потрібна для лікування.\n• Повідомляйте про нещасний випадок за системою безпеки компанії — і про те, що мало не сталося, теж. Так запобігають наступному.",
+      "pl": "• Zapisuj wszystko w **dzienniku medycznym**: godzinę wypadku, **objawy**, co zrobiłeś, każdy **lek** z **dawką** i godziną oraz radę lekarza.\n• MLC przewiduje standardowy **formularz raportu medycznego** do wymiany informacji między statkiem a lekarzami na lądzie.\n• Informacje medyczne są **poufne**: dziel się nimi tylko z tymi, którym są potrzebne do leczenia.\n• Zgłaszaj wypadek w systemie bezpieczeństwa armatora — także zdarzenia, które o mało nie były wypadkiem. Tak zapobiega się następnym.",
+      "ro": "• Notează totul în **jurnalul medical**: ora accidentului, **simptomele**, ce ai făcut, fiecare **medicament** cu **doza** și ora și sfatul doctorului.\n• MLC oferă un **formular standard de raport medical** pentru schimbul de informații între navă și medicii de la uscat.\n• Informațiile medicale sunt **confidențiale**: le împarți doar cu cei care au nevoie de ele pentru tratament.\n• Raportează accidentul în sistemul de siguranță al companiei — și incidentele evitate la limită. Așa se previne următorul."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "A fall on deck",
+    "ru": "Падение на палубе",
+    "ua": "Падіння на палубі",
+    "pl": "Upadek na pokładzie",
+    "ro": "O cădere pe punte"
+   },
+   "scene": {
+    "en": "Andrei falls from a ladder on deck. The Bosun reports to the bridge, and the Second Officer — the medical officer — gives first instructions and comes with the stretcher.",
+    "ru": "Андрей падает с трапа на палубе. Bosun докладывает на мостик, а Second Officer — ответственный за медпомощь — даёт первые указания и идёт с носилками.",
+    "ua": "Андрій падає з трапа на палубі. Bosun доповідає на місток, а Second Officer — відповідальний за медичну допомогу — дає перші вказівки й іде з ношами.",
+    "pl": "Andrei spada z drabiny na pokładzie. Bosun melduje na mostek, a Second Officer — odpowiedzialny za opiekę medyczną — daje pierwsze polecenia i idzie z noszami.",
+    "ro": "Andrei cade de pe o scară pe punte. Bosun-ul raportează pe punte, iar Second Officer — ofițerul medical — dă primele instrucțiuni și vine cu targa."
+   },
+   "lines": [
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Bridge, Bosun. Man injured on the main deck, forward of hatch three. Over."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Bosun, bridge. What happened? Is he conscious? Over."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Andrei fell from a ladder, about two metres. He is conscious and breathing, but his left arm hurts badly. I think it's broken. His head is bleeding a little. Over."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Don't move him if his neck or back hurts. Ask him. Over."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "He says his back is OK. Only the arm, and a small cut on his head. Over."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Put pressure on the cut with a clean bandage. Keep him warm and still. I'm coming with the first aid kit and the stretcher. Over."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Pressure on the cut, keep him warm and still. Over."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Andrei, I'm the Second Officer. Can you move your fingers?"
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Yes, but it hurts here, above the wrist."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "OK. I'll put a splint on your arm. Then we'll carry you to the hospital on the stretcher. Did you hit your head?"
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Yes, on the hatch coaming. And now I feel sick."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Feeling sick after a blow to the head is important. I'll call for radio medical advice."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Мостик, Bosun. Травмирован человек на главной палубе, перед третьим трюмом. Приём.",
+     "ua": "Місток, Bosun. Травмована людина на головній палубі, перед третім трюмом. Прийом.",
+     "pl": "Mostek, Bosun. Ranny człowiek na pokładzie głównym, przed ładownią numer trzy. Odbiór.",
+     "ro": "Puntea, Bosun. Om rănit pe puntea principală, în fața magaziei trei. Recepție."
+    },
+    {
+     "ru": "Bosun, мостик. Что случилось? Он в сознании? Приём.",
+     "ua": "Bosun, місток. Що сталося? Він при свідомості? Прийом.",
+     "pl": "Bosun, mostek. Co się stało? Czy jest przytomny? Odbiór.",
+     "ro": "Bosun, puntea. Ce s-a întâmplat? E conștient? Recepție."
+    },
+    {
+     "ru": "Андрей упал с трапа, примерно с двух метров. В сознании и дышит, но сильно болит левая рука. Думаю, сломана. Голова немного кровоточит. Приём.",
+     "ua": "Андрій упав із трапа, приблизно з двох метрів. При свідомості й дихає, але сильно болить ліва рука. Думаю, зламана. Голова трохи кровоточить. Прийом.",
+     "pl": "Andrei spadł z drabiny, z około dwóch metrów. Jest przytomny i oddycha, ale bardzo boli go lewa ręka. Chyba złamana. Głowa trochę krwawi. Odbiór.",
+     "ro": "Andrei a căzut de pe o scară, de la vreo doi metri. E conștient și respiră, dar îl doare tare brațul stâng. Cred că e rupt. Capul îi sângerează puțin. Recepție."
+    },
+    {
+     "ru": "Не двигайте его, если болит шея или спина. Спросите его. Приём.",
+     "ua": "Не рухайте його, якщо болить шия чи спина. Спитайте його. Прийом.",
+     "pl": "Nie ruszajcie go, jeśli boli go szyja lub plecy. Zapytajcie go. Odbiór.",
+     "ro": "Nu-l mișcați dacă îl doare gâtul sau spatele. Întrebați-l. Recepție."
+    },
+    {
+     "ru": "Говорит, спина в порядке. Только рука и небольшой порез на голове. Приём.",
+     "ua": "Каже, спина в порядку. Тільки рука й невеликий поріз на голові. Прийом.",
+     "pl": "Mówi, że plecy są w porządku. Tylko ręka i małe rozcięcie na głowie. Odbiór.",
+     "ro": "Spune că spatele e bine. Doar brațul și o tăietură mică la cap. Recepție."
+    },
+    {
+     "ru": "Прижмите порез чистой повязкой. Держите его в тепле и не давайте двигаться. Иду с аптечкой и носилками. Приём.",
+     "ua": "Притисніть поріз чистою пов'язкою. Тримайте його в теплі й не давайте рухатися. Іду з аптечкою й ношами. Прийом.",
+     "pl": "Uciśnijcie ranę czystym bandażem. Trzymajcie go w cieple i nieruchomo. Idę z apteczką i noszami. Odbiór.",
+     "ro": "Apăsați tăietura cu un bandaj curat. Țineți-l la căldură și nemișcat. Vin cu trusa și cu targa. Recepție."
+    },
+    {
+     "ru": "Прижать порез, держать в тепле и неподвижно. Приём.",
+     "ua": "Притиснути поріз, тримати в теплі й нерухомо. Прийом.",
+     "pl": "Ucisk na ranę, trzymać w cieple i nieruchomo. Odbiór.",
+     "ro": "Apăs tăietura, îl țin la căldură și nemișcat. Recepție."
+    },
+    {
+     "ru": "Андрей, я Second Officer. Можешь пошевелить пальцами?",
+     "ua": "Андрію, я Second Officer. Можеш поворушити пальцями?",
+     "pl": "Andrei, jestem Second Officer. Możesz poruszać palcami?",
+     "ro": "Andrei, sunt Second Officer. Poți să miști degetele?"
+    },
+    {
+     "ru": "Да, но болит вот здесь, над запястьем.",
+     "ua": "Так, але болить ось тут, над зап'ястям.",
+     "pl": "Tak, ale boli tutaj, nad nadgarstkiem.",
+     "ro": "Da, dar mă doare aici, deasupra încheieturii."
+    },
+    {
+     "ru": "Хорошо. Наложу шину на руку. Потом отнесём тебя в лазарет на носилках. Ты ударился головой?",
+     "ua": "Добре. Накладу шину на руку. Потім віднесемо тебе в лазарет на ношах. Ти вдарився головою?",
+     "pl": "Dobrze. Założę ci szynę na rękę. Potem zaniesiemy cię do szpitalika na noszach. Uderzyłeś się w głowę?",
+     "ro": "Bine. Îți pun o atelă la braț. Apoi te ducem la infirmerie pe targă. Te-ai lovit la cap?"
+    },
+    {
+     "ru": "Да, о комингс люка. И теперь меня тошнит.",
+     "ua": "Так, об комінгс люка. І тепер мене нудить.",
+     "pl": "Tak, o zrębnicę luku. I teraz mam mdłości.",
+     "ro": "Da, de rama gurii de magazie. Și acum mi-e greață."
+    },
+    {
+     "ru": "Тошнота после удара головой — это важно. Вызову медицинскую консультацию по радио.",
+     "ua": "Нудота після удару головою — це важливо. Викличу медичну консультацію по радіо.",
+     "pl": "Mdłości po uderzeniu w głowę to ważny objaw. Wezwę poradę medyczną przez radio.",
+     "ro": "Greața după o lovitură la cap e importantă. Cer consultație medicală prin radio."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the injured man?",
+     "options": [
+      "In the galley",
+      "On the main deck, forward of hatch three",
+      "In the engine room",
+      "On the bridge"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"On the main deck, forward of hatch three.\"",
+      "ru": "«On the main deck, forward of hatch three» — перед третьим трюмом.",
+      "ua": "«On the main deck, forward of hatch three» — перед третім трюмом.",
+      "pl": "„On the main deck, forward of hatch three” — przed ładownią trzy.",
+      "ro": "„On the main deck, forward of hatch three” — în fața magaziei trei."
+     }
+    },
+    {
+     "q": "How far did he fall?",
+     "options": [
+      "About 20 centimetres",
+      "About 2 metres",
+      "About 12 metres",
+      "He didn't fall"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"He fell from a ladder, about two metres.\"",
+      "ru": "«About two metres» — примерно два метра.",
+      "ua": "«About two metres» — приблизно два метри.",
+      "pl": "„About two metres” — około dwóch metrów.",
+      "ro": "„About two metres” — cam doi metri."
+     }
+    },
+    {
+     "q": "What does the Second Officer ask first?",
+     "options": [
+      "Where is the Bosun?",
+      "What is his rank?",
+      "Is he conscious?",
+      "Is the hatch closed?"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "Consciousness and breathing come first.",
+      "ru": "Сначала — сознание и дыхание.",
+      "ua": "Спочатку — свідомість і дихання.",
+      "pl": "Najpierw przytomność i oddech.",
+      "ro": "Întâi conștiența și respirația."
+     }
+    },
+    {
+     "q": "Why must they not move him if his back hurts?",
+     "options": [
+      "He is too heavy",
+      "It is raining",
+      "The stretcher is broken",
+      "The spine could be injured"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "Moving a spinal injury can make it much worse.",
+      "ru": "Перемещение при травме позвоночника может сильно её усугубить.",
+      "ua": "Переміщення при травмі хребта може сильно її погіршити.",
+      "pl": "Ruszanie przy urazie kręgosłupa może go mocno pogorszyć.",
+      "ro": "Mișcarea cu o leziune a coloanei o poate agrava mult."
+     }
+    },
+    {
+     "q": "What does the Bosun do for the cut?",
+     "options": [
+      "Presses a clean bandage on it",
+      "Puts ice on it",
+      "Nothing",
+      "Washes it with sea water"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Pressure with a clean bandage stops bleeding.",
+      "ru": "Давление чистой повязкой останавливает кровь.",
+      "ua": "Тиск чистою пов'язкою зупиняє кров.",
+      "pl": "Ucisk czystym bandażem tamuje krwawienie.",
+      "ro": "Apăsarea cu un bandaj curat oprește sângerarea."
+     }
+    },
+    {
+     "q": "Why does the Second Officer call for radio medical advice?",
+     "options": [
+      "His arm is broken",
+      "He feels sick after hitting his head",
+      "He wants to go home",
+      "The Bosun asked"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Nausea after a head injury is a danger sign.",
+      "ru": "Тошнота после травмы головы — опасный признак.",
+      "ua": "Нудота після травми голови — небезпечна ознака.",
+      "pl": "Mdłości po urazie głowy to groźny objaw.",
+      "ro": "Greața după o rănire la cap e un semn de pericol."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "Calling the radio doctor",
+    "ru": "Звонок врачу по радио",
+    "ua": "Дзвінок лікареві по радіо",
+    "pl": "Rozmowa z lekarzem przez radio",
+    "ro": "Apelul către medicul de la radio"
+   },
+   "scene": {
+    "en": "The Second Officer calls a radio medical centre: the patient's age, what happened, symptoms, figures and medicines — and writes down the doctor's advice.",
+    "ru": "Second Officer звонит в радиомедицинский центр: возраст пациента, что случилось, симптомы, цифры и лекарства — и записывает совет врача.",
+    "ua": "Second Officer дзвонить до радіомедичного центру: вік пацієнта, що сталося, симптоми, цифри й ліки — і записує пораду лікаря.",
+    "pl": "Second Officer dzwoni do radiowego centrum medycznego: wiek pacjenta, co się stało, objawy, liczby i leki — i zapisuje radę lekarza.",
+    "ro": "Second Officer sună un centru medical prin radio: vârsta pacientului, ce s-a întâmplat, simptome, cifre și medicamente — și notează sfatul doctorului."
+   },
+   "lines": [
+    {
+     "speaker": "Second Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Medical centre, this is the motor vessel Baltic Star. I need radio medical advice, please."
+    },
+    {
+     "speaker": "Doctor",
+     "accent": "american",
+     "gender": "female",
+     "text": "Baltic Star, this is the duty doctor. Go ahead. Tell me about the patient."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "The patient is a thirty-two-year-old man, an AB. At ten thirty he fell from a ladder, about two metres. I think his left forearm is broken. He also has a three-centimetre cut on his head."
+    },
+    {
+     "speaker": "Doctor",
+     "accent": "american",
+     "gender": "female",
+     "text": "Was he unconscious at any time?"
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "No, he was conscious all the time. But he has vomited once, and he feels sick."
+    },
+    {
+     "speaker": "Doctor",
+     "accent": "american",
+     "gender": "female",
+     "text": "What are his pulse, breathing and temperature?"
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Pulse ninety-two, breathing eighteen a minute, temperature thirty-six point eight. He was given one gram of paracetamol at eleven hundred. No allergies."
+    },
+    {
+     "speaker": "Doctor",
+     "accent": "american",
+     "gender": "female",
+     "text": "Good. Keep the arm in the splint. Don't give him anything that makes him sleepy. Check how awake he is every thirty minutes. Where is the nearest port?"
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Our ETA at the nearest port is fourteen hours."
+    },
+    {
+     "speaker": "Doctor",
+     "accent": "american",
+     "gender": "female",
+     "text": "If he vomits again, becomes confused or the headache gets worse, call me back at once. We will then ask the rescue centre for a medevac."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Splint on the arm, nothing that makes him sleepy, check every thirty minutes. If he vomits again or gets confused, call you back at once."
+    },
+    {
+     "speaker": "Doctor",
+     "accent": "american",
+     "gender": "female",
+     "text": "Correct. Write everything in the medical log."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Медицинский центр, это теплоход «Baltic Star». Прошу медицинскую консультацию по радио.",
+     "ua": "Медичний центр, це теплохід «Baltic Star». Прошу медичну консультацію по радіо.",
+     "pl": "Centrum medyczne, tu statek „Baltic Star”. Proszę o poradę medyczną przez radio.",
+     "ro": "Centrul medical, aici nava „Baltic Star”. Am nevoie de consultație medicală prin radio, vă rog."
+    },
+    {
+     "ru": "«Baltic Star», дежурный врач. Слушаю. Расскажите о пациенте.",
+     "ua": "«Baltic Star», черговий лікар. Слухаю. Розкажіть про пацієнта.",
+     "pl": "„Baltic Star”, tu lekarz dyżurny. Słucham. Proszę opowiedzieć o pacjencie.",
+     "ro": "„Baltic Star”, aici medicul de gardă. Vă ascult. Spuneți-mi despre pacient."
+    },
+    {
+     "ru": "Пациент — мужчина тридцати двух лет, AB. В 10:30 упал с трапа, примерно с двух метров. Думаю, левое предплечье сломано. Ещё рана на голове три сантиметра.",
+     "ua": "Пацієнт — чоловік тридцяти двох років, AB. О 10:30 упав із трапа, приблизно з двох метрів. Думаю, ліве передпліччя зламане. Ще рана на голові три сантиметри.",
+     "pl": "Pacjent to mężczyzna, trzydzieści dwa lata, AB. O 10:30 spadł z drabiny, z około dwóch metrów. Myślę, że ma złamane lewe przedramię. Ma też trzycentymetrową ranę na głowie.",
+     "ro": "Pacientul e un bărbat de treizeci și doi de ani, AB. La 10:30 a căzut de pe o scară, de la vreo doi metri. Cred că are antebrațul stâng rupt. Are și o tăietură de trei centimetri la cap."
+    },
+    {
+     "ru": "Он терял сознание?",
+     "ua": "Він втрачав свідомість?",
+     "pl": "Czy w którymś momencie stracił przytomność?",
+     "ro": "A fost inconștient vreun moment?"
+    },
+    {
+     "ru": "Нет, всё время был в сознании. Но его один раз вырвало, и его тошнит.",
+     "ua": "Ні, весь час був при свідомості. Але його один раз знудило, і його нудить.",
+     "pl": "Nie, był cały czas przytomny. Ale raz wymiotował i ma mdłości.",
+     "ro": "Nu, a fost conștient tot timpul. Dar a vomitat o dată și îi e greață."
+    },
+    {
+     "ru": "Какие пульс, дыхание и температура?",
+     "ua": "Які пульс, дихання й температура?",
+     "pl": "Jakie ma tętno, oddech i temperaturę?",
+     "ro": "Care sunt pulsul, respirația și temperatura?"
+    },
+    {
+     "ru": "Пульс девяносто два, дыхание восемнадцать в минуту, температура тридцать шесть и восемь. В 11:00 дали один грамм парацетамола. Аллергий нет.",
+     "ua": "Пульс дев'яносто два, дихання вісімнадцять за хвилину, температура тридцять шість і вісім. Об 11:00 дали один грам парацетамолу. Алергій немає.",
+     "pl": "Tętno dziewięćdziesiąt dwa, oddech osiemnaście na minutę, temperatura trzydzieści sześć i osiem. O 11:00 podano gram paracetamolu. Brak alergii.",
+     "ro": "Puls nouăzeci și doi, respirație optsprezece pe minut, temperatură treizeci și șase virgulă opt. La 11:00 i s-a dat un gram de paracetamol. Fără alergii."
+    },
+    {
+     "ru": "Хорошо. Держите руку в шине. Не давайте ничего, от чего клонит в сон. Каждые тридцать минут проверяйте, насколько он бодр. Где ближайший порт?",
+     "ua": "Добре. Тримайте руку в шині. Не давайте нічого, від чого хилить на сон. Кожні тридцять хвилин перевіряйте, наскільки він бадьорий. Де найближчий порт?",
+     "pl": "Dobrze. Trzymajcie rękę w szynie. Nie dawajcie niczego, po czym jest senny. Co trzydzieści minut sprawdzajcie, jak bardzo jest przytomny. Gdzie jest najbliższy port?",
+     "ro": "Bine. Țineți brațul în atelă. Nu-i dați nimic care îl face somnoros. Verificați la fiecare treizeci de minute cât de treaz e. Unde e cel mai apropiat port?"
+    },
+    {
+     "ru": "До ближайшего порта четырнадцать часов.",
+     "ua": "До найближчого порту чотирнадцять годин.",
+     "pl": "Do najbliższego portu mamy czternaście godzin.",
+     "ro": "Până la cel mai apropiat port avem paisprezece ore."
+    },
+    {
+     "ru": "Если его снова вырвет, появится спутанность или усилится головная боль — сразу перезвоните. Тогда мы запросим у спасательного центра эвакуацию.",
+     "ua": "Якщо його знову знудить, з'явиться сплутаність чи посилиться головний біль — одразу передзвоніть. Тоді ми запросимо в рятувального центру евакуацію.",
+     "pl": "Jeśli znów zwymiotuje, będzie splątany albo ból głowy się nasili, natychmiast oddzwońcie. Wtedy poprosimy centrum ratownictwa o ewakuację.",
+     "ro": "Dacă vomită din nou, devine confuz sau durerea de cap se agravează, sunați-mă imediat. Atunci cerem centrului de salvare o evacuare medicală."
+    },
+    {
+     "ru": "Рука в шине, ничего снотворного, проверять каждые тридцать минут. Если снова вырвет или появится спутанность — сразу перезвонить.",
+     "ua": "Рука в шині, нічого снодійного, перевіряти кожні тридцять хвилин. Якщо знову знудить чи з'явиться сплутаність — одразу передзвонити.",
+     "pl": "Ręka w szynie, nic nasennego, sprawdzać co trzydzieści minut. Jeśli znów zwymiotuje lub będzie splątany — natychmiast oddzwonić.",
+     "ro": "Brațul în atelă, nimic care adoarme, verificat la fiecare treizeci de minute. Dacă vomită din nou sau e confuz — vă sun imediat."
+    },
+    {
+     "ru": "Верно. Запишите всё в медицинский журнал.",
+     "ua": "Правильно. Запишіть усе в медичний журнал.",
+     "pl": "Zgadza się. Zapiszcie wszystko w dzienniku medycznym.",
+     "ro": "Corect. Notați totul în jurnalul medical."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How old is the patient?",
+     "options": [
+      "23",
+      "32",
+      "42",
+      "30"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"A thirty-two-year-old man.\"",
+      "ru": "«A thirty-two-year-old man» — тридцать два года.",
+      "ua": "«A thirty-two-year-old man» — тридцять два роки.",
+      "pl": "„A thirty-two-year-old man” — trzydzieści dwa lata.",
+      "ro": "„A thirty-two-year-old man” — treizeci și doi de ani."
+     }
+    },
+    {
+     "q": "When did he fall?",
+     "options": [
+      "At 13:00",
+      "At 10:13",
+      "At 10:30",
+      "At 11:00"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "At ten thirty; the paracetamol was at eleven hundred.",
+      "ru": "В 10:30; парацетамол — в 11:00.",
+      "ua": "О 10:30; парацетамол — об 11:00.",
+      "pl": "O 10:30; paracetamol o 11:00.",
+      "ro": "La 10:30; paracetamolul la 11:00."
+     }
+    },
+    {
+     "q": "What are his pulse and breathing?",
+     "options": [
+      "Pulse 82, breathing 16",
+      "Pulse 92, breathing 8",
+      "Pulse 18, breathing 92",
+      "Pulse 92, breathing 18"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Pulse ninety-two, breathing eighteen a minute.\"",
+      "ru": "«Pulse ninety-two, breathing eighteen» — пульс 92, дыхание 18.",
+      "ua": "«Pulse ninety-two, breathing eighteen» — пульс 92, дихання 18.",
+      "pl": "„Pulse ninety-two, breathing eighteen” — tętno 92, oddech 18.",
+      "ro": "„Pulse ninety-two, breathing eighteen” — puls 92, respirație 18."
+     }
+    },
+    {
+     "q": "What must they not give him?",
+     "options": [
+      "A splint",
+      "Water",
+      "Anything that makes him sleepy",
+      "Paracetamol at any time"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "Drowsiness from medicine would hide the danger signs of a head injury.",
+      "ru": "Сонливость от лекарств скроет опасные признаки травмы головы.",
+      "ua": "Сонливість від ліків приховає небезпечні ознаки травми голови.",
+      "pl": "Senność po lekach ukryłaby groźne objawy urazu głowy.",
+      "ro": "Somnolența de la medicamente ar ascunde semnele de pericol ale rănirii la cap."
+     }
+    },
+    {
+     "q": "How often must they check how awake he is?",
+     "options": [
+      "Once a day",
+      "Every 3 hours",
+      "Every 13 minutes",
+      "Every 30 minutes"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Check how awake he is every thirty minutes.\"",
+      "ru": "«Every thirty minutes» — каждые тридцать минут.",
+      "ua": "«Every thirty minutes» — кожні тридцять хвилин.",
+      "pl": "„Every thirty minutes” — co trzydzieści minut.",
+      "ro": "„Every thirty minutes” — la fiecare treizeci de minute."
+     }
+    },
+    {
+     "q": "When will the doctor ask for a medevac?",
+     "options": [
+      "Never",
+      "If he vomits again, gets confused or the headache gets worse",
+      "Right now",
+      "In fourteen hours"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "These are the danger signs after a head injury.",
+      "ru": "Это опасные признаки после травмы головы.",
+      "ua": "Це небезпечні ознаки після травми голови.",
+      "pl": "To groźne objawy po urazie głowy.",
+      "ro": "Acestea sunt semnele de pericol după o rănire la cap."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Describing pain and symptoms",
+    "ru": "Как описать боль и симптомы",
+    "ua": "Як описати біль і симптоми",
+    "pl": "Opis bólu i objawów",
+    "ro": "Cum descrii durerea și simptomele"
+   },
+   "body": {
+    "en": "To help a patient — or to explain your own problem to a doctor — you need a few fixed patterns.\n\n**Where it hurts**:\n• My arm **hurts**. It **hurts here**. — not \"I have hurt arm\"\n• I have **a pain in** my chest. I have **a headache**, **a stomach ache**.\n\n**How you feel**:\n• I **feel sick** (I want to vomit). I **feel dizzy**. I **feel cold**.\n\n**What you see** — for someone else:\n• He **is bleeding from** his head. He **can't move** his fingers.\n• He **is conscious** / **unconscious**. He **is breathing** normally.",
+    "ru": "Чтобы помочь пострадавшему — или объяснить врачу свою проблему, — нужно несколько устойчивых схем.\n\n**Где болит**:\n• My arm **hurts**. — Болит рука. It **hurts here**. — Болит вот здесь. Не «I have hurt arm».\n• I have **a pain in** my chest. — У меня боль в груди. **a headache** — головная боль, **a stomach ache** — боль в животе.\n\n**Как себя чувствуете**:\n• I **feel sick** — меня тошнит. I **feel dizzy** — кружится голова. I **feel cold** — мне холодно.\n\n**Что вы видите** — о другом человеке:\n• He **is bleeding from** his head. — У него кровь из головы. He **can't move** his fingers. — Не может пошевелить пальцами.\n• He **is conscious** / **unconscious**. — В сознании / без сознания. He **is breathing** normally. — Дышит нормально.",
+    "ua": "Щоб допомогти потерпілому — або пояснити лікареві свою проблему, — потрібно кілька сталих схем.\n\n**Де болить**:\n• My arm **hurts**. — Болить рука. It **hurts here**. — Болить ось тут. Не «I have hurt arm».\n• I have **a pain in** my chest. — У мене біль у грудях. **a headache** — головний біль, **a stomach ache** — біль у животі.\n\n**Як почуваєтеся**:\n• I **feel sick** — мене нудить. I **feel dizzy** — паморочиться в голові. I **feel cold** — мені холодно.\n\n**Що ви бачите** — про іншу людину:\n• He **is bleeding from** his head. — У нього кров із голови. He **can't move** his fingers. — Не може поворушити пальцями.\n• He **is conscious** / **unconscious**. — При свідомості / непритомний. He **is breathing** normally. — Дихає нормально.",
+    "pl": "Żeby pomóc poszkodowanemu — albo opisać lekarzowi własny problem — potrzebujesz kilku stałych schematów.\n\n**Gdzie boli**:\n• My arm **hurts**. — Boli mnie ręka. It **hurts here**. — Boli tutaj. Nie „I have hurt arm”.\n• I have **a pain in** my chest. — Boli mnie w klatce piersiowej. **a headache** — ból głowy, **a stomach ache** — ból brzucha.\n\n**Jak się czujesz**:\n• I **feel sick** — mam mdłości. I **feel dizzy** — kręci mi się w głowie. I **feel cold** — jest mi zimno.\n\n**Co widzisz** — o innej osobie:\n• He **is bleeding from** his head. — Krwawi z głowy. He **can't move** his fingers. — Nie może ruszać palcami.\n• He **is conscious** / **unconscious**. — Jest przytomny / nieprzytomny. He **is breathing** normally. — Oddycha normalnie.",
+    "ro": "Ca să ajuți un rănit — sau să-i explici doctorului problema ta — ai nevoie de câteva tipare fixe.\n\n**Unde doare**:\n• My arm **hurts**. — Mă doare brațul. It **hurts here**. — Mă doare aici. Nu „I have hurt arm”.\n• I have **a pain in** my chest. — Am o durere în piept. **a headache** — durere de cap, **a stomach ache** — durere de stomac.\n\n**Cum te simți**:\n• I **feel sick** — mi-e greață. I **feel dizzy** — amețesc. I **feel cold** — mi-e frig.\n\n**Ce vezi** — despre altcineva:\n• He **is bleeding from** his head. — Sângerează la cap. He **can't move** his fingers. — Nu poate mișca degetele.\n• He **is conscious** / **unconscious**. — E conștient / inconștient. He **is breathing** normally. — Respiră normal."
+   },
+   "examples": [
+    "My arm hurts here, above the wrist.",
+    "I have a pain in my chest.",
+    "I feel sick and dizzy.",
+    "He is bleeding from his head.",
+    "He is conscious and breathing normally."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Болит рука вот здесь, над запястьем.",
+     "ua": "Болить рука ось тут, над зап'ястям.",
+     "pl": "Boli mnie ręka tutaj, nad nadgarstkiem.",
+     "ro": "Mă doare brațul aici, deasupra încheieturii."
+    },
+    {
+     "ru": "У меня боль в груди.",
+     "ua": "У мене біль у грудях.",
+     "pl": "Boli mnie w klatce piersiowej.",
+     "ro": "Am o durere în piept."
+    },
+    {
+     "ru": "Меня тошнит и кружится голова.",
+     "ua": "Мене нудить і паморочиться в голові.",
+     "pl": "Mam mdłości i zawroty głowy.",
+     "ro": "Mi-e greață și amețesc."
+    },
+    {
+     "ru": "У него кровь из головы.",
+     "ua": "У нього кров із голови.",
+     "pl": "Krwawi z głowy.",
+     "ro": "Sângerează la cap."
+    },
+    {
+     "ru": "Он в сознании и дышит нормально.",
+     "ua": "Він при свідомості й дихає нормально.",
+     "pl": "Jest przytomny i oddycha normalnie.",
+     "ro": "E conștient și respiră normal."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "A medical report: what happened, what has happened since, what was done",
+     "ru": "Медицинский доклад: что случилось, что произошло с тех пор, что сделано",
+     "ua": "Медична доповідь: що сталося, що відбулося відтоді, що зроблено",
+     "pl": "Raport medyczny: co się stało, co od tego czasu, co zrobiono",
+     "ro": "Raportul medical: ce s-a întâmplat, ce s-a întâmplat de atunci, ce s-a făcut"
+    },
+    "body": {
+     "en": "A doctor needs the times right. Three forms do the work:\n\n**Past Simple + a time** — the event:\n• At ten thirty he **fell** from a ladder.\n\n**Present Perfect** — since then, up to now:\n• He **has vomited** once. He **hasn't lost** consciousness.\n\n**Passive** — treatment, with the dose and the time:\n• He **was given** one gram of paracetamol at eleven hundred.\n• A splint **has been put** on his arm.\n\nAlways add the figure and the unit: \"one gram\", \"thirty-six point eight degrees\", \"ninety-two a minute\".",
+     "ru": "Врачу важно точное время. Работают три формы:\n\n**Past Simple + время** — событие:\n• At ten thirty he **fell** from a ladder. — В 10:30 он упал с трапа.\n\n**Present Perfect** — с тех пор и до сейчас:\n• He **has vomited** once. — Его один раз вырвало. He **hasn't lost** consciousness. — Сознание не терял.\n\n**Пассив** — лечение, с дозой и временем:\n• He **was given** one gram of paracetamol at eleven hundred. — В 11:00 ему дали грамм парацетамола.\n• A splint **has been put** on his arm. — На руку наложена шина.\n\nВсегда добавляйте цифру и единицу: «one gram», «thirty-six point eight degrees», «ninety-two a minute».",
+     "ua": "Лікареві важливий точний час. Працюють три форми:\n\n**Past Simple + час** — подія:\n• At ten thirty he **fell** from a ladder. — О 10:30 він упав із трапа.\n\n**Present Perfect** — відтоді й досі:\n• He **has vomited** once. — Його один раз знудило. He **hasn't lost** consciousness. — Свідомості не втрачав.\n\n**Пасив** — лікування, з дозою й часом:\n• He **was given** one gram of paracetamol at eleven hundred. — Об 11:00 йому дали грам парацетамолу.\n• A splint **has been put** on his arm. — На руку накладено шину.\n\nЗавжди додавайте цифру й одиницю: «one gram», «thirty-six point eight degrees», «ninety-two a minute».",
+     "pl": "Lekarz potrzebuje dokładnych godzin. Pracują trzy formy:\n\n**Past Simple + godzina** — zdarzenie:\n• At ten thirty he **fell** from a ladder. — O 10:30 spadł z drabiny.\n\n**Present Perfect** — od tego czasu do teraz:\n• He **has vomited** once. — Raz wymiotował. He **hasn't lost** consciousness. — Nie stracił przytomności.\n\n**Strona bierna** — leczenie, z dawką i godziną:\n• He **was given** one gram of paracetamol at eleven hundred. — O 11:00 podano mu gram paracetamolu.\n• A splint **has been put** on his arm. — Na rękę założono szynę.\n\nZawsze dodawaj liczbę i jednostkę: „one gram”, „thirty-six point eight degrees”, „ninety-two a minute”.",
+     "ro": "Doctorul are nevoie de orele exacte. Lucrează trei forme:\n\n**Past Simple + ora** — evenimentul:\n• At ten thirty he **fell** from a ladder. — La 10:30 a căzut de pe o scară.\n\n**Present Perfect** — de atunci până acum:\n• He **has vomited** once. — A vomitat o dată. He **hasn't lost** consciousness. — Nu și-a pierdut cunoștința.\n\n**Pasivul** — tratamentul, cu doza și ora:\n• He **was given** one gram of paracetamol at eleven hundred. — La 11:00 i s-a dat un gram de paracetamol.\n• A splint **has been put** on his arm. — I s-a pus o atelă la braț.\n\nAdaugă mereu cifra și unitatea: „one gram”, „thirty-six point eight degrees”, „ninety-two a minute”."
+    },
+    "examples": [
+     "At ten thirty he fell from a ladder.",
+     "He has vomited once.",
+     "He hasn't lost consciousness.",
+     "He was given one gram of paracetamol at eleven hundred.",
+     "A splint has been put on his arm."
+    ],
+    "exampleTr": [
+     {
+      "ru": "В 10:30 он упал с трапа.",
+      "ua": "О 10:30 він упав із трапа.",
+      "pl": "O 10:30 spadł z drabiny.",
+      "ro": "La 10:30 a căzut de pe o scară."
+     },
+     {
+      "ru": "Его один раз вырвало.",
+      "ua": "Його один раз знудило.",
+      "pl": "Raz wymiotował.",
+      "ro": "A vomitat o dată."
+     },
+     {
+      "ru": "Сознание он не терял.",
+      "ua": "Свідомості він не втрачав.",
+      "pl": "Nie stracił przytomności.",
+      "ro": "Nu și-a pierdut cunoștința."
+     },
+     {
+      "ru": "В 11:00 ему дали один грамм парацетамола.",
+      "ua": "Об 11:00 йому дали один грам парацетамолу.",
+      "pl": "O 11:00 podano mu jeden gram paracetamolu.",
+      "ro": "La 11:00 i s-a dat un gram de paracetamol."
+     },
+     {
+      "ru": "На руку наложена шина.",
+      "ua": "На руку накладено шину.",
+      "pl": "Na rękę założono szynę.",
+      "ro": "I s-a pus o atelă la braț."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "breathing",
+    "options": [
+     "bleeding",
+     "breeding",
+     "breathing",
+     "bathing"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Breathing [ˈbriːðɪŋ] has \"th\"; bleeding [ˈbliːdɪŋ] has \"l\" and \"d\" — both matter on deck.",
+     "ru": "В breathing [ˈbriːðɪŋ] — «th»; в bleeding [ˈbliːdɪŋ] — «l» и «d». На палубе важны оба.",
+     "ua": "У breathing [ˈbriːðɪŋ] — «th»; у bleeding [ˈbliːdɪŋ] — «l» і «d». На палубі важливі обидва.",
+     "pl": "W breathing [ˈbriːðɪŋ] jest „th”; w bleeding [ˈbliːdɪŋ] „l” i „d” — oba ważne na pokładzie.",
+     "ro": "În breathing [ˈbriːðɪŋ] e „th”; în bleeding [ˈbliːdɪŋ] „l” și „d” — amândouă contează pe punte."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "fracture",
+    "options": [
+     "feature",
+     "fraction",
+     "factor",
+     "fracture"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "His pulse is ninety-two.",
+    "options": [
+     "pulse 29",
+     "pulse 102",
+     "pulse 92",
+     "pulse 82"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Temperature thirty-six point eight.",
+    "options": [
+     "36.8 °C",
+     "36.08 °C",
+     "63.8 °C",
+     "38.6 °C"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "bleeding",
+      "tr": {
+       "en": "blood coming out of the body",
+       "ru": "кровотечение",
+       "ua": "кровотеча",
+       "pl": "krwawienie",
+       "ro": "sângerare"
+      }
+     },
+     {
+      "en": "bandage",
+      "tr": {
+       "en": "a strip of cloth to cover or press a wound",
+       "ru": "бинт, повязка",
+       "ua": "бинт, пов'язка",
+       "pl": "bandaż",
+       "ro": "bandaj"
+      }
+     },
+     {
+      "en": "burn",
+      "tr": {
+       "en": "an injury from heat, fire, steam or chemicals",
+       "ru": "ожог",
+       "ua": "опік",
+       "pl": "oparzenie",
+       "ro": "arsură"
+      }
+     },
+     {
+      "en": "fracture",
+      "tr": {
+       "en": "a broken bone",
+       "ru": "перелом",
+       "ua": "перелом",
+       "pl": "złamanie",
+       "ro": "fractură"
+      }
+     },
+     {
+      "en": "stretcher",
+      "tr": {
+       "en": "a frame for carrying an injured person",
+       "ru": "носилки",
+       "ua": "ноші",
+       "pl": "nosze",
+       "ro": "targă"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "unconscious",
+      "tr": {
+       "en": "not awake, does not answer; conscious — awake",
+       "ru": "без сознания; conscious — в сознании",
+       "ua": "непритомний; conscious — при свідомості",
+       "pl": "nieprzytomny; conscious — przytomny",
+       "ro": "inconștient; conscious — conștient"
+      }
+     },
+     {
+      "en": "pulse",
+      "tr": {
+       "en": "the heartbeat you feel at the wrist or neck",
+       "ru": "пульс",
+       "ua": "пульс",
+       "pl": "tętno",
+       "ro": "puls"
+      }
+     },
+     {
+      "en": "fever",
+      "tr": {
+       "en": "a body temperature higher than normal",
+       "ru": "жар, повышенная температура",
+       "ua": "жар, підвищена температура",
+       "pl": "gorączka",
+       "ro": "febră"
+      }
+     },
+     {
+      "en": "vomit",
+      "tr": {
+       "en": "to bring food up from the stomach; feel sick — want to vomit",
+       "ru": "рвота; рвать; feel sick — тошнит",
+       "ua": "блювання; блювати; feel sick — нудить",
+       "pl": "wymiotować; feel sick — mieć mdłości",
+       "ro": "a vomita; feel sick — a-i fi greață"
+      }
+     },
+     {
+      "en": "recovery position",
+      "tr": {
+       "en": "on the side, so an unconscious person can breathe",
+       "ru": "восстановительное (устойчивое боковое) положение",
+       "ua": "стабільне (бокове) положення",
+       "pl": "pozycja boczna ustalona",
+       "ro": "poziția laterală de siguranță"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "bandage",
+    "answer": "bandage"
+   },
+   {
+    "type": "type",
+    "say": "Is he breathing?",
+    "answer": "is he breathing"
+   },
+   {
+    "type": "type",
+    "say": "My arm hurts.",
+    "answer": "my arm hurts"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report an injury to the bridge",
+     "ru": "Доложите о травме на мостик",
+     "ua": "Доповідайте про травму на місток",
+     "pl": "Zamelduj uraz na mostek",
+     "ro": "Raportează o rănire pe punte"
+    },
+    "options": [
+     "Accident! Come!",
+     "Bridge, Bosun. Man injured on the main deck, forward of hatch three. Over.",
+     "Bridge, there is a problem maybe. Over.",
+     "Hello, somebody is bad. Over."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Who you call, who you are, what and where.",
+     "ru": "Кого вызываете, кто вы, что и где.",
+     "ua": "Кого викликаєте, хто ви, що й де.",
+     "pl": "Kogo wołasz, kim jesteś, co i gdzie.",
+     "ro": "Pe cine chemi, cine ești, ce și unde."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell the doctor the patient wants to vomit",
+     "ru": "Скажите врачу, что пациента тошнит",
+     "ua": "Скажіть лікареві, що пацієнта нудить",
+     "pl": "Powiedz lekarzowi, że pacjent ma mdłości",
+     "ro": "Spune-i doctorului că pacientului îi e greață"
+    },
+    "options": [
+     "He sicks.",
+     "He is sick of it.",
+     "He feels sick.",
+     "He has sickness of stomach maybe."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "\"Feel sick\" = want to vomit.",
+     "ru": "«Feel sick» — тошнит.",
+     "ua": "«Feel sick» — нудить.",
+     "pl": "„Feel sick” — mieć mdłości.",
+     "ro": "„Feel sick” — a-i fi greață."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell the doctor which medicine was given",
+     "ru": "Сообщите врачу, какое лекарство дали",
+     "ua": "Повідомте лікареві, які ліки дали",
+     "pl": "Powiedz lekarzowi, jaki lek podano",
+     "ro": "Spune-i doctorului ce medicament s-a dat"
+    },
+    "options": [
+     "He was given one gram of paracetamol at eleven hundred.",
+     "Paracetamol, many.",
+     "We gave some tablets.",
+     "He took medicine, I think."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Name, dose and time: the doctor needs all three.",
+     "ru": "Название, доза и время — врачу нужно всё.",
+     "ua": "Назва, доза й час — лікареві потрібно все.",
+     "pl": "Nazwa, dawka i godzina — lekarz potrzebuje wszystkiego.",
+     "ro": "Numele, doza și ora — doctorul are nevoie de toate trei."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "He ___ from a ladder at ten thirty.",
+    "options": [
+     "is falling",
+     "fell",
+     "falls",
+     "has fallen"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A time is given: Past Simple.",
+     "ru": "Названо время — Past Simple.",
+     "ua": "Названо час — Past Simple.",
+     "pl": "Podana godzina — Past Simple.",
+     "ro": "E dată ora — Past Simple."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "He ___ vomited once since the accident.",
+    "options": [
+     "did",
+     "have",
+     "was",
+     "has"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Since then, up to now: Present Perfect, has + past participle.",
+     "ru": "С тех пор и до сейчас — Present Perfect: has + третья форма.",
+     "ua": "Відтоді й досі — Present Perfect: has + третя форма.",
+     "pl": "Od tego czasu do teraz — Present Perfect: has + trzecia forma.",
+     "ro": "De atunci până acum — Present Perfect: has + forma a treia."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Cool the burn under running water for twenty ___.",
+    "options": [
+     "seconds",
+     "days",
+     "hours",
+     "minutes"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Twenty minutes of cool running water.",
+     "ru": "Двадцать минут под прохладной проточной водой.",
+     "ua": "Двадцять хвилин під прохолодною проточною водою.",
+     "pl": "Dwadzieścia minut pod chłodną bieżącą wodą.",
+     "ro": "Douăzeci de minute sub apă rece curgătoare."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "I have a pain ___ my chest.",
+    "options": [
+     "of",
+     "on",
+     "in",
+     "at"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "A pain in + body part.",
+     "ru": "A pain in + часть тела.",
+     "ua": "A pain in + частина тіла.",
+     "pl": "A pain in + część ciała.",
+     "ro": "A pain in + partea corpului."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "For urgent medical help on the radio, use ___.",
+    "options": [
+     "OVER",
+     "PAN-PAN",
+     "MAYDAY",
+     "SECURITE"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "PAN-PAN is urgency; MAYDAY is grave and imminent danger.",
+     "ru": "PAN-PAN — срочность; MAYDAY — серьёзная и неминуемая опасность.",
+     "ua": "PAN-PAN — терміновість; MAYDAY — серйозна й неминуча небезпека.",
+     "pl": "PAN-PAN to pilność; MAYDAY — poważne i bezpośrednie zagrożenie.",
+     "ro": "PAN-PAN e urgență; MAYDAY — pericol grav și iminent."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "his head",
+     "is bleeding",
+     "he",
+     "from"
+    ],
+    "answer": "he is bleeding from his head",
+    "hint": {
+     "en": "He is bleeding from his head.",
+     "ru": "У него кровь из головы.",
+     "ua": "У нього кров із голови.",
+     "pl": "Krwawi z głowy.",
+     "ro": "Sângerează la cap."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "it",
+     "here",
+     "hurts"
+    ],
+    "answer": "it hurts here",
+    "hint": {
+     "en": "It hurts here.",
+     "ru": "Болит вот здесь.",
+     "ua": "Болить ось тут.",
+     "pl": "Boli tutaj.",
+     "ro": "Mă doare aici."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "was given",
+     "he",
+     "of paracetamol",
+     "one gram"
+    ],
+    "answer": "he was given one gram of paracetamol",
+    "hint": {
+     "en": "He was given one gram of paracetamol.",
+     "ru": "Ему дали один грамм парацетамола.",
+     "ua": "Йому дали один грам парацетамолу.",
+     "pl": "Podano mu gram paracetamolu.",
+     "ro": "I s-a dat un gram de paracetamol."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Someone collapses in an enclosed space. What do you do first?",
+    "options": [
+     "Raise the alarm and do not enter without breathing apparatus",
+     "Wait an hour",
+     "Run in and pull him out",
+     "Call his family"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Danger first: rescuers without breathing apparatus often die too.",
+     "ru": "Сначала опасность: спасатели без дыхательных аппаратов часто погибают сами.",
+     "ua": "Спочатку небезпека: рятувальники без дихальних апаратів часто гинуть самі.",
+     "pl": "Najpierw zagrożenie: ratownicy bez aparatów często sami giną.",
+     "ro": "Întâi pericolul: salvatorii fără aparate de respirat mor adesea și ei."
+    }
+   },
+   {
+    "q": "A person is unconscious but breathing. You put them:",
+    "options": [
+     "in the recovery position",
+     "sitting up",
+     "standing",
+     "on their back with a pillow"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "On the side, so the airway stays open.",
+     "ru": "На бок, чтобы дыхательные пути оставались открытыми.",
+     "ua": "На бік, щоб дихальні шляхи лишалися відкритими.",
+     "pl": "Na boku, by drogi oddechowe były drożne.",
+     "ro": "Pe o parte, ca să rămână libere căile respiratorii."
+    }
+   },
+   {
+    "q": "How long should you cool a burn under running water?",
+    "options": [
+     "10 seconds",
+     "Never — use ice",
+     "Until it is dry",
+     "About 20 minutes"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "About 20 minutes of cool running water; no ice.",
+     "ru": "Около 20 минут прохладной проточной воды; без льда.",
+     "ua": "Близько 20 хвилин прохолодної проточної води; без льоду.",
+     "pl": "Około 20 minut chłodnej bieżącej wody; bez lodu.",
+     "ro": "Cam 20 de minute de apă rece curgătoare; fără gheață."
+    }
+   },
+   {
+    "q": "Under the MLC, radio medical advice for ships is:",
+    "options": [
+     "available at any time, free of charge",
+     "paid by the seafarer",
+     "only for officers",
+     "only in port"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "MLC Regulation 4.1.",
+     "ru": "MLC, правило 4.1.",
+     "ua": "MLC, правило 4.1.",
+     "pl": "MLC, prawidło 4.1.",
+     "ro": "MLC, regula 4.1."
+    }
+   },
+   {
+    "q": "Which medical guide do most ships carry?",
+    "options": [
+     "A cookbook",
+     "The IMDG Code",
+     "The WHO International Medical Guide for Ships",
+     "The SMCP"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "The International Medical Guide for Ships, by the WHO.",
+     "ru": "Международное медицинское руководство для судов ВОЗ.",
+     "ua": "Міжнародний медичний посібник для суден ВООЗ.",
+     "pl": "Międzynarodowy poradnik medyczny dla statków WHO.",
+     "ro": "Ghidul medical internațional pentru nave al OMS."
+    }
+   },
+   {
+    "q": "On the radio, urgent medical help is requested with:",
+    "options": [
+     "PAN-PAN",
+     "SECURITE",
+     "Roger",
+     "Over and out"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "PAN-PAN = urgency.",
+     "ru": "PAN-PAN — срочность.",
+     "ua": "PAN-PAN — терміновість.",
+     "pl": "PAN-PAN — pilność.",
+     "ro": "PAN-PAN — urgență."
+    }
+   },
+   {
+    "q": "Before a helicopter crew member is winched down, the winch hook must:",
+    "options": [
+     "be tied to the rail",
+     "be painted",
+     "touch the deck first",
+     "be held by the Bosun"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "It carries a static charge that must go to earth first.",
+     "ru": "На нём статический заряд, который должен уйти в палубу.",
+     "ua": "На ньому статичний заряд, який має піти в палубу.",
+     "pl": "Ma ładunek elektrostatyczny, który musi najpierw spłynąć.",
+     "ro": "Are o sarcină electrostatică ce trebuie descărcată întâi."
+    }
+   },
+   {
+    "q": "After a fall, the person's neck hurts. You should:",
+    "options": [
+     "carry him quickly",
+     "give him water and walk him",
+     "not move him unless he is in danger",
+     "help him stand up"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "A possible spinal injury: keep still.",
+     "ru": "Возможна травма позвоночника: не двигать.",
+     "ua": "Можлива травма хребта: не рухати.",
+     "pl": "Możliwy uraz kręgosłupa: nie ruszać.",
+     "ro": "Posibilă leziune a coloanei: nemișcat."
+    }
+   },
+   {
+    "q": "My arm ___ here.",
+    "options": [
+     "is hurt me",
+     "hurts",
+     "hurting",
+     "pains me of"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Body part + hurts.",
+     "ru": "Часть тела + hurts.",
+     "ua": "Частина тіла + hurts.",
+     "pl": "Część ciała + hurts.",
+     "ro": "Partea corpului + hurts."
+    }
+   },
+   {
+    "q": "He ___ one gram of paracetamol at eleven hundred.",
+    "options": [
+     "has given",
+     "is giving",
+     "was given",
+     "gave to"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Passive with a time: was given.",
+     "ru": "Пассив со временем: was given.",
+     "ua": "Пасив із часом: was given.",
+     "pl": "Strona bierna z godziną: was given.",
+     "ro": "Pasiv cu ora: was given."
+    }
+   },
+   {
+    "q": "Which is a danger sign after a head injury?",
+    "options": [
+     "A cold hand",
+     "A small bruise",
+     "Feeling hungry",
+     "Vomiting and confusion"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Vomiting, confusion, drowsiness and a worsening headache.",
+     "ru": "Рвота, спутанность, сонливость, усиливающаяся головная боль.",
+     "ua": "Блювання, сплутаність, сонливість, посилення головного болю.",
+     "pl": "Wymioty, splątanie, senność, narastający ból głowy.",
+     "ro": "Vărsături, confuzie, somnolență, durere de cap în creștere."
+    }
+   },
+   {
+    "q": "What should you have ready before calling for radio medical advice?",
+    "options": [
+     "The crew list",
+     "The menu",
+     "Only the ship's name",
+     "Patient's age, symptoms, pulse, breathing, temperature, medicines given"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "The doctor needs facts and figures in order.",
+     "ru": "Врачу нужны факты и цифры по порядку.",
+     "ua": "Лікареві потрібні факти й цифри по порядку.",
+     "pl": "Lekarz potrzebuje faktów i liczb po kolei.",
+     "ro": "Doctorul are nevoie de fapte și cifre în ordine."
+    }
+   },
+   {
+    "q": "Someone is not breathing. You start:",
+    "options": [
+     "the recovery position",
+     "giving water",
+     "CPR and send for the defibrillator",
+     "a sandwich"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "30 compressions, 2 breaths, and an AED as soon as possible.",
+     "ru": "30 нажатий, 2 вдоха и дефибриллятор как можно скорее.",
+     "ua": "30 натискань, 2 вдихи й дефібрилятор якомога швидше.",
+     "pl": "30 uciśnięć, 2 oddechy i defibrylator jak najszybciej.",
+     "ro": "30 de compresii, 2 respirații și defibrilatorul cât mai repede."
+    }
+   },
+   {
+    "q": "Under STCW, who is in charge of medical care on a ship without a doctor?",
+    "options": [
+     "The agent",
+     "An officer with a medical care certificate",
+     "The cook",
+     "Nobody"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "STCW A-VI/4: designated officers hold medical first aid or medical care certificates.",
+     "ru": "ПДНВ A-VI/4: назначенные офицеры имеют свидетельства по медпомощи.",
+     "ua": "ПДНВ A-VI/4: призначені офіцери мають свідоцтва з медичної допомоги.",
+     "pl": "STCW A-VI/4: wyznaczeni oficerowie mają świadectwa z opieki medycznej.",
+     "ro": "STCW A-VI/4: ofițerii desemnați au certificate de îngrijire medicală."
+    }
+   },
+   {
+    "q": "Medical information about a crew member is:",
+    "options": [
+     "sent to everyone",
+     "confidential",
+     "not written down",
+     "posted in the mess room"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Shared only with those who need it for treatment.",
+     "ru": "Только тем, кому она нужна для лечения.",
+     "ua": "Лише тим, кому вона потрібна для лікування.",
+     "pl": "Tylko tym, którym jest potrzebna do leczenia.",
+     "ro": "Doar celor care au nevoie de ea pentru tratament."
+    }
+   }
+  ]
+ }
+}
