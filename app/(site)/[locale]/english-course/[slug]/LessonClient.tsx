@@ -1,0 +1,573 @@
+"use client";
+
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import {
+  Volume2, Play, Pause, ChevronLeft, ChevronRight, CheckCircle2, XCircle, RotateCcw,
+  Eye, EyeOff, Gauge, X, Trophy, Headphones,
+} from "lucide-react";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import { Link } from "@/i18n/navigation";
+import { supabase } from "@/lib/supabase/client";
+import type { Lang } from "@/lib/langs";
+import type { CourseCopy } from "@/lib/courseCopy";
+import type { ChoiceView, ExerciseView, LessonView, WordView } from "@/lib/course";
+
+// One lesson of the maritime English course, in five steps: words, listening,
+// grammar, practice, test. Every English word on the page can be tapped: a
+// lesson word shows its reading and meaning and plays its recording; any other
+// word is read by the browser's own voice. Answers are checked here — this is
+// practice, not an exam — and the run is counted through api/english-course.
+
+// ---------- sound: one thing plays at a time ----------
+
+let current: HTMLAudioElement | null = null;
+
+function stopAll() {
+  if (current) { current.pause(); current = null; }
+  if (typeof window !== "undefined" && window.speechSynthesis) window.speechSynthesis.cancel();
+}
+
+function browserSay(text: string, rate = 1) {
+  const s = typeof window !== "undefined" ? window.speechSynthesis : undefined;
+  if (!s) return;
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "en-GB";
+  u.rate = 0.9 * rate;
+  const voices = s.getVoices();
+  const v = voices.find((x) => x.lang === "en-GB") ?? voices.find((x) => x.lang.startsWith("en"));
+  if (v) u.voice = v;
+  s.speak(u);
+}
+
+function play(text: string, url?: string, rate = 1) {
+  stopAll();
+  if (!url) { browserSay(text, rate); return; }
+  const a = new Audio(url);
+  a.playbackRate = rate;
+  current = a;
+  void a.play().catch(() => browserSay(text, rate));
+}
+
+const norm = (t: string) => t.toLowerCase().replace(/’/g, "'").replace(/'s$/, "");
+
+// ---------- small pieces ----------
+
+function Say({ text, lookup, onWord }: { text: string; lookup: Map<string, WordView>; onWord: (t: string) => void }) {
+  const parts = text.split(/([A-Za-z][A-Za-z'’-]*)/);
+  return (
+    <>
+      {parts.map((p, i) =>
+        i % 2 === 1 ? (
+          <button
+            key={i}
+            type="button"
+            onClick={() => onWord(p)}
+            className={`-mx-0.5 rounded px-0.5 hover:bg-brass/20 ${lookup.has(norm(p)) ? "underline decoration-brass/70 decoration-dotted underline-offset-4" : ""}`}
+          >
+            {p}
+          </button>
+        ) : (
+          <span key={i}>{p}</span>
+        ),
+      )}
+    </>
+  );
+}
+
+function PlayBtn({ onClick, label, big }: { onClick: () => void; label: string; big?: boolean }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      aria-label={label}
+      title={label}
+      className={`flex shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-brass to-brass2 text-[#061523] ${big ? "h-12 w-12" : "h-8 w-8"}`}
+    >
+      <Volume2 size={big ? 22 : 15} />
+    </button>
+  );
+}
+
+function Bold({ text }: { text: string }) {
+  const parts = text.split(/\*\*(.+?)\*\*/);
+  return <>{parts.map((p, i) => (i % 2 ? <strong key={i} className="text-white">{p}</strong> : <span key={i}>{p}</span>))}</>;
+}
+
+function RichText({ text }: { text: string }) {
+  return (
+    <div className="space-y-3 text-foam">
+      {text.trim().split(/\n\n+/).map((para, i) => {
+        const lines = para.split("\n");
+        const bullets = lines.filter((l) => l.startsWith("• "));
+        const head = lines.filter((l) => !l.startsWith("• "));
+        return (
+          <div key={i}>
+            {head.map((l, k) => <p key={k} className="leading-relaxed"><Bold text={l} /></p>)}
+            {bullets.length > 0 && (
+              <ul className="mt-1.5 space-y-1 pl-1">
+                {bullets.map((l, k) => <li key={k} className="leading-relaxed">• <Bold text={l.slice(2)} /></li>)}
+              </ul>
+            )}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+function Choices({
+  item, picked, onPick, reveal, c,
+}: { item: { options: string[]; correct: number; why?: string }; picked: number | undefined; onPick: (k: number) => void; reveal: boolean; c: CourseCopy }) {
+  const done = picked !== undefined && reveal;
+  return (
+    <div>
+      <div className="mt-3 grid gap-2 sm:grid-cols-2">
+        {item.options.map((o, k) => {
+          const chosen = picked === k;
+          const tone = done
+            ? k === item.correct
+              ? "border-teal/60 bg-teal/10 text-white"
+              : chosen ? "border-coral/50 bg-coral/10 text-white" : "border-white/10 text-mist"
+            : chosen ? "border-brass/60 bg-brass/10 text-white" : "border-white/10 text-foam hover:border-white/25";
+          return (
+            <button key={k} type="button" disabled={done} onClick={() => onPick(k)} className={`rounded-xl border px-3 py-2.5 text-left text-sm ${tone}`}>
+              {o}
+            </button>
+          );
+        })}
+      </div>
+      {done && (
+        <p className={`mt-2 flex items-start gap-1.5 text-sm ${picked === item.correct ? "text-teal" : "text-coral"}`}>
+          {picked === item.correct ? <CheckCircle2 size={16} className="mt-0.5 shrink-0" /> : <XCircle size={16} className="mt-0.5 shrink-0" />}
+          <span>{picked === item.correct ? c.right : c.wrong}{item.why ? <span className="text-mist"> — {item.why}</span> : null}</span>
+        </p>
+      )}
+    </div>
+  );
+}
+
+function Card({ children }: { children: ReactNode }) {
+  return <div className="rounded-2xl border border-white/10 bg-card p-4 sm:p-5">{children}</div>;
+}
+
+// ---------- the dialogue ----------
+
+function DialoguePlayer({ url, lines, c }: { url?: string; lines: { speaker: string; text: string }[]; c: CourseCopy }) {
+  const ref = useRef<HTMLAudioElement>(null);
+  const [playing, setPlaying] = useState(false);
+  const [pos, setPos] = useState(0);
+  const [slow, setSlow] = useState(false);
+
+  useEffect(() => { if (ref.current) ref.current.playbackRate = slow ? 0.8 : 1; }, [slow]);
+
+  function toggle() {
+    if (!url) {
+      stopAll();
+      for (const l of lines) browserSay(l.text, slow ? 0.8 : 1);
+      return;
+    }
+    const a = ref.current;
+    if (!a) return;
+    if (playing) { a.pause(); return; }
+    void a.play();
+  }
+
+  return (
+    <div className="rounded-xl border border-brass/30 bg-brass/5 px-4 py-3">
+      {url && (
+        <audio
+          ref={ref} src={url} preload="auto"
+          onPlay={(e) => { if (current && current !== e.currentTarget) stopAll(); current = e.currentTarget; e.currentTarget.playbackRate = slow ? 0.8 : 1; setPlaying(true); }}
+          onPause={() => setPlaying(false)}
+          onEnded={() => { setPlaying(false); setPos(0); }}
+          onTimeUpdate={(e) => { const a = e.currentTarget; setPos(a.duration ? a.currentTime / a.duration : 0); }}
+        />
+      )}
+      <div className="flex items-center gap-3">
+        <button
+          type="button" onClick={toggle} aria-label={c.playDialogue}
+          className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-brass to-brass2 text-[#061523]"
+        >
+          {playing ? <Pause size={20} /> : <Play size={20} />}
+        </button>
+        <div className="min-w-0 flex-1">
+          <p className="flex items-center gap-1.5 text-sm font-semibold text-white"><Headphones size={15} className="text-brassInk" /> {c.playDialogue}</p>
+          <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-white/10">
+            <div className="h-full bg-brass" style={{ width: `${Math.round(pos * 100)}%` }} />
+          </div>
+        </div>
+        <button
+          type="button" onClick={() => setSlow((s) => !s)}
+          className={`flex shrink-0 items-center gap-1 rounded-lg border px-2 py-1 text-xs ${slow ? "border-brass/60 text-brassInk" : "border-white/15 text-mist"}`}
+        >
+          <Gauge size={13} /> {slow ? c.normal : c.slower}
+        </button>
+      </div>
+      {!url && <p className="mt-2 text-xs text-mist">{c.noAudio}</p>}
+    </div>
+  );
+}
+
+// ---------- build-the-sentence ----------
+
+function OrderTask({ x, c }: { x: Extract<ExerciseView, { type: "order" }>; c: CourseCopy }) {
+  const [chosen, setChosen] = useState<number[]>([]);
+  const full = chosen.length === x.words.length;
+  const built = chosen.map((i) => x.words[i]).join(" ");
+  const clean = (s: string) => s.toLowerCase().replace(/[.!?]/g, "").replace(/\s+/g, " ").trim();
+  const ok = full && clean(built) === clean(x.answer);
+
+  return (
+    <div>
+      <div className={`mt-3 min-h-[3rem] rounded-xl border px-3 py-2.5 text-white ${full ? (ok ? "border-teal/60 bg-teal/10" : "border-coral/50 bg-coral/10") : "border-dashed border-white/20"}`}>
+        {built || <span className="text-sm text-mist">…</span>}
+      </div>
+      <div className="mt-3 flex flex-wrap gap-2">
+        {x.words.map((w, i) => (
+          <button
+            key={i} type="button" disabled={chosen.includes(i) || full}
+            onClick={() => setChosen((s) => [...s, i])}
+            className="rounded-lg border border-white/15 bg-navy2 px-3 py-1.5 text-sm text-foam disabled:opacity-30"
+          >
+            {w}
+          </button>
+        ))}
+      </div>
+      <div className="mt-2 flex flex-wrap items-center gap-3">
+        {chosen.length > 0 && (
+          <button type="button" onClick={() => setChosen([])} className="flex items-center gap-1 text-xs text-mist hover:text-foam">
+            <RotateCcw size={13} /> {c.reset}
+          </button>
+        )}
+        {full && (
+          <p className={`flex items-start gap-1.5 text-sm ${ok ? "text-teal" : "text-coral"}`}>
+            {ok ? <CheckCircle2 size={16} className="mt-0.5 shrink-0" /> : <XCircle size={16} className="mt-0.5 shrink-0" />}
+            <span>{ok ? c.right : `${c.wrong}: ${x.answer}.`}{x.hint ? <span className="text-mist"> — {x.hint}</span> : null}</span>
+          </p>
+        )}
+      </div>
+    </div>
+  );
+}
+
+// ---------- the lesson ----------
+
+type Picked = { tok: string; w?: WordView } | null;
+
+export default function LessonClient({ lesson, copy: c, locale }: { lesson: LessonView; copy: CourseCopy; locale: Lang }) {
+  const [step, setStep] = useState(0);
+  const [picked, setPicked] = useState<Picked>(null);
+  const [showText, setShowText] = useState(false);
+  const [dAns, setDAns] = useState<Record<number, number>>({});
+  const [xAns, setXAns] = useState<Record<number, number>>({});
+  const [tAns, setTAns] = useState<Record<number, number>>({});
+  const [checked, setChecked] = useState(false);
+  const [warn, setWarn] = useState(false);
+  const [more, setMore] = useState(false);
+  const [round, setRound] = useState(0);
+  const runId = useRef<string | null>(null);
+  const top = useRef<HTMLDivElement>(null);
+
+  const lookup = useMemo(() => {
+    const m = new Map<string, WordView>();
+    for (const w of lesson.words) for (const f of w.forms) m.set(norm(f), w);
+    return m;
+  }, [lesson.words]);
+
+  // Count the run (anonymous or not) once per visit.
+  useEffect(() => {
+    let gone = false;
+    (async () => {
+      const headers: Record<string, string> = { "Content-Type": "application/json" };
+      try {
+        const { data } = await supabase.auth.getSession();
+        if (data.session) headers.Authorization = `Bearer ${data.session.access_token}`;
+      } catch { /* signed out */ }
+      const source = new URLSearchParams(window.location.search).get("from");
+      const res = await fetch("/api/english-course", {
+        method: "POST", headers,
+        body: JSON.stringify({ action: "start", lesson: lesson.slug, lang: locale, source }),
+      }).catch(() => null);
+      const j = res ? await res.json().catch(() => null) : null;
+      if (!gone && j?.id) runId.current = j.id;
+    })();
+    return () => { gone = true; stopAll(); };
+  }, [lesson.slug, locale]);
+
+  function beacon(action: string, extra: Record<string, unknown> = {}) {
+    if (!runId.current) return;
+    const body = JSON.stringify({ action, id: runId.current, ...extra });
+    if (navigator.sendBeacon) navigator.sendBeacon("/api/english-course", new Blob([body], { type: "application/json" }));
+    else void fetch("/api/english-course", { method: "POST", headers: { "Content-Type": "application/json" }, body });
+  }
+
+  function onWord(tok: string) {
+    const w = lookup.get(norm(tok));
+    setPicked({ tok, w });
+    // A lesson word's own recording when the tap is the word itself; any other
+    // form ("joined") or word is read by the browser.
+    const own = w && norm(tok) === w.w.toLowerCase();
+    play(tok, own ? w.audio : undefined);
+  }
+
+  function go(n: number) {
+    stopAll();
+    setStep(n);
+    top.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  const score = lesson.test.reduce((n, q, i) => n + (tAns[i] === q.correct ? 1 : 0), 0);
+  function checkTest() {
+    if (lesson.test.some((_, i) => tAns[i] === undefined)) { setWarn(true); return; }
+    setWarn(false);
+    setChecked(true);
+    beacon("finish", { score: lesson.test.reduce((n, q, i) => n + (tAns[i] === q.correct ? 1 : 0), 0), total: lesson.test.length });
+  }
+
+  function again() {
+    setDAns({}); setXAns({}); setTAns({}); setChecked(false); setWarn(false); setShowText(false);
+    setRound((r) => r + 1);
+    go(0);
+  }
+
+  const pct = Math.round((score / Math.max(1, lesson.test.length)) * 100);
+  const verdict = pct >= 85 ? c.great : pct >= 60 ? c.good : c.more;
+  const say = (t: string) => <Say text={t} lookup={lookup} onWord={onWord} />;
+
+  return (
+    <>
+      <div className="flex min-h-screen flex-col">
+        <Header />
+        <main className="mx-auto w-full max-w-3xl flex-1 px-4 pb-32 pt-8 sm:px-5">
+          <div ref={top} className="scroll-mt-24" />
+          <Link href="/english-course" className="inline-flex items-center gap-1 text-sm text-mist hover:text-foam">
+            <ChevronLeft size={15} /> {c.back}
+          </Link>
+          <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-brassInk">{c.module} {lesson.module} · {c.trialBadge}</p>
+          <h1 className="mt-1 font-display text-2xl font-bold text-white sm:text-3xl">{lesson.title}</h1>
+
+          {/* steps */}
+          <nav className="mt-5 flex gap-1.5 overflow-x-auto pb-1">
+            {c.steps.map((s, i) => (
+              <button
+                key={s} type="button" onClick={() => go(i)}
+                className={`shrink-0 rounded-full border px-3 py-1.5 text-xs font-semibold ${i === step ? "border-brass bg-brass text-[#061523]" : i < step ? "border-brass/40 text-brassInk" : "border-white/15 text-mist"}`}
+              >
+                {i + 1}. {s}
+              </button>
+            ))}
+          </nav>
+
+          <div className="mt-5 space-y-4">
+            {step === 0 && (
+              <>
+                <Card>
+                  <p className="text-sm font-semibold text-white">{c.goalsTitle}:</p>
+                  <ul className="mt-1.5 space-y-1 text-sm text-foam">
+                    {lesson.goals.map((g) => <li key={g}>✓ {g}</li>)}
+                  </ul>
+                  <p className="mt-3 text-xs text-mist">{c.tapHint}</p>
+                </Card>
+                <div className="grid gap-3 sm:grid-cols-2">
+                  {lesson.words.map((w) => (
+                    <Card key={w.w}>
+                      <div className="flex items-start gap-3">
+                        <PlayBtn onClick={() => play(w.w, w.audio)} label={c.listenAll} />
+                        <div className="min-w-0">
+                          <p className="font-display text-lg font-bold text-white">{w.w}</p>
+                          <p className="text-sm text-brassInk">{w.ipa}{w.cyr ? <span className="text-mist"> · {w.cyr}</span> : null}</p>
+                          <p className="mt-1 text-sm text-foam">{w.tr}</p>
+                        </div>
+                      </div>
+                      <div className="mt-3 flex items-start gap-2 border-t border-white/10 pt-3">
+                        <button type="button" onClick={() => play(w.ex, w.exAudio)} aria-label={c.example} className="mt-0.5 text-brassInk"><Volume2 size={16} /></button>
+                        <p className="text-sm italic text-mist">{say(w.ex)}</p>
+                      </div>
+                    </Card>
+                  ))}
+                </div>
+              </>
+            )}
+
+            {step === 1 && (
+              <>
+                <Card>
+                  <p className="text-xs font-semibold uppercase tracking-wide text-mist">{c.scene}</p>
+                  <h2 className="mt-1 font-display text-xl font-bold text-white">{lesson.dialogue.title}</h2>
+                  <p className="mt-1 text-sm text-foam">{lesson.dialogue.scene}</p>
+                  <div className="mt-4"><DialoguePlayer url={lesson.dialogue.audio} lines={lesson.dialogue.lines} c={c} /></div>
+                  <button type="button" onClick={() => setShowText((s) => !s)} className="mt-3 flex items-center gap-1.5 text-sm text-brassInk">
+                    {showText ? <EyeOff size={15} /> : <Eye size={15} />} {showText ? c.hideText : c.showText}
+                  </button>
+                  {showText && (
+                    <div className="mt-3 space-y-2">
+                      {lesson.dialogue.lines.map((l, i) => (
+                        <p key={i} className="text-sm leading-relaxed text-foam">
+                          <span className="mr-1.5 font-semibold text-brassInk">{l.speaker}:</span>{say(l.text)}
+                        </p>
+                      ))}
+                    </div>
+                  )}
+                </Card>
+                <h3 className="pt-2 font-display text-lg font-bold text-white">{c.questions}</h3>
+                {lesson.dialogue.questions.map((q, i) => (
+                  <Card key={`${round}-d${i}`}>
+                    <p className="text-white"><span className="mr-1.5 text-mist">{i + 1}.</span>{q.q}</p>
+                    <Choices item={q} picked={dAns[i]} onPick={(k) => setDAns((s) => ({ ...s, [i]: k }))} reveal c={c} />
+                  </Card>
+                ))}
+              </>
+            )}
+
+            {step === 2 && (
+              <>
+                <Card>
+                  <h2 className="font-display text-xl font-bold text-white">{lesson.rule.title}</h2>
+                  <div className="mt-3"><RichText text={lesson.rule.body} /></div>
+                </Card>
+                <Card>
+                  <p className="text-sm font-semibold text-white">{c.examples}</p>
+                  <ul className="mt-3 space-y-2.5">
+                    {lesson.rule.examples.map((e) => (
+                      <li key={e.text} className="flex items-start gap-2.5">
+                        <PlayBtn onClick={() => play(e.text, e.audio)} label={c.listenAll} />
+                        <p className="pt-1 text-foam">{say(e.text)}</p>
+                      </li>
+                    ))}
+                  </ul>
+                </Card>
+              </>
+            )}
+
+            {step === 3 && (
+              <>
+                <p className="text-sm text-mist">{c.practiceIntro}</p>
+                {lesson.exercises.map((x, i) => (
+                  <Card key={`${round}-x${i}`}>
+                    <p className="text-xs text-mist">{i + 1} / {lesson.exercises.length}</p>
+                    {x.type === "listen" && (
+                      <>
+                        <div className="mt-1 flex items-center gap-3">
+                          <PlayBtn big onClick={() => play(x.say, x.audio)} label={c.listenAll} />
+                          <p className="text-white">{x.prompt ?? c.listenPrompt}</p>
+                        </div>
+                        <Choices item={x} picked={xAns[i]} onPick={(k) => setXAns((s) => ({ ...s, [i]: k }))} reveal c={c} />
+                      </>
+                    )}
+                    {x.type === "gap" && (
+                      <>
+                        <p className="mt-1 text-white">{x.q.split("___").map((part, k, arr) => (
+                          <span key={k}>{part}{k < arr.length - 1 && <span className="mx-1 inline-block min-w-[4rem] border-b-2 border-brass/60 text-center text-brassInk">{xAns[i] !== undefined ? x.options[xAns[i]] : " "}</span>}</span>
+                        ))}</p>
+                        <Choices item={x} picked={xAns[i]} onPick={(k) => setXAns((s) => ({ ...s, [i]: k }))} reveal c={c} />
+                      </>
+                    )}
+                    {x.type === "order" && (
+                      <>
+                        <p className="mt-1 text-white">{c.orderPrompt}</p>
+                        <OrderTask x={x} c={c} />
+                      </>
+                    )}
+                  </Card>
+                ))}
+              </>
+            )}
+
+            {step === 4 && (
+              <>
+                <p className="text-sm text-mist">{c.testIntro}</p>
+                {lesson.test.map((q: ChoiceView, i) => (
+                  <Card key={`${round}-t${i}`}>
+                    <p className="text-white"><span className="mr-1.5 text-mist">{i + 1}.</span>{q.q}</p>
+                    <Choices item={q} picked={tAns[i]} onPick={(k) => !checked && setTAns((s) => ({ ...s, [i]: k }))} reveal={checked} c={c} />
+                  </Card>
+                ))}
+                {!checked && (
+                  <div>
+                    <button type="button" onClick={checkTest} className="rounded-xl bg-gradient-to-br from-brass to-brass2 px-6 py-3 text-sm font-bold text-[#061523]">
+                      {c.checkTest}
+                    </button>
+                    {warn && <p className="mt-2 text-sm text-coral">{c.unanswered}</p>}
+                  </div>
+                )}
+                {checked && (
+                  <div className="rounded-2xl border border-brass/40 bg-gradient-to-br from-brass/15 to-transparent p-5 sm:p-6">
+                    <div className="flex items-center gap-4">
+                      <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full border-4 border-brass text-2xl font-bold text-white">{pct}%</div>
+                      <div>
+                        <p className="flex items-center gap-1.5 font-display text-xl font-bold text-white"><Trophy size={20} className="text-brassInk" /> {c.resultTitle}</p>
+                        <p className="text-sm text-foam">{c.score.replace("{n}", String(score)).replace("{m}", String(lesson.test.length))}</p>
+                        <p className="mt-1 text-sm text-mist">{verdict}</p>
+                      </div>
+                    </div>
+                    <div className="mt-5 border-t border-white/10 pt-4">
+                      {more ? (
+                        <p className="flex items-center gap-1.5 text-sm text-teal"><CheckCircle2 size={16} /> {c.thanks}</p>
+                      ) : (
+                        <button
+                          type="button" onClick={() => { setMore(true); beacon("more"); }}
+                          className="rounded-xl bg-gradient-to-br from-brass to-brass2 px-5 py-2.5 text-sm font-bold text-[#061523]"
+                        >
+                          {c.wantMore}
+                        </button>
+                      )}
+                      <p className="mt-3 text-sm text-mist">{c.subLine}</p>
+                      <div className="mt-3 flex flex-wrap gap-2">
+                        <Link href="/subscription" className="rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">{c.subBtn}</Link>
+                        <Link href="/test-prep?test=marlins&from=course" className="rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">{c.marlinsBtn}</Link>
+                        <button type="button" onClick={again} className="flex items-center gap-1 rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">
+                          <RotateCcw size={14} /> {c.again}
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                )}
+              </>
+            )}
+          </div>
+
+          {/* step navigation */}
+          <div className="mt-6 flex items-center justify-between gap-3">
+            {step > 0 ? (
+              <button type="button" onClick={() => go(step - 1)} className="flex items-center gap-1 rounded-xl border border-white/15 px-4 py-2.5 text-sm text-foam">
+                <ChevronLeft size={16} /> {c.prev}
+              </button>
+            ) : <span />}
+            {step < 4 && (
+              <button type="button" onClick={() => go(step + 1)} className="flex items-center gap-1 rounded-xl bg-gradient-to-br from-brass to-brass2 px-5 py-2.5 text-sm font-bold text-[#061523]">
+                {c.next}: {c.steps[step + 1]} <ChevronRight size={16} />
+              </button>
+            )}
+          </div>
+          <p className="mt-8 text-xs text-mist">{c.note}</p>
+        </main>
+        <Footer />
+      </div>
+
+      {/* the tapped word */}
+      {picked && (
+        <div className="fixed inset-x-4 bottom-4 z-[60] mx-auto max-w-md rounded-2xl border border-brass/40 bg-navy2 p-4 shadow-2xl">
+          <div className="flex items-start gap-3">
+            <PlayBtn
+              onClick={() => play(picked.tok, picked.w && norm(picked.tok) === picked.w.w.toLowerCase() ? picked.w.audio : undefined)}
+              label={c.listenAll}
+            />
+            <div className="min-w-0 flex-1">
+              <p className="font-display text-lg font-bold text-white">{picked.w ? picked.w.w : picked.tok}</p>
+              {picked.w ? (
+                <>
+                  <p className="text-sm text-brassInk">{picked.w.ipa}{picked.w.cyr ? <span className="text-mist"> · {picked.w.cyr}</span> : null}</p>
+                  <p className="mt-0.5 text-sm text-foam">{picked.w.tr}</p>
+                </>
+              ) : (
+                <p className="text-xs text-mist">{c.browserVoice}</p>
+              )}
+            </div>
+            <button type="button" onClick={() => setPicked(null)} aria-label="close" className="text-mist hover:text-foam"><X size={18} /></button>
+          </div>
+        </div>
+      )}
+    </>
+  );
+}

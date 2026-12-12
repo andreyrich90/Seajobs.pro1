@@ -57,6 +57,14 @@ export default function Footer() {
     ro: "Antrenament Marlins și CES",
   } as Record<string, string>)[lang] ?? "Marlins & CES practice";
 
+  const courseLabel = ({
+    en: "Maritime English course",
+    ru: "Курс морского английского",
+    ua: "Курс морської англійської",
+    pl: "Kurs angielskiego morskiego",
+    ro: "Curs de engleză maritimă",
+  } as Record<string, string>)[lang] ?? "Maritime English course";
+
   const PLATFORM = [
     { label: t.footer_vacancies, href: "/jobs" },
     { label: t.footer_forum, href: "/forum" },
@@ -66,6 +74,7 @@ export default function Footer() {
     { label: howToApplyLabel, href: "/how-to-apply" },
     { label: t.nav_cv_builder, href: "/maritime-cv" },
     { label: testPrepLabel, href: "/test-prep" },
+    { label: courseLabel, href: "/english-course" },
   ];
 
   const contactLabel = ({ en: "Contact", ru: "Контакты", ua: "Контакти", pl: "Kontakt", ro: "Contact" } as Record<string, string>)[lang] ?? "Contact";

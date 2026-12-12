@@ -110,3 +110,32 @@ export async function voiceDialogue(lines: ClipLine[], cast: Map<string, Voice>)
   });
   return Buffer.from(await res.arrayBuffer());
 }
+
+/** The model for a single word or sentence: steadier than v3 on a few words. */
+const TTS_MODEL = "eleven_multilingual_v2";
+
+/** One voice reading a word or a sentence, as one MP3 (the course's words). */
+export async function voiceText(text: string, voice: Voice): Promise<Buffer> {
+  if (text.length > MAX_CLIP_CHARS) throw new Error(`Text too long: ${text.length} characters`);
+  const res = await call(`/v1/text-to-speech/${encodeURIComponent(voice.voice_id)}?output_format=${OUTPUT}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "audio/mpeg" },
+    body: JSON.stringify({ text, model_id: TTS_MODEL }),
+  });
+  return Buffer.from(await res.arrayBuffer());
+}
+
+/**
+ * The narrator for words and example sentences: a British voice of the asked
+ * gender when the account has one, the same one every time (by name), so a
+ * lesson's words do not change speaker from one to the next.
+ */
+export function narrator(voices: Voice[], gender: "male" | "female" = "female"): Voice {
+  const byName = [...voices].sort((a, b) => a.name.localeCompare(b.name));
+  return (
+    byName.find((v) => v.accent.includes("british") && v.gender === gender) ??
+    byName.find((v) => v.accent.includes("british")) ??
+    byName.find((v) => v.gender === gender) ??
+    byName[0]
+  );
+}

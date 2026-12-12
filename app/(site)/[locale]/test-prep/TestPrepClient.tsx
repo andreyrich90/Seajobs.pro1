@@ -74,6 +74,15 @@ function ClipPlayer({ audio, done, c }: { audio: string; done: boolean; c: TestP
     </div>
   );
 }
+/** The card that leads to the maritime English course (/english-course). */
+const COURSE_CARD: Record<string, { t: string; d: string }> = {
+  en: { t: "Maritime English course — free trial lesson", d: "Words with sound, listening with real accents, the grammar Marlins checks." },
+  ru: { t: "Курс морского английского — бесплатный пробный урок", d: "Слова со звуком, аудирование с реальными акцентами, грамматика из Marlins." },
+  ua: { t: "Курс морської англійської — безкоштовний пробний урок", d: "Слова зі звуком, аудіювання з реальними акцентами, граматика з Marlins." },
+  pl: { t: "Kurs angielskiego morskiego — darmowa lekcja próbna", d: "Słowa z dźwiękiem, słuchanie z prawdziwymi akcentami, gramatyka z Marlins." },
+  ro: { t: "Curs de engleză maritimă — lecție de probă gratuită", d: "Cuvinte cu sunet, ascultare cu accente reale, gramatica din Marlins." },
+};
+
 /** Share a signed practice result (/test-prep/r/<token>): the phone's share sheet, or links. */
 function ShareResult({ token, pct, locale, c }: { token: string; pct: number; locale: string; c: TestPrepCopy }) {
   const [open, setOpen] = useState(false);
@@ -419,6 +428,19 @@ export default function TestPrepClient({
                 )}
               </p>
             )}
+
+            {/* the maritime English course's trial lesson (lib/course.ts) */}
+            <Link
+              href="/english-course?from=test-prep"
+              className="mt-8 flex items-center gap-3 rounded-2xl border border-brass/30 bg-brass/5 p-4 hover:border-brass/60"
+            >
+              <Headphones size={22} className="shrink-0 text-brassInk" />
+              <span className="min-w-0 flex-1">
+                <span className="block font-semibold text-white">{COURSE_CARD[locale]?.t ?? COURSE_CARD.en.t}</span>
+                <span className="block text-sm text-mist">{COURSE_CARD[locale]?.d ?? COURSE_CARD.en.d}</span>
+              </span>
+              <ArrowRight size={18} className="shrink-0 text-brassInk" />
+            </Link>
 
             {landings && (
               <nav className="mt-8">
