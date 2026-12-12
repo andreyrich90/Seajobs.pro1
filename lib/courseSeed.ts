@@ -1,0 +1,54 @@
+import type { L5, LessonContent } from "@/lib/course";
+import { audioItems } from "@/lib/course";
+import crewingInterview from "@/content/course/crewing-interview.json";
+import numbersByEar from "@/content/course/numbers-by-ear.json";
+
+// Lessons kept in the repository (content/course/<slug>.json), written in a
+// Claude Code session. "Загрузить уроки из репозитория" on /admin/english-course
+// upserts them into course_lessons (syncCourseSeed). Lessons not listed here —
+// the trial lesson, joining-the-ship, went in by SQL — are left alone.
+// A new lesson: add its JSON file and one line to SEED.
+
+export type SeedLesson = {
+  slug: string; module: number; position: number; free: boolean;
+  title: L5; summary: L5; content: LessonContent;
+};
+
+export const COURSE_SEED: SeedLesson[] = [
+  crewingInterview as unknown as SeedLesson,
+  numbersByEar as unknown as SeedLesson,
+];
+
+/** What an audio key reads, so an edited sentence loses its old recording. */
+function audioText(c: LessonContent): Map<string, string> {
+  return new Map(audioItems(c).map((i) => [i.key, i.kind === "text" ? i.text : JSON.stringify(i.lines)]));
+}
+
+/* eslint-disable @typescript-eslint/no-explicit-any */
+export async function syncCourseSeed(db: any): Promise<{ slug: string; result: "created" | "updated" | "unchanged" }[]> {
+  const out: { slug: string; result: "created" | "updated" | "unchanged" }[] = [];
+  for (const s of COURSE_SEED) {
+    const { data: row } = await db.from("course_lessons").select("id, title, summary, content, module, position, free, audio").eq("slug", s.slug).maybeSingle();
+    const fields = { module: s.module, position: s.position, free: s.free, title: s.title, summary: s.summary, content: s.content };
+    if (!row) {
+      // Live at once: a paid lesson shows its content only to subscribers and
+      // admins anyway, and until it is voiced the page reads it aloud with the
+      // browser's voice.
+      const { error } = await db.from("course_lessons").insert({ slug: s.slug, status: "live", ...fields });
+      if (error) throw new Error(`${s.slug}: ${error.message}`);
+      out.push({ slug: s.slug, result: "created" });
+      continue;
+    }
+    const same = JSON.stringify({ m: row.module, p: row.position, f: row.free, t: row.title, s: row.summary, c: row.content })
+      === JSON.stringify({ m: s.module, p: s.position, f: s.free, t: s.title, s: s.summary, c: s.content });
+    if (same) { out.push({ slug: s.slug, result: "unchanged" }); continue; }
+    const before = audioText(row.content as LessonContent);
+    const after = audioText(s.content);
+    const audio: Record<string, string> = { ...(row.audio ?? {}) };
+    for (const [k, v] of after) if (before.get(k) !== v) delete audio[k];
+    const { error } = await db.from("course_lessons").update({ ...fields, audio, updated_at: new Date().toISOString() }).eq("id", row.id);
+    if (error) throw new Error(`${s.slug}: ${error.message}`);
+    out.push({ slug: s.slug, result: "updated" });
+  }
+  return out;
+}

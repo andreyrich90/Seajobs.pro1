@@ -62,6 +62,14 @@ export type CourseCopy = {
   seek: string;
   trShow: string;
   trHide: string;
+  lesson: string;
+  paid: string;
+  loading: string;
+  lockTitle: string;
+  lockBody: string;
+  lockBtn: string;
+  lockTrial: string;
+  lockSignIn: string;
 };
 
 export const COURSE_COPY: Record<Lang, CourseCopy> = {
@@ -128,6 +136,14 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     seek: "Position in the recording",
     trShow: "Show translation",
     trHide: "Hide translation",
+    lesson: 'Lesson',
+    paid: 'with the subscription',
+    loading: 'Loading the lesson…',
+    lockTitle: 'This lesson comes with the subscription',
+    lockBody: "Every lesson of the course after the first one opens with the SeaJobs.pro subscription — together with crewing agencies' contacts and the full Marlins and CES tests.",
+    lockBtn: 'Get the subscription',
+    lockTrial: 'Try the free lesson',
+    lockSignIn: 'Already subscribed? Sign in',
   },
   ru: {
     metaTitle: "Курс морского английского с аудио — бесплатный пробный урок | SeaJobs.pro",
@@ -192,6 +208,14 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     seek: "Место в записи",
     trShow: "Показать перевод",
     trHide: "Скрыть перевод",
+    lesson: 'Урок',
+    paid: 'по подписке',
+    loading: 'Загружаем урок…',
+    lockTitle: 'Этот урок входит в подписку',
+    lockBody: 'Все уроки курса, кроме первого, открываются с подпиской SeaJobs.pro — вместе с контактами крюингов и полными тестами Marlins и CES.',
+    lockBtn: 'Оформить подписку',
+    lockTrial: 'Пройти бесплатный урок',
+    lockSignIn: 'Уже есть подписка? Войдите',
   },
   ua: {
     metaTitle: "Курс морської англійської з аудіо — безкоштовний пробний урок | SeaJobs.pro",
@@ -256,6 +280,14 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     seek: "Місце в записі",
     trShow: "Показати переклад",
     trHide: "Сховати переклад",
+    lesson: 'Урок',
+    paid: 'за підпискою',
+    loading: 'Завантажуємо урок…',
+    lockTitle: 'Цей урок входить у підписку',
+    lockBody: 'Усі уроки курсу, крім першого, відкриваються з підпискою SeaJobs.pro — разом із контактами крюїнгів і повними тестами Marlins і CES.',
+    lockBtn: 'Оформити підписку',
+    lockTrial: 'Пройти безкоштовний урок',
+    lockSignIn: 'Уже маєте підписку? Увійдіть',
   },
   pl: {
     metaTitle: "Kurs angielskiego morskiego z audio — darmowa lekcja próbna | SeaJobs.pro",
@@ -320,6 +352,14 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     seek: "Miejsce w nagraniu",
     trShow: "Pokaż tłumaczenie",
     trHide: "Ukryj tłumaczenie",
+    lesson: 'Lekcja',
+    paid: 'w subskrypcji',
+    loading: 'Wczytujemy lekcję…',
+    lockTitle: 'Ta lekcja jest w subskrypcji',
+    lockBody: 'Wszystkie lekcje kursu oprócz pierwszej otwiera subskrypcja SeaJobs.pro — razem z kontaktami agencji crewingowych i pełnymi testami Marlins i CES.',
+    lockBtn: 'Wykup subskrypcję',
+    lockTrial: 'Zrób darmową lekcję',
+    lockSignIn: 'Masz już subskrypcję? Zaloguj się',
   },
   ro: {
     metaTitle: "Curs de engleză maritimă cu audio — lecție de probă gratuită | SeaJobs.pro",
@@ -384,5 +424,13 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     seek: "Poziția în înregistrare",
     trShow: "Arată traducerea",
     trHide: "Ascunde traducerea",
+    lesson: 'Lecția',
+    paid: 'cu abonament',
+    loading: 'Se încarcă lecția…',
+    lockTitle: 'Această lecție face parte din abonament',
+    lockBody: 'Toate lecțiile cursului, în afară de prima, se deschid cu abonamentul SeaJobs.pro — împreună cu contactele agențiilor de crewing și testele complete Marlins și CES.',
+    lockBtn: 'Ia abonamentul',
+    lockTrial: 'Fă lecția gratuită',
+    lockSignIn: 'Ai deja abonament? Autentifică-te',
   },
 };

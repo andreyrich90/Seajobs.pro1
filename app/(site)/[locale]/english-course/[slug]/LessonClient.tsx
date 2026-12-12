@@ -395,7 +395,7 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
           <Link href="/english-course" className="inline-flex items-center gap-1 text-sm text-mist hover:text-foam">
             <ChevronLeft size={15} /> {c.back}
           </Link>
-          <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-brassInk">{c.module} {lesson.module} · {c.trialBadge}</p>
+          <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-brassInk">{c.module} {lesson.module} · {c.lesson} {lesson.position} · {lesson.free ? c.free : c.paid}</p>
           <h1 className="mt-1 font-display text-2xl font-bold text-white sm:text-3xl">{lesson.title}</h1>
 
           {/* steps */}
@@ -568,7 +568,7 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
                       </div>
                     </div>
                     <div className="mt-5 border-t border-white/10 pt-4">
-                      {more ? (
+                      {!lesson.free ? null : more ? (
                         <p className="flex items-center gap-1.5 text-sm text-teal"><CheckCircle2 size={16} /> {c.thanks}</p>
                       ) : (
                         <button
@@ -578,9 +578,10 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
                           {c.wantMore}
                         </button>
                       )}
-                      <p className="mt-3 text-sm text-mist">{c.subLine}</p>
+                      {lesson.free && <p className="mt-3 text-sm text-mist">{c.subLine}</p>}
                       <div className="mt-3 flex flex-wrap gap-2">
-                        <Link href="/subscription" className="rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">{c.subBtn}</Link>
+                        <Link href="/english-course" className="rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">{c.back}</Link>
+                        {lesson.free && <Link href="/subscription" className="rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">{c.subBtn}</Link>}
                         <Link href="/test-prep?test=marlins&from=course" className="rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">{c.marlinsBtn}</Link>
                         <button type="button" onClick={again} className="flex items-center gap-1 rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">
                           <RotateCcw size={14} /> {c.again}

@@ -8,10 +8,14 @@ import { COURSE_COPY } from "@/lib/courseCopy";
 import { localizeLesson, pick } from "@/lib/course";
 import { lessonBySlug } from "@/lib/courseData";
 import LessonClient from "./LessonClient";
+import LessonGate from "./LessonGate";
+import { liveLessons } from "@/lib/courseData";
 
-// /english-course/<slug> — one lesson, in the reader's language. Only free
-// lessons are served for now (the trial); paid ones will need their content
-// sent through a route that checks the subscription, never in this page.
+// /english-course/<slug> — one lesson, in the reader's language. A free lesson
+// (the trial) is rendered whole. A lesson that comes with the subscription is
+// rendered as a teaser only (LessonGate): its content is fetched per reader from
+// api/english-course, which checks the subscription — it is never in this
+// cached page.
 
 export const revalidate = 86400;
 
@@ -25,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale, slug } = await params;
   if (!hasLocale(routing.locales, locale) || !SLUG_RE.test(slug)) return {};
   const row = await lessonBySlug(slug);
-  if (!row || !row.free) return {};
+  if (!row) return {};
   const lang = locale as Lang;
   const c = COURSE_COPY[lang] ?? COURSE_COPY.en;
   const title = `${pick(row.title, lang)} — ${c.h1} | SeaJobs.pro`;
@@ -52,7 +56,22 @@ export default async function LessonPage({ params }: { params: Promise<{ locale:
   const { locale, slug } = await params;
   if (!hasLocale(routing.locales, locale) || !SLUG_RE.test(slug)) notFound();
   const row = await lessonBySlug(slug);
-  if (!row || !row.free) notFound();
+  if (!row) notFound();
   const lang = locale as Lang;
-  return <LessonClient lesson={localizeLesson(row, lang)} copy={COURSE_COPY[lang] ?? COURSE_COPY.en} locale={lang} />;
+  const copy = COURSE_COPY[lang] ?? COURSE_COPY.en;
+  if (row.free) return <LessonClient lesson={localizeLesson(row, lang)} copy={copy} locale={lang} />;
+  const trial = (await liveLessons()).find((l) => l.free)?.slug ?? null;
+  const c = row.content;
+  return (
+    <LessonGate
+      teaser={{
+        slug: row.slug, module: row.module, position: row.position,
+        title: pick(row.title, lang), summary: pick(row.summary ?? undefined, lang),
+        goals: c.goals[lang] ?? c.goals.en, words: c.words.map((w) => w.w),
+      }}
+      trialSlug={trial}
+      copy={copy}
+      locale={lang}
+    />
+  );
 }
