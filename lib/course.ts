@@ -86,6 +86,8 @@ export type ExerciseView =
 export type LessonView = {
   slug: string;
   free: boolean;
+  track: string;
+  audience: string;
   module: number;
   position: number;
   title: string;
@@ -103,7 +105,7 @@ export type LessonView = {
 };
 
 export function localizeLesson(
-  row: { slug: string; free?: boolean; module: number; position: number; title: L5; summary: L5 | null; content: LessonContent; audio: Record<string, string> | null },
+  row: { slug: string; free?: boolean; track?: string; audience?: string; module: number; position: number; title: L5; summary: L5 | null; content: LessonContent; audio: Record<string, string> | null },
   lang: Lang,
 ): LessonView {
   const c = row.content;
@@ -116,6 +118,8 @@ export function localizeLesson(
   return {
     slug: row.slug,
     free: row.free ?? false,
+    track: row.track ?? "common",
+    audience: row.audience ?? "all",
     module: row.module,
     position: row.position,
     title: pick(row.title, lang),
@@ -146,15 +150,3 @@ export function localizeLesson(
     test: c.test.map(choice),
   };
 }
-
-/** The course plan shown on /english-course; a module with no live lesson reads "coming soon". */
-export const COURSE_MODULES: { n: number; title: L5 }[] = [
-  { n: 1, title: { en: "Joining the ship and the interview", ru: "Посадка на судно и собеседование", ua: "Посадка на судно та співбесіда", pl: "Zaokrętowanie i rozmowa kwalifikacyjna", ro: "Îmbarcarea și interviul" } },
-  { n: 2, title: { en: "Numbers, times and positions by ear", ru: "Числа, время и координаты на слух", ua: "Числа, час і координати на слух", pl: "Liczby, czas i pozycje ze słuchu", ro: "Numere, ore și poziții după ureche" } },
-  { n: 3, title: { en: "On the bridge: SMCP, VHF and the pilot", ru: "На мостике: SMCP, УКВ и лоцман", ua: "На містку: SMCP, УКХ і лоцман", pl: "Na mostku: SMCP, UKF i pilot", ro: "Pe punte: SMCP, VHF și pilotul" } },
-  { n: 4, title: { en: "In the engine room", ru: "В машинном отделении", ua: "У машинному відділенні", pl: "W maszynowni", ro: "În compartimentul mașini" } },
-  { n: 5, title: { en: "Alarms, drills and emergencies", ru: "Тревоги, учения и аварии", ua: "Тривоги, навчання та аварії", pl: "Alarmy, ćwiczenia i awarie", ro: "Alarme, exerciții și urgențe" } },
-  { n: 6, title: { en: "Grammar the Marlins test checks", ru: "Грамматика, которую проверяет Marlins", ua: "Граматика, яку перевіряє Marlins", pl: "Gramatyka, którą sprawdza Marlins", ro: "Gramatica verificată de Marlins" } },
-  { n: 7, title: { en: "Reading instructions and checklists", ru: "Чтение инструкций и чек-листов", ua: "Читання інструкцій і чек-листів", pl: "Czytanie instrukcji i list kontrolnych", ro: "Citirea instrucțiunilor și a listelor de verificare" } },
-  { n: 8, title: { en: "In port: PSC, the agent and stores", ru: "В порту: PSC, агент и снабжение", ua: "У порту: PSC, агент і постачання", pl: "W porcie: PSC, agent i zaopatrzenie", ro: "În port: PSC, agentul și aprovizionarea" } },
-];

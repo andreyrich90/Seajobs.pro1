@@ -39,7 +39,7 @@ export async function GET(req: Request) {
 
   const { data: row } = await admin
     .from("course_lessons")
-    .select("slug, module, position, free, title, summary, content, audio")
+    .select("slug, module, position, free, track, audience, title, summary, content, audio")
     .eq("slug", slug).eq("status", "live").maybeSingle();
   if (!row) return NextResponse.json({ ok: false }, { status: 404 });
 

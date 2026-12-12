@@ -10,13 +10,14 @@ import type { Lang } from "@/lib/langs";
 import type { CourseCopy } from "@/lib/courseCopy";
 import type { LessonView } from "@/lib/course";
 import LessonClient from "./LessonClient";
+import { trackLine } from "@/lib/coursePlan";
 
 // A lesson that comes with the subscription. Its cached page carries only the
 // teaser (title, summary, goals, the words it teaches); the content is asked
 // for per reader from api/english-course, which hands it to a subscriber or an
 // admin and answers {locked} to everyone else.
 
-export type LessonTeaser = { slug: string; module: number; position: number; title: string; summary: string; goals: string[]; words: string[] };
+export type LessonTeaser = { slug: string; track: string; audience: string; title: string; summary: string; goals: string[]; words: string[] };
 
 export default function LessonGate({ teaser, trialSlug, copy: c, locale }: { teaser: LessonTeaser; trialSlug: string | null; copy: CourseCopy; locale: Lang }) {
   const [lesson, setLesson] = useState<LessonView | null>(null);
@@ -48,7 +49,7 @@ export default function LessonGate({ teaser, trialSlug, copy: c, locale }: { tea
       <main className="mx-auto w-full max-w-3xl flex-1 px-4 pb-16 pt-8 sm:px-5">
         <Link href="/english-course" className="text-sm text-mist hover:text-foam">← {c.back}</Link>
         <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-brassInk">
-          {c.module} {teaser.module} · {c.lesson} {teaser.position} · {c.paid}
+          {trackLine(teaser.track, teaser.audience, locale)} · {c.paid}
         </p>
         <h1 className="mt-1 font-display text-2xl font-bold text-white sm:text-3xl">{teaser.title}</h1>
         <p className="mt-2 text-mist">{teaser.summary}</p>

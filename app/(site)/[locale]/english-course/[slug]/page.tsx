@@ -65,7 +65,7 @@ export default async function LessonPage({ params }: { params: Promise<{ locale:
   return (
     <LessonGate
       teaser={{
-        slug: row.slug, module: row.module, position: row.position,
+        slug: row.slug, track: row.track, audience: row.audience,
         title: pick(row.title, lang), summary: pick(row.summary ?? undefined, lang),
         goals: c.goals[lang] ?? c.goals.en, words: c.words.map((w) => w.w),
       }}

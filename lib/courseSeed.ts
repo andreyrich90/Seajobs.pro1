@@ -3,6 +3,7 @@ import { audioItems } from "@/lib/course";
 import crewingInterview from "@/content/course/crewing-interview.json";
 import numbersByEar from "@/content/course/numbers-by-ear.json";
 import pilotOnBoard from "@/content/course/pilot-on-board.json";
+import engineRounds from "@/content/course/engine-rounds.json";
 
 // Lessons kept in the repository (content/course/<slug>.json), written in a
 // Claude Code session. "Загрузить уроки из репозитория" on /admin/english-course
@@ -12,6 +13,7 @@ import pilotOnBoard from "@/content/course/pilot-on-board.json";
 
 export type SeedLesson = {
   slug: string; module: number; position: number; free: boolean;
+  track: "common" | "deck" | "engine" | "galley"; audience: "all" | "ratings" | "officers";
   title: L5; summary: L5; content: LessonContent;
 };
 
@@ -19,6 +21,7 @@ export const COURSE_SEED: SeedLesson[] = [
   crewingInterview as unknown as SeedLesson,
   numbersByEar as unknown as SeedLesson,
   pilotOnBoard as unknown as SeedLesson,
+  engineRounds as unknown as SeedLesson,
 ];
 
 /** What an audio key reads, so an edited sentence loses its old recording. */
@@ -30,8 +33,8 @@ function audioText(c: LessonContent): Map<string, string> {
 export async function syncCourseSeed(db: any): Promise<{ slug: string; result: "created" | "updated" | "unchanged" }[]> {
   const out: { slug: string; result: "created" | "updated" | "unchanged" }[] = [];
   for (const s of COURSE_SEED) {
-    const { data: row } = await db.from("course_lessons").select("id, title, summary, content, module, position, free, audio").eq("slug", s.slug).maybeSingle();
-    const fields = { module: s.module, position: s.position, free: s.free, title: s.title, summary: s.summary, content: s.content };
+    const { data: row } = await db.from("course_lessons").select("id, title, summary, content, module, position, free, track, audience, audio").eq("slug", s.slug).maybeSingle();
+    const fields = { module: s.module, position: s.position, free: s.free, track: s.track, audience: s.audience, title: s.title, summary: s.summary, content: s.content };
     if (!row) {
       // Live at once: a paid lesson shows its content only to subscribers and
       // admins anyway, and until it is voiced the page reads it aloud with the
@@ -41,8 +44,8 @@ export async function syncCourseSeed(db: any): Promise<{ slug: string; result: "
       out.push({ slug: s.slug, result: "created" });
       continue;
     }
-    const same = JSON.stringify({ m: row.module, p: row.position, f: row.free, t: row.title, s: row.summary, c: row.content })
-      === JSON.stringify({ m: s.module, p: s.position, f: s.free, t: s.title, s: s.summary, c: s.content });
+    const same = JSON.stringify({ m: row.module, p: row.position, f: row.free, k: row.track, a: row.audience, t: row.title, s: row.summary, c: row.content })
+      === JSON.stringify({ m: s.module, p: s.position, f: s.free, k: s.track, a: s.audience, t: s.title, s: s.summary, c: s.content });
     if (same) { out.push({ slug: s.slug, result: "unchanged" }); continue; }
     const before = audioText(row.content as LessonContent);
     const after = audioText(s.content);

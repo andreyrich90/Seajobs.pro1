@@ -3,6 +3,8 @@
  "module": 1,
  "position": 2,
  "free": false,
+ "track": "common",
+ "audience": "all",
  "title": {
   "en": "The crewing interview: questions you will hear",
   "ru": "Собеседование с крюингом: вопросы, которые вы услышите",

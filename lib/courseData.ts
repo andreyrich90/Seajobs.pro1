@@ -10,18 +10,20 @@ export type LessonRow = {
   module: number;
   position: number;
   free: boolean;
+  track: string;
+  audience: string;
   title: L5;
   summary: L5 | null;
   content: LessonContent;
   audio: Record<string, string> | null;
 };
 
-export type LessonListItem = Pick<LessonRow, "slug" | "module" | "position" | "free" | "title" | "summary">;
+export type LessonListItem = Pick<LessonRow, "slug" | "module" | "position" | "free" | "track" | "audience" | "title" | "summary">;
 
 export async function liveLessons(): Promise<LessonListItem[]> {
   const { data, error } = await getServerSupabase()
     .from("course_lessons")
-    .select("slug, module, position, free, title, summary")
+    .select("slug, module, position, free, track, audience, title, summary")
     .eq("status", "live")
     .order("module")
     .order("position");
@@ -36,7 +38,7 @@ export async function liveLessons(): Promise<LessonListItem[]> {
 export async function lessonBySlug(slug: string): Promise<LessonRow | null> {
   const { data, error } = await getServerSupabase()
     .from("course_lessons")
-    .select("id, slug, module, position, free, title, summary, content, audio")
+    .select("id, slug, module, position, free, track, audience, title, summary, content, audio")
     .eq("slug", slug)
     .eq("status", "live")
     .maybeSingle();

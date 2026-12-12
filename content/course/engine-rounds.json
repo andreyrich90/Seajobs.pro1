@@ -1,0 +1,950 @@
+{
+ "slug": "engine-rounds",
+ "module": 4,
+ "position": 1,
+ "free": false,
+ "track": "engine",
+ "audience": "ratings",
+ "title": {
+  "en": "Engine room rounds: reporting what you see",
+  "ru": "Обход машинного отделения: как доложить, что видишь",
+  "ua": "Обхід машинного відділення: як доповісти, що бачиш",
+  "pl": "Obchód maszynowni: jak zameldować, co widzisz",
+  "ro": "Rondul în compartimentul mașini: cum raportezi ce vezi"
+ },
+ "summary": {
+  "en": "A leak on the purifier, a rising bilge and a clear report to the Second Engineer — what, where, how much, what you did.",
+  "ru": "Течь на сепараторе, растущий уровень в льялах и чёткий доклад механику — что, где, сколько, что сделал.",
+  "ua": "Теча на сепараторі, зростання рівня в льялах і чітка доповідь механіку — що, де, скільки, що зробив.",
+  "pl": "Wyciek na wirówce, rosnąca zęza i jasny meldunek do Second Engineera — co, gdzie, ile, co zrobiłeś.",
+  "ro": "O scurgere la separator, santina care crește și un raport clar către Second Engineer — ce, unde, cât, ce ai făcut."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 12 words of the engine room: leak, flange, gasket, purifier, bilge…",
+    "follow a Motorman's report to the Second Engineer by ear",
+    "report a problem in four steps: what, where, how much, what you did"
+   ],
+   "ru": [
+    "выучите 12 слов машинного отделения: leak, flange, gasket, purifier, bilge…",
+    "поймёте на слух доклад Motorman механику (Second Engineer)",
+    "научитесь докладывать в четыре шага: что, где, сколько, что сделал"
+   ],
+   "ua": [
+    "вивчите 12 слів машинного відділення: leak, flange, gasket, purifier, bilge…",
+    "зрозумієте на слух доповідь Motorman механіку (Second Engineer)",
+    "навчитеся доповідати в чотири кроки: що, де, скільки, що зробив"
+   ],
+   "pl": [
+    "poznasz 12 słów z maszynowni: leak, flange, gasket, purifier, bilge…",
+    "zrozumiesz ze słuchu meldunek Motormana do Second Engineera",
+    "nauczysz się meldować w czterech krokach: co, gdzie, ile, co zrobiłeś"
+   ],
+   "ro": [
+    "învățați 12 cuvinte din compartimentul mașini: leak, flange, gasket, purifier, bilge…",
+    "înțelegeți după ureche raportul unui Motorman către Second Engineer",
+    "raportați o problemă în patru pași: ce, unde, cât, ce ați făcut"
+   ]
+  },
+  "words": [
+   {
+    "w": "engine room",
+    "ipa": "/ˈendʒɪn ruːm/",
+    "cyr": "э́нджин рум",
+    "tr": {
+     "en": "the space where the main engine and machinery are",
+     "ru": "машинное отделение",
+     "ua": "машинне відділення",
+     "pl": "maszynownia",
+     "ro": "compartimentul mașini"
+    },
+    "ex": "I'm doing my round in the engine room.",
+    "forms": [
+     "engine"
+    ],
+    "exTr": {
+     "ru": "Я делаю обход в машинном отделении.",
+     "ua": "Я роблю обхід у машинному відділенні.",
+     "pl": "Robię obchód w maszynowni.",
+     "ro": "Îmi fac rondul în compartimentul mașini."
+    }
+   },
+   {
+    "w": "round",
+    "ipa": "/raʊnd/",
+    "cyr": "ра́унд",
+    "tr": {
+     "en": "a regular walk to check the machinery",
+     "ru": "обход",
+     "ua": "обхід",
+     "pl": "obchód",
+     "ro": "rond"
+    },
+    "ex": "Make a round every hour and check the gauges.",
+    "forms": [
+     "round",
+     "rounds"
+    ],
+    "exTr": {
+     "ru": "Делай обход каждый час и проверяй приборы.",
+     "ua": "Роби обхід щогодини й перевіряй прилади.",
+     "pl": "Rób obchód co godzinę i sprawdzaj wskaźniki.",
+     "ro": "Fă un rond în fiecare oră și verifică manometrele."
+    }
+   },
+   {
+    "w": "leak",
+    "ipa": "/liːk/",
+    "cyr": "лик",
+    "tr": {
+     "en": "liquid escaping where it should not; to escape like this",
+     "ru": "течь; протекать",
+     "ua": "теча; протікати",
+     "pl": "wyciek; przeciekać",
+     "ro": "scurgere; a curge (pierdere)"
+    },
+    "ex": "There is a small leak on the cooling water pump.",
+    "forms": [
+     "leak",
+     "leaks",
+     "leaking",
+     "leaked",
+     "leakage"
+    ],
+    "exTr": {
+     "ru": "На насосе охлаждающей воды небольшая течь.",
+     "ua": "На насосі охолоджувальної води невелика теча.",
+     "pl": "Na pompie wody chłodzącej jest mały wyciek.",
+     "ro": "Pe pompa de apă de răcire este o mică scurgere."
+    }
+   },
+   {
+    "w": "pressure gauge",
+    "ipa": "/ˈpreʃə ɡeɪdʒ/",
+    "cyr": "прэ́шэ гэ́йдж",
+    "tr": {
+     "en": "the dial that shows pressure",
+     "ru": "манометр",
+     "ua": "манометр",
+     "pl": "manometr",
+     "ro": "manometru"
+    },
+    "ex": "The pressure gauge shows three bar.",
+    "forms": [
+     "pressure",
+     "gauge",
+     "gauges"
+    ],
+    "exTr": {
+     "ru": "Манометр показывает три бара.",
+     "ua": "Манометр показує три бари.",
+     "pl": "Manometr pokazuje trzy bary.",
+     "ro": "Manometrul arată trei bari."
+    }
+   },
+   {
+    "w": "purifier",
+    "ipa": "/ˈpjʊərɪfaɪə/",
+    "cyr": "пью́рифайэ",
+    "tr": {
+     "en": "a machine that cleans fuel or lube oil by spinning it",
+     "ru": "сепаратор",
+     "ua": "сепаратор",
+     "pl": "wirówka (separator)",
+     "ro": "separator"
+    },
+    "ex": "The fuel oil purifier is running normally.",
+    "forms": [
+     "purifier",
+     "purifiers"
+    ],
+    "exTr": {
+     "ru": "Топливный сепаратор работает нормально.",
+     "ua": "Паливний сепаратор працює нормально.",
+     "pl": "Wirówka paliwa pracuje normalnie.",
+     "ro": "Separatorul de combustibil funcționează normal."
+    }
+   },
+   {
+    "w": "bilge",
+    "ipa": "/bɪldʒ/",
+    "cyr": "билдж",
+    "tr": {
+     "en": "the lowest part of the engine room, where oily water collects",
+     "ru": "льяла (трюмные воды)",
+     "ua": "льяла (трюмні води)",
+     "pl": "zęza",
+     "ro": "santina"
+    },
+    "ex": "Check the bilge level before the end of the watch.",
+    "forms": [
+     "bilge",
+     "bilges"
+    ],
+    "exTr": {
+     "ru": "Проверь уровень в льялах до конца вахты.",
+     "ua": "Перевір рівень у льялах до кінця вахти.",
+     "pl": "Sprawdź poziom w zęzie przed końcem wachty.",
+     "ro": "Verifică nivelul din santină înainte de sfârșitul cartului."
+    }
+   },
+   {
+    "w": "flange",
+    "ipa": "/flændʒ/",
+    "cyr": "флэ́ндж",
+    "tr": {
+     "en": "the flat ring that joins two pipes with bolts",
+     "ru": "фланец",
+     "ua": "фланець",
+     "pl": "kołnierz",
+     "ro": "flanșă"
+    },
+    "ex": "Oil is dripping from the flange.",
+    "forms": [
+     "flange",
+     "flanges"
+    ],
+    "exTr": {
+     "ru": "Масло капает из фланца.",
+     "ua": "Олива капає з фланця.",
+     "pl": "Olej kapie z kołnierza.",
+     "ro": "Uleiul picură din flanșă."
+    }
+   },
+   {
+    "w": "gasket",
+    "ipa": "/ˈɡæskɪt/",
+    "cyr": "гэ́скит",
+    "tr": {
+     "en": "a soft ring between two flanges that stops leaks",
+     "ru": "прокладка",
+     "ua": "прокладка",
+     "pl": "uszczelka",
+     "ro": "garnitură"
+    },
+    "ex": "We need a new gasket for this flange.",
+    "forms": [
+     "gasket",
+     "gaskets"
+    ],
+    "exTr": {
+     "ru": "Для этого фланца нужна новая прокладка.",
+     "ua": "Для цього фланця потрібна нова прокладка.",
+     "pl": "Potrzebujemy nowej uszczelki do tego kołnierza.",
+     "ro": "Avem nevoie de o garnitură nouă pentru această flanșă."
+    }
+   },
+   {
+    "w": "spanner",
+    "ipa": "/ˈspænə/",
+    "cyr": "спэ́нэ",
+    "tr": {
+     "en": "a tool for turning nuts and bolts (a wrench)",
+     "ru": "гаечный ключ",
+     "ua": "гайковий ключ",
+     "pl": "klucz płaski",
+     "ro": "cheie fixă"
+    },
+    "ex": "Pass me the twenty-four millimetre spanner, please.",
+    "forms": [
+     "spanner",
+     "spanners",
+     "wrench"
+    ],
+    "exTr": {
+     "ru": "Подай мне, пожалуйста, ключ на 24.",
+     "ua": "Подай мені, будь ласка, ключ на 24.",
+     "pl": "Podaj mi, proszę, klucz 24.",
+     "ro": "Dă-mi, te rog, cheia de 24."
+    }
+   },
+   {
+    "w": "spare part",
+    "ipa": "/ˌspeə ˈpɑːt/",
+    "cyr": "спэ́э па́т",
+    "tr": {
+     "en": "a new part kept on board to replace a broken one",
+     "ru": "запчасть",
+     "ua": "запчастина",
+     "pl": "część zamienna",
+     "ro": "piesă de schimb"
+    },
+    "ex": "Take the spare part from the store, shelf B three.",
+    "forms": [
+     "spare",
+     "spares",
+     "part",
+     "parts"
+    ],
+    "exTr": {
+     "ru": "Возьми запчасть на складе, полка B3.",
+     "ua": "Візьми запчастину на складі, полиця B3.",
+     "pl": "Weź część zamienną z magazynu, półka B3.",
+     "ro": "Ia piesa de schimb din magazie, raftul B3."
+    }
+   },
+   {
+    "w": "isolate",
+    "ipa": "/ˈaɪsəleɪt/",
+    "cyr": "а́йсэлэйт",
+    "tr": {
+     "en": "to shut off the valves and power so nothing can flow or start",
+     "ru": "отсечь, перекрыть (изолировать)",
+     "ua": "відсікти, перекрити (ізолювати)",
+     "pl": "odciąć (zablokować)",
+     "ro": "a izola (a închide)"
+    },
+    "ex": "Isolate the pump before you open it.",
+    "forms": [
+     "isolate",
+     "isolated",
+     "isolating",
+     "isolation"
+    ],
+    "exTr": {
+     "ru": "Перекрой насос, прежде чем вскрывать его.",
+     "ua": "Перекрий насос, перш ніж розкривати його.",
+     "pl": "Odetnij pompę, zanim ją otworzysz.",
+     "ro": "Izolează pompa înainte s-o deschizi."
+    }
+   },
+   {
+    "w": "drip tray",
+    "ipa": "/ˈdrɪp treɪ/",
+    "cyr": "дрип трэй",
+    "tr": {
+     "en": "a small tray under a leak that catches the oil",
+     "ru": "поддон",
+     "ua": "піддон",
+     "pl": "taca ociekowa",
+     "ro": "tavă de colectare"
+    },
+    "ex": "Put a drip tray under the leak.",
+    "forms": [
+     "drip",
+     "tray",
+     "trays"
+    ],
+    "exTr": {
+     "ru": "Поставь поддон под течь.",
+     "ua": "Постав піддон під течу.",
+     "pl": "Postaw tacę pod wyciek.",
+     "ro": "Pune o tavă sub scurgere."
+    }
+   }
+  ],
+  "dialogue": {
+   "title": {
+    "en": "A leak on the purifier",
+    "ru": "Течь на сепараторе",
+    "ua": "Теча на сепараторі",
+    "pl": "Wyciek na wirówce",
+    "ro": "O scurgere la separator"
+   },
+   "scene": {
+    "en": "Petro, a Motorman, finds a leak during his round and calls the Second Engineer. Listen for where, how much and what to do.",
+    "ru": "Петро, Motorman, находит течь во время обхода и звонит механику (Second Engineer). Слушайте: где, сколько и что делать.",
+    "ua": "Петро, Motorman, знаходить течу під час обходу й телефонує механіку (Second Engineer). Слухайте: де, скільки й що робити.",
+    "pl": "Petro, Motorman, znajduje wyciek podczas obchodu i dzwoni do Second Engineera. Słuchaj: gdzie, ile i co robić.",
+    "ro": "Petro, Motorman, găsește o scurgere în timpul rondului și îl sună pe Second Engineer. Ascultați: unde, cât și ce e de făcut."
+   },
+   "lines": [
+    {
+     "speaker": "Motorman",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Second Engineer, this is Motorman Petro. I'm in the purifier room on my round."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Go ahead, Petro."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "There is a leak on the fuel oil purifier. Oil is dripping from the flange on the inlet pipe."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "indian",
+     "gender": "male",
+     "text": "How much oil is leaking?"
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Not much. About one drop every two seconds. I have put a drip tray under it."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "indian",
+     "gender": "male",
+     "text": "OK. Is the purifier running normally?"
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Yes, it's running. The pressure gauge shows two point five bar, as usual."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Good. Keep it running for now. After the watch we will isolate it and change the gasket. Take a new gasket from the spare parts store, shelf B three."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Shelf B three. Understood. Anything else?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Check the bilge level and tell me the sounding."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "The bilge sounding is forty centimetres. It's rising slowly."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Forty centimetres. Pump the bilge to the holding tank, not overboard. Report when it's done."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Pump the bilge to the holding tank. I'll report when it's done."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Second Engineer, это Motorman Петро. Я в сепараторной, на обходе.",
+     "ua": "Second Engineer, це Motorman Петро. Я в сепараторній, на обході.",
+     "pl": "Second Engineer, tu Motorman Petro. Jestem w pomieszczeniu wirówek, na obchodzie.",
+     "ro": "Second Engineer, aici Motorman Petro. Sunt în compartimentul separatoarelor, la rond."
+    },
+    {
+     "ru": "Слушаю, Петро.",
+     "ua": "Слухаю, Петре.",
+     "pl": "Słucham, Petro.",
+     "ro": "Te ascult, Petro."
+    },
+    {
+     "ru": "На топливном сепараторе течь. Масло капает из фланца на входной трубе.",
+     "ua": "На паливному сепараторі теча. Олива капає з фланця на вхідній трубі.",
+     "pl": "Na wirówce paliwa jest wyciek. Olej kapie z kołnierza na rurze wlotowej.",
+     "ro": "Este o scurgere la separatorul de combustibil. Uleiul picură din flanșa de pe conducta de intrare."
+    },
+    {
+     "ru": "Сколько масла течёт?",
+     "ua": "Скільки оливи тече?",
+     "pl": "Ile oleju cieknie?",
+     "ro": "Cât ulei curge?"
+    },
+    {
+     "ru": "Немного. Примерно одна капля в две секунды. Я поставил под неё поддон.",
+     "ua": "Небагато. Приблизно одна крапля за дві секунди. Я поставив під неї піддон.",
+     "pl": "Niewiele. Mniej więcej kropla co dwie sekundy. Podstawiłem tacę.",
+     "ro": "Nu mult. Cam o picătură la două secunde. Am pus o tavă dedesubt."
+    },
+    {
+     "ru": "Ясно. Сепаратор работает нормально?",
+     "ua": "Зрозуміло. Сепаратор працює нормально?",
+     "pl": "Dobrze. Czy wirówka pracuje normalnie?",
+     "ro": "Bine. Separatorul funcționează normal?"
+    },
+    {
+     "ru": "Да, работает. Манометр показывает 2,5 бара, как обычно.",
+     "ua": "Так, працює. Манометр показує 2,5 бара, як зазвичай.",
+     "pl": "Tak, pracuje. Manometr pokazuje 2,5 bara, jak zwykle.",
+     "ro": "Da, funcționează. Manometrul arată 2,5 bari, ca de obicei."
+    },
+    {
+     "ru": "Хорошо. Пока пусть работает. После вахты перекроем его и заменим прокладку. Возьми новую прокладку на складе запчастей, полка B3.",
+     "ua": "Добре. Поки хай працює. Після вахти перекриємо його й замінимо прокладку. Візьми нову прокладку на складі запчастин, полиця B3.",
+     "pl": "Dobrze. Na razie niech pracuje. Po wachcie odetniemy ją i wymienimy uszczelkę. Weź nową uszczelkę z magazynu części, półka B3.",
+     "ro": "Bine. Deocamdată lasă-l să meargă. După cart îl izolăm și schimbăm garnitura. Ia o garnitură nouă din magazia de piese, raftul B3."
+    },
+    {
+     "ru": "Полка B3. Понял. Что-нибудь ещё?",
+     "ua": "Полиця B3. Зрозумів. Щось іще?",
+     "pl": "Półka B3. Zrozumiałem. Coś jeszcze?",
+     "ro": "Raftul B3. Am înțeles. Altceva?"
+    },
+    {
+     "ru": "Проверь уровень в льялах и скажи замер.",
+     "ua": "Перевір рівень у льялах і скажи замір.",
+     "pl": "Sprawdź poziom w zęzie i podaj sondowanie.",
+     "ro": "Verifică nivelul din santină și spune-mi sondajul."
+    },
+    {
+     "ru": "Замер в льялах — сорок сантиметров. Медленно растёт.",
+     "ua": "Замір у льялах — сорок сантиметрів. Повільно зростає.",
+     "pl": "Sondowanie zęzy — czterdzieści centymetrów. Powoli rośnie.",
+     "ro": "Sondajul santinei este de patruzeci de centimetri. Crește încet."
+    },
+    {
+     "ru": "Сорок сантиметров. Откачай льяльные воды в сборный танк, не за борт. Доложи, когда закончишь.",
+     "ua": "Сорок сантиметрів. Відкачай лляльні води в збірний танк, не за борт. Доповіси, коли закінчиш.",
+     "pl": "Czterdzieści centymetrów. Przepompuj zęzę do zbiornika, nie za burtę. Zamelduj po zakończeniu.",
+     "ro": "Patruzeci de centimetri. Pompează santina în tancul de colectare, nu peste bord. Raportează când ai terminat."
+    },
+    {
+     "ru": "Откачать льялы в сборный танк. Доложу, когда закончу.",
+     "ua": "Відкачати льяла у збірний танк. Доповім, коли закінчу.",
+     "pl": "Przepompować zęzę do zbiornika. Zamelduję po zakończeniu.",
+     "ro": "Pompez santina în tancul de colectare. Raportez când termin."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the leak?",
+     "options": [
+      "On the lube oil pump",
+      "On the fuel oil purifier",
+      "On the boiler",
+      "On the main engine"
+     ],
+     "correct": 1
+    },
+    {
+     "q": "Where exactly is the oil coming from?",
+     "options": [
+      "The drip tray",
+      "The bilge well",
+      "The flange on the inlet pipe",
+      "The pressure gauge"
+     ],
+     "correct": 2
+    },
+    {
+     "q": "What does the pressure gauge show?",
+     "options": [
+      "2.5 bar",
+      "25 bar",
+      "5.2 bar",
+      "2.05 bar"
+     ],
+     "correct": 0
+    },
+    {
+     "q": "When will they change the gasket?",
+     "options": [
+      "After the watch",
+      "Right now",
+      "Tomorrow morning",
+      "In the next port"
+     ],
+     "correct": 0
+    },
+    {
+     "q": "Where is the new gasket?",
+     "options": [
+      "Shelf B3",
+      "Shelf B8",
+      "Shelf D3",
+      "Shelf E3"
+     ],
+     "correct": 0
+    },
+    {
+     "q": "Where must the bilge water go?",
+     "options": [
+      "Overboard",
+      "To the fuel oil tank",
+      "Into the drip tray",
+      "To the holding tank"
+     ],
+     "correct": 3
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Reporting: Present Continuous or Present Simple",
+    "ru": "Доклад: Present Continuous или Present Simple",
+    "ua": "Доповідь: Present Continuous чи Present Simple",
+    "pl": "Meldunek: Present Continuous czy Present Simple",
+    "ro": "Raportul: Present Continuous sau Present Simple"
+   },
+   "body": {
+    "en": "**Present Continuous** (is / are + -ing) — something happening **now**, or changing:\n• Oil **is leaking** from the flange.\n• The bilge level **is rising** slowly.\n\n**Present Simple** — what is **normal**, always or usually true:\n• The purifier normally **runs** at two point five bar.\n• The pump **starts** automatically at high level.\n\nThat is how an engineer hears the difference between \"normal\" and \"a problem now\".\n\n**A good report** goes in four steps: **what** — **where** — **how much** — **what you did**:\n\"There is a leak on the purifier. Oil is dripping from the inlet flange. About one drop every two seconds. I have put a drip tray under it.\" ",
+    "ru": "**Present Continuous** (is / are + -ing) — то, что происходит **сейчас** или меняется:\n• Oil **is leaking** from the flange. — Масло течёт из фланца.\n• The bilge level **is rising** slowly. — Уровень в льялах медленно растёт.\n\n**Present Simple** — то, что **нормально**, бывает всегда или обычно:\n• The purifier normally **runs** at two point five bar. — Сепаратор обычно работает при 2,5 бара.\n• The pump **starts** automatically at high level. — Насос включается автоматически на высоком уровне.\n\nТак механик на слух отличает «норма» от «проблема сейчас».\n\n**Хороший доклад** — четыре шага: **что** — **где** — **сколько** — **что сделал**:\n«There is a leak on the purifier. Oil is dripping from the inlet flange. About one drop every two seconds. I have put a drip tray under it.»",
+    "ua": "**Present Continuous** (is / are + -ing) — те, що відбувається **зараз** або змінюється:\n• Oil **is leaking** from the flange. — Олива тече з фланця.\n• The bilge level **is rising** slowly. — Рівень у льялах повільно зростає.\n\n**Present Simple** — те, що **нормально**, буває завжди чи зазвичай:\n• The purifier normally **runs** at two point five bar. — Сепаратор зазвичай працює при 2,5 бара.\n• The pump **starts** automatically at high level. — Насос вмикається автоматично на високому рівні.\n\nТак механік на слух відрізняє «норма» від «проблема зараз».\n\n**Гарна доповідь** — чотири кроки: **що** — **де** — **скільки** — **що зробив**:\n«There is a leak on the purifier. Oil is dripping from the inlet flange. About one drop every two seconds. I have put a drip tray under it.»",
+    "pl": "**Present Continuous** (is / are + -ing) — to, co dzieje się **teraz** albo się zmienia:\n• Oil **is leaking** from the flange. — Olej cieknie z kołnierza.\n• The bilge level **is rising** slowly. — Poziom w zęzie powoli rośnie.\n\n**Present Simple** — to, co **normalne**, zawsze albo zwykle prawdziwe:\n• The purifier normally **runs** at two point five bar. — Wirówka zwykle pracuje przy 2,5 bara.\n• The pump **starts** automatically at high level. — Pompa włącza się automatycznie przy wysokim poziomie.\n\nTak mechanik słyszy różnicę między „normą” a „problemem teraz”.\n\n**Dobry meldunek** ma cztery kroki: **co** — **gdzie** — **ile** — **co zrobiłeś**:\n„There is a leak on the purifier. Oil is dripping from the inlet flange. About one drop every two seconds. I have put a drip tray under it.”",
+    "ro": "**Present Continuous** (is / are + -ing) — ce se întâmplă **acum** sau se schimbă:\n• Oil **is leaking** from the flange. — Uleiul curge din flanșă.\n• The bilge level **is rising** slowly. — Nivelul din santină crește încet.\n\n**Present Simple** — ce este **normal**, adevărat mereu sau de obicei:\n• The purifier normally **runs** at two point five bar. — Separatorul merge de obicei la 2,5 bari.\n• The pump **starts** automatically at high level. — Pompa pornește automat la nivel ridicat.\n\nAșa aude mecanicul diferența dintre „normal” și „o problemă acum”.\n\n**Un raport bun** are patru pași: **ce** — **unde** — **cât** — **ce ai făcut**:\n„There is a leak on the purifier. Oil is dripping from the inlet flange. About one drop every two seconds. I have put a drip tray under it.”"
+   },
+   "examples": [
+    "Oil is leaking from the flange.",
+    "The bilge level is rising slowly.",
+    "The purifier normally runs at two point five bar.",
+    "The pump starts automatically at high level.",
+    "There is a leak on the fuel oil purifier."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Масло течёт из фланца.",
+     "ua": "Олива тече з фланця.",
+     "pl": "Olej cieknie z kołnierza.",
+     "ro": "Uleiul curge din flanșă."
+    },
+    {
+     "ru": "Уровень в льялах медленно растёт.",
+     "ua": "Рівень у льялах повільно зростає.",
+     "pl": "Poziom w zęzie powoli rośnie.",
+     "ro": "Nivelul din santină crește încet."
+    },
+    {
+     "ru": "Сепаратор обычно работает при 2,5 бара.",
+     "ua": "Сепаратор зазвичай працює при 2,5 бара.",
+     "pl": "Wirówka zwykle pracuje przy 2,5 bara.",
+     "ro": "Separatorul merge de obicei la 2,5 bari."
+    },
+    {
+     "ru": "Насос включается автоматически на высоком уровне.",
+     "ua": "Насос вмикається автоматично на високому рівні.",
+     "pl": "Pompa włącza się automatycznie przy wysokim poziomie.",
+     "ro": "Pompa pornește automat la nivel ridicat."
+    },
+    {
+     "ru": "На топливном сепараторе течь.",
+     "ua": "На паливному сепараторі теча.",
+     "pl": "Na wirówce paliwa jest wyciek.",
+     "ro": "Este o scurgere la separatorul de combustibil."
+    }
+   ]
+  },
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "leak",
+    "options": [
+     "like",
+     "lick",
+     "leak",
+     "lake"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "gasket",
+    "options": [
+     "casket",
+     "gasket",
+     "basket",
+     "jacket"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "The pressure is three point two bar.",
+    "options": [
+     "3.02 bar",
+     "32 bar",
+     "3.2 bar",
+     "2.3 bar"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose the figures you heard",
+     "ru": "Послушайте и выберите цифры, которые прозвучали",
+     "ua": "Послухайте й виберіть цифри, які прозвучали",
+     "pl": "Posłuchaj i wybierz liczby, które usłyszałeś",
+     "ro": "Ascultați și alegeți cifrele auzite"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "The bilge sounding is sixty centimetres.",
+    "options": [
+     "60 cm",
+     "66 cm",
+     "6 cm",
+     "16 cm"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose the figures you heard",
+     "ru": "Послушайте и выберите цифры, которые прозвучали",
+     "ua": "Послухайте й виберіть цифри, які прозвучали",
+     "pl": "Posłuchaj i wybierz liczby, które usłyszałeś",
+     "ro": "Ascultați și alegeți cifrele auzite"
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Look! Oil ___ from the flange.",
+    "options": [
+     "leaked",
+     "leaks",
+     "leak",
+     "is leaking"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "'Look!' — it is happening now: Present Continuous.",
+     "ru": "«Look!» — это происходит сейчас: Present Continuous.",
+     "ua": "«Look!» — це відбувається зараз: Present Continuous.",
+     "pl": "„Look!” — dzieje się teraz: Present Continuous.",
+     "ro": "„Look!” — se întâmplă acum: Present Continuous."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The cooling water pump normally ___ at three bar.",
+    "options": [
+     "is running",
+     "run",
+     "runs",
+     "running"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "'Normally' — what is usual: Present Simple.",
+     "ru": "«Normally» — как обычно: Present Simple.",
+     "ua": "«Normally» — як зазвичай: Present Simple.",
+     "pl": "„Normally” — to, co zwykle: Present Simple.",
+     "ro": "„Normally” — ce e obișnuit: Present Simple."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Put a drip ___ under the leak.",
+    "options": [
+     "tank",
+     "trap",
+     "track",
+     "tray"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "A drip tray catches the oil.",
+     "ru": "Поддон (drip tray) собирает масло.",
+     "ua": "Піддон (drip tray) збирає оливу.",
+     "pl": "Taca ociekowa zbiera olej.",
+     "ro": "Tava (drip tray) adună uleiul."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Never pump the bilge ___. Use the holding tank.",
+    "options": [
+     "aboard",
+     "on board",
+     "overboard",
+     "upstairs"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Oily bilge water must not go into the sea (MARPOL).",
+     "ru": "Льяльные воды нельзя сбрасывать в море (MARPOL).",
+     "ua": "Лляльні води не можна скидати в море (MARPOL).",
+     "pl": "Wody zęzowej nie wolno spuszczać do morza (MARPOL).",
+     "ro": "Apa de santină nu are voie în mare (MARPOL)."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "from",
+     "oil",
+     "is",
+     "the flange",
+     "leaking"
+    ],
+    "answer": "oil is leaking from the flange",
+    "hint": {
+     "en": "Oil is leaking from the flange.",
+     "ru": "Масло течёт из фланца.",
+     "ua": "Олива тече з фланця.",
+     "pl": "Olej cieknie z kołnierza.",
+     "ro": "Uleiul curge din flanșă."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "slowly",
+     "the bilge level",
+     "rising",
+     "is"
+    ],
+    "answer": "the bilge level is rising slowly",
+    "hint": {
+     "en": "The bilge level is rising slowly.",
+     "ru": "Уровень в льялах медленно растёт.",
+     "ua": "Рівень у льялах повільно зростає.",
+     "pl": "Poziom w zęzie powoli rośnie.",
+     "ro": "Nivelul din santină crește încet."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Which tool do you use to tighten a nut?",
+    "options": [
+     "A spanner",
+     "A gauge",
+     "A drip tray",
+     "A gasket"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A spanner (wrench) turns nuts and bolts.",
+     "ru": "Гаечный ключ (spanner) крутит гайки и болты.",
+     "ua": "Гайковий ключ (spanner) крутить гайки й болти.",
+     "pl": "Klucz (spanner) kręci nakrętki i śruby.",
+     "ro": "Cheia (spanner) strânge piulițe și șuruburi."
+    }
+   },
+   {
+    "q": "A ___ goes between two flanges to stop leaks.",
+    "options": [
+     "gasket",
+     "spanner",
+     "purifier",
+     "bilge"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "The gasket seals the joint.",
+     "ru": "Прокладка уплотняет соединение.",
+     "ua": "Прокладка ущільнює з'єднання.",
+     "pl": "Uszczelka uszczelnia połączenie.",
+     "ro": "Garnitura etanșează îmbinarea."
+    }
+   },
+   {
+    "q": "The temperature ___ now. Call the engineer!",
+    "options": [
+     "rises",
+     "rose",
+     "rise",
+     "is rising"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Happening now: Present Continuous.",
+     "ru": "Происходит сейчас: Present Continuous.",
+     "ua": "Відбувається зараз: Present Continuous.",
+     "pl": "Dzieje się teraz: Present Continuous.",
+     "ro": "Se întâmplă acum: Present Continuous."
+    }
+   },
+   {
+    "q": "This generator usually ___ on diesel oil.",
+    "options": [
+     "is running",
+     "runs",
+     "running",
+     "run"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "'Usually': Present Simple.",
+     "ru": "«Usually» — Present Simple.",
+     "ua": "«Usually» — Present Simple.",
+     "pl": "„Usually” — Present Simple.",
+     "ro": "„Usually” — Present Simple."
+    }
+   },
+   {
+    "q": "A pressure gauge shows ___.",
+    "options": [
+     "temperature",
+     "pressure",
+     "speed",
+     "level"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A gauge for pressure: a manometer.",
+     "ru": "Манометр показывает давление.",
+     "ua": "Манометр показує тиск.",
+     "pl": "Manometr pokazuje ciśnienie.",
+     "ro": "Manometrul arată presiunea."
+    }
+   },
+   {
+    "q": "Oily water in the lowest part of the engine room is called ___.",
+    "options": [
+     "fresh water",
+     "sewage",
+     "bilge",
+     "ballast"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Bilge — not ballast, which is sea water in ballast tanks.",
+     "ru": "Bilge — льяльные воды; ballast — забортная вода в балластных танках.",
+     "ua": "Bilge — лляльні води; ballast — забортна вода в баластних танках.",
+     "pl": "Bilge to woda zęzowa; ballast to woda balastowa w zbiornikach.",
+     "ro": "Bilge e apa de santină; ballast e apa de mare din tancurile de balast."
+    }
+   },
+   {
+    "q": "Before you open a pump, you must ___ it.",
+    "options": [
+     "increase",
+     "isolate",
+     "install",
+     "insulate"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Isolate = shut off the valves and power.",
+     "ru": "Isolate — перекрыть клапаны и питание.",
+     "ua": "Isolate — перекрити клапани й живлення.",
+     "pl": "Isolate — odciąć zawory i zasilanie.",
+     "ro": "Isolate — închizi valvele și alimentarea."
+    }
+   },
+   {
+    "q": "Motorman: \"There's a leak on the purifier.\" Engineer: \"How much?\" The best answer is:",
+    "options": [
+     "It is leaking.",
+     "On the purifier.",
+     "About one drop every two seconds.",
+     "Yes, there is."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "'How much' needs an amount.",
+     "ru": "На «How much» отвечают количеством.",
+     "ua": "На «How much» відповідають кількістю.",
+     "pl": "Na „How much” odpowiada się ilością.",
+     "ro": "La „How much” se răspunde cu o cantitate."
+    }
+   }
+  ]
+ }
+}

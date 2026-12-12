@@ -9,7 +9,8 @@ import Footer from "@/components/Footer";
 import { OG_LOCALE, alternateOgLocales, hreflangAlternates, canonicalUrl, DEFAULT_OG_IMAGE } from "@/lib/seo";
 import type { Lang } from "@/lib/langs";
 import { COURSE_COPY } from "@/lib/courseCopy";
-import { COURSE_MODULES, pick } from "@/lib/course";
+import { pick } from "@/lib/course";
+import { COURSE_PLAN, TRACKS, audienceLabel, groupRanks, planTitle, trackLabel } from "@/lib/coursePlan";
 import { liveLessons } from "@/lib/courseData";
 
 // /english-course — the maritime English course: what a lesson holds, the
@@ -90,7 +91,7 @@ export default async function EnglishCoursePage({ params }: { params: Promise<{ 
           {trial && (
             <div className="mt-8 rounded-2xl border border-brass/40 bg-gradient-to-br from-brass/15 to-transparent p-5 sm:p-6">
               <p className="text-xs font-semibold uppercase tracking-wide text-brassInk">
-                {c.module} {trial.module} · {c.free} · <Clock size={12} className="inline" /> {c.minutes}
+                {trackLabel(trial.track, lang)} · {c.free} · <Clock size={12} className="inline" /> {c.minutes}
               </p>
               <h2 className="mt-1 font-display text-2xl font-bold text-white">{pick(trial.title, lang)}</h2>
               <p className="mt-2 text-mist">{pick(trial.summary ?? undefined, lang)}</p>
@@ -104,34 +105,63 @@ export default async function EnglishCoursePage({ params }: { params: Promise<{ 
           )}
 
           <h2 className="mt-10 font-display text-2xl font-bold text-white">{c.planTitle}</h2>
-          <ol className="mt-4 space-y-2">
-            {COURSE_MODULES.map((m) => {
-              const own = lessons.filter((l) => l.module === m.n);
+          {/* tracks: for everyone, deck, engine, galley */}
+          <nav className="mt-4 flex flex-wrap gap-2">
+            {TRACKS.map((t) => (
+              <a key={t.key} href={`#${t.key}`} className="rounded-full border border-white/15 px-3 py-1.5 text-sm font-semibold text-foam hover:border-brass/50">
+                {pick(t.label, lang)}
+              </a>
+            ))}
+          </nav>
+          <div className="mt-6 space-y-10">
+            {TRACKS.map((t) => {
+              const groups = COURSE_PLAN.filter((g) => g.track === t.key);
+              // A live lesson the plan does not name still shows, in its group.
+              const planned = new Set(COURSE_PLAN.flatMap((g) => g.lessons.map((x) => x.slug)));
+              const extra = lessons.filter((l) => l.track === t.key && !planned.has(l.slug));
               return (
-                <li key={m.n} className="rounded-xl border border-white/10 bg-card/60 px-4 py-3">
-                  <div className="flex items-center justify-between gap-3">
-                    <p className="text-white">
-                      <span className="mr-2 text-sm text-mist">{c.module} {m.n}</span>
-                      <span className="font-semibold">{pick(m.title, lang)}</span>
-                    </p>
-                    {!own.length && <span className="flex shrink-0 items-center gap-1 text-xs text-mist"><Lock size={12} /> {c.soon}</span>}
+                <section key={t.key} id={t.key} className="scroll-mt-24">
+                  <h3 className="font-display text-xl font-bold text-white">{pick(t.label, lang)}</h3>
+                  <p className="mt-0.5 text-sm text-mist">{pick(t.desc, lang)}</p>
+                  <div className="mt-3 space-y-4">
+                    {groups.map((g) => {
+                      const ranks = groupRanks(g.track, g.audience);
+                      const items = [
+                        ...g.lessons.map((x) => ({ slug: x.slug, title: planTitle(x.title, lang), live: lessons.find((l) => l.slug === x.slug) })),
+                        ...extra.filter((l) => l.audience === g.audience).map((l) => ({ slug: l.slug, title: pick(l.title, lang), live: l })),
+                      ];
+                      return (
+                        <div key={`${g.track}:${g.audience}`} className="rounded-2xl border border-white/10 bg-card/60 p-4">
+                          {(g.track === "deck" || g.track === "engine") && (
+                            <p className="mb-2 text-sm font-semibold text-brassInk">
+                              {audienceLabel(g.audience, lang)}{ranks ? <span className="font-normal text-mist"> · {ranks}</span> : null}
+                            </p>
+                          )}
+                          <ul className="space-y-2">
+                            {items.map((it) => (
+                              <li key={it.slug} className="flex items-start justify-between gap-3">
+                                {it.live ? (
+                                  <Link href={`/english-course/${it.slug}`} className="inline-flex items-start gap-1.5 text-white hover:text-brassInk">
+                                    {it.live.free ? <PlayCircle size={16} className="mt-0.5 shrink-0 text-teal" /> : <Lock size={14} className="mt-1 shrink-0 text-brassInk" />}
+                                    <span>{pick(it.live.title, lang)}</span>
+                                  </Link>
+                                ) : (
+                                  <span className="text-mist">{it.title}</span>
+                                )}
+                                <span className={`shrink-0 text-xs ${it.live ? (it.live.free ? "text-teal" : "text-brassInk") : "text-mist/70"}`}>
+                                  {it.live ? (it.live.free ? c.free : c.paid) : c.soon}
+                                </span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      );
+                    })}
                   </div>
-                  {own.length > 0 && (
-                    <ul className="mt-2 space-y-1">
-                      {own.map((l) => (
-                        <li key={l.slug}>
-                          <Link href={`/english-course/${l.slug}`} className="inline-flex items-center gap-1 text-sm text-brassInk hover:underline">
-                            {!l.free && <Lock size={12} />}
-                            {c.lesson} {l.position}. {pick(l.title, lang)} · {l.free ? c.free : c.paid}
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  )}
-                </li>
+                </section>
               );
             })}
-          </ol>
+          </div>
 
           <p className="mt-8 text-xs text-mist">{c.note}</p>
         </main>
