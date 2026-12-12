@@ -1,0 +1,2170 @@
+{
+ "slug": "life-on-board",
+ "module": 15,
+ "position": 1,
+ "free": false,
+ "track": "common",
+ "audience": "all",
+ "title": {
+  "en": "Life on board: cabin, mess, shore leave and complaints",
+  "ru": "Жизнь на борту: каюта, столовая, увольнение на берег, жалобы",
+  "ua": "Життя на борту: каюта, їдальня, звільнення на берег, скарги",
+  "pl": "Życie na statku: kabina, mesa, zejście na ląd, skargi",
+  "ro": "Viața la bord: cabina, sala de mese, permisia la țărm, reclamații"
+ },
+ "summary": {
+  "en": "A first tour of the ship and a talk with the Chief Officer: cabin and house rules, internet, shore leave, wages and allotments, repatriation, and the MLC complaint procedure.",
+  "ru": "Первая экскурсия по судну и разговор с Chief Officer: каюта и правила, интернет, увольнение на берег, зарплата и аллотменты, репатриация и процедура жалоб по MLC.",
+  "ua": "Перша екскурсія судном і розмова з Chief Officer: каюта й правила, інтернет, звільнення на берег, зарплата й алотменти, репатріація та процедура скарг за MLC.",
+  "pl": "Pierwsze oprowadzanie po statku i rozmowa z Chief Officerem: kabina i zasady, internet, zejście na ląd, płaca i przekazy, repatriacja oraz procedura skarg wg MLC.",
+  "ro": "Primul tur al navei și o discuție cu Chief Officer-ul: cabina și regulile, internetul, permisia, salariul și alocațiile, repatrierea și procedura de reclamații MLC."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for everyday life on board: cabin, mess room, laundry, data, shore leave, all aboard, wages, allotment, complaint, repatriation…",
+    "know your rights under the MLC — accommodation, internet, shore leave, wages, repatriation — and how the on-board complaint procedure works",
+    "follow a first tour of the ship and a talk with the Chief Officer by ear",
+    "ask for things politely and make a clear complaint with for, since and the Present Perfect"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз о повседневной жизни на борту: cabin, mess room, laundry, data, shore leave, all aboard, wages, allotment, complaint, repatriation…",
+    "узнаете свои права по MLC — жильё, интернет, увольнение на берег, зарплата, репатриация — и как работает процедура жалоб",
+    "поймёте на слух первую экскурсию по судну и разговор с Chief Officer",
+    "научитесь вежливо просить и ясно жаловаться с for, since и Present Perfect"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз про повсякденне життя на борту: cabin, mess room, laundry, data, shore leave, all aboard, wages, allotment, complaint, repatriation…",
+    "дізнаєтеся свої права за MLC — житло, інтернет, звільнення на берег, зарплата, репатріація — і як працює процедура скарг",
+    "зрозумієте на слух першу екскурсію судном і розмову з Chief Officer",
+    "навчитеся ввічливо просити й чітко скаржитися з for, since і Present Perfect"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów o codziennym życiu na statku: cabin, mess room, laundry, data, shore leave, all aboard, wages, allotment, complaint, repatriation…",
+    "poznasz swoje prawa wg MLC — zakwaterowanie, internet, zejście na ląd, płaca, repatriacja — i procedurę skarg na statku",
+    "zrozumiesz ze słuchu pierwsze oprowadzanie po statku i rozmowę z Chief Officerem",
+    "nauczysz się uprzejmie prosić i jasno się skarżyć z for, since i Present Perfect"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii despre viața de zi cu zi la bord: cabin, mess room, laundry, data, shore leave, all aboard, wages, allotment, complaint, repatriation…",
+    "aflați drepturile voastre după MLC — cazare, internet, permisie, salariu, repatriere — și cum funcționează procedura de reclamații",
+    "înțelegeți după ureche primul tur al navei și o discuție cu Chief Officer-ul",
+    "cereți politicos și reclamați clar cu for, since și Present Perfect"
+   ]
+  },
+  "words": [
+   {
+    "w": "cabin",
+    "ipa": "/ˈkæbɪn/",
+    "cyr": "кэ́бин",
+    "tr": {
+     "en": "your room on board",
+     "ru": "каюта",
+     "ua": "каюта",
+     "pl": "kabina, kajuta",
+     "ro": "cabină"
+    },
+    "ex": "This is your cabin. Keep it clean and tidy.",
+    "exTr": {
+     "ru": "Это твоя каюта. Держи её в чистоте и порядке.",
+     "ua": "Це твоя каюта. Тримай її в чистоті й порядку.",
+     "pl": "To twoja kabina. Utrzymuj ją w czystości i porządku.",
+     "ro": "Aceasta e cabina ta. Ține-o curată și în ordine."
+    },
+    "forms": [
+     "cabin",
+     "cabins"
+    ]
+   },
+   {
+    "w": "mess room",
+    "ipa": "/ˈmes ruːm/",
+    "cyr": "мэс ру:м",
+    "tr": {
+     "en": "the room where the crew eats",
+     "ru": "столовая команды",
+     "ua": "їдальня команди",
+     "pl": "mesa",
+     "ro": "sala de mese"
+    },
+    "ex": "Breakfast is in the mess room from seven to eight.",
+    "exTr": {
+     "ru": "Завтрак в столовой с семи до восьми.",
+     "ua": "Сніданок в їдальні із сьомої до восьмої.",
+     "pl": "Śniadanie w mesie od siódmej do ósmej.",
+     "ro": "Micul dejun e în sala de mese de la șapte la opt."
+    },
+    "forms": [
+     "mess"
+    ]
+   },
+   {
+    "w": "laundry",
+    "ipa": "/ˈlɔːndri/",
+    "cyr": "ло́:ндри",
+    "tr": {
+     "en": "the room for washing clothes; also the clothes to wash",
+     "ru": "прачечная; бельё для стирки",
+     "ua": "пральня; білизна для прання",
+     "pl": "pralnia; pranie",
+     "ro": "spălătorie; rufe de spălat"
+    },
+    "ex": "The laundry is on B deck, next to the gym.",
+    "exTr": {
+     "ru": "Прачечная на палубе B, рядом со спортзалом.",
+     "ua": "Пральня на палубі B, поруч зі спортзалом.",
+     "pl": "Pralnia jest na pokładzie B, obok siłowni.",
+     "ro": "Spălătoria e pe puntea B, lângă sala de sport."
+    },
+    "forms": [
+     "laundry"
+    ]
+   },
+   {
+    "w": "bed linen",
+    "ipa": "/ˈbed ˌlɪnɪn/",
+    "cyr": "бэд ли́нин",
+    "tr": {
+     "en": "sheets, pillowcases and towels",
+     "ru": "постельное бельё",
+     "ua": "постільна білизна",
+     "pl": "pościel",
+     "ro": "lenjerie de pat"
+    },
+    "ex": "Clean bed linen is changed every week.",
+    "exTr": {
+     "ru": "Чистое постельное бельё меняют каждую неделю.",
+     "ua": "Чисту постільну білизну міняють щотижня.",
+     "pl": "Czystą pościel zmienia się co tydzień.",
+     "ro": "Lenjeria de pat curată se schimbă în fiecare săptămână."
+    },
+    "forms": [
+     "linen"
+    ]
+   },
+   {
+    "w": "washing machine",
+    "ipa": "/ˈwɒʃɪŋ məˌʃiːn/",
+    "cyr": "во́шин мэши́:н",
+    "tr": {
+     "en": "the machine that washes clothes",
+     "ru": "стиральная машина",
+     "ua": "пральна машина",
+     "pl": "pralka",
+     "ro": "mașină de spălat"
+    },
+    "ex": "Don't leave your clothes in the washing machine.",
+    "exTr": {
+     "ru": "Не оставляй одежду в стиральной машине.",
+     "ua": "Не залишай одяг у пральній машині.",
+     "pl": "Nie zostawiaj ubrań w pralce.",
+     "ro": "Nu-ți lăsa hainele în mașina de spălat."
+    },
+    "forms": [
+     "washing",
+     "machine",
+     "machines"
+    ]
+   },
+   {
+    "w": "air conditioning",
+    "ipa": "/ˈeə kənˌdɪʃənɪŋ/",
+    "cyr": "э́э кэнди́шэнин",
+    "tr": {
+     "en": "the system that cools the air",
+     "ru": "кондиционер",
+     "ua": "кондиціонер",
+     "pl": "klimatyzacja",
+     "ro": "aer condiționat"
+    },
+    "ex": "The air conditioning in my cabin isn't working.",
+    "exTr": {
+     "ru": "В моей каюте не работает кондиционер.",
+     "ua": "У моїй каюті не працює кондиціонер.",
+     "pl": "W mojej kabinie nie działa klimatyzacja.",
+     "ro": "Aerul condiționat din cabina mea nu merge."
+    },
+    "forms": [
+     "conditioning",
+     "aircon"
+    ]
+   },
+   {
+    "w": "Wi-Fi",
+    "ipa": "/ˈwaɪ faɪ/",
+    "cyr": "ва́й фай",
+    "tr": {
+     "en": "wireless internet on board",
+     "ru": "Wi-Fi, беспроводной интернет",
+     "ua": "Wi-Fi, бездротовий інтернет",
+     "pl": "Wi-Fi, internet bezprzewodowy",
+     "ro": "Wi-Fi, internet fără fir"
+    },
+    "ex": "The Wi-Fi password is on the notice board.",
+    "exTr": {
+     "ru": "Пароль от Wi-Fi на доске объявлений.",
+     "ua": "Пароль від Wi-Fi на дошці оголошень.",
+     "pl": "Hasło do Wi-Fi jest na tablicy ogłoszeń.",
+     "ro": "Parola de Wi-Fi e pe avizier."
+    },
+    "forms": [
+     "wi-fi",
+     "wifi"
+    ]
+   },
+   {
+    "w": "data",
+    "ipa": "/ˈdeɪtə/",
+    "cyr": "дэ́йтэ",
+    "tr": {
+     "en": "the amount of internet you can use",
+     "ru": "трафик (интернет)",
+     "ua": "трафік (інтернет)",
+     "pl": "pakiet danych",
+     "ro": "date (trafic de internet)"
+    },
+    "ex": "Each person gets two gigabytes of data a week.",
+    "exTr": {
+     "ru": "Каждому дают два гигабайта трафика в неделю.",
+     "ua": "Кожному дають два гігабайти трафіку на тиждень.",
+     "pl": "Każdy dostaje dwa gigabajty danych na tydzień.",
+     "ro": "Fiecare primește doi gigabaiți de date pe săptămână."
+    },
+    "forms": [
+     "data"
+    ]
+   },
+   {
+    "w": "shore leave",
+    "ipa": "/ˈʃɔː liːv/",
+    "cyr": "шо: ли:в",
+    "tr": {
+     "en": "time off the ship in port",
+     "ru": "увольнение на берег",
+     "ua": "звільнення на берег",
+     "pl": "przepustka na ląd (zejście na ląd)",
+     "ro": "permisie la țărm"
+    },
+    "ex": "Can I go on shore leave in Rotterdam?",
+    "exTr": {
+     "ru": "Можно мне в увольнение в Роттердаме?",
+     "ua": "Чи можна мені на берег у Роттердамі?",
+     "pl": "Czy mogę zejść na ląd w Rotterdamie?",
+     "ro": "Pot să merg în permisie la Rotterdam?"
+    },
+    "forms": [
+     "shore",
+     "leave"
+    ]
+   },
+   {
+    "w": "shore pass",
+    "ipa": "/ˈʃɔː pɑːs/",
+    "cyr": "шо: па:с",
+    "tr": {
+     "en": "a paper from the port or immigration that lets you go ashore",
+     "ru": "пропуск на берег",
+     "ua": "перепустка на берег",
+     "pl": "przepustka portowa",
+     "ro": "permis de ieșire la țărm"
+    },
+    "ex": "Take your shore pass and your seaman's book.",
+    "exTr": {
+     "ru": "Возьми пропуск на берег и мореходную книжку.",
+     "ua": "Візьми перепустку на берег і послужну книжку.",
+     "pl": "Weź przepustkę i książeczkę żeglarską.",
+     "ro": "Ia permisul de țărm și carnetul de marinar."
+    },
+    "forms": [
+     "pass",
+     "passes"
+    ]
+   },
+   {
+    "w": "all aboard",
+    "ipa": "/ˌɔːl əˈbɔːd/",
+    "cyr": "о:л эбо́:д",
+    "tr": {
+     "en": "the time everyone must be back on the ship",
+     "ru": "время возвращения на борт",
+     "ua": "час повернення на борт",
+     "pl": "godzina powrotu na statek",
+     "ro": "ora de întoarcere la bord"
+    },
+    "ex": "All aboard is at twenty-three hundred.",
+    "exTr": {
+     "ru": "Все на борту к двадцати трём ноль-ноль.",
+     "ua": "Усі на борту до двадцять третьої нуль-нуль.",
+     "pl": "Powrót na statek o dwudziestej trzeciej.",
+     "ro": "Toată lumea la bord la ora douăzeci și trei."
+    },
+    "forms": [
+     "aboard"
+    ]
+   },
+   {
+    "w": "day off",
+    "ipa": "/ˌdeɪ ˈɒf/",
+    "cyr": "дэй оф",
+    "tr": {
+     "en": "a day without work",
+     "ru": "выходной",
+     "ua": "вихідний",
+     "pl": "dzień wolny",
+     "ro": "zi liberă"
+    },
+    "ex": "Sunday is a day off for the day workers in port.",
+    "exTr": {
+     "ru": "В порту воскресенье — выходной для дневных работников.",
+     "ua": "У порту неділя — вихідний для денних працівників.",
+     "pl": "W porcie niedziela jest dniem wolnym dla pracowników dziennych.",
+     "ro": "În port duminica e zi liberă pentru cei care lucrează ziua."
+    },
+    "forms": [
+     "off"
+    ]
+   },
+   {
+    "w": "overtime",
+    "ipa": "/ˈəʊvətaɪm/",
+    "cyr": "о́увэтайм",
+    "tr": {
+     "en": "work hours over the normal hours",
+     "ru": "сверхурочные",
+     "ua": "понаднормові",
+     "pl": "nadgodziny",
+     "ro": "ore suplimentare"
+    },
+    "ex": "Write your overtime on the sheet every day.",
+    "exTr": {
+     "ru": "Записывай сверхурочные в лист каждый день.",
+     "ua": "Записуй понаднормові в аркуш щодня.",
+     "pl": "Wpisuj nadgodziny na kartę codziennie.",
+     "ro": "Notează orele suplimentare pe fișă în fiecare zi."
+    },
+    "forms": [
+     "overtime"
+    ]
+   },
+   {
+    "w": "wages",
+    "ipa": "/ˈweɪdʒɪz/",
+    "cyr": "вэ́йджиз",
+    "tr": {
+     "en": "the money you earn",
+     "ru": "зарплата",
+     "ua": "зарплата",
+     "pl": "wynagrodzenie, płaca",
+     "ro": "salariu"
+    },
+    "ex": "Wages are paid every month.",
+    "exTr": {
+     "ru": "Зарплату платят каждый месяц.",
+     "ua": "Зарплату платять щомісяця.",
+     "pl": "Wynagrodzenie płaci się co miesiąc.",
+     "ro": "Salariul se plătește lunar."
+    },
+    "forms": [
+     "wages",
+     "wage",
+     "salary"
+    ]
+   },
+   {
+    "w": "allotment",
+    "ipa": "/əˈlɒtmənt/",
+    "cyr": "эло́тмэнт",
+    "tr": {
+     "en": "part of your wages sent home every month",
+     "ru": "перевод части зарплаты семье (аллотмент)",
+     "ua": "переказ частини зарплати родині (алотмент)",
+     "pl": "przekaz części pensji rodzinie",
+     "ro": "alocație trimisă familiei"
+    },
+    "ex": "My allotment goes to my wife's bank account.",
+    "exTr": {
+     "ru": "Аллотмент уходит на счёт жены.",
+     "ua": "Алотмент іде на рахунок дружини.",
+     "pl": "Przekaz idzie na konto żony.",
+     "ro": "Alocația merge în contul soției mele."
+    },
+    "forms": [
+     "allotment",
+     "allotments"
+    ]
+   },
+   {
+    "w": "complaint",
+    "ipa": "/kəmˈpleɪnt/",
+    "cyr": "кэмплэ́йнт",
+    "tr": {
+     "en": "telling someone officially that something is wrong",
+     "ru": "жалоба",
+     "ua": "скарга",
+     "pl": "skarga",
+     "ro": "reclamație, plângere"
+    },
+    "ex": "You can make a complaint without fear.",
+    "exTr": {
+     "ru": "Ты можешь подать жалобу, не боясь последствий.",
+     "ua": "Ти можеш подати скаргу, не боячись наслідків.",
+     "pl": "Możesz złożyć skargę bez obaw.",
+     "ro": "Poți face o reclamație fără teamă."
+    },
+    "forms": [
+     "complaint",
+     "complaints",
+     "complain"
+    ]
+   },
+   {
+    "w": "seafarers' centre",
+    "ipa": "/ˈsiːfeərəz ˈsentə/",
+    "cyr": "си́:фээрэз сэ́нтэ",
+    "tr": {
+     "en": "a place in port with Wi-Fi, a shop and help for crews",
+     "ru": "центр для моряков (клуб моряков)",
+     "ua": "центр для моряків (клуб моряків)",
+     "pl": "klub marynarzy (ośrodek dla marynarzy)",
+     "ro": "centrul pentru marinari"
+    },
+    "ex": "The seafarers' centre has free Wi-Fi and a minibus.",
+    "exTr": {
+     "ru": "В центре для моряков бесплатный Wi-Fi и микроавтобус.",
+     "ua": "У центрі для моряків безкоштовний Wi-Fi і мікроавтобус.",
+     "pl": "Klub marynarzy ma darmowe Wi-Fi i busa.",
+     "ro": "Centrul pentru marinari are Wi-Fi gratuit și un microbuz."
+    },
+    "forms": [
+     "centre",
+     "center"
+    ]
+   },
+   {
+    "w": "welfare",
+    "ipa": "/ˈwelfeə/",
+    "cyr": "вэ́лфээ",
+    "tr": {
+     "en": "health, comfort and well-being",
+     "ru": "благополучие, быт, социальная поддержка",
+     "ua": "добробут, побут, соціальна підтримка",
+     "pl": "dobrostan, opieka socjalna",
+     "ro": "bunăstare"
+    },
+    "ex": "The welfare committee meets once a month.",
+    "exTr": {
+     "ru": "Комитет по быту собирается раз в месяц.",
+     "ua": "Комітет із побуту збирається раз на місяць.",
+     "pl": "Komisja socjalna spotyka się raz w miesiącu.",
+     "ro": "Comitetul de bunăstare se întrunește o dată pe lună."
+    },
+    "forms": [
+     "welfare"
+    ]
+   },
+   {
+    "w": "recreation room",
+    "ipa": "/ˌrekriˈeɪʃn ruːm/",
+    "cyr": "рэкриэ́йшн ру:м",
+    "tr": {
+     "en": "a room for rest, games and films",
+     "ru": "комната отдыха",
+     "ua": "кімната відпочинку",
+     "pl": "świetlica",
+     "ro": "sala de recreere"
+    },
+    "ex": "There's a karaoke night in the recreation room on Saturday.",
+    "exTr": {
+     "ru": "В субботу в комнате отдыха караоке.",
+     "ua": "У суботу в кімнаті відпочинку караоке.",
+     "pl": "W sobotę w świetlicy jest karaoke.",
+     "ro": "Sâmbătă e seară de karaoke în sala de recreere."
+    },
+    "forms": [
+     "recreation"
+    ]
+   },
+   {
+    "w": "noise",
+    "ipa": "/nɔɪz/",
+    "cyr": "нойз",
+    "tr": {
+     "en": "loud sound that disturbs others",
+     "ru": "шум",
+     "ua": "шум",
+     "pl": "hałas",
+     "ro": "zgomot"
+    },
+    "ex": "Keep the noise down — people are sleeping after the night watch.",
+    "exTr": {
+     "ru": "Не шуми — люди спят после ночной вахты.",
+     "ua": "Не шуми — люди сплять після нічної вахти.",
+     "pl": "Ciszej — ludzie śpią po nocnej wachcie.",
+     "ro": "Fără zgomot — oamenii dorm după cartul de noapte."
+    },
+    "forms": [
+     "noise",
+     "noisy"
+    ]
+   },
+   {
+    "w": "smoking area",
+    "ipa": "/ˈsməʊkɪŋ ˌeəriə/",
+    "cyr": "смо́укин э́эриэ",
+    "tr": {
+     "en": "the only place where smoking is allowed",
+     "ru": "место для курения",
+     "ua": "місце для куріння",
+     "pl": "palarnia, miejsce do palenia",
+     "ro": "zona de fumat"
+    },
+    "ex": "Smoke only in the smoking area, never in the cabin.",
+    "exTr": {
+     "ru": "Кури только в месте для курения, никогда в каюте.",
+     "ua": "Кури лише в місці для куріння, ніколи в каюті.",
+     "pl": "Pal tylko w palarni, nigdy w kabinie.",
+     "ro": "Fumează doar în zona de fumat, niciodată în cabină."
+    },
+    "forms": [
+     "smoking"
+    ]
+   },
+   {
+    "w": "slop chest",
+    "ipa": "/ˈslɒp tʃest/",
+    "cyr": "слоп чест",
+    "tr": {
+     "en": "the ship's small shop: snacks, soap, cigarettes",
+     "ru": "судовая лавка (артелка)",
+     "ua": "суднова крамничка",
+     "pl": "sklepik okrętowy",
+     "ro": "magazinul navei"
+    },
+    "ex": "The slop chest is open on Fridays after dinner.",
+    "exTr": {
+     "ru": "Судовая лавка открыта по пятницам после ужина.",
+     "ua": "Суднова крамничка відкрита по п'ятницях після вечері.",
+     "pl": "Sklepik okrętowy jest otwarty w piątki po kolacji.",
+     "ro": "Magazinul navei e deschis vinerea după cină."
+    },
+    "forms": [
+     "slop"
+    ]
+   },
+   {
+    "w": "contract",
+    "ipa": "/ˈkɒntrækt/",
+    "cyr": "ко́нтрэкт",
+    "tr": {
+     "en": "your employment agreement",
+     "ru": "контракт",
+     "ua": "контракт",
+     "pl": "kontrakt",
+     "ro": "contract"
+    },
+    "ex": "My contract ends in March.",
+    "exTr": {
+     "ru": "Мой контракт заканчивается в марте.",
+     "ua": "Мій контракт закінчується в березні.",
+     "pl": "Mój kontrakt kończy się w marcu.",
+     "ro": "Contractul meu se termină în martie."
+    },
+    "forms": [
+     "contract",
+     "contracts"
+    ]
+   },
+   {
+    "w": "repatriation",
+    "ipa": "/riːˌpætriˈeɪʃn/",
+    "cyr": "ри:пэтриэ́йшн",
+    "tr": {
+     "en": "the trip home at the end of the contract, paid by the company",
+     "ru": "репатриация (отправка домой)",
+     "ua": "репатріація (відправлення додому)",
+     "pl": "repatriacja (powrót do domu)",
+     "ro": "repatriere"
+    },
+    "ex": "Repatriation is at no cost to the seafarer.",
+    "exTr": {
+     "ru": "Репатриация — без расходов для моряка.",
+     "ua": "Репатріація — без витрат для моряка.",
+     "pl": "Repatriacja odbywa się bez kosztów dla marynarza.",
+     "ro": "Repatrierea se face fără costuri pentru marinar."
+    },
+    "forms": [
+     "repatriation",
+     "repatriate",
+     "repatriated"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Welcome on board. Let me show you around.",
+    "tr": {
+     "ru": "Добро пожаловать на борт. Давай покажу, что где.",
+     "ua": "Ласкаво просимо на борт. Давай покажу, що де.",
+     "pl": "Witaj na pokładzie. Oprowadzę cię.",
+     "ro": "Bun venit la bord. Hai să-ți arăt pe aici."
+    }
+   },
+   {
+    "en": "What time is lunch?",
+    "tr": {
+     "ru": "Во сколько обед?",
+     "ua": "О котрій обід?",
+     "pl": "O której jest obiad?",
+     "ro": "La ce oră e prânzul?"
+    }
+   },
+   {
+    "en": "Where can I do my laundry?",
+    "tr": {
+     "ru": "Где можно постирать?",
+     "ua": "Де можна попрати?",
+     "pl": "Gdzie mogę zrobić pranie?",
+     "ro": "Unde pot să-mi spăl rufele?"
+    }
+   },
+   {
+    "en": "Keep the noise down after ten.",
+    "tr": {
+     "ru": "После десяти — тише.",
+     "ua": "Після десятої — тихіше.",
+     "pl": "Po dziesiątej proszę o ciszę.",
+     "ro": "După ora zece, fără zgomot."
+    },
+    "note": {
+     "en": "On a ship somebody is always asleep: watchkeepers sleep in the day as well as at night.",
+     "ru": "На судне всегда кто-то спит: вахтенные спят и днём, и ночью.",
+     "ua": "На судні завжди хтось спить: вахтові сплять і вдень, і вночі.",
+     "pl": "Na statku ktoś zawsze śpi: wachtowi śpią i w dzień, i w nocy.",
+     "ro": "Pe navă mereu doarme cineva: cei de cart dorm și ziua, și noaptea."
+    }
+   },
+   {
+    "en": "Could I go ashore this evening?",
+    "tr": {
+     "ru": "Можно мне сегодня вечером на берег?",
+     "ua": "Чи можна мені сьогодні ввечері на берег?",
+     "pl": "Czy mogę dziś wieczorem zejść na ląd?",
+     "ro": "Aș putea merge la țărm diseară?"
+    }
+   },
+   {
+    "en": "What time is all aboard?",
+    "tr": {
+     "ru": "Во сколько нужно быть на борту?",
+     "ua": "О котрій треба бути на борту?",
+     "pl": "O której trzeba być z powrotem?",
+     "ro": "La ce oră trebuie să fim la bord?"
+    }
+   },
+   {
+    "en": "I'll tell the officer of the watch when I go and when I come back.",
+    "tr": {
+     "ru": "Я скажу вахтенному офицеру, когда уйду и когда вернусь.",
+     "ua": "Я скажу вахтовому офіцеру, коли піду й коли повернуся.",
+     "pl": "Powiem oficerowi wachtowemu, kiedy wychodzę i kiedy wracam.",
+     "ro": "Îi spun ofițerului de cart când plec și când mă întorc."
+    }
+   },
+   {
+    "en": "Sorry to bother you, sir. Have you got a minute?",
+    "tr": {
+     "ru": "Извините за беспокойство, сэр. У вас есть минута?",
+     "ua": "Вибачте, що турбую, сер. У вас є хвилинка?",
+     "pl": "Przepraszam, że przeszkadzam, sir. Ma pan chwilę?",
+     "ro": "Scuzați deranjul, domnule. Aveți un minut?"
+    },
+    "note": {
+     "en": "A polite start before a request or a complaint.",
+     "ru": "Вежливое начало перед просьбой или жалобой.",
+     "ua": "Ввічливий початок перед проханням чи скаргою.",
+     "pl": "Uprzejmy początek przed prośbą lub skargą.",
+     "ro": "Un început politicos înaintea unei cereri sau reclamații."
+    }
+   },
+   {
+    "en": "I'm afraid there's a problem with my cabin.",
+    "tr": {
+     "ru": "Боюсь, у меня проблема с каютой.",
+     "ua": "Боюся, у мене проблема з каютою.",
+     "pl": "Obawiam się, że jest problem z moją kabiną.",
+     "ro": "Mă tem că e o problemă cu cabina mea."
+    }
+   },
+   {
+    "en": "It hasn't worked for five days.",
+    "tr": {
+     "ru": "Он не работает уже пять дней.",
+     "ua": "Він не працює вже п'ять днів.",
+     "pl": "Nie działa od pięciu dni.",
+     "ro": "Nu merge de cinci zile."
+    }
+   },
+   {
+    "en": "I reported it to the Bosun twice.",
+    "tr": {
+     "ru": "Я дважды сообщал Bosun.",
+     "ua": "Я двічі повідомляв Bosun.",
+     "pl": "Zgłaszałem to Bosunowi dwa razy.",
+     "ro": "I-am raportat de două ori Bosun-ului."
+    }
+   },
+   {
+    "en": "Nobody will be punished for making a complaint.",
+    "tr": {
+     "ru": "Никого не накажут за жалобу.",
+     "ua": "Нікого не покарають за скаргу.",
+     "pl": "Nikt nie zostanie ukarany za złożenie skargi.",
+     "ro": "Nimeni nu va fi pedepsit pentru o reclamație."
+    },
+    "note": {
+     "en": "The MLC protects seafarers who complain from victimisation.",
+     "ru": "MLC защищает подавших жалобу от преследования.",
+     "ua": "MLC захищає тих, хто подав скаргу, від переслідування.",
+     "pl": "MLC chroni skarżących marynarzy przed represjami.",
+     "ro": "MLC îi protejează pe marinarii care reclamă împotriva represaliilor."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Life on board: your rights and the ship's rules",
+    "ru": "Жизнь на борту: ваши права и правила судна",
+    "ua": "Життя на борту: ваші права й правила судна",
+    "pl": "Życie na statku: twoje prawa i zasady statku",
+    "ro": "Viața la bord: drepturile tale și regulile navei"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Your cabin and the shared spaces",
+      "ru": "Каюта и общие помещения",
+      "ua": "Каюта й спільні приміщення",
+      "pl": "Kabina i pomieszczenia wspólne",
+      "ro": "Cabina și spațiile comune"
+     },
+     "body": {
+      "en": "The **MLC** (Regulation 3.1) sets standards for crew accommodation: cabins, **mess rooms**, sanitary spaces, the **laundry** and **recreation** spaces, with light, heating, ventilation and air conditioning. On most ships of 3,000 GT and above, seafarers have **single cabins**, with some exceptions in the rules.\n\n• Keep your cabin clean and tidy; the accommodation is inspected regularly by or for the Master.\n• Clean up after yourself in the mess, the laundry and the gym.\n• **Quiet**: watchkeepers sleep at all hours. Close doors softly and keep music low.\n• Smoke only in the **smoking area** — fire on board is the danger everyone fears most.",
+      "ru": "**MLC** (правило 3.1) задаёт стандарты помещений экипажа: каюты, **столовые**, санузлы, **прачечная** и помещения для **отдыха**, со светом, отоплением, вентиляцией и кондиционированием. На большинстве судов от 3000 GT у моряков **одноместные каюты**, с некоторыми исключениями в правилах.\n\n• Держите каюту в чистоте; жилые помещения регулярно проверяет Master или лицо по его поручению.\n• Убирайте за собой в столовой, прачечной и спортзале.\n• **Тишина**: вахтенные спят в любое время. Закрывайте двери тихо, музыку — негромко.\n• Курите только в **месте для курения** — пожар на судне страшнее всего.",
+      "ua": "**MLC** (правило 3.1) встановлює стандарти приміщень екіпажу: каюти, **їдальні**, санвузли, **пральня** й приміщення для **відпочинку**, зі світлом, опаленням, вентиляцією й кондиціюванням. На більшості суден від 3000 GT у моряків **одномісні каюти**, з деякими винятками в правилах.\n\n• Тримайте каюту в чистоті; житлові приміщення регулярно перевіряє Master або особа за його дорученням.\n• Прибирайте за собою в їдальні, пральні й спортзалі.\n• **Тиша**: вахтові сплять будь-коли. Зачиняйте двері тихо, музику — неголосно.\n• Куріть лише в **місці для куріння** — пожежа на судні найстрашніша.",
+      "pl": "**MLC** (prawidło 3.1) określa standardy pomieszczeń załogi: kabiny, **mesy**, łazienki, **pralnię** i pomieszczenia **rekreacyjne**, ze światłem, ogrzewaniem, wentylacją i klimatyzacją. Na większości statków od 3000 GT marynarze mają **jednoosobowe kabiny**, z pewnymi wyjątkami w przepisach.\n\n• Utrzymuj kabinę w czystości; pomieszczenia mieszkalne regularnie kontroluje Master lub osoba z jego polecenia.\n• Sprzątaj po sobie w mesie, pralni i siłowni.\n• **Cisza**: wachtowi śpią o każdej porze. Zamykaj drzwi cicho, muzyka cicho.\n• Pal tylko w **palarni** — pożaru na statku boi się każdy.",
+      "ro": "**MLC** (regula 3.1) stabilește standardele pentru spațiile echipajului: cabine, **săli de mese**, grupuri sanitare, **spălătorie** și spații de **recreere**, cu lumină, încălzire, ventilație și aer condiționat. Pe majoritatea navelor de peste 3.000 GT marinarii au **cabine individuale**, cu unele excepții în reguli.\n\n• Ține-ți cabina curată; spațiile de locuit sunt inspectate regulat de Master sau din partea lui.\n• Fă curat după tine în sala de mese, spălătorie și sala de sport.\n• **Liniște**: cei de cart dorm la orice oră. Închide ușile încet și dă muzica încet.\n• Fumează doar în **zona de fumat** — focul la bord e pericolul de care se tem toți."
+     }
+    },
+    {
+     "h": {
+      "en": "Living with a mixed crew",
+      "ru": "Жизнь в смешанном экипаже",
+      "ua": "Життя в змішаному екіпажі",
+      "pl": "Życie w mieszanej załodze",
+      "ro": "Viața într-un echipaj mixt"
+     },
+     "body": {
+      "en": "A crew of twenty can come from five countries, with different languages, religions and food. English is the working language on board.\n• Speak English in the mess when others are at the table — speaking your own language there can make people feel left out.\n• Respect other people's food, prayers and holidays.\n• Most companies have a strict **drug and alcohol policy**, often with random tests. Know your company's rules.\n• **Bullying and harassment** are not acceptable. Report them like any other safety problem.",
+      "ru": "Экипаж из двадцати человек может быть из пяти стран — разные языки, религии и еда. Рабочий язык на борту — английский.\n• Говорите по-английски в столовой, когда за столом другие, — свой язык там может заставить людей чувствовать себя лишними.\n• Уважайте чужую еду, молитвы и праздники.\n• У большинства компаний строгая **политика по наркотикам и алкоголю**, часто со случайными тестами. Знайте правила своей компании.\n• **Травля и домогательства** недопустимы. Сообщайте о них, как о любой другой проблеме безопасности.",
+      "ua": "Екіпаж із двадцяти людей може бути з п'яти країн — різні мови, релігії й їжа. Робоча мова на борту — англійська.\n• Говоріть англійською в їдальні, коли за столом інші, — своя мова там може змусити людей почуватися зайвими.\n• Поважайте чужу їжу, молитви й свята.\n• У більшості компаній сувора **політика щодо наркотиків і алкоголю**, часто з випадковими тестами. Знайте правила своєї компанії.\n• **Цькування й домагання** неприпустимі. Повідомляйте про них, як про будь-яку іншу проблему безпеки.",
+      "pl": "Dwudziestoosobowa załoga może pochodzić z pięciu krajów — różne języki, religie i jedzenie. Językiem roboczym na statku jest angielski.\n• Mów po angielsku w mesie, gdy przy stole są inni — własny język może sprawić, że poczują się wykluczeni.\n• Szanuj cudze jedzenie, modlitwy i święta.\n• Większość firm ma surową **politykę antynarkotykową i antyalkoholową**, często z wyrywkowymi testami. Znaj zasady swojej firmy.\n• **Mobbing i molestowanie** są niedopuszczalne. Zgłaszaj je jak każdy inny problem bezpieczeństwa.",
+      "ro": "Un echipaj de douăzeci de oameni poate veni din cinci țări — limbi, religii și mâncăruri diferite. Limba de lucru la bord e engleza.\n• Vorbește engleză în sala de mese când la masă sunt și alții — limba ta acolo îi poate face să se simtă excluși.\n• Respectă mâncarea, rugăciunile și sărbătorile altora.\n• Majoritatea companiilor au o **politică strictă privind drogurile și alcoolul**, des cu teste aleatorii. Cunoaște regulile companiei tale.\n• **Hărțuirea și intimidarea** nu sunt acceptate. Raporteaz-o ca pe orice altă problemă de siguranță."
+     }
+    },
+    {
+     "h": {
+      "en": "Internet and keeping in touch",
+      "ru": "Интернет и связь с домом",
+      "ua": "Інтернет і зв'язок із домом",
+      "pl": "Internet i kontakt z domem",
+      "ro": "Internetul și legătura cu acasă"
+     },
+     "body": {
+      "en": "Amendments to the MLC in force since **December 2024** require ships to give seafarers **internet access**, as far as practicable, and any charge for it must be reasonable.\n\n• Most ships give each person a **data** allowance a day or a week. Big downloads and video calls use it fast.\n• Follow the company's rules on social media: no photos of security equipment, cargo documents or anything the company says is confidential.\n• In port, the **seafarers' centre** often has free Wi-Fi and sells local SIM cards.",
+      "ru": "Поправки к MLC, действующие с **декабря 2024 года**, требуют давать морякам **доступ в интернет**, насколько это практически возможно, и плата за него, если есть, должна быть разумной.\n\n• На большинстве судов каждому дают лимит **трафика** на день или неделю. Большие загрузки и видеозвонки расходуют его быстро.\n• Соблюдайте правила компании о соцсетях: никаких фото средств охраны, грузовых документов и всего, что компания считает конфиденциальным.\n• В порту в **центре для моряков** часто бесплатный Wi-Fi и местные SIM-карты.",
+      "ua": "Поправки до MLC, що діють із **грудня 2024 року**, вимагають надавати морякам **доступ до інтернету**, наскільки це практично можливо, і плата за нього, якщо є, має бути розумною.\n\n• На більшості суден кожному дають ліміт **трафіку** на день чи тиждень. Великі завантаження й відеодзвінки витрачають його швидко.\n• Дотримуйтеся правил компанії щодо соцмереж: жодних фото засобів охорони, вантажних документів і всього, що компанія вважає конфіденційним.\n• У порту в **центрі для моряків** часто безкоштовний Wi-Fi і місцеві SIM-картки.",
+      "pl": "Poprawki do MLC obowiązujące od **grudnia 2024** wymagają zapewnienia marynarzom **dostępu do internetu**, w miarę praktycznych możliwości, a ewentualna opłata ma być rozsądna.\n\n• Na większości statków każdy dostaje limit **danych** na dzień lub tydzień. Duże pobierania i rozmowy wideo szybko go zużywają.\n• Przestrzegaj zasad firmy dotyczących mediów społecznościowych: żadnych zdjęć sprzętu ochrony, dokumentów ładunkowych ani niczego, co firma uznaje za poufne.\n• W porcie **klub marynarzy** często ma darmowe Wi-Fi i sprzedaje lokalne karty SIM.",
+      "ro": "Amendamentele la MLC în vigoare din **decembrie 2024** cer ca navele să le dea marinarilor **acces la internet**, în măsura în care e posibil, iar o eventuală taxă să fie rezonabilă.\n\n• Pe majoritatea navelor fiecare primește o limită de **date** pe zi sau pe săptămână. Descărcările mari și apelurile video o consumă repede.\n• Respectă regulile companiei despre rețelele sociale: fără fotografii cu echipamentul de securitate, documentele de marfă sau orice consideră compania confidențial.\n• În port, **centrul pentru marinari** are deseori Wi-Fi gratuit și vinde cartele SIM locale."
+     }
+    },
+    {
+     "h": {
+      "en": "Shore leave",
+      "ru": "Увольнение на берег",
+      "ua": "Звільнення на берег",
+      "pl": "Zejście na ląd",
+      "ro": "Permisia la țărm"
+     },
+     "body": {
+      "en": "The **MLC** (Regulation 2.4) says seafarers shall be granted **shore leave** to benefit their health and well-being, as far as the work of the ship allows.\n\n• Ask your head of department; the Master may refuse for operational or security reasons.\n• Take what the port requires: a **shore pass**, your seaman's book or passport, sometimes a visa.\n• Tell the officer of the watch when you go and when you come back.\n• Be back by **all aboard** time. A ship does not wait, and missing the sailing is a serious matter.\n• Many ports have a **seafarers' centre** run by welfare organisations, with transport, Wi-Fi and help.",
+      "ru": "**MLC** (правило 2.4) говорит, что морякам предоставляется **увольнение на берег** для здоровья и благополучия, насколько позволяет работа судна.\n\n• Просите у начальника своей службы; Master может отказать по производственным причинам или по соображениям охраны.\n• Возьмите то, что требует порт: **пропуск на берег**, мореходную книжку или паспорт, иногда визу.\n• Скажите вахтенному офицеру, когда уходите и когда возвращаетесь.\n• Вернитесь к **времени возвращения на борт**. Судно не ждёт, а отстать от судна — серьёзное дело.\n• Во многих портах есть **центр для моряков** от благотворительных организаций — транспорт, Wi-Fi, помощь.",
+      "ua": "**MLC** (правило 2.4) каже, що морякам надається **звільнення на берег** для здоров'я й добробуту, наскільки дозволяє робота судна.\n\n• Просіть у керівника своєї служби; Master може відмовити з виробничих причин чи з міркувань охорони.\n• Візьміть те, що вимагає порт: **перепустку на берег**, послужну книжку чи паспорт, іноді візу.\n• Скажіть вахтовому офіцеру, коли йдете й коли повертаєтеся.\n• Поверніться до **часу повернення на борт**. Судно не чекає, а відстати від судна — серйозна справа.\n• У багатьох портах є **центр для моряків** від благодійних організацій — транспорт, Wi-Fi, допомога.",
+      "pl": "**MLC** (prawidło 2.4) mówi, że marynarzom przysługuje **zejście na ląd** dla zdrowia i dobrostanu, na ile pozwala praca statku.\n\n• Poproś przełożonego działu; Master może odmówić z powodów eksploatacyjnych lub ochrony.\n• Weź to, czego wymaga port: **przepustkę**, książeczkę żeglarską lub paszport, czasem wizę.\n• Powiedz oficerowi wachtowemu, kiedy wychodzisz i kiedy wracasz.\n• Wróć przed **godziną powrotu**. Statek nie czeka, a spóźnienie na wyjście to poważna sprawa.\n• W wielu portach jest **klub marynarzy** prowadzony przez organizacje pomocowe — transport, Wi-Fi, pomoc.",
+      "ro": "**MLC** (regula 2.4) spune că marinarii primesc **permisie la țărm** pentru sănătate și bunăstare, în măsura în care permite munca navei.\n\n• Cere șefului de departament; Master-ul poate refuza din motive operaționale sau de securitate.\n• Ia ce cere portul: **permisul de țărm**, carnetul de marinar sau pașaportul, uneori viză.\n• Spune-i ofițerului de cart când pleci și când te întorci.\n• Fii înapoi până la **ora de întoarcere la bord**. Nava nu așteaptă, iar să pierzi plecarea e un lucru grav.\n• Multe porturi au un **centru pentru marinari** ținut de organizații de caritate, cu transport, Wi-Fi și ajutor."
+     }
+    },
+    {
+     "h": {
+      "en": "Wages, overtime and going home",
+      "ru": "Зарплата, сверхурочные и возвращение домой",
+      "ua": "Зарплата, понаднормові й повернення додому",
+      "pl": "Płaca, nadgodziny i powrót do domu",
+      "ro": "Salariul, orele suplimentare și întoarcerea acasă"
+     },
+     "body": {
+      "en": "• **MLC Regulation 2.2**: **wages** are paid at least **monthly**, with a monthly account showing what you were paid. You can have part of them sent home as an **allotment**.\n• Your **contract** — the seafarer employment agreement — states the wage, hours and leave, and you keep a copy (MLC Standard A2.1).\n• **Overtime** is recorded; check the record and sign it.\n• **MLC Regulation 2.5**: **repatriation** at the end of the contract is at **no cost to the seafarer**.",
+      "ru": "• **MLC, правило 2.2**: **зарплату** платят минимум **раз в месяц**, с ежемесячным расчётным листом. Часть можно отправлять домой как **аллотмент**.\n• В **контракте** — трудовом договоре моряка — указаны зарплата, часы и отпуск, и у вас есть его копия (MLC, стандарт A2.1).\n• **Сверхурочные** записывают; проверяйте записи и подписывайте их.\n• **MLC, правило 2.5**: **репатриация** в конце контракта — **без расходов для моряка**.",
+      "ua": "• **MLC, правило 2.2**: **зарплату** платять щонайменше **раз на місяць**, із щомісячним розрахунковим листом. Частину можна надсилати додому як **алотмент**.\n• У **контракті** — трудовому договорі моряка — зазначено зарплату, години й відпустку, і у вас є його копія (MLC, стандарт A2.1).\n• **Понаднормові** записують; перевіряйте записи й підписуйте їх.\n• **MLC, правило 2.5**: **репатріація** наприкінці контракту — **без витрат для моряка**.",
+      "pl": "• **MLC, prawidło 2.2**: **wynagrodzenie** płaci się co najmniej **raz w miesiącu**, z miesięcznym rozliczeniem. Część można przekazywać do domu jako **przekaz**.\n• **Kontrakt** — umowa o pracę marynarza — podaje płacę, godziny i urlop, a ty masz jego kopię (MLC, norma A2.1).\n• **Nadgodziny** są zapisywane; sprawdzaj zapis i go podpisuj.\n• **MLC, prawidło 2.5**: **repatriacja** na koniec kontraktu jest **bez kosztów dla marynarza**.",
+      "ro": "• **MLC, regula 2.2**: **salariul** se plătește cel puțin **lunar**, cu un fluturaș lunar. O parte poate fi trimisă acasă ca **alocație**.\n• **Contractul** — contractul de muncă al marinarului — arată salariul, orele și concediul, iar tu ai o copie (MLC, standardul A2.1).\n• **Orele suplimentare** se înregistrează; verifică înregistrarea și semneaz-o.\n• **MLC, regula 2.5**: **repatrierea** la sfârșitul contractului se face **fără costuri pentru marinar**."
+     }
+    },
+    {
+     "h": {
+      "en": "Complaints: how and to whom",
+      "ru": "Жалобы: как и кому",
+      "ua": "Скарги: як і кому",
+      "pl": "Skargi: jak i do kogo",
+      "ro": "Reclamațiile: cum și cui"
+     },
+     "body": {
+      "en": "**MLC Regulation 5.1.5** requires every ship to have an **on-board complaint procedure** that is fair, effective and quick.\n• Usually you start with your **head of department**, then a senior officer, then the **Master**. You also have the right to go **directly to the Master**, and to authorities outside the ship.\n• You get a copy of the procedure, with contacts for the flag state and for your own country, and the name of a person on board who can advise you in confidence.\n• **Nobody may be victimised** for making a complaint.\n• In port, you can also complain to a Port State Control inspector (MLC Regulation 5.2.2).\n\nBe clear and factual: what the problem is, since when, and who you have already told.",
+      "ru": "**MLC, правило 5.1.5** требует, чтобы на каждом судне была **процедура рассмотрения жалоб**, справедливая, действенная и быстрая.\n• Обычно начинают с **начальника своей службы**, затем старший офицер, затем **Master**. Вы также имеете право обратиться **прямо к Master** и к властям вне судна.\n• Вы получаете копию процедуры с контактами государства флага и своей страны и именем человека на борту, который может конфиденциально посоветовать.\n• **Никого нельзя преследовать** за жалобу.\n• В порту можно пожаловаться и инспектору Port State Control (MLC, правило 5.2.2).\n\nГоворите ясно и по фактам: в чём проблема, с какого времени и кому вы уже сообщали.",
+      "ua": "**MLC, правило 5.1.5** вимагає, щоб на кожному судні була **процедура розгляду скарг**, справедлива, дієва й швидка.\n• Зазвичай починають із **керівника своєї служби**, далі старший офіцер, далі **Master**. Ви також маєте право звернутися **прямо до Master** і до органів поза судном.\n• Ви отримуєте копію процедури з контактами держави прапора й своєї країни та ім'ям людини на борту, яка може конфіденційно порадити.\n• **Нікого не можна переслідувати** за скаргу.\n• У порту можна поскаржитися й інспектору Port State Control (MLC, правило 5.2.2).\n\nГоворіть чітко й за фактами: у чому проблема, з якого часу й кому ви вже повідомляли.",
+      "pl": "**MLC, prawidło 5.1.5** wymaga, by każdy statek miał **procedurę skarg na statku** — sprawiedliwą, skuteczną i szybką.\n• Zwykle zaczyna się od **przełożonego działu**, potem starszy oficer, potem **Master**. Masz też prawo zwrócić się **bezpośrednio do Mastera** i do władz poza statkiem.\n• Dostajesz kopię procedury z kontaktami do państwa bandery i własnego kraju oraz nazwiskiem osoby na statku, która poufnie doradzi.\n• **Nikt nie może być represjonowany** za złożenie skargi.\n• W porcie możesz też poskarżyć się inspektorowi Port State Control (MLC, prawidło 5.2.2).\n\nMów jasno i rzeczowo: na czym polega problem, od kiedy i komu już to zgłosiłeś.",
+      "ro": "**MLC, regula 5.1.5** cere ca fiecare navă să aibă o **procedură de reclamații la bord** corectă, eficientă și rapidă.\n• De obicei începi cu **șeful de departament**, apoi un ofițer superior, apoi **Master-ul**. Ai și dreptul să mergi **direct la Master** și la autorități din afara navei.\n• Primești o copie a procedurii, cu contactele statului de pavilion și ale țării tale și numele unei persoane de la bord care te poate sfătui confidențial.\n• **Nimeni nu poate fi persecutat** pentru o reclamație.\n• În port poți reclama și unui inspector Port State Control (MLC, regula 5.2.2).\n\nFii clar și concret: care e problema, de când și cui ai spus deja."
+     },
+     "tip": {
+      "en": "Keep a short note of dates: when you reported the problem and to whom. It helps everyone, you first.",
+      "ru": "Записывайте даты: когда и кому сообщили о проблеме. Это помогает всем, и вам в первую очередь.",
+      "ua": "Записуйте дати: коли й кому повідомили про проблему. Це допомагає всім, і вам насамперед.",
+      "pl": "Notuj daty: kiedy i komu zgłosiłeś problem. To pomaga wszystkim, przede wszystkim tobie.",
+      "ro": "Notează datele: când și cui ai raportat problema. Ajută pe toată lumea, pe tine în primul rând."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "The first tour",
+    "ru": "Первая экскурсия по судну",
+    "ua": "Перша екскурсія судном",
+    "pl": "Pierwsze oprowadzanie",
+    "ro": "Primul tur al navei"
+   },
+   "scene": {
+    "en": "The Steward shows a new OS his cabin and explains the laundry, the meal times, the Wi-Fi and the house rules.",
+    "ru": "Steward показывает новому OS каюту и объясняет про прачечную, время еды, Wi-Fi и правила.",
+    "ua": "Steward показує новому OS каюту й пояснює про пральню, час їжі, Wi-Fi і правила.",
+    "pl": "Steward pokazuje nowemu OS kabinę i objaśnia pralnię, godziny posiłków, Wi-Fi i zasady.",
+    "ro": "Steward-ul îi arată unui OS nou cabina și îi explică spălătoria, orele de masă, Wi-Fi-ul și regulile."
+   },
+   "lines": [
+    {
+     "speaker": "Steward",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Welcome on board, Andrei. I'm the Steward. Let me show you around."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Thank you. This is my first ship, so I have a lot of questions."
+    },
+    {
+     "speaker": "Steward",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "No problem. This is your cabin. Bed linen and towels are changed every Saturday. Please keep it clean — the Master inspects the accommodation."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Where can I do my laundry?"
+    },
+    {
+     "speaker": "Steward",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "The laundry is on B deck, next to the gym. Don't leave your clothes in the washing machine — other people are waiting."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "OK. What time are the meals?"
+    },
+    {
+     "speaker": "Steward",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Breakfast from seven to eight, lunch from eleven thirty to twelve thirty, dinner from five thirty to six thirty, in the crew mess room."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "And is there Wi-Fi on board?"
+    },
+    {
+     "speaker": "Steward",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Yes. Each person gets two gigabytes of data a week. The password is on the notice board in the mess room."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Two gigabytes a week. Can I smoke in my cabin?"
+    },
+    {
+     "speaker": "Steward",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Never. Smoking only in the smoking area on the poop deck. And keep the noise down after ten — people sleep after their watch."
+    },
+    {
+     "speaker": "Andrei",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Understood. No smoking in the cabin, quiet after ten. Thanks a lot."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Добро пожаловать на борт, Андрей. Я Steward. Давай покажу, что где.",
+     "ua": "Ласкаво просимо на борт, Андрію. Я Steward. Давай покажу, що де.",
+     "pl": "Witaj na pokładzie, Andrei. Jestem Steward. Oprowadzę cię.",
+     "ro": "Bun venit la bord, Andrei. Eu sunt Steward-ul. Hai să-ți arăt pe aici."
+    },
+    {
+     "ru": "Спасибо. Это моё первое судно, так что вопросов много.",
+     "ua": "Дякую. Це моє перше судно, тож питань багато.",
+     "pl": "Dziękuję. To mój pierwszy statek, więc mam dużo pytań.",
+     "ro": "Mulțumesc. E prima mea navă, așa că am multe întrebări."
+    },
+    {
+     "ru": "Без проблем. Вот твоя каюта. Постельное бельё и полотенца меняют каждую субботу. Держи её в чистоте — Master проверяет жилые помещения.",
+     "ua": "Без проблем. Ось твоя каюта. Постільну білизну й рушники міняють щосуботи. Тримай її в чистоті — Master перевіряє житлові приміщення.",
+     "pl": "Nie ma sprawy. To twoja kabina. Pościel i ręczniki zmienia się w każdą sobotę. Utrzymuj porządek — Master kontroluje pomieszczenia mieszkalne.",
+     "ro": "Nicio problemă. Aceasta e cabina ta. Lenjeria și prosoapele se schimbă în fiecare sâmbătă. Te rog ține-o curată — Master-ul inspectează spațiile de locuit."
+    },
+    {
+     "ru": "Где можно постирать?",
+     "ua": "Де можна попрати?",
+     "pl": "Gdzie mogę zrobić pranie?",
+     "ro": "Unde pot să-mi spăl rufele?"
+    },
+    {
+     "ru": "Прачечная на палубе B, рядом со спортзалом. Не оставляй одежду в машине — другие ждут.",
+     "ua": "Пральня на палубі B, поруч зі спортзалом. Не залишай одяг у машині — інші чекають.",
+     "pl": "Pralnia jest na pokładzie B, obok siłowni. Nie zostawiaj ubrań w pralce — inni czekają.",
+     "ro": "Spălătoria e pe puntea B, lângă sala de sport. Nu-ți lăsa hainele în mașină — alții așteaptă."
+    },
+    {
+     "ru": "Ясно. А во сколько еда?",
+     "ua": "Зрозуміло. А о котрій їжа?",
+     "pl": "Jasne. O której są posiłki?",
+     "ro": "Bine. La ce oră sunt mesele?"
+    },
+    {
+     "ru": "Завтрак с семи до восьми, обед с одиннадцати тридцати до двенадцати тридцати, ужин с семнадцати тридцати до восемнадцати тридцати, в столовой команды.",
+     "ua": "Сніданок із сьомої до восьмої, обід з одинадцятої тридцять до дванадцятої тридцять, вечеря із сімнадцятої тридцять до вісімнадцятої тридцять, в їдальні команди.",
+     "pl": "Śniadanie od siódmej do ósmej, obiad od jedenastej trzydzieści do dwunastej trzydzieści, kolacja od siedemnastej trzydzieści do osiemnastej trzydzieści, w mesie załogi.",
+     "ro": "Micul dejun de la șapte la opt, prânzul de la unsprezece și jumătate la douăsprezece și jumătate, cina de la cinci și jumătate la șase și jumătate, în sala de mese a echipajului."
+    },
+    {
+     "ru": "А Wi-Fi на борту есть?",
+     "ua": "А Wi-Fi на борту є?",
+     "pl": "A jest Wi-Fi na statku?",
+     "ro": "Și e Wi-Fi la bord?"
+    },
+    {
+     "ru": "Да. Каждому два гигабайта трафика в неделю. Пароль на доске объявлений в столовой.",
+     "ua": "Так. Кожному два гігабайти трафіку на тиждень. Пароль на дошці оголошень в їдальні.",
+     "pl": "Tak. Każdy dostaje dwa gigabajty danych na tydzień. Hasło jest na tablicy w mesie.",
+     "ro": "Da. Fiecare are doi gigabaiți de date pe săptămână. Parola e pe avizierul din sala de mese."
+    },
+    {
+     "ru": "Два гигабайта в неделю. А в каюте курить можно?",
+     "ua": "Два гігабайти на тиждень. А в каюті курити можна?",
+     "pl": "Dwa gigabajty na tydzień. Mogę palić w kabinie?",
+     "ro": "Doi gigabaiți pe săptămână. Pot fuma în cabină?"
+    },
+    {
+     "ru": "Никогда. Курить только в месте для курения на юте. И после десяти — тише, люди спят после вахты.",
+     "ua": "Ніколи. Курити лише в місці для куріння на юті. І після десятої — тихіше, люди сплять після вахти.",
+     "pl": "Nigdy. Palić tylko w palarni na pokładzie rufowym. I po dziesiątej cisza — ludzie śpią po wachcie.",
+     "ro": "Niciodată. Fumatul doar în zona de fumat de pe dunetă. Și după ora zece liniște — oamenii dorm după cart."
+    },
+    {
+     "ru": "Понял. В каюте не курить, после десяти тихо. Большое спасибо.",
+     "ua": "Зрозумів. У каюті не курити, після десятої тихо. Велике спасибі.",
+     "pl": "Zrozumiałem. W kabinie nie palić, po dziesiątej cisza. Bardzo dziękuję.",
+     "ro": "Am înțeles. Nu fumez în cabină, liniște după zece. Mulțumesc mult."
+    }
+   ],
+   "questions": [
+    {
+     "q": "When are bed linen and towels changed?",
+     "options": [
+      "Every Monday",
+      "Every Saturday",
+      "Once a month",
+      "Every day"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Changed every Saturday.\"",
+      "ru": "«Every Saturday» — каждую субботу.",
+      "ua": "«Every Saturday» — щосуботи.",
+      "pl": "„Every Saturday” — w każdą sobotę.",
+      "ro": "„Every Saturday” — în fiecare sâmbătă."
+     }
+    },
+    {
+     "q": "Where is the laundry?",
+     "options": [
+      "On B deck, next to the gym",
+      "In the engine room",
+      "On the bridge deck",
+      "Next to the galley"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"On B deck, next to the gym.\"",
+      "ru": "«On B deck, next to the gym» — палуба B, у спортзала.",
+      "ua": "«On B deck, next to the gym» — палуба B, біля спортзалу.",
+      "pl": "„On B deck, next to the gym” — pokład B, obok siłowni.",
+      "ro": "„On B deck, next to the gym” — puntea B, lângă sala de sport."
+     }
+    },
+    {
+     "q": "What time is lunch?",
+     "options": [
+      "17:30 to 18:30",
+      "12:00 to 13:00",
+      "07:00 to 08:00",
+      "11:30 to 12:30"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Lunch from eleven thirty to twelve thirty.\"",
+      "ru": "«Eleven thirty to twelve thirty» — 11:30–12:30.",
+      "ua": "«Eleven thirty to twelve thirty» — 11:30–12:30.",
+      "pl": "„Eleven thirty to twelve thirty” — 11:30–12:30.",
+      "ro": "„Eleven thirty to twelve thirty” — 11:30–12:30."
+     }
+    },
+    {
+     "q": "How much data does each person get?",
+     "options": [
+      "2 GB a day",
+      "2 GB a week",
+      "20 GB a week",
+      "Unlimited"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Two gigabytes of data a week.\"",
+      "ru": "«Two gigabytes a week» — 2 ГБ в неделю.",
+      "ua": "«Two gigabytes a week» — 2 ГБ на тиждень.",
+      "pl": "„Two gigabytes a week” — 2 GB tygodniowo.",
+      "ro": "„Two gigabytes a week” — 2 GB pe săptămână."
+     }
+    },
+    {
+     "q": "Where is smoking allowed?",
+     "options": [
+      "In the cabin",
+      "In the smoking area on the poop deck",
+      "In the mess room",
+      "Anywhere on deck"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Smoking only in the smoking area on the poop deck.\"",
+      "ru": "«Only in the smoking area on the poop deck» — только на юте, в месте для курения.",
+      "ua": "«Only in the smoking area on the poop deck» — лише на юті, у місці для куріння.",
+      "pl": "„Only in the smoking area on the poop deck” — tylko w palarni na rufie.",
+      "ro": "„Only in the smoking area on the poop deck” — doar în zona de fumat de pe dunetă."
+     }
+    },
+    {
+     "q": "Why must it be quiet after ten?",
+     "options": [
+      "The Master is strict",
+      "People sleep after their watch",
+      "The Wi-Fi stops",
+      "It's a port rule"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Watchkeepers sleep at all hours.",
+      "ru": "Вахтенные спят в любое время.",
+      "ua": "Вахтові сплять будь-коли.",
+      "pl": "Wachtowi śpią o każdej porze.",
+      "ro": "Cei de cart dorm la orice oră."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "Shore leave and a complaint",
+    "ru": "Увольнение и жалоба",
+    "ua": "Звільнення на берег і скарга",
+    "pl": "Zejście na ląd i skarga",
+    "ro": "Permisie și o reclamație"
+   },
+   "scene": {
+    "en": "An AB asks the Chief Officer for shore leave in Rotterdam, then raises a problem with his cabin that nobody has fixed.",
+    "ru": "AB просит у Chief Officer увольнение в Роттердаме, а потом говорит о проблеме с каютой, которую никто не решил.",
+    "ua": "AB просить у Chief Officer звільнення на берег у Роттердамі, а потім каже про проблему з каютою, яку ніхто не розв'язав.",
+    "pl": "AB prosi Chief Officera o zejście na ląd w Rotterdamie, a potem zgłasza problem z kabiną, którego nikt nie naprawił.",
+    "ro": "Un AB îi cere Chief Officer-ului permisie la Rotterdam, apoi ridică o problemă cu cabina pe care n-a rezolvat-o nimeni."
+   },
+   "lines": [
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Sorry to bother you, Chief. Have you got a minute?"
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "irish",
+     "gender": "female",
+     "text": "Of course, Tomasz. Come in. What can I do for you?"
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Two things, Chief. First, could I go ashore in Rotterdam tomorrow evening? I'm off watch after four."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "irish",
+     "gender": "female",
+     "text": "I don't see why not. Cargo finishes at midnight, so all aboard is at twenty-two hundred. Take your shore pass and your seaman's book, and tell the officer of the watch when you go and when you come back."
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "All aboard twenty-two hundred, shore pass and seaman's book. Thank you."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "irish",
+     "gender": "female",
+     "text": "And the second thing?"
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "I'm afraid there's a problem with my cabin. The air conditioning hasn't worked for five days. I've reported it to the Bosun twice, but nothing has happened."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "irish",
+     "gender": "female",
+     "text": "Five days? I'm sorry, nobody told me. I'll speak to the Chief Engineer today, and we'll find you another cabin for tonight."
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Thank you, Chief. I didn't want to make trouble."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "irish",
+     "gender": "female",
+     "text": "You're not making trouble. That's exactly what the complaint procedure is for. If it isn't fixed by Friday, write it on the form, or go straight to the Master."
+    },
+    {
+     "speaker": "Tomasz",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Will that be a problem for me later?"
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "irish",
+     "gender": "female",
+     "text": "No. Nobody can be punished for making a complaint. That's in the MLC, and it's in our company rules too."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Извините за беспокойство, чиф. У вас есть минута?",
+     "ua": "Вибачте, що турбую, чіф. У вас є хвилинка?",
+     "pl": "Przepraszam, że przeszkadzam, chief. Ma pani chwilę?",
+     "ro": "Scuzați deranjul, chief. Aveți un minut?"
+    },
+    {
+     "ru": "Конечно, Томаш. Заходи. Чем могу помочь?",
+     "ua": "Звісно, Томаше. Заходь. Чим можу допомогти?",
+     "pl": "Oczywiście, Tomasz. Wejdź. W czym mogę pomóc?",
+     "ro": "Sigur, Tomasz. Intră. Cu ce te pot ajuta?"
+    },
+    {
+     "ru": "Два вопроса, чиф. Первый: можно мне завтра вечером в Роттердаме на берег? Я свободен от вахты после четырёх.",
+     "ua": "Два питання, чіф. Перше: чи можна мені завтра ввечері в Роттердамі на берег? Я вільний від вахти після четвертої.",
+     "pl": "Dwie sprawy, chief. Po pierwsze: czy mogę jutro wieczorem zejść na ląd w Rotterdamie? Po czwartej nie mam wachty.",
+     "ro": "Două lucruri, chief. Primul: aș putea merge mâine seară la țărm în Rotterdam? Sunt liber de cart după ora patru."
+    },
+    {
+     "ru": "Не вижу препятствий. Груз заканчивают в полночь, так что на борту нужно быть к двадцати двум ноль-ноль. Возьми пропуск на берег и мореходную книжку и скажи вахтенному офицеру, когда уходишь и когда возвращаешься.",
+     "ua": "Не бачу перешкод. Вантаж закінчують опівночі, тож на борту треба бути до двадцять другої нуль-нуль. Візьми перепустку й послужну книжку й скажи вахтовому офіцеру, коли йдеш і коли повертаєшся.",
+     "pl": "Nie widzę przeszkód. Ładunek kończy się o północy, więc powrót na statek o dwudziestej drugiej. Weź przepustkę i książeczkę żeglarską i powiedz oficerowi wachtowemu, kiedy wychodzisz i kiedy wracasz.",
+     "ro": "Nu văd de ce nu. Marfa se termină la miezul nopții, deci întoarcerea la bord e la ora douăzeci și două. Ia permisul de țărm și carnetul de marinar și spune-i ofițerului de cart când pleci și când te întorci."
+    },
+    {
+     "ru": "На борту к двадцати двум, пропуск и мореходная книжка. Спасибо.",
+     "ua": "На борту до двадцять другої, перепустка й послужна книжка. Дякую.",
+     "pl": "Powrót o dwudziestej drugiej, przepustka i książeczka. Dziękuję.",
+     "ro": "La bord la douăzeci și două, permisul și carnetul. Mulțumesc."
+    },
+    {
+     "ru": "А второй вопрос?",
+     "ua": "А друге питання?",
+     "pl": "A druga sprawa?",
+     "ro": "Și al doilea lucru?"
+    },
+    {
+     "ru": "Боюсь, у меня проблема с каютой. Кондиционер не работает уже пять дней. Я дважды сообщал Bosun, но ничего не изменилось.",
+     "ua": "Боюся, у мене проблема з каютою. Кондиціонер не працює вже п'ять днів. Я двічі повідомляв Bosun, але нічого не змінилося.",
+     "pl": "Obawiam się, że jest problem z moją kabiną. Klimatyzacja nie działa od pięciu dni. Dwa razy zgłaszałem to Bosunowi, ale nic się nie stało.",
+     "ro": "Mă tem că e o problemă cu cabina mea. Aerul condiționat nu merge de cinci zile. I-am spus de două ori Bosun-ului, dar nu s-a întâmplat nimic."
+    },
+    {
+     "ru": "Пять дней? Извини, мне никто не сказал. Сегодня поговорю с Chief Engineer, а на эту ночь найдём тебе другую каюту.",
+     "ua": "П'ять днів? Вибач, мені ніхто не сказав. Сьогодні поговорю з Chief Engineer, а на цю ніч знайдемо тобі іншу каюту.",
+     "pl": "Pięć dni? Przepraszam, nikt mi nie powiedział. Dziś porozmawiam z Chief Engineerem, a na tę noc znajdziemy ci inną kabinę.",
+     "ro": "Cinci zile? Îmi pare rău, nu mi-a spus nimeni. Vorbesc azi cu Chief Engineer-ul și îți găsim altă cabină pentru diseară."
+    },
+    {
+     "ru": "Спасибо, чиф. Я не хотел создавать проблем.",
+     "ua": "Дякую, чіф. Я не хотів створювати проблем.",
+     "pl": "Dziękuję, chief. Nie chciałem robić kłopotu.",
+     "ro": "Mulțumesc, chief. Nu am vrut să fac probleme."
+    },
+    {
+     "ru": "Ты не создаёшь проблем. Для этого и есть процедура жалоб. Если к пятнице не починят — запиши в бланк или иди прямо к Master.",
+     "ua": "Ти не створюєш проблем. Для цього й є процедура скарг. Якщо до п'ятниці не полагодять — запиши в бланк або йди прямо до Master.",
+     "pl": "Nie robisz kłopotu. Właśnie do tego służy procedura skarg. Jeśli do piątku nie naprawią, wpisz to w formularz albo idź prosto do Mastera.",
+     "ro": "Nu faci probleme. Exact pentru asta e procedura de reclamații. Dacă nu e reparat până vineri, scrie pe formular sau mergi direct la Master."
+    },
+    {
+     "ru": "А мне потом это не навредит?",
+     "ua": "А мені потім це не зашкодить?",
+     "pl": "Czy to nie zaszkodzi mi później?",
+     "ro": "Nu o să am probleme mai târziu din cauza asta?"
+    },
+    {
+     "ru": "Нет. Никого нельзя наказать за жалобу. Это есть в MLC и в правилах нашей компании.",
+     "ua": "Ні. Нікого не можна покарати за скаргу. Це є в MLC і в правилах нашої компанії.",
+     "pl": "Nie. Nikogo nie można ukarać za złożenie skargi. Tak mówi MLC i nasze zasady firmowe.",
+     "ro": "Nu. Nimeni nu poate fi pedepsit pentru o reclamație. Scrie în MLC și în regulile companiei noastre."
+    }
+   ],
+   "questions": [
+    {
+     "q": "When does Tomasz want to go ashore?",
+     "options": [
+      "At midnight",
+      "Tonight in Hamburg",
+      "On Friday",
+      "Tomorrow evening in Rotterdam"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Ashore in Rotterdam tomorrow evening.\"",
+      "ru": "«In Rotterdam tomorrow evening» — завтра вечером в Роттердаме.",
+      "ua": "«In Rotterdam tomorrow evening» — завтра ввечері в Роттердамі.",
+      "pl": "„In Rotterdam tomorrow evening” — jutro wieczorem w Rotterdamie.",
+      "ro": "„In Rotterdam tomorrow evening” — mâine seară la Rotterdam."
+     }
+    },
+    {
+     "q": "What time is all aboard?",
+     "options": [
+      "22:00",
+      "16:00",
+      "24:00",
+      "20:00"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"All aboard is at twenty-two hundred\" — two hours before cargo finishes.",
+      "ru": "«Twenty-two hundred» — 22:00, за два часа до конца груза.",
+      "ua": "«Twenty-two hundred» — 22:00, за дві години до кінця вантажу.",
+      "pl": "„Twenty-two hundred” — 22:00, dwie godziny przed końcem ładunku.",
+      "ro": "„Twenty-two hundred” — 22:00, cu două ore înainte de sfârșitul mărfii."
+     }
+    },
+    {
+     "q": "What must he take ashore?",
+     "options": [
+      "Only his phone",
+      "His contract",
+      "His shore pass and seaman's book",
+      "Nothing"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Take your shore pass and your seaman's book.\"",
+      "ru": "«Shore pass and seaman's book» — пропуск и мореходная книжка.",
+      "ua": "«Shore pass and seaman's book» — перепустка й послужна книжка.",
+      "pl": "„Shore pass and seaman's book” — przepustka i książeczka.",
+      "ro": "„Shore pass and seaman's book” — permisul și carnetul."
+     }
+    },
+    {
+     "q": "How long has the air conditioning not worked?",
+     "options": [
+      "Five hours",
+      "Five days",
+      "Two days",
+      "Since the last port"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"It hasn't worked for five days.\"",
+      "ru": "«For five days» — пять дней.",
+      "ua": "«For five days» — п'ять днів.",
+      "pl": "„For five days” — od pięciu dni.",
+      "ro": "„For five days” — de cinci zile."
+     }
+    },
+    {
+     "q": "What will the Chief Officer do today?",
+     "options": [
+      "Call the company",
+      "Tell the Bosun to wait",
+      "Speak to the Chief Engineer and find another cabin",
+      "Nothing"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "Chief Engineer today, another cabin tonight.",
+      "ru": "Chief Engineer сегодня, другая каюта на ночь.",
+      "ua": "Chief Engineer сьогодні, інша каюта на ніч.",
+      "pl": "Chief Engineer dziś, inna kabina na noc.",
+      "ro": "Chief Engineer azi, altă cabină pentru noapte."
+     }
+    },
+    {
+     "q": "Can Tomasz be punished for complaining?",
+     "options": [
+      "Yes, if it's not serious",
+      "No — the MLC and company rules protect him",
+      "Only if he goes to the Master",
+      "Only in port"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Nobody can be punished for making a complaint.\"",
+      "ru": "«Nobody can be punished» — никого нельзя наказать.",
+      "ua": "«Nobody can be punished» — нікого не можна покарати.",
+      "pl": "„Nobody can be punished” — nikogo nie można ukarać.",
+      "ro": "„Nobody can be punished” — nimeni nu poate fi pedepsit."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Asking politely: Can I, Could I, Would it be possible, Do you mind if",
+    "ru": "Вежливые просьбы: Can I, Could I, Would it be possible, Do you mind if",
+    "ua": "Ввічливі прохання: Can I, Could I, Would it be possible, Do you mind if",
+    "pl": "Uprzejme prośby: Can I, Could I, Would it be possible, Do you mind if",
+    "ro": "Cereri politicoase: Can I, Could I, Would it be possible, Do you mind if"
+   },
+   "body": {
+    "en": "On board you ask officers for things many times a day. Polite forms, from simple to very polite:\n• **Can I** go ashore tonight?\n• **Could I** go ashore tonight? — more polite\n• **Would it be possible to** change my cabin?\n• **Do you mind if I** use the washing machine now?\n\nAnswers:\n• Yes, of course. / Sure, go ahead. / I don't see why not.\n• **I'm afraid not**, because we sail at twenty hundred.\n\n\"Do you mind if I…?\" means \"Is it a problem?\" — so \"**No, not at all**\" means **yes, you can**.",
+    "ru": "На борту о чём-то просят офицеров много раз в день. Вежливые формы — от простой до очень вежливой:\n• **Can I** go ashore tonight? — Можно мне сегодня на берег?\n• **Could I** go ashore tonight? — вежливее\n• **Would it be possible to** change my cabin? — Нельзя ли сменить каюту?\n• **Do you mind if I** use the washing machine now? — Вы не против, если я сейчас воспользуюсь машиной?\n\nОтветы:\n• Yes, of course. / Sure, go ahead. / I don't see why not. — Да, конечно / Давай / Не вижу препятствий.\n• **I'm afraid not**, because we sail at twenty hundred. — Боюсь, нет: отходим в 20:00.\n\n«Do you mind if I…?» значит «Это проблема?» — поэтому «**No, not at all**» означает **да, можно**.",
+    "ua": "На борту про щось просять офіцерів багато разів на день. Ввічливі форми — від простої до дуже ввічливої:\n• **Can I** go ashore tonight? — Можна мені сьогодні на берег?\n• **Could I** go ashore tonight? — ввічливіше\n• **Would it be possible to** change my cabin? — Чи не можна змінити каюту?\n• **Do you mind if I** use the washing machine now? — Ви не проти, якщо я зараз скористаюся машиною?\n\nВідповіді:\n• Yes, of course. / Sure, go ahead. / I don't see why not. — Так, звісно / Давай / Не бачу перешкод.\n• **I'm afraid not**, because we sail at twenty hundred. — Боюся, ні: відходимо о 20:00.\n\n«Do you mind if I…?» означає «Це проблема?» — тому «**No, not at all**» означає **так, можна**.",
+    "pl": "Na statku o coś prosi się oficerów wiele razy dziennie. Uprzejme formy, od prostej do bardzo uprzejmej:\n• **Can I** go ashore tonight? — Mogę dziś zejść na ląd?\n• **Could I** go ashore tonight? — uprzejmiej\n• **Would it be possible to** change my cabin? — Czy byłoby możliwe zmienić kabinę?\n• **Do you mind if I** use the washing machine now? — Czy nie ma pan nic przeciwko, żebym teraz użył pralki?\n\nOdpowiedzi:\n• Yes, of course. / Sure, go ahead. / I don't see why not. — Tak, oczywiście / Proszę / Nie widzę przeszkód.\n• **I'm afraid not**, because we sail at twenty hundred. — Obawiam się, że nie: wychodzimy o 20:00.\n\n„Do you mind if I…?” znaczy „Czy to problem?” — więc „**No, not at all**” oznacza **tak, możesz**.",
+    "ro": "La bord ceri ceva ofițerilor de multe ori pe zi. Forme politicoase, de la simplu la foarte politicos:\n• **Can I** go ashore tonight? — Pot să merg la țărm diseară?\n• **Could I** go ashore tonight? — mai politicos\n• **Would it be possible to** change my cabin? — Ar fi posibil să-mi schimb cabina?\n• **Do you mind if I** use the washing machine now? — Vă deranjează dacă folosesc acum mașina de spălat?\n\nRăspunsuri:\n• Yes, of course. / Sure, go ahead. / I don't see why not. — Da, sigur / Te rog / Nu văd de ce nu.\n• **I'm afraid not**, because we sail at twenty hundred. — Mă tem că nu: plecăm la 20:00.\n\n„Do you mind if I…?” înseamnă „E o problemă?” — deci „**No, not at all**” înseamnă **da, poți**."
+   },
+   "examples": [
+    "Could I go ashore tomorrow evening?",
+    "Would it be possible to change my cabin?",
+    "Do you mind if I use the washing machine now?",
+    "I don't see why not.",
+    "I'm afraid not, because we sail at twenty hundred."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Можно мне завтра вечером на берег?",
+     "ua": "Чи можна мені завтра ввечері на берег?",
+     "pl": "Czy mogę jutro wieczorem zejść na ląd?",
+     "ro": "Aș putea merge la țărm mâine seară?"
+    },
+    {
+     "ru": "Нельзя ли сменить каюту?",
+     "ua": "Чи не можна змінити каюту?",
+     "pl": "Czy byłoby możliwe zmienić kabinę?",
+     "ro": "Ar fi posibil să-mi schimb cabina?"
+    },
+    {
+     "ru": "Вы не против, если я сейчас воспользуюсь стиральной машиной?",
+     "ua": "Ви не проти, якщо я зараз скористаюся пральною машиною?",
+     "pl": "Czy nie ma pan nic przeciwko, żebym teraz użył pralki?",
+     "ro": "Vă deranjează dacă folosesc acum mașina de spălat?"
+    },
+    {
+     "ru": "Не вижу препятствий.",
+     "ua": "Не бачу перешкод.",
+     "pl": "Nie widzę przeszkód.",
+     "ro": "Nu văd de ce nu."
+    },
+    {
+     "ru": "Боюсь, нет: мы отходим в 20:00.",
+     "ua": "Боюся, ні: ми відходимо о 20:00.",
+     "pl": "Obawiam się, że nie: wychodzimy o 20:00.",
+     "ro": "Mă tem că nu: plecăm la 20:00."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "A polite complaint: for, since and the Present Perfect",
+     "ru": "Вежливая жалоба: for, since и Present Perfect",
+     "ua": "Ввічлива скарга: for, since і Present Perfect",
+     "pl": "Uprzejma skarga: for, since i Present Perfect",
+     "ro": "O reclamație politicoasă: for, since și Present Perfect"
+    },
+    "body": {
+     "en": "A good complaint says **what**, **how long** and **what you have done**. \"How long\" needs the **Present Perfect** — has / have + past participle — with **for** or **since**:\n• **for** + a length of time: The air conditioning **hasn't worked for** five days.\n• **since** + a point in time: It **has been** broken **since** Monday.\n• What you have done: I**'ve reported** it to the Bosun twice.\n\nStart softly: **I'm afraid** there's a problem with… / **Sorry to bother you, but**…\nNot: \"I am here since Monday\" — say \"I**'ve been** here **since** Monday.\" ",
+     "ru": "Хорошая жалоба говорит **что**, **как долго** и **что вы уже сделали**. «Как долго» требует **Present Perfect** — has / have + третья форма — с **for** или **since**:\n• **for** + длительность: The air conditioning **hasn't worked for** five days. — Кондиционер не работает пять дней.\n• **since** + момент: It **has been** broken **since** Monday. — Он сломан с понедельника.\n• Что вы сделали: I**'ve reported** it to the Bosun twice. — Я дважды сообщил Bosun.\n\nНачинайте мягко: **I'm afraid** there's a problem with… / **Sorry to bother you, but**…\nНе «I am here since Monday», а «I**'ve been** here **since** Monday» — я здесь с понедельника.",
+     "ua": "Добра скарга каже **що**, **як довго** і **що ви вже зробили**. «Як довго» потребує **Present Perfect** — has / have + третя форма — з **for** або **since**:\n• **for** + тривалість: The air conditioning **hasn't worked for** five days. — Кондиціонер не працює п'ять днів.\n• **since** + момент: It **has been** broken **since** Monday. — Він зламаний із понеділка.\n• Що ви зробили: I**'ve reported** it to the Bosun twice. — Я двічі повідомив Bosun.\n\nПочинайте м'яко: **I'm afraid** there's a problem with… / **Sorry to bother you, but**…\nНе «I am here since Monday», а «I**'ve been** here **since** Monday» — я тут із понеділка.",
+     "pl": "Dobra skarga mówi **co**, **od jak dawna** i **co już zrobiłeś**. „Od jak dawna” wymaga **Present Perfect** — has / have + trzecia forma — z **for** lub **since**:\n• **for** + okres: The air conditioning **hasn't worked for** five days. — Klimatyzacja nie działa od pięciu dni.\n• **since** + moment: It **has been** broken **since** Monday. — Jest zepsuta od poniedziałku.\n• Co zrobiłeś: I**'ve reported** it to the Bosun twice. — Dwa razy zgłosiłem to Bosunowi.\n\nZacznij łagodnie: **I'm afraid** there's a problem with… / **Sorry to bother you, but**…\nNie „I am here since Monday”, tylko „I**'ve been** here **since** Monday” — jestem tu od poniedziałku.",
+     "ro": "O reclamație bună spune **ce**, **de cât timp** și **ce ai făcut deja**. „De cât timp” cere **Present Perfect** — has / have + participiul — cu **for** sau **since**:\n• **for** + o durată: The air conditioning **hasn't worked for** five days. — Aerul condiționat nu merge de cinci zile.\n• **since** + un moment: It **has been** broken **since** Monday. — E stricat de luni.\n• Ce ai făcut: I**'ve reported** it to the Bosun twice. — I-am raportat de două ori Bosun-ului.\n\nÎncepe blând: **I'm afraid** there's a problem with… / **Sorry to bother you, but**…\nNu „I am here since Monday”, ci „I**'ve been** here **since** Monday” — sunt aici de luni."
+    },
+    "examples": [
+     "The air conditioning hasn't worked for five days.",
+     "It has been broken since Monday.",
+     "I've reported it to the Bosun twice.",
+     "I'm afraid there's a problem with my cabin.",
+     "I've been on board since March."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Кондиционер не работает уже пять дней.",
+      "ua": "Кондиціонер не працює вже п'ять днів.",
+      "pl": "Klimatyzacja nie działa od pięciu dni.",
+      "ro": "Aerul condiționat nu merge de cinci zile."
+     },
+     {
+      "ru": "Он сломан с понедельника.",
+      "ua": "Він зламаний із понеділка.",
+      "pl": "Jest zepsuta od poniedziałku.",
+      "ro": "E stricat de luni."
+     },
+     {
+      "ru": "Я дважды сообщил об этом Bosun.",
+      "ua": "Я двічі повідомив про це Bosun.",
+      "pl": "Dwa razy zgłosiłem to Bosunowi.",
+      "ro": "I-am raportat de două ori Bosun-ului."
+     },
+     {
+      "ru": "Боюсь, у меня проблема с каютой.",
+      "ua": "Боюся, у мене проблема з каютою.",
+      "pl": "Obawiam się, że jest problem z moją kabiną.",
+      "ro": "Mă tem că e o problemă cu cabina mea."
+     },
+     {
+      "ru": "Я на борту с марта.",
+      "ua": "Я на борту з березня.",
+      "pl": "Jestem na statku od marca.",
+      "ro": "Sunt la bord din martie."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "laundry",
+    "options": [
+     "lottery",
+     "lorry",
+     "landing",
+     "laundry"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "allotment",
+    "options": [
+     "allotment",
+     "alignment",
+     "allowance",
+     "appointment"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Allotment — the part of your wages sent home.",
+     "ru": "Allotment — часть зарплаты, отправляемая домой.",
+     "ua": "Allotment — частина зарплати, що надсилається додому.",
+     "pl": "Allotment — część pensji wysyłana do domu.",
+     "ro": "Allotment — partea din salariu trimisă acasă."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "All aboard is at twenty-two hundred.",
+    "options": [
+     "22:00",
+     "02:00",
+     "20:00",
+     "12:00"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Breakfast from seven to eight.",
+    "options": [
+     "08:00–09:00",
+     "07:00–07:30",
+     "11:00–12:00",
+     "07:00–08:00"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "cabin",
+      "tr": {
+       "en": "your room on board",
+       "ru": "каюта",
+       "ua": "каюта",
+       "pl": "kabina, kajuta",
+       "ro": "cabină"
+      }
+     },
+     {
+      "en": "mess room",
+      "tr": {
+       "en": "the room where the crew eats",
+       "ru": "столовая команды",
+       "ua": "їдальня команди",
+       "pl": "mesa",
+       "ro": "sala de mese"
+      }
+     },
+     {
+      "en": "laundry",
+      "tr": {
+       "en": "the room for washing clothes; also the clothes to wash",
+       "ru": "прачечная; бельё для стирки",
+       "ua": "пральня; білизна для прання",
+       "pl": "pralnia; pranie",
+       "ro": "spălătorie; rufe de spălat"
+      }
+     },
+     {
+      "en": "bed linen",
+      "tr": {
+       "en": "sheets, pillowcases and towels",
+       "ru": "постельное бельё",
+       "ua": "постільна білизна",
+       "pl": "pościel",
+       "ro": "lenjerie de pat"
+      }
+     },
+     {
+      "en": "smoking area",
+      "tr": {
+       "en": "the only place where smoking is allowed",
+       "ru": "место для курения",
+       "ua": "місце для куріння",
+       "pl": "palarnia, miejsce do palenia",
+       "ro": "zona de fumat"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "shore leave",
+      "tr": {
+       "en": "time off the ship in port",
+       "ru": "увольнение на берег",
+       "ua": "звільнення на берег",
+       "pl": "przepustka na ląd (zejście na ląd)",
+       "ro": "permisie la țărm"
+      }
+     },
+     {
+      "en": "wages",
+      "tr": {
+       "en": "the money you earn",
+       "ru": "зарплата",
+       "ua": "зарплата",
+       "pl": "wynagrodzenie, płaca",
+       "ro": "salariu"
+      }
+     },
+     {
+      "en": "overtime",
+      "tr": {
+       "en": "work hours over the normal hours",
+       "ru": "сверхурочные",
+       "ua": "понаднормові",
+       "pl": "nadgodziny",
+       "ro": "ore suplimentare"
+      }
+     },
+     {
+      "en": "complaint",
+      "tr": {
+       "en": "telling someone officially that something is wrong",
+       "ru": "жалоба",
+       "ua": "скарга",
+       "pl": "skarga",
+       "ro": "reclamație, plângere"
+      }
+     },
+     {
+      "en": "repatriation",
+      "tr": {
+       "en": "the trip home at the end of the contract, paid by the company",
+       "ru": "репатриация (отправка домой)",
+       "ua": "репатріація (відправлення додому)",
+       "pl": "repatriacja (powrót do domu)",
+       "ro": "repatriere"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "cabin",
+    "answer": "cabin"
+   },
+   {
+    "type": "type",
+    "say": "Could I go ashore?",
+    "answer": "could i go ashore"
+   },
+   {
+    "type": "type",
+    "say": "What time is lunch?",
+    "answer": "what time is lunch"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask the Chief Officer politely for shore leave",
+     "ru": "Вежливо попросите у Chief Officer увольнение",
+     "ua": "Ввічливо попросіть у Chief Officer звільнення на берег",
+     "pl": "Uprzejmie poproś Chief Officera o zejście na ląd",
+     "ro": "Cere-i politicos Chief Officer-ului permisie"
+    },
+    "options": [
+     "Give me shore leave.",
+     "Could I go ashore tomorrow evening, sir?",
+     "I go ashore tomorrow.",
+     "Tomorrow ashore, yes?"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Could I…? — a polite request.",
+     "ru": "Could I…? — вежливая просьба.",
+     "ua": "Could I…? — ввічливе прохання.",
+     "pl": "Could I…? — uprzejma prośba.",
+     "ro": "Could I…? — o cerere politicoasă."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Say the air conditioning has been broken for five days",
+     "ru": "Скажите, что кондиционер не работает пять дней",
+     "ua": "Скажіть, що кондиціонер не працює п'ять днів",
+     "pl": "Powiedz, że klimatyzacja nie działa od pięciu dni",
+     "ro": "Spune că aerul condiționat nu merge de cinci zile"
+    },
+    "options": [
+     "The air conditioning doesn't work since five days.",
+     "The air conditioning hasn't worked for five days.",
+     "The air conditioning not work five days.",
+     "The air conditioning didn't work since five days."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Present Perfect + for + a length of time.",
+     "ru": "Present Perfect + for + длительность.",
+     "ua": "Present Perfect + for + тривалість.",
+     "pl": "Present Perfect + for + okres.",
+     "ro": "Present Perfect + for + o durată."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Answer \"Do you mind if I sit here?\" — you agree",
+     "ru": "Ответьте на «Do you mind if I sit here?» — вы согласны",
+     "ua": "Відповідайте на «Do you mind if I sit here?» — ви згодні",
+     "pl": "Odpowiedz na „Do you mind if I sit here?” — zgadzasz się",
+     "ro": "Răspunde la „Do you mind if I sit here?” — ești de acord"
+    },
+    "options": [
+     "Yes, I mind.",
+     "I mind it.",
+     "No, not at all.",
+     "Yes, of course I mind."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "\"No, not at all\" = it's no problem, sit down.",
+     "ru": "«No, not at all» — нет проблем, садитесь.",
+     "ua": "«No, not at all» — жодних проблем, сідайте.",
+     "pl": "„No, not at all” — żaden problem, proszę siadać.",
+     "ro": "„No, not at all” — nicio problemă, stai."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "It has been broken ___ Monday.",
+    "options": [
+     "from",
+     "since",
+     "for",
+     "ago"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Since + a point in time.",
+     "ru": "Since + момент.",
+     "ua": "Since + момент.",
+     "pl": "Since + moment.",
+     "ro": "Since + un moment."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "It hasn't worked ___ five days.",
+    "options": [
+     "since",
+     "during",
+     "ago",
+     "for"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "For + a length of time.",
+     "ru": "For + длительность.",
+     "ua": "For + тривалість.",
+     "pl": "For + okres.",
+     "ro": "For + o durată."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "I ___ it to the Bosun twice.",
+    "options": [
+     "report",
+     "reporting",
+     "am reporting",
+     "'ve reported"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Done before now: Present Perfect.",
+     "ru": "Сделано к моменту речи — Present Perfect.",
+     "ua": "Зроблено до моменту мовлення — Present Perfect.",
+     "pl": "Zrobione do teraz — Present Perfect.",
+     "ro": "Făcut până acum — Present Perfect."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "___ it be possible to change my cabin?",
+    "options": [
+     "Would",
+     "Will",
+     "Is",
+     "Do"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Would it be possible to…? — very polite.",
+     "ru": "Would it be possible to…? — очень вежливо.",
+     "ua": "Would it be possible to…? — дуже ввічливо.",
+     "pl": "Would it be possible to…? — bardzo uprzejmie.",
+     "ro": "Would it be possible to…? — foarte politicos."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Wages are paid at least ___.",
+    "options": [
+     "monthly",
+     "at the end of the contract",
+     "daily",
+     "yearly"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "MLC Regulation 2.2: at least monthly.",
+     "ru": "MLC, правило 2.2: минимум раз в месяц.",
+     "ua": "MLC, правило 2.2: щонайменше раз на місяць.",
+     "pl": "MLC, prawidło 2.2: co najmniej co miesiąc.",
+     "ro": "MLC, regula 2.2: cel puțin lunar."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "a problem",
+     "I'm afraid",
+     "with my cabin",
+     "there's"
+    ],
+    "answer": "i'm afraid there's a problem with my cabin",
+    "hint": {
+     "en": "I'm afraid there's a problem with my cabin.",
+     "ru": "Боюсь, у меня проблема с каютой.",
+     "ua": "Боюся, у мене проблема з каютою.",
+     "pl": "Obawiam się, że jest problem z moją kabiną.",
+     "ro": "Mă tem că e o problemă cu cabina mea."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "go ashore",
+     "could I",
+     "this evening"
+    ],
+    "answer": "could i go ashore this evening",
+    "hint": {
+     "en": "Could I go ashore this evening?",
+     "ru": "Можно мне вечером на берег?",
+     "ua": "Чи можна мені ввечері на берег?",
+     "pl": "Czy mogę wieczorem zejść na ląd?",
+     "ro": "Aș putea merge la țărm diseară?"
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "on board",
+     "since March",
+     "I've been"
+    ],
+    "answer": "i've been on board since march",
+    "hint": {
+     "en": "I've been on board since March.",
+     "ru": "Я на борту с марта.",
+     "ua": "Я на борту з березня.",
+     "pl": "Jestem na statku od marca.",
+     "ro": "Sunt la bord din martie."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Which MLC regulation deals with crew accommodation and recreational facilities?",
+    "options": [
+     "Regulation 1.1",
+     "Regulation 3.1",
+     "Regulation 5.2",
+     "Regulation 2.5"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Regulation 3.1: accommodation and recreational facilities.",
+     "ru": "Правило 3.1: жилые помещения и места отдыха.",
+     "ua": "Правило 3.1: житлові приміщення й місця відпочинку.",
+     "pl": "Prawidło 3.1: pomieszczenia mieszkalne i rekreacyjne.",
+     "ro": "Regula 3.1: spațiile de locuit și de recreere."
+    }
+   },
+   {
+    "q": "Under the MLC, wages are paid:",
+    "options": [
+     "at the end of the contract only",
+     "at least monthly",
+     "once a year",
+     "when the Master decides"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Regulation 2.2: at least monthly, with a monthly account.",
+     "ru": "Правило 2.2: минимум раз в месяц, с расчётным листом.",
+     "ua": "Правило 2.2: щонайменше раз на місяць, із розрахунковим листом.",
+     "pl": "Prawidło 2.2: co najmniej co miesiąc, z rozliczeniem.",
+     "ro": "Regula 2.2: cel puțin lunar, cu fluturaș."
+    }
+   },
+   {
+    "q": "Who pays for repatriation at the end of the contract?",
+    "options": [
+     "The port",
+     "The seafarer",
+     "Not the seafarer — it is at no cost to him",
+     "The crewing agent, from the seafarer's wages"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Regulation 2.5: at no cost to the seafarer.",
+     "ru": "Правило 2.5: без расходов для моряка.",
+     "ua": "Правило 2.5: без витрат для моряка.",
+     "pl": "Prawidło 2.5: bez kosztów dla marynarza.",
+     "ro": "Regula 2.5: fără costuri pentru marinar."
+    }
+   },
+   {
+    "q": "MLC Regulation 2.4 says shore leave is granted:",
+    "options": [
+     "never in foreign ports",
+     "only to officers",
+     "to benefit seafarers' health and well-being, as operations allow",
+     "only once a contract"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Health and well-being, consistent with the ship's work.",
+     "ru": "Для здоровья и благополучия, насколько позволяет работа.",
+     "ua": "Для здоров'я й добробуту, наскільки дозволяє робота.",
+     "pl": "Dla zdrowia i dobrostanu, na ile pozwala praca.",
+     "ro": "Pentru sănătate și bunăstare, cât permite munca."
+    }
+   },
+   {
+    "q": "Under MLC Regulation 5.1.5, a seafarer who makes a complaint:",
+    "options": [
+     "loses the next shore leave",
+     "must leave the ship",
+     "must pay a fee",
+     "must not be victimised"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Protection from victimisation is part of the rule.",
+     "ru": "Защита от преследования — часть правила.",
+     "ua": "Захист від переслідування — частина правила.",
+     "pl": "Ochrona przed represjami jest częścią prawidła.",
+     "ro": "Protecția împotriva represaliilor face parte din regulă."
+    }
+   },
+   {
+    "q": "Can you complain directly to the Master?",
+    "options": [
+     "No, only through the Bosun",
+     "Only after the contract",
+     "Yes — that right is part of the on-board procedure",
+     "Only in writing to the company"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "You may go directly to the Master.",
+     "ru": "Можно обратиться прямо к Master.",
+     "ua": "Можна звернутися прямо до Master.",
+     "pl": "Można zwrócić się bezpośrednio do Mastera.",
+     "ro": "Poți merge direct la Master."
+    }
+   },
+   {
+    "q": "In port, a seafarer can also complain to:",
+    "options": [
+     "the stevedores",
+     "the bunker barge",
+     "the pilot",
+     "a Port State Control inspector"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "MLC Regulation 5.2.2: onshore complaints.",
+     "ru": "MLC, правило 5.2.2: жалобы на берегу.",
+     "ua": "MLC, правило 5.2.2: скарги на березі.",
+     "pl": "MLC, prawidło 5.2.2: skargi na lądzie.",
+     "ro": "MLC, regula 5.2.2: reclamații la țărm."
+    }
+   },
+   {
+    "q": "What should you do before going ashore?",
+    "options": [
+     "Leave your passport on the gangway",
+     "Tell the officer of the watch",
+     "Nothing",
+     "Ask the agent"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Tell the OOW when you go and come back.",
+     "ru": "Сказать вахтенному офицеру, когда уходите и возвращаетесь.",
+     "ua": "Сказати вахтовому офіцеру, коли йдете й повертаєтеся.",
+     "pl": "Powiedzieć oficerowi wachtowemu, kiedy wychodzisz i wracasz.",
+     "ro": "Spune-i ofițerului de cart când pleci și când revii."
+    }
+   },
+   {
+    "q": "\"All aboard\" means:",
+    "options": [
+     "everyone is sleeping",
+     "the time everyone must be back on the ship",
+     "dinner time",
+     "the gangway is up"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The time to be back on board.",
+     "ru": "Время возвращения на борт.",
+     "ua": "Час повернення на борт.",
+     "pl": "Godzina powrotu na statek.",
+     "ro": "Ora de întoarcere la bord."
+    }
+   },
+   {
+    "q": "The air conditioning ___ for a week.",
+    "options": [
+     "isn't worked",
+     "didn't work since",
+     "doesn't work",
+     "hasn't worked"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Present Perfect + for.",
+     "ru": "Present Perfect + for.",
+     "ua": "Present Perfect + for.",
+     "pl": "Present Perfect + for.",
+     "ro": "Present Perfect + for."
+    }
+   },
+   {
+    "q": "I've been on board ___ March.",
+    "options": [
+     "since",
+     "from ago",
+     "for",
+     "during"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Since + a point in time.",
+     "ru": "Since + момент.",
+     "ua": "Since + момент.",
+     "pl": "Since + moment.",
+     "ro": "Since + un moment."
+    }
+   },
+   {
+    "q": "\"Do you mind if I open the window?\" — \"No, not at all.\" This means:",
+    "options": [
+     "Ask the Master",
+     "I don't understand",
+     "Yes, you can open it",
+     "No, you can't"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "\"Not at all\" — it's no problem.",
+     "ru": "«Not at all» — никаких проблем.",
+     "ua": "«Not at all» — жодних проблем.",
+     "pl": "„Not at all” — żaden problem.",
+     "ro": "„Not at all” — nicio problemă."
+    }
+   },
+   {
+    "q": "The most polite request is:",
+    "options": [
+     "Change my cabin.",
+     "Would it be possible to change my cabin?",
+     "Can change cabin?",
+     "I want other cabin."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Would it be possible to…?",
+     "ru": "Would it be possible to…?",
+     "ua": "Would it be possible to…?",
+     "pl": "Would it be possible to…?",
+     "ro": "Would it be possible to…?"
+    }
+   },
+   {
+    "q": "What is a slop chest?",
+    "options": [
+     "A rubbish bin",
+     "A lifeboat locker",
+     "The cook's stove",
+     "The ship's small shop"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Snacks, soap, cigarettes on board.",
+     "ru": "Сладости, мыло, сигареты на борту.",
+     "ua": "Солодощі, мило, цигарки на борту.",
+     "pl": "Przekąski, mydło, papierosy na statku.",
+     "ro": "Gustări, săpun, țigări la bord."
+    }
+   },
+   {
+    "q": "Since December 2024, MLC amendments require ships to give seafarers:",
+    "options": [
+     "unlimited data",
+     "a private bathroom for everyone",
+     "internet access as far as practicable, at a reasonable cost if any",
+     "free satellite TV"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Social connectivity: internet as far as practicable.",
+     "ru": "Связь: интернет, насколько возможно.",
+     "ua": "Зв'язок: інтернет, наскільки можливо.",
+     "pl": "Łączność: internet w miarę możliwości.",
+     "ro": "Conectivitate: internet în măsura posibilului."
+    }
+   }
+  ]
+ }
+}
