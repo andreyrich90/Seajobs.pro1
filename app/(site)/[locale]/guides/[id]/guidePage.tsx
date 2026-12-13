@@ -1,9 +1,9 @@
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import type { Metadata } from "next";
 import { createClient } from "@supabase/supabase-js";
 import { extractId } from "@/lib/slug";
 import { OG_LOCALE, alternateOgLocales, DEFAULT_OG_IMAGE } from "@/lib/seo";
-import { guideAlternates, guideCanonical } from "@/lib/guideUrls";
+import { articleSlug, guideAlternates, guideCanonical, type ArticleRef } from "@/lib/guideUrls";
 import { testLinkFor } from "@/lib/testPrepLinks";
 import { courseLinkFor } from "@/lib/courseLinks";
 import { GUIDE_SECTIONS, type GuideSection } from "@/lib/guidesUi";
@@ -36,15 +36,34 @@ function excerpt(text: string, max = 160): string {
 
 // The raw multilingual title and body stay on the server: they are needed to
 // build every language's URL, and the client component only needs one.
-type ServerGuide = ResolvedGuide & { rawTitle: Record<string, string> | string; rawBody: Record<string, string> | string };
+type ServerGuide = ResolvedGuide & {
+  rawTitle: Record<string, string> | string;
+  rawBody: Record<string, string> | string;
+  ref: ArticleRef;
+  /** The current slug for this language, when the URL asked for another one. */
+  moved: string | null;
+};
 
+// The URL is the title alone (/guides/<slug>); the older "<slug>-<uuid>" form,
+// a bare uuid and any slug the article had before a title edit still find it,
+// and the page then redirects to the current slug. Slugs live in
+// article_slugs (one row per slug ever given, read by anyone for published
+// articles) — see supabase/migrations/20261213050000_article_slugs.sql.
 async function resolveGuide(id: string, locale: string, section: GuideSection): Promise<ServerGuide | null> {
-  const uuid = extractId(id);
-  if (!uuid) return null;
+  let param: string;
+  try { param = decodeURIComponent(id).toLowerCase(); } catch { return null; }
   const supabase = createClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
     process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
   );
+  let uuid = extractId(param);
+  if (!uuid) {
+    const { data: hit, error: slugErr } = await supabase
+      .from("article_slugs").select("article_id").eq("slug", param).maybeSingle();
+    if (slugErr) throw new Error(`guide slug lookup failed: ${slugErr.message}`);
+    uuid = hit?.article_id ?? null;
+  }
+  if (!uuid) return null;
   const { data, error } = await supabase.from("news_articles").select("*").eq("id", uuid).single();
   // PGRST116 is "no rows" — genuinely gone, and null here becomes a 404. Every
   // other failure used to be swallowed into that same null, which would now
@@ -54,8 +73,13 @@ async function resolveGuide(id: string, locale: string, section: GuideSection): 
   }
   // A guide's id under /handbook (or the reverse) is not that page: 404.
   if (!data || data.category !== section || !data.is_published) return null;
+  const ref: ArticleRef = { id: data.id, title: data.title, slugs: data.slugs ?? null };
+  const current = articleSlug(ref, locale);
   return {
-    id,
+    // The uuid, not the slug: the comment thread is keyed by it (db-<uuid>).
+    id: data.id,
+    ref,
+    moved: current !== param ? current : null,
     rawTitle: data.title,
     rawBody: data.body,
     title: loc(data.title, locale),
@@ -76,8 +100,7 @@ export async function guideMetadata(id: string, locale: string, section: GuideSe
   // Every language's URL from its own title, the same way the sitemap and the
   // other language versions build it — see lib/guideUrls.ts. A language the
   // guide has no text in canonicalises to English and is left out of hreflang.
-  const uuid = extractId(id)!;
-  const canonical = guideCanonical(guide.rawTitle, guide.rawBody, uuid, locale, base);
+  const canonical = guideCanonical(guide.ref, guide.rawBody, locale, base);
   return {
     title,
     description,
@@ -87,7 +110,7 @@ export async function guideMetadata(id: string, locale: string, section: GuideSe
       images: guide.coverUrl ? [guide.coverUrl] : [DEFAULT_OG_IMAGE],
     },
     twitter: { card: "summary_large_image", title, description },
-    alternates: { canonical, languages: guideAlternates(guide.rawTitle, guide.rawBody, uuid, base) },
+    alternates: { canonical, languages: guideAlternates(guide.ref, guide.rawBody, base) },
   };
 }
 
@@ -98,13 +121,17 @@ export async function GuidePageView({ id, locale, section }: { id: string; local
   // report. Same reasoning as the vacancy page.
   if (!guide) notFound();
 
-  const { rawTitle: _t, rawBody: _b, ...clientGuide } = guide;
-  void _t; void _b;
   const { path: base, ui: uiMap } = GUIDE_SECTIONS[section];
-  const ui = uiMap[locale as Lang] ?? uiMap.en;
   const prefix = locale === "en" ? "" : `/${locale}`;
+  // An old URL (with the uuid, or a slug from before a title edit) has moved
+  // for good: 308 to the current one, so Google carries it over.
+  if (guide.moved) permanentRedirect(`${prefix}${base}/${guide.moved}`);
+
+  const { rawTitle: _t, rawBody: _b, ref: _r, moved: _m, ...clientGuide } = guide;
+  void _t; void _b; void _r; void _m;
+  const ui = uiMap[locale as Lang] ?? uiMap.en;
   const published = guide.date ? new Date(guide.date).toISOString() : undefined;
-  const gCanonical = guideCanonical(guide.rawTitle, guide.rawBody, extractId(id)!, locale, base);
+  const gCanonical = guideCanonical(guide.ref, guide.rawBody, locale, base);
 
   const articleLd = {
     "@context": "https://schema.org",

@@ -26,6 +26,7 @@ import { supabase, notify } from "@/lib/supabase/client";
 import { renderMarkdown } from "@/lib/markdown";
 import { fromEur, type SalaryContext } from "@/lib/salaryStats";
 import { slugId } from "@/lib/slug";
+import { articleSlug } from "@/lib/articleSlug";
 import { PROFILE_FIELDS, PROFILE_SELECT, profileGaps, type ProfileField } from "@/lib/profileGate";
 
 import { money } from "@/lib/format";
@@ -613,7 +614,7 @@ function RelatedGuidesBlock({ guides, lang }: { guides: RelatedGuide[]; lang: st
           return (
             <Link
               key={g.id}
-              href={`/guides/${slugId(g.title.en ?? title, g.id)}`}
+              href={`/guides/${articleSlug({ id: g.id, title: g.title, slugs: g.slugs }, lang)}`}
               className="group overflow-hidden rounded-xl border border-white/10 bg-white/5 transition hover:border-brass/30"
             >
               <div
@@ -695,6 +696,7 @@ function ContactsBox({
 export type RelatedGuide = {
   id: string;
   title: Record<string, string>;
+  slugs?: Record<string, string> | null;
   tag: string | null;
   coverUrl: string | null;
   coverGradient: string | null;

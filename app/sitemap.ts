@@ -187,7 +187,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       pageAll((from, to) =>
         admin
           .from("news_articles")
-          .select("id, title, body, published_at, created_at, category, cover_url")
+          .select("id, title, slugs, body, published_at, created_at, category, cover_url")
           .eq("is_published", true)
           .order("created_at", { ascending: false })
           .order("id")
@@ -243,9 +243,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       .filter((n) => n.category === "guide" || n.category === "handbook")
       .flatMap((n) => {
         const base = n.category === "handbook" ? "/handbook" : "/guides";
-        const languages = guideAlternates(n.title, n.body, n.id, base);
+        const languages = guideAlternates(n, n.body, base);
         return guideLocales(n.body).map((locale) => ({
-          url: guideUrl(n.title, n.id, locale, base),
+          url: guideUrl(n, locale, base),
           lastModified: new Date(n.published_at ?? n.created_at),
           changeFrequency: "monthly" as const,
           priority: 0.7,

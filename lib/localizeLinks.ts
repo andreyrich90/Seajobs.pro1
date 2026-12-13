@@ -29,17 +29,27 @@ export async function localizeLinks(db: Db, md: string, lang: string): Promise<s
   const matches = [...md.matchAll(LINK)].filter((m) => !m[1]);
   if (!matches.length) return md;
 
-  // Every guide/handbook article the body links to, looked up in one query.
+  // Every guide/handbook article the body links to, looked up in one query —
+  // by the uuid of an old "<slug>-<uuid>" link, or by the slug of a new one
+  // (article_slugs keeps every slug an article ever had).
   const ids = new Set<string>();
+  const slugs = new Set<string>();
   for (const m of matches) {
     const path = m[3].split(/[?#]/)[0].replace(LOCALE, "") || "/";
     const a = path.match(ARTICLE);
-    const id = a && extractId(a[2]);
+    if (!a) continue;
+    const id = extractId(a[2]);
     if (id) ids.add(id);
+    else slugs.add(a[2].toLowerCase());
   }
-  const articles = new Map<string, { title: unknown; body: unknown }>();
+  const bySlug = new Map<string, string>();
+  if (slugs.size) {
+    const { data } = await db.from("article_slugs").select("slug, article_id").in("slug", [...slugs]);
+    for (const row of data ?? []) { bySlug.set(row.slug, row.article_id); ids.add(row.article_id); }
+  }
+  const articles = new Map<string, { id: string; title: unknown; body: unknown; slugs: unknown }>();
   if (ids.size) {
-    const { data } = await db.from("news_articles").select("id, title, body").in("id", [...ids]);
+    const { data } = await db.from("news_articles").select("id, title, body, slugs").in("id", [...ids]);
     for (const row of data ?? []) articles.set(row.id, row);
   }
 
@@ -51,13 +61,14 @@ export async function localizeLinks(db: Db, md: string, lang: string): Promise<s
     if (OUTSIDE.test(path)) return whole;
 
     const a = path.match(ARTICLE);
-    const id = a && extractId(a[2]);
+    const id = a && (extractId(a[2]) ?? bySlug.get(a[2].toLowerCase()) ?? null);
     if (a && id) {
       const row = articles.get(id);
       if (!row) return whole; // a link to an article that is gone: leave it be
       const have = guideLocales(row.body as Record<string, string>);
       const target = have.includes(lang) ? lang : have.includes(routing.defaultLocale) ? routing.defaultLocale : have[0];
-      const url = prefix(target) + guidePath(row.title as Record<string, string>, id, target, `/${a[1]}`);
+      const ref = { id, title: row.title as Record<string, string>, slugs: row.slugs as Record<string, string> | null };
+      const url = prefix(target) + guidePath(ref, target, `/${a[1]}`);
       return `[${text}](${url}${tail})`;
     }
 
