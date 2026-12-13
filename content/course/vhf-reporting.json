@@ -1,0 +1,2125 @@
+{
+ "slug": "vhf-reporting",
+ "module": 18,
+ "position": 1,
+ "free": false,
+ "track": "deck",
+ "audience": "officers",
+ "title": {
+  "en": "VHF reporting: VTS, port control and other ships",
+  "ru": "Связь по УКВ: VTS, портовый контроль и другие суда",
+  "ua": "Зв'язок по УКХ: VTS, портовий контроль та інші судна",
+  "pl": "Łączność UKF: VTS, kapitanat i inne statki",
+  "ro": "Comunicații VHF: VTS, căpitănia și alte nave"
+ },
+ "summary": {
+  "en": "A report to a VTS and a warning about a floating container: channels and power, making a call, SMCP message markers, SOLAS V on VTS and danger messages, procedure words.",
+  "ru": "Донесение в VTS и предупреждение о плавающем контейнере: каналы и мощность, как вызывать, маркеры ССМП, СОЛАС V о VTS и сообщениях об опасности, служебные слова.",
+  "ua": "Донесення у VTS і попередження про плавучий контейнер: канали й потужність, як викликати, маркери ССМП, СОЛАС V про VTS і повідомлення про небезпеку, службові слова.",
+  "pl": "Meldunek do VTS i ostrzeżenie o dryfującym kontenerze: kanały i moc, wywołanie, znaczniki SMCP, SOLAS V o VTS i meldunkach o zagrożeniach, słowa proceduralne.",
+  "ro": "Un raport către VTS și un avertisment despre un container plutitor: canale și putere, apelul, marcajele SMCP, SOLAS V despre VTS și mesajele de pericol, cuvintele de procedură."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for VHF work: channel, call sign, VTS, reporting point, draught, ETA, fairway, message marker, say again, correction, Sécurité…",
+    "know the VHF channels, how to make a call, the SMCP message markers, VTS and ship reporting under SOLAS V, the priority signals and good radio practice",
+    "follow a report to a VTS and a hazard warning by ear",
+    "start messages with the right marker and use the procedure words correctly"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз для работы на УКВ: channel, call sign, VTS, reporting point, draught, ETA, fairway, message marker, say again, correction, Sécurité…",
+    "узнаете каналы УКВ, как вызывать, маркеры ССМП, VTS и донесения по СОЛАС V, приоритетные сигналы и хорошую практику связи",
+    "поймёте на слух донесение в VTS и сообщение об опасности",
+    "научитесь начинать сообщения с нужного маркера и правильно употреблять служебные слова"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз для роботи на УКХ: channel, call sign, VTS, reporting point, draught, ETA, fairway, message marker, say again, correction, Sécurité…",
+    "дізнаєтеся канали УКХ, як викликати, маркери ССМП, VTS і донесення за СОЛАС V, пріоритетні сигнали й добру практику зв'язку",
+    "зрозумієте на слух донесення у VTS і повідомлення про небезпеку",
+    "навчитеся починати повідомлення з потрібного маркера й правильно вживати службові слова"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów do pracy na UKF: channel, call sign, VTS, reporting point, draught, ETA, fairway, message marker, say again, correction, Sécurité…",
+    "poznasz kanały UKF, sposób wywołania, znaczniki SMCP, VTS i meldunki wg SOLAS V, sygnały priorytetowe i dobrą praktykę",
+    "zrozumiesz ze słuchu meldunek do VTS i ostrzeżenie o zagrożeniu",
+    "nauczysz się zaczynać wiadomości od właściwego znacznika i poprawnie używać słów proceduralnych"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii pentru lucrul pe VHF: channel, call sign, VTS, reporting point, draught, ETA, fairway, message marker, say again, correction, Sécurité…",
+    "aflați canalele VHF, cum faci un apel, marcajele SMCP, VTS și raportarea după SOLAS V, semnalele prioritare și bunele practici",
+    "înțelegeți după ureche un raport către VTS și un avertisment de pericol",
+    "începeți mesajele cu marcajul potrivit și folosiți corect cuvintele de procedură"
+   ]
+  },
+  "words": [
+   {
+    "w": "VHF",
+    "ipa": "/ˌviː eɪtʃ ˈef/",
+    "cyr": "ви эйч эф",
+    "tr": {
+     "en": "very high frequency radio, the ship's short-range radio",
+     "ru": "УКВ-радиостанция",
+     "ua": "УКХ-радіостанція",
+     "pl": "radiotelefon UKF",
+     "ro": "stație VHF"
+    },
+    "ex": "Call the VTS on VHF channel one-four.",
+    "exTr": {
+     "ru": "Вызови VTS по УКВ на четырнадцатом канале.",
+     "ua": "Виклич VTS по УКХ на чотирнадцятому каналі.",
+     "pl": "Wywołaj VTS przez UKF na kanale czternastym.",
+     "ro": "Cheamă VTS-ul pe VHF, canalul paisprezece."
+    },
+    "forms": [
+     "vhf"
+    ]
+   },
+   {
+    "w": "channel",
+    "ipa": "/ˈtʃænl/",
+    "cyr": "чэнл",
+    "tr": {
+     "en": "a radio frequency with a number",
+     "ru": "канал",
+     "ua": "канал",
+     "pl": "kanał",
+     "ro": "canal"
+    },
+    "ex": "Channel sixteen is for distress, urgency, safety and calling.",
+    "exTr": {
+     "ru": "Шестнадцатый канал — для бедствия, срочности, безопасности и вызова.",
+     "ua": "Шістнадцятий канал — для лиха, терміновості, безпеки й виклику.",
+     "pl": "Kanał szesnasty służy do wezwań w niebezpieczeństwie, pilności, bezpieczeństwa i wywołań.",
+     "ro": "Canalul șaisprezece e pentru pericol, urgență, siguranță și apel."
+    },
+    "forms": [
+     "channel",
+     "channels"
+    ]
+   },
+   {
+    "w": "VTS",
+    "ipa": "/ˌviː tiː ˈes/",
+    "cyr": "ви ти эс",
+    "tr": {
+     "en": "Vessel Traffic Service — the shore station that watches traffic",
+     "ru": "служба управления движением судов (СУДС, VTS)",
+     "ua": "служба управління рухом суден (VTS)",
+     "pl": "służba kontroli ruchu statków (VTS)",
+     "ro": "serviciul de trafic al navelor (VTS)"
+    },
+    "ex": "Report to the VTS at each reporting point.",
+    "exTr": {
+     "ru": "Докладывай в VTS на каждой точке донесения.",
+     "ua": "Доповідай у VTS на кожній точці донесення.",
+     "pl": "Melduj do VTS w każdym punkcie meldunkowym.",
+     "ro": "Raportează la VTS la fiecare punct de raportare."
+    },
+    "forms": [
+     "vts"
+    ]
+   },
+   {
+    "w": "call sign",
+    "ipa": "/ˈkɔːl saɪn/",
+    "cyr": "ко:л сайн",
+    "tr": {
+     "en": "the ship's radio name made of letters and numbers",
+     "ru": "позывной",
+     "ua": "позивний",
+     "pl": "sygnał wywoławczy",
+     "ro": "indicativ de apel"
+    },
+    "ex": "Our call sign is Five Bravo Charlie X-ray Three.",
+    "exTr": {
+     "ru": "Наш позывной — Пять Браво Чарли Икс-рей Три.",
+     "ua": "Наш позивний — П'ять Браво Чарлі Ікс-рей Три.",
+     "pl": "Nasz sygnał wywoławczy to Five Bravo Charlie X-ray Three.",
+     "ro": "Indicativul nostru e Five Bravo Charlie X-ray Three."
+    },
+    "forms": [
+     "sign"
+    ]
+   },
+   {
+    "w": "reporting point",
+    "ipa": "/rɪˈpɔːtɪŋ pɔɪnt/",
+    "cyr": "рипо́:тин пойнт",
+    "tr": {
+     "en": "a place on the chart where a ship must report",
+     "ru": "точка донесения",
+     "ua": "точка донесення",
+     "pl": "punkt meldunkowy",
+     "ro": "punct de raportare"
+    },
+    "ex": "We are at reporting point Alpha.",
+    "exTr": {
+     "ru": "Мы на точке донесения Альфа.",
+     "ua": "Ми на точці донесення Альфа.",
+     "pl": "Jesteśmy w punkcie meldunkowym Alfa.",
+     "ro": "Suntem la punctul de raportare Alpha."
+    },
+    "forms": [
+     "reporting"
+    ]
+   },
+   {
+    "w": "position",
+    "ipa": "/pəˈzɪʃn/",
+    "cyr": "пэзи́шн",
+    "tr": {
+     "en": "where the ship is: latitude and longitude, or a bearing and distance",
+     "ru": "место (координаты)",
+     "ua": "місце (координати)",
+     "pl": "pozycja",
+     "ro": "poziție"
+    },
+    "ex": "Position: two miles south of Westhaven light.",
+    "exTr": {
+     "ru": "Место: две мили к югу от маяка Вестхейвен.",
+     "ua": "Місце: дві милі на південь від маяка Вестгейвен.",
+     "pl": "Pozycja: dwie mile na południe od latarni Westhaven.",
+     "ro": "Poziția: două mile la sud de farul Westhaven."
+    },
+    "forms": [
+     "position",
+     "positions"
+    ]
+   },
+   {
+    "w": "course",
+    "ipa": "/kɔːs/",
+    "cyr": "ко:с",
+    "tr": {
+     "en": "the direction the ship is steering, in degrees",
+     "ru": "курс",
+     "ua": "курс",
+     "pl": "kurs",
+     "ro": "drum (curs)"
+    },
+    "ex": "Course zero four five degrees.",
+    "exTr": {
+     "ru": "Курс ноль четыре пять градусов.",
+     "ua": "Курс нуль чотири п'ять градусів.",
+     "pl": "Kurs zero cztery pięć stopni.",
+     "ro": "Drum zero patru cinci grade."
+    },
+    "forms": [
+     "course"
+    ]
+   },
+   {
+    "w": "speed",
+    "ipa": "/spiːd/",
+    "cyr": "спи:д",
+    "tr": {
+     "en": "how fast the ship is going, in knots",
+     "ru": "скорость",
+     "ua": "швидкість",
+     "pl": "prędkość",
+     "ro": "viteză"
+    },
+    "ex": "Speed one two knots.",
+    "exTr": {
+     "ru": "Скорость двенадцать узлов.",
+     "ua": "Швидкість дванадцять вузлів.",
+     "pl": "Prędkość dwanaście węzłów.",
+     "ro": "Viteza doisprezece noduri."
+    },
+    "forms": [
+     "speed"
+    ]
+   },
+   {
+    "w": "draught",
+    "ipa": "/drɑːft/",
+    "cyr": "дра:фт",
+    "tr": {
+     "en": "how deep the ship is in the water",
+     "ru": "осадка",
+     "ua": "осадка",
+     "pl": "zanurzenie",
+     "ro": "pescaj"
+    },
+    "ex": "Maximum draught nine decimal eight metres.",
+    "exTr": {
+     "ru": "Максимальная осадка девять и восемь десятых метра.",
+     "ua": "Максимальна осадка дев'ять і вісім десятих метра.",
+     "pl": "Maksymalne zanurzenie dziewięć przecinek osiem metra.",
+     "ro": "Pescajul maxim nouă virgulă opt metri."
+    },
+    "forms": [
+     "draught",
+     "draft"
+    ]
+   },
+   {
+    "w": "ETA",
+    "ipa": "/ˌiː tiː ˈeɪ/",
+    "cyr": "и ти эй",
+    "tr": {
+     "en": "estimated time of arrival",
+     "ru": "расчётное время прибытия",
+     "ua": "розрахунковий час прибуття",
+     "pl": "przewidywany czas przybycia",
+     "ro": "ora estimată de sosire"
+    },
+    "ex": "ETA at the pilot station one five three zero UTC.",
+    "exTr": {
+     "ru": "Прибытие к лоцманской станции в 15:30 UTC.",
+     "ua": "Прибуття до лоцманської станції о 15:30 UTC.",
+     "pl": "ETA na stację pilotową 15:30 UTC.",
+     "ro": "ETA la stația de piloți 15:30 UTC."
+    },
+    "forms": [
+     "eta"
+    ]
+   },
+   {
+    "w": "dangerous cargo",
+    "ipa": "/ˈdeɪndʒərəs ˈkɑːɡəʊ/",
+    "cyr": "дэ́йнджэрэс ка́:гоу",
+    "tr": {
+     "en": "cargo that can burn, explode or poison",
+     "ru": "опасный груз",
+     "ua": "небезпечний вантаж",
+     "pl": "ładunek niebezpieczny",
+     "ro": "marfă periculoasă"
+    },
+    "ex": "Are you carrying dangerous cargo?",
+    "exTr": {
+     "ru": "Вы везёте опасный груз?",
+     "ua": "Ви везете небезпечний вантаж?",
+     "pl": "Czy przewozicie ładunek niebezpieczny?",
+     "ro": "Transportați marfă periculoasă?"
+    },
+    "forms": [
+     "dangerous"
+    ]
+   },
+   {
+    "w": "traffic",
+    "ipa": "/ˈtræfɪk/",
+    "cyr": "трэ́фик",
+    "tr": {
+     "en": "the other ships moving in the area",
+     "ru": "движение (суда в районе)",
+     "ua": "рух (судна в районі)",
+     "pl": "ruch statków",
+     "ro": "trafic"
+    },
+    "ex": "The VTS gives traffic information.",
+    "exTr": {
+     "ru": "VTS даёт информацию о движении.",
+     "ua": "VTS дає інформацію про рух.",
+     "pl": "VTS podaje informacje o ruchu.",
+     "ro": "VTS-ul dă informații de trafic."
+    },
+    "forms": [
+     "traffic"
+    ]
+   },
+   {
+    "w": "fairway",
+    "ipa": "/ˈfeəweɪ/",
+    "cyr": "фээ́вэй",
+    "tr": {
+     "en": "the safe channel ships follow into port",
+     "ru": "фарватер",
+     "ua": "фарватер",
+     "pl": "tor wodny",
+     "ro": "șenal navigabil"
+    },
+    "ex": "Keep to the starboard side of the fairway.",
+    "exTr": {
+     "ru": "Держитесь правой стороны фарватера.",
+     "ua": "Тримайтеся правого боку фарватеру.",
+     "pl": "Trzymajcie się prawej strony toru wodnego.",
+     "ro": "Țineți partea dreaptă a șenalului."
+    },
+    "forms": [
+     "fairway"
+    ]
+   },
+   {
+    "w": "message marker",
+    "ipa": "/ˈmesɪdʒ ˌmɑːkə/",
+    "cyr": "мэ́сидж ма́:кэ",
+    "tr": {
+     "en": "a word that says what kind of message follows (SMCP)",
+     "ru": "маркер сообщения (ССМП)",
+     "ua": "маркер повідомлення (ССМП)",
+     "pl": "znacznik wiadomości (SMCP)",
+     "ro": "marcaj de mesaj (SMCP)"
+    },
+    "ex": "Start with a message marker: Question, Warning, Instruction.",
+    "exTr": {
+     "ru": "Начинай с маркера: Question, Warning, Instruction.",
+     "ua": "Починай з маркера: Question, Warning, Instruction.",
+     "pl": "Zacznij od znacznika: Question, Warning, Instruction.",
+     "ro": "Începe cu un marcaj: Question, Warning, Instruction."
+    },
+    "forms": [
+     "marker",
+     "markers"
+    ]
+   },
+   {
+    "w": "instruction",
+    "ipa": "/ɪnˈstrʌkʃn/",
+    "cyr": "инстра́кшн",
+    "tr": {
+     "en": "an order from an authority, e.g. VTS (SMCP marker)",
+     "ru": "указание (маркер ССМП)",
+     "ua": "вказівка (маркер ССМП)",
+     "pl": "polecenie (znacznik SMCP)",
+     "ro": "instrucțiune (marcaj SMCP)"
+    },
+    "ex": "Instruction: report again at reporting point Bravo.",
+    "exTr": {
+     "ru": "Указание: снова доложите на точке Браво.",
+     "ua": "Вказівка: знову доповідайте на точці Браво.",
+     "pl": "Polecenie: zameldujcie ponownie w punkcie Bravo.",
+     "ro": "Instrucțiune: raportați din nou la punctul Bravo."
+    },
+    "forms": [
+     "instruction",
+     "instructions"
+    ]
+   },
+   {
+    "w": "advice",
+    "ipa": "/ədˈvaɪs/",
+    "cyr": "эдва́йс",
+    "tr": {
+     "en": "a recommendation — the decision stays with the ship",
+     "ru": "совет, рекомендация (маркер ССМП)",
+     "ua": "порада, рекомендація (маркер ССМП)",
+     "pl": "porada, zalecenie (znacznik SMCP)",
+     "ro": "sfat, recomandare (marcaj SMCP)"
+    },
+    "ex": "Advice: keep to the starboard side of the fairway.",
+    "exTr": {
+     "ru": "Рекомендация: держитесь правой стороны фарватера.",
+     "ua": "Рекомендація: тримайтеся правого боку фарватеру.",
+     "pl": "Porada: trzymajcie się prawej strony toru.",
+     "ro": "Sfat: țineți partea dreaptă a șenalului."
+    },
+    "forms": [
+     "advice"
+    ]
+   },
+   {
+    "w": "warning",
+    "ipa": "/ˈwɔːnɪŋ/",
+    "cyr": "во́:нин",
+    "tr": {
+     "en": "information about a danger (SMCP marker)",
+     "ru": "предупреждение (маркер ССМП)",
+     "ua": "попередження (маркер ССМП)",
+     "pl": "ostrzeżenie (znacznik SMCP)",
+     "ro": "avertisment (marcaj SMCP)"
+    },
+    "ex": "Warning: floating container in the fairway.",
+    "exTr": {
+     "ru": "Предупреждение: плавающий контейнер на фарватере.",
+     "ua": "Попередження: плавучий контейнер на фарватері.",
+     "pl": "Ostrzeżenie: dryfujący kontener na torze.",
+     "ro": "Avertisment: container plutitor în șenal."
+    },
+    "forms": [
+     "warning",
+     "warnings"
+    ]
+   },
+   {
+    "w": "intention",
+    "ipa": "/ɪnˈtenʃn/",
+    "cyr": "интэ́ншн",
+    "tr": {
+     "en": "what you are going to do (SMCP marker)",
+     "ru": "намерение (маркер ССМП)",
+     "ua": "намір (маркер ССМП)",
+     "pl": "zamiar (znacznik SMCP)",
+     "ro": "intenție (marcaj SMCP)"
+    },
+    "ex": "Intention: I will keep to the starboard side.",
+    "exTr": {
+     "ru": "Намерение: буду держаться правой стороны.",
+     "ua": "Намір: триматимуся правого боку.",
+     "pl": "Zamiar: będę trzymać się prawej strony.",
+     "ro": "Intenție: voi ține partea dreaptă."
+    },
+    "forms": [
+     "intention"
+    ]
+   },
+   {
+    "w": "say again",
+    "ipa": "/ˌseɪ əˈɡen/",
+    "cyr": "сэй эгэ́н",
+    "tr": {
+     "en": "please repeat (never \"repeat\" in SMCP)",
+     "ru": "повторите",
+     "ua": "повторіть",
+     "pl": "powtórz",
+     "ro": "repetați"
+    },
+    "ex": "Say again your position. Over.",
+    "exTr": {
+     "ru": "Повторите ваше место. Приём.",
+     "ua": "Повторіть ваше місце. Прийом.",
+     "pl": "Powtórz swoją pozycję. Odbiór.",
+     "ro": "Repetați poziția. Recepție."
+    },
+    "forms": [
+     "again"
+    ]
+   },
+   {
+    "w": "correction",
+    "ipa": "/kəˈrekʃn/",
+    "cyr": "кэрэ́кшн",
+    "tr": {
+     "en": "the word before you correct a mistake",
+     "ru": "исправление (поправка)",
+     "ua": "виправлення (поправка)",
+     "pl": "poprawka",
+     "ro": "corectură"
+    },
+    "ex": "Correction: forty-foot container, not twenty-foot.",
+    "exTr": {
+     "ru": "Поправка: сорокафутовый контейнер, а не двадцатифутовый.",
+     "ua": "Поправка: сорокафутовий контейнер, а не двадцятифутовий.",
+     "pl": "Poprawka: kontener czterdziestostopowy, nie dwudziestostopowy.",
+     "ro": "Corectură: container de patruzeci de picioare, nu de douăzeci."
+    },
+    "forms": [
+     "correction"
+    ]
+   },
+   {
+    "w": "stand by",
+    "ipa": "/ˌstænd ˈbaɪ/",
+    "cyr": "стэнд бай",
+    "tr": {
+     "en": "wait; or: keep listening on this channel",
+     "ru": "ждите; оставаться на связи",
+     "ua": "чекайте; лишатися на зв'язку",
+     "pl": "czekaj; pozostań na nasłuchu",
+     "ro": "așteptați; rămâneți în ascultare"
+    },
+    "ex": "Baltic Star, standing by on channel one-four.",
+    "exTr": {
+     "ru": "«Балтик Стар» на связи на четырнадцатом канале.",
+     "ua": "«Балтік Стар» на зв'язку на чотирнадцятому каналі.",
+     "pl": "Baltic Star, na nasłuchu na kanale czternastym.",
+     "ro": "Baltic Star, rămâne în ascultare pe canalul paisprezece."
+    },
+    "forms": [
+     "stand",
+     "standing"
+    ]
+   },
+   {
+    "w": "Sécurité",
+    "ipa": "/ˌseɪkjʊərɪˈteɪ/",
+    "cyr": "сэкьюритэ́й",
+    "tr": {
+     "en": "the safety signal: a navigational or weather warning follows",
+     "ru": "сигнал безопасности (СЕКЮРИТЕ)",
+     "ua": "сигнал безпеки (СЕКЮРІТЕ)",
+     "pl": "sygnał bezpieczeństwa (SECURITE)",
+     "ro": "semnalul de siguranță (SECURITE)"
+    },
+    "ex": "Sécurité, Sécurité, Sécurité — a navigational warning.",
+    "exTr": {
+     "ru": "Секюрите, секюрите, секюрите — навигационное предупреждение.",
+     "ua": "Секюріте, секюріте, секюріте — навігаційне попередження.",
+     "pl": "Securite, securite, securite — ostrzeżenie nawigacyjne.",
+     "ro": "Securite, securite, securite — un avertisment de navigație."
+    },
+    "forms": [
+     "securite",
+     "sécurité"
+    ]
+   },
+   {
+    "w": "decimal",
+    "ipa": "/ˈdesɪml/",
+    "cyr": "дэ́симл",
+    "tr": {
+     "en": "the point in a number: 9.8 = nine decimal eight",
+     "ru": "запятая в числе (десятые)",
+     "ua": "кома в числі (десяті)",
+     "pl": "przecinek dziesiętny",
+     "ro": "virgula zecimală"
+    },
+    "ex": "Two three decimal four minutes North.",
+    "exTr": {
+     "ru": "Двадцать три и четыре десятых минуты северной.",
+     "ua": "Двадцять три й чотири десятих хвилини північної.",
+     "pl": "Dwadzieścia trzy przecinek cztery minuty północnej.",
+     "ro": "Douăzeci și trei virgulă patru minute nord."
+    },
+    "forms": [
+     "decimal"
+    ]
+   },
+   {
+    "w": "UTC",
+    "ipa": "/ˌjuː tiː ˈsiː/",
+    "cyr": "ю ти си",
+    "tr": {
+     "en": "world time used at sea and in radio",
+     "ru": "всемирное время (UTC)",
+     "ua": "всесвітній час (UTC)",
+     "pl": "czas uniwersalny (UTC)",
+     "ro": "timpul universal (UTC)"
+    },
+    "ex": "ETA one five three zero UTC.",
+    "exTr": {
+     "ru": "Прибытие в 15:30 UTC.",
+     "ua": "Прибуття о 15:30 UTC.",
+     "pl": "ETA 15:30 UTC.",
+     "ro": "ETA 15:30 UTC."
+    },
+    "forms": [
+     "utc"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Westhaven VTS, Westhaven VTS, this is Baltic Star, Baltic Star.",
+    "tr": {
+     "ru": "Вестхейвен VTS, Вестхейвен VTS, я — «Балтик Стар», «Балтик Стар».",
+     "ua": "Вестгейвен VTS, Вестгейвен VTS, я — «Балтік Стар», «Балтік Стар».",
+     "pl": "Westhaven VTS, Westhaven VTS, tu Baltic Star, Baltic Star.",
+     "ro": "Westhaven VTS, Westhaven VTS, aici Baltic Star, Baltic Star."
+    },
+    "note": {
+     "en": "The station you call (twice, three times if reception is poor), \"this is\", then your name.",
+     "ru": "Кого вызываете (дважды, при плохой слышимости трижды), «this is», затем ваше название.",
+     "ua": "Кого викликаєте (двічі, за поганої чутності тричі), «this is», потім ваша назва.",
+     "pl": "Kogo wołasz (dwa razy, przy złym odbiorze trzy), „this is”, potem twoja nazwa.",
+     "ro": "Pe cine chemi (de două ori, de trei la recepție slabă), „this is”, apoi numele tău."
+    }
+   },
+   {
+    "en": "Information: we are at reporting point Alpha.",
+    "tr": {
+     "ru": "Информация: мы на точке донесения Альфа.",
+     "ua": "Інформація: ми на точці донесення Альфа.",
+     "pl": "Informacja: jesteśmy w punkcie meldunkowym Alfa.",
+     "ro": "Informație: suntem la punctul de raportare Alpha."
+    }
+   },
+   {
+    "en": "Course zero four five degrees, speed one two knots.",
+    "tr": {
+     "ru": "Курс ноль четыре пять, скорость двенадцать узлов.",
+     "ua": "Курс нуль чотири п'ять, швидкість дванадцять вузлів.",
+     "pl": "Kurs zero cztery pięć, prędkość dwanaście węzłów.",
+     "ro": "Drum zero patru cinci, viteza doisprezece noduri."
+    }
+   },
+   {
+    "en": "Answer: no dangerous cargo.",
+    "tr": {
+     "ru": "Ответ: опасного груза нет.",
+     "ua": "Відповідь: небезпечного вантажу немає.",
+     "pl": "Odpowiedź: brak ładunku niebezpiecznego.",
+     "ro": "Răspuns: fără marfă periculoasă."
+    }
+   },
+   {
+    "en": "Advice: keep to the starboard side of the fairway.",
+    "tr": {
+     "ru": "Рекомендация: держитесь правой стороны фарватера.",
+     "ua": "Рекомендація: тримайтеся правого боку фарватеру.",
+     "pl": "Porada: trzymajcie się prawej strony toru wodnego.",
+     "ro": "Sfat: țineți partea dreaptă a șenalului."
+    }
+   },
+   {
+    "en": "Intention: I will keep to the starboard side.",
+    "tr": {
+     "ru": "Намерение: буду держаться правой стороны.",
+     "ua": "Намір: триматимуся правого боку.",
+     "pl": "Zamiar: będę trzymać się prawej strony.",
+     "ro": "Intenție: voi ține partea dreaptă."
+    }
+   },
+   {
+    "en": "Instruction: report again at reporting point Bravo.",
+    "tr": {
+     "ru": "Указание: снова доложите на точке Браво.",
+     "ua": "Вказівка: знову доповідайте на точці Браво.",
+     "pl": "Polecenie: zameldujcie ponownie w punkcie Bravo.",
+     "ro": "Instrucțiune: raportați din nou la punctul Bravo."
+    },
+    "note": {
+     "en": "An instruction from a VTS is followed unless it would put the ship in danger; then tell them at once.",
+     "ru": "Указание VTS выполняют, если оно не создаёт опасности для судна; иначе сразу сообщите им.",
+     "ua": "Вказівку VTS виконують, якщо вона не створює небезпеки для судна; інакше одразу повідомте їм.",
+     "pl": "Polecenie VTS się wykonuje, chyba że naraziłoby statek na niebezpieczeństwo — wtedy natychmiast to zgłoś.",
+     "ro": "O instrucțiune a VTS-ului se execută, dacă nu pune nava în pericol; altfel spune-le imediat."
+    }
+   },
+   {
+    "en": "Warning: I have sighted a floating container.",
+    "tr": {
+     "ru": "Предупреждение: вижу плавающий контейнер.",
+     "ua": "Попередження: бачу плавучий контейнер.",
+     "pl": "Ostrzeżenie: zauważyłem dryfujący kontener.",
+     "ro": "Avertisment: am observat un container plutitor."
+    }
+   },
+   {
+    "en": "Say again the position. Over.",
+    "tr": {
+     "ru": "Повторите место. Приём.",
+     "ua": "Повторіть місце. Прийом.",
+     "pl": "Powtórz pozycję. Odbiór.",
+     "ro": "Repetați poziția. Recepție."
+    }
+   },
+   {
+    "en": "I say again: five one degrees two three decimal four minutes North.",
+    "tr": {
+     "ru": "Повторяю: пятьдесят один градус двадцать три и четыре десятых минуты северной.",
+     "ua": "Повторюю: п'ятдесят один градус двадцять три й чотири десятих хвилини північної.",
+     "pl": "Powtarzam: pięćdziesiąt jeden stopni dwadzieścia trzy przecinek cztery minuty północnej.",
+     "ro": "Repet: cincizeci și unu de grade douăzeci și trei virgulă patru minute nord."
+    }
+   },
+   {
+    "en": "Correction: forty-foot, not twenty-foot.",
+    "tr": {
+     "ru": "Поправка: сорокафутовый, а не двадцатифутовый.",
+     "ua": "Поправка: сорокафутовий, а не двадцятифутовий.",
+     "pl": "Poprawka: czterdziestostopowy, nie dwudziestostopowy.",
+     "ro": "Corectură: de patruzeci de picioare, nu de douăzeci."
+    }
+   },
+   {
+    "en": "Standing by on channel one-four. Out.",
+    "tr": {
+     "ru": "Остаюсь на связи на четырнадцатом канале. Конец связи.",
+     "ua": "Лишаюся на зв'язку на чотирнадцятому каналі. Кінець зв'язку.",
+     "pl": "Pozostaję na nasłuchu na kanale czternastym. Koniec.",
+     "ro": "Rămân în ascultare pe canalul paisprezece. Terminat."
+    },
+    "note": {
+     "en": "\"Over\" — I've finished, your turn. \"Out\" — the exchange is finished. Never both together.",
+     "ru": "«Over» — я закончил, ваша очередь. «Out» — связь окончена. Никогда вместе.",
+     "ua": "«Over» — я закінчив, ваша черга. «Out» — зв'язок закінчено. Ніколи разом.",
+     "pl": "„Over” — skończyłem, twoja kolej. „Out” — koniec rozmowy. Nigdy razem.",
+     "ro": "„Over” — am terminat, rândul tău. „Out” — schimbul s-a încheiat. Niciodată împreună."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "VHF reporting: channels, procedure and the SMCP",
+    "ru": "Связь по УКВ: каналы, процедура и ССМП",
+    "ua": "Зв'язок по УКХ: канали, процедура й ССМП",
+    "pl": "Łączność UKF: kanały, procedura i SMCP",
+    "ro": "Comunicațiile VHF: canale, procedură și SMCP"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Channels and power",
+      "ru": "Каналы и мощность",
+      "ua": "Канали й потужність",
+      "pl": "Kanały i moc",
+      "ro": "Canale și putere"
+     },
+     "body": {
+      "en": "• **Channel 16** is for **distress, urgency and safety** calls, and for **calling**. After the first contact, move to a **working channel**.\n• **Channel 70** is for **DSC** (digital selective calling) only — never for voice.\n• Ports and **VTS** centres publish their own working channels; they are in the list of radio signals and on the chart.\n• Use **low power** (1 W) for short-range talk in port and in narrow channels, so you don't block stations far away.\n• Ships keep a continuous listening watch on channel 16 at sea, as GMDSS requires.",
+      "ru": "• **16-й канал** — для вызовов **бедствия, срочности и безопасности** и для **вызова**. После установления связи переходите на **рабочий канал**.\n• **70-й канал** — только для **ЦИВ** (цифрового избирательного вызова), никогда для голоса.\n• Порты и центры **VTS** публикуют свои рабочие каналы; они есть в пособии по радиосигналам и на карте.\n• Используйте **малую мощность** (1 Вт) для переговоров на коротком расстоянии в порту и в узкостях, чтобы не мешать дальним станциям.\n• В море суда несут непрерывную вахту прослушивания на 16-м канале, как требует ГМССБ.",
+      "ua": "• **16-й канал** — для викликів **лиха, терміновості й безпеки** та для **виклику**. Після встановлення зв'язку переходьте на **робочий канал**.\n• **70-й канал** — лише для **ЦВВ** (цифрового вибіркового виклику), ніколи для голосу.\n• Порти й центри **VTS** публікують свої робочі канали; вони є в посібнику з радіосигналів і на карті.\n• Використовуйте **малу потужність** (1 Вт) для переговорів на короткій відстані в порту й у вузькостях, щоб не заважати далеким станціям.\n• У морі судна несуть безперервну вахту прослуховування на 16-му каналі, як вимагає ГМЗЛБ.",
+      "pl": "• **Kanał 16** służy do wywołań **w niebezpieczeństwie, pilności i bezpieczeństwa** oraz do **wywoływania**. Po nawiązaniu łączności przejdź na **kanał roboczy**.\n• **Kanał 70** jest tylko dla **DSC** (cyfrowego selektywnego wywołania) — nigdy dla głosu.\n• Porty i centra **VTS** publikują własne kanały robocze; są w spisie sygnałów radiowych i na mapie.\n• Używaj **małej mocy** (1 W) do rozmów na krótkim dystansie w porcie i w wąskich przejściach, by nie blokować dalekich stacji.\n• Na morzu statki prowadzą ciągły nasłuch na kanale 16, jak wymaga GMDSS.",
+      "ro": "• **Canalul 16** e pentru apeluri de **pericol, urgență și siguranță** și pentru **apel**. După primul contact, treceți pe un **canal de lucru**.\n• **Canalul 70** e doar pentru **DSC** (apel selectiv digital) — niciodată pentru voce.\n• Porturile și centrele **VTS** își publică propriile canale de lucru; sunt în lista semnalelor radio și pe hartă.\n• Folosește **puterea redusă** (1 W) pentru vorbiri la distanță mică în port și în canale înguste, ca să nu blochezi stațiile îndepărtate.\n• Pe mare navele păstrează veghe continuă pe canalul 16, cum cere GMDSS."
+     }
+    },
+    {
+     "h": {
+      "en": "Making a call",
+      "ru": "Как вызывать",
+      "ua": "Як викликати",
+      "pl": "Jak wywoływać",
+      "ro": "Cum faci un apel"
+     },
+     "body": {
+      "en": "• **Listen first** — never talk over another station.\n• Call: the station's name (twice), \"**this is**\", your name (twice) and **call sign**, the channel. End with \"**Over**\".\n• Speak slowly and clearly, in short sentences.\n• Numbers digit by digit: \"one two knots\", \"zero four five degrees\", \"nine **decimal** eight metres\". Times in **UTC** or local time — say which.\n• Spell names with the **phonetic alphabet**: Alpha, Bravo, Charlie…\n• \"**Over**\" — your turn. \"**Out**\" — the exchange is finished. Never \"over and out\".",
+      "ru": "• **Сначала слушайте** — никогда не говорите поверх другой станции.\n• Вызов: название станции (дважды), «**this is**», ваше название (дважды) и **позывной**, канал. В конце — «**Over**».\n• Говорите медленно и чётко, короткими фразами.\n• Числа по одной цифре: «one two knots», «zero four five degrees», «nine **decimal** eight metres». Время в **UTC** или местное — скажите какое.\n• Названия — по **фонетическому алфавиту**: Alpha, Bravo, Charlie…\n• «**Over**» — ваша очередь. «**Out**» — связь окончена. Никогда «over and out».",
+      "ua": "• **Спершу слухайте** — ніколи не говоріть поверх іншої станції.\n• Виклик: назва станції (двічі), «**this is**», ваша назва (двічі) і **позивний**, канал. Наприкінці — «**Over**».\n• Говоріть повільно й чітко, короткими фразами.\n• Числа по одній цифрі: «one two knots», «zero four five degrees», «nine **decimal** eight metres». Час в **UTC** чи місцевий — скажіть який.\n• Назви — за **фонетичним алфавітом**: Alpha, Bravo, Charlie…\n• «**Over**» — ваша черга. «**Out**» — зв'язок закінчено. Ніколи «over and out».",
+      "pl": "• **Najpierw słuchaj** — nigdy nie mów na innej stacji.\n• Wywołanie: nazwa stacji (dwa razy), „**this is**”, twoja nazwa (dwa razy) i **sygnał wywoławczy**, kanał. Na końcu „**Over**”.\n• Mów powoli i wyraźnie, krótkimi zdaniami.\n• Liczby cyfra po cyfrze: „one two knots”, „zero four five degrees”, „nine **decimal** eight metres”. Czas w **UTC** lub lokalny — powiedz który.\n• Nazwy literuj **alfabetem fonetycznym**: Alpha, Bravo, Charlie…\n• „**Over**” — twoja kolej. „**Out**” — koniec rozmowy. Nigdy „over and out”.",
+      "ro": "• **Ascultă întâi** — nu vorbi niciodată peste altă stație.\n• Apelul: numele stației (de două ori), „**this is**”, numele tău (de două ori) și **indicativul**, canalul. La final „**Over**”.\n• Vorbește rar și clar, în fraze scurte.\n• Cifrele una câte una: „one two knots”, „zero four five degrees”, „nine **decimal** eight metres”. Ora în **UTC** sau locală — spune care.\n• Numele se spun cu **alfabetul fonetic**: Alpha, Bravo, Charlie…\n• „**Over**” — rândul tău. „**Out**” — schimbul s-a încheiat. Niciodată „over and out”."
+     }
+    },
+    {
+     "h": {
+      "en": "The SMCP and message markers",
+      "ru": "ССМП и маркеры сообщений",
+      "ua": "ССМП і маркери повідомлень",
+      "pl": "SMCP i znaczniki wiadomości",
+      "ro": "SMCP și marcajele de mesaj"
+     },
+     "body": {
+      "en": "The **IMO Standard Marine Communication Phrases** (SMCP) were adopted by IMO resolution A.918(22). STCW requires officers of the watch to use them.\n\nA **message marker** said before a message tells the listener what kind of message it is:\n• **Instruction** — an order from an authority such as a VTS\n• **Advice** — a recommendation; the decision stays with the ship\n• **Warning** — information about a danger\n• **Information** — facts\n• **Question** and **Answer**\n• **Request** — asking for something to be done or given\n• **Intention** — what you are going to do\n\nMarkers are most useful between a ship and a shore station.",
+      "ru": "**Стандартные фразы ИМО для общения на море** (ССМП) приняты резолюцией ИМО A.918(22). ПДНВ требует, чтобы вахтенные помощники ими пользовались.\n\n**Маркер сообщения** перед сообщением говорит слушателю, какого оно типа:\n• **Instruction** — указание от власти, например VTS\n• **Advice** — рекомендация; решение остаётся за судном\n• **Warning** — сведения об опасности\n• **Information** — факты\n• **Question** и **Answer** — вопрос и ответ\n• **Request** — просьба что-то сделать или дать\n• **Intention** — что вы собираетесь сделать\n\nМаркеры особенно полезны в переговорах судна с береговой станцией.",
+      "ua": "**Стандартні фрази ІМО для спілкування на морі** (ССМП) прийнято резолюцією ІМО A.918(22). ПДНВ вимагає, щоб вахтові помічники ними користувалися.\n\n**Маркер повідомлення** перед повідомленням каже слухачеві, якого воно типу:\n• **Instruction** — вказівка від влади, наприклад VTS\n• **Advice** — рекомендація; рішення лишається за судном\n• **Warning** — відомості про небезпеку\n• **Information** — факти\n• **Question** і **Answer** — питання й відповідь\n• **Request** — прохання щось зробити чи дати\n• **Intention** — що ви збираєтеся зробити\n\nМаркери особливо корисні в переговорах судна з береговою станцією.",
+      "pl": "**Standardowe Zwroty IMO w Łączności Morskiej** (SMCP) przyjęto rezolucją IMO A.918(22). STCW wymaga, by oficerowie wachtowi ich używali.\n\n**Znacznik wiadomości** przed wiadomością mówi słuchaczowi, jakiego jest rodzaju:\n• **Instruction** — polecenie od władzy, np. VTS\n• **Advice** — zalecenie; decyzja zostaje przy statku\n• **Warning** — informacja o niebezpieczeństwie\n• **Information** — fakty\n• **Question** i **Answer** — pytanie i odpowiedź\n• **Request** — prośba o coś\n• **Intention** — co zamierzasz zrobić\n\nZnaczniki są najbardziej przydatne między statkiem a stacją brzegową.",
+      "ro": "**Frazele standard IMO pentru comunicații maritime** (SMCP) au fost adoptate prin rezoluția IMO A.918(22). STCW cere ofițerilor de cart să le folosească.\n\nUn **marcaj de mesaj** spus înaintea mesajului arată ce fel de mesaj urmează:\n• **Instruction** — un ordin de la o autoritate, de exemplu VTS\n• **Advice** — o recomandare; decizia rămâne la navă\n• **Warning** — informație despre un pericol\n• **Information** — fapte\n• **Question** și **Answer** — întrebare și răspuns\n• **Request** — o cerere\n• **Intention** — ce urmează să faci\n\nMarcajele sunt cele mai utile între navă și o stație de coastă."
+     }
+    },
+    {
+     "h": {
+      "en": "VTS and ship reporting",
+      "ru": "VTS и судовые донесения",
+      "ua": "VTS і суднові донесення",
+      "pl": "VTS i meldunki statkowe",
+      "ro": "VTS și raportarea navelor"
+     },
+     "body": {
+      "en": "SOLAS chapter V allows coastal states to run **VTS** (regulation 12) and **ship reporting systems** (regulation 11). Where they exist, ships report as the published rules say.\n• A VTS gives **traffic information**, and in some areas navigational assistance or traffic organisation. The **Master stays responsible** for the safe navigation of the ship.\n• A typical report: ship's name and call sign, **position**, **course** and **speed**, **draught**, destination and **ETA**, **dangerous cargo**, sometimes persons on board and defects.\n• Report at each **reporting point** and when something changes — a new ETA, a breakdown, a problem with the ship.",
+      "ru": "Глава V СОЛАС разрешает прибрежным государствам вводить **VTS** (правило 12) и **системы судовых донесений** (правило 11). Там, где они есть, суда докладывают по опубликованным правилам.\n• VTS даёт **информацию о движении**, а в некоторых районах — навигационную помощь или организацию движения. **Ответственность за безопасное плавание остаётся на Master**.\n• Типичное донесение: название и позывной, **место**, **курс** и **скорость**, **осадка**, порт назначения и **ETA**, **опасный груз**, иногда число людей на борту и неисправности.\n• Докладывайте на каждой **точке донесения** и при изменениях — новое ETA, поломка, проблема с судном.",
+      "ua": "Розділ V СОЛАС дозволяє прибережним державам запроваджувати **VTS** (правило 12) і **системи суднових донесень** (правило 11). Там, де вони є, судна доповідають за опублікованими правилами.\n• VTS дає **інформацію про рух**, а в деяких районах — навігаційну допомогу чи організацію руху. **Відповідальність за безпечне плавання лишається на Master**.\n• Типове донесення: назва й позивний, **місце**, **курс** і **швидкість**, **осадка**, порт призначення й **ETA**, **небезпечний вантаж**, іноді кількість людей на борту й несправності.\n• Доповідайте на кожній **точці донесення** й у разі змін — нове ETA, поломка, проблема із судном.",
+      "pl": "Rozdział V SOLAS pozwala państwom nadbrzeżnym prowadzić **VTS** (prawidło 12) i **systemy meldunkowe statków** (prawidło 11). Tam, gdzie istnieją, statki meldują wg opublikowanych zasad.\n• VTS podaje **informacje o ruchu**, a w niektórych rejonach pomoc nawigacyjną lub organizację ruchu. **Odpowiedzialność za bezpieczną nawigację pozostaje przy Masterze**.\n• Typowy meldunek: nazwa i sygnał wywoławczy, **pozycja**, **kurs** i **prędkość**, **zanurzenie**, port przeznaczenia i **ETA**, **ładunek niebezpieczny**, czasem liczba osób na statku i usterki.\n• Melduj w każdym **punkcie meldunkowym** i przy zmianach — nowe ETA, awaria, problem ze statkiem.",
+      "ro": "Capitolul V SOLAS permite statelor riverane să aibă **VTS** (regula 12) și **sisteme de raportare a navelor** (regula 11). Unde există, navele raportează după regulile publicate.\n• Un VTS dă **informații de trafic**, iar în unele zone asistență la navigație sau organizarea traficului. **Master-ul rămâne responsabil** de navigația sigură a navei.\n• Un raport tipic: numele și indicativul, **poziția**, **drumul** și **viteza**, **pescajul**, destinația și **ETA**, **marfa periculoasă**, uneori numărul de persoane la bord și defectele.\n• Raportează la fiecare **punct de raportare** și când se schimbă ceva — un ETA nou, o avarie, o problemă cu nava."
+     }
+    },
+    {
+     "h": {
+      "en": "Distress, urgency and safety",
+      "ru": "Бедствие, срочность и безопасность",
+      "ua": "Лихо, терміновість і безпека",
+      "pl": "Niebezpieczeństwo, pilność i bezpieczeństwo",
+      "ro": "Pericol, urgență și siguranță"
+     },
+     "body": {
+      "en": "Three signals come before priority messages, each said three times:\n• **MAYDAY** — distress: grave and imminent danger, immediate help needed\n• **PAN-PAN** — urgency: the safety of a ship or a person\n• **Sécurité** — safety: a navigational or weather **warning** follows\n\nIn GMDSS a distress alert is first sent by **DSC**; the voice message follows on channel 16.\n\n**SOLAS chapter V, regulation 31**, requires the Master to report dangers to navigation — a dangerous derelict, ice, a tropical storm — to ships nearby and to the coastal authorities. A floating container is reported at once, with a precise position.",
+      "ru": "Перед приоритетными сообщениями — три сигнала, каждый трижды:\n• **MAYDAY** — бедствие: серьёзная и неминуемая опасность, нужна немедленная помощь\n• **PAN-PAN** — срочность: безопасность судна или человека\n• **Sécurité** — безопасность: дальше навигационное или метеорологическое **предупреждение**\n\nВ ГМССБ сигнал бедствия сначала подают через **ЦИВ**; голосовое сообщение следует на 16-м канале.\n\n**СОЛАС, глава V, правило 31**, обязывает Master сообщать об опасностях для мореплавания — опасном дрейфующем объекте, льде, тропическом шторме — судам поблизости и береговым властям. О плавающем контейнере сообщают сразу, с точным местом.",
+      "ua": "Перед пріоритетними повідомленнями — три сигнали, кожен тричі:\n• **MAYDAY** — лихо: серйозна й неминуча небезпека, потрібна негайна допомога\n• **PAN-PAN** — терміновість: безпека судна чи людини\n• **Sécurité** — безпека: далі навігаційне чи метеорологічне **попередження**\n\nУ ГМЗЛБ сигнал лиха спершу подають через **ЦВВ**; голосове повідомлення йде на 16-му каналі.\n\n**СОЛАС, розділ V, правило 31**, зобов'язує Master повідомляти про небезпеки для мореплавства — небезпечний дрейфуючий об'єкт, лід, тропічний шторм — суднам поблизу й береговій владі. Про плавучий контейнер повідомляють одразу, з точним місцем.",
+      "pl": "Przed wiadomościami priorytetowymi padają trzy sygnały, każdy trzy razy:\n• **MAYDAY** — niebezpieczeństwo: poważne i bezpośrednie zagrożenie, potrzebna natychmiastowa pomoc\n• **PAN-PAN** — pilność: bezpieczeństwo statku lub osoby\n• **Sécurité** — bezpieczeństwo: dalej **ostrzeżenie** nawigacyjne lub meteorologiczne\n\nW GMDSS alarm o niebezpieczeństwie najpierw wysyła się przez **DSC**; wiadomość głosowa idzie na kanale 16.\n\n**SOLAS, rozdział V, prawidło 31**, zobowiązuje Mastera do zgłaszania zagrożeń dla żeglugi — niebezpiecznego dryfującego obiektu, lodu, sztormu tropikalnego — statkom w pobliżu i władzom brzegowym. Dryfujący kontener zgłasza się od razu, z dokładną pozycją.",
+      "ro": "Trei semnale vin înaintea mesajelor prioritare, fiecare spus de trei ori:\n• **MAYDAY** — pericol: pericol grav și iminent, e nevoie de ajutor imediat\n• **PAN-PAN** — urgență: siguranța unei nave sau a unei persoane\n• **Sécurité** — siguranță: urmează un **avertisment** de navigație sau meteo\n\nÎn GMDSS alerta de pericol se trimite întâi prin **DSC**; mesajul vocal urmează pe canalul 16.\n\n**SOLAS, capitolul V, regula 31**, îl obligă pe Master să raporteze pericolele pentru navigație — o epavă periculoasă, gheață, o furtună tropicală — navelor din apropiere și autorităților de coastă. Un container plutitor se raportează imediat, cu poziția exactă."
+     }
+    },
+    {
+     "h": {
+      "en": "Good practice on the radio",
+      "ru": "Хорошая практика на связи",
+      "ua": "Добра практика на зв'язку",
+      "pl": "Dobra praktyka w eterze",
+      "ro": "Bune practici la radio"
+     },
+     "body": {
+      "en": "• **Read back** figures you receive — a position, a course, a time — so mistakes are caught at once.\n• Use \"**say again**\" if you didn't hear, not \"repeat\". Use \"**correction**\" when you correct yourself.\n• Keep channel 16 free: no chatting, no music, no long talks.\n• Write important messages in the radio log or the deck log: time, station, what was agreed.\n• An agreement on VHF does not replace the **COLREGs**. Talks about passing other ships are a separate lesson in this course.",
+      "ru": "• **Повторяйте** полученные цифры — место, курс, время, — чтобы ошибку поймали сразу.\n• Если не расслышали — «**say again**», а не «repeat». Если поправляете себя — «**correction**».\n• Не занимайте 16-й канал: никакой болтовни, музыки и долгих разговоров.\n• Записывайте важные сообщения в радиожурнал или судовой журнал: время, станция, о чём договорились.\n• Договорённость по УКВ не заменяет **МППСС**. Переговорам о расхождении с другими судами в курсе посвящён отдельный урок.",
+      "ua": "• **Повторюйте** отримані цифри — місце, курс, час, — щоб помилку впіймали одразу.\n• Якщо не розчули — «**say again**», а не «repeat». Якщо виправляєте себе — «**correction**».\n• Не займайте 16-й канал: жодних балачок, музики й довгих розмов.\n• Записуйте важливі повідомлення в радіожурнал чи судновий журнал: час, станція, про що домовилися.\n• Домовленість по УКХ не замінює **МПЗЗС**. Переговорам про розходження з іншими суднами в курсі присвячено окремий урок.",
+      "pl": "• **Powtarzaj** otrzymane liczby — pozycję, kurs, godzinę — żeby błąd wyszedł od razu.\n• Jeśli nie usłyszałeś — „**say again**”, nie „repeat”. Gdy poprawiasz siebie — „**correction**”.\n• Nie zajmuj kanału 16: żadnych pogaduszek, muzyki ani długich rozmów.\n• Zapisuj ważne wiadomości w dzienniku radiowym lub okrętowym: godzina, stacja, co uzgodniono.\n• Uzgodnienie przez UKF nie zastępuje **MPZZM (COLREG)**. Rozmowom o mijaniu się z innymi statkami jest poświęcona osobna lekcja kursu.",
+      "ro": "• **Repetă** cifrele primite — o poziție, un drum, o oră — ca greșelile să fie prinse imediat.\n• Dacă n-ai auzit — „**say again**”, nu „repeat”. Când te corectezi — „**correction**”.\n• Ține canalul 16 liber: fără discuții, muzică sau convorbiri lungi.\n• Notează mesajele importante în jurnalul radio sau de bord: ora, stația, ce s-a convenit.\n• O înțelegere pe VHF nu înlocuiește **COLREG**. Discuțiile despre trecerea pe lângă alte nave au o lecție separată în curs."
+     },
+     "tip": {
+      "en": "Before you press the button, know what you want to say: the marker, the facts, the figures. Write the figures down first.",
+      "ru": "Прежде чем нажать тангенту, знайте, что скажете: маркер, факты, цифры. Цифры сначала запишите.",
+      "ua": "Перш ніж натиснути тангенту, знайте, що скажете: маркер, факти, цифри. Цифри спершу запишіть.",
+      "pl": "Zanim naciśniesz przycisk, wiedz, co powiesz: znacznik, fakty, liczby. Liczby najpierw zapisz.",
+      "ro": "Înainte să apeși butonul, să știi ce spui: marcajul, faptele, cifrele. Notează întâi cifrele."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "Reporting to the VTS",
+    "ru": "Донесение в VTS",
+    "ua": "Донесення у VTS",
+    "pl": "Meldunek do VTS",
+    "ro": "Raportarea la VTS"
+   },
+   "scene": {
+    "en": "Baltic Star enters the VTS area: position, course and speed, draught, ETA, dangerous cargo — and traffic information from the VTS.",
+    "ru": "«Балтик Стар» входит в зону VTS: место, курс и скорость, осадка, ETA, опасный груз — и информация о движении от VTS.",
+    "ua": "«Балтік Стар» входить у зону VTS: місце, курс і швидкість, осадка, ETA, небезпечний вантаж — та інформація про рух від VTS.",
+    "pl": "Baltic Star wchodzi w obszar VTS: pozycja, kurs i prędkość, zanurzenie, ETA, ładunek niebezpieczny — i informacje o ruchu od VTS.",
+    "ro": "Baltic Star intră în zona VTS: poziție, drum și viteză, pescaj, ETA, marfă periculoasă — și informații de trafic de la VTS."
+   },
+   "lines": [
+    {
+     "speaker": "Second Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Westhaven VTS, Westhaven VTS, this is Baltic Star, Baltic Star, call sign Five Bravo Charlie X-ray Three, on channel one-four. Over."
+    },
+    {
+     "speaker": "Westhaven VTS",
+     "accent": "british",
+     "gender": "female",
+     "text": "Baltic Star, Westhaven VTS. Go ahead. Over."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Westhaven VTS, Baltic Star. Information: we are at reporting point Alpha, two miles south of Westhaven light. Course zero four five degrees, speed one two knots. Over."
+    },
+    {
+     "speaker": "Westhaven VTS",
+     "accent": "british",
+     "gender": "female",
+     "text": "Baltic Star, Westhaven VTS. Question: what is your maximum draught and your destination? Over."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Answer: maximum draught nine decimal eight metres. Destination Westhaven, berth number seven. ETA at the pilot station one five three zero UTC. Over."
+    },
+    {
+     "speaker": "Westhaven VTS",
+     "accent": "british",
+     "gender": "female",
+     "text": "Question: are you carrying dangerous cargo? Over."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Answer: no dangerous cargo. Over."
+    },
+    {
+     "speaker": "Westhaven VTS",
+     "accent": "british",
+     "gender": "female",
+     "text": "Information: inbound container ship Nordic Sun is two miles ahead of you, speed one four knots. Outbound tanker Maria is leaving the harbour. Advice: keep to the starboard side of the fairway. Over."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Nordic Sun two miles ahead, outbound tanker Maria. Intention: I will keep to the starboard side of the fairway. Over."
+    },
+    {
+     "speaker": "Westhaven VTS",
+     "accent": "british",
+     "gender": "female",
+     "text": "Instruction: report again at reporting point Bravo. Over."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Report again at reporting point Bravo. Baltic Star standing by on channel one-four. Out."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Вестхейвен VTS, Вестхейвен VTS, я — «Балтик Стар», «Балтик Стар», позывной Пять Браво Чарли Икс-рей Три, на четырнадцатом канале. Приём.",
+     "ua": "Вестгейвен VTS, Вестгейвен VTS, я — «Балтік Стар», «Балтік Стар», позивний П'ять Браво Чарлі Ікс-рей Три, на чотирнадцятому каналі. Прийом.",
+     "pl": "Westhaven VTS, Westhaven VTS, tu Baltic Star, Baltic Star, sygnał Five Bravo Charlie X-ray Three, na kanale czternastym. Odbiór.",
+     "ro": "Westhaven VTS, Westhaven VTS, aici Baltic Star, Baltic Star, indicativ Five Bravo Charlie X-ray Three, pe canalul paisprezece. Recepție."
+    },
+    {
+     "ru": "«Балтик Стар», Вестхейвен VTS. Слушаю. Приём.",
+     "ua": "«Балтік Стар», Вестгейвен VTS. Слухаю. Прийом.",
+     "pl": "Baltic Star, tu Westhaven VTS. Słucham. Odbiór.",
+     "ro": "Baltic Star, Westhaven VTS. Vă ascult. Recepție."
+    },
+    {
+     "ru": "Вестхейвен VTS, «Балтик Стар». Информация: мы на точке донесения Альфа, в двух милях к югу от маяка Вестхейвен. Курс ноль четыре пять, скорость двенадцать узлов. Приём.",
+     "ua": "Вестгейвен VTS, «Балтік Стар». Інформація: ми на точці донесення Альфа, за дві милі на південь від маяка Вестгейвен. Курс нуль чотири п'ять, швидкість дванадцять вузлів. Прийом.",
+     "pl": "Westhaven VTS, Baltic Star. Informacja: jesteśmy w punkcie meldunkowym Alfa, dwie mile na południe od latarni Westhaven. Kurs zero cztery pięć, prędkość dwanaście węzłów. Odbiór.",
+     "ro": "Westhaven VTS, Baltic Star. Informație: suntem la punctul de raportare Alpha, la două mile sud de farul Westhaven. Drum zero patru cinci, viteza doisprezece noduri. Recepție."
+    },
+    {
+     "ru": "«Балтик Стар», Вестхейвен VTS. Вопрос: ваша максимальная осадка и порт назначения? Приём.",
+     "ua": "«Балтік Стар», Вестгейвен VTS. Питання: ваша максимальна осадка й порт призначення? Прийом.",
+     "pl": "Baltic Star, Westhaven VTS. Pytanie: jakie jest wasze maksymalne zanurzenie i port przeznaczenia? Odbiór.",
+     "ro": "Baltic Star, Westhaven VTS. Întrebare: care e pescajul maxim și destinația? Recepție."
+    },
+    {
+     "ru": "Ответ: максимальная осадка девять и восемь десятых метра. Назначение — Вестхейвен, причал номер семь. ETA к лоцманской станции 15:30 UTC. Приём.",
+     "ua": "Відповідь: максимальна осадка дев'ять і вісім десятих метра. Призначення — Вестгейвен, причал номер сім. ETA до лоцманської станції 15:30 UTC. Прийом.",
+     "pl": "Odpowiedź: maksymalne zanurzenie dziewięć przecinek osiem metra. Port Westhaven, nabrzeże numer siedem. ETA na stację pilotową 15:30 UTC. Odbiór.",
+     "ro": "Răspuns: pescajul maxim nouă virgulă opt metri. Destinația Westhaven, danele numărul șapte. ETA la stația de piloți 15:30 UTC. Recepție."
+    },
+    {
+     "ru": "Вопрос: везёте опасный груз? Приём.",
+     "ua": "Питання: везете небезпечний вантаж? Прийом.",
+     "pl": "Pytanie: czy przewozicie ładunek niebezpieczny? Odbiór.",
+     "ro": "Întrebare: transportați marfă periculoasă? Recepție."
+    },
+    {
+     "ru": "Ответ: опасного груза нет. Приём.",
+     "ua": "Відповідь: небезпечного вантажу немає. Прийом.",
+     "pl": "Odpowiedź: brak ładunku niebezpiecznego. Odbiór.",
+     "ro": "Răspuns: fără marfă periculoasă. Recepție."
+    },
+    {
+     "ru": "Информация: входящий контейнеровоз «Нордик Сан» в двух милях впереди вас, скорость четырнадцать узлов. Выходящий танкер «Мария» покидает гавань. Рекомендация: держитесь правой стороны фарватера. Приём.",
+     "ua": "Інформація: вхідний контейнеровоз «Нордік Сан» за дві милі попереду вас, швидкість чотирнадцять вузлів. Вихідний танкер «Марія» залишає гавань. Рекомендація: тримайтеся правого боку фарватеру. Прийом.",
+     "pl": "Informacja: wchodzący kontenerowiec Nordic Sun jest dwie mile przed wami, prędkość czternaście węzłów. Wychodzący tankowiec Maria opuszcza port. Porada: trzymajcie się prawej strony toru. Odbiór.",
+     "ro": "Informație: portcontainerul Nordic Sun, care intră, e la două mile în fața voastră, viteza paisprezece noduri. Tancul Maria iese din port. Sfat: țineți partea dreaptă a șenalului. Recepție."
+    },
+    {
+     "ru": "«Нордик Сан» в двух милях впереди, выходящий танкер «Мария». Намерение: буду держаться правой стороны фарватера. Приём.",
+     "ua": "«Нордік Сан» за дві милі попереду, вихідний танкер «Марія». Намір: триматимуся правого боку фарватеру. Прийом.",
+     "pl": "Nordic Sun dwie mile przed nami, wychodzący tankowiec Maria. Zamiar: będę trzymać się prawej strony toru. Odbiór.",
+     "ro": "Nordic Sun la două mile în față, tancul Maria iese. Intenție: voi ține partea dreaptă a șenalului. Recepție."
+    },
+    {
+     "ru": "Указание: снова доложите на точке донесения Браво. Приём.",
+     "ua": "Вказівка: знову доповідайте на точці донесення Браво. Прийом.",
+     "pl": "Polecenie: zameldujcie ponownie w punkcie Bravo. Odbiór.",
+     "ro": "Instrucțiune: raportați din nou la punctul Bravo. Recepție."
+    },
+    {
+     "ru": "Доложить на точке Браво. «Балтик Стар» на связи на четырнадцатом канале. Конец связи.",
+     "ua": "Доповісти на точці Браво. «Балтік Стар» на зв'язку на чотирнадцятому каналі. Кінець зв'язку.",
+     "pl": "Meldunek w punkcie Bravo. Baltic Star na nasłuchu na kanale czternastym. Koniec.",
+     "ro": "Raportăm la punctul Bravo. Baltic Star rămâne în ascultare pe canalul paisprezece. Terminat."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which channel are they using?",
+     "options": [
+      "14",
+      "70",
+      "4",
+      "16"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"On channel one-four\" — a working channel, not 16.",
+      "ru": "«Channel one-four» — рабочий канал, не 16-й.",
+      "ua": "«Channel one-four» — робочий канал, не 16-й.",
+      "pl": "„Channel one-four” — kanał roboczy, nie 16.",
+      "ro": "„Channel one-four” — un canal de lucru, nu 16."
+     }
+    },
+    {
+     "q": "What are the ship's course and speed?",
+     "options": [
+      "054°, 21 knots",
+      "045°, 2 knots",
+      "450°, 12 knots",
+      "045°, 12 knots"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Course zero four five, speed one two knots.\"",
+      "ru": "«Zero four five, one two» — 045°, 12 узлов.",
+      "ua": "«Zero four five, one two» — 045°, 12 вузлів.",
+      "pl": "„Zero four five, one two” — 045°, 12 węzłów.",
+      "ro": "„Zero four five, one two” — 045°, 12 noduri."
+     }
+    },
+    {
+     "q": "What is the maximum draught?",
+     "options": [
+      "9.0 m",
+      "98 m",
+      "8.9 m",
+      "9.8 m"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Nine decimal eight metres.\"",
+      "ru": "«Nine decimal eight» — 9,8 м.",
+      "ua": "«Nine decimal eight» — 9,8 м.",
+      "pl": "„Nine decimal eight” — 9,8 m.",
+      "ro": "„Nine decimal eight” — 9,8 m."
+     }
+    },
+    {
+     "q": "When will the ship reach the pilot station?",
+     "options": [
+      "15:30 UTC",
+      "15:00 UTC",
+      "13:50 UTC",
+      "05:30 UTC"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"One five three zero UTC.\"",
+      "ru": "«One five three zero» — 15:30.",
+      "ua": "«One five three zero» — 15:30.",
+      "pl": "„One five three zero” — 15:30.",
+      "ro": "„One five three zero” — 15:30."
+     }
+    },
+    {
+     "q": "What kind of message is \"keep to the starboard side of the fairway\"?",
+     "options": [
+      "Instruction",
+      "Question",
+      "Warning",
+      "Advice"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "Advice: a recommendation; the decision stays with the ship.",
+      "ru": "Advice — рекомендация, решение за судном.",
+      "ua": "Advice — рекомендація, рішення за судном.",
+      "pl": "Advice — zalecenie, decyzja należy do statku.",
+      "ro": "Advice — recomandare, decizia rămâne la navă."
+     }
+    },
+    {
+     "q": "Where must the ship report again?",
+     "options": [
+      "Berth seven",
+      "Reporting point Bravo",
+      "The pilot station",
+      "Reporting point Alpha"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Instruction: report again at reporting point Bravo.\"",
+      "ru": "«Report again at reporting point Bravo» — на точке Браво.",
+      "ua": "«Report again at reporting point Bravo» — на точці Браво.",
+      "pl": "„Report again at reporting point Bravo” — w punkcie Bravo.",
+      "ro": "„Report again at reporting point Bravo” — la punctul Bravo."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "A floating container",
+    "ru": "Плавающий контейнер",
+    "ua": "Плавучий контейнер",
+    "pl": "Dryfujący kontener",
+    "ro": "Un container plutitor"
+   },
+   "scene": {
+    "en": "At night the Second Officer reports a half-sunk container: a precise position, a request to say again, a correction.",
+    "ru": "Ночью Second Officer сообщает о полузатопленном контейнере: точное место, просьба повторить, поправка.",
+    "ua": "Уночі Second Officer повідомляє про напівзатоплений контейнер: точне місце, прохання повторити, поправка.",
+    "pl": "W nocy Second Officer zgłasza półzatopiony kontener: dokładna pozycja, prośba o powtórzenie, poprawka.",
+    "ro": "Noaptea, Second Officer raportează un container pe jumătate scufundat: poziție exactă, cererea de repetare, o corectură."
+   },
+   "lines": [
+    {
+     "speaker": "Second Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Westhaven VTS, this is Baltic Star. Over."
+    },
+    {
+     "speaker": "Westhaven VTS",
+     "accent": "british",
+     "gender": "female",
+     "text": "Baltic Star, Westhaven VTS. Go ahead. Over."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Warning: I have sighted a floating container, partly submerged. Position: five one degrees two three decimal four minutes North, zero zero one degrees four seven decimal two minutes West. Over."
+    },
+    {
+     "speaker": "Westhaven VTS",
+     "accent": "british",
+     "gender": "female",
+     "text": "Baltic Star, say again the position. Over."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "I say again: five one degrees two three decimal four minutes North, zero zero one degrees four seven decimal two minutes West. Over."
+    },
+    {
+     "speaker": "Westhaven VTS",
+     "accent": "british",
+     "gender": "female",
+     "text": "Received: five one two three decimal four North, zero zero one four seven decimal two West. Question: what colour is the container, and is it drifting? Over."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Answer: red, twenty-foot, drifting slowly to the north-east. It is very difficult to see on radar. Over."
+    },
+    {
+     "speaker": "Westhaven VTS",
+     "accent": "british",
+     "gender": "female",
+     "text": "Thank you. We will broadcast a navigational warning to all ships. Request: keep a sharp lookout and report if you see more containers. Over."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "I will keep a sharp lookout and report. Correction: the container is forty-foot, not twenty-foot. Over."
+    },
+    {
+     "speaker": "Westhaven VTS",
+     "accent": "british",
+     "gender": "female",
+     "text": "Forty-foot container, received. Westhaven VTS out."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Вестхейвен VTS, я — «Балтик Стар». Приём.",
+     "ua": "Вестгейвен VTS, я — «Балтік Стар». Прийом.",
+     "pl": "Westhaven VTS, tu Baltic Star. Odbiór.",
+     "ro": "Westhaven VTS, aici Baltic Star. Recepție."
+    },
+    {
+     "ru": "«Балтик Стар», Вестхейвен VTS. Слушаю. Приём.",
+     "ua": "«Балтік Стар», Вестгейвен VTS. Слухаю. Прийом.",
+     "pl": "Baltic Star, Westhaven VTS. Słucham. Odbiór.",
+     "ro": "Baltic Star, Westhaven VTS. Vă ascult. Recepție."
+    },
+    {
+     "ru": "Предупреждение: вижу плавающий контейнер, частично затопленный. Место: 51°23,4′ северной, 001°47,2′ западной. Приём.",
+     "ua": "Попередження: бачу плавучий контейнер, частково затоплений. Місце: 51°23,4′ північної, 001°47,2′ західної. Прийом.",
+     "pl": "Ostrzeżenie: zauważyłem dryfujący kontener, częściowo zanurzony. Pozycja: 51°23,4′ N, 001°47,2′ W. Odbiór.",
+     "ro": "Avertisment: am observat un container plutitor, parțial scufundat. Poziția: 51°23,4′ N, 001°47,2′ W. Recepție."
+    },
+    {
+     "ru": "«Балтик Стар», повторите место. Приём.",
+     "ua": "«Балтік Стар», повторіть місце. Прийом.",
+     "pl": "Baltic Star, powtórz pozycję. Odbiór.",
+     "ro": "Baltic Star, repetați poziția. Recepție."
+    },
+    {
+     "ru": "Повторяю: 51°23,4′ северной, 001°47,2′ западной. Приём.",
+     "ua": "Повторюю: 51°23,4′ північної, 001°47,2′ західної. Прийом.",
+     "pl": "Powtarzam: 51°23,4′ N, 001°47,2′ W. Odbiór.",
+     "ro": "Repet: 51°23,4′ N, 001°47,2′ W. Recepție."
+    },
+    {
+     "ru": "Принято: 51°23,4′ северной, 001°47,2′ западной. Вопрос: какого цвета контейнер и дрейфует ли он? Приём.",
+     "ua": "Прийнято: 51°23,4′ північної, 001°47,2′ західної. Питання: якого кольору контейнер і чи дрейфує він? Прийом.",
+     "pl": "Odebrano: 51°23,4′ N, 001°47,2′ W. Pytanie: jakiego koloru jest kontener i czy dryfuje? Odbiór.",
+     "ro": "Recepționat: 51°23,4′ N, 001°47,2′ W. Întrebare: ce culoare are containerul și derivează? Recepție."
+    },
+    {
+     "ru": "Ответ: красный, двадцатифутовый, медленно дрейфует на северо-восток. На радаре его очень трудно увидеть. Приём.",
+     "ua": "Відповідь: червоний, двадцятифутовий, повільно дрейфує на північний схід. На радарі його дуже важко побачити. Прийом.",
+     "pl": "Odpowiedź: czerwony, dwudziestostopowy, powoli dryfuje na północny wschód. Bardzo trudno go zobaczyć na radarze. Odbiór.",
+     "ro": "Răspuns: roșu, de douăzeci de picioare, derivează încet spre nord-est. E foarte greu de văzut pe radar. Recepție."
+    },
+    {
+     "ru": "Спасибо. Мы передадим навигационное предупреждение всем судам. Просьба: усилить наблюдение и сообщить, если увидите ещё контейнеры. Приём.",
+     "ua": "Дякуємо. Ми передамо навігаційне попередження всім суднам. Прохання: посилити спостереження й повідомити, якщо побачите ще контейнери. Прийом.",
+     "pl": "Dziękujemy. Nadamy ostrzeżenie nawigacyjne do wszystkich statków. Prośba: prowadźcie uważną obserwację i zgłoście, jeśli zobaczycie więcej kontenerów. Odbiór.",
+     "ro": "Mulțumim. Vom transmite un avertisment de navigație tuturor navelor. Cerere: păstrați o veghe atentă și raportați dacă vedeți alte containere. Recepție."
+    },
+    {
+     "ru": "Усилю наблюдение и сообщу. Поправка: контейнер сорокафутовый, а не двадцатифутовый. Приём.",
+     "ua": "Посилю спостереження й повідомлю. Поправка: контейнер сорокафутовий, а не двадцятифутовий. Прийом.",
+     "pl": "Prowadzę uważną obserwację i zgłoszę. Poprawka: kontener jest czterdziestostopowy, nie dwudziestostopowy. Odbiór.",
+     "ro": "Păstrez veghea și raportez. Corectură: containerul e de patruzeci de picioare, nu de douăzeci. Recepție."
+    },
+    {
+     "ru": "Сорокафутовый контейнер, принято. Вестхейвен VTS, конец связи.",
+     "ua": "Сорокафутовий контейнер, прийнято. Вестгейвен VTS, кінець зв'язку.",
+     "pl": "Kontener czterdziestostopowy, odebrano. Westhaven VTS, koniec.",
+     "ro": "Container de patruzeci de picioare, recepționat. Westhaven VTS, terminat."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What has the ship sighted?",
+     "options": [
+      "A man overboard",
+      "An oil spill",
+      "A fishing net",
+      "A floating container, partly submerged"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"A floating container, partly submerged.\"",
+      "ru": "«Floating container, partly submerged» — частично затопленный контейнер.",
+      "ua": "«Floating container, partly submerged» — частково затоплений контейнер.",
+      "pl": "„Floating container, partly submerged” — częściowo zanurzony kontener.",
+      "ro": "„Floating container, partly submerged” — container parțial scufundat."
+     }
+    },
+    {
+     "q": "What is the latitude?",
+     "options": [
+      "51° 23.4′ N",
+      "51° 23.4′ S",
+      "51° 32.4′ N",
+      "15° 23.4′ N"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Five one degrees two three decimal four minutes North.\"",
+      "ru": "«Five one degrees two three decimal four North» — 51°23,4′ N.",
+      "ua": "«Five one degrees two three decimal four North» — 51°23,4′ N.",
+      "pl": "„Five one degrees two three decimal four North” — 51°23,4′ N.",
+      "ro": "„Five one degrees two three decimal four North” — 51°23,4′ N."
+     }
+    },
+    {
+     "q": "Why does the VTS ask the ship to say again?",
+     "options": [
+      "To get the position exactly right",
+      "The ship spoke too fast on purpose",
+      "VTS always asks twice",
+      "To test the radio"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "A wrong position in a warning would send ships to the wrong place.",
+      "ru": "Неверное место в предупреждении направит суда не туда.",
+      "ua": "Хибне місце в попередженні скерує судна не туди.",
+      "pl": "Błędna pozycja w ostrzeżeniu wyśle statki w złe miejsce.",
+      "ro": "O poziție greșită în avertisment ar trimite navele în alt loc."
+     }
+    },
+    {
+     "q": "Which way is the container drifting?",
+     "options": [
+      "Slowly to the north-east",
+      "To the west",
+      "Fast to the south",
+      "It is not drifting"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Drifting slowly to the north-east.\"",
+      "ru": "«Drifting slowly to the north-east» — на северо-восток.",
+      "ua": "«Drifting slowly to the north-east» — на північний схід.",
+      "pl": "„Drifting slowly to the north-east” — na północny wschód.",
+      "ro": "„Drifting slowly to the north-east” — spre nord-est."
+     }
+    },
+    {
+     "q": "What will the VTS do?",
+     "options": [
+      "Nothing",
+      "Broadcast a navigational warning",
+      "Close the port",
+      "Send a tug at once"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"We will broadcast a navigational warning to all ships.\"",
+      "ru": "«Broadcast a navigational warning» — передадут предупреждение.",
+      "ua": "«Broadcast a navigational warning» — передадуть попередження.",
+      "pl": "„Broadcast a navigational warning” — nadadzą ostrzeżenie.",
+      "ro": "„Broadcast a navigational warning” — vor transmite un avertisment."
+     }
+    },
+    {
+     "q": "What does the Second Officer correct?",
+     "options": [
+      "The size: forty-foot, not twenty-foot",
+      "The ship's name",
+      "The position",
+      "The colour"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Correction: forty-foot, not twenty-foot.\"",
+      "ru": "«Correction: forty-foot» — сорокафутовый.",
+      "ua": "«Correction: forty-foot» — сорокафутовий.",
+      "pl": "„Correction: forty-foot” — czterdziestostopowy.",
+      "ro": "„Correction: forty-foot” — de patruzeci de picioare."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "SMCP message markers",
+    "ru": "Маркеры сообщений ССМП",
+    "ua": "Маркери повідомлень ССМП",
+    "pl": "Znaczniki wiadomości SMCP",
+    "ro": "Marcajele de mesaj SMCP"
+   },
+   "body": {
+    "en": "In the SMCP a **message marker** comes first, so the listener knows what kind of message it is before the words arrive:\n• **Information**: we are at reporting point Alpha.\n• **Question**: what is your draught? — **Answer**: my draught is nine decimal eight metres.\n• **Request**: I require a pilot.\n• **Intention**: I will keep to the starboard side.\n• **Advice**: keep to the starboard side of the fairway.\n• **Warning**: floating container in position…\n• **Instruction**: report again at reporting point Bravo.\n\nInstruction comes from an authority and must be followed; advice leaves the decision to the ship.",
+    "ru": "В ССМП первым идёт **маркер сообщения** — слушатель понимает тип сообщения ещё до слов:\n• **Information**: we are at reporting point Alpha. — Информация: мы на точке Альфа.\n• **Question**: what is your draught? — **Answer**: my draught is nine decimal eight metres. — Вопрос: ваша осадка? Ответ: девять и восемь десятых метра.\n• **Request**: I require a pilot. — Просьба: мне нужен лоцман.\n• **Intention**: I will keep to the starboard side. — Намерение: буду держаться правой стороны.\n• **Advice**: keep to the starboard side of the fairway. — Рекомендация: держитесь правой стороны фарватера.\n• **Warning**: floating container in position… — Предупреждение: плавающий контейнер в точке…\n• **Instruction**: report again at reporting point Bravo. — Указание: доложите на точке Браво.\n\nУказание исходит от власти, и его выполняют; рекомендация оставляет решение за судном.",
+    "ua": "У ССМП першим іде **маркер повідомлення** — слухач розуміє тип повідомлення ще до слів:\n• **Information**: we are at reporting point Alpha. — Інформація: ми на точці Альфа.\n• **Question**: what is your draught? — **Answer**: my draught is nine decimal eight metres. — Питання: ваша осадка? Відповідь: дев'ять і вісім десятих метра.\n• **Request**: I require a pilot. — Прохання: мені потрібен лоцман.\n• **Intention**: I will keep to the starboard side. — Намір: триматимуся правого боку.\n• **Advice**: keep to the starboard side of the fairway. — Рекомендація: тримайтеся правого боку фарватеру.\n• **Warning**: floating container in position… — Попередження: плавучий контейнер у точці…\n• **Instruction**: report again at reporting point Bravo. — Вказівка: доповідайте на точці Браво.\n\nВказівка йде від влади, і її виконують; рекомендація лишає рішення за судном.",
+    "pl": "W SMCP najpierw pada **znacznik wiadomości** — słuchacz wie, jakiego rodzaju jest wiadomość, zanim usłyszy treść:\n• **Information**: we are at reporting point Alpha. — Informacja: jesteśmy w punkcie Alfa.\n• **Question**: what is your draught? — **Answer**: my draught is nine decimal eight metres. — Pytanie: jakie zanurzenie? Odpowiedź: dziewięć przecinek osiem metra.\n• **Request**: I require a pilot. — Prośba: potrzebuję pilota.\n• **Intention**: I will keep to the starboard side. — Zamiar: będę trzymać się prawej strony.\n• **Advice**: keep to the starboard side of the fairway. — Porada: trzymajcie się prawej strony toru.\n• **Warning**: floating container in position… — Ostrzeżenie: dryfujący kontener w pozycji…\n• **Instruction**: report again at reporting point Bravo. — Polecenie: zameldujcie się w punkcie Bravo.\n\nPolecenie pochodzi od władzy i trzeba je wykonać; porada zostawia decyzję statkowi.",
+    "ro": "În SMCP **marcajul de mesaj** vine primul, ca ascultătorul să știe tipul mesajului înainte de cuvinte:\n• **Information**: we are at reporting point Alpha. — Informație: suntem la punctul Alpha.\n• **Question**: what is your draught? — **Answer**: my draught is nine decimal eight metres. — Întrebare: ce pescaj aveți? Răspuns: nouă virgulă opt metri.\n• **Request**: I require a pilot. — Cerere: am nevoie de pilot.\n• **Intention**: I will keep to the starboard side. — Intenție: voi ține partea dreaptă.\n• **Advice**: keep to the starboard side of the fairway. — Sfat: țineți partea dreaptă a șenalului.\n• **Warning**: floating container in position… — Avertisment: container plutitor în poziția…\n• **Instruction**: report again at reporting point Bravo. — Instrucțiune: raportați la punctul Bravo.\n\nInstrucțiunea vine de la o autoritate și se execută; sfatul lasă decizia navei."
+   },
+   "examples": [
+    "Information: we are at reporting point Alpha.",
+    "Question: what is your maximum draught?",
+    "Request: I require a pilot.",
+    "Intention: I will keep to the starboard side.",
+    "Instruction: report again at reporting point Bravo."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Информация: мы на точке донесения Альфа.",
+     "ua": "Інформація: ми на точці донесення Альфа.",
+     "pl": "Informacja: jesteśmy w punkcie meldunkowym Alfa.",
+     "ro": "Informație: suntem la punctul de raportare Alpha."
+    },
+    {
+     "ru": "Вопрос: ваша максимальная осадка?",
+     "ua": "Питання: ваша максимальна осадка?",
+     "pl": "Pytanie: jakie jest wasze maksymalne zanurzenie?",
+     "ro": "Întrebare: care e pescajul maxim?"
+    },
+    {
+     "ru": "Просьба: мне нужен лоцман.",
+     "ua": "Прохання: мені потрібен лоцман.",
+     "pl": "Prośba: potrzebuję pilota.",
+     "ro": "Cerere: am nevoie de pilot."
+    },
+    {
+     "ru": "Намерение: буду держаться правой стороны.",
+     "ua": "Намір: триматимуся правого боку.",
+     "pl": "Zamiar: będę trzymać się prawej strony.",
+     "ro": "Intenție: voi ține partea dreaptă."
+    },
+    {
+     "ru": "Указание: снова доложите на точке Браво.",
+     "ua": "Вказівка: знову доповідайте на точці Браво.",
+     "pl": "Polecenie: zameldujcie się ponownie w punkcie Bravo.",
+     "ro": "Instrucțiune: raportați din nou la punctul Bravo."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Procedure words: say again, correction, stand by, over, out",
+     "ru": "Служебные слова: say again, correction, stand by, over, out",
+     "ua": "Службові слова: say again, correction, stand by, over, out",
+     "pl": "Słowa proceduralne: say again, correction, stand by, over, out",
+     "ro": "Cuvinte de procedură: say again, correction, stand by, over, out"
+    },
+    "body": {
+     "en": "A few fixed words keep a radio exchange clear:\n• **Say again** — please repeat (not \"repeat\"). Answer with **I say again**…\n• **Correction** — I made a mistake; the right version follows.\n• **Stand by** — wait, I will call you back; or: I am listening on this channel.\n• **Received** — I have heard and understood your message.\n• **Over** — I have finished; your turn to speak.\n• **Out** — the exchange is finished.\n\nThe SMCP prefers **Yes** and **No** to \"affirmative\" and \"negative\": \"**Yes**, I have a pilot on board.\" / \"**No**, I have no dangerous cargo.\" ",
+     "ru": "Несколько постоянных слов делают радиообмен понятным:\n• **Say again** — повторите (не «repeat»). Ответ — **I say again**… (повторяю…)\n• **Correction** — я ошибся; дальше правильный вариант.\n• **Stand by** — ждите, я вызову; или: я на связи на этом канале.\n• **Received** — ваше сообщение услышано и понято.\n• **Over** — я закончил, ваша очередь.\n• **Out** — связь окончена.\n\nССМП предпочитает **Yes** и **No** вместо «affirmative» и «negative»: «**Yes**, I have a pilot on board.» / «**No**, I have no dangerous cargo.» ",
+     "ua": "Кілька сталих слів роблять радіообмін зрозумілим:\n• **Say again** — повторіть (не «repeat»). Відповідь — **I say again**… (повторюю…)\n• **Correction** — я помилився; далі правильний варіант.\n• **Stand by** — чекайте, я викличу; або: я на зв'язку на цьому каналі.\n• **Received** — ваше повідомлення почуто й зрозуміло.\n• **Over** — я закінчив, ваша черга.\n• **Out** — зв'язок закінчено.\n\nССМП віддає перевагу **Yes** і **No** замість «affirmative» і «negative»: «**Yes**, I have a pilot on board.» / «**No**, I have no dangerous cargo.» ",
+     "pl": "Kilka stałych słów sprawia, że łączność jest jasna:\n• **Say again** — powtórz (nie „repeat”). Odpowiedź: **I say again**… (powtarzam…)\n• **Correction** — pomyliłem się; dalej poprawna wersja.\n• **Stand by** — czekaj, oddzwonię; albo: jestem na nasłuchu na tym kanale.\n• **Received** — wiadomość usłyszana i zrozumiana.\n• **Over** — skończyłem, twoja kolej.\n• **Out** — koniec rozmowy.\n\nSMCP woli **Yes** i **No** niż „affirmative” i „negative”: „**Yes**, I have a pilot on board.” / „**No**, I have no dangerous cargo.” ",
+     "ro": "Câteva cuvinte fixe țin schimbul radio clar:\n• **Say again** — repetați (nu „repeat”). Răspunsul: **I say again**… (repet…)\n• **Correction** — am greșit; urmează varianta corectă.\n• **Stand by** — așteptați, revin; sau: sunt în ascultare pe acest canal.\n• **Received** — am auzit și am înțeles mesajul.\n• **Over** — am terminat, e rândul tău.\n• **Out** — schimbul s-a încheiat.\n\nSMCP preferă **Yes** și **No** în loc de „affirmative” și „negative”: „**Yes**, I have a pilot on board.” / „**No**, I have no dangerous cargo.” "
+    },
+    "examples": [
+     "Say again the position. Over.",
+     "I say again: zero four five degrees.",
+     "Correction: forty-foot, not twenty-foot.",
+     "Stand by on channel one-four.",
+     "No, I have no dangerous cargo."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Повторите место. Приём.",
+      "ua": "Повторіть місце. Прийом.",
+      "pl": "Powtórz pozycję. Odbiór.",
+      "ro": "Repetați poziția. Recepție."
+     },
+     {
+      "ru": "Повторяю: ноль четыре пять градусов.",
+      "ua": "Повторюю: нуль чотири п'ять градусів.",
+      "pl": "Powtarzam: zero cztery pięć stopni.",
+      "ro": "Repet: zero patru cinci grade."
+     },
+     {
+      "ru": "Поправка: сорокафутовый, а не двадцатифутовый.",
+      "ua": "Поправка: сорокафутовий, а не двадцятифутовий.",
+      "pl": "Poprawka: czterdziestostopowy, nie dwudziestostopowy.",
+      "ro": "Corectură: de patruzeci de picioare, nu de douăzeci."
+     },
+     {
+      "ru": "Оставайтесь на связи на четырнадцатом канале.",
+      "ua": "Лишайтеся на зв'язку на чотирнадцятому каналі.",
+      "pl": "Pozostańcie na nasłuchu na kanale czternastym.",
+      "ro": "Rămâneți în ascultare pe canalul paisprezece."
+     },
+     {
+      "ru": "Нет, опасного груза у меня нет.",
+      "ua": "Ні, небезпечного вантажу в мене немає.",
+      "pl": "Nie, nie mam ładunku niebezpiecznego.",
+      "ro": "Nu, nu am marfă periculoasă."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "draught",
+    "options": [
+     "dropped",
+     "draught",
+     "drought",
+     "drawn"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Draught [drɑːft] sounds like \"draft\"; drought [draʊt] is a dry season.",
+     "ru": "Draught [drɑːft] звучит как «draft»; drought [draʊt] — засуха.",
+     "ua": "Draught [drɑːft] звучить як «draft»; drought [draʊt] — посуха.",
+     "pl": "Draught [drɑːft] brzmi jak „draft”; drought [draʊt] to susza.",
+     "ro": "Draught [drɑːft] sună ca „draft”; drought [draʊt] e secetă."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Course zero four five degrees.",
+    "options": [
+     "045°",
+     "450°",
+     "054°",
+     "405°"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "ETA one five three zero UTC.",
+    "options": [
+     "15:30 UTC",
+     "05:30 UTC",
+     "13:50 UTC",
+     "15:03 UTC"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Nine decimal eight metres.",
+    "options": [
+     "98 m",
+     "9.8 m",
+     "9.08 m",
+     "8.9 m"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "call sign",
+      "tr": {
+       "en": "the ship's radio name made of letters and numbers",
+       "ru": "позывной",
+       "ua": "позивний",
+       "pl": "sygnał wywoławczy",
+       "ro": "indicativ de apel"
+      }
+     },
+     {
+      "en": "reporting point",
+      "tr": {
+       "en": "a place on the chart where a ship must report",
+       "ru": "точка донесения",
+       "ua": "точка донесення",
+       "pl": "punkt meldunkowy",
+       "ro": "punct de raportare"
+      }
+     },
+     {
+      "en": "draught",
+      "tr": {
+       "en": "how deep the ship is in the water",
+       "ru": "осадка",
+       "ua": "осадка",
+       "pl": "zanurzenie",
+       "ro": "pescaj"
+      }
+     },
+     {
+      "en": "fairway",
+      "tr": {
+       "en": "the safe channel ships follow into port",
+       "ru": "фарватер",
+       "ua": "фарватер",
+       "pl": "tor wodny",
+       "ro": "șenal navigabil"
+      }
+     },
+     {
+      "en": "traffic",
+      "tr": {
+       "en": "the other ships moving in the area",
+       "ru": "движение (суда в районе)",
+       "ua": "рух (судна в районі)",
+       "pl": "ruch statków",
+       "ro": "trafic"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "instruction",
+      "tr": {
+       "en": "an order from an authority, e.g. VTS (SMCP marker)",
+       "ru": "указание (маркер ССМП)",
+       "ua": "вказівка (маркер ССМП)",
+       "pl": "polecenie (znacznik SMCP)",
+       "ro": "instrucțiune (marcaj SMCP)"
+      }
+     },
+     {
+      "en": "advice",
+      "tr": {
+       "en": "a recommendation — the decision stays with the ship",
+       "ru": "совет, рекомендация (маркер ССМП)",
+       "ua": "порада, рекомендація (маркер ССМП)",
+       "pl": "porada, zalecenie (znacznik SMCP)",
+       "ro": "sfat, recomandare (marcaj SMCP)"
+      }
+     },
+     {
+      "en": "warning",
+      "tr": {
+       "en": "information about a danger (SMCP marker)",
+       "ru": "предупреждение (маркер ССМП)",
+       "ua": "попередження (маркер ССМП)",
+       "pl": "ostrzeżenie (znacznik SMCP)",
+       "ro": "avertisment (marcaj SMCP)"
+      }
+     },
+     {
+      "en": "intention",
+      "tr": {
+       "en": "what you are going to do (SMCP marker)",
+       "ru": "намерение (маркер ССМП)",
+       "ua": "намір (маркер ССМП)",
+       "pl": "zamiar (znacznik SMCP)",
+       "ro": "intenție (marcaj SMCP)"
+      }
+     },
+     {
+      "en": "correction",
+      "tr": {
+       "en": "the word before you correct a mistake",
+       "ru": "исправление (поправка)",
+       "ua": "виправлення (поправка)",
+       "pl": "poprawka",
+       "ro": "corectură"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "channel",
+    "answer": "channel"
+   },
+   {
+    "type": "type",
+    "say": "Say again. Over.",
+    "answer": "say again over"
+   },
+   {
+    "type": "type",
+    "say": "Request: I require a pilot.",
+    "answer": "request i require a pilot"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell the VTS what you are going to do",
+     "ru": "Сообщите VTS, что вы собираетесь сделать",
+     "ua": "Повідомте VTS, що ви збираєтеся зробити",
+     "pl": "Powiedz VTS, co zamierzasz zrobić",
+     "ro": "Spune-i VTS-ului ce urmează să faci"
+    },
+    "options": [
+     "Maybe we go right side.",
+     "Intention: I will keep to the starboard side of the fairway.",
+     "Advice: we keep right.",
+     "Instruction: keep to the starboard side."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Your own plan: Intention + I will.",
+     "ru": "Свой план — Intention + I will.",
+     "ua": "Свій план — Intention + I will.",
+     "pl": "Własny plan: Intention + I will.",
+     "ro": "Planul tău: Intention + I will."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "You didn't hear the position",
+     "ru": "Вы не расслышали координаты",
+     "ua": "Ви не розчули координати",
+     "pl": "Nie usłyszałeś pozycji",
+     "ro": "N-ai auzit poziția"
+    },
+    "options": [
+     "Say again the position. Over.",
+     "What? Over.",
+     "Again again.",
+     "Repeat position please."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "SMCP: say again, not repeat.",
+     "ru": "ССМП: say again, а не repeat.",
+     "ua": "ССМП: say again, а не repeat.",
+     "pl": "SMCP: say again, nie repeat.",
+     "ro": "SMCP: say again, nu repeat."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report a hazard to navigation",
+     "ru": "Сообщите об опасности для мореплавания",
+     "ua": "Повідомте про небезпеку для мореплавства",
+     "pl": "Zgłoś zagrożenie dla żeglugi",
+     "ro": "Raportează un pericol pentru navigație"
+    },
+    "options": [
+     "Warning: floating container in position five one degrees two three minutes North.",
+     "Advice: look for container.",
+     "Information: something red.",
+     "Container is there somewhere."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Warning + what + exact position.",
+     "ru": "Warning + что + точное место.",
+     "ua": "Warning + що + точне місце.",
+     "pl": "Warning + co + dokładna pozycja.",
+     "ro": "Warning + ce + poziția exactă."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "___: report again at reporting point Bravo.",
+    "options": [
+     "Instruction",
+     "Intention",
+     "Question",
+     "Answer"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "An order from the VTS.",
+     "ru": "Указание от VTS.",
+     "ua": "Вказівка від VTS.",
+     "pl": "Polecenie od VTS.",
+     "ro": "Un ordin de la VTS."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "___: what is your maximum draught?",
+    "options": [
+     "Question",
+     "Answer",
+     "Warning",
+     "Advice"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Asking: Question.",
+     "ru": "Спрашиваете — Question.",
+     "ua": "Питаєте — Question.",
+     "pl": "Pytasz — Question.",
+     "ro": "Întrebi — Question."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Channel ___ is for DSC only, never for voice.",
+    "options": [
+     "6",
+     "70",
+     "14",
+     "16"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Channel 70: DSC.",
+     "ru": "70-й — ЦИВ.",
+     "ua": "70-й — ЦВВ.",
+     "pl": "Kanał 70: DSC.",
+     "ro": "Canalul 70: DSC."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "I made a mistake. ___: forty-foot, not twenty-foot.",
+    "options": [
+     "Repeat",
+     "Correction",
+     "Over",
+     "Out"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Correction, then the right version.",
+     "ru": "Correction, затем правильный вариант.",
+     "ua": "Correction, потім правильний варіант.",
+     "pl": "Correction, potem poprawna wersja.",
+     "ro": "Correction, apoi varianta corectă."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "\"___\" means the exchange is finished.",
+    "options": [
+     "Stand by",
+     "Out",
+     "Received",
+     "Over"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Out — finished. Over — your turn.",
+     "ru": "Out — конец; Over — ваша очередь.",
+     "ua": "Out — кінець; Over — ваша черга.",
+     "pl": "Out — koniec; Over — twoja kolej.",
+     "ro": "Out — terminat; Over — rândul tău."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "I will keep",
+     "intention",
+     "to the starboard side"
+    ],
+    "answer": "intention i will keep to the starboard side",
+    "hint": {
+     "en": "Intention: I will keep to the starboard side.",
+     "ru": "Намерение: буду держаться правой стороны.",
+     "ua": "Намір: триматимуся правого боку.",
+     "pl": "Zamiar: będę trzymać się prawej strony.",
+     "ro": "Intenție: voi ține partea dreaptă."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the position",
+     "again",
+     "say"
+    ],
+    "answer": "say again the position",
+    "hint": {
+     "en": "Say again the position.",
+     "ru": "Повторите место.",
+     "ua": "Повторіть місце.",
+     "pl": "Powtórz pozycję.",
+     "ro": "Repetați poziția."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "no",
+     "I have",
+     "dangerous cargo",
+     "no"
+    ],
+    "answer": "no i have no dangerous cargo",
+    "hint": {
+     "en": "No, I have no dangerous cargo.",
+     "ru": "Нет, опасного груза нет.",
+     "ua": "Ні, небезпечного вантажу немає.",
+     "pl": "Nie, nie mam ładunku niebezpiecznego.",
+     "ro": "Nu, nu am marfă periculoasă."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Channel 16 is used for:",
+    "options": [
+     "DSC only",
+     "long conversations with the agent",
+     "distress, urgency, safety and calling",
+     "music"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Move to a working channel after the call.",
+     "ru": "После вызова — на рабочий канал.",
+     "ua": "Після виклику — на робочий канал.",
+     "pl": "Po wywołaniu — na kanał roboczy.",
+     "ro": "După apel — pe un canal de lucru."
+    }
+   },
+   {
+    "q": "The IMO SMCP were adopted by:",
+    "options": [
+     "MARPOL Annex VI",
+     "resolution A.918(22)",
+     "the ISM Code",
+     "the MLC"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "IMO resolution A.918(22).",
+     "ru": "Резолюция ИМО A.918(22).",
+     "ua": "Резолюція ІМО A.918(22).",
+     "pl": "Rezolucja IMO A.918(22).",
+     "ro": "Rezoluția IMO A.918(22)."
+    }
+   },
+   {
+    "q": "Which SOLAS regulation deals with VTS?",
+    "options": [
+     "Chapter III, regulation 19",
+     "Chapter I",
+     "Chapter II-2, regulation 10",
+     "Chapter V, regulation 12"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "SOLAS V/12: vessel traffic services.",
+     "ru": "СОЛАС V/12: службы управления движением.",
+     "ua": "СОЛАС V/12: служби управління рухом.",
+     "pl": "SOLAS V/12: służby VTS.",
+     "ro": "SOLAS V/12: serviciile VTS."
+    }
+   },
+   {
+    "q": "When a VTS gives traffic information, who is responsible for the ship's navigation?",
+    "options": [
+     "The VTS operator",
+     "The Master",
+     "The pilot station",
+     "The port authority"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The Master stays responsible.",
+     "ru": "Ответственность остаётся на Master.",
+     "ua": "Відповідальність лишається на Master.",
+     "pl": "Odpowiedzialność pozostaje przy Masterze.",
+     "ro": "Master-ul rămâne responsabil."
+    }
+   },
+   {
+    "q": "\"Advice\" from a VTS means:",
+    "options": [
+     "a recommendation; the decision stays with the ship",
+     "a weather forecast",
+     "a question",
+     "an order that must be followed"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Instruction is the order; advice is a recommendation.",
+     "ru": "Instruction — указание; advice — рекомендация.",
+     "ua": "Instruction — вказівка; advice — рекомендація.",
+     "pl": "Instruction — polecenie; advice — zalecenie.",
+     "ro": "Instruction — ordin; advice — recomandare."
+    }
+   },
+   {
+    "q": "Sécurité, said three times, announces:",
+    "options": [
+     "a navigational or weather warning",
+     "distress",
+     "the end of a call",
+     "urgency"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Safety signal.",
+     "ru": "Сигнал безопасности.",
+     "ua": "Сигнал безпеки.",
+     "pl": "Sygnał bezpieczeństwa.",
+     "ro": "Semnalul de siguranță."
+    }
+   },
+   {
+    "q": "SOLAS V/31 requires the Master to report:",
+    "options": [
+     "fuel prices",
+     "dangers to navigation such as a dangerous derelict",
+     "crew birthdays",
+     "every meal"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Danger messages: derelicts, ice, tropical storms.",
+     "ru": "Сообщения об опасности: дрейфующие объекты, лёд, тропические штормы.",
+     "ua": "Повідомлення про небезпеку: дрейфуючі об'єкти, лід, тропічні шторми.",
+     "pl": "Meldunki o zagrożeniach: wraki, lód, sztormy tropikalne.",
+     "ro": "Mesaje de pericol: epave, gheață, furtuni tropicale."
+    }
+   },
+   {
+    "q": "In the SMCP, to ask for a repetition you say:",
+    "options": [
+     "Repeat",
+     "Say again",
+     "Again please",
+     "Pardon me"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Say again.",
+     "ru": "Say again.",
+     "ua": "Say again.",
+     "pl": "Say again.",
+     "ro": "Say again."
+    }
+   },
+   {
+    "q": "\"Over and out\" is:",
+    "options": [
+     "wrong — over and out mean opposite things",
+     "used in distress",
+     "the correct ending",
+     "used only by VTS"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Over = your turn; out = finished.",
+     "ru": "Over — ваша очередь; out — конец.",
+     "ua": "Over — ваша черга; out — кінець.",
+     "pl": "Over — twoja kolej; out — koniec.",
+     "ro": "Over — rândul tău; out — terminat."
+    }
+   },
+   {
+    "q": "9.8 is said:",
+    "options": [
+     "nine and eight",
+     "nine comma eight",
+     "ninety-eight",
+     "nine decimal eight"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "SMCP: decimal.",
+     "ru": "ССМП: decimal.",
+     "ua": "ССМП: decimal.",
+     "pl": "SMCP: decimal.",
+     "ro": "SMCP: decimal."
+    }
+   },
+   {
+    "q": "Why use low power (1 W) in port?",
+    "options": [
+     "It is required for DSC",
+     "To save fuel",
+     "Because it is louder",
+     "Not to block stations far away"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Short range is enough nearby.",
+     "ru": "Для близкой связи хватает малой мощности.",
+     "ua": "Для близького зв'язку досить малої потужності.",
+     "pl": "Na krótki dystans wystarczy mała moc.",
+     "ro": "Pentru distanțe mici ajunge puterea redusă."
+    }
+   },
+   {
+    "q": "___: I will keep to the starboard side.",
+    "options": [
+     "Answer",
+     "Intention",
+     "Instruction",
+     "Warning"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Your plan: Intention.",
+     "ru": "Свой план — Intention.",
+     "ua": "Свій план — Intention.",
+     "pl": "Własny plan — Intention.",
+     "ro": "Planul tău — Intention."
+    }
+   },
+   {
+    "q": "Are you carrying dangerous cargo? — ___",
+    "options": [
+     "I don't say.",
+     "Nothing, over and out.",
+     "Answer: no dangerous cargo.",
+     "Negative maybe."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Answer + a clear statement.",
+     "ru": "Answer + чёткое утверждение.",
+     "ua": "Answer + чітке твердження.",
+     "pl": "Answer + jasne stwierdzenie.",
+     "ro": "Answer + o afirmație clară."
+    }
+   },
+   {
+    "q": "Why read back a position you receive?",
+    "options": [
+     "VTS requires singing",
+     "Because it is polite",
+     "So a mistake is caught at once",
+     "To fill airtime"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Read-back catches errors.",
+     "ru": "Повтор ловит ошибки.",
+     "ua": "Повтор ловить помилки.",
+     "pl": "Powtórzenie wyłapuje błędy.",
+     "ro": "Repetarea prinde greșelile."
+    }
+   },
+   {
+    "q": "An agreement made on VHF:",
+    "options": [
+     "does not replace the COLREGs",
+     "is never logged",
+     "is a legal contract",
+     "overrides the COLREGs"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "The rules still apply.",
+     "ru": "Правила по-прежнему действуют.",
+     "ua": "Правила й далі діють.",
+     "pl": "Przepisy nadal obowiązują.",
+     "ro": "Regulile se aplică în continuare."
+    }
+   }
+  ]
+ }
+}

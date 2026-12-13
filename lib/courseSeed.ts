@@ -17,6 +17,10 @@ import drills from "@/content/course/drills.json";
 import permitsPpe from "@/content/course/permits-ppe.json";
 import lifeOnBoard from "@/content/course/life-on-board.json";
 import pscInspection from "@/content/course/psc-inspection.json";
+import deckMaintenance from "@/content/course/deck-maintenance.json";
+import vhfReporting from "@/content/course/vhf-reporting.json";
+import bunkering from "@/content/course/bunkering.json";
+import erHandover from "@/content/course/er-handover.json";
 
 // Lessons kept in the repository (content/course/<slug>.json), written in a
 // Claude Code session. "Загрузить уроки из репозитория" on /admin/english-course
@@ -49,6 +53,10 @@ export const COURSE_SEED: SeedLesson[] = [
   permitsPpe as unknown as SeedLesson,
   lifeOnBoard as unknown as SeedLesson,
   pscInspection as unknown as SeedLesson,
+  deckMaintenance as unknown as SeedLesson,
+  vhfReporting as unknown as SeedLesson,
+  bunkering as unknown as SeedLesson,
+  erHandover as unknown as SeedLesson,
 ];
 
 /** What an audio key reads, so an edited sentence loses its old recording. */
