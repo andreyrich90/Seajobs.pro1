@@ -25,6 +25,10 @@ import cargoHatches from "@/content/course/cargo-hatches.json";
 import colregVhf from "@/content/course/colreg-vhf.json";
 import workshopTools from "@/content/course/workshop-tools.json";
 import blackout from "@/content/course/blackout.json";
+import cargoTerminal from "@/content/course/cargo-terminal.json";
+import weatherWarnings from "@/content/course/weather-warnings.json";
+import hotWork from "@/content/course/hot-work.json";
+import maintenanceSpares from "@/content/course/maintenance-spares.json";
 
 // Lessons kept in the repository (content/course/<slug>.json), written in a
 // Claude Code session. "Загрузить уроки из репозитория" on /admin/english-course
@@ -65,6 +69,10 @@ export const COURSE_SEED: SeedLesson[] = [
   colregVhf as unknown as SeedLesson,
   workshopTools as unknown as SeedLesson,
   blackout as unknown as SeedLesson,
+  cargoTerminal as unknown as SeedLesson,
+  weatherWarnings as unknown as SeedLesson,
+  hotWork as unknown as SeedLesson,
+  maintenanceSpares as unknown as SeedLesson,
 ];
 
 /**

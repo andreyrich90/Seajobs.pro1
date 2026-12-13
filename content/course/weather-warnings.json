@@ -1,0 +1,2130 @@
+{
+ "slug": "weather-warnings",
+ "module": 26,
+ "position": 1,
+ "free": false,
+ "track": "deck",
+ "audience": "officers",
+ "title": {
+  "en": "Weather reports and navigational warnings",
+  "ru": "Прогнозы погоды и навигационные предупреждения",
+  "ua": "Прогнози погоди та навігаційні попередження",
+  "pl": "Prognozy pogody i ostrzeżenia nawigacyjne",
+  "ro": "Prognoze meteo și avertismente de navigație"
+ },
+ "summary": {
+  "en": "A NAVTEX gale warning reported to the Master and a heavy weather briefing: how MSI reaches the ship, reading a forecast, plotting warnings, tropical cyclones, preparing for heavy weather and SOLAS V/31 danger messages.",
+  "ru": "Доклад капитану о штормовом предупреждении NAVTEX и инструктаж перед штормом: как ИБМ попадает на судно, как читать прогноз, нанесение предупреждений, тропические циклоны, подготовка к шторму и сообщения об опасности по СОЛАС V/31.",
+  "ua": "Доповідь капітану про штормове попередження NAVTEX та інструктаж перед штормом: як інформація з безпеки потрапляє на судно, як читати прогноз, нанесення попереджень, тропічні циклони, підготовка до шторму й повідомлення про небезпеку за СОЛАС V/31.",
+  "pl": "Meldunek kapitanowi o ostrzeżeniu sztormowym z NAVTEX i odprawa przed sztormem: jak MSI dociera na statek, czytanie prognozy, nanoszenie ostrzeżeń, cyklony tropikalne, przygotowanie na ciężką pogodę i komunikaty wg SOLAS V/31.",
+  "ro": "Raportarea către comandant a unui avertisment de furtună NAVTEX și ședința dinaintea furtunii: cum ajung MSI la navă, citirea prognozei, trecerea avertismentelor pe hartă, ciclonii tropicali, pregătirea pentru vreme rea și mesajele de pericol SOLAS V/31."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for weather and warnings: forecast, gale, Beaufort scale, sea state, swell, visibility, barometer, veer, backing, imminent, NAVTEX, adrift, off station, unlit, lifeline…",
+    "know how MSI reaches the ship (NAVTEX, SafetyNET, NAVAREAs), how to read a marine forecast, what to do with navigational warnings, signs of a tropical cyclone, heavy weather preparations and SOLAS V/31 danger messages",
+    "follow a NAVTEX gale warning reported to the Master and a heavy weather briefing by ear",
+    "use the forecast words — increasing, veering, becoming, occasionally, imminent — and say how sure you are"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз о погоде и предупреждениях: forecast, gale, Beaufort scale, sea state, swell, visibility, barometer, veer, backing, imminent, NAVTEX, adrift, off station, unlit, lifeline…",
+    "узнаете, как ИБМ попадает на судно (NAVTEX, SafetyNET, районы NAVAREA), как читать морской прогноз, что делать с навигационными предупреждениями, признаки тропического циклона, подготовку к шторму и сообщения об опасности по СОЛАС V/31",
+    "поймёте на слух доклад капитану о штормовом предупреждении NAVTEX и инструктаж по подготовке к шторму",
+    "научитесь словам прогноза — increasing, veering, becoming, occasionally, imminent — и скажете, насколько вы уверены"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз про погоду й попередження: forecast, gale, Beaufort scale, sea state, swell, visibility, barometer, veer, backing, imminent, NAVTEX, adrift, off station, unlit, lifeline…",
+    "дізнаєтеся, як інформація з безпеки потрапляє на судно (NAVTEX, SafetyNET, райони NAVAREA), як читати морський прогноз, що робити з навігаційними попередженнями, ознаки тропічного циклону, підготовку до шторму й повідомлення про небезпеку за СОЛАС V/31",
+    "зрозумієте на слух доповідь капітану про штормове попередження NAVTEX та інструктаж із підготовки до шторму",
+    "навчитеся словам прогнозу — increasing, veering, becoming, occasionally, imminent — і скажете, наскільки ви впевнені"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów o pogodzie i ostrzeżeniach: forecast, gale, Beaufort scale, sea state, swell, visibility, barometer, veer, backing, imminent, NAVTEX, adrift, off station, unlit, lifeline…",
+    "dowiesz się, jak MSI dociera na statek (NAVTEX, SafetyNET, NAVAREA), jak czytać prognozę morską, co robić z ostrzeżeniami nawigacyjnymi, jakie są oznaki cyklonu tropikalnego, jak przygotować się na ciężką pogodę i czym są komunikaty wg SOLAS V/31",
+    "zrozumiesz ze słuchu meldunek kapitanowi o ostrzeżeniu sztormowym z NAVTEX i odprawę przed sztormem",
+    "nauczysz się słów prognozy — increasing, veering, becoming, occasionally, imminent — i powiesz, jak bardzo jesteś pewien"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii despre vreme și avertismente: forecast, gale, Beaufort scale, sea state, swell, visibility, barometer, veer, backing, imminent, NAVTEX, adrift, off station, unlit, lifeline…",
+    "aflați cum ajung MSI la navă (NAVTEX, SafetyNET, NAVAREA), cum citiți o prognoză maritimă, ce faceți cu avertismentele de navigație, semnele unui ciclon tropical, pregătirea pentru vreme rea și mesajele de pericol după SOLAS V/31",
+    "înțelegeți după ureche raportarea către comandant a unui avertisment de furtună NAVTEX și o ședință de pregătire pentru furtună",
+    "folosiți cuvintele prognozei — increasing, veering, becoming, occasionally, imminent — și spuneți cât de siguri sunteți"
+   ]
+  },
+  "words": [
+   {
+    "w": "forecast",
+    "ipa": "/ˈfɔːkɑːst/",
+    "cyr": "фо́:ка:ст",
+    "tr": {
+     "en": "what the weather is expected to be",
+     "ru": "прогноз",
+     "ua": "прогноз",
+     "pl": "prognoza",
+     "ro": "prognoză"
+    },
+    "ex": "The forecast for our area is bad.",
+    "exTr": {
+     "ru": "Прогноз по нашему району плохой.",
+     "ua": "Прогноз для нашого району поганий.",
+     "pl": "Prognoza dla naszego rejonu jest zła.",
+     "ro": "Prognoza pentru zona noastră e proastă."
+    },
+    "forms": [
+     "forecast",
+     "forecasts"
+    ]
+   },
+   {
+    "w": "gale",
+    "ipa": "/ɡeɪl/",
+    "cyr": "гэйл",
+    "tr": {
+     "en": "a very strong wind, Beaufort force 8 (34–40 knots)",
+     "ru": "шторм (ветер 8 баллов)",
+     "ua": "шторм (вітер 8 балів)",
+     "pl": "sztorm (wiatr 8°B)",
+     "ro": "furtună (vânt de forța 8)"
+    },
+    "ex": "We have a gale warning on NAVTEX.",
+    "exTr": {
+     "ru": "По NAVTEX штормовое предупреждение.",
+     "ua": "За NAVTEX штормове попередження.",
+     "pl": "Mamy ostrzeżenie sztormowe na NAVTEX.",
+     "ro": "Avem avertisment de furtună pe NAVTEX."
+    },
+    "forms": [
+     "gale",
+     "gales"
+    ]
+   },
+   {
+    "w": "Beaufort scale",
+    "ipa": "/ˈbəʊfət skeɪl/",
+    "cyr": "бо́уфэт скэйл",
+    "tr": {
+     "en": "the scale of wind force from 0 to 12",
+     "ru": "шкала Бофорта",
+     "ua": "шкала Бофорта",
+     "pl": "skala Beauforta",
+     "ro": "scara Beaufort"
+    },
+    "ex": "Force nine on the Beaufort scale is a severe gale.",
+    "exTr": {
+     "ru": "Девять баллов по шкале Бофорта — сильный шторм.",
+     "ua": "Дев'ять балів за шкалою Бофорта — сильний шторм.",
+     "pl": "Dziewięć w skali Beauforta to silny sztorm.",
+     "ro": "Forța nouă pe scara Beaufort e furtună puternică."
+    },
+    "forms": [
+     "beaufort",
+     "scale"
+    ]
+   },
+   {
+    "w": "sea state",
+    "ipa": "/ˈsiː steɪt/",
+    "cyr": "си: стэйт",
+    "tr": {
+     "en": "how rough the sea is",
+     "ru": "состояние моря (волнение)",
+     "ua": "стан моря (хвилювання)",
+     "pl": "stan morza",
+     "ro": "starea mării"
+    },
+    "ex": "Sea state rough, becoming very rough.",
+    "exTr": {
+     "ru": "Волнение сильное, усиливается до очень сильного.",
+     "ua": "Хвилювання сильне, посилюється до дуже сильного.",
+     "pl": "Stan morza wzburzone, przechodzące w bardzo wzburzone.",
+     "ro": "Starea mării agitată, devenind foarte agitată."
+    },
+    "forms": [
+     "sea",
+     "state"
+    ]
+   },
+   {
+    "w": "swell",
+    "ipa": "/swel/",
+    "cyr": "свэл",
+    "tr": {
+     "en": "long waves from a storm far away",
+     "ru": "зыбь",
+     "ua": "брижі (мертва хвиля)",
+     "pl": "martwa fala",
+     "ro": "hulă"
+    },
+    "ex": "A long swell can come before a storm.",
+    "exTr": {
+     "ru": "Длинная зыбь может прийти раньше шторма.",
+     "ua": "Довга мертва хвиля може прийти раніше за шторм.",
+     "pl": "Długa martwa fala może przyjść przed sztormem.",
+     "ro": "O hulă lungă poate veni înaintea furtunii."
+    },
+    "forms": [
+     "swell"
+    ]
+   },
+   {
+    "w": "visibility",
+    "ipa": "/ˌvɪzəˈbɪləti/",
+    "cyr": "визэби́лэти",
+    "tr": {
+     "en": "how far you can see",
+     "ru": "видимость",
+     "ua": "видимість",
+     "pl": "widzialność",
+     "ro": "vizibilitate"
+    },
+    "ex": "Visibility moderate, occasionally poor.",
+    "exTr": {
+     "ru": "Видимость умеренная, временами плохая.",
+     "ua": "Видимість помірна, часом погана.",
+     "pl": "Widzialność umiarkowana, okresami słaba.",
+     "ro": "Vizibilitate moderată, ocazional slabă."
+    },
+    "forms": [
+     "visibility"
+    ]
+   },
+   {
+    "w": "barometer",
+    "ipa": "/bəˈrɒmɪtə/",
+    "cyr": "бэро́митэ",
+    "tr": {
+     "en": "the instrument that shows air pressure, in hectopascals",
+     "ru": "барометр",
+     "ua": "барометр",
+     "pl": "barometr",
+     "ro": "barometru"
+    },
+    "ex": "The barometer is falling fast.",
+    "exTr": {
+     "ru": "Барометр быстро падает.",
+     "ua": "Барометр швидко падає.",
+     "pl": "Barometr szybko spada.",
+     "ro": "Barometrul scade repede."
+    },
+    "forms": [
+     "barometer",
+     "hectopascals",
+     "pressure"
+    ]
+   },
+   {
+    "w": "veer",
+    "ipa": "/vɪə/",
+    "cyr": "виэ",
+    "tr": {
+     "en": "(of wind) to change direction clockwise",
+     "ru": "поворачивать по часовой стрелке (о ветре)",
+     "ua": "повертати за годинниковою стрілкою (про вітер)",
+     "pl": "skręcać w prawo (o wietrze)",
+     "ro": "a se roti în sensul acelor de ceasornic (vântul)"
+    },
+    "ex": "Veering northwest later.",
+    "exTr": {
+     "ru": "Позже поворачивает на северо-запад.",
+     "ua": "Пізніше повертає на північний захід.",
+     "pl": "Później skręcający na północny zachód.",
+     "ro": "Rotindu-se mai târziu spre nord-vest."
+    },
+    "forms": [
+     "veer",
+     "veering",
+     "veers"
+    ]
+   },
+   {
+    "w": "backing",
+    "ipa": "/ˈbækɪŋ/",
+    "cyr": "бэ́кин",
+    "tr": {
+     "en": "(of wind) changing direction anticlockwise",
+     "ru": "поворачивая против часовой стрелки (о ветре)",
+     "ua": "повертаючи проти годинникової стрілки (про вітер)",
+     "pl": "skręcający w lewo (o wietrze)",
+     "ro": "rotindu-se invers acelor de ceasornic (vântul)"
+    },
+    "ex": "Southerly six, backing southeast.",
+    "exTr": {
+     "ru": "Южный шесть, поворачивает на юго-восток.",
+     "ua": "Південний шість, повертає на південний схід.",
+     "pl": "Południowy sześć, skręcający na południowy wschód.",
+     "ro": "Sudic șase, rotindu-se spre sud-est."
+    },
+    "forms": [
+     "backing"
+    ]
+   },
+   {
+    "w": "imminent",
+    "ipa": "/ˈɪmɪnənt/",
+    "cyr": "и́минэнт",
+    "tr": {
+     "en": "in a forecast: expected within 6 hours",
+     "ru": "ожидается в ближайшие 6 часов",
+     "ua": "очікується найближчими 6 годинами",
+     "pl": "w ciągu 6 godzin",
+     "ro": "în următoarele 6 ore"
+    },
+    "ex": "Gale eight imminent.",
+    "exTr": {
+     "ru": "Шторм восемь баллов ожидается в ближайшие часы.",
+     "ua": "Шторм вісім балів очікується найближчими годинами.",
+     "pl": "Sztorm 8°B w ciągu sześciu godzin.",
+     "ro": "Furtună de forța opt în următoarele ore."
+    },
+    "forms": [
+     "imminent"
+    ]
+   },
+   {
+    "w": "NAVTEX",
+    "ipa": "/ˈnævteks/",
+    "cyr": "нэ́втэкс",
+    "tr": {
+     "en": "the radio system that prints weather and navigational warnings on board",
+     "ru": "NAVTEX",
+     "ua": "NAVTEX",
+     "pl": "NAVTEX",
+     "ro": "NAVTEX"
+    },
+    "ex": "Check the NAVTEX every watch.",
+    "exTr": {
+     "ru": "Проверяйте NAVTEX каждую вахту.",
+     "ua": "Перевіряйте NAVTEX щовахти.",
+     "pl": "Sprawdzaj NAVTEX na każdej wachcie.",
+     "ro": "Verifică NAVTEX-ul în fiecare cart."
+    },
+    "forms": [
+     "navtex"
+    ]
+   },
+   {
+    "w": "navigational warning",
+    "ipa": "/ˌnævɪˈɡeɪʃnl ˈwɔːnɪŋ/",
+    "cyr": "нэвигэ́йшнл во́:нин",
+    "tr": {
+     "en": "a message about a danger to navigation",
+     "ru": "навигационное предупреждение",
+     "ua": "навігаційне попередження",
+     "pl": "ostrzeżenie nawigacyjne",
+     "ro": "avertisment de navigație"
+    },
+    "ex": "Plot the navigational warning on the chart.",
+    "exTr": {
+     "ru": "Нанесите навигационное предупреждение на карту.",
+     "ua": "Нанесіть навігаційне попередження на карту.",
+     "pl": "Nanieś ostrzeżenie nawigacyjne na mapę.",
+     "ro": "Trece avertismentul de navigație pe hartă."
+    },
+    "forms": [
+     "navigational",
+     "warning",
+     "warnings"
+    ]
+   },
+   {
+    "w": "adrift",
+    "ipa": "/əˈdrɪft/",
+    "cyr": "эдри́фт",
+    "tr": {
+     "en": "floating free, not held in place",
+     "ru": "дрейфующий, сорванный",
+     "ua": "що дрейфує, зірваний",
+     "pl": "dryfujący, zerwany",
+     "ro": "în derivă"
+    },
+    "ex": "A buoy is adrift.",
+    "exTr": {
+     "ru": "Буй сорван и дрейфует.",
+     "ua": "Буй зірвано, він дрейфує.",
+     "pl": "Pława dryfuje.",
+     "ro": "O geamandură e în derivă."
+    },
+    "forms": [
+     "adrift"
+    ]
+   },
+   {
+    "w": "off station",
+    "ipa": "/ɒf ˈsteɪʃn/",
+    "cyr": "оф стэ́йшн",
+    "tr": {
+     "en": "(of a buoy) not in its charted position",
+     "ru": "смещён с места",
+     "ua": "зміщений із місця",
+     "pl": "nie na pozycji",
+     "ro": "deplasată de pe poziție"
+    },
+    "ex": "The west cardinal buoy is off station.",
+    "exTr": {
+     "ru": "Западный кардинальный буй смещён с места.",
+     "ua": "Західний кардинальний буй зміщено з місця.",
+     "pl": "Pława kardynalna zachodnia nie jest na pozycji.",
+     "ro": "Geamandura cardinală vest e deplasată."
+    },
+    "forms": [
+     "station"
+    ]
+   },
+   {
+    "w": "unlit",
+    "ipa": "/ʌnˈlɪt/",
+    "cyr": "анли́т",
+    "tr": {
+     "en": "with its light not working",
+     "ru": "не горит (огонь не работает)",
+     "ua": "не горить (вогонь не працює)",
+     "pl": "nieoświetlony",
+     "ro": "nefuncțional (fără lumină)"
+    },
+    "ex": "The buoy is unlit.",
+    "exTr": {
+     "ru": "Огонь буя не горит.",
+     "ua": "Вогонь буя не горить.",
+     "pl": "Pława jest nieoświetlona.",
+     "ro": "Geamandura e fără lumină."
+    },
+    "forms": [
+     "unlit"
+    ]
+   },
+   {
+    "w": "firing exercise",
+    "ipa": "/ˈfaɪərɪŋ ˈeksəsaɪz/",
+    "cyr": "фа́йэрин э́ксэсайз",
+    "tr": {
+     "en": "military shooting practice in a sea area",
+     "ru": "стрельбы (учебные)",
+     "ua": "стрільби (навчальні)",
+     "pl": "ćwiczenia strzelaniem",
+     "ro": "exercițiu de tragere"
+    },
+    "ex": "A firing exercise from oh-eight-hundred to sixteen hundred.",
+    "exTr": {
+     "ru": "Стрельбы с 08:00 до 16:00.",
+     "ua": "Стрільби з 08:00 до 16:00.",
+     "pl": "Ćwiczenia strzelaniem od 08:00 do 16:00.",
+     "ro": "Exercițiu de tragere de la 08:00 la 16:00."
+    },
+    "forms": [
+     "firing",
+     "exercise"
+    ]
+   },
+   {
+    "w": "tropical cyclone",
+    "ipa": "/ˈtrɒpɪkl ˈsaɪkləʊn/",
+    "cyr": "тро́пикл са́йклоун",
+    "tr": {
+     "en": "a violent storm of the tropics: hurricane, typhoon or cyclone",
+     "ru": "тропический циклон",
+     "ua": "тропічний циклон",
+     "pl": "cyklon tropikalny",
+     "ro": "ciclon tropical"
+    },
+    "ex": "Keep well clear of the tropical cyclone.",
+    "exTr": {
+     "ru": "Держитесь подальше от тропического циклона.",
+     "ua": "Тримайтеся подалі від тропічного циклону.",
+     "pl": "Trzymaj się z dala od cyklonu tropikalnego.",
+     "ro": "Stați departe de ciclonul tropical."
+    },
+    "forms": [
+     "tropical",
+     "cyclone",
+     "cyclones"
+    ]
+   },
+   {
+    "w": "heavy weather",
+    "ipa": "/ˈhevi ˈweðə/",
+    "cyr": "хэ́ви вэ́зэ",
+    "tr": {
+     "en": "storm conditions at sea",
+     "ru": "штормовая погода",
+     "ua": "штормова погода",
+     "pl": "ciężka pogoda, sztorm",
+     "ro": "vreme rea, furtună"
+    },
+    "ex": "Start the heavy weather checklist.",
+    "exTr": {
+     "ru": "Начинайте чек-лист подготовки к шторму.",
+     "ua": "Починайте чек-лист підготовки до шторму.",
+     "pl": "Zacznij listę kontrolną na ciężką pogodę.",
+     "ro": "Începe lista de verificare pentru vreme rea."
+    },
+    "forms": [
+     "heavy",
+     "weather"
+    ]
+   },
+   {
+    "w": "weathertight",
+    "ipa": "/ˈweðətaɪt/",
+    "cyr": "вэ́зэтайт",
+    "tr": {
+     "en": "closed so that sea and rain cannot get in",
+     "ru": "непроницаемый при воздействии моря",
+     "ua": "погодонепроникний",
+     "pl": "strugoszczelny",
+     "ro": "etanș la intemperii"
+    },
+    "ex": "Close all weathertight doors.",
+    "exTr": {
+     "ru": "Задрайте все непроницаемые двери.",
+     "ua": "Задрайте всі погодонепроникні двері.",
+     "pl": "Zamknij wszystkie drzwi strugoszczelne.",
+     "ro": "Închide toate ușile etanșe."
+    },
+    "forms": [
+     "weathertight"
+    ]
+   },
+   {
+    "w": "lifeline",
+    "ipa": "/ˈlaɪflaɪn/",
+    "cyr": "ла́йфлайн",
+    "tr": {
+     "en": "a rope rigged along the deck to hold on to",
+     "ru": "штормовой леер",
+     "ua": "штормовий леєр",
+     "pl": "lina bezpieczeństwa (sztormowa)",
+     "ro": "parâmă de siguranță"
+    },
+    "ex": "Rig lifelines on the main deck.",
+    "exTr": {
+     "ru": "Натяните штормовые леера на главной палубе.",
+     "ua": "Натягніть штормові леєри на головній палубі.",
+     "pl": "Rozciągnij liny sztormowe na pokładzie głównym.",
+     "ro": "Întinde parâme de siguranță pe puntea principală."
+    },
+    "forms": [
+     "lifeline",
+     "lifelines"
+    ]
+   },
+   {
+    "w": "roll",
+    "ipa": "/rəʊl/",
+    "cyr": "роул",
+    "tr": {
+     "en": "(of a ship) to move from side to side",
+     "ru": "качаться с борта на борт (бортовая качка)",
+     "ua": "гойдатися з борту на борт (бортова хитавиця)",
+     "pl": "kołysać się na burty",
+     "ro": "a se legăna (ruliu)"
+    },
+    "ex": "The ship will roll heavily with the sea on the beam.",
+    "exTr": {
+     "ru": "С волной в борт судно будет сильно качать.",
+     "ua": "З хвилею в борт судно сильно гойдатиме.",
+     "pl": "Z falą w burtę statek będzie mocno się kołysał.",
+     "ro": "Cu valul din travers nava va avea ruliu puternic."
+    },
+    "forms": [
+     "roll",
+     "rolling",
+     "rolls"
+    ]
+   },
+   {
+    "w": "pitch",
+    "ipa": "/pɪtʃ/",
+    "cyr": "пич",
+    "tr": {
+     "en": "(of a ship) to move bow up and down",
+     "ru": "килевая качка; испытывать килевую качку",
+     "ua": "кільова хитавиця",
+     "pl": "kiwać się (kołysanie wzdłużne)",
+     "ro": "a tangaja"
+    },
+    "ex": "She's pitching heavily into the sea.",
+    "exTr": {
+     "ru": "Её сильно бьёт килевой качкой.",
+     "ua": "Її сильно хитає кільовою хитавицею.",
+     "pl": "Mocno kiwa się na fali.",
+     "ro": "Tangajează puternic în val."
+    },
+    "forms": [
+     "pitch",
+     "pitching"
+    ]
+   },
+   {
+    "w": "secure",
+    "ipa": "/sɪˈkjʊə/",
+    "cyr": "сикью́э",
+    "tr": {
+     "en": "to fix firmly so it cannot move",
+     "ru": "закрепить, раскрепить по-штормовому",
+     "ua": "закріпити, розкріпити по-штормовому",
+     "pl": "zamocować, zabezpieczyć",
+     "ro": "a amara, a asigura"
+    },
+    "ex": "Secure everything on deck.",
+    "exTr": {
+     "ru": "Раскрепите всё на палубе по-штормовому.",
+     "ua": "Закріпіть усе на палубі по-штормовому.",
+     "pl": "Zabezpieczcie wszystko na pokładzie.",
+     "ro": "Amarați tot ce e pe punte."
+    },
+    "forms": [
+     "secure",
+     "secured",
+     "securing"
+    ]
+   },
+   {
+    "w": "danger message",
+    "ipa": "/ˈdeɪndʒə ˈmesɪdʒ/",
+    "cyr": "дэ́йнджэ мэ́сидж",
+    "tr": {
+     "en": "a report of a danger to navigation sent by a ship (SOLAS V/31)",
+     "ru": "сообщение об опасности",
+     "ua": "повідомлення про небезпеку",
+     "pl": "komunikat o niebezpieczeństwie",
+     "ro": "mesaj de pericol"
+    },
+    "ex": "We send a danger message.",
+    "exTr": {
+     "ru": "Отправляем сообщение об опасности.",
+     "ua": "Надсилаємо повідомлення про небезпеку.",
+     "pl": "Wysyłamy komunikat o niebezpieczeństwie.",
+     "ro": "Trimitem un mesaj de pericol."
+    },
+    "forms": [
+     "danger"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "We have a gale warning on NAVTEX.",
+    "tr": {
+     "ru": "По NAVTEX штормовое предупреждение.",
+     "ua": "За NAVTEX штормове попередження.",
+     "pl": "Mamy ostrzeżenie sztormowe na NAVTEX.",
+     "ro": "Avem avertisment de furtună pe NAVTEX."
+    }
+   },
+   {
+    "en": "Southwest seven, increasing gale eight to severe gale nine, soon.",
+    "tr": {
+     "ru": "Юго-западный семь, усиливается до шторма восемь — сильного шторма девять, в ближайшие 6–12 часов.",
+     "ua": "Південно-західний сім, посилюється до шторму вісім — сильного шторму дев'ять, найближчими 6–12 годинами.",
+     "pl": "Południowo-zachodni siedem, wzmagający się do sztormu osiem, silnego sztormu dziewięć, wkrótce.",
+     "ro": "Sud-vest șapte, intensificându-se la furtună opt până la furtună puternică nouă, în curând."
+    },
+    "note": {
+     "en": "A forecast keeps one order: direction, force, change, then timing — imminent (within 6 h), soon (6–12 h), later (after 12 h).",
+     "ru": "Прогноз держит один порядок: направление, сила, изменение, затем время — imminent (до 6 ч), soon (6–12 ч), later (позже 12 ч).",
+     "ua": "Прогноз тримає один порядок: напрямок, сила, зміна, потім час — imminent (до 6 год), soon (6–12 год), later (пізніше 12 год).",
+     "pl": "Prognoza ma stały porządek: kierunek, siła, zmiana, potem czas — imminent (do 6 h), soon (6–12 h), later (po 12 h).",
+     "ro": "Prognoza păstrează o ordine: direcție, forță, schimbare, apoi momentul — imminent (sub 6 h), soon (6–12 h), later (după 12 h)."
+    }
+   },
+   {
+    "en": "Veering northwest six later.",
+    "tr": {
+     "ru": "Позже поворачивает на северо-западный шесть.",
+     "ua": "Пізніше повертає на північно-західний шість.",
+     "pl": "Później skręcający na północno-zachodni sześć.",
+     "ro": "Mai târziu rotindu-se spre nord-vest șase."
+    }
+   },
+   {
+    "en": "The barometer is falling: down four hectopascals in three hours.",
+    "tr": {
+     "ru": "Барометр падает: минус четыре гектопаскаля за три часа.",
+     "ua": "Барометр падає: мінус чотири гектопаскалі за три години.",
+     "pl": "Barometr spada: o cztery hektopaskale w trzy godziny.",
+     "ro": "Barometrul scade: patru hectopascali în trei ore."
+    },
+    "note": {
+     "en": "The trend matters more than one reading. A fast fall means the weather is coming fast.",
+     "ru": "Тенденция важнее одного показания. Быстрое падение — погода идёт быстро.",
+     "ua": "Тенденція важливіша за одне показання. Швидке падіння — погода йде швидко.",
+     "pl": "Trend jest ważniejszy niż jeden odczyt. Szybki spadek — pogoda nadchodzi szybko.",
+     "ro": "Tendința contează mai mult decât o citire. O scădere rapidă — vremea vine repede."
+    }
+   },
+   {
+    "en": "A buoy is adrift: the west cardinal buoy is off station and unlit.",
+    "tr": {
+     "ru": "Буй сорван: западный кардинальный буй смещён с места и не горит.",
+     "ua": "Буй зірвано: західний кардинальний буй зміщено з місця, він не горить.",
+     "pl": "Pława dryfuje: kardynalna zachodnia jest poza pozycją i nieoświetlona.",
+     "ro": "O geamandură e în derivă: cardinala vest e deplasată și fără lumină."
+    }
+   },
+   {
+    "en": "Plot both warnings on the chart and the ECDIS.",
+    "tr": {
+     "ru": "Нанесите оба предупреждения на карту и в ЭКНИС.",
+     "ua": "Нанесіть обидва попередження на карту й в ЕКНІС.",
+     "pl": "Nanieś oba ostrzeżenia na mapę i do ECDIS.",
+     "ro": "Trece ambele avertismente pe hartă și în ECDIS."
+    }
+   },
+   {
+    "en": "Start the heavy weather checklist.",
+    "tr": {
+     "ru": "Начинайте чек-лист подготовки к шторму.",
+     "ua": "Починайте чек-лист підготовки до шторму.",
+     "pl": "Zacznij listę kontrolną na ciężką pogodę.",
+     "ro": "Începe lista de verificare pentru vreme rea."
+    }
+   },
+   {
+    "en": "Close all weathertight doors and ventilators by twenty hundred.",
+    "tr": {
+     "ru": "Задрайте все непроницаемые двери и вентиляторы к 20:00.",
+     "ua": "Задрайте всі погодонепроникні двері й вентилятори до 20:00.",
+     "pl": "Zamknijcie wszystkie drzwi strugoszczelne i wentylatory do 20:00.",
+     "ro": "Închideți toate ușile etanșe și ventilatoarele până la 20:00."
+    }
+   },
+   {
+    "en": "No work on deck. If anyone must go out, two people, with lifelines rigged.",
+    "tr": {
+     "ru": "Работы на палубе запрещены. Если кому-то надо выйти — вдвоём и при натянутых штормовых леерах.",
+     "ua": "Роботи на палубі заборонено. Якщо комусь треба вийти — удвох і з натягнутими штормовими леєрами.",
+     "pl": "Żadnej pracy na pokładzie. Jeśli ktoś musi wyjść — we dwóch, przy rozciągniętych linach.",
+     "ro": "Nicio lucrare pe punte. Dacă cineva trebuie să iasă — doi oameni, cu parâme de siguranță întinse."
+    },
+    "note": {
+     "en": "And the bridge must know who is out and where.",
+     "ru": "И мостик должен знать, кто вышел и где он.",
+     "ua": "І місток має знати, хто вийшов і де він.",
+     "pl": "A mostek musi wiedzieć, kto wyszedł i gdzie jest.",
+     "ro": "Iar puntea trebuie să știe cine e afară și unde."
+    }
+   },
+   {
+    "en": "We'll keep the wind and sea about thirty degrees on the starboard bow.",
+    "tr": {
+     "ru": "Будем держать ветер и волну градусов тридцать справа по носу.",
+     "ua": "Триматимемо вітер і хвилю градусів тридцять праворуч по носу.",
+     "pl": "Będziemy trzymać wiatr i falę około trzydziestu stopni na prawy dziób.",
+     "ro": "Ținem vântul și valul cam la treizeci de grade în prova tribord."
+    }
+   },
+   {
+    "en": "The gale is expected around midnight.",
+    "tr": {
+     "ru": "Шторм ожидается около полуночи.",
+     "ua": "Шторм очікується близько опівночі.",
+     "pl": "Sztorm spodziewany jest około północy.",
+     "ro": "Furtuna e așteptată pe la miezul nopții."
+    }
+   },
+   {
+    "en": "If the wind goes above force ten without a warning, we send a danger message.",
+    "tr": {
+     "ru": "Если ветер выше десяти баллов без предупреждения — отправляем сообщение об опасности.",
+     "ua": "Якщо вітер понад десять балів без попередження — надсилаємо повідомлення про небезпеку.",
+     "pl": "Jeśli wiatr przekroczy 10°B bez ostrzeżenia, wysyłamy komunikat o niebezpieczeństwie.",
+     "ro": "Dacă vântul trece de forța zece fără avertisment, trimitem un mesaj de pericol."
+    },
+    "note": {
+     "en": "SOLAS V/31: a ship that meets a direct danger to navigation reports it to ships nearby and the authorities.",
+     "ru": "СОЛАС V/31: судно, встретившее прямую опасность для плавания, сообщает о ней судам поблизости и властям.",
+     "ua": "СОЛАС V/31: судно, що зустріло пряму небезпеку для плавання, повідомляє про неї суднам поблизу й владі.",
+     "pl": "SOLAS V/31: statek, który napotka bezpośrednie niebezpieczeństwo dla żeglugi, zgłasza je statkom w pobliżu i władzom.",
+     "ro": "SOLAS V/31: o navă care întâlnește un pericol direct pentru navigație îl raportează navelor din apropiere și autorităților."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Weather and navigational warnings: receiving, reading, preparing",
+    "ru": "Погода и навигационные предупреждения: приём, чтение, подготовка",
+    "ua": "Погода й навігаційні попередження: приймання, читання, підготовка",
+    "pl": "Pogoda i ostrzeżenia nawigacyjne: odbiór, czytanie, przygotowanie",
+    "ro": "Vremea și avertismentele de navigație: recepție, citire, pregătire"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "How warnings reach the ship",
+      "ru": "Как предупреждения попадают на судно",
+      "ua": "Як попередження потрапляють на судно",
+      "pl": "Jak ostrzeżenia docierają na statek",
+      "ro": "Cum ajung avertismentele la navă"
+     },
+     "body": {
+      "en": "Weather and navigational warnings are maritime safety information (MSI) of the GMDSS. SOLAS chapter V asks governments to provide them (regulations 4 and 5), and they come to the ship by:\n• **NAVTEX** — a receiver on the bridge that prints messages from coastal stations a few hundred miles away, on 518 kHz in English\n• satellite — Inmarsat SafetyNET and Iridium SafetyCast — for the open ocean, by NAVAREA (21 areas worldwide)\n• VHF and MF broadcasts from coast stations and VTS\n\nEach NAVTEX message carries a station letter and a subject letter: A — **navigational warnings**, B — weather warnings, D — search and rescue and piracy, E — weather **forecasts**. A, B and D cannot be switched off. Read the new messages every watch, and keep them where the next officer can find them.",
+      "ru": "Метео- и навигационные предупреждения — это информация по безопасности на море (ИБМ) ГМССБ. Глава V СОЛАС обязывает государства их передавать (правила 4 и 5), и на судно они приходят:\n• через **NAVTEX** — приёмник на мостике, печатающий сообщения береговых станций в радиусе нескольких сотен миль, на частоте 518 кГц на английском\n• через спутник — Inmarsat SafetyNET и Iridium SafetyCast — в открытом океане, по районам NAVAREA (21 район в мире)\n• через передачи береговых станций и VTS на УКВ и ПВ\n\nУ каждого сообщения NAVTEX есть буква станции и буква темы: A — **навигационные предупреждения**, B — штормовые предупреждения, D — поиск и спасание, пиратство, E — **прогнозы** погоды. A, B и D отключить нельзя. Читайте новые сообщения каждую вахту и храните их там, где их найдёт следующий вахтенный.",
+      "ua": "Метео- й навігаційні попередження — це інформація з безпеки на морі ГМЗЛБ. Розділ V СОЛАС зобов'язує держави їх передавати (правила 4 і 5), і на судно вони надходять:\n• через **NAVTEX** — приймач на містку, що друкує повідомлення берегових станцій у радіусі кількох сотень миль, на частоті 518 кГц англійською\n• через супутник — Inmarsat SafetyNET та Iridium SafetyCast — у відкритому океані, за районами NAVAREA (21 район у світі)\n• через передачі берегових станцій і VTS на УКХ і ПХ\n\nКожне повідомлення NAVTEX має літеру станції й літеру теми: A — **навігаційні попередження**, B — штормові попередження, D — пошук і рятування, піратство, E — **прогнози** погоди. A, B і D вимкнути не можна. Читайте нові повідомлення щовахти й зберігайте їх там, де їх знайде наступний вахтовий.",
+      "pl": "Ostrzeżenia pogodowe i nawigacyjne to informacja o bezpieczeństwie morskim (MSI) systemu GMDSS. Rozdział V SOLAS zobowiązuje państwa do ich nadawania (prawidła 4 i 5), a na statek docierają przez:\n• **NAVTEX** — odbiornik na mostku drukujący komunikaty stacji brzegowych w promieniu kilkuset mil, na 518 kHz po angielsku\n• satelitę — Inmarsat SafetyNET i Iridium SafetyCast — na otwartym oceanie, według obszarów NAVAREA (21 na świecie)\n• audycje stacji brzegowych i VTS na UKF i MF\n\nKażdy komunikat NAVTEX ma literę stacji i literę tematu: A — **ostrzeżenia nawigacyjne**, B — ostrzeżenia meteorologiczne, D — poszukiwanie i ratownictwo oraz piractwo, E — **prognozy** pogody. A, B i D nie da się wyłączyć. Czytaj nowe komunikaty na każdej wachcie i trzymaj je tam, gdzie znajdzie je następny oficer.",
+      "ro": "Avertismentele meteo și de navigație sunt informații de siguranță maritimă (MSI) ale GMDSS. Capitolul V SOLAS le cere guvernelor să le transmită (regulile 4 și 5), iar la navă ajung prin:\n• **NAVTEX** — un receptor pe punte care tipărește mesajele stațiilor de coastă de pe o rază de câteva sute de mile, pe 518 kHz, în engleză\n• satelit — Inmarsat SafetyNET și Iridium SafetyCast — în larg, pe zone NAVAREA (21 de zone în lume)\n• emisiuni VHF și MF ale stațiilor de coastă și ale VTS\n\nFiecare mesaj NAVTEX are o literă a stației și o literă a subiectului: A — **avertismente de navigație**, B — avertismente meteo, D — căutare și salvare și pirați, E — **prognoze** meteo. A, B și D nu pot fi dezactivate. Citește mesajele noi în fiecare cart și păstrează-le unde le găsește ofițerul următor."
+     }
+    },
+    {
+     "h": {
+      "en": "Reading a forecast",
+      "ru": "Как читать прогноз",
+      "ua": "Як читати прогноз",
+      "pl": "Jak czytać prognozę",
+      "ro": "Cum citești o prognoză"
+     },
+     "body": {
+      "en": "A marine forecast is short and always in the same order — wind, sea, weather, **visibility**:\n• wind: direction, force on the **Beaufort scale**, change — \"southwest 7, increasing gale 8, **veering** northwest 6 later\". Veering = clockwise, **backing** = anticlockwise\n• force 8 is a **gale** (34–40 knots), 9 a severe gale, 10 a storm, 11 a violent storm, 12 hurricane force\n• timing: **imminent** — within 6 hours, soon — 6 to 12 hours, later — after 12 hours\n• **sea state**: slight, moderate, rough, very rough, high…\n• visibility: good (more than 5 miles), moderate (2–5), poor (1,000 metres to 2 miles), very poor (less than 1,000 metres)\n\nWatch your own **barometer** too: a fall of several hectopascals in three hours means strong wind is close.",
+      "ru": "Морской прогноз короткий и всегда в одном порядке — ветер, море, погода, **видимость**:\n• ветер: направление, сила по **шкале Бофорта**, изменение — «southwest 7, increasing gale 8, **veering** northwest 6 later». Veering — по часовой стрелке, **backing** — против\n• 8 баллов — **шторм** (34–40 узлов), 9 — сильный шторм, 10 — жестокий шторм, 11 — очень жестокий шторм, 12 — ураган\n• время: **imminent** — в ближайшие 6 часов, soon — через 6–12 часов, later — позже чем через 12 часов\n• **волнение**: slight, moderate, rough, very rough, high… — слабое, умеренное, сильное, очень сильное, высокое…\n• видимость: good — более 5 миль, moderate — 2–5, poor — от 1000 м до 2 миль, very poor — менее 1000 м\n\nСледите и за своим **барометром**: падение на несколько гектопаскалей за три часа значит, что сильный ветер близко.",
+      "ua": "Морський прогноз короткий і завжди в одному порядку — вітер, море, погода, **видимість**:\n• вітер: напрямок, сила за **шкалою Бофорта**, зміна — «southwest 7, increasing gale 8, **veering** northwest 6 later». Veering — за годинниковою стрілкою, **backing** — проти\n• 8 балів — **шторм** (34–40 вузлів), 9 — сильний шторм, 10 — жорстокий шторм, 11 — дуже жорстокий шторм, 12 — ураган\n• час: **imminent** — найближчими 6 годинами, soon — за 6–12 годин, later — пізніше ніж за 12 годин\n• **хвилювання**: slight, moderate, rough, very rough, high… — слабке, помірне, сильне, дуже сильне, високе…\n• видимість: good — понад 5 миль, moderate — 2–5, poor — від 1000 м до 2 миль, very poor — менше 1000 м\n\nСтежте й за своїм **барометром**: падіння на кілька гектопаскалів за три години означає, що сильний вітер близько.",
+      "pl": "Prognoza morska jest krótka i zawsze w tym samym porządku — wiatr, morze, pogoda, **widzialność**:\n• wiatr: kierunek, siła w **skali Beauforta**, zmiana — „southwest 7, increasing gale 8, **veering** northwest 6 later”. Veering — zgodnie z ruchem wskazówek zegara, **backing** — przeciwnie\n• 8°B to **sztorm** (34–40 węzłów), 9 — silny sztorm, 10 — bardzo silny sztorm, 11 — gwałtowny sztorm, 12 — huragan\n• czas: **imminent** — w ciągu 6 godzin, soon — za 6–12 godzin, later — po 12 godzinach\n• **stan morza**: slight, moderate, rough, very rough, high… — lekko sfalowane, umiarkowane, wzburzone, bardzo wzburzone, wysokie…\n• widzialność: good — ponad 5 mil, moderate — 2–5, poor — od 1000 m do 2 mil, very poor — poniżej 1000 m\n\nPilnuj też własnego **barometru**: spadek o kilka hektopaskali w trzy godziny znaczy, że silny wiatr jest blisko.",
+      "ro": "O prognoză maritimă e scurtă și mereu în aceeași ordine — vânt, mare, vreme, **vizibilitate**:\n• vânt: direcție, forță pe **scara Beaufort**, schimbare — „southwest 7, increasing gale 8, **veering** northwest 6 later”. Veering — în sensul acelor de ceasornic, **backing** — invers\n• forța 8 e **furtună** (34–40 noduri), 9 furtună puternică, 10 furtună violentă, 11 furtună foarte violentă, 12 uragan\n• momentul: **imminent** — în 6 ore, soon — în 6–12 ore, later — după 12 ore\n• **starea mării**: slight, moderate, rough, very rough, high… — puțin agitată, moderată, agitată, foarte agitată, montată…\n• vizibilitate: good — peste 5 mile, moderate — 2–5, poor — de la 1.000 m la 2 mile, very poor — sub 1.000 m\n\nUrmărește și **barometrul** tău: o scădere de câțiva hectopascali în trei ore înseamnă că vântul puternic e aproape."
+     },
+     "tip": {
+      "en": "Write the forecast in the log in the same words it came in. \"Bad weather coming\" helps nobody at the next watch.",
+      "ru": "Записывайте прогноз в журнал теми же словами, какими он пришёл. «Идёт плохая погода» следующей вахте ничего не даёт.",
+      "ua": "Записуйте прогноз у журнал тими самими словами, якими він прийшов. «Іде погана погода» наступній вахті нічого не дає.",
+      "pl": "Wpisz prognozę do dziennika tymi samymi słowami, jakimi przyszła. „Idzie zła pogoda” nic nie mówi następnej wachcie.",
+      "ro": "Trece prognoza în jurnal cu aceleași cuvinte în care a venit. „Vine vreme rea” nu ajută pe nimeni la cartul următor."
+     }
+    },
+    {
+     "h": {
+      "en": "Navigational warnings",
+      "ru": "Навигационные предупреждения",
+      "ua": "Навігаційні попередження",
+      "pl": "Ostrzeżenia nawigacyjne",
+      "ro": "Avertismentele de navigație"
+     },
+     "body": {
+      "en": "A **navigational warning** tells of a new danger or a change: a wreck, a buoy **adrift** or **off station**, a light **unlit**, a drilling rig moved, a cable-laying ship, a **firing exercise**, a search and rescue operation. Each has a number and, when no longer valid, a cancellation.\n• plot it on the paper chart and in the ECDIS, if it lies near the route\n• change the route or the passage plan if needed, and tell the Master\n• keep a list of warnings in force and remove the cancelled ones\n\nA warning that was printed but never plotted is the same as no warning.",
+      "ru": "**Навигационное предупреждение** сообщает о новой опасности или изменении: затонувшее судно, буй **сорван** или **смещён**, огонь **не горит**, перемещена буровая, работает кабелеукладчик, **стрельбы**, поисково-спасательная операция. У каждого есть номер, а когда оно теряет силу — отмена.\n• нанесите его на бумажную карту и в ЭКНИС, если оно рядом с маршрутом\n• при необходимости измените маршрут или план перехода и доложите капитану\n• ведите список действующих предупреждений и убирайте отменённые\n\nПредупреждение, которое распечатали, но не нанесли, — всё равно что никакого.",
+      "ua": "**Навігаційне попередження** повідомляє про нову небезпеку чи зміну: затонуле судно, буй **зірваний** чи **зміщений**, вогонь **не горить**, переміщено бурову, працює кабелеукладач, **стрільби**, пошуково-рятувальна операція. Кожне має номер, а коли втрачає чинність — скасування.\n• нанесіть його на паперову карту й в ЕКНІС, якщо воно поруч із маршрутом\n• за потреби змініть маршрут чи план переходу й доповідайте капітану\n• ведіть список чинних попереджень і прибирайте скасовані\n\nПопередження, яке надрукували, але не нанесли, — однаково що жодного.",
+      "pl": "**Ostrzeżenie nawigacyjne** mówi o nowym niebezpieczeństwie lub zmianie: wrak, pława **dryfująca** lub **nie na pozycji**, światło **nieczynne**, przesunięta platforma, kablowiec, **ćwiczenia strzelaniem**, akcja poszukiwawczo-ratownicza. Każde ma numer, a gdy przestaje obowiązywać — odwołanie.\n• nanieś je na mapę papierową i do ECDIS, jeśli leży blisko trasy\n• w razie potrzeby zmień trasę lub plan podróży i powiedz kapitanowi\n• prowadź listę obowiązujących ostrzeżeń i usuwaj odwołane\n\nOstrzeżenie wydrukowane, ale nienaniesione, to tak, jakby go nie było.",
+      "ro": "Un **avertisment de navigație** anunță un pericol nou sau o schimbare: o epavă, o geamandură **în derivă** sau **deplasată**, o lumină **stinsă**, o platformă mutată, o navă care pozează cabluri, un **exercițiu de tragere**, o operațiune de căutare și salvare. Fiecare are un număr și, când nu mai e valabil, o anulare.\n• trece-l pe harta de hârtie și în ECDIS, dacă e aproape de rută\n• schimbă ruta sau planul de voiaj dacă trebuie și spune-i comandantului\n• ține o listă cu avertismentele în vigoare și scoate-le pe cele anulate\n\nUn avertisment tipărit, dar netrecut pe hartă, e ca și cum n-ar exista."
+     }
+    },
+    {
+     "h": {
+      "en": "Tropical cyclones",
+      "ru": "Тропические циклоны",
+      "ua": "Тропічні циклони",
+      "pl": "Cyklony tropikalne",
+      "ro": "Ciclonii tropicali"
+     },
+     "body": {
+      "en": "Hurricanes, typhoons and cyclones are the same thing — a **tropical cyclone** — under local names. Signs that one is near:\n• a long **swell** from an unusual direction\n• the **barometer** falling, and the usual daily rise and fall of pressure no longer seen\n• the wind increasing, high thin cloud thickening\n\nBuys Ballot's law: in the northern hemisphere, with your back to the wind, the low pressure is on your left (on your right in the southern hemisphere). The dangerous semicircle is the right-hand half of the storm's track in the northern hemisphere and the left-hand half in the southern. The rule is simple: keep well clear, early — follow the official warnings and plan the route around them.",
+      "ru": "Ураганы, тайфуны и циклоны — одно и то же явление, **тропический циклон**, под местными названиями. Признаки, что он рядом:\n• длинная **зыбь** с необычного направления\n• **барометр** падает, а обычные суточные колебания давления пропадают\n• ветер усиливается, высокие перистые облака густеют\n\nЗакон Бейс-Балло: в северном полушарии, если стать спиной к ветру, низкое давление слева (в южном — справа). Опасный полукруг — правая половина относительно пути циклона в северном полушарии и левая в южном. Правило простое: уходить подальше и заранее — следовать официальным предупреждениям и прокладывать маршрут в обход.",
+      "ua": "Урагани, тайфуни й циклони — одне явище, **тропічний циклон**, під місцевими назвами. Ознаки, що він поруч:\n• довга **мертва хвиля** з незвичного напрямку\n• **барометр** падає, а звичайні добові коливання тиску зникають\n• вітер посилюється, високі перисті хмари густішають\n\nЗакон Бейс-Балло: у північній півкулі, якщо стати спиною до вітру, низький тиск ліворуч (у південній — праворуч). Небезпечне півколо — права половина відносно шляху циклону в північній півкулі й ліва в південній. Правило просте: іти подалі й заздалегідь — дотримуватися офіційних попереджень і прокладати маршрут в обхід.",
+      "pl": "Huragany, tajfuny i cyklony to to samo zjawisko — **cyklon tropikalny** — pod lokalnymi nazwami. Oznaki, że jest blisko:\n• długa **martwa fala** z nietypowego kierunku\n• **barometr** spada, a zwykłe dobowe wahania ciśnienia znikają\n• wiatr się wzmaga, wysokie cienkie chmury gęstnieją\n\nPrawo Buys-Ballota: na półkuli północnej, stojąc plecami do wiatru, niż masz po lewej (na południowej — po prawej). Niebezpieczne półkole to prawa połowa względem toru cyklonu na półkuli północnej i lewa na południowej. Zasada jest prosta: z dala i wcześnie — kieruj się oficjalnymi ostrzeżeniami i planuj trasę dookoła.",
+      "ro": "Uraganele, taifunurile și ciclonii sunt același lucru — un **ciclon tropical** — cu nume locale. Semne că e aproape:\n• o **hulă** lungă dintr-o direcție neobișnuită\n• **barometrul** scade, iar variația zilnică obișnuită a presiunii nu se mai vede\n• vântul se întețește, norii înalți și subțiri se îngroașă\n\nLegea lui Buys Ballot: în emisfera nordică, cu spatele la vânt, presiunea joasă e în stânga (în dreapta în emisfera sudică). Semicercul periculos e jumătatea dreaptă față de traiectoria furtunii în emisfera nordică și cea stângă în emisfera sudică. Regula e simplă: departe și din timp — urmează avertismentele oficiale și planifică ruta pe ocolite."
+     }
+    },
+    {
+     "h": {
+      "en": "Preparing for heavy weather",
+      "ru": "Подготовка к шторму",
+      "ua": "Підготовка до шторму",
+      "pl": "Przygotowanie na ciężką pogodę",
+      "ro": "Pregătirea pentru vreme rea"
+     },
+     "body": {
+      "en": "Most ships have a **heavy weather** checklist in the safety management system. Typical items:\n• **secure** everything loose on deck, in the stores, the galley, the engine room and the cabins\n• check cargo lashings and hatch covers; close **weathertight** doors, ventilators and portholes\n• rig **lifelines**; stop work on deck; nobody goes out alone, and the bridge knows who is out\n• ballast the ship if stability allows — a light ship slams, and its propeller races\n• tell the crew on the PA, and tell the engine room\n\nAt sea, reduce speed and find a heading that eases the ship. Heavy **rolling** with the sea on the beam and heavy **pitching** into it both damage ships; a course with the sea fine on the bow, at reduced speed, is often the easiest — the Master decides.",
+      "ru": "На большинстве судов в СУБ есть чек-лист подготовки к **шторму**. Обычные пункты:\n• **раскрепить** всё незакреплённое на палубе, в кладовых, на камбузе, в машине и в каютах\n• проверить крепление груза и люковые закрытия; задраить **непроницаемые** двери, вентиляторы и иллюминаторы\n• натянуть **штормовые леера**; прекратить работы на палубе; никто не выходит один, мостик знает, кто снаружи\n• принять балласт, если позволяет остойчивость: лёгкое судно бьёт днищем, а винт оголяется и идёт вразнос\n• объявить экипажу по трансляции и предупредить машину\n\nВ море уменьшите скорость и подберите курс, на котором судну легче. Сильная **бортовая качка** с волной в борт и сильная **килевая** на волну — обе повреждают суда; курс с волной немного с носа на уменьшенной скорости часто самый лёгкий — решает капитан.",
+      "ua": "На більшості суден у СУБ є чек-лист підготовки до **шторму**. Звичайні пункти:\n• **закріпити** все незакріплене на палубі, у коморах, на камбузі, у машині й у каютах\n• перевірити кріплення вантажу й люкові закриття; задраїти **погодонепроникні** двері, вентилятори й ілюмінатори\n• натягнути **штормові леєри**; припинити роботи на палубі; ніхто не виходить сам, місток знає, хто назовні\n• прийняти баласт, якщо дозволяє остійність: легке судно б'є днищем, а гвинт оголюється й іде врознос\n• оголосити екіпажу по трансляції й попередити машину\n\nУ морі зменште швидкість і доберіть курс, на якому судну легше. Сильна **бортова хитавиця** з хвилею в борт і сильна **кільова** на хвилю — обидві пошкоджують судна; курс із хвилею трохи з носа на зменшеній швидкості часто найлегший — вирішує капітан.",
+      "pl": "Większość statków ma w SMS listę kontrolną na **ciężką pogodę**. Typowe punkty:\n• **zabezpieczyć** wszystko luźne na pokładzie, w magazynach, kambuzie, maszynowni i kabinach\n• sprawdzić mocowanie ładunku i pokrywy luków; zamknąć drzwi **strugoszczelne**, wentylatory i iluminatory\n• rozciągnąć **liny sztormowe**; przerwać pracę na pokładzie; nikt nie wychodzi sam, a mostek wie, kto jest na zewnątrz\n• zabalastować statek, jeśli stateczność pozwala — lekki statek uderza dnem, a śruba wychodzi z wody i ma nadobroty\n• ogłosić załodze przez rozgłośnię i powiadomić maszynownię\n\nNa morzu zmniejsz prędkość i znajdź kurs, na którym statkowi jest lżej. Silne **kołysanie** z falą w burtę i silne **kiwanie** na fali — oba niszczą statki; kurs z falą lekko z dziobu, przy zmniejszonej prędkości, jest często najłatwiejszy — decyduje kapitan.",
+      "ro": "Majoritatea navelor au în SMS o listă de verificare pentru **vreme rea**. Puncte obișnuite:\n• **amarează** tot ce e liber pe punte, în magazii, bucătărie, compartimentul mașini și cabine\n• verifică amararea mărfii și capacele; închide ușile **etanșe**, ventilatoarele și hublourile\n• întinde **parâme de siguranță**; oprește lucrul pe punte; nimeni nu iese singur, iar puntea de comandă știe cine e afară\n• balastează nava dacă stabilitatea permite — o navă ușoară bate cu fundul, iar elicea iese din apă și se ambalează\n• anunță echipajul prin stație și anunță compartimentul mașini\n\nPe mare redu viteza și găsește un drum pe care nava suferă mai puțin. **Ruliul** puternic cu valul din travers și **tangajul** puternic în val strică amândouă navele; un drum cu valul puțin din prova, la viteză redusă, e adesea cel mai ușor — decide comandantul."
+     }
+    },
+    {
+     "h": {
+      "en": "Reporting dangers: SOLAS V/31",
+      "ru": "Сообщения об опасности: СОЛАС V/31",
+      "ua": "Повідомлення про небезпеку: СОЛАС V/31",
+      "pl": "Zgłaszanie niebezpieczeństw: SOLAS V/31",
+      "ro": "Raportarea pericolelor: SOLAS V/31"
+     },
+     "body": {
+      "en": "SOLAS V/31 binds the Master of every ship to report, to ships nearby and to the authorities, when the ship meets:\n• dangerous ice or a dangerous derelict, or any other direct danger to navigation\n• a tropical storm\n• winds of force 10 or above for which no storm warning has been received\n• sub-freezing air with gale-force winds causing severe ice accretion\n\nThe report — a **danger message** — gives what was met, the position, and the time (UTC). For a storm it also gives the pressure and its trend, the wind and the sea. It is sent by every means available, and SOLAS V/32 lists what it should contain. A ship that finds a buoy adrift reports it too — the next ship may not see it at night.",
+      "ru": "Правило V/31 СОЛАС обязывает капитана любого судна сообщать судам поблизости и властям, если судно встретило:\n• опасный лёд или опасное покинутое судно, или другую прямую опасность для плавания\n• тропический шторм\n• ветер силой 10 баллов и более, о котором не было штормового предупреждения\n• мороз со штормовым ветром, вызывающий сильное обледенение\n\nВ сообщении — **сообщении об опасности** — указывают, что встречено, место и время (UTC). Для шторма также давление и его тенденцию, ветер и волнение. Его передают всеми доступными средствами, а правило V/32 СОЛАС перечисляет, что в нём должно быть. Судно, обнаружившее сорванный буй, тоже сообщает: следующее судно ночью может его не увидеть.",
+      "ua": "Правило V/31 СОЛАС зобов'язує капітана будь-якого судна повідомляти суднам поблизу й владі, якщо судно зустріло:\n• небезпечний лід чи небезпечне покинуте судно або іншу пряму небезпеку для плавання\n• тропічний шторм\n• вітер силою 10 балів і більше, про який не було штормового попередження\n• мороз зі штормовим вітром, що спричиняє сильне обмерзання\n\nУ повідомленні — **повідомленні про небезпеку** — вказують, що зустріли, місце й час (UTC). Для шторму також тиск і його тенденцію, вітер і хвилювання. Його передають усіма доступними засобами, а правило V/32 СОЛАС перелічує, що в ньому має бути. Судно, яке знайшло зірваний буй, теж повідомляє: наступне судно вночі може його не побачити.",
+      "pl": "Prawidło V/31 SOLAS zobowiązuje kapitana każdego statku do zgłoszenia statkom w pobliżu i władzom, gdy statek napotka:\n• niebezpieczny lód lub niebezpieczny porzucony statek albo inne bezpośrednie niebezpieczeństwo dla żeglugi\n• burzę tropikalną\n• wiatr o sile 10°B lub więcej, o którym nie otrzymano ostrzeżenia sztormowego\n• mróz z wiatrem sztormowym powodujący silne oblodzenie\n\nZgłoszenie — **komunikat o niebezpieczeństwie** — podaje, co napotkano, pozycję i czas (UTC). Dla sztormu także ciśnienie i jego tendencję, wiatr i stan morza. Nadaje się je wszelkimi dostępnymi środkami, a prawidło V/32 SOLAS wymienia, co powinno zawierać. Statek, który znajdzie dryfującą pławę, też to zgłasza — następny może jej nie zobaczyć w nocy.",
+      "ro": "Regula V/31 SOLAS îl obligă pe comandantul oricărei nave să raporteze navelor din apropiere și autorităților când nava întâlnește:\n• gheață periculoasă sau o epavă plutitoare periculoasă ori alt pericol direct pentru navigație\n• o furtună tropicală\n• vânt de forța 10 sau mai mult pentru care nu s-a primit avertisment de furtună\n• aer sub zero cu vânt de furtună care produce givraj sever\n\nRaportul — **mesajul de pericol** — spune ce s-a întâlnit, poziția și ora (UTC). Pentru o furtună dă și presiunea și tendința ei, vântul și marea. Se transmite prin toate mijloacele disponibile, iar regula V/32 SOLAS arată ce trebuie să conțină. O navă care găsește o geamandură în derivă o raportează și ea — nava următoare s-ar putea să n-o vadă noaptea."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "A gale warning on NAVTEX",
+    "ru": "Штормовое предупреждение по NAVTEX",
+    "ua": "Штормове попередження за NAVTEX",
+    "pl": "Ostrzeżenie sztormowe na NAVTEX",
+    "ro": "Avertisment de furtună pe NAVTEX"
+   },
+   "scene": {
+    "en": "At night the Second Officer reads a gale warning and two navigational warnings to the Master on the phone, and gives the barometer trend.",
+    "ru": "Ночью второй помощник по телефону зачитывает капитану штормовое предупреждение и два навигационных и сообщает тенденцию барометра.",
+    "ua": "Уночі другий помічник телефоном зачитує капітанові штормове попередження й два навігаційні та повідомляє тенденцію барометра.",
+    "pl": "Nocą Second Officer czyta kapitanowi przez telefon ostrzeżenie sztormowe i dwa ostrzeżenia nawigacyjne oraz podaje tendencję barometru.",
+    "ro": "Noaptea, ofițerul doi îi citește comandantului la telefon un avertisment de furtună și două avertismente de navigație și dă tendința barometrului."
+   },
+   "lines": [
+    {
+     "speaker": "Second Officer",
+     "accent": "filipino",
+     "gender": "female",
+     "text": "Captain, Second Officer here. We have a gale warning on NAVTEX."
+    },
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Go ahead."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "filipino",
+     "gender": "female",
+     "text": "Southwest seven, increasing gale eight to severe gale nine, soon. Veering northwest six later. Sea state rough, becoming very rough. Visibility moderate, occasionally poor in rain."
+    },
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Soon — that's six to twelve hours. What's the barometer doing?"
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "filipino",
+     "gender": "female",
+     "text": "Falling. Nine nine eight hectopascals, down four in the last three hours."
+    },
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "That's fast. Anything else on NAVTEX?"
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "filipino",
+     "gender": "female",
+     "text": "A navigational warning: the west cardinal buoy at the channel entrance is off station and unlit. And a firing exercise tomorrow from oh-eight-hundred to sixteen hundred, ten miles south of our track."
+    },
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Plot both on the chart and the ECDIS. I'll come up in ten minutes. And call the Chief Officer — we'll prepare for heavy weather."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "filipino",
+     "gender": "female",
+     "text": "Plot both warnings, call the Chief Officer. Understood, Captain."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Капитан, это второй помощник. По NAVTEX штормовое предупреждение.",
+     "ua": "Капітане, це другий помічник. За NAVTEX штормове попередження.",
+     "pl": "Kapitanie, tu Second Officer. Mamy ostrzeżenie sztormowe na NAVTEX.",
+     "ro": "Comandante, aici ofițerul doi. Avem avertisment de furtună pe NAVTEX."
+    },
+    {
+     "ru": "Слушаю.",
+     "ua": "Слухаю.",
+     "pl": "Słucham.",
+     "ro": "Te ascult."
+    },
+    {
+     "ru": "Юго-западный семь, усиливается до шторма восемь — сильного шторма девять, в ближайшие 6–12 часов. Позже поворачивает на северо-западный шесть. Волнение сильное, усиливается до очень сильного. Видимость умеренная, временами плохая в дожде.",
+     "ua": "Південно-західний сім, посилюється до шторму вісім — сильного шторму дев'ять, найближчими 6–12 годинами. Пізніше повертає на північно-західний шість. Хвилювання сильне, посилюється до дуже сильного. Видимість помірна, часом погана в дощі.",
+     "pl": "Południowo-zachodni siedem, wzmagający się do sztormu osiem, silnego sztormu dziewięć, wkrótce. Później skręcający na północno-zachodni sześć. Morze wzburzone, przechodzące w bardzo wzburzone. Widzialność umiarkowana, okresami słaba w deszczu.",
+     "ro": "Sud-vest șapte, intensificându-se la furtună opt până la furtună puternică nouă, în curând. Mai târziu rotindu-se spre nord-vest șase. Marea agitată, devenind foarte agitată. Vizibilitate moderată, ocazional slabă în ploaie."
+    },
+    {
+     "ru": "Soon — это через шесть–двенадцать часов. Что барометр?",
+     "ua": "Soon — це за шість–дванадцять годин. Що барометр?",
+     "pl": "Soon — to sześć do dwunastu godzin. Co barometr?",
+     "ro": "Soon — adică în șase–douăsprezece ore. Ce face barometrul?"
+    },
+    {
+     "ru": "Падает. Девятьсот девяносто восемь гектопаскалей, минус четыре за последние три часа.",
+     "ua": "Падає. Дев'ятсот дев'яносто вісім гектопаскалів, мінус чотири за останні три години.",
+     "pl": "Spada. Dziewięćset dziewięćdziesiąt osiem hektopaskali, o cztery w ciągu ostatnich trzech godzin.",
+     "ro": "Scade. Nouă sute nouăzeci și opt de hectopascali, minus patru în ultimele trei ore."
+    },
+    {
+     "ru": "Быстро. Что ещё по NAVTEX?",
+     "ua": "Швидко. Що ще за NAVTEX?",
+     "pl": "Szybko. Coś jeszcze na NAVTEX?",
+     "ro": "Repede. Altceva pe NAVTEX?"
+    },
+    {
+     "ru": "Навигационное предупреждение: западный кардинальный буй на входе в канал смещён с места и не горит. И завтра стрельбы с 08:00 до 16:00, в десяти милях к югу от нашего пути.",
+     "ua": "Навігаційне попередження: західний кардинальний буй на вході в канал зміщено з місця, він не горить. І завтра стрільби з 08:00 до 16:00, за десять миль на південь від нашого шляху.",
+     "pl": "Ostrzeżenie nawigacyjne: pława kardynalna zachodnia przy wejściu do kanału jest poza pozycją i nieoświetlona. I jutro ćwiczenia strzelaniem od 08:00 do 16:00, dziesięć mil na południe od naszej trasy.",
+     "ro": "Un avertisment de navigație: geamandura cardinală vest de la intrarea în canal e deplasată și fără lumină. Și mâine exercițiu de tragere de la 08:00 la 16:00, la zece mile sud de drumul nostru."
+    },
+    {
+     "ru": "Нанесите оба на карту и в ЭКНИС. Поднимусь через десять минут. И вызовите старпома — будем готовиться к шторму.",
+     "ua": "Нанесіть обидва на карту й в ЕКНІС. Піднімуся за десять хвилин. І викличте старпома — готуватимемося до шторму.",
+     "pl": "Nanieś oba na mapę i do ECDIS. Wejdę za dziesięć minut. I wezwij Chief Officera — przygotujemy się na ciężką pogodę.",
+     "ro": "Treceți-le pe amândouă pe hartă și în ECDIS. Urc în zece minute. Și chemați-l pe secund — ne pregătim de vreme rea."
+    },
+    {
+     "ru": "Нанести оба предупреждения, вызвать старпома. Поняла, капитан.",
+     "ua": "Нанести обидва попередження, викликати старпома. Зрозуміла, капітане.",
+     "pl": "Nanieść oba ostrzeżenia, wezwać Chief Officera. Zrozumiałam, kapitanie.",
+     "ro": "Trec ambele avertismente, îl chem pe secund. Am înțeles, comandante."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How strong will the wind become?",
+     "options": [
+      "Gale 8 to severe gale 9",
+      "Force 7 only",
+      "Storm 10",
+      "Hurricane 12"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Increasing gale eight to severe gale nine.\"",
+      "ru": "«Increasing gale eight to severe gale nine» — до 8–9 баллов.",
+      "ua": "«Increasing gale eight to severe gale nine» — до 8–9 балів.",
+      "pl": "„Increasing gale eight to severe gale nine” — do 8–9°B.",
+      "ro": "„Increasing gale eight to severe gale nine” — până la forța 8–9."
+     }
+    },
+    {
+     "q": "When is the gale expected?",
+     "options": [
+      "Within 6 hours",
+      "In 6 to 12 hours (\"soon\")",
+      "Now",
+      "After 12 hours"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Soon = 6–12 hours; imminent = within 6; later = after 12.",
+      "ru": "Soon — 6–12 часов; imminent — до 6; later — позже 12.",
+      "ua": "Soon — 6–12 годин; imminent — до 6; later — пізніше 12.",
+      "pl": "Soon — 6–12 h; imminent — do 6; later — po 12.",
+      "ro": "Soon — 6–12 ore; imminent — sub 6; later — după 12."
+     }
+    },
+    {
+     "q": "How will the wind change later?",
+     "options": [
+      "It will veer northwest, force 6",
+      "It will back southeast",
+      "It will veer east, force 10",
+      "It will stop"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Veering northwest six later\" — clockwise.",
+      "ru": "«Veering northwest six later» — по часовой стрелке.",
+      "ua": "«Veering northwest six later» — за годинниковою стрілкою.",
+      "pl": "„Veering northwest six later” — zgodnie z zegarem.",
+      "ro": "„Veering northwest six later” — în sensul acelor de ceasornic."
+     }
+    },
+    {
+     "q": "What is the barometer doing?",
+     "options": [
+      "Steady at 1013",
+      "Rising fast",
+      "Falling: 989 hPa, down 3 in 4 hours",
+      "Falling: 998 hPa, down 4 in 3 hours"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Nine nine eight… down four in the last three hours.\"",
+      "ru": "«Nine nine eight… down four in three hours».",
+      "ua": "«Nine nine eight… down four in three hours».",
+      "pl": "„Nine nine eight… down four in three hours”.",
+      "ro": "„Nine nine eight… down four in three hours”."
+     }
+    },
+    {
+     "q": "What is wrong with the buoy?",
+     "options": [
+      "It has sunk with its light on",
+      "It is new",
+      "It is painted the wrong colour",
+      "It is off station and unlit"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Off station and unlit.\"",
+      "ru": "«Off station and unlit» — смещён и не горит.",
+      "ua": "«Off station and unlit» — зміщений і не горить.",
+      "pl": "„Off station and unlit” — nie na pozycji i nieoświetlona.",
+      "ro": "„Off station and unlit” — deplasată și fără lumină."
+     }
+    },
+    {
+     "q": "What does the Master ask the Second Officer to do?",
+     "options": [
+      "Call the agent",
+      "Plot both warnings and call the Chief Officer",
+      "Ignore the firing exercise",
+      "Change course at once"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Plot both on the chart and the ECDIS… call the Chief Officer.\"",
+      "ru": "Нанести оба и вызвать старпома.",
+      "ua": "Нанести обидва й викликати старпома.",
+      "pl": "Nanieść oba i wezwać Chief Officera.",
+      "ro": "Să le treacă pe ambele și să-l cheme pe secund."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "Preparing for the gale",
+    "ru": "Подготовка к шторму",
+    "ua": "Підготовка до шторму",
+    "pl": "Przygotowanie na sztorm",
+    "ro": "Pregătirea pentru furtună"
+   },
+   "scene": {
+    "en": "The Master and the Chief Officer go through the heavy weather checklist: securing, doors, lifelines, speed and heading, ballast, the crew and a danger message.",
+    "ru": "Капитан и старпом проходят чек-лист подготовки к шторму: раскрепление, двери, леера, скорость и курс, балласт, экипаж и сообщение об опасности.",
+    "ua": "Капітан і старпом проходять чек-лист підготовки до шторму: закріплення, двері, леєри, швидкість і курс, баласт, екіпаж і повідомлення про небезпеку.",
+    "pl": "Kapitan i Chief Officer przechodzą listę na ciężką pogodę: zabezpieczenie, drzwi, liny, prędkość i kurs, balast, załoga i komunikat o niebezpieczeństwie.",
+    "ro": "Comandantul și ofițerul secund parcurg lista pentru vreme rea: amararea, ușile, parâmele, viteza și drumul, balastul, echipajul și un mesaj de pericol."
+   },
+   "lines": [
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "The gale is expected around midnight. Chief, start the heavy weather checklist."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "ukrainian",
+     "gender": "female",
+     "text": "Yes, Captain. The Bosun's team will secure everything on deck and check the lashings. All weathertight doors and ventilators will be closed by twenty hundred."
+    },
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "No work on deck after that. If anyone must go out, two people, with lifelines rigged, and the bridge must know."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "ukrainian",
+     "gender": "female",
+     "text": "Understood. I'll tell the cook and the engine room to secure everything below as well."
+    },
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Good. We'll reduce speed and keep the wind and sea about thirty degrees on the starboard bow. With the sea on the beam she's likely to roll heavily."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "ukrainian",
+     "gender": "female",
+     "text": "We're in ballast. Shall I fill number three double bottoms? It will keep the propeller deeper."
+    },
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Yes, as far as the stability calculation allows. Check it first."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "ukrainian",
+     "gender": "female",
+     "text": "And the crew?"
+    },
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Announce it on the PA at nineteen hundred. Everyone secures their cabin."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "ukrainian",
+     "gender": "female",
+     "text": "Will do. And if the wind goes above force ten without a warning, we send a danger message."
+    },
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Correct — SOLAS chapter five. Thank you, Chief."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Шторм ожидается около полуночи. Чиф, начинайте чек-лист подготовки к шторму.",
+     "ua": "Шторм очікується близько опівночі. Чифе, починайте чек-лист підготовки до шторму.",
+     "pl": "Sztorm spodziewany jest około północy. Chief, zacznij listę kontrolną na ciężką pogodę.",
+     "ro": "Furtuna e așteptată pe la miezul nopții. Chief, începe lista pentru vreme rea."
+    },
+    {
+     "ru": "Есть, капитан. Команда боцмана раскрепит всё на палубе и проверит крепления. Все непроницаемые двери и вентиляторы будут задраены к 20:00.",
+     "ua": "Є, капітане. Команда боцмана закріпить усе на палубі й перевірить кріплення. Усі погодонепроникні двері й вентилятори буде задраєно до 20:00.",
+     "pl": "Tak jest, kapitanie. Ekipa bosmana zabezpieczy wszystko na pokładzie i sprawdzi odciągi. Wszystkie drzwi strugoszczelne i wentylatory będą zamknięte do 20:00.",
+     "ro": "Da, comandante. Echipa bocmanului amarează tot pe punte și verifică amarările. Toate ușile etanșe și ventilatoarele vor fi închise până la 20:00."
+    },
+    {
+     "ru": "После этого никаких работ на палубе. Если кому-то надо выйти — вдвоём, при натянутых леерах, и мостик должен знать.",
+     "ua": "Після цього жодних робіт на палубі. Якщо комусь треба вийти — удвох, з натягнутими леєрами, і місток має знати.",
+     "pl": "Potem żadnej pracy na pokładzie. Jeśli ktoś musi wyjść — we dwóch, przy rozciągniętych linach, i mostek musi wiedzieć.",
+     "ro": "După aceea nicio lucrare pe punte. Dacă trebuie să iasă cineva — doi oameni, cu parâmele întinse, și puntea trebuie să știe."
+    },
+    {
+     "ru": "Понятно. Скажу коку и машине, чтобы тоже всё раскрепили внизу.",
+     "ua": "Зрозуміло. Скажу кокові й машині, щоб теж усе закріпили внизу.",
+     "pl": "Zrozumiałam. Powiem kucharzowi i maszynowni, żeby też wszystko zabezpieczyli na dole.",
+     "ro": "Am înțeles. Le spun bucătarului și mașinii să amareze și ei tot jos."
+    },
+    {
+     "ru": "Хорошо. Снизим скорость и будем держать ветер и волну градусов тридцать справа по носу. С волной в борт её, скорее всего, будет сильно качать.",
+     "ua": "Добре. Знизимо швидкість і триматимемо вітер і хвилю градусів тридцять праворуч по носу. З хвилею в борт її, найімовірніше, сильно гойдатиме.",
+     "pl": "Dobrze. Zmniejszymy prędkość i będziemy trzymać wiatr i falę około trzydziestu stopni na prawy dziób. Z falą w burtę prawdopodobnie będzie się mocno kołysał.",
+     "ro": "Bine. Reducem viteza și ținem vântul și valul cam la treizeci de grade în prova tribord. Cu valul din travers probabil va avea ruliu puternic."
+    },
+    {
+     "ru": "Мы в балласте. Заполнить третьи междудонные танки? Винт будет глубже.",
+     "ua": "Ми в баласті. Заповнити треті міждонні танки? Гвинт буде глибше.",
+     "pl": "Jesteśmy w balaście. Napełnić zbiorniki dna podwójnego numer trzy? Śruba będzie głębiej.",
+     "ro": "Suntem în balast. Să umplu dublurile de fund numărul trei? Elicea va fi mai adânc."
+    },
+    {
+     "ru": "Да, насколько позволяет расчёт остойчивости. Сначала проверьте его.",
+     "ua": "Так, наскільки дозволяє розрахунок остійності. Спершу перевірте його.",
+     "pl": "Tak, na ile pozwala obliczenie stateczności. Najpierw je sprawdź.",
+     "ro": "Da, cât permite calculul de stabilitate. Verifică-l întâi."
+    },
+    {
+     "ru": "А экипаж?",
+     "ua": "А екіпаж?",
+     "pl": "A załoga?",
+     "ro": "Și echipajul?"
+    },
+    {
+     "ru": "Объявите по трансляции в 19:00. Каждый раскрепляет свою каюту.",
+     "ua": "Оголосіть по трансляції о 19:00. Кожен закріплює свою каюту.",
+     "pl": "Ogłoś przez rozgłośnię o 19:00. Każdy zabezpiecza swoją kabinę.",
+     "ro": "Anunță prin stație la 19:00. Fiecare își amarează cabina."
+    },
+    {
+     "ru": "Сделаю. И если ветер будет выше десяти баллов без предупреждения — отправляем сообщение об опасности.",
+     "ua": "Зроблю. І якщо вітер буде понад десять балів без попередження — надсилаємо повідомлення про небезпеку.",
+     "pl": "Zrobię. A jeśli wiatr przekroczy 10°B bez ostrzeżenia, wysyłamy komunikat o niebezpieczeństwie.",
+     "ro": "Așa fac. Și dacă vântul trece de forța zece fără avertisment, trimitem un mesaj de pericol."
+    },
+    {
+     "ru": "Верно — глава V СОЛАС. Спасибо, чиф.",
+     "ua": "Правильно — розділ V СОЛАС. Дякую, чифе.",
+     "pl": "Zgadza się — rozdział V SOLAS. Dziękuję, Chief.",
+     "ro": "Corect — capitolul V SOLAS. Mulțumesc, Chief."
+    }
+   ],
+   "questions": [
+    {
+     "q": "When is the gale expected?",
+     "options": [
+      "Around midnight",
+      "At 20:00",
+      "Tomorrow evening",
+      "At 19:00"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"The gale is expected around midnight.\"",
+      "ru": "«Around midnight» — около полуночи.",
+      "ua": "«Around midnight» — близько опівночі.",
+      "pl": "„Around midnight” — około północy.",
+      "ro": "„Around midnight” — pe la miezul nopții."
+     }
+    },
+    {
+     "q": "By when will the weathertight doors be closed?",
+     "options": [
+      "19:00",
+      "Midnight",
+      "20:00",
+      "08:00"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Closed by twenty hundred.\"",
+      "ru": "«By twenty hundred» — к 20:00.",
+      "ua": "«By twenty hundred» — до 20:00.",
+      "pl": "„By twenty hundred” — do 20:00.",
+      "ro": "„By twenty hundred” — până la 20:00."
+     }
+    },
+    {
+     "q": "What is the rule for going out on deck in the storm?",
+     "options": [
+      "No rule",
+      "Anyone alone",
+      "Only the cook",
+      "Two people, lifelines rigged, the bridge informed"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Two people, with lifelines rigged, and the bridge must know.\"",
+      "ru": "Вдвоём, леера натянуты, мостик знает.",
+      "ua": "Удвох, леєри натягнуті, місток знає.",
+      "pl": "We dwóch, liny rozciągnięte, mostek wie.",
+      "ro": "Doi oameni, parâme întinse, puntea anunțată."
+     }
+    },
+    {
+     "q": "Which heading will they keep?",
+     "options": [
+      "Sea 90° on the port side",
+      "Wind and sea about 30° on the starboard bow",
+      "Wind right astern",
+      "Sea on the beam"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "With the sea on the beam the ship would roll heavily.",
+      "ru": "С волной в борт судно сильно качало бы.",
+      "ua": "З хвилею в борт судно сильно гойдало б.",
+      "pl": "Z falą w burtę statek mocno by się kołysał.",
+      "ro": "Cu valul din travers nava ar avea ruliu puternic."
+     }
+    },
+    {
+     "q": "Why does the Chief Officer want more ballast?",
+     "options": [
+      "To clean the tanks",
+      "To make the ship faster",
+      "To load cargo",
+      "To keep the propeller deeper in the water"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "A light ship slams and its propeller races.",
+      "ru": "Лёгкое судно бьёт днищем, винт оголяется.",
+      "ua": "Легке судно б'є днищем, гвинт оголюється.",
+      "pl": "Lekki statek uderza dnem, śruba wychodzi z wody.",
+      "ro": "O navă ușoară bate cu fundul, iar elicea iese din apă."
+     }
+    },
+    {
+     "q": "When will they send a danger message?",
+     "options": [
+      "When the cook asks",
+      "If the wind goes above force 10 without a warning",
+      "At midnight in any case",
+      "Never"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "SOLAS V/31.",
+      "ru": "СОЛАС V/31.",
+      "ua": "СОЛАС V/31.",
+      "pl": "SOLAS V/31.",
+      "ro": "SOLAS V/31."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Forecast language: increasing, veering, becoming, occasionally",
+    "ru": "Язык прогноза: increasing, veering, becoming, occasionally",
+    "ua": "Мова прогнозу: increasing, veering, becoming, occasionally",
+    "pl": "Język prognozy: increasing, veering, becoming, occasionally",
+    "ro": "Limbajul prognozei: increasing, veering, becoming, occasionally"
+   },
+   "body": {
+    "en": "Marine forecasts use a short, fixed language. The words to know:\n• **increasing** / **decreasing** — getting stronger / weaker: southwest 7, **increasing** gale 8\n• **veering** / **backing** — turning clockwise / anticlockwise: **veering** northwest 6\n• **becoming** — changing to: rough, **becoming** very rough\n• **occasionally** — at times: moderate, **occasionally** poor\n• **imminent** / **soon** / **later** — within 6 h / 6–12 h / after 12 h\n• **then** — after that: rain, **then** showers\n\nThe order is always: wind — sea — weather — visibility. Read it back in the same order.",
+    "ru": "Морские прогнозы пишут коротким устойчивым языком. Что нужно знать:\n• **increasing** / **decreasing** — усиливаясь / ослабевая: southwest 7, **increasing** gale 8\n• **veering** / **backing** — поворачивая по часовой / против часовой стрелки: **veering** northwest 6\n• **becoming** — переходя в: rough, **becoming** very rough — сильное, переходящее в очень сильное\n• **occasionally** — временами: moderate, **occasionally** poor — умеренная, временами плохая\n• **imminent** / **soon** / **later** — до 6 ч / 6–12 ч / позже 12 ч\n• **then** — затем: rain, **then** showers — дождь, затем ливни\n\nПорядок всегда: ветер — море — погода — видимость. Повторяйте в том же порядке.",
+    "ua": "Морські прогнози пишуть короткою сталою мовою. Що треба знати:\n• **increasing** / **decreasing** — посилюючись / слабшаючи: southwest 7, **increasing** gale 8\n• **veering** / **backing** — повертаючи за годинниковою / проти годинникової стрілки: **veering** northwest 6\n• **becoming** — переходячи в: rough, **becoming** very rough — сильне, що переходить у дуже сильне\n• **occasionally** — часом: moderate, **occasionally** poor — помірна, часом погана\n• **imminent** / **soon** / **later** — до 6 год / 6–12 год / пізніше 12 год\n• **then** — потім: rain, **then** showers — дощ, потім зливи\n\nПорядок завжди: вітер — море — погода — видимість. Повторюйте в тому самому порядку.",
+    "pl": "Prognozy morskie mają krótki, stały język. Co trzeba znać:\n• **increasing** / **decreasing** — wzmagający się / słabnący: southwest 7, **increasing** gale 8\n• **veering** / **backing** — skręcający zgodnie / przeciwnie do wskazówek zegara: **veering** northwest 6\n• **becoming** — przechodzący w: rough, **becoming** very rough — wzburzone, przechodzące w bardzo wzburzone\n• **occasionally** — okresami: moderate, **occasionally** poor — umiarkowana, okresami słaba\n• **imminent** / **soon** / **later** — do 6 h / 6–12 h / po 12 h\n• **then** — potem: rain, **then** showers — deszcz, potem przelotne opady\n\nKolejność zawsze: wiatr — morze — pogoda — widzialność. Powtarzaj w tej samej kolejności.",
+    "ro": "Prognozele maritime au un limbaj scurt și fix. Ce trebuie să știi:\n• **increasing** / **decreasing** — intensificându-se / slăbind: southwest 7, **increasing** gale 8\n• **veering** / **backing** — rotindu-se în sensul / invers acelor de ceasornic: **veering** northwest 6\n• **becoming** — devenind: rough, **becoming** very rough — agitată, devenind foarte agitată\n• **occasionally** — ocazional: moderate, **occasionally** poor — moderată, ocazional slabă\n• **imminent** / **soon** / **later** — sub 6 h / 6–12 h / după 12 h\n• **then** — apoi: rain, **then** showers — ploaie, apoi averse\n\nOrdinea e mereu: vânt — mare — vreme — vizibilitate. Repet-o în aceeași ordine."
+   },
+   "examples": [
+    "Southwest seven, increasing gale eight, soon.",
+    "Veering northwest six later.",
+    "Sea state rough, becoming very rough.",
+    "Visibility moderate, occasionally poor.",
+    "Rain, then showers."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Юго-западный семь, усиливается до шторма восемь, через 6–12 часов.",
+     "ua": "Південно-західний сім, посилюється до шторму вісім, за 6–12 годин.",
+     "pl": "Południowo-zachodni siedem, wzmagający się do sztormu osiem, wkrótce.",
+     "ro": "Sud-vest șapte, intensificându-se la furtună opt, în curând."
+    },
+    {
+     "ru": "Позже поворачивает на северо-западный шесть.",
+     "ua": "Пізніше повертає на північно-західний шість.",
+     "pl": "Później skręcający na północno-zachodni sześć.",
+     "ro": "Mai târziu rotindu-se spre nord-vest șase."
+    },
+    {
+     "ru": "Волнение сильное, переходящее в очень сильное.",
+     "ua": "Хвилювання сильне, що переходить у дуже сильне.",
+     "pl": "Morze wzburzone, przechodzące w bardzo wzburzone.",
+     "ro": "Marea agitată, devenind foarte agitată."
+    },
+    {
+     "ru": "Видимость умеренная, временами плохая.",
+     "ua": "Видимість помірна, часом погана.",
+     "pl": "Widzialność umiarkowana, okresami słaba.",
+     "ro": "Vizibilitate moderată, ocazional slabă."
+    },
+    {
+     "ru": "Дождь, затем ливни.",
+     "ua": "Дощ, потім зливи.",
+     "pl": "Deszcz, potem przelotne opady.",
+     "ro": "Ploaie, apoi averse."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "How sure: will, is expected to, likely, may, unlikely",
+     "ru": "Насколько вероятно: will, is expected to, likely, may, unlikely",
+     "ua": "Наскільки ймовірно: will, is expected to, likely, may, unlikely",
+     "pl": "Jak pewne: will, is expected to, likely, may, unlikely",
+     "ro": "Cât de sigur: will, is expected to, likely, may, unlikely"
+    },
+    "body": {
+     "en": "Weather is never certain, so say how sure you are — from most to least:\n• **will** — we are sure: The wind **will** veer northwest.\n• **is expected to** — the forecast says so: The gale **is expected to** reach us around midnight.\n• **is likely to** / **probably** — more yes than no: She **is likely to** roll heavily.\n• **may** / **could** — possible: Visibility **may** fall to poor in rain.\n• **is unlikely to** — more no than yes: The wind **is unlikely to** go above force 9.\n\nAfter **expected**, **likely** and **unlikely** comes **to** + verb.",
+     "ru": "Погода никогда не бывает точной, поэтому говорите, насколько уверены, — от большего к меньшему:\n• **will** — уверены: The wind **will** veer northwest. — Ветер повернёт на северо-запад.\n• **is expected to** — так говорит прогноз: The gale **is expected to** reach us around midnight. — Шторм ожидается около полуночи.\n• **is likely to** / **probably** — скорее да: She **is likely to** roll heavily. — Её, вероятно, будет сильно качать.\n• **may** / **could** — возможно: Visibility **may** fall to poor in rain. — В дожде видимость может ухудшиться.\n• **is unlikely to** — скорее нет: The wind **is unlikely to** go above force 9. — Ветер вряд ли будет больше 9 баллов.\n\nПосле **expected**, **likely** и **unlikely** идёт **to** + глагол.",
+     "ua": "Погода ніколи не буває точною, тож кажіть, наскільки впевнені, — від більшого до меншого:\n• **will** — упевнені: The wind **will** veer northwest. — Вітер поверне на північний захід.\n• **is expected to** — так каже прогноз: The gale **is expected to** reach us around midnight. — Шторм очікується близько опівночі.\n• **is likely to** / **probably** — радше так: She **is likely to** roll heavily. — Її, найімовірніше, сильно гойдатиме.\n• **may** / **could** — можливо: Visibility **may** fall to poor in rain. — У дощі видимість може погіршитися.\n• **is unlikely to** — радше ні: The wind **is unlikely to** go above force 9. — Вітер навряд чи буде понад 9 балів.\n\nПісля **expected**, **likely** й **unlikely** іде **to** + дієслово.",
+     "pl": "Pogoda nigdy nie jest pewna, więc mów, na ile jesteś pewien — od najbardziej do najmniej:\n• **will** — jesteśmy pewni: The wind **will** veer northwest. — Wiatr skręci na północny zachód.\n• **is expected to** — tak mówi prognoza: The gale **is expected to** reach us around midnight. — Sztorm ma do nas dotrzeć około północy.\n• **is likely to** / **probably** — raczej tak: She **is likely to** roll heavily. — Prawdopodobnie będzie się mocno kołysał.\n• **may** / **could** — możliwe: Visibility **may** fall to poor in rain. — W deszczu widzialność może spaść do słabej.\n• **is unlikely to** — raczej nie: The wind **is unlikely to** go above force 9. — Wiatr raczej nie przekroczy 9°B.\n\nPo **expected**, **likely** i **unlikely** idzie **to** + czasownik.",
+     "ro": "Vremea nu e niciodată sigură, așa că spune cât de sigur ești — de la mult la puțin:\n• **will** — suntem siguri: The wind **will** veer northwest. — Vântul se va roti spre nord-vest.\n• **is expected to** — așa spune prognoza: The gale **is expected to** reach us around midnight. — Furtuna e așteptată să ajungă la noi pe la miezul nopții.\n• **is likely to** / **probably** — mai degrabă da: She **is likely to** roll heavily. — Probabil va avea ruliu puternic.\n• **may** / **could** — posibil: Visibility **may** fall to poor in rain. — Vizibilitatea poate scădea la slabă în ploaie.\n• **is unlikely to** — mai degrabă nu: The wind **is unlikely to** go above force 9. — Vântul probabil nu va trece de forța 9.\n\nDupă **expected**, **likely** și **unlikely** urmează **to** + verb."
+    },
+    "examples": [
+     "The wind will veer northwest.",
+     "The gale is expected to reach us around midnight.",
+     "She is likely to roll heavily.",
+     "Visibility may fall to poor in rain.",
+     "The wind is unlikely to go above force nine."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Ветер повернёт на северо-запад.",
+      "ua": "Вітер поверне на північний захід.",
+      "pl": "Wiatr skręci na północny zachód.",
+      "ro": "Vântul se va roti spre nord-vest."
+     },
+     {
+      "ru": "Шторм ожидается около полуночи.",
+      "ua": "Шторм очікується близько опівночі.",
+      "pl": "Sztorm ma do nas dotrzeć około północy.",
+      "ro": "Furtuna e așteptată pe la miezul nopții."
+     },
+     {
+      "ru": "Её, вероятно, будет сильно качать.",
+      "ua": "Її, найімовірніше, сильно гойдатиме.",
+      "pl": "Prawdopodobnie będzie się mocno kołysał.",
+      "ro": "Probabil va avea ruliu puternic."
+     },
+     {
+      "ru": "В дожде видимость может ухудшиться до плохой.",
+      "ua": "У дощі видимість може погіршитися до поганої.",
+      "pl": "W deszczu widzialność może spaść do słabej.",
+      "ro": "Vizibilitatea poate scădea la slabă în ploaie."
+     },
+     {
+      "ru": "Ветер вряд ли будет больше девяти баллов.",
+      "ua": "Вітер навряд чи буде понад дев'ять балів.",
+      "pl": "Wiatr raczej nie przekroczy dziewięciu w skali Beauforta.",
+      "ro": "Vântul probabil nu va trece de forța nouă."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "gale",
+    "options": [
+     "gate",
+     "gale",
+     "goal",
+     "gall"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "veering",
+    "options": [
+     "veering",
+     "wearing",
+     "fearing",
+     "bearing"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Veering — turning clockwise (of wind); bearing — a direction in degrees.",
+     "ru": "Veering — поворот ветра по часовой; bearing — пеленг.",
+     "ua": "Veering — поворот вітру за годинниковою; bearing — пеленг.",
+     "pl": "Veering — skręt wiatru zgodnie z zegarem; bearing — namiar.",
+     "ro": "Veering — rotirea vântului în sensul acelor; bearing — relevment."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Nine nine eight hectopascals.",
+    "options": [
+     "989 hPa",
+     "998 hPa",
+     "98 hPa",
+     "1008 hPa"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "From oh-eight-hundred to sixteen hundred.",
+    "options": [
+     "18:00–06:00",
+     "06:00–18:00",
+     "08:00–16:00",
+     "08:00–18:00"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "forecast",
+      "tr": {
+       "en": "what the weather is expected to be",
+       "ru": "прогноз",
+       "ua": "прогноз",
+       "pl": "prognoza",
+       "ro": "prognoză"
+      }
+     },
+     {
+      "en": "gale",
+      "tr": {
+       "en": "a very strong wind, Beaufort force 8 (34–40 knots)",
+       "ru": "шторм (ветер 8 баллов)",
+       "ua": "шторм (вітер 8 балів)",
+       "pl": "sztorm (wiatr 8°B)",
+       "ro": "furtună (vânt de forța 8)"
+      }
+     },
+     {
+      "en": "sea state",
+      "tr": {
+       "en": "how rough the sea is",
+       "ru": "состояние моря (волнение)",
+       "ua": "стан моря (хвилювання)",
+       "pl": "stan morza",
+       "ro": "starea mării"
+      }
+     },
+     {
+      "en": "swell",
+      "tr": {
+       "en": "long waves from a storm far away",
+       "ru": "зыбь",
+       "ua": "брижі (мертва хвиля)",
+       "pl": "martwa fala",
+       "ro": "hulă"
+      }
+     },
+     {
+      "en": "visibility",
+      "tr": {
+       "en": "how far you can see",
+       "ru": "видимость",
+       "ua": "видимість",
+       "pl": "widzialność",
+       "ro": "vizibilitate"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "navigational warning",
+      "tr": {
+       "en": "a message about a danger to navigation",
+       "ru": "навигационное предупреждение",
+       "ua": "навігаційне попередження",
+       "pl": "ostrzeżenie nawigacyjne",
+       "ro": "avertisment de navigație"
+      }
+     },
+     {
+      "en": "adrift",
+      "tr": {
+       "en": "floating free, not held in place",
+       "ru": "дрейфующий, сорванный",
+       "ua": "що дрейфує, зірваний",
+       "pl": "dryfujący, zerwany",
+       "ro": "în derivă"
+      }
+     },
+     {
+      "en": "unlit",
+      "tr": {
+       "en": "with its light not working",
+       "ru": "не горит (огонь не работает)",
+       "ua": "не горить (вогонь не працює)",
+       "pl": "nieoświetlony",
+       "ro": "nefuncțional (fără lumină)"
+      }
+     },
+     {
+      "en": "lifeline",
+      "tr": {
+       "en": "a rope rigged along the deck to hold on to",
+       "ru": "штормовой леер",
+       "ua": "штормовий леєр",
+       "pl": "lina bezpieczeństwa (sztormowa)",
+       "ro": "parâmă de siguranță"
+      }
+     },
+     {
+      "en": "roll",
+      "tr": {
+       "en": "(of a ship) to move from side to side",
+       "ru": "качаться с борта на борт (бортовая качка)",
+       "ua": "гойдатися з борту на борт (бортова хитавиця)",
+       "pl": "kołysać się na burty",
+       "ro": "a se legăna (ruliu)"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "barometer",
+    "answer": "barometer"
+   },
+   {
+    "type": "type",
+    "say": "Secure everything on deck.",
+    "answer": "secure everything on deck"
+   },
+   {
+    "type": "type",
+    "say": "The buoy is unlit.",
+    "answer": "the buoy is unlit"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report the forecast to the Master",
+     "ru": "Доложите прогноз капитану",
+     "ua": "Доповідайте прогноз капітану",
+     "pl": "Zamelduj prognozę kapitanowi",
+     "ro": "Raportează prognoza comandantului"
+    },
+    "options": [
+     "Wind is big, maybe storm, I think.",
+     "Gale soonly coming more big.",
+     "Weather bad, very bad, Captain.",
+     "Southwest seven, increasing gale eight, soon."
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Direction, force, change, timing — in forecast words.",
+     "ru": "Направление, сила, изменение, время — словами прогноза.",
+     "ua": "Напрямок, сила, зміна, час — словами прогнозу.",
+     "pl": "Kierunek, siła, zmiana, czas — słowami prognozy.",
+     "ro": "Direcție, forță, schimbare, moment — în cuvintele prognozei."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report a navigational warning",
+     "ru": "Доложите навигационное предупреждение",
+     "ua": "Доповідайте навігаційне попередження",
+     "pl": "Zamelduj ostrzeżenie nawigacyjne",
+     "ro": "Raportează un avertisment de navigație"
+    },
+    "options": [
+     "Buoy is gone somewhere, dark.",
+     "A buoy problem, west.",
+     "The west cardinal buoy is off station and unlit.",
+     "The buoy west is not light and moved maybe."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Which buoy, what is wrong: off station, unlit.",
+     "ru": "Какой буй и что с ним: смещён, не горит.",
+     "ua": "Який буй і що з ним: зміщений, не горить.",
+     "pl": "Która pława i co z nią: nie na pozycji, nieoświetlona.",
+     "ro": "Ce geamandură și ce are: deplasată, fără lumină."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Say the ship will probably roll",
+     "ru": "Скажите, что судно, вероятно, будет качать",
+     "ua": "Скажіть, що судно, найімовірніше, гойдатиме",
+     "pl": "Powiedz, że statek prawdopodobnie będzie się kołysał",
+     "ro": "Spune că nava probabil va avea ruliu"
+    },
+    "options": [
+     "She will maybe probably roll.",
+     "She is likely to roll heavily.",
+     "She is likely roll heavily.",
+     "She likely rolls heavy will."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "is likely to + verb.",
+     "ru": "is likely to + глагол.",
+     "ua": "is likely to + дієслово.",
+     "pl": "is likely to + czasownik.",
+     "ro": "is likely to + verb."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Southwest seven, ___ gale eight.",
+    "options": [
+     "bigger",
+     "growing",
+     "increasing",
+     "raising"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Forecast word for getting stronger: increasing.",
+     "ru": "В прогнозе усиление — increasing.",
+     "ua": "У прогнозі посилення — increasing.",
+     "pl": "W prognozie wzmaganie — increasing.",
+     "ro": "În prognoză, intensificarea — increasing."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Sea state rough, ___ very rough.",
+    "options": [
+     "turning on",
+     "becoming",
+     "getting to",
+     "making"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "becoming = changing to.",
+     "ru": "becoming — переходя в.",
+     "ua": "becoming — переходячи в.",
+     "pl": "becoming — przechodząc w.",
+     "ro": "becoming — devenind."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The gale is expected ___ reach us around midnight.",
+    "options": [
+     "—",
+     "to",
+     "of",
+     "for"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "expected + to + verb.",
+     "ru": "expected + to + глагол.",
+     "ua": "expected + to + дієслово.",
+     "pl": "expected + to + czasownik.",
+     "ro": "expected + to + verb."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Imminent means within ___ hours.",
+    "options": [
+     "24",
+     "12",
+     "6",
+     "3"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "imminent < 6 h, soon 6–12 h, later > 12 h.",
+     "ru": "imminent < 6 ч, soon 6–12 ч, later > 12 ч.",
+     "ua": "imminent < 6 год, soon 6–12 год, later > 12 год.",
+     "pl": "imminent < 6 h, soon 6–12 h, later > 12 h.",
+     "ro": "imminent < 6 h, soon 6–12 h, later > 12 h."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Force eight on the Beaufort scale is a ___.",
+    "options": [
+     "hurricane",
+     "gale",
+     "storm",
+     "breeze"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "8 gale, 9 severe gale, 10 storm, 12 hurricane force.",
+     "ru": "8 — gale, 9 — severe gale, 10 — storm, 12 — hurricane.",
+     "ua": "8 — gale, 9 — severe gale, 10 — storm, 12 — hurricane.",
+     "pl": "8 — gale, 9 — severe gale, 10 — storm, 12 — hurricane.",
+     "ro": "8 — gale, 9 — severe gale, 10 — storm, 12 — hurricane."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "on NAVTEX",
+     "a gale warning",
+     "we have"
+    ],
+    "answer": "we have a gale warning on navtex",
+    "hint": {
+     "en": "We have a gale warning on NAVTEX.",
+     "ru": "По NAVTEX штормовое предупреждение.",
+     "ua": "За NAVTEX штормове попередження.",
+     "pl": "Mamy ostrzeżenie sztormowe na NAVTEX.",
+     "ro": "Avem avertisment de furtună pe NAVTEX."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the heavy weather checklist",
+     "start"
+    ],
+    "answer": "start the heavy weather checklist",
+    "hint": {
+     "en": "Start the heavy weather checklist.",
+     "ru": "Начинайте чек-лист подготовки к шторму.",
+     "ua": "Починайте чек-лист підготовки до шторму.",
+     "pl": "Zacznij listę na ciężką pogodę.",
+     "ro": "Începe lista pentru vreme rea."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "is falling",
+     "the barometer",
+     "fast"
+    ],
+    "answer": "the barometer is falling fast",
+    "hint": {
+     "en": "The barometer is falling fast.",
+     "ru": "Барометр быстро падает.",
+     "ua": "Барометр швидко падає.",
+     "pl": "Barometr szybko spada.",
+     "ro": "Barometrul scade repede."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "NAVTEX messages are broadcast internationally in English on:",
+    "options": [
+     "121.5 MHz",
+     "518 kHz",
+     "156.8 MHz (channel 16)",
+     "2182 kHz"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "518 kHz — international NAVTEX.",
+     "ru": "518 кГц — международный NAVTEX.",
+     "ua": "518 кГц — міжнародний NAVTEX.",
+     "pl": "518 kHz — międzynarodowy NAVTEX.",
+     "ro": "518 kHz — NAVTEX internațional."
+    }
+   },
+   {
+    "q": "Which NAVTEX subject letter means navigational warnings?",
+    "options": [
+     "A",
+     "B",
+     "E",
+     "D"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A navigational, B weather warnings, D SAR and piracy, E forecasts.",
+     "ru": "A — навигация, B — штормовые, D — ПСО и пиратство, E — прогнозы.",
+     "ua": "A — навігація, B — штормові, D — ПРО й піратство, E — прогнози.",
+     "pl": "A — nawigacyjne, B — sztormowe, D — SAR i piractwo, E — prognozy.",
+     "ro": "A — navigație, B — avertismente meteo, D — SAR și pirați, E — prognoze."
+    }
+   },
+   {
+    "q": "On the open ocean, maritime safety information also comes by:",
+    "options": [
+     "only the agent's e-mail",
+     "only television",
+     "satellite (SafetyNET, SafetyCast)",
+     "only VHF"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "NAVTEX reaches a few hundred miles; satellites cover the oceans.",
+     "ru": "NAVTEX — несколько сотен миль; океан покрывают спутники.",
+     "ua": "NAVTEX — кілька сотень миль; океан покривають супутники.",
+     "pl": "NAVTEX — kilkaset mil; oceany pokrywają satelity.",
+     "ro": "NAVTEX — câteva sute de mile; oceanele sunt acoperite prin satelit."
+    }
+   },
+   {
+    "q": "How many NAVAREAs are there worldwide?",
+    "options": [
+     "12",
+     "21",
+     "100",
+     "5"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The World-Wide Navigational Warning Service has 21 NAVAREAs.",
+     "ru": "Всемирная служба навигационных предупреждений — 21 район.",
+     "ua": "Всесвітня служба навігаційних попереджень — 21 район.",
+     "pl": "Światowa służba ostrzeżeń nawigacyjnych — 21 obszarów.",
+     "ro": "Serviciul mondial de avertismente — 21 de zone."
+    }
+   },
+   {
+    "q": "Force 10 on the Beaufort scale is:",
+    "options": [
+     "a storm",
+     "a gale",
+     "a fresh breeze",
+     "calm"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "8 gale, 9 severe gale, 10 storm.",
+     "ru": "8 — шторм, 9 — сильный шторм, 10 — жестокий шторм.",
+     "ua": "8 — шторм, 9 — сильний шторм, 10 — жорстокий шторм.",
+     "pl": "8 sztorm, 9 silny sztorm, 10 bardzo silny sztorm.",
+     "ro": "8 furtună, 9 furtună puternică, 10 furtună violentă."
+    }
+   },
+   {
+    "q": "A wind that changes from south to west is:",
+    "options": [
+     "imminent",
+     "backing",
+     "veering",
+     "decreasing"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "South → west is clockwise: veering.",
+     "ru": "С юга на запад — по часовой стрелке: veering.",
+     "ua": "З півдня на захід — за годинниковою стрілкою: veering.",
+     "pl": "Z południa na zachód — zgodnie z zegarem: veering.",
+     "ro": "De la sud la vest — în sensul acelor: veering."
+    }
+   },
+   {
+    "q": "In a forecast, \"later\" means:",
+    "options": [
+     "within 6 hours",
+     "never",
+     "after more than 12 hours",
+     "in 6 to 12 hours"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "imminent < 6 h, soon 6–12 h, later > 12 h.",
+     "ru": "imminent < 6 ч, soon 6–12, later > 12.",
+     "ua": "imminent < 6 год, soon 6–12, later > 12.",
+     "pl": "imminent < 6 h, soon 6–12, later > 12.",
+     "ro": "imminent < 6 h, soon 6–12, later > 12."
+    }
+   },
+   {
+    "q": "Visibility \"poor\" means:",
+    "options": [
+     "1,000 metres to 2 miles",
+     "less than 100 metres",
+     "2 to 5 miles",
+     "more than 5 miles"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "good > 5 nm, moderate 2–5, poor 1,000 m–2 nm, very poor < 1,000 m.",
+     "ru": "хорошая > 5 миль, умеренная 2–5, плохая 1000 м–2 мили, очень плохая < 1000 м.",
+     "ua": "добра > 5 миль, помірна 2–5, погана 1000 м–2 милі, дуже погана < 1000 м.",
+     "pl": "dobra > 5 Mm, umiarkowana 2–5, słaba 1000 m–2 Mm, bardzo słaba < 1000 m.",
+     "ro": "bună > 5 Mm, moderată 2–5, slabă 1.000 m–2 Mm, foarte slabă < 1.000 m."
+    }
+   },
+   {
+    "q": "A navigational warning near your route should be:",
+    "options": [
+     "ignored if in daylight",
+     "read and thrown away",
+     "plotted on the chart and in the ECDIS",
+     "given to the cook"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "A warning not plotted is the same as no warning.",
+     "ru": "Не нанесённое предупреждение — всё равно что никакого.",
+     "ua": "Не нанесене попередження — однаково що жодного.",
+     "pl": "Nienaniesione ostrzeżenie to żadne ostrzeżenie.",
+     "ro": "Un avertisment netrecut pe hartă e ca și inexistent."
+    }
+   },
+   {
+    "q": "In the northern hemisphere, with your back to the wind, low pressure is:",
+    "options": [
+     "on your right",
+     "on your left",
+     "behind you",
+     "straight ahead"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Buys Ballot's law; on the right in the southern hemisphere.",
+     "ru": "Закон Бейс-Балло; в южном полушарии — справа.",
+     "ua": "Закон Бейс-Балло; у південній півкулі — праворуч.",
+     "pl": "Prawo Buys-Ballota; na półkuli południowej — po prawej.",
+     "ro": "Legea lui Buys Ballot; în emisfera sudică — în dreapta."
+    }
+   },
+   {
+    "q": "In the northern hemisphere, the dangerous semicircle of a tropical cyclone is:",
+    "options": [
+     "the left-hand half",
+     "there is none",
+     "the right-hand half of its track",
+     "the centre only"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Right in the northern hemisphere, left in the southern.",
+     "ru": "Справа в северном полушарии, слева в южном.",
+     "ua": "Праворуч у північній півкулі, ліворуч у південній.",
+     "pl": "Prawe na północnej, lewe na południowej.",
+     "ro": "Dreapta în emisfera nordică, stânga în cea sudică."
+    }
+   },
+   {
+    "q": "Which is NOT usually part of heavy weather preparations?",
+    "options": [
+     "Rigging lifelines",
+     "Securing loose items",
+     "Opening weathertight doors for ventilation",
+     "Checking lashings"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Weathertight doors are closed, not opened.",
+     "ru": "Непроницаемые двери задраивают, а не открывают.",
+     "ua": "Погодонепроникні двері задраюють, а не відчиняють.",
+     "pl": "Drzwi strugoszczelne się zamyka, nie otwiera.",
+     "ro": "Ușile etanșe se închid, nu se deschid."
+    }
+   },
+   {
+    "q": "SOLAS V/31 requires a ship to report winds of force ___ or above for which no warning was received.",
+    "options": [
+     "12",
+     "10",
+     "6",
+     "8"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Force 10 or above, with no storm warning received.",
+     "ru": "10 баллов и более без штормового предупреждения.",
+     "ua": "10 балів і більше без штормового попередження.",
+     "pl": "10°B lub więcej bez ostrzeżenia.",
+     "ro": "Forța 10 sau mai mult fără avertisment."
+    }
+   },
+   {
+    "q": "\"The gale ___ to reach us around midnight.\"",
+    "options": [
+     "is expecting",
+     "expects",
+     "is expected",
+     "will expect"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "is expected to + verb.",
+     "ru": "is expected to + глагол.",
+     "ua": "is expected to + дієслово.",
+     "pl": "is expected to + czasownik.",
+     "ro": "is expected to + verb."
+    }
+   },
+   {
+    "q": "A barometer falling several hectopascals in three hours means:",
+    "options": [
+     "strong wind is probably close",
+     "nothing",
+     "the instrument is broken",
+     "the weather is improving"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A fast fall — weather coming fast.",
+     "ru": "Быстрое падение — погода идёт быстро.",
+     "ua": "Швидке падіння — погода йде швидко.",
+     "pl": "Szybki spadek — pogoda nadchodzi szybko.",
+     "ro": "O scădere rapidă — vremea vine repede."
+    }
+   }
+  ]
+ }
+}

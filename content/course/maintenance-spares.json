@@ -1,0 +1,2147 @@
+{
+ "slug": "maintenance-spares",
+ "module": 28,
+ "position": 1,
+ "free": false,
+ "track": "engine",
+ "audience": "officers",
+ "title": {
+  "en": "Planned maintenance and ordering spares",
+  "ru": "Плановое обслуживание и заказ запчастей",
+  "ua": "Планове обслуговування й замовлення запчастин",
+  "pl": "Planowa konserwacja i zamawianie części",
+  "ro": "Întreținere planificată și comanda de piese"
+ },
+ "summary": {
+  "en": "A monthly PMS review and a call to the superintendent: ISM Code section 10, how a planned maintenance system works, overdue jobs and postponements, condition monitoring, and ordering, receiving and stocking spares.",
+  "ru": "Ежемесячный разбор ППО и звонок суперинтенданту: раздел 10 Кодекса МУБ, как устроена система ППО, просрочки и отсрочки, мониторинг состояния, заказ, приёмка и учёт запчастей.",
+  "ua": "Щомісячний розбір ППО й дзвінок суперінтенданту: розділ 10 Кодексу МУБ, як влаштована система ППО, прострочення й відстрочення, моніторинг стану, замовлення, приймання й облік запчастин.",
+  "pl": "Comiesięczny przegląd PMS i telefon do superintendenta: sekcja 10 Kodeksu ISM, jak działa system planowej konserwacji, zaległości i odroczenia, monitorowanie stanu, zamawianie, odbiór i ewidencja części.",
+  "ro": "Analiza lunară PMS și un apel către superintendent: secțiunea 10 a Codului ISM, cum funcționează sistemul de întreținere planificată, restanțe și amânări, monitorizarea stării, comanda, recepția și stocul de piese."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for maintenance and spares: planned maintenance system, running hours, overdue, due, postponement, risk assessment, critical equipment, condition monitoring, oil analysis, requisition, part number, lead time, warranty…",
+    "know what ISM Code section 10 asks, how a PMS works, what to do with an overdue job, how condition monitoring is read, and how to order, receive and stock spares",
+    "follow a monthly PMS review and a call to the superintendent about spares and a postponement by ear",
+    "talk about how long and how far with the Present Perfect, for, since and yet, and write politely to the office"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз об обслуживании и запчастях: planned maintenance system, running hours, overdue, due, postponement, risk assessment, critical equipment, condition monitoring, oil analysis, requisition, part number, lead time, warranty…",
+    "узнаете, что требует раздел 10 Кодекса МУБ, как устроена система ППО, что делать с просроченной работой, как читать мониторинг состояния и как заказывать, принимать и учитывать запчасти",
+    "поймёте на слух ежемесячный разбор ППО и звонок суперинтенданту о запчастях и отсрочке",
+    "научитесь говорить «сколько» и «как давно» с Present Perfect, for, since, yet и вежливо писать в офис"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз про обслуговування й запчастини: planned maintenance system, running hours, overdue, due, postponement, risk assessment, critical equipment, condition monitoring, oil analysis, requisition, part number, lead time, warranty…",
+    "дізнаєтеся, що вимагає розділ 10 Кодексу МУБ, як влаштована система ППО, що робити з простроченою роботою, як читати моніторинг стану і як замовляти, приймати й обліковувати запчастини",
+    "зрозумієте на слух щомісячний розбір ППО й дзвінок суперінтенданту щодо запчастин і відстрочення",
+    "навчитеся казати «скільки» й «як давно» з Present Perfect, for, since, yet і ввічливо писати в офіс"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów o konserwacji i częściach: planned maintenance system, running hours, overdue, due, postponement, risk assessment, critical equipment, condition monitoring, oil analysis, requisition, part number, lead time, warranty…",
+    "dowiesz się, czego wymaga sekcja 10 Kodeksu ISM, jak działa PMS, co robić z zaległą pracą, jak czytać monitorowanie stanu i jak zamawiać, odbierać i ewidencjonować części",
+    "zrozumiesz ze słuchu comiesięczny przegląd PMS i rozmowę z superintendentem o częściach i odroczeniu",
+    "nauczysz się mówić „ile” i „od kiedy” z Present Perfect, for, since, yet i grzecznie pisać do biura"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii despre întreținere și piese: planned maintenance system, running hours, overdue, due, postponement, risk assessment, critical equipment, condition monitoring, oil analysis, requisition, part number, lead time, warranty…",
+    "aflați ce cere secțiunea 10 a Codului ISM, cum funcționează PMS, ce faceți cu o lucrare restantă, cum citiți monitorizarea stării și cum comandați, recepționați și țineți stocul de piese",
+    "înțelegeți după ureche analiza lunară PMS și un apel către superintendent despre piese și o amânare",
+    "vorbiți despre „cât” și „de când” cu Present Perfect, for, since, yet și scrieți politicos biroului"
+   ]
+  },
+  "words": [
+   {
+    "w": "planned maintenance system",
+    "ipa": "/plænd ˈmeɪntənəns ˈsɪstəm/",
+    "cyr": "плэнд мэ́йнтэнэнс си́стэм",
+    "tr": {
+     "en": "the system that lists every maintenance job and when it is due; PMS",
+     "ru": "система планово-предупредительного обслуживания (ППО)",
+     "ua": "система планово-попереджувального обслуговування",
+     "pl": "system planowej konserwacji (PMS)",
+     "ro": "sistemul de întreținere planificată (PMS)"
+    },
+    "ex": "Let's go through the planned maintenance report.",
+    "exTr": {
+     "ru": "Давай пройдёмся по отчёту ППО.",
+     "ua": "Давай пройдемося звітом ППО.",
+     "pl": "Przejdźmy przez raport planowej konserwacji.",
+     "ro": "Hai să parcurgem raportul de întreținere planificată."
+    },
+    "forms": [
+     "planned",
+     "maintenance",
+     "pms"
+    ]
+   },
+   {
+    "w": "running hours",
+    "ipa": "/ˈrʌnɪŋ ˈaʊəz/",
+    "cyr": "ра́нин а́уэз",
+    "tr": {
+     "en": "how long a machine has run, in hours",
+     "ru": "моточасы (часы работы)",
+     "ua": "мотогодини (години роботи)",
+     "pl": "godziny pracy",
+     "ro": "ore de funcționare"
+    },
+    "ex": "It has done eight thousand one hundred and fifty running hours.",
+    "exTr": {
+     "ru": "Он наработал восемь тысяч сто пятьдесят часов.",
+     "ua": "Він напрацював вісім тисяч сто п'ятдесят годин.",
+     "pl": "Przepracował osiem tysięcy sto pięćdziesiąt godzin.",
+     "ro": "A făcut opt mii o sută cincizeci de ore de funcționare."
+    },
+    "forms": [
+     "running",
+     "hours"
+    ]
+   },
+   {
+    "w": "overdue",
+    "ipa": "/ˌəʊvəˈdjuː/",
+    "cyr": "оувэдью́:",
+    "tr": {
+     "en": "late; past the date or hours when it should have been done",
+     "ru": "просрочен",
+     "ua": "прострочений",
+     "pl": "zaległy, po terminie",
+     "ro": "depășit (restant)"
+    },
+    "ex": "Three jobs are overdue.",
+    "exTr": {
+     "ru": "Три работы просрочены.",
+     "ua": "Три роботи прострочені.",
+     "pl": "Trzy prace są zaległe.",
+     "ro": "Trei lucrări sunt depășite."
+    },
+    "forms": [
+     "overdue"
+    ]
+   },
+   {
+    "w": "due",
+    "ipa": "/djuː/",
+    "cyr": "дью:",
+    "tr": {
+     "en": "expected or required at a certain time",
+     "ru": "положено (по сроку), подходит срок",
+     "ua": "належить (за строком), підходить строк",
+     "pl": "przypada (termin)",
+     "ro": "scadent (la termen)"
+    },
+    "ex": "The overhaul is due every eight thousand hours.",
+    "exTr": {
+     "ru": "Переборка положена каждые восемь тысяч часов.",
+     "ua": "Перебирання належить кожні вісім тисяч годин.",
+     "pl": "Remont przypada co osiem tysięcy godzin.",
+     "ro": "Revizia e scadentă la fiecare opt mii de ore."
+    },
+    "forms": [
+     "due"
+    ]
+   },
+   {
+    "w": "postponement",
+    "ipa": "/pəʊstˈpəʊnmənt/",
+    "cyr": "поустпо́унмэнт",
+    "tr": {
+     "en": "an approved delay of a job to a later date",
+     "ru": "отсрочка",
+     "ua": "відстрочення",
+     "pl": "odroczenie",
+     "ro": "amânare"
+    },
+    "ex": "I'll ask the superintendent for a postponement.",
+    "exTr": {
+     "ru": "Попрошу у суперинтенданта отсрочку.",
+     "ua": "Попрошу в суперінтенданта відстрочення.",
+     "pl": "Poproszę superintendenta o odroczenie.",
+     "ro": "Cer superintendentului o amânare."
+    },
+    "forms": [
+     "postponement",
+     "postpone",
+     "postponed"
+    ]
+   },
+   {
+    "w": "risk assessment",
+    "ipa": "/ˈrɪsk əˌsesmənt/",
+    "cyr": "риск эсэ́смэнт",
+    "tr": {
+     "en": "a written look at what can go wrong and how to control it",
+     "ru": "оценка рисков",
+     "ua": "оцінка ризиків",
+     "pl": "ocena ryzyka",
+     "ro": "evaluarea riscurilor"
+    },
+    "ex": "Send the postponement request with a risk assessment.",
+    "exTr": {
+     "ru": "Отправь запрос на отсрочку с оценкой рисков.",
+     "ua": "Надішли запит на відстрочення з оцінкою ризиків.",
+     "pl": "Wyślij wniosek o odroczenie z oceną ryzyka.",
+     "ro": "Trimite cererea de amânare cu evaluarea riscurilor."
+    },
+    "forms": [
+     "risk",
+     "assessment"
+    ]
+   },
+   {
+    "w": "critical equipment",
+    "ipa": "/ˈkrɪtɪkl ɪˈkwɪpmənt/",
+    "cyr": "кри́тикл икви́пмэнт",
+    "tr": {
+     "en": "equipment whose sudden failure could cause a dangerous situation",
+     "ru": "ответственное (критическое) оборудование",
+     "ua": "відповідальне (критичне) обладнання",
+     "pl": "urządzenia krytyczne",
+     "ro": "echipament critic"
+    },
+    "ex": "The steering gear is critical equipment.",
+    "exTr": {
+     "ru": "Рулевая машина — ответственное оборудование.",
+     "ua": "Стернова машина — відповідальне обладнання.",
+     "pl": "Maszyna sterowa to urządzenie krytyczne.",
+     "ro": "Mașina de cârmă e echipament critic."
+    },
+    "forms": [
+     "critical",
+     "equipment"
+    ]
+   },
+   {
+    "w": "condition monitoring",
+    "ipa": "/kənˈdɪʃn ˈmɒnɪtərɪŋ/",
+    "cyr": "кэнди́шн мо́нитэрин",
+    "tr": {
+     "en": "checking machines by measurements (vibration, oil, temperature) to see wear early",
+     "ru": "мониторинг технического состояния",
+     "ua": "моніторинг технічного стану",
+     "pl": "monitorowanie stanu technicznego",
+     "ro": "monitorizarea stării tehnice"
+    },
+    "ex": "Condition monitoring shows wear before a breakdown.",
+    "exTr": {
+     "ru": "Мониторинг состояния показывает износ до поломки.",
+     "ua": "Моніторинг стану показує знос до поломки.",
+     "pl": "Monitorowanie stanu pokazuje zużycie przed awarią.",
+     "ro": "Monitorizarea stării arată uzura înainte de avarie."
+    },
+    "forms": [
+     "condition",
+     "monitoring"
+    ]
+   },
+   {
+    "w": "vibration",
+    "ipa": "/vaɪˈbreɪʃn/",
+    "cyr": "вайбрэ́йшн",
+    "tr": {
+     "en": "shaking of a machine, measured to find faults",
+     "ru": "вибрация",
+     "ua": "вібрація",
+     "pl": "drgania, wibracje",
+     "ro": "vibrație"
+    },
+    "ex": "Vibration is normal.",
+    "exTr": {
+     "ru": "Вибрация в норме.",
+     "ua": "Вібрація в нормі.",
+     "pl": "Drgania są w normie.",
+     "ro": "Vibrația e normală."
+    },
+    "forms": [
+     "vibration",
+     "vibrations"
+    ]
+   },
+   {
+    "w": "oil analysis",
+    "ipa": "/ɔɪl əˈnæləsɪs/",
+    "cyr": "ойл энэ́лэсис",
+    "tr": {
+     "en": "a laboratory test of an oil sample: water, metals, condition",
+     "ru": "анализ масла",
+     "ua": "аналіз оливи",
+     "pl": "analiza oleju",
+     "ro": "analiza uleiului"
+    },
+    "ex": "The oil analysis report came yesterday.",
+    "exTr": {
+     "ru": "Отчёт по анализу масла пришёл вчера.",
+     "ua": "Звіт з аналізу оливи надійшов учора.",
+     "pl": "Raport z analizy oleju przyszedł wczoraj.",
+     "ro": "Raportul analizei uleiului a venit ieri."
+    },
+    "forms": [
+     "analysis",
+     "sample",
+     "samples"
+    ]
+   },
+   {
+    "w": "job card",
+    "ipa": "/ˈdʒɒb kɑːd/",
+    "cyr": "джоб ка:д",
+    "tr": {
+     "en": "the instruction and record for one maintenance job",
+     "ru": "карта работ (наряд)",
+     "ua": "картка робіт (наряд)",
+     "pl": "karta pracy",
+     "ro": "fișa de lucru"
+    },
+    "ex": "Fill in the job card when you finish.",
+    "exTr": {
+     "ru": "Заполни карту работ, когда закончишь.",
+     "ua": "Заповни картку робіт, коли закінчиш.",
+     "pl": "Wypełnij kartę pracy po skończeniu.",
+     "ro": "Completează fișa de lucru când termini."
+    },
+    "forms": [
+     "job",
+     "card",
+     "cards"
+    ]
+   },
+   {
+    "w": "overhaul",
+    "ipa": "/ˈəʊvəhɔːl/",
+    "cyr": "о́увэхо:л",
+    "tr": {
+     "en": "taking a machine apart to check and repair it",
+     "ru": "переборка, капитальный ремонт",
+     "ua": "перебирання, капітальний ремонт",
+     "pl": "remont, przegląd",
+     "ro": "revizie"
+    },
+    "ex": "The purifier overhaul is overdue.",
+    "exTr": {
+     "ru": "Переборка сепаратора просрочена.",
+     "ua": "Перебирання сепаратора прострочене.",
+     "pl": "Remont wirówki jest zaległy.",
+     "ro": "Revizia purificatorului e depășită."
+    },
+    "forms": [
+     "overhaul",
+     "overhauled"
+    ]
+   },
+   {
+    "w": "requisition",
+    "ipa": "/ˌrekwɪˈzɪʃn/",
+    "cyr": "рэквизи́шн",
+    "tr": {
+     "en": "the ship's official request for spares or stores",
+     "ru": "заявка (на снабжение)",
+     "ua": "заявка (на постачання)",
+     "pl": "zapotrzebowanie (zamówienie)",
+     "ro": "cerere de aprovizionare"
+    },
+    "ex": "I'm calling about our requisition for the purifier.",
+    "exTr": {
+     "ru": "Звоню по нашей заявке на сепаратор.",
+     "ua": "Телефоную щодо нашої заявки на сепаратор.",
+     "pl": "Dzwonię w sprawie naszego zapotrzebowania na wirówkę.",
+     "ro": "Sun în legătură cu cererea noastră pentru purificator."
+    },
+    "forms": [
+     "requisition",
+     "requisitions"
+    ]
+   },
+   {
+    "w": "part number",
+    "ipa": "/ˈpɑːt ˌnʌmbə/",
+    "cyr": "па:т на́мбэ",
+    "tr": {
+     "en": "the maker's code for a part",
+     "ru": "номер детали (каталожный)",
+     "ua": "номер деталі (каталожний)",
+     "pl": "numer części",
+     "ro": "cod (număr) de piesă"
+    },
+    "ex": "Give the maker's part number, not only the name.",
+    "exTr": {
+     "ru": "Указывай номер детали изготовителя, а не только название.",
+     "ua": "Вказуй номер деталі виробника, а не лише назву.",
+     "pl": "Podawaj numer części producenta, nie tylko nazwę.",
+     "ro": "Dă codul producătorului, nu doar numele."
+    },
+    "forms": [
+     "part",
+     "number"
+    ]
+   },
+   {
+    "w": "quantity",
+    "ipa": "/ˈkwɒntəti/",
+    "cyr": "кво́нтэти",
+    "tr": {
+     "en": "how many",
+     "ru": "количество",
+     "ua": "кількість",
+     "pl": "ilość",
+     "ro": "cantitate"
+    },
+    "ex": "Quantity: two sets.",
+    "exTr": {
+     "ru": "Количество: два комплекта.",
+     "ua": "Кількість: два комплекти.",
+     "pl": "Ilość: dwa komplety.",
+     "ro": "Cantitate: două seturi."
+    },
+    "forms": [
+     "quantity"
+    ]
+   },
+   {
+    "w": "urgent",
+    "ipa": "/ˈɜːdʒənt/",
+    "cyr": "ё:джэнт",
+    "tr": {
+     "en": "needed very soon",
+     "ru": "срочный",
+     "ua": "терміновий",
+     "pl": "pilny",
+     "ro": "urgent"
+    },
+    "ex": "I'll mark it urgent.",
+    "exTr": {
+     "ru": "Отмечу как срочное.",
+     "ua": "Позначу як термінове.",
+     "pl": "Oznaczę jako pilne.",
+     "ro": "O marchez urgentă."
+    },
+    "forms": [
+     "urgent",
+     "urgency"
+    ]
+   },
+   {
+    "w": "lead time",
+    "ipa": "/ˈliːd taɪm/",
+    "cyr": "ли:д тайм",
+    "tr": {
+     "en": "how long the supplier needs to deliver",
+     "ru": "срок поставки",
+     "ua": "строк постачання",
+     "pl": "czas dostawy",
+     "ro": "termen de livrare"
+    },
+    "ex": "The lead time for this part is three weeks.",
+    "exTr": {
+     "ru": "Срок поставки этой детали — три недели.",
+     "ua": "Строк постачання цієї деталі — три тижні.",
+     "pl": "Czas dostawy tej części to trzy tygodnie.",
+     "ro": "Termenul de livrare pentru piesa asta e de trei săptămâni."
+    },
+    "forms": [
+     "lead"
+    ]
+   },
+   {
+    "w": "superintendent",
+    "ipa": "/ˌsuːpərɪnˈtendənt/",
+    "cyr": "су:пэринтэ́ндэнт",
+    "tr": {
+     "en": "the company's technical manager ashore for the ship",
+     "ru": "суперинтендант (технический)",
+     "ua": "суперінтендант (технічний)",
+     "pl": "superintendent (inspektor techniczny)",
+     "ro": "superintendent (inspector tehnic)"
+    },
+    "ex": "The superintendent approved the postponement.",
+    "exTr": {
+     "ru": "Суперинтендант одобрил отсрочку.",
+     "ua": "Суперінтендант схвалив відстрочення.",
+     "pl": "Superintendent zatwierdził odroczenie.",
+     "ro": "Superintendentul a aprobat amânarea."
+    },
+    "forms": [
+     "superintendent"
+    ]
+   },
+   {
+    "w": "supplier",
+    "ipa": "/səˈplaɪə/",
+    "cyr": "сэпла́йэ",
+    "tr": {
+     "en": "the company that sells and delivers the parts",
+     "ru": "поставщик",
+     "ua": "постачальник",
+     "pl": "dostawca",
+     "ro": "furnizor"
+    },
+    "ex": "Our supplier can deliver in Rotterdam.",
+    "exTr": {
+     "ru": "Наш поставщик может доставить в Роттердам.",
+     "ua": "Наш постачальник може доставити в Роттердам.",
+     "pl": "Nasz dostawca może dostarczyć w Rotterdamie.",
+     "ro": "Furnizorul nostru poate livra la Rotterdam."
+    },
+    "forms": [
+     "supplier",
+     "suppliers"
+    ]
+   },
+   {
+    "w": "deliver",
+    "ipa": "/dɪˈlɪvə/",
+    "cyr": "дили́вэ",
+    "tr": {
+     "en": "to bring goods to the ship",
+     "ru": "доставить, поставить",
+     "ua": "доставити, постачити",
+     "pl": "dostarczyć",
+     "ro": "a livra"
+    },
+    "ex": "Delivery on the twentieth.",
+    "exTr": {
+     "ru": "Поставка двадцатого.",
+     "ua": "Постачання двадцятого.",
+     "pl": "Dostawa dwudziestego.",
+     "ro": "Livrare pe douăzeci."
+    },
+    "forms": [
+     "deliver",
+     "delivery",
+     "delivered"
+    ]
+   },
+   {
+    "w": "in transit",
+    "ipa": "/ɪn ˈtrænzɪt/",
+    "cyr": "ин трэ́нзит",
+    "tr": {
+     "en": "on the way; \"ship's spares in transit\" pass customs for the ship",
+     "ru": "в транзите («судовые запчасти в транзите»)",
+     "ua": "у транзиті («суднові запчастини в транзиті»)",
+     "pl": "w tranzycie (części statkowe w tranzycie)",
+     "ro": "în tranzit (piese navale în tranzit)"
+    },
+    "ex": "The agent will bring it as ship's spares in transit.",
+    "exTr": {
+     "ru": "Агент доставит это как судовые запчасти в транзите.",
+     "ua": "Агент доставить це як суднові запчастини в транзиті.",
+     "pl": "Agent dostarczy to jako części statkowe w tranzycie.",
+     "ro": "Agentul o aduce ca piese navale în tranzit."
+    },
+    "forms": [
+     "transit"
+    ]
+   },
+   {
+    "w": "quotation",
+    "ipa": "/kwəʊˈteɪʃn/",
+    "cyr": "квоутэ́йшн",
+    "tr": {
+     "en": "the supplier's price offer",
+     "ru": "коммерческое предложение (котировка)",
+     "ua": "комерційна пропозиція (котирування)",
+     "pl": "oferta cenowa",
+     "ro": "ofertă de preț"
+    },
+    "ex": "The office compares three quotations.",
+    "exTr": {
+     "ru": "Офис сравнивает три предложения.",
+     "ua": "Офіс порівнює три пропозиції.",
+     "pl": "Biuro porównuje trzy oferty.",
+     "ro": "Biroul compară trei oferte."
+    },
+    "forms": [
+     "quotation",
+     "quotations",
+     "quote"
+    ]
+   },
+   {
+    "w": "stock",
+    "ipa": "/stɒk/",
+    "cyr": "сток",
+    "tr": {
+     "en": "the spares held on board",
+     "ru": "запас (на борту)",
+     "ua": "запас (на борту)",
+     "pl": "zapas (na statku)",
+     "ro": "stoc (la bord)"
+    },
+    "ex": "Update the stock in the system.",
+    "exTr": {
+     "ru": "Обнови запас в системе.",
+     "ua": "Онови запас у системі.",
+     "pl": "Zaktualizuj zapas w systemie.",
+     "ro": "Actualizează stocul în sistem."
+    },
+    "forms": [
+     "stock",
+     "inventory"
+    ]
+   },
+   {
+    "w": "warranty",
+    "ipa": "/ˈwɒrənti/",
+    "cyr": "во́рэнти",
+    "tr": {
+     "en": "the maker's promise to repair or replace a faulty part",
+     "ru": "гарантия",
+     "ua": "гарантія",
+     "pl": "gwarancja",
+     "ro": "garanție"
+    },
+    "ex": "Send the old seal back — it's under warranty.",
+    "exTr": {
+     "ru": "Отправьте старое уплотнение обратно — оно на гарантии.",
+     "ua": "Надішліть старе ущільнення назад — воно на гарантії.",
+     "pl": "Odeślij stare uszczelnienie — jest na gwarancji.",
+     "ro": "Trimiteți garnitura veche înapoi — e în garanție."
+    },
+    "forms": [
+     "warranty"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Let's go through the planned maintenance report before I send it to the office.",
+    "tr": {
+     "ru": "Давай пройдёмся по отчёту ППО, прежде чем я отправлю его в офис.",
+     "ua": "Давай пройдемося звітом ППО, перш ніж я надішлю його в офіс.",
+     "pl": "Przejdźmy przez raport konserwacji, zanim wyślę go do biura.",
+     "ro": "Hai să parcurgem raportul de întreținere înainte să-l trimit la birou."
+    }
+   },
+   {
+    "en": "It's overdue by a hundred and fifty hours.",
+    "tr": {
+     "ru": "Просрочено на сто пятьдесят часов.",
+     "ua": "Прострочено на сто п'ятдесят годин.",
+     "pl": "Zaległość wynosi sto pięćdziesiąt godzin.",
+     "ro": "E depășit cu o sută cincizeci de ore."
+    }
+   },
+   {
+    "en": "We've been waiting for the seal kit since Singapore.",
+    "tr": {
+     "ru": "Мы ждём ремкомплект уплотнений с Сингапура.",
+     "ua": "Ми чекаємо ремкомплект ущільнень із Сінгапуру.",
+     "pl": "Czekamy na zestaw uszczelek od Singapuru.",
+     "ro": "Așteptăm setul de garnituri din Singapore."
+    }
+   },
+   {
+    "en": "I'll ask the superintendent for a postponement, with a risk assessment.",
+    "tr": {
+     "ru": "Попрошу у суперинтенданта отсрочку, с оценкой рисков.",
+     "ua": "Попрошу в суперінтенданта відстрочення, з оцінкою ризиків.",
+     "pl": "Poproszę superintendenta o odroczenie, z oceną ryzyka.",
+     "ro": "Cer superintendentului o amânare, cu evaluarea riscurilor."
+    },
+    "note": {
+     "en": "An overdue job is reported and its delay approved — not quietly carried over.",
+     "ru": "Просроченную работу показывают и согласуют отсрочку, а не переносят молча.",
+     "ua": "Прострочену роботу показують і погоджують відстрочення, а не переносять мовчки.",
+     "pl": "Zaległą pracę się zgłasza i zatwierdza odroczenie — nie przenosi się jej po cichu.",
+     "ro": "O lucrare depășită se raportează și amânarea se aprobă — nu se mută pe tăcute."
+    }
+   },
+   {
+    "en": "It's been running alone for two weeks without problems.",
+    "tr": {
+     "ru": "Он работает один две недели без проблем.",
+     "ua": "Він працює сам два тижні без проблем.",
+     "pl": "Pracuje sam od dwóch tygodni bez problemów.",
+     "ro": "Merge singur de două săptămâni fără probleme."
+    }
+   },
+   {
+    "en": "Water content is zero point three per cent, and iron has gone up.",
+    "tr": {
+     "ru": "Содержание воды — три десятых процента, железо выросло.",
+     "ua": "Вміст води — три десятих відсотка, залізо зросло.",
+     "pl": "Zawartość wody to trzy dziesiąte procent, żelazo wzrosło.",
+     "ro": "Conținutul de apă e de trei zecimi la sută, iar fierul a crescut."
+    }
+   },
+   {
+    "en": "Never sign a job as done before it is done.",
+    "tr": {
+     "ru": "Никогда не отмечай работу выполненной, пока она не сделана.",
+     "ua": "Ніколи не відмічай роботу виконаною, доки її не зроблено.",
+     "pl": "Nigdy nie zaznaczaj pracy jako wykonanej, zanim ją wykonasz.",
+     "ro": "Nu semna niciodată o lucrare ca făcută înainte să fie făcută."
+    },
+    "note": {
+     "en": "The company, class surveyors and auditors read the same records — and a false entry is far worse than an honest overdue.",
+     "ru": "Те же записи читают компания, сюрвейеры класса и аудиторы, и ложная запись намного хуже честной просрочки.",
+     "ua": "Ті самі записи читають компанія, сюрвеєри класу й аудитори, і неправдивий запис набагато гірший за чесне прострочення.",
+     "pl": "Te same zapisy czytają armator, inspektorzy klasy i audytorzy — a fałszywy wpis jest dużo gorszy niż uczciwa zaległość.",
+     "ro": "Aceleași înregistrări le citesc compania, inspectorii de clasă și auditorii — iar o înregistrare falsă e mult mai gravă decât o restanță cinstită."
+    }
+   },
+   {
+    "en": "The part number is on drawing five, item twenty-three.",
+    "tr": {
+     "ru": "Номер детали — на пятом чертеже, позиция двадцать три.",
+     "ua": "Номер деталі — на п'ятому кресленні, позиція двадцять три.",
+     "pl": "Numer części jest na rysunku piątym, pozycja dwadzieścia trzy.",
+     "ro": "Codul piesei e pe desenul cinci, poziția douăzeci și trei."
+    }
+   },
+   {
+    "en": "Our ETA Rotterdam is the nineteenth, and we sail on the twenty-first.",
+    "tr": {
+     "ru": "Наш ETA в Роттердам — девятнадцатое, отходим двадцать первого.",
+     "ua": "Наш ETA в Роттердам — дев'ятнадцяте, відходимо двадцять першого.",
+     "pl": "Nasze ETA do Rotterdamu to dziewiętnasty, wychodzimy dwudziestego pierwszego.",
+     "ro": "ETA Rotterdam e pe nouăsprezece, iar plecăm pe douăzeci și unu."
+    }
+   },
+   {
+    "en": "Could you please confirm the postponement?",
+    "tr": {
+     "ru": "Не могли бы вы подтвердить отсрочку?",
+     "ua": "Чи не могли б ви підтвердити відстрочення?",
+     "pl": "Czy mogłaby Pani potwierdzić odroczenie?",
+     "ro": "Ați putea, vă rog, să confirmați amânarea?"
+    }
+   },
+   {
+    "en": "Please find attached the requisition and the risk assessment.",
+    "tr": {
+     "ru": "Во вложении — заявка и оценка рисков.",
+     "ua": "У вкладенні — заявка й оцінка ризиків.",
+     "pl": "W załączeniu przesyłam zapotrzebowanie i ocenę ryzyka.",
+     "ro": "Atașat găsiți cererea și evaluarea riscurilor."
+    },
+    "note": {
+     "en": "A fixed phrase for e-mails to the office.",
+     "ru": "Устойчивая фраза для писем в офис.",
+     "ua": "Стала фраза для листів в офіс.",
+     "pl": "Stały zwrot w e-mailach do biura.",
+     "ro": "O formulă fixă în e-mailurile către birou."
+    }
+   },
+   {
+    "en": "We'll send an e-mail when the kit is on board and when the overhaul is done.",
+    "tr": {
+     "ru": "Напишем, когда комплект будет на борту и когда переборка будет закончена.",
+     "ua": "Напишемо, коли комплект буде на борту й коли перебирання буде закінчено.",
+     "pl": "Napiszemy, gdy zestaw będzie na statku i gdy remont się skończy.",
+     "ro": "Trimitem un e-mail când setul e la bord și când revizia e gata."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Planned maintenance, overdue jobs and ordering spares",
+    "ru": "Плановое обслуживание, просрочки и заказ запчастей",
+    "ua": "Планове обслуговування, прострочення й замовлення запчастин",
+    "pl": "Planowa konserwacja, zaległości i zamawianie części",
+    "ro": "Întreținerea planificată, restanțele și comanda de piese"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "What the ISM Code asks",
+      "ru": "Что требует Кодекс МУБ",
+      "ua": "Що вимагає Кодекс МУБ",
+      "pl": "Czego wymaga Kodeks ISM",
+      "ro": "Ce cere Codul ISM"
+     },
+     "body": {
+      "en": "Section 10 of the ISM Code, \"Maintenance of the ship and equipment\", asks the company to:\n• have procedures that keep the ship maintained as the rules and regulations require\n• carry out inspections at set intervals, report any non-conformity with its possible cause, take corrective action and keep records\n• identify the equipment and systems whose sudden failure could cause a hazardous situation — **critical equipment** — and take specific measures for their reliability, including regular tests of standby equipment and of equipment not in continuous use\n• build these inspections into the ship's routine maintenance\n\nOn board, all this lives in the **planned maintenance system**.",
+      "ru": "Раздел 10 Кодекса МУБ «Техническое обслуживание судна и оборудования» требует, чтобы компания:\n• имела процедуры, поддерживающие судно в состоянии, которого требуют правила\n• проводила проверки с установленной периодичностью, сообщала о каждом несоответствии с возможной причиной, принимала корректирующие меры и вела записи\n• определила оборудование и системы, внезапный отказ которых может создать опасную ситуацию, — **ответственное оборудование** — и приняла особые меры для их надёжности, включая регулярные проверки резервного оборудования и того, что работает не постоянно\n• включила эти проверки в повседневное обслуживание судна\n\nНа борту всё это живёт в **системе ППО**.",
+      "ua": "Розділ 10 Кодексу МУБ «Технічне обслуговування судна й обладнання» вимагає, щоб компанія:\n• мала процедури, що підтримують судно в стані, якого вимагають правила\n• проводила перевірки з визначеною періодичністю, повідомляла про кожну невідповідність із можливою причиною, вживала коригувальних заходів і вела записи\n• визначила обладнання й системи, раптова відмова яких може створити небезпечну ситуацію, — **відповідальне обладнання** — і вжила особливих заходів для їхньої надійності, зокрема регулярних перевірок резервного обладнання й того, що працює не постійно\n• включила ці перевірки в повсякденне обслуговування судна\n\nНа борту все це живе в **системі ППО**.",
+      "pl": "Sekcja 10 Kodeksu ISM „Utrzymanie statku i wyposażenia” wymaga, by armator:\n• miał procedury utrzymujące statek w stanie wymaganym przez przepisy\n• prowadził inspekcje w ustalonych odstępach, zgłaszał każdą niezgodność z możliwą przyczyną, podejmował działania korygujące i prowadził zapisy\n• wskazał urządzenia i systemy, których nagła awaria może spowodować niebezpieczną sytuację — **urządzenia krytyczne** — i podjął szczególne środki dla ich niezawodności, w tym regularne próby urządzeń rezerwowych i tych, które nie pracują stale\n• włączył te inspekcje w codzienną konserwację statku\n\nNa statku wszystko to żyje w **systemie planowej konserwacji**.",
+      "ro": "Secțiunea 10 a Codului ISM, „Întreținerea navei și a echipamentului”, cere companiei:\n• să aibă proceduri care țin nava întreținută cum cer regulile\n• să facă inspecții la intervale stabilite, să raporteze orice neconformitate cu cauza ei posibilă, să ia măsuri corective și să țină înregistrări\n• să identifice echipamentele și sistemele a căror defectare bruscă ar putea crea o situație periculoasă — **echipamentul critic** — și să ia măsuri speciale pentru fiabilitatea lor, inclusiv teste regulate ale echipamentului de rezervă și ale celui care nu funcționează continuu\n• să includă aceste inspecții în întreținerea de rutină a navei\n\nLa bord, toate acestea trăiesc în **sistemul de întreținere planificată**."
+     }
+    },
+    {
+     "h": {
+      "en": "How a planned maintenance system works",
+      "ru": "Как устроена система ППО",
+      "ua": "Як влаштована система ППО",
+      "pl": "Jak działa system planowej konserwacji",
+      "ro": "Cum funcționează sistemul de întreținere planificată"
+     },
+     "body": {
+      "en": "Every job in the system has a **job card**: what to do, the maker's instructions, the spares and tools, and an interval. Jobs fall **due** by:\n• the calendar — weekly, monthly, yearly (tests of the emergency fire pump, lifeboat engine, alarms)\n• **running hours** — an **overhaul** every 8,000 hours of a purifier or a generator\n• condition — when measurements show it is needed (see below)\n\nWhen a job is done, the engineer records what was found, the readings, the spares used and the hours, and signs it. Class societies can approve a ship's planned maintenance system so that machinery is surveyed through it, which is one more reason the records must be true.",
+      "ru": "У каждой работы в системе есть **карта работ**: что делать, инструкция изготовителя, запчасти и инструмент и периодичность. Срок работы **подходит**:\n• по календарю — еженедельно, ежемесячно, ежегодно (проверки аварийного пожарного насоса, двигателя шлюпки, сигнализации)\n• по **моточасам** — **переборка** сепаратора или генератора каждые 8 000 часов\n• по состоянию — когда измерения показывают, что пора (см. ниже)\n\nВыполнив работу, механик записывает, что обнаружено, показания, использованные запчасти и часы, и подписывает. Классификационные общества могут одобрить судовую систему ППО, чтобы освидетельствовать механизмы через неё, — ещё одна причина, по которой записи должны быть правдивыми.",
+      "ua": "Кожна робота в системі має **картку робіт**: що робити, інструкція виробника, запчастини й інструмент і періодичність. Строк роботи **підходить**:\n• за календарем — щотижня, щомісяця, щороку (перевірки аварійного пожежного насоса, двигуна шлюпки, сигналізації)\n• за **мотогодинами** — **перебирання** сепаратора чи генератора кожні 8 000 годин\n• за станом — коли вимірювання показують, що час (див. нижче)\n\nВиконавши роботу, механік записує, що виявлено, показники, використані запчастини й години, і підписує. Класифікаційні товариства можуть схвалити суднову систему ППО, щоб оглядати механізми через неї, — ще одна причина, чому записи мають бути правдивими.",
+      "pl": "Każda praca w systemie ma **kartę pracy**: co zrobić, instrukcję producenta, części i narzędzia oraz interwał. Praca **przypada**:\n• według kalendarza — co tydzień, co miesiąc, co rok (próby awaryjnej pompy pożarowej, silnika łodzi, alarmów)\n• według **godzin pracy** — **remont** wirówki czy generatora co 8000 godzin\n• według stanu — gdy pomiary pokazują, że trzeba (zob. niżej)\n\nPo wykonaniu pracy mechanik zapisuje, co znalazł, odczyty, zużyte części i godziny, i podpisuje. Towarzystwa klasyfikacyjne mogą zatwierdzić system planowej konserwacji statku, by przeglądać przez niego maszyny — jeszcze jeden powód, by zapisy były prawdziwe.",
+      "ro": "Fiecare lucrare din sistem are o **fișă de lucru**: ce faci, instrucțiunile producătorului, piesele și sculele și un interval. Lucrările devin **scadente**:\n• după calendar — săptămânal, lunar, anual (testele pompei de incendiu de avarie, motorului bărcii, alarmelor)\n• după **orele de funcționare** — o **revizie** a purificatorului sau a generatorului la fiecare 8.000 de ore\n• după stare — când măsurătorile arată că e nevoie (vezi mai jos)\n\nCând lucrarea e gata, mecanicul notează ce a găsit, citirile, piesele folosite și orele, și semnează. Societățile de clasificare pot aproba sistemul de întreținere al navei, ca mașinile să fie inspectate prin el — încă un motiv ca înregistrările să fie adevărate."
+     }
+    },
+    {
+     "h": {
+      "en": "When a job is overdue",
+      "ru": "Если работа просрочена",
+      "ua": "Якщо робота прострочена",
+      "pl": "Gdy praca jest zaległa",
+      "ro": "Când o lucrare e restantă"
+     },
+     "body": {
+      "en": "Jobs fall **overdue** for real reasons: no spares, no time in port, a machine that cannot be stopped at sea. What matters is what you do then:\n• report it in the system and to the Chief Engineer, with the reason\n• for important and critical items, ask the company — the **superintendent** — for an approved **postponement**, with a **risk assessment**: what could fail, what is done meanwhile (a standby unit, more frequent checks)\n• set a new date, and order what is missing\n• never sign a job as done when it is not\n\nAuditors, class surveyors and port State control inspectors look at the overdue list. An honest overdue with an approval is a normal day at sea; a false entry is a non-conformity — and a lie in the ship's records.",
+      "ru": "Работы **просрочиваются** по реальным причинам: нет запчастей, нет времени в порту, механизм нельзя остановить в море. Важно, что вы делаете дальше:\n• отразить это в системе и доложить старшему механику с причиной\n• по важному и ответственному оборудованию запросить у компании — у **суперинтенданта** — одобренную **отсрочку** с **оценкой рисков**: что может отказать и что делается тем временем (резервный механизм, более частые проверки)\n• назначить новый срок и заказать недостающее\n• никогда не отмечать работу выполненной, если она не сделана\n\nАудиторы, сюрвейеры класса и инспекторы PSC смотрят список просрочек. Честная просрочка с одобрением — обычный день в море; ложная запись — несоответствие и ложь в судовых документах.",
+      "ua": "Роботи **прострочуються** з реальних причин: немає запчастин, немає часу в порту, механізм не можна зупинити в морі. Важливо, що ви робите далі:\n• відобразити це в системі й доповісти старшому механіку з причиною\n• щодо важливого й відповідального обладнання запросити в компанії — у **суперінтенданта** — схвалене **відстрочення** з **оцінкою ризиків**: що може відмовити й що робиться тим часом (резервний механізм, частіші перевірки)\n• призначити новий строк і замовити те, чого бракує\n• ніколи не відмічати роботу виконаною, якщо її не зроблено\n\nАудитори, сюрвеєри класу й інспектори PSC дивляться список прострочень. Чесне прострочення зі схваленням — звичайний день у морі; неправдивий запис — невідповідність і брехня в суднових документах.",
+      "pl": "Prace stają się **zaległe** z prawdziwych powodów: brak części, brak czasu w porcie, maszyna, której nie da się zatrzymać w morzu. Ważne jest, co robisz potem:\n• odnotować to w systemie i zgłosić Chief Engineerowi z przyczyną\n• dla ważnych i krytycznych pozycji poprosić armatora — **superintendenta** — o zatwierdzone **odroczenie**, z **oceną ryzyka**: co może się zepsuć i co robi się w międzyczasie (urządzenie rezerwowe, częstsze kontrole)\n• wyznaczyć nowy termin i zamówić to, czego brakuje\n• nigdy nie zaznaczać pracy jako wykonanej, gdy nie jest\n\nAudytorzy, inspektorzy klasy i PSC patrzą na listę zaległości. Uczciwa zaległość z zatwierdzeniem to normalny dzień na morzu; fałszywy wpis to niezgodność — i kłamstwo w dokumentach statku.",
+      "ro": "Lucrările devin **restante** din motive reale: lipsă de piese, lipsă de timp în port, o mașină care nu poate fi oprită pe mare. Contează ce faci atunci:\n• o raportezi în sistem și lui Chief Engineer, cu motivul\n• pentru elementele importante și critice ceri companiei — **superintendentului** — o **amânare** aprobată, cu o **evaluare a riscurilor**: ce s-ar putea defecta și ce se face între timp (o unitate de rezervă, verificări mai dese)\n• stabilești o nouă dată și comanzi ce lipsește\n• nu semnezi niciodată o lucrare ca făcută când nu e\n\nAuditorii, inspectorii de clasă și cei PSC se uită pe lista de restanțe. O restanță cinstită și aprobată e o zi normală pe mare; o înregistrare falsă e o neconformitate — și o minciună în documentele navei."
+     }
+    },
+    {
+     "h": {
+      "en": "Condition monitoring",
+      "ru": "Мониторинг состояния",
+      "ua": "Моніторинг стану",
+      "pl": "Monitorowanie stanu",
+      "ro": "Monitorizarea stării"
+     },
+     "body": {
+      "en": "**Condition monitoring** finds wear before a breakdown, from measurements:\n• **vibration** readings on pumps, fans, generators and turbochargers\n• **oil analysis**: a sample from each engine is sent to a laboratory, which reports water, fuel dilution, metals and the state of the oil\n• temperatures and thermography — hot spots on bearings and electrical panels\n• engine performance — pressures and exhaust temperatures per cylinder\n\nOne reading says little; the trend says a lot. Iron rising from one sample to the next means something is wearing, water means a leak (a cooler, a seal), fuel in lube oil means injection trouble. The engineer acts on the result: checks the likely cause, takes a new sample sooner, plans the overhaul.",
+      "ru": "**Мониторинг состояния** находит износ до поломки — по измерениям:\n• замеры **вибрации** насосов, вентиляторов, генераторов и турбокомпрессоров\n• **анализ масла**: пробу от каждого двигателя отправляют в лабораторию, которая сообщает воду, разжижение топливом, металлы и состояние масла\n• температуры и термография — горячие точки на подшипниках и электрощитах\n• рабочие параметры двигателя — давления и температуры выхлопа по цилиндрам\n\nОдно показание говорит мало; тенденция — много. Рост железа от пробы к пробе означает износ, вода — течь (охладитель, уплотнение), топливо в масле — неполадки впрыска. Механик действует по результату: проверяет вероятную причину, берёт новую пробу раньше, планирует переборку.",
+      "ua": "**Моніторинг стану** знаходить знос до поломки — за вимірюваннями:\n• заміри **вібрації** насосів, вентиляторів, генераторів і турбокомпресорів\n• **аналіз оливи**: пробу від кожного двигуна відправляють до лабораторії, яка повідомляє воду, розрідження паливом, метали й стан оливи\n• температури й термографія — гарячі точки на підшипниках і електрощитах\n• робочі параметри двигуна — тиски й температури вихлопу по циліндрах\n\nОдне показання каже мало; тенденція — багато. Зростання заліза від проби до проби означає знос, вода — течу (охолоджувач, ущільнення), паливо в оливі — негаразди впорскування. Механік діє за результатом: перевіряє ймовірну причину, бере нову пробу раніше, планує перебирання.",
+      "pl": "**Monitorowanie stanu** wykrywa zużycie przed awarią — z pomiarów:\n• pomiary **drgań** pomp, wentylatorów, generatorów i turbosprężarek\n• **analiza oleju**: próbka z każdego silnika idzie do laboratorium, które podaje wodę, rozcieńczenie paliwem, metale i stan oleju\n• temperatury i termowizja — gorące punkty na łożyskach i rozdzielnicach\n• parametry pracy silnika — ciśnienia i temperatury spalin na cylindrach\n\nJeden odczyt mówi niewiele; trend mówi dużo. Żelazo rosnące z próbki na próbkę oznacza zużycie, woda — przeciek (chłodnica, uszczelnienie), paliwo w oleju — kłopoty z wtryskiem. Mechanik działa na podstawie wyniku: sprawdza prawdopodobną przyczynę, pobiera nową próbkę wcześniej, planuje remont.",
+      "ro": "**Monitorizarea stării** găsește uzura înainte de avarie, din măsurători:\n• citiri de **vibrații** la pompe, ventilatoare, generatoare și turbosuflante\n• **analiza uleiului**: o probă de la fiecare motor merge la laborator, care raportează apa, diluția cu combustibil, metalele și starea uleiului\n• temperaturi și termografie — puncte fierbinți la rulmenți și tablouri electrice\n• performanța motorului — presiuni și temperaturi de evacuare pe cilindri\n\nO citire spune puțin; tendința spune mult. Fierul care crește de la o probă la alta înseamnă uzură, apa — o scurgere (un răcitor, o etanșare), combustibilul în ulei — probleme de injecție. Mecanicul acționează după rezultat: verifică cauza probabilă, ia mai devreme o probă nouă, planifică revizia."
+     }
+    },
+    {
+     "h": {
+      "en": "Ordering spares",
+      "ru": "Заказ запчастей",
+      "ua": "Замовлення запчастин",
+      "pl": "Zamawianie części",
+      "ro": "Comanda de piese"
+     },
+     "body": {
+      "en": "A **requisition** that the office and the **supplier** can act on gives:\n• the machine: maker, type and serial number\n• the **part number** from the maker's manual, with the drawing and item number, and the part's name\n• the **quantity** and the unit (piece, set, kit)\n• how **urgent** it is, and why\n• where and when it can be delivered: the next ports with ETA and ETD, and the agent\n\nThe office collects **quotations**, approves the cost and places the order. Allow for the **lead time** — some parts take weeks. Spares sent to a ship usually travel as \"ship's spares **in transit**\", through the agent, and are delivered on board before departure. \"Seal for purifier, urgent\" without numbers gets the wrong seal, late.",
+      "ru": "**Заявка**, по которой офис и **поставщик** могут работать, содержит:\n• механизм: изготовитель, тип и заводской номер\n• **номер детали** из инструкции изготовителя, с чертежом и позицией, и её название\n• **количество** и единицу (штука, комплект, набор)\n• насколько это **срочно** и почему\n• где и когда можно доставить: ближайшие порты с ETA и ETD и агент\n\nОфис собирает **предложения**, утверждает стоимость и размещает заказ. Учитывайте **срок поставки** — некоторые детали идут неделями. Запчасти на судно обычно идут как «судовые запчасти **в транзите**» через агента и доставляются на борт до отхода. «Уплотнение на сепаратор, срочно» без номеров — это не то уплотнение и с опозданием.",
+      "ua": "**Заявка**, за якою офіс і **постачальник** можуть працювати, містить:\n• механізм: виробник, тип і заводський номер\n• **номер деталі** з інструкції виробника, з кресленням і позицією, і її назву\n• **кількість** і одиницю (штука, комплект, набір)\n• наскільки це **терміново** й чому\n• де й коли можна доставити: найближчі порти з ETA й ETD та агент\n\nОфіс збирає **пропозиції**, затверджує вартість і розміщує замовлення. Враховуйте **строк постачання** — деякі деталі йдуть тижнями. Запчастини на судно зазвичай ідуть як «суднові запчастини **в транзиті**» через агента й доставляються на борт до відходу. «Ущільнення на сепаратор, терміново» без номерів — це не те ущільнення й із запізненням.",
+      "pl": "**Zapotrzebowanie**, na podstawie którego biuro i **dostawca** mogą działać, zawiera:\n• maszynę: producenta, typ i numer seryjny\n• **numer części** z instrukcji producenta, z rysunkiem i pozycją, oraz jej nazwę\n• **ilość** i jednostkę (sztuka, komplet, zestaw)\n• jak bardzo jest to **pilne** i dlaczego\n• gdzie i kiedy można dostarczyć: najbliższe porty z ETA i ETD oraz agenta\n\nBiuro zbiera **oferty**, zatwierdza koszt i składa zamówienie. Uwzględnij **czas dostawy** — niektóre części idą tygodniami. Części na statek zwykle podróżują jako „części statkowe **w tranzycie**” przez agenta i są dostarczane na statek przed wyjściem. „Uszczelka do wirówki, pilne” bez numerów to zła uszczelka i z opóźnieniem.",
+      "ro": "O **cerere de aprovizionare** pe care biroul și **furnizorul** pot lucra cuprinde:\n• mașina: producătorul, tipul și seria\n• **codul piesei** din manualul producătorului, cu desenul și poziția, și numele piesei\n• **cantitatea** și unitatea (bucată, set, kit)\n• cât de **urgent** e și de ce\n• unde și când se poate livra: porturile următoare cu ETA și ETD și agentul\n\nBiroul strânge **oferte**, aprobă costul și plasează comanda. Ține cont de **termenul de livrare** — unele piese durează săptămâni. Piesele trimise la navă circulă de obicei ca „piese navale **în tranzit**”, prin agent, și sunt livrate la bord înainte de plecare. „Garnitură pentru purificator, urgent” fără coduri înseamnă garnitura greșită, și târziu."
+     },
+     "tip": {
+      "en": "Copy the part number from the maker's manual, not from the old box: boxes get reused.",
+      "ru": "Списывайте номер детали из инструкции изготовителя, а не со старой коробки: коробки используют повторно.",
+      "ua": "Списуйте номер деталі з інструкції виробника, а не зі старої коробки: коробки використовують повторно.",
+      "pl": "Przepisuj numer części z instrukcji producenta, nie ze starego pudełka: pudełka bywają używane ponownie.",
+      "ro": "Copiază codul piesei din manualul producătorului, nu de pe cutia veche: cutiile se refolosesc."
+     }
+    },
+    {
+     "h": {
+      "en": "Receiving spares and keeping the stock",
+      "ru": "Приёмка запчастей и учёт запаса",
+      "ua": "Приймання запчастин і облік запасу",
+      "pl": "Odbiór części i prowadzenie zapasu",
+      "ro": "Recepția pieselor și ținerea stocului"
+     },
+     "body": {
+      "en": "• check what arrives against the requisition: part number, quantity, condition — open boxes on board, not later at sea\n• report damage or a wrong part at once, while the agent and the supplier can still fix it\n• enter the parts into the **stock** in the system and store them where the system says\n• keep the minimum stock set for critical equipment; reorder when it is reached\n• old or failed parts: label them; some go back to the maker for inspection or under **warranty**, and the office will say which\n\nGood stock records mean that in the middle of the ocean the engineer opens the store and finds the part — the right one.",
+      "ru": "• сверяйте пришедшее с заявкой: номер детали, количество, состояние — коробки вскрывают на борту, а не потом в море\n• о повреждении или не той детали сообщайте сразу, пока агент и поставщик ещё могут это исправить\n• внесите детали в **запас** в системе и храните там, где указывает система\n• держите минимальный запас, установленный для ответственного оборудования; при достижении — дозаказ\n• старые или отказавшие детали маркируйте; некоторые возвращают изготовителю на проверку или по **гарантии** — какие, скажет офис\n\nХороший учёт запаса — это когда посреди океана механик открывает кладовую и находит деталь, причём нужную.",
+      "ua": "• звіряйте те, що прийшло, із заявкою: номер деталі, кількість, стан — коробки розкривають на борту, а не потім у морі\n• про пошкодження чи не ту деталь повідомляйте одразу, доки агент і постачальник ще можуть це виправити\n• внесіть деталі в **запас** у системі й зберігайте там, де вказує система\n• тримайте мінімальний запас, визначений для відповідального обладнання; у разі досягнення — дозамовлення\n• старі чи відмовлені деталі маркуйте; деякі повертають виробнику на перевірку чи за **гарантією** — які, скаже офіс\n\nДобрий облік запасу — це коли посеред океану механік відчиняє комору й знаходить деталь, і саме потрібну.",
+      "pl": "• sprawdzaj to, co przyszło, z zapotrzebowaniem: numer części, ilość, stan — pudełka otwiera się na statku, nie później na morzu\n• uszkodzenie lub złą część zgłaszaj od razu, póki agent i dostawca mogą to jeszcze naprawić\n• wprowadź części do **zapasu** w systemie i przechowuj je tam, gdzie wskazuje system\n• trzymaj minimalny zapas ustalony dla urządzeń krytycznych; po jego osiągnięciu zamawiaj ponownie\n• stare lub uszkodzone części oznacz; niektóre wracają do producenta do zbadania lub na **gwarancji** — biuro powie które\n\nDobre zapisy zapasu to sytuacja, w której na środku oceanu mechanik otwiera magazyn i znajduje część — tę właściwą.",
+      "ro": "• verifică ce sosește față de cerere: codul piesei, cantitatea, starea — cutiile se deschid la bord, nu mai târziu pe mare\n• raportează imediat o avarie sau o piesă greșită, cât agentul și furnizorul încă pot rezolva\n• introdu piesele în **stocul** din sistem și depozitează-le unde spune sistemul\n• păstrează stocul minim stabilit pentru echipamentul critic; recomandă când e atins\n• piesele vechi sau defecte: etichetează-le; unele se întorc la producător pentru inspecție sau în **garanție**, iar biroul spune care\n\nÎnregistrări bune de stoc înseamnă că, în mijlocul oceanului, mecanicul deschide magazia și găsește piesa — pe cea potrivită."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "The monthly PMS review",
+    "ru": "Ежемесячный разбор ППО",
+    "ua": "Щомісячний розбір ППО",
+    "pl": "Comiesięczny przegląd PMS",
+    "ro": "Analiza lunară PMS"
+   },
+   "scene": {
+    "en": "The Chief and Second Engineers go through the planned maintenance report: an overdue purifier overhaul, a postponement, the standby unit, an oil analysis with water and iron, and two calendar jobs.",
+    "ru": "Старший и второй механики разбирают отчёт ППО: просроченная переборка сепаратора, отсрочка, резервный механизм, анализ масла с водой и железом и две календарные работы.",
+    "ua": "Старший і другий механіки розбирають звіт ППО: прострочене перебирання сепаратора, відстрочення, резервний механізм, аналіз оливи з водою й залізом і дві календарні роботи.",
+    "pl": "Chief i Second Engineer przeglądają raport konserwacji: zaległy remont wirówki, odroczenie, urządzenie rezerwowe, analiza oleju z wodą i żelazem i dwie prace kalendarzowe.",
+    "ro": "Chief Engineer și Second Engineer parcurg raportul de întreținere: o revizie de purificator restantă, o amânare, unitatea de rezervă, o analiză de ulei cu apă și fier și două lucrări calendaristice."
+   },
+   "lines": [
+    {
+     "speaker": "Chief Engineer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Second, let's go through the planned maintenance report before I send it to the office."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "We have three jobs overdue. The most important is the overhaul of number two purifier. It's due every eight thousand running hours, and it has done eight thousand one hundred and fifty."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "So it's overdue by a hundred and fifty hours. Why?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "We've been waiting for the seal kit since Singapore. It hasn't arrived yet."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Then we can't just leave it. I'll ask the superintendent for a postponement, with a risk assessment. Is number one purifier running well?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Yes. It's been running alone for two weeks without problems, and the vibration is normal."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Good. And the oil analysis for number one generator?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "The lab report came yesterday. Water content is zero point three per cent, and iron has gone up since the last sample."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Zero point three is high. Check the cooler for a leak, and take a new sample in a week, not in three months."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Will do. The other two overdue jobs are calendar items — the air compressor valves and the steering gear filters. We'll do them this week."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Fine. And remember: never sign a job as done before it is done. The office and the class read this system too."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Второй, давай пройдёмся по отчёту ППО, прежде чем я отправлю его в офис.",
+     "ua": "Другий, давай пройдемося звітом ППО, перш ніж я надішлю його в офіс.",
+     "pl": "Second, przejdźmy przez raport konserwacji, zanim wyślę go do biura.",
+     "ro": "Second, hai să parcurgem raportul de întreținere înainte să-l trimit la birou."
+    },
+    {
+     "ru": "У нас три просроченные работы. Главная — переборка второго сепаратора. Она положена каждые восемь тысяч часов, а он наработал восемь тысяч сто пятьдесят.",
+     "ua": "У нас три прострочені роботи. Головна — перебирання другого сепаратора. Воно належить кожні вісім тисяч годин, а він напрацював вісім тисяч сто п'ятдесят.",
+     "pl": "Mamy trzy zaległe prace. Najważniejsza to remont wirówki numer dwa. Przypada co osiem tysięcy godzin, a ma przepracowane osiem tysięcy sto pięćdziesiąt.",
+     "ro": "Avem trei lucrări restante. Cea mai importantă e revizia purificatorului doi. E scadentă la fiecare opt mii de ore, iar el are opt mii o sută cincizeci."
+    },
+    {
+     "ru": "То есть просрочено на сто пятьдесят часов. Почему?",
+     "ua": "Тобто прострочено на сто п'ятдесят годин. Чому?",
+     "pl": "Czyli zaległość sto pięćdziesiąt godzin. Dlaczego?",
+     "ro": "Deci e depășită cu o sută cincizeci de ore. De ce?"
+    },
+    {
+     "ru": "Ждём ремкомплект уплотнений с Сингапура. Он ещё не пришёл.",
+     "ua": "Чекаємо ремкомплект ущільнень із Сінгапуру. Він ще не прийшов.",
+     "pl": "Czekamy na zestaw uszczelek od Singapuru. Jeszcze nie dotarł.",
+     "ro": "Așteptăm setul de garnituri din Singapore. Încă n-a sosit."
+    },
+    {
+     "ru": "Тогда просто так оставить нельзя. Попрошу у суперинтенданта отсрочку, с оценкой рисков. Первый сепаратор хорошо работает?",
+     "ua": "Тоді просто так залишити не можна. Попрошу в суперінтенданта відстрочення, з оцінкою ризиків. Перший сепаратор добре працює?",
+     "pl": "To nie możemy tego tak zostawić. Poproszę superintendenta o odroczenie, z oceną ryzyka. Wirówka numer jeden pracuje dobrze?",
+     "ro": "Atunci nu putem s-o lăsăm așa. Cer superintendentului o amânare, cu evaluarea riscurilor. Purificatorul unu merge bine?"
+    },
+    {
+     "ru": "Да. Работает один две недели без проблем, вибрация в норме.",
+     "ua": "Так. Працює сам два тижні без проблем, вібрація в нормі.",
+     "pl": "Tak. Pracuje sam od dwóch tygodni bez problemów, drgania w normie.",
+     "ro": "Da. Merge singur de două săptămâni fără probleme, iar vibrația e normală."
+    },
+    {
+     "ru": "Хорошо. А анализ масла первого генератора?",
+     "ua": "Добре. А аналіз оливи першого генератора?",
+     "pl": "Dobrze. A analiza oleju generatora numer jeden?",
+     "ro": "Bine. Și analiza uleiului de la generatorul unu?"
+    },
+    {
+     "ru": "Отчёт лаборатории пришёл вчера. Содержание воды — три десятых процента, железо выросло с прошлой пробы.",
+     "ua": "Звіт лабораторії надійшов учора. Вміст води — три десятих відсотка, залізо зросло з минулої проби.",
+     "pl": "Raport z laboratorium przyszedł wczoraj. Zawartość wody to trzy dziesiąte procent, a żelazo wzrosło od ostatniej próbki.",
+     "ro": "Raportul laboratorului a venit ieri. Conținutul de apă e de trei zecimi la sută, iar fierul a crescut față de proba trecută."
+    },
+    {
+     "ru": "Три десятых — это много. Проверь охладитель на течь и возьми новую пробу через неделю, а не через три месяца.",
+     "ua": "Три десятих — це багато. Перевір охолоджувач на течу й візьми нову пробу за тиждень, а не за три місяці.",
+     "pl": "Trzy dziesiąte to dużo. Sprawdź chłodnicę na przeciek i pobierz nową próbkę za tydzień, nie za trzy miesiące.",
+     "ro": "Trei zecimi e mult. Verifică răcitorul de scurgeri și ia o probă nouă peste o săptămână, nu peste trei luni."
+    },
+    {
+     "ru": "Сделаю. Две другие просрочки — календарные: клапаны воздушного компрессора и фильтры рулевой машины. Сделаем на этой неделе.",
+     "ua": "Зроблю. Два інші прострочення — календарні: клапани повітряного компресора й фільтри стернової машини. Зробимо цього тижня.",
+     "pl": "Zrobię. Pozostałe dwie zaległości to pozycje kalendarzowe — zawory sprężarki powietrza i filtry maszyny sterowej. Zrobimy je w tym tygodniu.",
+     "ro": "Așa fac. Celelalte două restanțe sunt calendaristice — supapele compresorului de aer și filtrele mașinii de cârmă. Le facem săptămâna asta."
+    },
+    {
+     "ru": "Хорошо. И помни: никогда не отмечай работу выполненной, пока она не сделана. Эту систему читают и офис, и класс.",
+     "ua": "Добре. І пам'ятай: ніколи не відмічай роботу виконаною, доки її не зроблено. Цю систему читають і офіс, і клас.",
+     "pl": "Dobrze. I pamiętaj: nigdy nie zaznaczaj pracy jako wykonanej, zanim ją wykonasz. Ten system czyta też biuro i klasa.",
+     "ro": "Bine. Și ține minte: nu semna niciodată o lucrare ca făcută înainte să fie făcută. Sistemul ăsta îl citesc și biroul, și clasa."
+    }
+   ],
+   "questions": [
+    {
+     "q": "By how much is the purifier overhaul overdue?",
+     "options": [
+      "1,500 running hours",
+      "150 running hours",
+      "50 hours",
+      "3 months"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Due every 8,000 h, done 8,150 h → overdue by 150 h.",
+      "ru": "Положено каждые 8 000 ч, наработано 8 150 → просрочка 150 ч.",
+      "ua": "Належить кожні 8 000 год, напрацьовано 8 150 → прострочення 150 год.",
+      "pl": "Co 8000 h, przepracowane 8150 → zaległość 150 h.",
+      "ro": "La fiecare 8.000 h, făcute 8.150 → depășire 150 h."
+     }
+    },
+    {
+     "q": "Why is it overdue?",
+     "options": [
+      "The seal kit ordered in Singapore hasn't arrived",
+      "Nobody had time",
+      "The Chief forgot",
+      "The purifier is new"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"We've been waiting for the seal kit since Singapore.\"",
+      "ru": "«Waiting for the seal kit since Singapore».",
+      "ua": "«Waiting for the seal kit since Singapore».",
+      "pl": "„Waiting for the seal kit since Singapore”.",
+      "ro": "„Waiting for the seal kit since Singapore”."
+     }
+    },
+    {
+     "q": "What will the Chief do about it?",
+     "options": [
+      "Stop both purifiers",
+      "Sign it as done",
+      "Ignore it",
+      "Ask the superintendent for a postponement with a risk assessment"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "An overdue job is reported and its delay approved.",
+      "ru": "Просрочку показывают и согласуют отсрочку.",
+      "ua": "Прострочення показують і погоджують відстрочення.",
+      "pl": "Zaległość się zgłasza i zatwierdza odroczenie.",
+      "ro": "Restanța se raportează și amânarea se aprobă."
+     }
+    },
+    {
+     "q": "How is number one purifier doing?",
+     "options": [
+      "Running alone for two weeks, vibration normal",
+      "Running for two days",
+      "Vibration very high",
+      "Broken"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Running alone for two weeks without problems.\"",
+      "ru": "«Two weeks without problems».",
+      "ua": "«Two weeks without problems».",
+      "pl": "„Two weeks without problems”.",
+      "ro": "„Two weeks without problems”."
+     }
+    },
+    {
+     "q": "What did the oil analysis show?",
+     "options": [
+      "No sample was sent",
+      "Water 0.3% and rising iron",
+      "Everything normal",
+      "Fuel in the oil only"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Water may mean a cooler leak; rising iron means wear.",
+      "ru": "Вода может значить течь охладителя, рост железа — износ.",
+      "ua": "Вода може означати течу охолоджувача, зростання заліза — знос.",
+      "pl": "Woda może oznaczać przeciek chłodnicy, rosnące żelazo — zużycie.",
+      "ro": "Apa poate însemna o scurgere la răcitor, fierul în creștere — uzură."
+     }
+    },
+    {
+     "q": "When will the new oil sample be taken?",
+     "options": [
+      "Today",
+      "In a week",
+      "Never",
+      "In three months"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Take a new sample in a week, not in three months.\"",
+      "ru": "«In a week» — через неделю.",
+      "ua": "«In a week» — за тиждень.",
+      "pl": "„In a week” — za tydzień.",
+      "ro": "„In a week” — peste o săptămână."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "A call to the superintendent",
+    "ru": "Звонок суперинтенданту",
+    "ua": "Дзвінок суперінтенданту",
+    "pl": "Telefon do superintendenta",
+    "ro": "Un apel către superintendent"
+   },
+   "scene": {
+    "en": "The Second Engineer phones the superintendent about the seal kit: part number, delivery in Rotterdam, urgency, the approved postponement and the old seals under warranty.",
+    "ru": "Второй механик звонит суперинтенданту по поводу ремкомплекта: номер детали, поставка в Роттердам, срочность, одобренная отсрочка и старые уплотнения по гарантии.",
+    "ua": "Другий механік телефонує суперінтенданту щодо ремкомплекту: номер деталі, постачання в Роттердам, терміновість, схвалене відстрочення й старі ущільнення за гарантією.",
+    "pl": "Second Engineer dzwoni do superintendenta w sprawie zestawu uszczelek: numer części, dostawa w Rotterdamie, pilność, zatwierdzone odroczenie i stare uszczelki na gwarancji.",
+    "ro": "Second Engineer îl sună pe superintendent despre setul de garnituri: codul piesei, livrarea la Rotterdam, urgența, amânarea aprobată și garniturile vechi în garanție."
+   },
+   "lines": [
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Good afternoon. This is the Second Engineer of Nordic Wind. I'm calling about our requisition for the purifier."
+    },
+    {
+     "speaker": "Superintendent",
+     "accent": "british",
+     "gender": "female",
+     "text": "Hello. I have it here. A seal kit for number two purifier, two sets?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Yes. The part number is on drawing five, item twenty-three. The purifier's type and serial number are in the requisition."
+    },
+    {
+     "speaker": "Superintendent",
+     "accent": "british",
+     "gender": "female",
+     "text": "Our supplier can deliver in Rotterdam on the twentieth. Will you be there?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Our ETA Rotterdam is the nineteenth, and we sail on the twenty-first. So the twentieth is fine, but not later."
+    },
+    {
+     "speaker": "Superintendent",
+     "accent": "british",
+     "gender": "female",
+     "text": "I'll mark it urgent. The agent will bring it on board as ship's spares in transit."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Thank you. Could you please also confirm the postponement the Chief asked for?"
+    },
+    {
+     "speaker": "Superintendent",
+     "accent": "british",
+     "gender": "female",
+     "text": "I've read the risk assessment. The postponement is approved until the twenty-second, as long as number one purifier keeps running well."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Understood. We'll send an e-mail when the kit is on board and when the overhaul is done."
+    },
+    {
+     "speaker": "Superintendent",
+     "accent": "british",
+     "gender": "female",
+     "text": "And please send the old seals back. The maker wants to see them under the warranty."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Will do. We'll pack them and give them to the agent in Rotterdam."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Добрый день. Это второй механик «Nordic Wind». Звоню по нашей заявке на сепаратор.",
+     "ua": "Добрий день. Це другий механік «Nordic Wind». Телефоную щодо нашої заявки на сепаратор.",
+     "pl": "Dzień dobry. Tu Second Engineer z „Nordic Wind”. Dzwonię w sprawie naszego zapotrzebowania na wirówkę.",
+     "ro": "Bună ziua. Aici Second Engineer de pe Nordic Wind. Sun în legătură cu cererea noastră pentru purificator."
+    },
+    {
+     "ru": "Здравствуйте. Она у меня. Ремкомплект уплотнений на второй сепаратор, два комплекта?",
+     "ua": "Вітаю. Вона в мене. Ремкомплект ущільнень на другий сепаратор, два комплекти?",
+     "pl": "Dzień dobry. Mam je tutaj. Zestaw uszczelek do wirówki numer dwa, dwa komplety?",
+     "ro": "Bună ziua. O am aici. Un set de garnituri pentru purificatorul doi, două seturi?"
+    },
+    {
+     "ru": "Да. Номер детали — на пятом чертеже, позиция двадцать три. Тип и заводской номер сепаратора — в заявке.",
+     "ua": "Так. Номер деталі — на п'ятому кресленні, позиція двадцять три. Тип і заводський номер сепаратора — у заявці.",
+     "pl": "Tak. Numer części jest na rysunku piątym, pozycja dwadzieścia trzy. Typ i numer seryjny wirówki są w zapotrzebowaniu.",
+     "ro": "Da. Codul piesei e pe desenul cinci, poziția douăzeci și trei. Tipul și seria purificatorului sunt în cerere."
+    },
+    {
+     "ru": "Наш поставщик может доставить в Роттердам двадцатого. Вы там будете?",
+     "ua": "Наш постачальник може доставити в Роттердам двадцятого. Ви там будете?",
+     "pl": "Nasz dostawca może dostarczyć w Rotterdamie dwudziestego. Będziecie tam?",
+     "ro": "Furnizorul nostru poate livra la Rotterdam pe douăzeci. Veți fi acolo?"
+    },
+    {
+     "ru": "Наш ETA в Роттердам — девятнадцатое, отходим двадцать первого. Так что двадцатое подходит, но не позже.",
+     "ua": "Наш ETA в Роттердам — дев'ятнадцяте, відходимо двадцять першого. Тож двадцяте підходить, але не пізніше.",
+     "pl": "Nasze ETA do Rotterdamu to dziewiętnasty, wychodzimy dwudziestego pierwszego. Więc dwudziesty pasuje, ale nie później.",
+     "ro": "ETA Rotterdam e pe nouăsprezece și plecăm pe douăzeci și unu. Deci douăzeci e bine, dar nu mai târziu."
+    },
+    {
+     "ru": "Отмечу как срочное. Агент доставит на борт как судовые запчасти в транзите.",
+     "ua": "Позначу як термінове. Агент доставить на борт як суднові запчастини в транзиті.",
+     "pl": "Oznaczę jako pilne. Agent dostarczy na statek jako części statkowe w tranzycie.",
+     "ro": "O marchez urgentă. Agentul o aduce la bord ca piese navale în tranzit."
+    },
+    {
+     "ru": "Спасибо. И не могли бы вы подтвердить отсрочку, которую запросил старший механик?",
+     "ua": "Дякую. І чи не могли б ви підтвердити відстрочення, яке запросив старший механік?",
+     "pl": "Dziękuję. Czy mogłaby Pani też potwierdzić odroczenie, o które prosił Chief?",
+     "ro": "Mulțumesc. Ați putea confirma și amânarea pe care a cerut-o Chief-ul?"
+    },
+    {
+     "ru": "Я прочитала оценку рисков. Отсрочка одобрена до двадцать второго — при условии, что первый сепаратор продолжает хорошо работать.",
+     "ua": "Я прочитала оцінку ризиків. Відстрочення схвалено до двадцять другого — за умови, що перший сепаратор і далі добре працює.",
+     "pl": "Przeczytałam ocenę ryzyka. Odroczenie zatwierdzone do dwudziestego drugiego, pod warunkiem że wirówka numer jeden dalej pracuje dobrze.",
+     "ro": "Am citit evaluarea riscurilor. Amânarea e aprobată până pe douăzeci și doi, cu condiția ca purificatorul unu să meargă bine în continuare."
+    },
+    {
+     "ru": "Понял. Напишем, когда комплект будет на борту и когда переборка будет закончена.",
+     "ua": "Зрозумів. Напишемо, коли комплект буде на борту й коли перебирання буде закінчено.",
+     "pl": "Zrozumiałem. Napiszemy, gdy zestaw będzie na statku i gdy remont się skończy.",
+     "ro": "Am înțeles. Trimitem un e-mail când setul e la bord și când revizia e gata."
+    },
+    {
+     "ru": "И, пожалуйста, отправьте старые уплотнения обратно. Изготовитель хочет их посмотреть по гарантии.",
+     "ua": "І, будь ласка, надішліть старі ущільнення назад. Виробник хоче їх подивитися за гарантією.",
+     "pl": "I proszę odesłać stare uszczelki. Producent chce je obejrzeć w ramach gwarancji.",
+     "ro": "Și vă rog trimiteți garniturile vechi înapoi. Producătorul vrea să le vadă în garanție."
+    },
+    {
+     "ru": "Сделаем. Упакуем и отдадим агенту в Роттердаме.",
+     "ua": "Зробимо. Упакуємо й віддамо агенту в Роттердамі.",
+     "pl": "Zrobimy. Zapakujemy je i oddamy agentowi w Rotterdamie.",
+     "ro": "Așa facem. Le împachetăm și le dăm agentului la Rotterdam."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is being ordered?",
+     "options": [
+      "Lube oil",
+      "Two purifiers",
+      "Two seal kits for number two purifier",
+      "One generator"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"A seal kit for number two purifier, two sets.\"",
+      "ru": "Ремкомплект уплотнений, два комплекта.",
+      "ua": "Ремкомплект ущільнень, два комплекти.",
+      "pl": "Zestaw uszczelek, dwa komplety.",
+      "ro": "Set de garnituri, două seturi."
+     }
+    },
+    {
+     "q": "Where is the part number?",
+     "options": [
+      "In the logbook",
+      "Drawing 5, item 23",
+      "On the old box",
+      "Drawing 23, item 5"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"On drawing five, item twenty-three.\"",
+      "ru": "«Drawing five, item twenty-three».",
+      "ua": "«Drawing five, item twenty-three».",
+      "pl": "„Drawing five, item twenty-three”.",
+      "ro": "„Drawing five, item twenty-three”."
+     }
+    },
+    {
+     "q": "When is the ship in Rotterdam?",
+     "options": [
+      "Arrives the 19th, sails the 21st",
+      "Arrives the 20th, sails the 22nd",
+      "Arrives the 21st only",
+      "Not going there"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Our ETA Rotterdam is the nineteenth, and we sail on the twenty-first.\"",
+      "ru": "ETA девятнадцатое, отход двадцать первого.",
+      "ua": "ETA дев'ятнадцяте, відхід двадцять першого.",
+      "pl": "ETA dziewiętnasty, wyjście dwudziestego pierwszego.",
+      "ro": "ETA pe 19, plecare pe 21."
+     }
+    },
+    {
+     "q": "How will the spares come on board?",
+     "options": [
+      "Through the agent, as ship's spares in transit",
+      "By post to the Chief's home",
+      "By helicopter",
+      "The ship will buy them in a shop"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"The agent will bring it on board as ship's spares in transit.\"",
+      "ru": "Через агента как судовые запчасти в транзите.",
+      "ua": "Через агента як суднові запчастини в транзиті.",
+      "pl": "Przez agenta jako części w tranzycie.",
+      "ro": "Prin agent, ca piese în tranzit."
+     }
+    },
+    {
+     "q": "Until when is the postponement approved, and on what condition?",
+     "options": [
+      "For a year, no condition",
+      "It is refused",
+      "Until the 22nd, as long as number one purifier keeps running well",
+      "Until the 19th"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "Approved until the 22nd, with a condition.",
+      "ru": "До двадцать второго, с условием.",
+      "ua": "До двадцять другого, з умовою.",
+      "pl": "Do dwudziestego drugiego, z warunkiem.",
+      "ro": "Până pe 22, cu o condiție."
+     }
+    },
+    {
+     "q": "What must happen to the old seals?",
+     "options": [
+      "They go back to the maker under the warranty",
+      "They are sold",
+      "They are thrown away",
+      "They are kept as spares"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"The maker wants to see them under the warranty.\"",
+      "ru": "«Under the warranty» — по гарантии.",
+      "ua": "«Under the warranty» — за гарантією.",
+      "pl": "„Under the warranty” — w ramach gwarancji.",
+      "ro": "„Under the warranty” — în garanție."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "How long and how far: has done, has been running, since, for, yet",
+    "ru": "Сколько и как давно: has done, has been running, since, for, yet",
+    "ua": "Скільки й як давно: has done, has been running, since, for, yet",
+    "pl": "Ile i od kiedy: has done, has been running, since, for, yet",
+    "ro": "Cât și de când: has done, has been running, since, for, yet"
+   },
+   "body": {
+    "en": "Maintenance talk is about **how long** and **how far**:\n• **Present Perfect** for a total up to now: It **has done** eight thousand one hundred and fifty hours.\n• **Present Perfect Continuous** for something still going on, with **for** (a period) or **since** (a starting point): It**'s been running** alone **for** two weeks. We**'ve been waiting since** Singapore.\n• **not … yet** — expected but not happened: It **hasn't arrived yet**.\n• **overdue by** + amount / **due in** + time: overdue **by** a hundred and fifty hours; due **in** three days.\n\n**for** + a period (two weeks), **since** + a point in time (Singapore, Monday, 2025).",
+    "ru": "Разговор об обслуживании — о том, **сколько** и **как давно**:\n• **Present Perfect** — итог на сейчас: It **has done** eight thousand one hundred and fifty hours. — Он наработал 8 150 часов.\n• **Present Perfect Continuous** — то, что ещё продолжается, с **for** (период) или **since** (точка начала): It**'s been running** alone **for** two weeks. — Он работает один две недели. We**'ve been waiting since** Singapore. — Мы ждём с Сингапура.\n• **not … yet** — ожидалось, но не случилось: It **hasn't arrived yet**. — Ещё не пришло.\n• **overdue by** + величина / **due in** + время: overdue **by** a hundred and fifty hours — просрочено на 150 часов; due **in** three days — через три дня срок.\n\n**for** + период (two weeks), **since** + момент (Singapore, Monday, 2025).",
+    "ua": "Розмова про обслуговування — про те, **скільки** й **як давно**:\n• **Present Perfect** — підсумок на зараз: It **has done** eight thousand one hundred and fifty hours. — Він напрацював 8 150 годин.\n• **Present Perfect Continuous** — те, що ще триває, з **for** (період) чи **since** (точка початку): It**'s been running** alone **for** two weeks. — Він працює сам два тижні. We**'ve been waiting since** Singapore. — Ми чекаємо із Сінгапуру.\n• **not … yet** — очікувалося, але не сталося: It **hasn't arrived yet**. — Ще не прийшло.\n• **overdue by** + величина / **due in** + час: overdue **by** a hundred and fifty hours — прострочено на 150 годин; due **in** three days — через три дні строк.\n\n**for** + період (two weeks), **since** + момент (Singapore, Monday, 2025).",
+    "pl": "Rozmowa o konserwacji dotyczy tego, **ile** i **od kiedy**:\n• **Present Perfect** — suma do teraz: It **has done** eight thousand one hundred and fifty hours. — Przepracował 8150 godzin.\n• **Present Perfect Continuous** — coś, co wciąż trwa, z **for** (okres) lub **since** (punkt początkowy): It**'s been running** alone **for** two weeks. — Pracuje sam od dwóch tygodni. We**'ve been waiting since** Singapore. — Czekamy od Singapuru.\n• **not … yet** — oczekiwane, ale jeszcze nie: It **hasn't arrived yet**. — Jeszcze nie dotarło.\n• **overdue by** + ilość / **due in** + czas: overdue **by** a hundred and fifty hours — zaległe o 150 godzin; due **in** three days — termin za trzy dni.\n\n**for** + okres (two weeks), **since** + moment (Singapore, Monday, 2025).",
+    "ro": "Vorbirea despre întreținere e despre **cât** și **de când**:\n• **Present Perfect** — totalul până acum: It **has done** eight thousand one hundred and fifty hours. — A făcut 8.150 de ore.\n• **Present Perfect Continuous** — ceva încă în desfășurare, cu **for** (o perioadă) sau **since** (un punct de început): It**'s been running** alone **for** two weeks. — Merge singur de două săptămâni. We**'ve been waiting since** Singapore. — Așteptăm din Singapore.\n• **not … yet** — așteptat, dar încă nu: It **hasn't arrived yet**. — N-a sosit încă.\n• **overdue by** + cantitate / **due in** + timp: overdue **by** a hundred and fifty hours — depășit cu 150 de ore; due **in** three days — scadent peste trei zile.\n\n**for** + o perioadă (two weeks), **since** + un moment (Singapore, Monday, 2025)."
+   },
+   "examples": [
+    "It has done eight thousand one hundred and fifty hours.",
+    "It's been running alone for two weeks.",
+    "We've been waiting for the seal kit since Singapore.",
+    "It hasn't arrived yet.",
+    "It's overdue by a hundred and fifty hours."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Он наработал восемь тысяч сто пятьдесят часов.",
+     "ua": "Він напрацював вісім тисяч сто п'ятдесят годин.",
+     "pl": "Przepracował osiem tysięcy sto pięćdziesiąt godzin.",
+     "ro": "A făcut opt mii o sută cincizeci de ore."
+    },
+    {
+     "ru": "Он работает один две недели.",
+     "ua": "Він працює сам два тижні.",
+     "pl": "Pracuje sam od dwóch tygodni.",
+     "ro": "Merge singur de două săptămâni."
+    },
+    {
+     "ru": "Мы ждём ремкомплект с Сингапура.",
+     "ua": "Ми чекаємо ремкомплект із Сінгапуру.",
+     "pl": "Czekamy na zestaw uszczelek od Singapuru.",
+     "ro": "Așteptăm setul de garnituri din Singapore."
+    },
+    {
+     "ru": "Он ещё не пришёл.",
+     "ua": "Він ще не прийшов.",
+     "pl": "Jeszcze nie dotarł.",
+     "ro": "Încă n-a sosit."
+    },
+    {
+     "ru": "Просрочено на сто пятьдесят часов.",
+     "ua": "Прострочено на сто п'ятдесят годин.",
+     "pl": "Zaległość wynosi sto pięćdziesiąt godzin.",
+     "ro": "E depășit cu o sută cincizeci de ore."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Writing to the office: Could you please, We would like to, Please find attached",
+     "ru": "Письма в офис: Could you please, We would like to, Please find attached",
+     "ua": "Листи в офіс: Could you please, We would like to, Please find attached",
+     "pl": "Pisanie do biura: Could you please, We would like to, Please find attached",
+     "ro": "Scrisul către birou: Could you please, We would like to, Please find attached"
+    },
+    "body": {
+     "en": "E-mails and calls to the office are polite, short and exact:\n• **We would like to request** a postponement for the overhaul of number two purifier.\n• **Could you please confirm** the delivery date?\n• **Please find attached** the requisition and the risk assessment.\n• **We would be grateful if** you could send the spares before the twenty-first.\n• **at your earliest convenience** — as soon as you can\n• **Kindly note** that our ETA has changed.\n\nOne message, one subject. Put the ship's name, the machine and the requisition number in the subject line.",
+     "ru": "Письма и звонки в офис — вежливые, короткие и точные:\n• **We would like to request** a postponement for the overhaul of number two purifier. — Просим отсрочку переборки второго сепаратора.\n• **Could you please confirm** the delivery date? — Не могли бы вы подтвердить дату поставки?\n• **Please find attached** the requisition and the risk assessment. — Во вложении — заявка и оценка рисков.\n• **We would be grateful if** you could send the spares before the twenty-first. — Будем признательны, если пришлёте запчасти до двадцать первого.\n• **at your earliest convenience** — при первой возможности\n• **Kindly note** that our ETA has changed. — Обращаем внимание: наш ETA изменился.\n\nОдно письмо — одна тема. В теме — название судна, механизм и номер заявки.",
+     "ua": "Листи й дзвінки в офіс — ввічливі, короткі й точні:\n• **We would like to request** a postponement for the overhaul of number two purifier. — Просимо відстрочення перебирання другого сепаратора.\n• **Could you please confirm** the delivery date? — Чи не могли б ви підтвердити дату постачання?\n• **Please find attached** the requisition and the risk assessment. — У вкладенні — заявка й оцінка ризиків.\n• **We would be grateful if** you could send the spares before the twenty-first. — Будемо вдячні, якщо надішлете запчастини до двадцять першого.\n• **at your earliest convenience** — за першої можливості\n• **Kindly note** that our ETA has changed. — Звертаємо увагу: наш ETA змінився.\n\nОдин лист — одна тема. У темі — назва судна, механізм і номер заявки.",
+     "pl": "E-maile i telefony do biura są uprzejme, krótkie i dokładne:\n• **We would like to request** a postponement for the overhaul of number two purifier. — Prosimy o odroczenie remontu wirówki numer dwa.\n• **Could you please confirm** the delivery date? — Czy mogą Państwo potwierdzić datę dostawy?\n• **Please find attached** the requisition and the risk assessment. — W załączeniu zapotrzebowanie i ocena ryzyka.\n• **We would be grateful if** you could send the spares before the twenty-first. — Będziemy wdzięczni za wysłanie części przed dwudziestym pierwszym.\n• **at your earliest convenience** — przy najbliższej okazji\n• **Kindly note** that our ETA has changed. — Uprzejmie informujemy, że nasze ETA się zmieniło.\n\nJedna wiadomość — jeden temat. W temacie nazwa statku, maszyna i numer zapotrzebowania.",
+     "ro": "E-mailurile și apelurile către birou sunt politicoase, scurte și exacte:\n• **We would like to request** a postponement for the overhaul of number two purifier. — Solicităm o amânare a reviziei purificatorului doi.\n• **Could you please confirm** the delivery date? — Ați putea confirma data livrării?\n• **Please find attached** the requisition and the risk assessment. — Atașat găsiți cererea și evaluarea riscurilor.\n• **We would be grateful if** you could send the spares before the twenty-first. — V-am fi recunoscători dacă ați trimite piesele înainte de douăzeci și unu.\n• **at your earliest convenience** — cât mai curând posibil\n• **Kindly note** that our ETA has changed. — Vă rugăm să rețineți că ETA s-a schimbat.\n\nUn mesaj, un subiect. Pune numele navei, mașina și numărul cererii în linia de subiect."
+    },
+    "examples": [
+     "We would like to request a postponement.",
+     "Could you please confirm the delivery date?",
+     "Please find attached the requisition.",
+     "We would be grateful if you could send the spares before the twenty-first.",
+     "Kindly note that our ETA has changed."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Просим отсрочку.",
+      "ua": "Просимо відстрочення.",
+      "pl": "Prosimy o odroczenie.",
+      "ro": "Solicităm o amânare."
+     },
+     {
+      "ru": "Не могли бы вы подтвердить дату поставки?",
+      "ua": "Чи не могли б ви підтвердити дату постачання?",
+      "pl": "Czy mogą Państwo potwierdzić datę dostawy?",
+      "ro": "Ați putea confirma data livrării?"
+     },
+     {
+      "ru": "Во вложении — заявка.",
+      "ua": "У вкладенні — заявка.",
+      "pl": "W załączeniu zapotrzebowanie.",
+      "ro": "Atașat găsiți cererea."
+     },
+     {
+      "ru": "Будем признательны, если пришлёте запчасти до двадцать первого.",
+      "ua": "Будемо вдячні, якщо надішлете запчастини до двадцять першого.",
+      "pl": "Będziemy wdzięczni za wysłanie części przed dwudziestym pierwszym.",
+      "ro": "V-am fi recunoscători dacă ați trimite piesele înainte de douăzeci și unu."
+     },
+     {
+      "ru": "Обращаем внимание: наш ETA изменился.",
+      "ua": "Звертаємо увагу: наш ETA змінився.",
+      "pl": "Uprzejmie informujemy, że nasze ETA się zmieniło.",
+      "ro": "Vă rugăm să rețineți că ETA s-a schimbat."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "overdue",
+    "options": [
+     "overview",
+     "overdue",
+     "overtake",
+     "overdo"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "requisition",
+    "options": [
+     "position",
+     "recognition",
+     "requisition",
+     "repetition"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Eight thousand one hundred and fifty running hours.",
+    "options": [
+     "1,850 h",
+     "8,015 h",
+     "8,150 h",
+     "8,500 h"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Drawing five, item twenty-three.",
+    "options": [
+     "Dwg 23, item 5",
+     "Dwg 5, item 32",
+     "Dwg 15, item 23",
+     "Dwg 5, item 23"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "running hours",
+      "tr": {
+       "en": "how long a machine has run, in hours",
+       "ru": "моточасы (часы работы)",
+       "ua": "мотогодини (години роботи)",
+       "pl": "godziny pracy",
+       "ro": "ore de funcționare"
+      }
+     },
+     {
+      "en": "overdue",
+      "tr": {
+       "en": "late; past the date or hours when it should have been done",
+       "ru": "просрочен",
+       "ua": "прострочений",
+       "pl": "zaległy, po terminie",
+       "ro": "depășit (restant)"
+      }
+     },
+     {
+      "en": "postponement",
+      "tr": {
+       "en": "an approved delay of a job to a later date",
+       "ru": "отсрочка",
+       "ua": "відстрочення",
+       "pl": "odroczenie",
+       "ro": "amânare"
+      }
+     },
+     {
+      "en": "risk assessment",
+      "tr": {
+       "en": "a written look at what can go wrong and how to control it",
+       "ru": "оценка рисков",
+       "ua": "оцінка ризиків",
+       "pl": "ocena ryzyka",
+       "ro": "evaluarea riscurilor"
+      }
+     },
+     {
+      "en": "job card",
+      "tr": {
+       "en": "the instruction and record for one maintenance job",
+       "ru": "карта работ (наряд)",
+       "ua": "картка робіт (наряд)",
+       "pl": "karta pracy",
+       "ro": "fișa de lucru"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "requisition",
+      "tr": {
+       "en": "the ship's official request for spares or stores",
+       "ru": "заявка (на снабжение)",
+       "ua": "заявка (на постачання)",
+       "pl": "zapotrzebowanie (zamówienie)",
+       "ro": "cerere de aprovizionare"
+      }
+     },
+     {
+      "en": "quantity",
+      "tr": {
+       "en": "how many",
+       "ru": "количество",
+       "ua": "кількість",
+       "pl": "ilość",
+       "ro": "cantitate"
+      }
+     },
+     {
+      "en": "lead time",
+      "tr": {
+       "en": "how long the supplier needs to deliver",
+       "ru": "срок поставки",
+       "ua": "строк постачання",
+       "pl": "czas dostawy",
+       "ro": "termen de livrare"
+      }
+     },
+     {
+      "en": "supplier",
+      "tr": {
+       "en": "the company that sells and delivers the parts",
+       "ru": "поставщик",
+       "ua": "постачальник",
+       "pl": "dostawca",
+       "ro": "furnizor"
+      }
+     },
+     {
+      "en": "warranty",
+      "tr": {
+       "en": "the maker's promise to repair or replace a faulty part",
+       "ru": "гарантия",
+       "ua": "гарантія",
+       "pl": "gwarancja",
+       "ro": "garanție"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "urgent",
+    "answer": "urgent"
+   },
+   {
+    "type": "type",
+    "say": "It hasn't arrived yet.",
+    "answer": "it hasn't arrived yet",
+    "alts": [
+     "it has not arrived yet"
+    ]
+   },
+   {
+    "type": "type",
+    "say": "Please find attached the requisition.",
+    "answer": "please find attached the requisition"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Say how long a machine has run alone",
+     "ru": "Скажите, сколько механизм работает один",
+     "ua": "Скажіть, скільки механізм працює сам",
+     "pl": "Powiedz, jak długo maszyna pracuje sama",
+     "ro": "Spune de cât timp merge singură mașina"
+    },
+    "options": [
+     "It runs alone since two weeks.",
+     "It is running alone from two weeks.",
+     "It's been running alone for two weeks.",
+     "It ran alone for two weeks now."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Present Perfect Continuous + for + period.",
+     "ru": "Present Perfect Continuous + for + период.",
+     "ua": "Present Perfect Continuous + for + період.",
+     "pl": "Present Perfect Continuous + for + okres.",
+     "ro": "Present Perfect Continuous + for + perioadă."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask the office to confirm, politely",
+     "ru": "Вежливо попросите офис подтвердить",
+     "ua": "Ввічливо попросіть офіс підтвердити",
+     "pl": "Grzecznie poproś biuro o potwierdzenie",
+     "ro": "Cere politicos biroului să confirme"
+    },
+    "options": [
+     "Confirm me the date now.",
+     "Could you please confirm the delivery date?",
+     "You confirm date, yes?",
+     "Give date quickly."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Could you please + verb — polite and clear.",
+     "ru": "Could you please + глагол — вежливо и ясно.",
+     "ua": "Could you please + дієслово — ввічливо й ясно.",
+     "pl": "Could you please + czasownik — grzecznie i jasno.",
+     "ro": "Could you please + verb — politicos și clar."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report an overdue job honestly",
+     "ru": "Честно доложите о просрочке",
+     "ua": "Чесно доповідайте про прострочення",
+     "pl": "Uczciwie zamelduj zaległość",
+     "ro": "Raportează cinstit o restanță"
+    },
+    "options": [
+     "Maybe it's late, not sure.",
+     "Overdue small, no problem.",
+     "It's overdue by a hundred and fifty hours. We're waiting for the seal kit.",
+     "It's done, don't worry."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Say how much and why.",
+     "ru": "Скажите, на сколько и почему.",
+     "ua": "Скажіть, на скільки й чому.",
+     "pl": "Powiedz, o ile i dlaczego.",
+     "ro": "Spune cu cât și de ce."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "We've been waiting ___ Singapore.",
+    "options": [
+     "from",
+     "during",
+     "since",
+     "for"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "since + a starting point.",
+     "ru": "since + точка начала.",
+     "ua": "since + точка початку.",
+     "pl": "since + punkt początkowy.",
+     "ro": "since + punct de început."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "It's been running alone ___ two weeks.",
+    "options": [
+     "from",
+     "ago",
+     "for",
+     "since"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "for + a period.",
+     "ru": "for + период.",
+     "ua": "for + період.",
+     "pl": "for + okres.",
+     "ro": "for + perioadă."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The seal kit hasn't arrived ___.",
+    "options": [
+     "ago",
+     "yet",
+     "already",
+     "still"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "not … yet.",
+     "ru": "not … yet — ещё не.",
+     "ua": "not … yet — ще не.",
+     "pl": "not … yet — jeszcze nie.",
+     "ro": "not … yet — încă nu."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "It's overdue ___ a hundred and fifty hours.",
+    "options": [
+     "for",
+     "of",
+     "with",
+     "by"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "overdue by + amount.",
+     "ru": "overdue by + величина.",
+     "ua": "overdue by + величина.",
+     "pl": "overdue by + ilość.",
+     "ro": "overdue by + cantitate."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Please find ___ the requisition.",
+    "options": [
+     "attaching",
+     "attach",
+     "attached",
+     "attachment"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "A fixed phrase: Please find attached…",
+     "ru": "Устойчивая фраза: Please find attached…",
+     "ua": "Стала фраза: Please find attached…",
+     "pl": "Stały zwrot: Please find attached…",
+     "ro": "Formulă fixă: Please find attached…"
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "for a postponement",
+     "I'll ask",
+     "the superintendent"
+    ],
+    "answer": "i'll ask the superintendent for a postponement",
+    "hint": {
+     "en": "I'll ask the superintendent for a postponement.",
+     "ru": "Попрошу у суперинтенданта отсрочку.",
+     "ua": "Попрошу в суперінтенданта відстрочення.",
+     "pl": "Poproszę superintendenta o odroczenie.",
+     "ro": "Cer superintendentului o amânare."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "urgent",
+     "I'll",
+     "mark it"
+    ],
+    "answer": "i'll mark it urgent",
+    "hint": {
+     "en": "I'll mark it urgent.",
+     "ru": "Отмечу как срочное.",
+     "ua": "Позначу як термінове.",
+     "pl": "Oznaczę jako pilne.",
+     "ro": "O marchez urgentă."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "confirm",
+     "could you please",
+     "the postponement"
+    ],
+    "answer": "could you please confirm the postponement",
+    "hint": {
+     "en": "Could you please confirm the postponement?",
+     "ru": "Не могли бы вы подтвердить отсрочку?",
+     "ua": "Чи не могли б ви підтвердити відстрочення?",
+     "pl": "Czy mogłaby Pani potwierdzić odroczenie?",
+     "ro": "Ați putea confirma amânarea?"
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Which section of the ISM Code covers maintenance of the ship and equipment?",
+    "options": [
+     "Section 7",
+     "Section 10",
+     "Section 2",
+     "Section 12"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "ISM section 10.",
+     "ru": "Раздел 10 МУБ.",
+     "ua": "Розділ 10 МУБ.",
+     "pl": "Sekcja 10 ISM.",
+     "ro": "Secțiunea 10 ISM."
+    }
+   },
+   {
+    "q": "Under the ISM Code, \"critical equipment\" means equipment whose sudden failure:",
+    "options": [
+     "may result in a hazardous situation",
+     "happens in port only",
+     "is noisy",
+     "costs more than $1,000"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "ISM 10.3 asks the company to identify it and promote its reliability.",
+     "ru": "МУБ 10.3: компания определяет его и повышает его надёжность.",
+     "ua": "МУБ 10.3: компанія визначає його й підвищує його надійність.",
+     "pl": "ISM 10.3: armator je wskazuje i dba o niezawodność.",
+     "ro": "ISM 10.3: compania îl identifică și îi crește fiabilitatea."
+    }
+   },
+   {
+    "q": "Standby equipment and equipment not in continuous use should be:",
+    "options": [
+     "removed",
+     "run only in dry dock",
+     "never touched",
+     "tested regularly"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "ISM 10.3.",
+     "ru": "МУБ 10.3.",
+     "ua": "МУБ 10.3.",
+     "pl": "ISM 10.3.",
+     "ro": "ISM 10.3."
+    }
+   },
+   {
+    "q": "A PMS job can fall due by:",
+    "options": [
+     "the cook's menu",
+     "only the weather",
+     "calendar, running hours or condition",
+     "only the Chief's mood"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Calendar, running hours or measured condition.",
+     "ru": "Календарь, моточасы или состояние.",
+     "ua": "Календар, мотогодини чи стан.",
+     "pl": "Kalendarz, godziny pracy lub stan.",
+     "ro": "Calendar, ore de funcționare sau stare."
+    }
+   },
+   {
+    "q": "A job is overdue because spares are missing. The right action is:",
+    "options": [
+     "sign it as done",
+     "delete it from the system",
+     "report it, give the reason, and ask for an approved postponement with a risk assessment",
+     "say nothing until the next port"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "An honest overdue with approval is normal; a false entry is a non-conformity.",
+     "ru": "Честная просрочка с одобрением — норма; ложная запись — несоответствие.",
+     "ua": "Чесне прострочення зі схваленням — норма; неправдивий запис — невідповідність.",
+     "pl": "Uczciwa zaległość z zatwierdzeniem to norma; fałszywy wpis to niezgodność.",
+     "ro": "O restanță cinstită și aprobată e normală; o înregistrare falsă e neconformitate."
+    }
+   },
+   {
+    "q": "Who usually approves a postponement for an important job?",
+    "options": [
+     "The agent",
+     "The cook",
+     "The pilot",
+     "The company (superintendent)"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "With a risk assessment from the ship.",
+     "ru": "С оценкой рисков от судна.",
+     "ua": "З оцінкою ризиків від судна.",
+     "pl": "Z oceną ryzyka ze statku.",
+     "ro": "Cu evaluarea riscurilor de la navă."
+    }
+   },
+   {
+    "q": "Water in a lube oil analysis often points to:",
+    "options": [
+     "a leak, for example from a cooler or a seal",
+     "nothing",
+     "too much fuel",
+     "good oil"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Then check the cooler and seals, and sample again sooner.",
+     "ru": "Проверить охладитель и уплотнения, повторить пробу раньше.",
+     "ua": "Перевірити охолоджувач і ущільнення, повторити пробу раніше.",
+     "pl": "Sprawdzić chłodnicę i uszczelnienia, pobrać próbkę wcześniej.",
+     "ro": "Verifici răcitorul și etanșările și repeți proba mai devreme."
+    }
+   },
+   {
+    "q": "In condition monitoring, what tells you most?",
+    "options": [
+     "the age of the crew",
+     "the colour of the machine",
+     "one single reading",
+     "the trend over several readings"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "One reading says little; the trend says a lot.",
+     "ru": "Одно показание — мало; тенденция — много.",
+     "ua": "Одне показання — мало; тенденція — багато.",
+     "pl": "Jeden odczyt — mało; trend — dużo.",
+     "ro": "O citire — puțin; tendința — mult."
+    }
+   },
+   {
+    "q": "A good requisition includes:",
+    "options": [
+     "maker, type and serial number, part number with drawing and item, quantity, urgency, delivery port",
+     "the price you want",
+     "only a photo",
+     "just the part's name"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Without numbers, the wrong part comes, late.",
+     "ru": "Без номеров приходит не та деталь и поздно.",
+     "ua": "Без номерів приходить не та деталь і пізно.",
+     "pl": "Bez numerów przychodzi zła część i późno.",
+     "ro": "Fără coduri vine piesa greșită, și târziu."
+    }
+   },
+   {
+    "q": "\"Lead time\" is:",
+    "options": [
+     "the overhaul interval",
+     "how long the supplier needs to deliver",
+     "the ship's speed",
+     "the time of the watch"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Some parts take weeks.",
+     "ru": "Некоторые детали идут неделями.",
+     "ua": "Деякі деталі йдуть тижнями.",
+     "pl": "Niektóre części idą tygodniami.",
+     "ro": "Unele piese durează săptămâni."
+    }
+   },
+   {
+    "q": "Spares sent to a ship usually travel as:",
+    "options": [
+     "nothing special",
+     "ship's spares in transit, through the agent",
+     "normal import cargo with duty",
+     "the Chief's personal luggage"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Delivered on board through the agent before departure.",
+     "ru": "Доставляются на борт через агента до отхода.",
+     "ua": "Доставляються на борт через агента до відходу.",
+     "pl": "Dostarczane na statek przez agenta przed wyjściem.",
+     "ro": "Livrate la bord prin agent înainte de plecare."
+    }
+   },
+   {
+    "q": "When spares arrive, you:",
+    "options": [
+     "throw away the delivery note",
+     "store the boxes unopened",
+     "open them at sea next month",
+     "check them against the requisition on board and report damage at once"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "While the agent and supplier can still fix it.",
+     "ru": "Пока агент и поставщик ещё могут исправить.",
+     "ua": "Поки агент і постачальник ще можуть виправити.",
+     "pl": "Póki agent i dostawca mogą to naprawić.",
+     "ro": "Cât agentul și furnizorul încă pot rezolva."
+    }
+   },
+   {
+    "q": "\"We've been waiting ___ Singapore.\"",
+    "options": [
+     "for",
+     "ago",
+     "during",
+     "since"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "since + starting point.",
+     "ru": "since + точка начала.",
+     "ua": "since + точка початку.",
+     "pl": "since + punkt początkowy.",
+     "ro": "since + punct de început."
+    }
+   },
+   {
+    "q": "\"It's ___ by a hundred and fifty hours.\"",
+    "options": [
+     "overhauled",
+     "overtime",
+     "overdue",
+     "overload"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "overdue by + amount.",
+     "ru": "overdue by + величина.",
+     "ua": "overdue by + величина.",
+     "pl": "overdue by + ilość.",
+     "ro": "overdue by + cantitate."
+    }
+   },
+   {
+    "q": "The most polite way to ask the office:",
+    "options": [
+     "You must send spares.",
+     "Spares, quick.",
+     "We would be grateful if you could send the spares before the twenty-first.",
+     "Send spares before twenty-first."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "We would be grateful if you could…",
+     "ru": "We would be grateful if you could… — будем признательны, если…",
+     "ua": "We would be grateful if you could… — будемо вдячні, якщо…",
+     "pl": "We would be grateful if you could… — będziemy wdzięczni, jeśli…",
+     "ro": "We would be grateful if you could… — v-am fi recunoscători dacă…"
+    }
+   }
+  ]
+ }
+}

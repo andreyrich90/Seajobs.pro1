@@ -1,0 +1,2159 @@
+{
+ "slug": "hot-work",
+ "module": 27,
+ "position": 1,
+ "free": false,
+ "track": "engine",
+ "audience": "ratings",
+ "title": {
+  "en": "Welding and hot work permits",
+  "ru": "Сварка и допуск на огневые работы",
+  "ua": "Зварювання й допуск на вогневі роботи",
+  "pl": "Spawanie i zezwolenie na prace gorące",
+  "ro": "Sudura și permisul de lucru la cald"
+ },
+ "summary": {
+  "en": "A permit briefing before welding and a small fire during the job: why hot work needs a permit, the checks before the first spark, the fire watch, safe arc welding and gas cutting, PPE and fumes, and what to do when something catches fire.",
+  "ru": "Инструктаж по допуску перед сваркой и небольшой пожар во время работы: зачем допуск, проверки до первой искры, пожарный наблюдающий, безопасная электросварка и газовая резка, СИЗ и дым, действия при возгорании.",
+  "ua": "Інструктаж за допуском перед зварюванням і невелика пожежа під час роботи: навіщо допуск, перевірки до першої іскри, пожежний спостерігач, безпечне електрозварювання й газове різання, ЗІЗ і дим, дії в разі займання.",
+  "pl": "Odprawa z zezwoleniem przed spawaniem i mały pożar w trakcie pracy: po co zezwolenie, kontrole przed pierwszą iskrą, wachta przeciwpożarowa, bezpieczne spawanie łukowe i cięcie gazowe, ŚOI i dymy, co robić, gdy coś się zapali.",
+  "ro": "Instructajul pe permis înainte de sudură și un mic incendiu în timpul lucrării: de ce e nevoie de permis, verificările dinaintea primei scântei, paza de incendiu, sudura cu arc și tăierea cu gaz în siguranță, EIP și fumul, ce faci când ia foc ceva."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for hot work: permit, fire watch, extinguisher, weld, spark, combustible, lagging, grating, adjacent, gas test, cylinder, flashback arrestor, return clamp, fire blanket…",
+    "know why hot work needs a permit, the checks before the first spark, the fire watch's job, safe arc welding and gas cutting, PPE and fumes, and what to do if something catches fire",
+    "follow a permit briefing before welding and a small fire during the job by ear",
+    "state rules in the passive and give short warnings and urgent reports"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз для огневых работ: permit, fire watch, extinguisher, weld, spark, combustible, lagging, grating, adjacent, gas test, cylinder, flashback arrestor, return clamp, fire blanket…",
+    "узнаете, зачем нужен допуск, что проверяют до первой искры, обязанности пожарного наблюдающего, безопасную электросварку и газовую резку, СИЗ и сварочный дым и что делать, если что-то загорелось",
+    "поймёте на слух инструктаж по допуску перед сваркой и небольшой пожар во время работы",
+    "научитесь формулировать правила в страдательном залоге и давать короткие предупреждения и срочные доклады"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз для вогневих робіт: permit, fire watch, extinguisher, weld, spark, combustible, lagging, grating, adjacent, gas test, cylinder, flashback arrestor, return clamp, fire blanket…",
+    "дізнаєтеся, навіщо потрібен допуск, що перевіряють до першої іскри, обов'язки пожежного спостерігача, безпечне електрозварювання й газове різання, ЗІЗ і зварювальний дим і що робити, якщо щось загорілося",
+    "зрозумієте на слух інструктаж за допуском перед зварюванням і невелику пожежу під час роботи",
+    "навчитеся формулювати правила в пасивному стані й давати короткі попередження та термінові доповіді"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów do prac gorących: permit, fire watch, extinguisher, weld, spark, combustible, lagging, grating, adjacent, gas test, cylinder, flashback arrestor, return clamp, fire blanket…",
+    "dowiesz się, po co zezwolenie, co sprawdzić przed pierwszą iskrą, jakie są zadania wachty przeciwpożarowej, jak bezpiecznie spawać łukowo i ciąć gazem, o ŚOI i dymach i co robić, gdy coś się zapali",
+    "zrozumiesz ze słuchu odprawę z zezwoleniem przed spawaniem i mały pożar w trakcie pracy",
+    "nauczysz się podawać zasady w stronie biernej i dawać krótkie ostrzeżenia i pilne meldunki"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii pentru lucrul la cald: permit, fire watch, extinguisher, weld, spark, combustible, lagging, grating, adjacent, gas test, cylinder, flashback arrestor, return clamp, fire blanket…",
+    "aflați de ce lucrul la cald cere permis, ce se verifică înainte de prima scânteie, ce face paza de incendiu, sudura cu arc și tăierea cu gaz în siguranță, EIP și fumul și ce faceți dacă ia foc ceva",
+    "înțelegeți după ureche instructajul pe permis înainte de sudură și un mic incendiu în timpul lucrării",
+    "enunțați reguli la pasiv și dați avertismente scurte și rapoarte urgente"
+   ]
+  },
+  "words": [
+   {
+    "w": "hot work",
+    "ipa": "/ˈhɒt wɜːk/",
+    "cyr": "хот вё:к",
+    "tr": {
+     "en": "any work with flame, heat or sparks: welding, cutting, grinding",
+     "ru": "огневые работы",
+     "ua": "вогневі роботи",
+     "pl": "prace gorące (pożarowo niebezpieczne)",
+     "ro": "lucru la cald"
+    },
+    "ex": "Hot work outside the workshop needs a permit.",
+    "exTr": {
+     "ru": "Огневые работы вне мастерской — только по допуску.",
+     "ua": "Вогневі роботи поза майстернею — лише за допуском.",
+     "pl": "Prace gorące poza warsztatem wymagają zezwolenia.",
+     "ro": "Lucrul la cald în afara atelierului cere permis."
+    },
+    "forms": [
+     "hot"
+    ]
+   },
+   {
+    "w": "permit",
+    "ipa": "/ˈpɜːmɪt/",
+    "cyr": "пё:мит",
+    "tr": {
+     "en": "the signed paper that allows a dangerous job",
+     "ru": "допуск (разрешение на работы)",
+     "ua": "допуск (дозвіл на роботи)",
+     "pl": "zezwolenie (na pracę)",
+     "ro": "permis de lucru"
+    },
+    "ex": "The Chief has signed the hot work permit.",
+    "exTr": {
+     "ru": "Chief подписал допуск на огневые работы.",
+     "ua": "Chief підписав допуск на вогневі роботи.",
+     "pl": "Chief podpisał zezwolenie na prace gorące.",
+     "ro": "Chief a semnat permisul de lucru la cald."
+    },
+    "forms": [
+     "permit",
+     "permits"
+    ]
+   },
+   {
+    "w": "fire watch",
+    "ipa": "/ˈfaɪə wɒtʃ/",
+    "cyr": "фа́йэ воч",
+    "tr": {
+     "en": "the person who watches for fire during and after hot work",
+     "ru": "пожарный наблюдающий (вахта при огневых работах)",
+     "ua": "пожежний спостерігач",
+     "pl": "wachta przeciwpożarowa (obserwator)",
+     "ro": "pază de incendiu (observator)"
+    },
+    "ex": "You're the fire watch.",
+    "exTr": {
+     "ru": "Ты — пожарный наблюдающий.",
+     "ua": "Ти — пожежний спостерігач.",
+     "pl": "Ty jesteś wachtą przeciwpożarową.",
+     "ro": "Tu ești paza de incendiu."
+    },
+    "forms": [
+     "watch"
+    ]
+   },
+   {
+    "w": "extinguisher",
+    "ipa": "/ɪkˈstɪŋɡwɪʃə/",
+    "cyr": "икстингвишэ",
+    "tr": {
+     "en": "a portable device for putting out a small fire",
+     "ru": "огнетушитель",
+     "ua": "вогнегасник",
+     "pl": "gaśnica",
+     "ro": "stingător"
+    },
+    "ex": "Keep an extinguisher next to you.",
+    "exTr": {
+     "ru": "Держи огнетушитель рядом.",
+     "ua": "Тримай вогнегасник поруч.",
+     "pl": "Trzymaj gaśnicę obok siebie.",
+     "ro": "Ține un stingător lângă tine."
+    },
+    "forms": [
+     "extinguisher",
+     "extinguishers"
+    ]
+   },
+   {
+    "w": "weld",
+    "ipa": "/weld/",
+    "cyr": "вэлд",
+    "tr": {
+     "en": "to join metal by melting it",
+     "ru": "сваривать; сварной шов",
+     "ua": "зварювати; зварний шов",
+     "pl": "spawać; spoina",
+     "ro": "a suda; sudură"
+    },
+    "ex": "Stay thirty minutes after the last weld.",
+    "exTr": {
+     "ru": "Оставайся тридцать минут после последнего шва.",
+     "ua": "Залишайся тридцять хвилин після останнього шва.",
+     "pl": "Zostań trzydzieści minut po ostatniej spoinie.",
+     "ro": "Rămâi treizeci de minute după ultima sudură."
+    },
+    "forms": [
+     "weld",
+     "welding",
+     "welder",
+     "welded"
+    ]
+   },
+   {
+    "w": "cut",
+    "ipa": "/kʌt/",
+    "cyr": "кат",
+    "tr": {
+     "en": "to cut metal with a gas flame",
+     "ru": "резать (газом)",
+     "ua": "різати (газом)",
+     "pl": "ciąć (palnikiem)",
+     "ro": "a tăia (cu flacără)"
+    },
+    "ex": "We'll cut the old bracket off first.",
+    "exTr": {
+     "ru": "Сначала срежем старый кронштейн.",
+     "ua": "Спочатку зріжемо старий кронштейн.",
+     "pl": "Najpierw odetniemy stary wspornik.",
+     "ro": "Întâi tăiem consola veche."
+    },
+    "forms": [
+     "cut",
+     "cutting"
+    ]
+   },
+   {
+    "w": "spark",
+    "ipa": "/spɑːk/",
+    "cyr": "спа:к",
+    "tr": {
+     "en": "a tiny burning piece thrown off by welding or grinding",
+     "ru": "искра",
+     "ua": "іскра",
+     "pl": "iskra",
+     "ro": "scânteie"
+    },
+    "ex": "Keep your eyes on the sparks, not on the arc.",
+    "exTr": {
+     "ru": "Следи за искрами, а не за дугой.",
+     "ua": "Стеж за іскрами, а не за дугою.",
+     "pl": "Patrz na iskry, nie na łuk.",
+     "ro": "Urmărește scânteile, nu arcul."
+    },
+    "forms": [
+     "spark",
+     "sparks"
+    ]
+   },
+   {
+    "w": "combustible",
+    "ipa": "/kəmˈbʌstəbl/",
+    "cyr": "кэмба́стэбл",
+    "tr": {
+     "en": "able to burn",
+     "ru": "горючий; горючие материалы",
+     "ua": "горючий; горючі матеріали",
+     "pl": "palny; materiały palne",
+     "ro": "combustibil (care arde)"
+    },
+    "ex": "No combustibles within ten metres.",
+    "exTr": {
+     "ru": "В радиусе десяти метров — никаких горючих материалов.",
+     "ua": "У радіусі десяти метрів — жодних горючих матеріалів.",
+     "pl": "W promieniu dziesięciu metrów żadnych materiałów palnych.",
+     "ro": "Niciun material combustibil pe o rază de zece metri."
+    },
+    "forms": [
+     "combustible",
+     "combustibles"
+    ]
+   },
+   {
+    "w": "lagging",
+    "ipa": "/ˈlæɡɪŋ/",
+    "cyr": "лэ́гин",
+    "tr": {
+     "en": "insulation wrapped round pipes",
+     "ru": "теплоизоляция (труб)",
+     "ua": "теплоізоляція (труб)",
+     "pl": "izolacja (rur)",
+     "ro": "izolație (a țevilor)"
+    },
+    "ex": "There's smoke coming from the lagging.",
+    "exTr": {
+     "ru": "Из-под изоляции идёт дым.",
+     "ua": "З-під ізоляції йде дим.",
+     "pl": "Z izolacji wydobywa się dym.",
+     "ro": "Iese fum din izolație."
+    },
+    "forms": [
+     "lagging"
+    ]
+   },
+   {
+    "w": "grating",
+    "ipa": "/ˈɡreɪtɪŋ/",
+    "cyr": "грэ́йтин",
+    "tr": {
+     "en": "a floor of open metal bars",
+     "ru": "решётчатый настил",
+     "ua": "решітчастий настил",
+     "pl": "krata (podest kratowy)",
+     "ro": "grătar (paiol din grătare)"
+    },
+    "ex": "The sparks fell through the grating.",
+    "exTr": {
+     "ru": "Искры упали сквозь решётку настила.",
+     "ua": "Іскри впали крізь решітку настилу.",
+     "pl": "Iskry spadły przez kratę.",
+     "ro": "Scânteile au căzut prin grătar."
+    },
+    "forms": [
+     "grating",
+     "gratings"
+    ]
+   },
+   {
+    "w": "bulkhead",
+    "ipa": "/ˈbʌlkhed/",
+    "cyr": "ба́лкхэд",
+    "tr": {
+     "en": "a wall inside a ship",
+     "ru": "переборка",
+     "ua": "перегородка",
+     "pl": "gródź",
+     "ro": "perete etanș (perete)"
+    },
+    "ex": "What's on the other side of the bulkhead?",
+    "exTr": {
+     "ru": "Что по ту сторону переборки?",
+     "ua": "Що з того боку перегородки?",
+     "pl": "Co jest po drugiej stronie grodzi?",
+     "ro": "Ce e de cealaltă parte a peretelui?"
+    },
+    "forms": [
+     "bulkhead",
+     "bulkheads"
+    ]
+   },
+   {
+    "w": "adjacent",
+    "ipa": "/əˈdʒeɪsnt/",
+    "cyr": "эджэ́йснт",
+    "tr": {
+     "en": "next to, on the other side of a wall or deck",
+     "ru": "смежный, соседний",
+     "ua": "суміжний, сусідній",
+     "pl": "przyległy, sąsiedni",
+     "ro": "adiacent, alăturat"
+    },
+    "ex": "Check the adjacent spaces too.",
+    "exTr": {
+     "ru": "Проверь и смежные помещения.",
+     "ua": "Перевір і суміжні приміщення.",
+     "pl": "Sprawdź też pomieszczenia przyległe.",
+     "ro": "Verifică și spațiile adiacente."
+    },
+    "forms": [
+     "adjacent"
+    ]
+   },
+   {
+    "w": "gas test",
+    "ipa": "/ˈɡæs test/",
+    "cyr": "гэс тэст",
+    "tr": {
+     "en": "measuring the air for flammable gas and oxygen",
+     "ru": "газовый анализ (проверка воздуха)",
+     "ua": "газовий аналіз (перевірка повітря)",
+     "pl": "pomiar gazów",
+     "ro": "test de gaze"
+    },
+    "ex": "The gas test shows zero per cent LFL.",
+    "exTr": {
+     "ru": "Газовый анализ — ноль процентов НКПР.",
+     "ua": "Газовий аналіз — нуль відсотків НКМП.",
+     "pl": "Pomiar pokazuje zero procent DGW.",
+     "ro": "Testul de gaze arată zero la sută LIE."
+    },
+    "forms": [
+     "gas",
+     "test",
+     "tested"
+    ]
+   },
+   {
+    "w": "cylinder",
+    "ipa": "/ˈsɪlɪndə/",
+    "cyr": "си́линдэ",
+    "tr": {
+     "en": "a steel bottle of compressed gas",
+     "ru": "баллон",
+     "ua": "балон",
+     "pl": "butla",
+     "ro": "butelie"
+    },
+    "ex": "Keep the cylinders upright and secured.",
+    "exTr": {
+     "ru": "Баллоны держат вертикально и закреплёнными.",
+     "ua": "Балони тримають вертикально й закріпленими.",
+     "pl": "Butle trzymaj pionowo i zabezpieczone.",
+     "ro": "Buteliile se țin în picioare și asigurate."
+    },
+    "forms": [
+     "cylinder",
+     "cylinders"
+    ]
+   },
+   {
+    "w": "oxygen",
+    "ipa": "/ˈɒksɪdʒən/",
+    "cyr": "о́ксиджэн",
+    "tr": {
+     "en": "the gas that makes things burn faster; used with acetylene for cutting",
+     "ru": "кислород",
+     "ua": "кисень",
+     "pl": "tlen",
+     "ro": "oxigen"
+    },
+    "ex": "Never put oil or grease on oxygen fittings.",
+    "exTr": {
+     "ru": "Никогда не допускайте масла на кислородной арматуре.",
+     "ua": "Ніколи не допускайте оливи на кисневій арматурі.",
+     "pl": "Nigdy nie smaruj olejem armatury tlenowej.",
+     "ro": "Nu pune niciodată ulei sau unsoare pe racordurile de oxigen."
+    },
+    "forms": [
+     "oxygen"
+    ]
+   },
+   {
+    "w": "acetylene",
+    "ipa": "/əˈsetəliːn/",
+    "cyr": "эсэ́тэли:н",
+    "tr": {
+     "en": "a fuel gas burned with oxygen for welding and cutting",
+     "ru": "ацетилен",
+     "ua": "ацетилен",
+     "pl": "acetylen",
+     "ro": "acetilenă"
+    },
+    "ex": "Close the acetylene cylinder valve after work.",
+    "exTr": {
+     "ru": "После работы закрой вентиль ацетиленового баллона.",
+     "ua": "Після роботи закрий вентиль ацетиленового балона.",
+     "pl": "Po pracy zamknij zawór butli z acetylenem.",
+     "ro": "După lucru închide robinetul buteliei de acetilenă."
+    },
+    "forms": [
+     "acetylene"
+    ]
+   },
+   {
+    "w": "flashback arrestor",
+    "ipa": "/ˈflæʃbæk əˈrestə/",
+    "cyr": "флэ́шбэк эрэ́стэ",
+    "tr": {
+     "en": "a valve that stops a flame running back into the hose and cylinder",
+     "ru": "огнепреградитель (затвор обратного удара)",
+     "ua": "вогнеперешкоджувач (запобіжник зворотного удару)",
+     "pl": "bezpiecznik przypalnikowy (przeciwwypływowy)",
+     "ro": "opritor de flacără (supapă anti-retur)"
+    },
+    "ex": "Both hoses need a flashback arrestor.",
+    "exTr": {
+     "ru": "На обоих шлангах должен быть огнепреградитель.",
+     "ua": "На обох шлангах має бути вогнеперешкоджувач.",
+     "pl": "Oba węże potrzebują bezpiecznika.",
+     "ro": "Ambele furtunuri au nevoie de opritor de flacără."
+    },
+    "forms": [
+     "flashback",
+     "arrestor",
+     "arrestors"
+    ]
+   },
+   {
+    "w": "return clamp",
+    "ipa": "/rɪˈtɜːn klæmp/",
+    "cyr": "ритё:н клэмп",
+    "tr": {
+     "en": "the clamp of the welding machine's return (earth) cable",
+     "ru": "клемма обратного провода (массы)",
+     "ua": "клема зворотного проводу (маси)",
+     "pl": "zacisk przewodu powrotnego (masy)",
+     "ro": "clemă de masă (de retur)"
+    },
+    "ex": "The return clamp is right next to the bracket.",
+    "exTr": {
+     "ru": "Клемма массы — прямо у кронштейна.",
+     "ua": "Клема маси — просто біля кронштейна.",
+     "pl": "Zacisk masy jest tuż przy wsporniku.",
+     "ro": "Clema de masă e chiar lângă consolă."
+    },
+    "forms": [
+     "clamp",
+     "return"
+    ]
+   },
+   {
+    "w": "welding helmet",
+    "ipa": "/ˈweldɪŋ ˈhelmɪt/",
+    "cyr": "вэ́лдин хэ́лмит",
+    "tr": {
+     "en": "the mask with a dark filter that protects eyes and face",
+     "ru": "сварочная маска",
+     "ua": "зварювальна маска",
+     "pl": "przyłbica spawalnicza",
+     "ro": "mască de sudură"
+    },
+    "ex": "Helmet, gloves, apron.",
+    "exTr": {
+     "ru": "Маска, перчатки, фартук.",
+     "ua": "Маска, рукавиці, фартух.",
+     "pl": "Przyłbica, rękawice, fartuch.",
+     "ro": "Mască, mănuși, șorț."
+    },
+    "forms": [
+     "helmet"
+    ]
+   },
+   {
+    "w": "screen",
+    "ipa": "/skriːn/",
+    "cyr": "скри:н",
+    "tr": {
+     "en": "a curtain that protects others from the welding light",
+     "ru": "защитная ширма",
+     "ua": "захисна ширма",
+     "pl": "parawan (ekran) spawalniczy",
+     "ro": "paravan de protecție"
+    },
+    "ex": "Put the screen up.",
+    "exTr": {
+     "ru": "Поставь ширму.",
+     "ua": "Постав ширму.",
+     "pl": "Ustaw parawan.",
+     "ro": "Pune paravanul."
+    },
+    "forms": [
+     "screen",
+     "screens"
+    ]
+   },
+   {
+    "w": "fumes",
+    "ipa": "/fjuːmz/",
+    "cyr": "фью:мз",
+    "tr": {
+     "en": "the smoke and gas from welding",
+     "ru": "сварочный дым, пары",
+     "ua": "зварювальний дим, пари",
+     "pl": "dymy spawalnicze",
+     "ro": "fum de sudură"
+    },
+    "ex": "Galvanised metal gives off dangerous fumes.",
+    "exTr": {
+     "ru": "Оцинкованный металл даёт опасный дым.",
+     "ua": "Оцинкований метал дає небезпечний дим.",
+     "pl": "Metal ocynkowany wydziela niebezpieczne dymy.",
+     "ro": "Metalul zincat degajă fum periculos."
+    },
+    "forms": [
+     "fumes",
+     "fume"
+    ]
+   },
+   {
+    "w": "fire blanket",
+    "ipa": "/ˈfaɪə ˌblæŋkɪt/",
+    "cyr": "фа́йэ блэ́нкит",
+    "tr": {
+     "en": "a fireproof cloth that covers or smothers a fire",
+     "ru": "противопожарное полотно (кошма)",
+     "ua": "протипожежне полотно (кошма)",
+     "pl": "koc gaśniczy",
+     "ro": "pătură antifoc"
+    },
+    "ex": "Cover the grating with a fire blanket.",
+    "exTr": {
+     "ru": "Накрой решётку противопожарным полотном.",
+     "ua": "Накрий решітку протипожежним полотном.",
+     "pl": "Przykryj kratę kocem gaśniczym.",
+     "ro": "Acoperă grătarul cu o pătură antifoc."
+    },
+    "forms": [
+     "blanket"
+    ]
+   },
+   {
+    "w": "fire detector",
+    "ipa": "/ˈfaɪə dɪˈtektə/",
+    "cyr": "фа́йэ дитэ́ктэ",
+    "tr": {
+     "en": "a sensor that sounds the alarm on smoke or heat",
+     "ru": "пожарный извещатель (датчик)",
+     "ua": "пожежний сповіщувач (датчик)",
+     "pl": "czujka pożarowa",
+     "ro": "detector de incendiu"
+    },
+    "ex": "Only the detector over the work is isolated.",
+    "exTr": {
+     "ru": "Отключён только извещатель над местом работы.",
+     "ua": "Вимкнено лише сповіщувач над місцем роботи.",
+     "pl": "Odłączona jest tylko czujka nad miejscem pracy.",
+     "ro": "E izolat doar detectorul de deasupra lucrării."
+    },
+    "forms": [
+     "detector",
+     "detectors"
+    ]
+   },
+   {
+    "w": "smoke",
+    "ipa": "/sməʊk/",
+    "cyr": "смоук",
+    "tr": {
+     "en": "the grey or black cloud from burning",
+     "ru": "дым",
+     "ua": "дим",
+     "pl": "dym",
+     "ro": "fum"
+    },
+    "ex": "There's smoke coming from below the grating.",
+    "exTr": {
+     "ru": "Из-под решётки идёт дым.",
+     "ua": "З-під решітки йде дим.",
+     "pl": "Spod kraty wydobywa się dym.",
+     "ro": "Iese fum de sub grătar."
+    },
+    "forms": [
+     "smoke"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "The Chief has signed the hot work permit. Let's go through it.",
+    "tr": {
+     "ru": "Chief подписал допуск на огневые работы. Давай по нему пройдёмся.",
+     "ua": "Chief підписав допуск на вогневі роботи. Давай ним пройдемося.",
+     "pl": "Chief podpisał zezwolenie na prace gorące. Przejdźmy przez nie.",
+     "ro": "Chief a semnat permisul de lucru la cald. Hai să-l parcurgem."
+    }
+   },
+   {
+    "en": "No oil and no rags within ten metres, and the bilge below is dry.",
+    "tr": {
+     "ru": "В радиусе десяти метров ни масла, ни ветоши, льяло внизу сухое.",
+     "ua": "У радіусі десяти метрів ні оливи, ні ганчір'я, лляло внизу сухе.",
+     "pl": "W promieniu dziesięciu metrów ani oleju, ani szmat, zęza pod spodem sucha.",
+     "ro": "Niciun ulei și nicio cârpă pe zece metri, iar santina de dedesubt e uscată."
+    }
+   },
+   {
+    "en": "What's on the other side of the bulkhead?",
+    "tr": {
+     "ru": "Что по ту сторону переборки?",
+     "ua": "Що з того боку перегородки?",
+     "pl": "Co jest po drugiej stronie grodzi?",
+     "ro": "Ce e de cealaltă parte a peretelui?"
+    },
+    "note": {
+     "en": "Heat goes through steel. A fire can start on the far side of a wall or deck you are welding.",
+     "ru": "Тепло проходит сквозь сталь. Пожар может начаться по ту сторону переборки или палубы, которую вы варите.",
+     "ua": "Тепло проходить крізь сталь. Пожежа може початися з того боку перегородки чи палуби, яку ви зварюєте.",
+     "pl": "Ciepło przechodzi przez stal. Pożar może wybuchnąć po drugiej stronie grodzi lub pokładu, który spawasz.",
+     "ro": "Căldura trece prin oțel. Un incendiu poate porni de cealaltă parte a peretelui sau a punții pe care o sudezi."
+    }
+   },
+   {
+    "en": "The gas test shows zero per cent LFL, oxygen twenty point nine.",
+    "tr": {
+     "ru": "Газовый анализ: ноль процентов НКПР, кислород двадцать и девять десятых.",
+     "ua": "Газовий аналіз: нуль відсотків НКМП, кисень двадцять і дев'ять десятих.",
+     "pl": "Pomiar: zero procent DGW, tlen dwadzieścia i dziewięć dziesiątych.",
+     "ro": "Testul de gaze: zero la sută LIE, oxigen douăzeci virgulă nouă."
+    }
+   },
+   {
+    "en": "Only the detector over the work area is isolated. I'll restore it when you finish.",
+    "tr": {
+     "ru": "Отключён только извещатель над местом работы. Включу его, когда закончишь.",
+     "ua": "Вимкнено лише сповіщувач над місцем роботи. Увімкну його, коли закінчиш.",
+     "pl": "Odłączona jest tylko czujka nad miejscem pracy. Włączę ją, gdy skończysz.",
+     "ro": "E izolat doar detectorul de deasupra zonei. Îl repun când termini."
+    }
+   },
+   {
+    "en": "The return clamp is right next to the bracket.",
+    "tr": {
+     "ru": "Клемма массы — прямо у кронштейна.",
+     "ua": "Клема маси — просто біля кронштейна.",
+     "pl": "Zacisk masy jest tuż przy wsporniku.",
+     "ro": "Clema de masă e chiar lângă consolă."
+    },
+    "note": {
+     "en": "Put it close to the weld, so the current does not run through bearings or other equipment.",
+     "ru": "Ставят близко к шву, чтобы ток не шёл через подшипники и другое оборудование.",
+     "ua": "Ставлять близько до шва, щоб струм не йшов через підшипники та інше обладнання.",
+     "pl": "Zakłada się blisko spoiny, żeby prąd nie płynął przez łożyska i inne urządzenia.",
+     "ro": "Se pune aproape de sudură, ca curentul să nu treacă prin rulmenți sau alt echipament."
+    }
+   },
+   {
+    "en": "Keep your eyes on the sparks, not on the arc.",
+    "tr": {
+     "ru": "Следи за искрами, а не за дугой.",
+     "ua": "Стеж за іскрами, а не за дугою.",
+     "pl": "Patrz na iskry, nie na łuk.",
+     "ro": "Urmărește scânteile, nu arcul."
+    }
+   },
+   {
+    "en": "Stay thirty minutes after the last weld, then check both sides again.",
+    "tr": {
+     "ru": "Оставайся тридцать минут после последнего шва, потом ещё раз проверь обе стороны.",
+     "ua": "Залишайся тридцять хвилин після останнього шва, потім ще раз перевір обидва боки.",
+     "pl": "Zostań trzydzieści minut po ostatniej spoinie, potem znów sprawdź obie strony.",
+     "ro": "Rămâi treizeci de minute după ultima sudură, apoi verifică din nou ambele părți."
+    },
+    "note": {
+     "en": "Smouldering insulation can burst into flame long after the welding stops. The permit sets how long the fire watch stays.",
+     "ru": "Тлеющая изоляция может вспыхнуть спустя долгое время после сварки. Сколько оставаться наблюдающему — пишут в допуске.",
+     "ua": "Тліюча ізоляція може спалахнути через довгий час після зварювання. Скільки лишатися спостерігачеві — пишуть у допуску.",
+     "pl": "Tląca się izolacja może zapłonąć długo po zakończeniu spawania. Jak długo zostaje wachta — mówi zezwolenie.",
+     "ro": "Izolația care mocnește se poate aprinde mult după ce sudura s-a oprit. Cât rămâne paza scrie în permis."
+    }
+   },
+   {
+    "en": "Stop! Stop welding! There's smoke coming from below the grating.",
+    "tr": {
+     "ru": "Стоп! Прекрати сварку! Из-под решётки идёт дым.",
+     "ua": "Стоп! Припини зварювання! З-під решітки йде дим.",
+     "pl": "Stop! Przerwij spawanie! Spod kraty wydobywa się dym.",
+     "ro": "Stop! Oprește sudura! Iese fum de sub grătar."
+    }
+   },
+   {
+    "en": "I've put it out with the extinguisher. No flames now.",
+    "tr": {
+     "ru": "Я потушил его огнетушителем. Пламени больше нет.",
+     "ua": "Я загасив його вогнегасником. Полум'я більше немає.",
+     "pl": "Ugasiłem to gaśnicą. Nie ma już płomieni.",
+     "ro": "L-am stins cu stingătorul. Nu mai sunt flăcări."
+    }
+   },
+   {
+    "en": "Switch off the welding machine.",
+    "tr": {
+     "ru": "Выключи сварочный аппарат.",
+     "ua": "Вимкни зварювальний апарат.",
+     "pl": "Wyłącz spawarkę.",
+     "ro": "Oprește aparatul de sudură."
+    }
+   },
+   {
+    "en": "Close the cylinder valves and bleed the hoses after work.",
+    "tr": {
+     "ru": "После работы закрой вентили баллонов и стравите шланги.",
+     "ua": "Після роботи закрий вентилі балонів і стравіть шланги.",
+     "pl": "Po pracy zamknij zawory butli i odpowietrz węże.",
+     "ro": "După lucru închide robinetele buteliilor și golește furtunurile."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Hot work: permit, fire watch and safe welding",
+    "ru": "Огневые работы: допуск, наблюдающий и безопасная сварка",
+    "ua": "Вогневі роботи: допуск, спостерігач і безпечне зварювання",
+    "pl": "Prace gorące: zezwolenie, wachta przeciwpożarowa i bezpieczne spawanie",
+    "ro": "Lucrul la cald: permis, pază de incendiu și sudură sigură"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "What hot work is, and why it needs a permit",
+      "ru": "Что такое огневые работы и зачем допуск",
+      "ua": "Що таке вогневі роботи й навіщо допуск",
+      "pl": "Czym są prace gorące i po co zezwolenie",
+      "ro": "Ce e lucrul la cald și de ce cere permis"
+     },
+     "body": {
+      "en": "**Hot work** is any job with flame, heat or **sparks**: **welding**, **cutting**, grinding, brazing. Engine rooms hold fuel, lube oil and oily insulation, and a large share of engine-room fires start from hot work and from oil meeting hot surfaces.\n\nSo hot work outside the workshop is done under a **permit**, as the ship's safety management system says:\n• the Chief Engineer (and on many ships the Master) signs it for one job, one place and one period\n• it lists the checks, the people, the fire watch and the equipment\n• when the job ends — or the conditions change — the permit is closed\n\nThe workshop has its own safe place for routine welding; the permit is for everywhere else.",
+      "ru": "**Огневые работы** — любая работа с пламенем, нагревом или **искрами**: **сварка**, **резка**, шлифовка, пайка. В машине есть топливо, масло и промасленная изоляция, и значительная часть пожаров в машинном отделении начинается от огневых работ и от масла, попавшего на горячие поверхности.\n\nПоэтому огневые работы вне мастерской ведут по **допуску**, как предписывает СУБ судна:\n• его подписывает старший механик (а на многих судах и капитан) — на одну работу, одно место и один срок\n• в нём перечислены проверки, люди, пожарный наблюдающий и оборудование\n• когда работа закончена — или изменились условия — допуск закрывают\n\nВ мастерской есть своё безопасное место для обычной сварки; допуск — для всех остальных мест.",
+      "ua": "**Вогневі роботи** — будь-яка робота з полум'ям, нагріванням чи **іскрами**: **зварювання**, **різання**, шліфування, паяння. У машині є паливо, олива й промаслена ізоляція, і значна частина пожеж у машинному відділенні починається від вогневих робіт і від оливи, що потрапила на гарячі поверхні.\n\nТому вогневі роботи поза майстернею ведуть за **допуском**, як приписує СУБ судна:\n• його підписує старший механік (а на багатьох суднах і капітан) — на одну роботу, одне місце й один строк\n• у ньому перелічено перевірки, людей, пожежного спостерігача й обладнання\n• коли роботу закінчено — чи змінилися умови — допуск закривають\n\nУ майстерні є своє безпечне місце для звичайного зварювання; допуск — для всіх інших місць.",
+      "pl": "**Prace gorące** to każda praca z płomieniem, ciepłem lub **iskrami**: **spawanie**, **cięcie**, szlifowanie, lutowanie twarde. W maszynowni jest paliwo, olej i zaolejona izolacja, a duża część pożarów w maszynowni zaczyna się od prac gorących i od oleju na gorących powierzchniach.\n\nDlatego prace gorące poza warsztatem wykonuje się na **zezwolenie**, jak każe system zarządzania bezpieczeństwem:\n• podpisuje je Chief Engineer (a na wielu statkach także kapitan) — na jedną pracę, jedno miejsce i jeden okres\n• wymienia kontrole, ludzi, wachtę przeciwpożarową i sprzęt\n• gdy praca się kończy — lub zmieniają się warunki — zezwolenie się zamyka\n\nWarsztat ma własne bezpieczne miejsce do zwykłego spawania; zezwolenie dotyczy wszystkich innych miejsc.",
+      "ro": "**Lucrul la cald** e orice lucrare cu flacără, căldură sau **scântei**: **sudură**, **tăiere**, polizare, lipire. În compartimentul mașini sunt combustibil, ulei și izolație îmbibată cu ulei, iar o mare parte din incendiile din compartimentul mașini pornesc de la lucrul la cald și de la uleiul ajuns pe suprafețe fierbinți.\n\nDe aceea lucrul la cald în afara atelierului se face cu **permis**, cum cere sistemul de management al siguranței:\n• îl semnează Chief Engineer (și pe multe nave comandantul) — pentru o lucrare, un loc și o perioadă\n• cuprinde verificările, oamenii, paza de incendiu și echipamentul\n• când lucrarea se termină — sau se schimbă condițiile — permisul se închide\n\nAtelierul are locul lui sigur pentru sudura obișnuită; permisul e pentru restul locurilor."
+     }
+    },
+    {
+     "h": {
+      "en": "Before the first spark",
+      "ru": "До первой искры",
+      "ua": "До першої іскри",
+      "pl": "Przed pierwszą iskrą",
+      "ro": "Înainte de prima scânteie"
+     },
+     "body": {
+      "en": "The permit's checklist usually asks:\n• the area is clean: no oil, fuel, oily rags or **combustibles** around the work — and below it, where sparks fall through **gratings**\n• oily **lagging** nearby is removed or covered\n• the **adjacent** spaces — the other side of the **bulkhead** or deck — are checked, and watched if needed\n• pipes and tanks with fuel or oil nearby are drained, closed or protected; a **gas test** shows no flammable gas (on tankers ISGOTT asks for no more than 1% of the lower flammable limit)\n• only the **fire detectors** that the work would set off are isolated, and they are restored afterwards\n• extinguishers and a charged fire hose are at hand\n• welding equipment, cables and hoses are checked\n\nIf anything on the list is \"no\", the work does not start.",
+      "ru": "Чек-лист допуска обычно требует:\n• место чистое: вокруг работы нет масла, топлива, промасленной ветоши и **горючих материалов** — и под ней, куда искры падают сквозь **решётки**\n• промасленная **изоляция** рядом снята или укрыта\n• **смежные** помещения — по ту сторону **переборки** или палубы — проверены и при необходимости под наблюдением\n• трубы и танки с топливом или маслом рядом осушены, закрыты или защищены; **газовый анализ** показывает отсутствие горючих газов (на танкерах ISGOTT требует не более 1% НКПР)\n• отключены только те **пожарные извещатели**, которые сработают от работы, и после её окончания их включают\n• огнетушители и рукав под давлением — под рукой\n• сварочное оборудование, кабели и шланги проверены\n\nЕсли хоть один пункт — «нет», работа не начинается.",
+      "ua": "Чек-лист допуску зазвичай вимагає:\n• місце чисте: довкола роботи немає оливи, палива, промасленого ганчір'я й **горючих матеріалів** — і під нею, куди іскри падають крізь **решітки**\n• промаслену **ізоляцію** поруч знято чи вкрито\n• **суміжні** приміщення — з того боку **перегородки** чи палуби — перевірено й за потреби під наглядом\n• труби й танки з паливом чи оливою поруч осушено, закрито чи захищено; **газовий аналіз** показує відсутність горючих газів (на танкерах ISGOTT вимагає не більше 1% НКМП)\n• вимкнено лише ті **пожежні сповіщувачі**, які спрацюють від роботи, і після її закінчення їх вмикають\n• вогнегасники й рукав під тиском — під рукою\n• зварювальне обладнання, кабелі й шланги перевірено\n\nЯкщо хоч один пункт — «ні», робота не починається.",
+      "pl": "Lista kontrolna zezwolenia zwykle wymaga:\n• miejsce jest czyste: wokół pracy nie ma oleju, paliwa, zaolejonych szmat ani **materiałów palnych** — także pod nią, gdzie iskry spadają przez **kraty**\n• zaolejona **izolacja** w pobliżu jest zdjęta lub przykryta\n• pomieszczenia **przyległe** — po drugiej stronie **grodzi** lub pokładu — są sprawdzone i w razie potrzeby obserwowane\n• rury i zbiorniki z paliwem lub olejem w pobliżu są opróżnione, zamknięte lub osłonięte; **pomiar gazów** nie wykazuje gazów palnych (na tankowcach ISGOTT wymaga nie więcej niż 1% dolnej granicy wybuchowości)\n• odłączone są tylko te **czujki**, które praca by uruchomiła, i potem włącza się je z powrotem\n• gaśnice i wąż pod ciśnieniem są pod ręką\n• sprzęt spawalniczy, kable i węże są sprawdzone\n\nJeśli któryś punkt brzmi „nie”, praca się nie zaczyna.",
+      "ro": "Lista de verificare a permisului cere de obicei:\n• locul e curat: fără ulei, combustibil, cârpe uleioase sau **materiale combustibile** în jurul lucrării — și dedesubt, unde scânteile cad prin **grătare**\n• **izolația** uleioasă din apropiere e scoasă sau acoperită\n• spațiile **adiacente** — de cealaltă parte a **peretelui** sau a punții — sunt verificate și, la nevoie, supravegheate\n• țevile și tancurile cu combustibil sau ulei din apropiere sunt golite, închise sau protejate; **testul de gaze** nu arată gaze inflamabile (pe tancuri ISGOTT cere cel mult 1% din limita inferioară de explozie)\n• sunt izolați doar **detectoarele de incendiu** pe care lucrarea le-ar declanșa, iar apoi se repun\n• stingătoarele și un furtun de incendiu sub presiune sunt la îndemână\n• echipamentul de sudură, cablurile și furtunurile sunt verificate\n\nDacă un punct de pe listă e „nu”, lucrarea nu începe."
+     }
+    },
+    {
+     "h": {
+      "en": "The fire watch",
+      "ru": "Пожарный наблюдающий",
+      "ua": "Пожежний спостерігач",
+      "pl": "Wachta przeciwpożarowa",
+      "ro": "Paza de incendiu"
+     },
+     "body": {
+      "en": "The **fire watch** has one job: to see a fire before it grows.\n• a trained person with an **extinguisher** (and often a charged hose) next to them, who does not weld or help with the work\n• watches where the sparks go — not the arc — and the far side of the bulkhead when needed, with a second watch there if it cannot be seen\n• may say \"Stop!\" at any moment\n• stays after the work ends, for the time the permit sets — often half an hour or more — because smouldering insulation can burst into flame later\n• checks both sides once more and reports to the engineer\n\nA fire watch who goes for a cup of tea is no fire watch.",
+      "ru": "У **пожарного наблюдающего** одна задача — увидеть пожар до того, как он разгорится.\n• обученный человек с **огнетушителем** (часто и с рукавом под давлением) рядом, который не варит и не помогает в работе\n• смотрит, куда летят искры, — а не на дугу — и при необходимости на другую сторону переборки; если её не видно — там второй наблюдающий\n• в любой момент может сказать «Stop!»\n• остаётся после окончания работы на время, указанное в допуске, — часто полчаса и больше, — потому что тлеющая изоляция может вспыхнуть позже\n• ещё раз проверяет обе стороны и докладывает механику\n\nНаблюдающий, ушедший попить чаю, — не наблюдающий.",
+      "ua": "У **пожежного спостерігача** одне завдання — побачити пожежу до того, як вона розгориться.\n• навчена людина з **вогнегасником** (часто й із рукавом під тиском) поруч, яка не зварює й не допомагає в роботі\n• дивиться, куди летять іскри, — а не на дугу — і за потреби на інший бік перегородки; якщо його не видно — там другий спостерігач\n• будь-якої миті може сказати «Stop!»\n• залишається після закінчення роботи на час, указаний у допуску, — часто пів години й більше, — бо тліюча ізоляція може спалахнути пізніше\n• ще раз перевіряє обидва боки й доповідає механіку\n\nСпостерігач, що пішов попити чаю, — не спостерігач.",
+      "pl": "**Wachta przeciwpożarowa** ma jedno zadanie: zobaczyć pożar, zanim się rozwinie.\n• przeszkolona osoba z **gaśnicą** (często także z wężem pod ciśnieniem) obok, która nie spawa i nie pomaga w pracy\n• patrzy, dokąd lecą iskry — nie na łuk — i w razie potrzeby na drugą stronę grodzi; jeśli jej nie widać, stoi tam druga wachta\n• w każdej chwili może powiedzieć „Stop!”\n• zostaje po zakończeniu pracy przez czas podany w zezwoleniu — często pół godziny lub dłużej — bo tląca się izolacja może zapłonąć później\n• jeszcze raz sprawdza obie strony i melduje mechanikowi\n\nWachta, która poszła na herbatę, nie jest wachtą.",
+      "ro": "**Paza de incendiu** are o singură treabă: să vadă focul înainte să crească.\n• o persoană instruită cu un **stingător** (și adesea un furtun sub presiune) lângă ea, care nu sudează și nu ajută la lucrare\n• urmărește unde merg scânteile — nu arcul — și, la nevoie, cealaltă parte a peretelui; dacă nu se vede, acolo stă a doua pază\n• poate spune „Stop!” oricând\n• rămâne după încheierea lucrării cât scrie în permis — adesea jumătate de oră sau mai mult — pentru că izolația care mocnește se poate aprinde mai târziu\n• verifică încă o dată ambele părți și raportează mecanicului\n\nO pază de incendiu plecată la un ceai nu e pază de incendiu."
+     },
+     "tip": {
+      "en": "Fire watch is boring work, and that is why fires start during it. Keep looking until the permit says you may go.",
+      "ru": "Работа наблюдающего скучная, поэтому пожары и начинаются во время неё. Смотрите, пока допуск не скажет, что можно уходить.",
+      "ua": "Робота спостерігача нудна, тому пожежі й починаються під час неї. Дивіться, доки допуск не скаже, що можна йти.",
+      "pl": "Wachta przeciwpożarowa jest nudna i właśnie dlatego wtedy wybuchają pożary. Patrz, dopóki zezwolenie nie pozwoli odejść.",
+      "ro": "Paza de incendiu e o muncă plictisitoare, și de aceea focurile pornesc în timpul ei. Uită-te până când permisul spune că poți pleca."
+     }
+    },
+    {
+     "h": {
+      "en": "Arc welding and gas cutting safely",
+      "ru": "Безопасная электросварка и газовая резка",
+      "ua": "Безпечне електрозварювання й газове різання",
+      "pl": "Bezpieczne spawanie łukowe i cięcie gazowe",
+      "ro": "Sudura cu arc și tăierea cu gaz în siguranță"
+     },
+     "body": {
+      "en": "Electric arc welding:\n• check the machine, the cables and the holder; no bare wire\n• put the **return clamp** close to the weld, so the current does not run through bearings, pipes or electronics\n• dry gloves and clothes, never weld standing in water\n\nGas welding and cutting with **oxygen** and **acetylene**:\n• **cylinders** upright and secured, kept in their own ventilated store on deck when not in use\n• a **flashback arrestor** on each line, hoses in good condition, leaks checked with soapy water — never with a flame\n• no oil or grease on oxygen fittings: oil and pure oxygen can burn violently\n• after work, close the cylinder valves and bleed the hoses",
+      "ru": "Электродуговая сварка:\n• проверьте аппарат, кабели и держатель; никаких оголённых проводов\n• **клемму массы** ставьте близко к шву, чтобы ток не шёл через подшипники, трубы или электронику\n• сухие перчатки и одежда, никогда не варите, стоя в воде\n\nГазовая сварка и резка **кислородом** и **ацетиленом**:\n• **баллоны** вертикально и закреплены, а когда не нужны — в отдельной вентилируемой кладовой на палубе\n• на каждой линии **огнепреградитель**, шланги исправны, утечки проверяют мыльной водой — никогда огнём\n• никакого масла или смазки на кислородной арматуре: масло в чистом кислороде может бурно загореться\n• после работы закройте вентили баллонов и стравите шланги",
+      "ua": "Електродугове зварювання:\n• перевірте апарат, кабелі й тримач; жодних оголених дротів\n• **клему маси** ставте близько до шва, щоб струм не йшов через підшипники, труби чи електроніку\n• сухі рукавиці й одяг, ніколи не зварюйте, стоячи у воді\n\nГазове зварювання й різання **киснем** і **ацетиленом**:\n• **балони** вертикально й закріплені, а коли не потрібні — в окремій вентильованій коморі на палубі\n• на кожній лінії **вогнеперешкоджувач**, шланги справні, витоки перевіряють мильною водою — ніколи вогнем\n• жодної оливи чи мастила на кисневій арматурі: олива в чистому кисні може бурхливо загорітися\n• після роботи закрийте вентилі балонів і стравіть шланги",
+      "pl": "Spawanie łukowe:\n• sprawdź spawarkę, kable i uchwyt; żadnych gołych przewodów\n• **zacisk masy** zakładaj blisko spoiny, żeby prąd nie płynął przez łożyska, rury czy elektronikę\n• suche rękawice i ubranie, nigdy nie spawaj, stojąc w wodzie\n\nSpawanie i cięcie gazowe **tlenem** i **acetylenem**:\n• **butle** pionowo i zabezpieczone, a gdy nieużywane — w osobnym wentylowanym magazynie na pokładzie\n• na każdej linii **bezpiecznik**, węże w dobrym stanie, nieszczelności sprawdza się wodą z mydłem — nigdy płomieniem\n• żadnego oleju ani smaru na armaturze tlenowej: olej w czystym tlenie może gwałtownie zapłonąć\n• po pracy zamknij zawory butli i odpowietrz węże",
+      "ro": "Sudura electrică cu arc:\n• verifică aparatul, cablurile și cleștele; niciun fir neizolat\n• pune **clema de masă** aproape de sudură, ca curentul să nu treacă prin rulmenți, țevi sau electronică\n• mănuși și haine uscate, nu suda niciodată stând în apă\n\nSudura și tăierea cu **oxigen** și **acetilenă**:\n• **buteliile** în picioare și asigurate, ținute în magazia lor ventilată de pe punte când nu se folosesc\n• un **opritor de flacără** pe fiecare linie, furtunuri în stare bună, scurgerile verificate cu apă cu săpun — niciodată cu flacăra\n• fără ulei sau unsoare pe racordurile de oxigen: uleiul și oxigenul pur pot arde violent\n• după lucru închide robinetele buteliilor și golește furtunurile"
+     }
+    },
+    {
+     "h": {
+      "en": "PPE, fumes and the people around you",
+      "ru": "СИЗ, сварочный дым и люди вокруг",
+      "ua": "ЗІЗ, зварювальний дим і люди довкола",
+      "pl": "ŚOI, dymy i ludzie wokół",
+      "ro": "EIP, fumul și oamenii din jur"
+     },
+     "body": {
+      "en": "• a **welding helmet** with the right filter for the job, leather gloves, an apron or flame-retardant boiler suit, safety boots\n• **screens** around the work: the arc light burns the eyes of people passing by (\"arc eye\") even from a distance\n• ventilation or fume extraction; **fumes** from galvanised, painted or coated metal are dangerous to breathe\n• in a small or enclosed space, welding uses up oxygen and adds gas — that is an enclosed space entry with its own permit\n• grinding makes sparks too: eye protection, and the same fire precautions",
+      "ru": "• **сварочная маска** с подходящим для работы светофильтром, кожаные перчатки, фартук или огнестойкий комбинезон, защитная обувь\n• **ширмы** вокруг работы: свет дуги обжигает глаза проходящим мимо («электроофтальмия») даже на расстоянии\n• вентиляция или вытяжка; **дым** от оцинкованного, окрашенного или покрытого металла опасно вдыхать\n• в маленьком или закрытом помещении сварка расходует кислород и добавляет газы — это вход в закрытое помещение со своим допуском\n• шлифовка тоже даёт искры: защита глаз и те же противопожарные меры",
+      "ua": "• **зварювальна маска** з відповідним для роботи світлофільтром, шкіряні рукавиці, фартух чи вогнестійкий комбінезон, захисне взуття\n• **ширми** довкола роботи: світло дуги обпікає очі перехожим («електроофтальмія») навіть на відстані\n• вентиляція чи витяжка; **дим** від оцинкованого, фарбованого чи покритого металу небезпечно вдихати\n• у малому чи закритому приміщенні зварювання витрачає кисень і додає гази — це вхід у закрите приміщення з окремим допуском\n• шліфування теж дає іскри: захист очей і ті самі протипожежні заходи",
+      "pl": "• **przyłbica spawalnicza** z filtrem dobranym do pracy, skórzane rękawice, fartuch lub trudnopalny kombinezon, obuwie ochronne\n• **parawany** wokół pracy: światło łuku parzy oczy przechodzących („zapalenie spojówek od łuku”) nawet z daleka\n• wentylacja lub odciąg; **dymy** z metalu ocynkowanego, malowanego lub powlekanego są niebezpieczne do wdychania\n• w małym lub zamkniętym pomieszczeniu spawanie zużywa tlen i dodaje gazy — to wejście do przestrzeni zamkniętej z osobnym zezwoleniem\n• szlifowanie też daje iskry: ochrona oczu i te same środki przeciwpożarowe",
+      "ro": "• o **mască de sudură** cu filtrul potrivit lucrării, mănuși de piele, un șorț sau o salopetă ignifugă, bocanci de protecție\n• **paravane** în jurul lucrării: lumina arcului arde ochii celor care trec („arsura de arc”) chiar de la distanță\n• ventilație sau aspirarea fumului; **fumul** de la metal zincat, vopsit sau acoperit e periculos de respirat\n• într-un spațiu mic sau închis, sudura consumă oxigen și adaugă gaze — e o intrare în spațiu închis, cu permisul ei\n• și polizarea face scântei: protecția ochilor și aceleași măsuri contra incendiului"
+     }
+    },
+    {
+     "h": {
+      "en": "If something catches fire, and after the work",
+      "ru": "Если что-то загорелось, и после работы",
+      "ua": "Якщо щось загорілося, і після роботи",
+      "pl": "Gdy coś się zapali, i po pracy",
+      "ro": "Dacă ia foc ceva, și după lucru"
+     },
+     "body": {
+      "en": "If there is **smoke** or flame:\n• shout \"Stop!\" — the welder stops at once and switches off the machine or closes the gas\n• raise the alarm and tell the engine-room officer by radio: what, where, what you have done\n• fight a small fire with the extinguisher or a **fire blanket** only if it is safe; if not, get out and leave it to the fire team\n• keep watching the place even after the flames are out\n\nAfter the work: the fire watch stays as long as the permit says, the area is checked on both sides, isolated detectors are restored, gas valves closed, and the permit is closed and signed. A fire, however small, is reported to the Chief Engineer and recorded — it is how the next job is made safer.",
+      "ru": "Если появился **дым** или пламя:\n• крикните «Stop!» — сварщик сразу прекращает работу и выключает аппарат или перекрывает газ\n• поднимите тревогу и по рации доложите вахтенному механику: что, где, что вы сделали\n• небольшой огонь тушите огнетушителем или **противопожарным полотном**, только если это безопасно; если нет — уходите и оставьте это пожарной партии\n• продолжайте следить за местом и после того, как пламя погасло\n\nПосле работы: наблюдающий остаётся столько, сколько сказано в допуске, место проверяют с обеих сторон, отключённые извещатели включают, газовые вентили закрывают, допуск закрывают и подписывают. О пожаре, даже маленьком, сообщают старшему механику и его записывают — так следующая работа становится безопаснее.",
+      "ua": "Якщо з'явився **дим** чи полум'я:\n• крикніть «Stop!» — зварник одразу припиняє роботу й вимикає апарат чи перекриває газ\n• підніміть тривогу й по рації доповідайте вахтовому механіку: що, де, що ви зробили\n• невеликий вогонь гасіть вогнегасником чи **протипожежним полотном**, лише якщо це безпечно; якщо ні — ідіть і залиште це пожежній партії\n• продовжуйте стежити за місцем і після того, як полум'я згасло\n\nПісля роботи: спостерігач лишається стільки, скільки сказано в допуску, місце перевіряють з обох боків, вимкнені сповіщувачі вмикають, газові вентилі закривають, допуск закривають і підписують. Про пожежу, навіть маленьку, повідомляють старшому механіку й записують її — так наступна робота стає безпечнішою.",
+      "pl": "Jeśli pojawi się **dym** lub płomień:\n• krzyknij „Stop!” — spawacz od razu przerywa i wyłącza spawarkę lub zamyka gaz\n• podnieś alarm i zamelduj przez radio oficerowi mechanikowi: co, gdzie, co zrobiłeś\n• mały ogień gaś gaśnicą lub **kocem gaśniczym**, tylko jeśli to bezpieczne; jeśli nie — wyjdź i zostaw to drużynie pożarowej\n• obserwuj miejsce także po zgaszeniu płomieni\n\nPo pracy: wachta zostaje tak długo, jak mówi zezwolenie, miejsce sprawdza się z obu stron, odłączone czujki włącza się z powrotem, zawory gazu się zamyka, a zezwolenie zamyka i podpisuje. Pożar, nawet mały, zgłasza się Chief Engineerowi i zapisuje — tak następna praca staje się bezpieczniejsza.",
+      "ro": "Dacă apare **fum** sau flacără:\n• strigă „Stop!” — sudorul se oprește imediat și oprește aparatul sau închide gazul\n• dă alarma și raportează prin stație mecanicului de cart: ce, unde, ce ai făcut\n• un foc mic se stinge cu stingătorul sau cu o **pătură antifoc** doar dacă e sigur; dacă nu, ieși și lasă-l echipei de incendiu\n• urmărește locul și după ce s-au stins flăcările\n\nDupă lucru: paza rămâne cât scrie în permis, locul se verifică pe ambele părți, detectoarele izolate se repun, robinetele de gaz se închid, iar permisul se închide și se semnează. Un incendiu, oricât de mic, se raportează lui Chief Engineer și se înregistrează — așa devine mai sigură lucrarea următoare."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "The permit briefing",
+    "ru": "Инструктаж по допуску",
+    "ua": "Інструктаж за допуском",
+    "pl": "Odprawa z zezwoleniem",
+    "ro": "Instructajul pe permis"
+   },
+   "scene": {
+    "en": "The Second Engineer goes through a hot work permit with the Fitter before welding a bracket: the area, the other side of the bulkhead, the gas test, the detector, the welding machine and the fire watch.",
+    "ru": "Второй механик проходит с фиттером допуск на огневые работы перед сваркой кронштейна: место, другая сторона переборки, газовый анализ, извещатель, сварочный аппарат и пожарный наблюдающий.",
+    "ua": "Другий механік проходить із фітером допуск на вогневі роботи перед зварюванням кронштейна: місце, інший бік перегородки, газовий аналіз, сповіщувач, зварювальний апарат і пожежний спостерігач.",
+    "pl": "Second Engineer przechodzi z Fitterem zezwolenie na prace gorące przed spawaniem wspornika: miejsce, druga strona grodzi, pomiar gazów, czujka, spawarka i wachta przeciwpożarowa.",
+    "ro": "Second Engineer parcurge cu Fitter-ul permisul de lucru la cald înainte de sudarea unei console: locul, cealaltă parte a peretelui, testul de gaze, detectorul, aparatul de sudură și paza de incendiu."
+   },
+   "lines": [
+    {
+     "speaker": "Second Engineer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Fitter, the Chief has signed the hot work permit for the new bracket on the lower platform. Let's go through it."
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "OK, Second. I've cleaned the area. No oil and no rags within ten metres, and the bilge below is dry."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Good. What's on the other side of the bulkhead?"
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "The purifier room. There's a fuel pipe about two metres away, so the Motorman will watch that side."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "british",
+     "gender": "male",
+     "text": "And the gas test?"
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Zero per cent LFL near the pipes. Oxygen twenty point nine."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Only the detector over the work area is isolated. I'll restore it when you finish."
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "The welding machine and the cables are checked, and the return clamp is right next to the bracket."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Good, not on the pump. Wiper, you're the fire watch. Extinguisher next to you, and keep your eyes on the sparks, not on the arc."
+    },
+    {
+     "speaker": "Wiper",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Yes, Second. Do I stay after the welding?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Yes. Stay thirty minutes after the last weld, then check both sides again and tell me."
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Helmet, gloves, apron. Screen up. Starting now."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Фиттер, Chief подписал допуск на огневые работы — новый кронштейн на нижней платформе. Давай пройдёмся по нему.",
+     "ua": "Фітере, Chief підписав допуск на вогневі роботи — новий кронштейн на нижній платформі. Давай пройдемося ним.",
+     "pl": "Fitter, Chief podpisał zezwolenie na prace gorące przy nowym wsporniku na dolnej platformie. Przejdźmy przez nie.",
+     "ro": "Fitter, Chief a semnat permisul de lucru la cald pentru consola nouă de pe platforma de jos. Hai să-l parcurgem."
+    },
+    {
+     "ru": "Хорошо, Second. Место я убрал. В радиусе десяти метров ни масла, ни ветоши, льяло внизу сухое.",
+     "ua": "Добре, Second. Місце я прибрав. У радіусі десяти метрів ні оливи, ні ганчір'я, лляло внизу сухе.",
+     "pl": "Dobrze, Second. Posprzątałem miejsce. W promieniu dziesięciu metrów ani oleju, ani szmat, zęza pod spodem sucha.",
+     "ro": "Bine, Second. Am curățat locul. Niciun ulei și nicio cârpă pe zece metri, iar santina de dedesubt e uscată."
+    },
+    {
+     "ru": "Хорошо. Что по ту сторону переборки?",
+     "ua": "Добре. Що з того боку перегородки?",
+     "pl": "Dobrze. Co jest po drugiej stronie grodzi?",
+     "ro": "Bine. Ce e de cealaltă parte a peretelui?"
+    },
+    {
+     "ru": "Сепараторная. Там топливная труба метрах в двух, так что моторист будет смотреть за той стороной.",
+     "ua": "Сепараторна. Там паливна труба метрах у двох, тож моторист стежитиме за тим боком.",
+     "pl": "Wirówkownia. Jest tam rura paliwowa jakieś dwa metry dalej, więc Motorman będzie pilnował tamtej strony.",
+     "ro": "Camera separatoarelor. E acolo o țeavă de combustibil la vreo doi metri, așa că Motorman-ul păzește partea aceea."
+    },
+    {
+     "ru": "А газовый анализ?",
+     "ua": "А газовий аналіз?",
+     "pl": "A pomiar gazów?",
+     "ro": "Și testul de gaze?"
+    },
+    {
+     "ru": "Ноль процентов НКПР у труб. Кислород двадцать и девять десятых.",
+     "ua": "Нуль відсотків НКМП біля труб. Кисень двадцять і дев'ять десятих.",
+     "pl": "Zero procent DGW przy rurach. Tlen dwadzieścia i dziewięć dziesiątych.",
+     "ro": "Zero la sută LIE lângă țevi. Oxigen douăzeci virgulă nouă."
+    },
+    {
+     "ru": "Отключён только извещатель над местом работы. Включу его, когда закончишь.",
+     "ua": "Вимкнено лише сповіщувач над місцем роботи. Увімкну його, коли закінчиш.",
+     "pl": "Odłączona jest tylko czujka nad miejscem pracy. Włączę ją, gdy skończysz.",
+     "ro": "E izolat doar detectorul de deasupra zonei. Îl repun când termini."
+    },
+    {
+     "ru": "Сварочный аппарат и кабели проверены, клемма массы прямо у кронштейна.",
+     "ua": "Зварювальний апарат і кабелі перевірено, клема маси просто біля кронштейна.",
+     "pl": "Spawarka i kable sprawdzone, zacisk masy tuż przy wsporniku.",
+     "ro": "Aparatul de sudură și cablurile sunt verificate, iar clema de masă e chiar lângă consolă."
+    },
+    {
+     "ru": "Хорошо, не на насосе. Вайпер, ты — пожарный наблюдающий. Огнетушитель рядом, и следи за искрами, а не за дугой.",
+     "ua": "Добре, не на насосі. Вайпере, ти — пожежний спостерігач. Вогнегасник поруч, і стеж за іскрами, а не за дугою.",
+     "pl": "Dobrze, nie na pompie. Wiper, ty jesteś wachtą przeciwpożarową. Gaśnica obok i patrz na iskry, nie na łuk.",
+     "ro": "Bine, nu pe pompă. Wiper, tu ești paza de incendiu. Stingătorul lângă tine și urmărește scânteile, nu arcul."
+    },
+    {
+     "ru": "Есть, Second. Мне оставаться после сварки?",
+     "ua": "Є, Second. Мені лишатися після зварювання?",
+     "pl": "Tak jest, Second. Mam zostać po spawaniu?",
+     "ro": "Da, Second. Rămân și după sudură?"
+    },
+    {
+     "ru": "Да. Оставайся тридцать минут после последнего шва, потом ещё раз проверь обе стороны и доложи мне.",
+     "ua": "Так. Залишайся тридцять хвилин після останнього шва, потім ще раз перевір обидва боки й доповідай мені.",
+     "pl": "Tak. Zostań trzydzieści minut po ostatniej spoinie, potem znów sprawdź obie strony i zamelduj mi.",
+     "ro": "Da. Rămâi treizeci de minute după ultima sudură, apoi verifică din nou ambele părți și spune-mi."
+    },
+    {
+     "ru": "Маска, перчатки, фартук. Ширма стоит. Начинаю.",
+     "ua": "Маска, рукавиці, фартух. Ширма стоїть. Починаю.",
+     "pl": "Przyłbica, rękawice, fartuch. Parawan ustawiony. Zaczynam.",
+     "ro": "Mască, mănuși, șorț. Paravanul e pus. Încep."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who signed the hot work permit?",
+     "options": [
+      "Nobody",
+      "The Wiper",
+      "The Fitter",
+      "The Chief Engineer"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"The Chief has signed the hot work permit.\"",
+      "ru": "«The Chief has signed» — подписал старший механик.",
+      "ua": "«The Chief has signed» — підписав старший механік.",
+      "pl": "„The Chief has signed” — podpisał Chief Engineer.",
+      "ro": "„The Chief has signed” — a semnat Chief Engineer."
+     }
+    },
+    {
+     "q": "How has the Fitter prepared the area?",
+     "options": [
+      "He has done nothing yet",
+      "He has opened the fuel pipe",
+      "He has painted it",
+      "No oil or rags within 10 m, the bilge below is dry"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "Clean around and below the work.",
+      "ru": "Чисто вокруг и под местом работы.",
+      "ua": "Чисто довкола й під місцем роботи.",
+      "pl": "Czysto wokół i pod miejscem pracy.",
+      "ro": "Curat în jur și sub lucrare."
+     }
+    },
+    {
+     "q": "Why will the Motorman watch the other side of the bulkhead?",
+     "options": [
+      "The Chief wants to see",
+      "It is the rule for every job",
+      "There's a fuel pipe about 2 m away in the purifier room",
+      "The Wiper is busy"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "Heat goes through steel; the fuel pipe is close.",
+      "ru": "Тепло проходит сквозь сталь, а труба рядом.",
+      "ua": "Тепло проходить крізь сталь, а труба поруч.",
+      "pl": "Ciepło przechodzi przez stal, a rura jest blisko.",
+      "ro": "Căldura trece prin oțel, iar țeava e aproape."
+     }
+    },
+    {
+     "q": "What does the gas test show?",
+     "options": [
+      "2% LFL, oxygen 20.9%",
+      "Not done",
+      "0% LFL, oxygen 20.9%",
+      "10% LFL, oxygen 19%"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Zero per cent LFL… oxygen twenty point nine.\"",
+      "ru": "«Zero per cent LFL… twenty point nine».",
+      "ua": "«Zero per cent LFL… twenty point nine».",
+      "pl": "„Zero per cent LFL… twenty point nine”.",
+      "ro": "„Zero per cent LFL… twenty point nine”."
+     }
+    },
+    {
+     "q": "Where is the return clamp?",
+     "options": [
+      "On the pump",
+      "In the workshop",
+      "On the handrail",
+      "Right next to the bracket, not on the pump"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "Close to the weld, so current doesn't run through the pump's bearings.",
+      "ru": "Рядом со швом, чтобы ток не шёл через подшипники насоса.",
+      "ua": "Поруч зі швом, щоб струм не йшов через підшипники насоса.",
+      "pl": "Blisko spoiny, żeby prąd nie płynął przez łożyska pompy.",
+      "ro": "Lângă sudură, ca curentul să nu treacă prin rulmenții pompei."
+     }
+    },
+    {
+     "q": "How long does the fire watch stay after the welding?",
+     "options": [
+      "5 minutes",
+      "Until the next day",
+      "30 minutes after the last weld",
+      "Not at all"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Stay thirty minutes after the last weld.\"",
+      "ru": "«Thirty minutes after the last weld».",
+      "ua": "«Thirty minutes after the last weld».",
+      "pl": "„Thirty minutes after the last weld”.",
+      "ro": "„Thirty minutes after the last weld”."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "Smoke below the grating",
+    "ru": "Дым из-под решётки",
+    "ua": "Дим з-під решітки",
+    "pl": "Dym spod kraty",
+    "ro": "Fum de sub grătar"
+   },
+   "scene": {
+    "en": "During the welding the fire watch sees smoke, the work stops, a small fire on oily lagging is put out, and the Second Engineer decides what happens next.",
+    "ru": "Во время сварки наблюдающий видит дым, работа останавливается, небольшой пожар на промасленной изоляции тушат, и второй механик решает, что дальше.",
+    "ua": "Під час зварювання спостерігач бачить дим, робота зупиняється, невелику пожежу на промасленій ізоляції гасять, і другий механік вирішує, що далі.",
+    "pl": "Podczas spawania wachta widzi dym, praca staje, mały pożar zaolejonej izolacji zostaje ugaszony, a Second Engineer decyduje, co dalej.",
+    "ro": "În timpul sudurii, paza vede fum, lucrarea se oprește, un mic incendiu la izolația uleioasă e stins, iar Second Engineer decide ce urmează."
+   },
+   "lines": [
+    {
+     "speaker": "Wiper",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Stop! Stop welding! There's smoke coming from below the grating."
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Stopped. The machine is off."
+    },
+    {
+     "speaker": "Wiper",
+     "accent": "indian",
+     "gender": "male",
+     "text": "It's the lagging on the pipe below. There's a small flame."
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Use the extinguisher. Aim at the base of the flame."
+    },
+    {
+     "speaker": "Wiper",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Second, Wiper. Small fire on the lagging below the welding area. I've put it out with the extinguisher. No flames now."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Wiper, Second. Stay there and keep watching it. I'm coming. Fitter, don't touch anything."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Right. The sparks fell through the grating onto oily lagging. We missed that when we checked the area."
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "I checked the platform, but not the pipes under it."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "british",
+     "gender": "male",
+     "text": "We'll stop the job. The lagging will be changed, and the grating will be covered with a fire blanket. The Chief will decide when we can start again."
+    },
+    {
+     "speaker": "Wiper",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Shall I report it as a near miss?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "british",
+     "gender": "male",
+     "text": "No — it was a fire. A small one, but a fire. I'll write an incident report, and the permit will be closed for now."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Стоп! Прекрати сварку! Из-под решётки идёт дым.",
+     "ua": "Стоп! Припини зварювання! З-під решітки йде дим.",
+     "pl": "Stop! Przerwij spawanie! Spod kraty wydobywa się dym.",
+     "ro": "Stop! Oprește sudura! Iese fum de sub grătar."
+    },
+    {
+     "ru": "Остановил. Аппарат выключен.",
+     "ua": "Зупинив. Апарат вимкнено.",
+     "pl": "Przerwane. Spawarka wyłączona.",
+     "ro": "Am oprit. Aparatul e oprit."
+    },
+    {
+     "ru": "Это изоляция на трубе внизу. Там небольшое пламя.",
+     "ua": "Це ізоляція на трубі внизу. Там невелике полум'я.",
+     "pl": "To izolacja na rurze pod spodem. Jest mały płomień.",
+     "ro": "E izolația de pe țeava de dedesubt. E o flacără mică."
+    },
+    {
+     "ru": "Бери огнетушитель. Цель — основание пламени.",
+     "ua": "Бери вогнегасник. Ціль — основа полум'я.",
+     "pl": "Bierz gaśnicę. Celuj w podstawę płomienia.",
+     "ro": "Ia stingătorul. Țintește baza flăcării."
+    },
+    {
+     "ru": "Second, это вайпер. Небольшой пожар на изоляции под местом сварки. Я потушил его огнетушителем. Пламени больше нет.",
+     "ua": "Second, це вайпер. Невелика пожежа на ізоляції під місцем зварювання. Я загасив її вогнегасником. Полум'я більше немає.",
+     "pl": "Second, tu Wiper. Mały pożar izolacji pod miejscem spawania. Ugasiłem go gaśnicą. Nie ma już płomieni.",
+     "ro": "Second, aici Wiper. Un mic incendiu la izolația de sub zona de sudură. L-am stins cu stingătorul. Nu mai sunt flăcări."
+    },
+    {
+     "ru": "Вайпер, это Second. Оставайся там и следи. Иду. Фиттер, ничего не трогай.",
+     "ua": "Вайпере, це Second. Залишайся там і стеж. Іду. Фітере, нічого не чіпай.",
+     "pl": "Wiper, tu Second. Zostań tam i obserwuj. Idę. Fitter, niczego nie dotykaj.",
+     "ro": "Wiper, aici Second. Rămâi acolo și urmărește. Vin. Fitter, nu atinge nimic."
+    },
+    {
+     "ru": "Так. Искры упали сквозь решётку на промасленную изоляцию. Мы это упустили, когда проверяли место.",
+     "ua": "Так. Іскри впали крізь решітку на промаслену ізоляцію. Ми це пропустили, коли перевіряли місце.",
+     "pl": "Dobrze. Iskry spadły przez kratę na zaolejoną izolację. Przeoczyliśmy to przy sprawdzaniu miejsca.",
+     "ro": "Bun. Scânteile au căzut prin grătar pe izolația uleioasă. Ne-a scăpat asta când am verificat locul."
+    },
+    {
+     "ru": "Я проверил платформу, но не трубы под ней.",
+     "ua": "Я перевірив платформу, але не труби під нею.",
+     "pl": "Sprawdziłem platformę, ale nie rury pod nią.",
+     "ro": "Am verificat platforma, dar nu și țevile de sub ea."
+    },
+    {
+     "ru": "Останавливаем работу. Изоляцию заменят, решётку накроют противопожарным полотном. Когда начинать снова — решит Chief.",
+     "ua": "Зупиняємо роботу. Ізоляцію замінять, решітку накриють протипожежним полотном. Коли починати знову — вирішить Chief.",
+     "pl": "Przerywamy pracę. Izolacja zostanie wymieniona, a krata przykryta kocem gaśniczym. Chief zdecyduje, kiedy zaczniemy znowu.",
+     "ro": "Oprim lucrarea. Izolația va fi schimbată, iar grătarul acoperit cu o pătură antifoc. Chief va decide când reîncepem."
+    },
+    {
+     "ru": "Записать это как near miss?",
+     "ua": "Записати це як near miss?",
+     "pl": "Zgłosić to jako near miss?",
+     "ro": "Să raportez asta ca near miss?"
+    },
+    {
+     "ru": "Нет — это был пожар. Маленький, но пожар. Я напишу отчёт об инциденте, а допуск пока закроем.",
+     "ua": "Ні — це була пожежа. Маленька, але пожежа. Я напишу звіт про інцидент, а допуск поки закриємо.",
+     "pl": "Nie — to był pożar. Mały, ale pożar. Napiszę raport z incydentu, a zezwolenie na razie zamkniemy.",
+     "ro": "Nu — a fost un incendiu. Mic, dar incendiu. Scriu un raport de incident, iar permisul se închide deocamdată."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the Wiper see first?",
+     "options": [
+      "Water on the floor",
+      "A gas leak",
+      "Flames on the bracket",
+      "Smoke coming from below the grating"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"There's smoke coming from below the grating.\"",
+      "ru": "«Smoke coming from below the grating».",
+      "ua": "«Smoke coming from below the grating».",
+      "pl": "„Smoke coming from below the grating”.",
+      "ro": "„Smoke coming from below the grating”."
+     }
+    },
+    {
+     "q": "What does the Fitter do at once?",
+     "options": [
+      "Calls the Master",
+      "Runs away",
+      "Keeps welding",
+      "Stops welding and switches the machine off"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Stopped. The machine is off.\"",
+      "ru": "«Stopped. The machine is off».",
+      "ua": "«Stopped. The machine is off».",
+      "pl": "„Stopped. The machine is off”.",
+      "ro": "„Stopped. The machine is off”."
+     }
+    },
+    {
+     "q": "What is burning?",
+     "options": [
+      "The welding cable",
+      "Oily lagging on a pipe below",
+      "The Wiper's gloves",
+      "The bracket"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Sparks fell through the grating onto oily lagging.",
+      "ru": "Искры упали на промасленную изоляцию.",
+      "ua": "Іскри впали на промаслену ізоляцію.",
+      "pl": "Iskry spadły na zaolejoną izolację.",
+      "ro": "Scânteile au căzut pe izolația uleioasă."
+     }
+    },
+    {
+     "q": "Where should the extinguisher be aimed?",
+     "options": [
+      "At the ceiling",
+      "At the welder",
+      "At the base of the flame",
+      "At the top of the smoke"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Aim at the base of the flame.\"",
+      "ru": "«Aim at the base of the flame» — в основание пламени.",
+      "ua": "«Aim at the base of the flame» — в основу полум'я.",
+      "pl": "„Aim at the base of the flame” — w podstawę płomienia.",
+      "ro": "„Aim at the base of the flame” — la baza flăcării."
+     }
+    },
+    {
+     "q": "What was missed when the area was checked?",
+     "options": [
+      "The bulkhead",
+      "The fire blanket",
+      "The pipes under the platform",
+      "The gas test"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"I checked the platform, but not the pipes under it.\"",
+      "ru": "Платформу проверили, трубы под ней — нет.",
+      "ua": "Платформу перевірили, труби під нею — ні.",
+      "pl": "Platformę sprawdzono, rur pod nią — nie.",
+      "ro": "Platforma verificată, țevile de sub ea — nu."
+     }
+    },
+    {
+     "q": "How will the event be reported?",
+     "options": [
+      "Not at all",
+      "Only in the cook's diary",
+      "As a fire, in an incident report",
+      "As a near miss"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"It was a fire. A small one, but a fire.\"",
+      "ru": "«It was a fire» — это был пожар.",
+      "ua": "«It was a fire» — це була пожежа.",
+      "pl": "„It was a fire” — to był pożar.",
+      "ro": "„It was a fire” — a fost un incendiu."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Rules in the passive: must be cleaned, has to be signed",
+    "ru": "Правила в страдательном залоге: must be cleaned, has to be signed",
+    "ua": "Правила в пасивному стані: must be cleaned, has to be signed",
+    "pl": "Zasady w stronie biernej: must be cleaned, has to be signed",
+    "ro": "Reguli la pasiv: must be cleaned, has to be signed"
+   },
+   "body": {
+    "en": "Procedures and permits are written in the **passive** — what must be done matters, not who does it:\n• **must be** + past participle: The area **must be cleaned**.\n• **has to be** / **have to be**: The permit **has to be signed** by the Chief Engineer.\n• **should be**: Cylinders **should be kept** upright.\n• **must not be**: Oxygen fittings **must not be greased**.\n• future: The lagging **will be changed**. The permit **will be closed**.\n\nSay who does it with **by**, only when it matters: signed **by** the Chief Engineer.",
+    "ru": "Процедуры и допуски пишут в **страдательном залоге** — важно, что надо сделать, а не кто:\n• **must be** + 3-я форма: The area **must be cleaned**. — Место должно быть убрано.\n• **has to be** / **have to be**: The permit **has to be signed** by the Chief Engineer. — Допуск должен быть подписан старшим механиком.\n• **should be**: Cylinders **should be kept** upright. — Баллоны следует держать вертикально.\n• **must not be**: Oxygen fittings **must not be greased**. — Кислородную арматуру нельзя смазывать.\n• будущее: The lagging **will be changed**. — Изоляцию заменят. The permit **will be closed**. — Допуск закроют.\n\nКто делает — через **by**, только когда это важно: signed **by** the Chief Engineer.",
+    "ua": "Процедури й допуски пишуть у **пасивному стані** — важливо, що треба зробити, а не хто:\n• **must be** + 3-тя форма: The area **must be cleaned**. — Місце має бути прибране.\n• **has to be** / **have to be**: The permit **has to be signed** by the Chief Engineer. — Допуск має бути підписаний старшим механіком.\n• **should be**: Cylinders **should be kept** upright. — Балони слід тримати вертикально.\n• **must not be**: Oxygen fittings **must not be greased**. — Кисневу арматуру не можна змащувати.\n• майбутнє: The lagging **will be changed**. — Ізоляцію замінять. The permit **will be closed**. — Допуск закриють.\n\nХто робить — через **by**, лише коли це важливо: signed **by** the Chief Engineer.",
+    "pl": "Procedury i zezwolenia pisze się w **stronie biernej** — ważne jest, co trzeba zrobić, nie kto:\n• **must be** + 3. forma: The area **must be cleaned**. — Miejsce musi być posprzątane.\n• **has to be** / **have to be**: The permit **has to be signed** by the Chief Engineer. — Zezwolenie musi podpisać Chief Engineer.\n• **should be**: Cylinders **should be kept** upright. — Butle należy trzymać pionowo.\n• **must not be**: Oxygen fittings **must not be greased**. — Armatury tlenowej nie wolno smarować.\n• przyszłość: The lagging **will be changed**. — Izolacja zostanie wymieniona. The permit **will be closed**. — Zezwolenie zostanie zamknięte.\n\nKto to robi — przez **by**, tylko gdy to ważne: signed **by** the Chief Engineer.",
+    "ro": "Procedurile și permisele se scriu la **diateza pasivă** — contează ce trebuie făcut, nu cine:\n• **must be** + participiu: The area **must be cleaned**. — Locul trebuie curățat.\n• **has to be** / **have to be**: The permit **has to be signed** by the Chief Engineer. — Permisul trebuie semnat de Chief Engineer.\n• **should be**: Cylinders **should be kept** upright. — Buteliile trebuie ținute în picioare.\n• **must not be**: Oxygen fittings **must not be greased**. — Racordurile de oxigen nu trebuie unse.\n• viitor: The lagging **will be changed**. — Izolația va fi schimbată. The permit **will be closed**. — Permisul va fi închis.\n\nCine o face — cu **by**, doar când contează: signed **by** the Chief Engineer."
+   },
+   "examples": [
+    "The area must be cleaned.",
+    "The permit has to be signed by the Chief Engineer.",
+    "Cylinders should be kept upright.",
+    "Oxygen fittings must not be greased.",
+    "The lagging will be changed."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Место должно быть убрано.",
+     "ua": "Місце має бути прибране.",
+     "pl": "Miejsce musi być posprzątane.",
+     "ro": "Locul trebuie curățat."
+    },
+    {
+     "ru": "Допуск должен быть подписан старшим механиком.",
+     "ua": "Допуск має бути підписаний старшим механіком.",
+     "pl": "Zezwolenie musi podpisać Chief Engineer.",
+     "ro": "Permisul trebuie semnat de Chief Engineer."
+    },
+    {
+     "ru": "Баллоны следует держать вертикально.",
+     "ua": "Балони слід тримати вертикально.",
+     "pl": "Butle należy trzymać pionowo.",
+     "ro": "Buteliile trebuie ținute în picioare."
+    },
+    {
+     "ru": "Кислородную арматуру нельзя смазывать.",
+     "ua": "Кисневу арматуру не можна змащувати.",
+     "pl": "Armatury tlenowej nie wolno smarować.",
+     "ro": "Racordurile de oxigen nu trebuie unse."
+    },
+    {
+     "ru": "Изоляцию заменят.",
+     "ua": "Ізоляцію замінять.",
+     "pl": "Izolacja zostanie wymieniona.",
+     "ro": "Izolația va fi schimbată."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Warnings and urgent reports: Stop!, Watch out!, There's smoke coming from…",
+     "ru": "Предупреждения и срочные доклады: Stop!, Watch out!, There's smoke coming from…",
+     "ua": "Попередження й термінові доповіді: Stop!, Watch out!, There's smoke coming from…",
+     "pl": "Ostrzeżenia i pilne meldunki: Stop!, Watch out!, There's smoke coming from…",
+     "ro": "Avertismente și rapoarte urgente: Stop!, Watch out!, There's smoke coming from…"
+    },
+    "body": {
+     "en": "In danger, use few words, loud and early:\n• **Stop!** / **Stop welding!** — anyone may say it\n• **Watch out!** / **Mind the sparks!** / **Mind your head!**\n• **Don't look at the arc!**\n\nThen say what is happening — **there is / there's** + noun + **-ing**:\n• **There's smoke coming from** below the grating.\n• **There's oil dripping** onto the platform.\n\nAnd what you have done — the **Present Perfect**:\n• **I've put it out** with the extinguisher. **I've switched off** the machine.",
+     "ru": "В опасности — мало слов, громко и сразу:\n• **Stop!** / **Stop welding!** — «Стоп! Прекрати сварку!» — может сказать любой\n• **Watch out!** — «Осторожно!» / **Mind the sparks!** — «Берегись искр!» / **Mind your head!** — «Береги голову!»\n• **Don't look at the arc!** — «Не смотри на дугу!»\n\nЗатем скажите, что происходит, — **there is / there's** + существительное + **-ing**:\n• **There's smoke coming from** below the grating. — Из-под решётки идёт дым.\n• **There's oil dripping** onto the platform. — На платформу капает масло.\n\nИ что вы сделали — **Present Perfect**:\n• **I've put it out** with the extinguisher. — Я потушил огнетушителем. **I've switched off** the machine. — Я выключил аппарат.",
+     "ua": "У небезпеці — мало слів, голосно й одразу:\n• **Stop!** / **Stop welding!** — «Стоп! Припини зварювання!» — може сказати будь-хто\n• **Watch out!** — «Обережно!» / **Mind the sparks!** — «Бережися іскор!» / **Mind your head!** — «Бережи голову!»\n• **Don't look at the arc!** — «Не дивися на дугу!»\n\nПотім скажіть, що відбувається, — **there is / there's** + іменник + **-ing**:\n• **There's smoke coming from** below the grating. — З-під решітки йде дим.\n• **There's oil dripping** onto the platform. — На платформу капає олива.\n\nІ що ви зробили — **Present Perfect**:\n• **I've put it out** with the extinguisher. — Я загасив вогнегасником. **I've switched off** the machine. — Я вимкнув апарат.",
+     "pl": "W niebezpieczeństwie — mało słów, głośno i od razu:\n• **Stop!** / **Stop welding!** — „Stop! Przerwij spawanie!” — może powiedzieć każdy\n• **Watch out!** — „Uwaga!” / **Mind the sparks!** — „Uważaj na iskry!” / **Mind your head!** — „Uważaj na głowę!”\n• **Don't look at the arc!** — „Nie patrz na łuk!”\n\nPotem powiedz, co się dzieje — **there is / there's** + rzeczownik + **-ing**:\n• **There's smoke coming from** below the grating. — Spod kraty wydobywa się dym.\n• **There's oil dripping** onto the platform. — Na platformę kapie olej.\n\nI co zrobiłeś — **Present Perfect**:\n• **I've put it out** with the extinguisher. — Ugasiłem to gaśnicą. **I've switched off** the machine. — Wyłączyłem spawarkę.",
+     "ro": "În pericol — puține cuvinte, tare și devreme:\n• **Stop!** / **Stop welding!** — „Stop! Oprește sudura!” — o poate spune oricine\n• **Watch out!** — „Atenție!” / **Mind the sparks!** — „Atenție la scântei!” / **Mind your head!** — „Atenție la cap!”\n• **Don't look at the arc!** — „Nu te uita la arc!”\n\nApoi spune ce se întâmplă — **there is / there's** + substantiv + **-ing**:\n• **There's smoke coming from** below the grating. — Iese fum de sub grătar.\n• **There's oil dripping** onto the platform. — Picură ulei pe platformă.\n\nȘi ce ai făcut — **Present Perfect**:\n• **I've put it out** with the extinguisher. — L-am stins cu stingătorul. **I've switched off** the machine. — Am oprit aparatul."
+    },
+    "examples": [
+     "Stop! Stop welding!",
+     "Mind the sparks!",
+     "There's smoke coming from below the grating.",
+     "There's oil dripping onto the platform.",
+     "I've put it out with the extinguisher."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Стоп! Прекрати сварку!",
+      "ua": "Стоп! Припини зварювання!",
+      "pl": "Stop! Przerwij spawanie!",
+      "ro": "Stop! Oprește sudura!"
+     },
+     {
+      "ru": "Берегись искр!",
+      "ua": "Бережися іскор!",
+      "pl": "Uważaj na iskry!",
+      "ro": "Atenție la scântei!"
+     },
+     {
+      "ru": "Из-под решётки идёт дым.",
+      "ua": "З-під решітки йде дим.",
+      "pl": "Spod kraty wydobywa się dym.",
+      "ro": "Iese fum de sub grătar."
+     },
+     {
+      "ru": "На платформу капает масло.",
+      "ua": "На платформу капає олива.",
+      "pl": "Na platformę kapie olej.",
+      "ro": "Picură ulei pe platformă."
+     },
+     {
+      "ru": "Я потушил это огнетушителем.",
+      "ua": "Я загасив це вогнегасником.",
+      "pl": "Ugasiłem to gaśnicą.",
+      "ro": "L-am stins cu stingătorul."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "weld",
+    "options": [
+     "world",
+     "well",
+     "wild",
+     "weld"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "extinguisher",
+    "options": [
+     "exterminator",
+     "extinguisher",
+     "distinguisher",
+     "extension"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Stay thirty minutes after the last weld.",
+    "options": [
+     "13 min",
+     "3 min",
+     "30 s",
+     "30 min"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Oxygen twenty point nine.",
+    "options": [
+     "20.9%",
+     "29%",
+     "19.9%",
+     "2.9%"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Normal air holds about 20.9% oxygen.",
+     "ru": "В нормальном воздухе около 20,9% кислорода.",
+     "ua": "У нормальному повітрі близько 20,9% кисню.",
+     "pl": "Normalne powietrze zawiera ok. 20,9% tlenu.",
+     "ro": "Aerul normal conține cam 20,9% oxigen."
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "hot work",
+      "tr": {
+       "en": "any work with flame, heat or sparks: welding, cutting, grinding",
+       "ru": "огневые работы",
+       "ua": "вогневі роботи",
+       "pl": "prace gorące (pożarowo niebezpieczne)",
+       "ro": "lucru la cald"
+      }
+     },
+     {
+      "en": "permit",
+      "tr": {
+       "en": "the signed paper that allows a dangerous job",
+       "ru": "допуск (разрешение на работы)",
+       "ua": "допуск (дозвіл на роботи)",
+       "pl": "zezwolenie (na pracę)",
+       "ro": "permis de lucru"
+      }
+     },
+     {
+      "en": "fire watch",
+      "tr": {
+       "en": "the person who watches for fire during and after hot work",
+       "ru": "пожарный наблюдающий (вахта при огневых работах)",
+       "ua": "пожежний спостерігач",
+       "pl": "wachta przeciwpożarowa (obserwator)",
+       "ro": "pază de incendiu (observator)"
+      }
+     },
+     {
+      "en": "extinguisher",
+      "tr": {
+       "en": "a portable device for putting out a small fire",
+       "ru": "огнетушитель",
+       "ua": "вогнегасник",
+       "pl": "gaśnica",
+       "ro": "stingător"
+      }
+     },
+     {
+      "en": "spark",
+      "tr": {
+       "en": "a tiny burning piece thrown off by welding or grinding",
+       "ru": "искра",
+       "ua": "іскра",
+       "pl": "iskra",
+       "ro": "scânteie"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "lagging",
+      "tr": {
+       "en": "insulation wrapped round pipes",
+       "ru": "теплоизоляция (труб)",
+       "ua": "теплоізоляція (труб)",
+       "pl": "izolacja (rur)",
+       "ro": "izolație (a țevilor)"
+      }
+     },
+     {
+      "en": "grating",
+      "tr": {
+       "en": "a floor of open metal bars",
+       "ru": "решётчатый настил",
+       "ua": "решітчастий настил",
+       "pl": "krata (podest kratowy)",
+       "ro": "grătar (paiol din grătare)"
+      }
+     },
+     {
+      "en": "bulkhead",
+      "tr": {
+       "en": "a wall inside a ship",
+       "ru": "переборка",
+       "ua": "перегородка",
+       "pl": "gródź",
+       "ro": "perete etanș (perete)"
+      }
+     },
+     {
+      "en": "cylinder",
+      "tr": {
+       "en": "a steel bottle of compressed gas",
+       "ru": "баллон",
+       "ua": "балон",
+       "pl": "butla",
+       "ro": "butelie"
+      }
+     },
+     {
+      "en": "fire blanket",
+      "tr": {
+       "en": "a fireproof cloth that covers or smothers a fire",
+       "ru": "противопожарное полотно (кошма)",
+       "ua": "протипожежне полотно (кошма)",
+       "pl": "koc gaśniczy",
+       "ro": "pătură antifoc"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "smoke",
+    "answer": "smoke"
+   },
+   {
+    "type": "type",
+    "say": "Mind the sparks!",
+    "answer": "mind the sparks"
+   },
+   {
+    "type": "type",
+    "say": "Switch off the welding machine.",
+    "answer": "switch off the welding machine"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "You see smoke during welding",
+     "ru": "Во время сварки вы видите дым",
+     "ua": "Під час зварювання ви бачите дим",
+     "pl": "Podczas spawania widzisz dym",
+     "ro": "În timpul sudurii vezi fum"
+    },
+    "options": [
+     "Stop! Stop welding! There's smoke coming from below the grating.",
+     "Excuse me, maybe a little smoke, sorry.",
+     "Smoke is there, I think, continue?",
+     "Welding stop maybe now please."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Loud, short, early — then what and where.",
+     "ru": "Громко, коротко, сразу — потом что и где.",
+     "ua": "Голосно, коротко, одразу — потім що й де.",
+     "pl": "Głośno, krótko, od razu — potem co i gdzie.",
+     "ro": "Tare, scurt, devreme — apoi ce și unde."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report what you did",
+     "ru": "Доложите, что вы сделали",
+     "ua": "Доповідайте, що ви зробили",
+     "pl": "Zamelduj, co zrobiłeś",
+     "ro": "Raportează ce ai făcut"
+    },
+    "options": [
+     "Fire is out-putted by me.",
+     "I put out it yesterday with extinguisher.",
+     "I've put it out with the extinguisher. No flames now.",
+     "I am putting it out finished."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Present Perfect for a result now.",
+     "ru": "Present Perfect — результат сейчас.",
+     "ua": "Present Perfect — результат зараз.",
+     "pl": "Present Perfect — skutek teraz.",
+     "ro": "Present Perfect — rezultatul de acum."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "State a permit rule",
+     "ru": "Сформулируйте правило допуска",
+     "ua": "Сформулюйте правило допуску",
+     "pl": "Podaj zasadę zezwolenia",
+     "ro": "Enunță o regulă a permisului"
+    },
+    "options": [
+     "The permit has to be signed by the Chief Engineer.",
+     "The permit must signing Chief.",
+     "The Chief Engineer has to be signed the permit.",
+     "The permit has to sign by the Chief Engineer."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "has to be + past participle (+ by).",
+     "ru": "has to be + 3-я форма (+ by).",
+     "ua": "has to be + 3-тя форма (+ by).",
+     "pl": "has to be + 3. forma (+ by).",
+     "ro": "has to be + participiu (+ by)."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The area must be ___ before welding.",
+    "options": [
+     "cleaned",
+     "cleaning",
+     "clean",
+     "to clean"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "must be + past participle.",
+     "ru": "must be + 3-я форма.",
+     "ua": "must be + 3-тя форма.",
+     "pl": "must be + 3. forma.",
+     "ro": "must be + participiu."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Oxygen fittings must not be ___.",
+    "options": [
+     "greasing",
+     "grease",
+     "greased",
+     "to grease"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Oil and pure oxygen can burn violently.",
+     "ru": "Масло в чистом кислороде может бурно загореться.",
+     "ua": "Олива в чистому кисні може бурхливо загорітися.",
+     "pl": "Olej w czystym tlenie może gwałtownie zapłonąć.",
+     "ro": "Uleiul și oxigenul pur pot arde violent."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "There's smoke ___ from below the grating.",
+    "options": [
+     "coming",
+     "comes",
+     "come",
+     "came"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "there's + noun + -ing.",
+     "ru": "there's + существительное + -ing.",
+     "ua": "there's + іменник + -ing.",
+     "pl": "there's + rzeczownik + -ing.",
+     "ro": "there's + substantiv + -ing."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Put the return clamp ___ to the weld.",
+    "options": [
+     "opposite",
+     "close",
+     "away",
+     "far"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "So the current doesn't run through bearings or other equipment.",
+     "ru": "Чтобы ток не шёл через подшипники и другое оборудование.",
+     "ua": "Щоб струм не йшов через підшипники та інше обладнання.",
+     "pl": "Żeby prąd nie płynął przez łożyska i inne urządzenia.",
+     "ro": "Ca curentul să nu treacă prin rulmenți sau alt echipament."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Each gas line needs a flashback ___.",
+    "options": [
+     "breaker",
+     "filter",
+     "stopper-valve",
+     "arrestor"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "It stops a flame running back into the hose and cylinder.",
+     "ru": "Он не даёт пламени уйти в шланг и баллон.",
+     "ua": "Він не дає полум'ю піти в шланг і балон.",
+     "pl": "Zatrzymuje płomień cofający się do węża i butli.",
+     "ro": "Oprește flacăra să intre înapoi în furtun și butelie."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the hot work permit",
+     "has signed",
+     "the Chief"
+    ],
+    "answer": "the chief has signed the hot work permit",
+    "hint": {
+     "en": "The Chief has signed the hot work permit.",
+     "ru": "Chief подписал допуск на огневые работы.",
+     "ua": "Chief підписав допуск на вогневі роботи.",
+     "pl": "Chief podpisał zezwolenie na prace gorące.",
+     "ro": "Chief a semnat permisul de lucru la cald."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "on the sparks",
+     "your eyes",
+     "keep"
+    ],
+    "answer": "keep your eyes on the sparks",
+    "hint": {
+     "en": "Keep your eyes on the sparks.",
+     "ru": "Следи за искрами.",
+     "ua": "Стеж за іскрами.",
+     "pl": "Patrz na iskry.",
+     "ro": "Urmărește scânteile."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "will be",
+     "the lagging",
+     "changed"
+    ],
+    "answer": "the lagging will be changed",
+    "hint": {
+     "en": "The lagging will be changed.",
+     "ru": "Изоляцию заменят.",
+     "ua": "Ізоляцію замінять.",
+     "pl": "Izolacja zostanie wymieniona.",
+     "ro": "Izolația va fi schimbată."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Hot work outside the workshop is done:",
+    "options": [
+     "only at night",
+     "whenever the welder is free",
+     "without any checks",
+     "under a signed hot work permit"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "The SMS sets the permit system.",
+     "ru": "Систему допусков задаёт СУБ.",
+     "ua": "Систему допусків задає СУБ.",
+     "pl": "System zezwoleń określa SMS.",
+     "ro": "Sistemul de permise îl stabilește SMS."
+    }
+   },
+   {
+    "q": "Before welding, the area must be free of:",
+    "options": [
+     "oil, fuel, oily rags and other combustibles — also below it",
+     "tools only",
+     "people only",
+     "paint on the walls only"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Sparks fall through gratings to the deck below.",
+     "ru": "Искры падают сквозь решётки вниз.",
+     "ua": "Іскри падають крізь решітки вниз.",
+     "pl": "Iskry spadają przez kraty w dół.",
+     "ro": "Scânteile cad prin grătare în jos."
+    }
+   },
+   {
+    "q": "Why check the other side of a bulkhead?",
+    "options": [
+     "To find spare parts",
+     "It is never needed",
+     "Heat goes through steel and can start a fire there",
+     "For the cook"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Adjacent spaces are part of the check.",
+     "ru": "Смежные помещения — часть проверки.",
+     "ua": "Суміжні приміщення — частина перевірки.",
+     "pl": "Pomieszczenia przyległe są częścią kontroli.",
+     "ro": "Spațiile adiacente fac parte din verificare."
+    }
+   },
+   {
+    "q": "On tankers, ISGOTT asks that before hot work flammable gas is no more than:",
+    "options": [
+     "100% of the LFL",
+     "50% of the LFL",
+     "1% of the LFL",
+     "10% of the LFL"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Not more than 1% of the lower flammable limit.",
+     "ru": "Не более 1% НКПР.",
+     "ua": "Не більше 1% НКМП.",
+     "pl": "Nie więcej niż 1% DGW.",
+     "ro": "Cel mult 1% din LIE."
+    }
+   },
+   {
+    "q": "Which fire detectors may be isolated?",
+    "options": [
+     "Only those the work would set off — restored afterwards",
+     "None ever",
+     "All detectors in the engine room",
+     "Those the welder chooses"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "As few as possible, for as short as possible.",
+     "ru": "Как можно меньше и как можно короче.",
+     "ua": "Якомога менше й якомога коротше.",
+     "pl": "Jak najmniej i jak najkrócej.",
+     "ro": "Cât mai puține și cât mai scurt timp."
+    }
+   },
+   {
+    "q": "The fire watch:",
+    "options": [
+     "can leave for a tea break",
+     "helps the welder hold parts",
+     "does nothing else but watch, with an extinguisher at hand",
+     "is only needed in port"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "One job: see a fire before it grows.",
+     "ru": "Одна задача: увидеть пожар до того, как он разгорится.",
+     "ua": "Одне завдання: побачити пожежу до того, як вона розгориться.",
+     "pl": "Jedno zadanie: zobaczyć pożar, zanim się rozwinie.",
+     "ro": "O singură treabă: să vadă focul înainte să crească."
+    }
+   },
+   {
+    "q": "Why does the fire watch stay after the welding?",
+    "options": [
+     "It is not needed",
+     "Smouldering insulation can burst into flame later",
+     "To clean the tools",
+     "To sign the log"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The permit sets how long — often half an hour or more.",
+     "ru": "Срок задаёт допуск — часто полчаса и больше.",
+     "ua": "Строк задає допуск — часто пів години й більше.",
+     "pl": "Czas określa zezwolenie — często pół godziny lub dłużej.",
+     "ro": "Durata o stabilește permisul — adesea jumătate de oră sau mai mult."
+    }
+   },
+   {
+    "q": "Where should the welding return clamp go?",
+    "options": [
+     "On a pipe far away",
+     "Close to the weld",
+     "Anywhere",
+     "On the nearest pump"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "So the current doesn't pass through bearings, pipes or electronics.",
+     "ru": "Чтобы ток не шёл через подшипники, трубы, электронику.",
+     "ua": "Щоб струм не йшов через підшипники, труби, електроніку.",
+     "pl": "Żeby prąd nie płynął przez łożyska, rury, elektronikę.",
+     "ro": "Ca curentul să nu treacă prin rulmenți, țevi, electronică."
+    }
+   },
+   {
+    "q": "Leaks in gas welding hoses are checked with:",
+    "options": [
+     "a match",
+     "nothing",
+     "soapy water",
+     "a lighter"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Never with a flame.",
+     "ru": "Никогда огнём.",
+     "ua": "Ніколи вогнем.",
+     "pl": "Nigdy płomieniem.",
+     "ro": "Niciodată cu flacăra."
+    }
+   },
+   {
+    "q": "Oil or grease on oxygen fittings is dangerous because:",
+    "options": [
+     "it smells",
+     "it is not dangerous",
+     "oil and pure oxygen can burn violently",
+     "it makes the hose slippery"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Never grease oxygen fittings.",
+     "ru": "Кислородную арматуру никогда не смазывают.",
+     "ua": "Кисневу арматуру ніколи не змащують.",
+     "pl": "Armatury tlenowej nigdy się nie smaruje.",
+     "ro": "Racordurile de oxigen nu se ung niciodată."
+    }
+   },
+   {
+    "q": "Gas cylinders not in use are kept:",
+    "options": [
+     "next to the boiler",
+     "in the cabins",
+     "upright, secured, in their own ventilated store on deck",
+     "lying on the engine-room floor"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Away from heat and the engine room.",
+     "ru": "Подальше от тепла и машины.",
+     "ua": "Подалі від тепла й машини.",
+     "pl": "Z dala od ciepła i maszynowni.",
+     "ro": "Departe de căldură și de compartimentul mașini."
+    }
+   },
+   {
+    "q": "Welding screens protect:",
+    "options": [
+     "the welder from rain",
+     "the cables",
+     "people nearby from the arc light",
+     "the paint"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Arc light burns the eyes even from a distance.",
+     "ru": "Свет дуги обжигает глаза даже на расстоянии.",
+     "ua": "Світло дуги обпікає очі навіть на відстані.",
+     "pl": "Światło łuku parzy oczy nawet z daleka.",
+     "ro": "Lumina arcului arde ochii chiar de la distanță."
+    }
+   },
+   {
+    "q": "If a small fire starts during hot work, the FIRST thing is:",
+    "options": [
+     "shout \"Stop!\" so the work stops",
+     "go for coffee",
+     "finish the weld",
+     "take a photo"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Stop the heat source, then alarm, report and fight it if safe.",
+     "ru": "Остановить источник тепла, затем тревога, доклад и тушение, если безопасно.",
+     "ua": "Зупинити джерело тепла, потім тривога, доповідь і гасіння, якщо безпечно.",
+     "pl": "Zatrzymać źródło ciepła, potem alarm, meldunek i gaszenie, jeśli bezpieczne.",
+     "ro": "Oprești sursa de căldură, apoi alarma, raportul și stingerea, dacă e sigur."
+    }
+   },
+   {
+    "q": "\"Cylinders should be ___ upright.\"",
+    "options": [
+     "keep",
+     "kept",
+     "keeping",
+     "to keep"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "should be + past participle.",
+     "ru": "should be + 3-я форма.",
+     "ua": "should be + 3-тя форма.",
+     "pl": "should be + 3. forma.",
+     "ro": "should be + participiu."
+    }
+   },
+   {
+    "q": "A small fire that was put out quickly is:",
+    "options": [
+     "reported and recorded as a fire",
+     "reported as weather damage",
+     "recorded only if someone was hurt",
+     "forgotten"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Small or not, a fire is reported — that is how the next job is made safer.",
+     "ru": "Маленький или нет — о пожаре сообщают: так следующая работа станет безопаснее.",
+     "ua": "Маленька чи ні — про пожежу повідомляють: так наступна робота стане безпечнішою.",
+     "pl": "Mały czy nie — pożar się zgłasza: tak następna praca będzie bezpieczniejsza.",
+     "ro": "Mic sau nu, incendiul se raportează — așa devine mai sigură lucrarea următoare."
+    }
+   }
+  ]
+ }
+}
