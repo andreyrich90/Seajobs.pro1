@@ -1,7 +1,7 @@
 "use client";
 
 import { Link } from "@/i18n/navigation";
-import { ArrowRight, CheckCircle2, Headphones, Anchor, Sparkles } from "lucide-react";
+import { ArrowRight, CheckCircle2, Headphones, Anchor, Sparkles, BookOpen } from "lucide-react";
 import type { HomeTestCopy } from "@/lib/homeTestCopy";
 
 // "Check your knowledge" in the home page hero, above the new-seafarers strip
@@ -57,6 +57,28 @@ export default function HomeTestPrep({ copy }: { copy: HomeTestCopy }) {
               </span>
             </Link>
           ))}
+        </div>
+
+        {/* The course: the free trial lesson, counted in course_runs as from=home. */}
+        <div className="mt-2.5 flex flex-wrap items-center gap-3 rounded-xl border border-teal/30 bg-navy/60 p-3 sm:p-3.5">
+          <span className="hidden h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-teal/15 text-teal sm:flex">
+            <BookOpen size={18} />
+          </span>
+          <div className="min-w-0 flex-1 basis-48">
+            <div className="font-display text-base font-semibold leading-snug text-foam">{copy.course.title}</div>
+            <div className="mt-0.5 text-xs leading-snug text-mist">{copy.course.sub}</div>
+          </div>
+          <div className="flex items-center gap-3">
+            <Link
+              href="/english-courses-for-seafarers/joining-the-ship?from=home"
+              className="group inline-flex items-center gap-1.5 text-sm font-bold text-teal"
+            >
+              {copy.course.cta} <ArrowRight size={15} className="transition group-hover:translate-x-0.5" />
+            </Link>
+            <Link href="/english-courses-for-seafarers" className="text-xs text-mist underline-offset-2 hover:text-foam hover:underline">
+              {copy.course.all}
+            </Link>
+          </div>
         </div>
 
         <p className="mt-3 text-[11px] text-mist/80">{copy.note}</p>
