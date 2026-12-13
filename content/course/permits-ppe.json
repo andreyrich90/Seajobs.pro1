@@ -1,0 +1,2186 @@
+{
+ "slug": "permits-ppe",
+ "module": 14,
+ "position": 1,
+ "free": false,
+ "track": "common",
+ "audience": "all",
+ "title": {
+  "en": "PPE and work permits: enclosed spaces and working aloft",
+  "ru": "СИЗ и допуски: закрытые помещения и работа на высоте",
+  "ua": "ЗІЗ і допуски: закриті приміщення й робота на висоті",
+  "pl": "ŚOI i zezwolenia: przestrzenie zamknięte i praca na wysokości",
+  "ro": "EIP și permise: spații închise și lucru la înălțime"
+ },
+ "summary": {
+  "en": "A permit for working aloft and an enclosed space entry: the permit-to-work system, risk assessment, PPE, harness and lanyard, the A.1050(27) entry criteria, the attendant and lock-out.",
+  "ru": "Допуск на работу на высоте и вход в закрытое помещение: система нарядов-допусков, оценка риска, СИЗ, привязь и строп, условия входа по A.1050(27), наблюдающий и блокировка.",
+  "ua": "Допуск на роботу на висоті й вхід у закрите приміщення: система нарядів-допусків, оцінка ризику, ЗІЗ, прив'язь і строп, умови входу за A.1050(27), спостерігач і блокування.",
+  "pl": "Zezwolenie na pracę na wysokości i wejście do przestrzeni zamkniętej: system zezwoleń, ocena ryzyka, ŚOI, szelki i linka, warunki wejścia wg A.1050(27), asekurujący i blokada.",
+  "ro": "Permis de lucru la înălțime și intrare într-un spațiu închis: sistemul de permise, evaluarea riscului, EIP, hamul și lonja, condițiile de intrare după A.1050(27), omul de la intrare și blocarea."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for safe work: permit to work, risk assessment, PPE, harness, lanyard, enclosed space, gas detector, attendant, lock out…",
+    "know how permits work, what PPE protects, how to work aloft and over the side, the enclosed space entry criteria and lock-out",
+    "follow a permit for working aloft and an enclosed space entry by ear",
+    "use time words with the present tense and read instrument figures aloud"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз о безопасной работе: permit to work, risk assessment, PPE, harness, lanyard, enclosed space, gas detector, attendant, lock out…",
+    "узнаете, как работают допуски, от чего защищают СИЗ, как работать на высоте и за бортом, условия входа в закрытые помещения и блокировку",
+    "поймёте на слух допуск на работу на высоте и вход в танк",
+    "научитесь употреблять слова времени с настоящим временем и читать показания приборов вслух"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз про безпечну роботу: permit to work, risk assessment, PPE, harness, lanyard, enclosed space, gas detector, attendant, lock out…",
+    "дізнаєтеся, як працюють допуски, від чого захищають ЗІЗ, як працювати на висоті й за бортом, умови входу в закриті приміщення й блокування",
+    "зрозумієте на слух допуск на роботу на висоті й вхід у танк",
+    "навчитеся вживати слова часу з теперішнім часом і читати показники приладів уголос"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów o bezpiecznej pracy: permit to work, risk assessment, PPE, harness, lanyard, enclosed space, gas detector, attendant, lock out…",
+    "dowiesz się, jak działają zezwolenia, przed czym chronią ŚOI, jak pracować na wysokości i za burtą, poznasz warunki wejścia do przestrzeni zamkniętych i blokadę",
+    "zrozumiesz ze słuchu zezwolenie na pracę na wysokości i wejście do zbiornika",
+    "nauczysz się używać słów czasu z czasem teraźniejszym i czytać odczyty przyrządów na głos"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii despre lucrul în siguranță: permit to work, risk assessment, PPE, harness, lanyard, enclosed space, gas detector, attendant, lock out…",
+    "aflați cum funcționează permisele, de ce protejează EIP, cum lucrezi la înălțime și peste bord, condițiile de intrare în spații închise și blocarea",
+    "înțelegeți după ureche un permis de lucru la înălțime și o intrare într-un tanc",
+    "folosiți cuvintele de timp cu prezentul și citiți cu voce tare valorile instrumentelor"
+   ]
+  },
+  "words": [
+   {
+    "w": "permit to work",
+    "ipa": "/ˈpɜːmɪt tə wɜːk/",
+    "cyr": "пё́:мит тэ вё:к",
+    "tr": {
+     "en": "a signed paper that allows a dangerous job",
+     "ru": "наряд-допуск на работы",
+     "ua": "наряд-допуск на роботи",
+     "pl": "zezwolenie na pracę",
+     "ro": "permis de lucru"
+    },
+    "ex": "No permit to work, no job.",
+    "exTr": {
+     "ru": "Нет наряда-допуска — нет работы.",
+     "ua": "Немає наряду-допуску — немає роботи.",
+     "pl": "Bez zezwolenia nie ma pracy.",
+     "ro": "Fără permis de lucru, nu se lucrează."
+    },
+    "forms": [
+     "permit",
+     "permits"
+    ]
+   },
+   {
+    "w": "risk assessment",
+    "ipa": "/rɪsk əˈsesmənt/",
+    "cyr": "риск эсэ́смэнт",
+    "tr": {
+     "en": "thinking through what can go wrong and how to stop it",
+     "ru": "оценка риска",
+     "ua": "оцінка ризику",
+     "pl": "ocena ryzyka",
+     "ro": "evaluarea riscului"
+    },
+    "ex": "Read the risk assessment before you start.",
+    "exTr": {
+     "ru": "Прочитай оценку риска перед началом.",
+     "ua": "Прочитай оцінку ризику перед початком.",
+     "pl": "Przeczytaj ocenę ryzyka przed rozpoczęciem.",
+     "ro": "Citește evaluarea riscului înainte să începi."
+    },
+    "forms": [
+     "risk",
+     "risks",
+     "assessment"
+    ]
+   },
+   {
+    "w": "toolbox talk",
+    "ipa": "/ˈtuːlbɒks tɔːk/",
+    "cyr": "ту́:лбокс то:к",
+    "tr": {
+     "en": "a short safety talk with the team before a job",
+     "ru": "инструктаж перед работой",
+     "ua": "інструктаж перед роботою",
+     "pl": "krótka odprawa przed pracą",
+     "ro": "instructaj scurt înainte de lucru"
+    },
+    "ex": "We'll have a toolbox talk at the hatch at eight.",
+    "exTr": {
+     "ru": "В восемь проведём инструктаж у люка.",
+     "ua": "О восьмій проведемо інструктаж біля люка.",
+     "pl": "O ósmej zrobimy odprawę przy luku.",
+     "ro": "La opt facem instructajul la gura de magazie."
+    },
+    "forms": [
+     "toolbox"
+    ]
+   },
+   {
+    "w": "PPE",
+    "ipa": "/ˌpiː piː ˈiː/",
+    "cyr": "пи пи и:",
+    "tr": {
+     "en": "personal protective equipment",
+     "ru": "СИЗ — средства индивидуальной защиты",
+     "ua": "ЗІЗ — засоби індивідуального захисту",
+     "pl": "ŚOI — środki ochrony indywidualnej",
+     "ro": "EIP — echipament individual de protecție"
+    },
+    "ex": "Wear full PPE in the engine room.",
+    "exTr": {
+     "ru": "В машине носи полный комплект СИЗ.",
+     "ua": "У машині носи повний комплект ЗІЗ.",
+     "pl": "W maszynowni noś pełne ŚOI.",
+     "ro": "Poartă EIP complet în compartimentul mașini."
+    },
+    "forms": [
+     "ppe"
+    ]
+   },
+   {
+    "w": "hard hat",
+    "ipa": "/ˌhɑːd ˈhæt/",
+    "cyr": "ха:д хэт",
+    "tr": {
+     "en": "a safety helmet",
+     "ru": "защитная каска",
+     "ua": "захисна каска",
+     "pl": "kask ochronny",
+     "ro": "cască de protecție"
+    },
+    "ex": "Put on your hard hat on deck.",
+    "exTr": {
+     "ru": "На палубе надень каску.",
+     "ua": "На палубі вдягни каску.",
+     "pl": "Na pokładzie załóż kask.",
+     "ro": "Pune-ți casca pe punte."
+    },
+    "forms": [
+     "hat",
+     "helmet",
+     "helmets"
+    ]
+   },
+   {
+    "w": "safety shoes",
+    "ipa": "/ˈseɪfti ʃuːz/",
+    "cyr": "сэ́йфти шу:з",
+    "tr": {
+     "en": "shoes or boots with steel toes",
+     "ru": "защитная обувь",
+     "ua": "захисне взуття",
+     "pl": "obuwie ochronne",
+     "ro": "încălțăminte de protecție"
+    },
+    "ex": "Safety shoes are worn at all times at work.",
+    "exTr": {
+     "ru": "Защитную обувь носят всё время на работе.",
+     "ua": "Захисне взуття носять увесь час на роботі.",
+     "pl": "Obuwie ochronne nosi się zawsze w pracy.",
+     "ro": "Încălțămintea de protecție se poartă tot timpul la lucru."
+    },
+    "forms": [
+     "shoes",
+     "boots"
+    ]
+   },
+   {
+    "w": "gloves",
+    "ipa": "/ɡlʌvz/",
+    "cyr": "главз",
+    "tr": {
+     "en": "they protect your hands",
+     "ru": "перчатки",
+     "ua": "рукавиці",
+     "pl": "rękawice",
+     "ro": "mănuși"
+    },
+    "ex": "Wear chemical gloves when you mix the paint.",
+    "exTr": {
+     "ru": "Надень химические перчатки, когда мешаешь краску.",
+     "ua": "Вдягни хімічні рукавиці, коли змішуєш фарбу.",
+     "pl": "Załóż rękawice chemiczne do mieszania farby.",
+     "ro": "Pune mănuși chimice când amesteci vopseaua."
+    },
+    "forms": [
+     "gloves",
+     "glove"
+    ]
+   },
+   {
+    "w": "goggles",
+    "ipa": "/ˈɡɒɡlz/",
+    "cyr": "гоглз",
+    "tr": {
+     "en": "tight glasses that protect your eyes",
+     "ru": "защитные очки",
+     "ua": "захисні окуляри",
+     "pl": "gogle ochronne",
+     "ro": "ochelari de protecție"
+    },
+    "ex": "Goggles on before you start chipping.",
+    "exTr": {
+     "ru": "Очки надень до того, как начнёшь обивать ржавчину.",
+     "ua": "Окуляри вдягни, перш ніж почнеш обивати іржу.",
+     "pl": "Gogle na oczy, zanim zaczniesz skuwać.",
+     "ro": "Ochelarii pe ochi înainte să începi ciocănirea."
+    },
+    "forms": [
+     "goggles"
+    ]
+   },
+   {
+    "w": "ear defenders",
+    "ipa": "/ˈɪə dɪˌfendəz/",
+    "cyr": "и́э дифэ́ндэз",
+    "tr": {
+     "en": "they protect your hearing from noise",
+     "ru": "противошумные наушники",
+     "ua": "протишумові навушники",
+     "pl": "ochronniki słuchu",
+     "ro": "antifoane"
+    },
+    "ex": "Ear defenders must be worn in the engine room.",
+    "exTr": {
+     "ru": "В машине обязательно носить противошумные наушники.",
+     "ua": "У машині обов'язково носити протишумові навушники.",
+     "pl": "W maszynowni trzeba nosić ochronniki słuchu.",
+     "ro": "În compartimentul mașini antifoanele sunt obligatorii."
+    },
+    "forms": [
+     "defenders",
+     "earmuffs"
+    ]
+   },
+   {
+    "w": "safety harness",
+    "ipa": "/ˈseɪfti ˈhɑːnɪs/",
+    "cyr": "сэ́йфти ха́:нис",
+    "tr": {
+     "en": "straps round your body that stop a fall",
+     "ru": "страховочная привязь (пояс)",
+     "ua": "страхувальна прив'язь",
+     "pl": "szelki bezpieczeństwa",
+     "ro": "ham de siguranță"
+    },
+    "ex": "Show me your harness. Is it in good condition?",
+    "exTr": {
+     "ru": "Покажи привязь. Она в порядке?",
+     "ua": "Покажи прив'язь. Вона в порядку?",
+     "pl": "Pokaż szelki. Są w dobrym stanie?",
+     "ro": "Arată-mi hamul. E în stare bună?"
+    },
+    "forms": [
+     "harness"
+    ]
+   },
+   {
+    "w": "lanyard",
+    "ipa": "/ˈlænjəd/",
+    "cyr": "лэ́ньед",
+    "tr": {
+     "en": "the short rope that clips the harness to a strong point",
+     "ru": "строп (страховочный фал)",
+     "ua": "строп (страхувальний фал)",
+     "pl": "linka asekuracyjna",
+     "ro": "lonjă (cordelină)"
+    },
+    "ex": "Clip your lanyard on above your head.",
+    "exTr": {
+     "ru": "Пристегни строп выше головы.",
+     "ua": "Пристебни строп вище голови.",
+     "pl": "Wepnij linkę nad głową.",
+     "ro": "Prinde lonja deasupra capului."
+    },
+    "forms": [
+     "lanyard",
+     "lanyards"
+    ]
+   },
+   {
+    "w": "working aloft",
+    "ipa": "/ˈwɜːkɪŋ əˈlɒft/",
+    "cyr": "вё́:кин эло́фт",
+    "tr": {
+     "en": "working high up, on a mast or a crane",
+     "ru": "работа на высоте",
+     "ua": "робота на висоті",
+     "pl": "praca na wysokości",
+     "ro": "lucru la înălțime"
+    },
+    "ex": "Working aloft needs a permit and a second person.",
+    "exTr": {
+     "ru": "Для работы на высоте нужны допуск и второй человек.",
+     "ua": "Для роботи на висоті потрібні допуск і друга людина.",
+     "pl": "Praca na wysokości wymaga zezwolenia i drugiej osoby.",
+     "ro": "Lucrul la înălțime cere permis și o a doua persoană."
+    },
+    "forms": [
+     "aloft"
+    ]
+   },
+   {
+    "w": "enclosed space",
+    "ipa": "/ɪnˈkləʊzd speɪs/",
+    "cyr": "инкло́узд спэйс",
+    "tr": {
+     "en": "a tank or space with poor air and limited openings",
+     "ru": "закрытое (замкнутое) помещение",
+     "ua": "закрите (замкнене) приміщення",
+     "pl": "przestrzeń zamknięta",
+     "ro": "spațiu închis"
+    },
+    "ex": "A ballast tank is an enclosed space.",
+    "exTr": {
+     "ru": "Балластный танк — закрытое помещение.",
+     "ua": "Баластний танк — закрите приміщення.",
+     "pl": "Zbiornik balastowy to przestrzeń zamknięta.",
+     "ro": "Un tanc de balast e un spațiu închis."
+    },
+    "forms": [
+     "enclosed",
+     "space",
+     "spaces"
+    ]
+   },
+   {
+    "w": "gas detector",
+    "ipa": "/ɡæs dɪˈtektə/",
+    "cyr": "гэс дитэ́ктэ",
+    "tr": {
+     "en": "an instrument that measures oxygen and gases",
+     "ru": "газоанализатор",
+     "ua": "газоаналізатор",
+     "pl": "detektor gazów",
+     "ro": "detector de gaze"
+    },
+    "ex": "The gas detector was calibrated last week.",
+    "exTr": {
+     "ru": "Газоанализатор калибровали на прошлой неделе.",
+     "ua": "Газоаналізатор калібрували минулого тижня.",
+     "pl": "Detektor gazów był kalibrowany w zeszłym tygodniu.",
+     "ro": "Detectorul de gaze a fost calibrat săptămâna trecută."
+    },
+    "forms": [
+     "detector",
+     "detectors",
+     "meter"
+    ]
+   },
+   {
+    "w": "oxygen",
+    "ipa": "/ˈɒksɪdʒən/",
+    "cyr": "о́ксиджэн",
+    "tr": {
+     "en": "the gas we need to breathe; about 21% of air",
+     "ru": "кислород",
+     "ua": "кисень",
+     "pl": "tlen",
+     "ro": "oxigen"
+    },
+    "ex": "Oxygen twenty point nine percent at all levels.",
+    "exTr": {
+     "ru": "Кислород двадцать и девять десятых процента на всех уровнях.",
+     "ua": "Кисень двадцять і дев'ять десятих відсотка на всіх рівнях.",
+     "pl": "Tlen dwadzieścia i dziewięć dziesiątych procent na wszystkich poziomach.",
+     "ro": "Oxigen douăzeci virgulă nouă la sută la toate nivelurile."
+    },
+    "forms": [
+     "oxygen"
+    ]
+   },
+   {
+    "w": "toxic",
+    "ipa": "/ˈtɒksɪk/",
+    "cyr": "то́ксик",
+    "tr": {
+     "en": "poisonous",
+     "ru": "токсичный, ядовитый",
+     "ua": "токсичний, отруйний",
+     "pl": "toksyczny",
+     "ro": "toxic"
+    },
+    "ex": "Hydrogen sulphide is toxic even in small amounts.",
+    "exTr": {
+     "ru": "Сероводород ядовит даже в малых количествах.",
+     "ua": "Сірководень отруйний навіть у малих кількостях.",
+     "pl": "Siarkowodór jest toksyczny nawet w małych ilościach.",
+     "ro": "Hidrogenul sulfurat e toxic chiar în cantități mici."
+    },
+    "forms": [
+     "toxic"
+    ]
+   },
+   {
+    "w": "flammable",
+    "ipa": "/ˈflæməbl/",
+    "cyr": "флэ́мэбл",
+    "tr": {
+     "en": "easily catches fire",
+     "ru": "легковоспламеняющийся",
+     "ua": "легкозаймистий",
+     "pl": "łatwopalny",
+     "ro": "inflamabil"
+    },
+    "ex": "Keep flammable paint away from hot work.",
+    "exTr": {
+     "ru": "Держи легковоспламеняющуюся краску подальше от огневых работ.",
+     "ua": "Тримай легкозаймисту фарбу подалі від вогневих робіт.",
+     "pl": "Trzymaj łatwopalną farbę z dala od prac gorących.",
+     "ro": "Ține vopseaua inflamabilă departe de lucrul la cald."
+    },
+    "forms": [
+     "flammable"
+    ]
+   },
+   {
+    "w": "ventilate",
+    "ipa": "/ˈventɪleɪt/",
+    "cyr": "вэ́нтилэйт",
+    "tr": {
+     "en": "to blow fresh air through a space",
+     "ru": "вентилировать, проветривать",
+     "ua": "вентилювати, провітрювати",
+     "pl": "wentylować",
+     "ro": "a ventila"
+    },
+    "ex": "The tank has been ventilated since six o'clock.",
+    "exTr": {
+     "ru": "Танк вентилируют с шести часов.",
+     "ua": "Танк вентилюють із шостої години.",
+     "pl": "Zbiornik jest wentylowany od szóstej.",
+     "ro": "Tancul e ventilat de la ora șase."
+    },
+    "forms": [
+     "ventilate",
+     "ventilated",
+     "ventilating"
+    ]
+   },
+   {
+    "w": "attendant",
+    "ipa": "/əˈtendənt/",
+    "cyr": "этэ́ндэнт",
+    "tr": {
+     "en": "the person who stays at the entrance and watches",
+     "ru": "наблюдающий (у входа)",
+     "ua": "спостерігач (біля входу)",
+     "pl": "asekurujący (przy wejściu)",
+     "ro": "om de pază la intrare"
+    },
+    "ex": "The attendant never goes into the tank.",
+    "exTr": {
+     "ru": "Наблюдающий никогда не входит в танк.",
+     "ua": "Спостерігач ніколи не заходить у танк.",
+     "pl": "Asekurujący nigdy nie wchodzi do zbiornika.",
+     "ro": "Omul de la intrare nu intră niciodată în tanc."
+    },
+    "forms": [
+     "attendant"
+    ]
+   },
+   {
+    "w": "lock out",
+    "ipa": "/ˌlɒk ˈaʊt/",
+    "cyr": "лок а́ут",
+    "tr": {
+     "en": "to lock a switch or valve so nobody can start it",
+     "ru": "заблокировать (замком)",
+     "ua": "заблокувати (замком)",
+     "pl": "zablokować (kłódką)",
+     "ro": "a bloca (cu lacăt)"
+    },
+    "ex": "Lock out the breaker before you open the panel.",
+    "exTr": {
+     "ru": "Заблокируй автомат замком, прежде чем открыть щит.",
+     "ua": "Заблокуй автомат замком, перш ніж відкрити щит.",
+     "pl": "Zablokuj wyłącznik kłódką, zanim otworzysz rozdzielnicę.",
+     "ro": "Blochează întrerupătorul înainte să deschizi tabloul."
+    },
+    "forms": [
+     "lock",
+     "locked",
+     "lockout"
+    ]
+   },
+   {
+    "w": "tag",
+    "ipa": "/tæɡ/",
+    "cyr": "тэг",
+    "tr": {
+     "en": "a warning label: do not operate",
+     "ru": "бирка, табличка «не включать»",
+     "ua": "бирка, табличка «не вмикати»",
+     "pl": "zawieszka ostrzegawcza",
+     "ro": "etichetă de avertizare"
+    },
+    "ex": "Put a tag on it: men at work.",
+    "exTr": {
+     "ru": "Повесь табличку: работают люди.",
+     "ua": "Повісь табличку: працюють люди.",
+     "pl": "Powieś zawieszkę: ludzie pracują.",
+     "ro": "Pune o etichetă: oameni la lucru."
+    },
+    "forms": [
+     "tag",
+     "tags",
+     "tagged"
+    ]
+   },
+   {
+    "w": "hazard",
+    "ipa": "/ˈhæzəd/",
+    "cyr": "хэ́зэд",
+    "tr": {
+     "en": "something that can hurt you",
+     "ru": "опасность, опасный фактор",
+     "ua": "небезпека, небезпечний чинник",
+     "pl": "zagrożenie",
+     "ro": "pericol"
+    },
+    "ex": "List every hazard in the risk assessment.",
+    "exTr": {
+     "ru": "Перечисли все опасности в оценке риска.",
+     "ua": "Перелічи всі небезпеки в оцінці ризику.",
+     "pl": "Wypisz każde zagrożenie w ocenie ryzyka.",
+     "ro": "Notează fiecare pericol în evaluarea riscului."
+    },
+    "forms": [
+     "hazard",
+     "hazards",
+     "hazardous"
+    ]
+   },
+   {
+    "w": "barrier",
+    "ipa": "/ˈbæriə/",
+    "cyr": "бэ́риэ",
+    "tr": {
+     "en": "tape or a rail that keeps people out of an area",
+     "ru": "ограждение",
+     "ua": "огородження",
+     "pl": "bariera, ogrodzenie",
+     "ro": "barieră"
+    },
+    "ex": "Put a barrier around the area below.",
+    "exTr": {
+     "ru": "Поставь ограждение вокруг места внизу.",
+     "ua": "Постав огородження навколо місця внизу.",
+     "pl": "Postaw barierę wokół miejsca poniżej.",
+     "ro": "Pune o barieră în jurul zonei de dedesubt."
+    },
+    "forms": [
+     "barrier",
+     "barriers"
+    ]
+   },
+   {
+    "w": "sign",
+    "ipa": "/saɪn/",
+    "cyr": "сайн",
+    "tr": {
+     "en": "to write your name to approve something",
+     "ru": "подписать",
+     "ua": "підписати",
+     "pl": "podpisać",
+     "ro": "a semna"
+    },
+    "ex": "I've signed the permit.",
+    "exTr": {
+     "ru": "Я подписал допуск.",
+     "ua": "Я підписав допуск.",
+     "pl": "Podpisałem zezwolenie.",
+     "ro": "Am semnat permisul."
+    },
+    "forms": [
+     "sign",
+     "signed",
+     "signature"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Let's go through the permit before you start.",
+    "tr": {
+     "ru": "Давайте пройдём по допуску перед началом.",
+     "ua": "Давайте пройдемо допуск перед початком.",
+     "pl": "Przejdźmy przez zezwolenie, zanim zaczniesz.",
+     "ro": "Hai să trecem prin permis înainte să începi."
+    },
+    "note": {
+     "en": "The officer reads the permit with the people who will do the job, not just signs it.",
+     "ru": "Офицер читает допуск вместе с исполнителями, а не просто подписывает.",
+     "ua": "Офіцер читає допуск разом із виконавцями, а не просто підписує.",
+     "pl": "Oficer czyta zezwolenie z wykonawcami, a nie tylko je podpisuje.",
+     "ro": "Ofițerul citește permisul cu cei care fac lucrarea, nu doar îl semnează."
+    }
+   },
+   {
+    "en": "Show me your harness.",
+    "tr": {
+     "ru": "Покажи свою привязь.",
+     "ua": "Покажи свою прив'язь.",
+     "pl": "Pokaż szelki.",
+     "ro": "Arată-mi hamul."
+    }
+   },
+   {
+    "en": "Clip on above your head at all times.",
+    "tr": {
+     "ru": "Всё время пристёгивайся выше головы.",
+     "ua": "Увесь час пристібайся вище голови.",
+     "pl": "Cały czas wpinaj się nad głową.",
+     "ro": "Prinde-te mereu deasupra capului."
+    },
+    "note": {
+     "en": "Clipped above you, a fall is short. Clipped at your feet, you fall twice the length of the lanyard.",
+     "ru": "Пристёгнут выше — падение короткое. У ног — пролетишь две длины стропа.",
+     "ua": "Пристебнутий вище — падіння коротке. Біля ніг — пролетиш дві довжини стропа.",
+     "pl": "Wpięty nad sobą — upadek jest krótki. Przy stopach — spadasz dwie długości linki.",
+     "ro": "Prins deasupra — căderea e scurtă. La picioare — cazi de două ori lungimea lonjei."
+    }
+   },
+   {
+    "en": "Tie your tools to your belt.",
+    "tr": {
+     "ru": "Привяжи инструмент к поясу.",
+     "ua": "Прив'яжи інструмент до пояса.",
+     "pl": "Przywiąż narzędzia do pasa.",
+     "ro": "Leagă sculele de centură."
+    }
+   },
+   {
+    "en": "Nobody walks under the mast.",
+    "tr": {
+     "ru": "Никто не ходит под мачтой.",
+     "ua": "Ніхто не ходить під щоглою.",
+     "pl": "Nikt nie chodzi pod masztem.",
+     "ro": "Nimeni nu trece pe sub catarg."
+    }
+   },
+   {
+    "en": "Stop work and come down.",
+    "tr": {
+     "ru": "Прекратить работу и спуститься.",
+     "ua": "Припинити роботу й спуститися.",
+     "pl": "Przerwij pracę i zejdź.",
+     "ro": "Oprește lucrul și coboară."
+    }
+   },
+   {
+    "en": "Has the tank been ventilated?",
+    "tr": {
+     "ru": "Танк провентилирован?",
+     "ua": "Танк провентильовано?",
+     "pl": "Czy zbiornik był wentylowany?",
+     "ro": "Tancul a fost ventilat?"
+    }
+   },
+   {
+    "en": "Read me the figures at the top, the middle and the bottom.",
+    "tr": {
+     "ru": "Прочитай мне показания вверху, посередине и внизу.",
+     "ua": "Прочитай мені показники вгорі, посередині й унизу.",
+     "pl": "Odczytaj mi wartości na górze, w środku i na dole.",
+     "ro": "Citește-mi valorile sus, la mijloc și jos."
+    },
+    "note": {
+     "en": "Gases lie at different levels: heavy ones at the bottom, light ones at the top.",
+     "ru": "Газы стоят на разных уровнях: тяжёлые внизу, лёгкие вверху.",
+     "ua": "Гази стоять на різних рівнях: важкі внизу, легкі вгорі.",
+     "pl": "Gazy zalegają na różnych poziomach: ciężkie na dole, lekkie na górze.",
+     "ro": "Gazele stau la niveluri diferite: cele grele jos, cele ușoare sus."
+    }
+   },
+   {
+    "en": "You stay at the manhole. You never go in.",
+    "tr": {
+     "ru": "Ты стоишь у лаза. Ты никогда не входишь.",
+     "ua": "Ти стоїш біля лазу. Ти ніколи не заходиш.",
+     "pl": "Stoisz przy włazie. Nigdy nie wchodzisz.",
+     "ro": "Stai la gura de vizitare. Nu intri niciodată."
+    }
+   },
+   {
+    "en": "Report every ten minutes.",
+    "tr": {
+     "ru": "Докладывай каждые десять минут.",
+     "ua": "Доповідай кожні десять хвилин.",
+     "pl": "Melduj co dziesięć minut.",
+     "ro": "Raportează la fiecare zece minute."
+    }
+   },
+   {
+    "en": "If the alarm sounds, come out at once.",
+    "tr": {
+     "ru": "Если сработает сигнализация — сразу выходи.",
+     "ua": "Якщо спрацює сигналізація — одразу виходь.",
+     "pl": "Jeśli zabrzmi alarm, wychodź natychmiast.",
+     "ro": "Dacă sună alarma, ieși imediat."
+    }
+   },
+   {
+    "en": "Call me when you finish, and we'll close the permit together.",
+    "tr": {
+     "ru": "Позвони, когда закончишь, и закроем допуск вместе.",
+     "ua": "Подзвони, коли закінчиш, і закриємо допуск разом.",
+     "pl": "Zadzwoń, jak skończysz, i zamkniemy zezwolenie razem.",
+     "ro": "Sună-mă când termini și închidem permisul împreună."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Permits to work and PPE: how dangerous jobs are controlled",
+    "ru": "Допуски и СИЗ: как контролируют опасные работы",
+    "ua": "Допуски й ЗІЗ: як контролюють небезпечні роботи",
+    "pl": "Zezwolenia na pracę i ŚOI: jak kontroluje się niebezpieczne prace",
+    "ro": "Permisele de lucru și EIP: cum se controlează lucrările periculoase"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "The permit to work",
+      "ru": "Наряд-допуск",
+      "ua": "Наряд-допуск",
+      "pl": "Zezwolenie na pracę",
+      "ro": "Permisul de lucru"
+     },
+     "body": {
+      "en": "The **ISM Code** requires every company to have procedures for dangerous work on board. Most companies use a **permit to work** for jobs such as:\n• **hot work** — welding, cutting, grinding outside the workshop\n• **enclosed space entry**\n• **working aloft** or **over the side**\n• work on electrical equipment, or on machinery and pipes under pressure\n\nA permit says **what** job, **where**, **who**, **for how long**, and **which precautions** are in place. A responsible officer **signs** it after checking those precautions on site. It is valid **only for that job and that time**. When the job is finished — or the conditions change — the permit is **closed**.",
+      "ru": "**Кодекс ISM** требует, чтобы у компании были процедуры для опасных работ на борту. Большинство компаний используют **наряд-допуск** для таких работ:\n• **огневые работы** — сварка, резка, шлифовка вне мастерской\n• **вход в закрытые помещения**\n• **работа на высоте** или **за бортом**\n• работа на электрооборудовании, на механизмах и трубопроводах под давлением\n\nВ допуске написано: **какая** работа, **где**, **кто**, **на какой срок** и **какие меры** приняты. Ответственный офицер **подписывает** его, проверив эти меры на месте. Допуск действует **только для этой работы и на это время**. Когда работа закончена или условия изменились — допуск **закрывают**.",
+      "ua": "**Кодекс ISM** вимагає, щоб компанія мала процедури для небезпечних робіт на борту. Більшість компаній використовують **наряд-допуск** для таких робіт:\n• **вогневі роботи** — зварювання, різання, шліфування поза майстернею\n• **вхід у закриті приміщення**\n• **робота на висоті** чи **за бортом**\n• робота на електрообладнанні, на механізмах і трубопроводах під тиском\n\nУ допуску написано: **яка** робота, **де**, **хто**, **на який строк** і **які заходи** вжито. Відповідальний офіцер **підписує** його, перевіривши ці заходи на місці. Допуск діє **лише для цієї роботи й на цей час**. Коли роботу закінчено чи умови змінилися — допуск **закривають**.",
+      "pl": "**Kodeks ISM** wymaga od armatora procedur dla niebezpiecznych prac na statku. Większość firm stosuje **zezwolenie na pracę** do takich prac jak:\n• **prace gorące** — spawanie, cięcie, szlifowanie poza warsztatem\n• **wejście do przestrzeni zamkniętej**\n• **praca na wysokości** lub **za burtą**\n• praca przy urządzeniach elektrycznych, maszynach i rurociągach pod ciśnieniem\n\nZezwolenie mówi: **jaka** praca, **gdzie**, **kto**, **na jak długo** i **jakie środki** podjęto. Odpowiedzialny oficer je **podpisuje** po sprawdzeniu tych środków na miejscu. Jest ważne **tylko dla tej pracy i tego czasu**. Gdy praca się skończy albo warunki się zmienią — zezwolenie się **zamyka**.",
+      "ro": "**Codul ISM** cere fiecărei companii proceduri pentru lucrările periculoase de la bord. Majoritatea companiilor folosesc un **permis de lucru** pentru lucrări ca:\n• **lucrul la cald** — sudură, tăiere, polizare în afara atelierului\n• **intrarea în spații închise**\n• **lucrul la înălțime** sau **peste bord**\n• lucrul la echipamente electrice, la mașini și tubulaturi sub presiune\n\nPermisul spune **ce** lucrare, **unde**, **cine**, **pentru cât timp** și **ce măsuri** s-au luat. Un ofițer responsabil îl **semnează** după ce verifică măsurile la fața locului. E valabil **doar pentru acea lucrare și acel timp**. Când lucrarea se termină — sau condițiile se schimbă — permisul se **închide**."
+     }
+    },
+    {
+     "h": {
+      "en": "Risk assessment, toolbox talk and stopping the job",
+      "ru": "Оценка риска, инструктаж и право остановить работу",
+      "ua": "Оцінка ризику, інструктаж і право зупинити роботу",
+      "pl": "Ocena ryzyka, odprawa i prawo do przerwania pracy",
+      "ro": "Evaluarea riscului, instructajul și dreptul de a opri lucrul"
+     },
+     "body": {
+      "en": "• A **risk assessment** lists the **hazards** of a job — falling, gas, electricity, heat, moving parts — and the controls for each.\n• A **toolbox talk** goes through it with the whole team on site: the job, the hazards, who does what, and what to do if something goes wrong.\n• If you don't understand your part, **ask** before you start.\n\nMost company safety systems give every crew member the **right to stop a job** that looks unsafe — a rating included. Saying \"Stop, this is not safe\" is never wrong.",
+      "ru": "• В **оценке риска** перечислены **опасности** работы — падение, газ, электричество, жар, движущиеся части — и меры против каждой.\n• На **инструктаже** её проходят со всей бригадой на месте: работа, опасности, кто что делает и что делать, если что-то пойдёт не так.\n• Если не понимаете своей части — **спросите** до начала.\n\nВ большинстве компаний система безопасности даёт каждому члену экипажа **право остановить работу**, которая выглядит опасной, — и рядовому тоже. Сказать «Stop, this is not safe» никогда не ошибка.",
+      "ua": "• В **оцінці ризику** перелічено **небезпеки** роботи — падіння, газ, електрика, жар, рухомі частини — і заходи проти кожної.\n• На **інструктажі** її проходять з усією бригадою на місці: робота, небезпеки, хто що робить і що робити, якщо щось піде не так.\n• Якщо не розумієте своєї частини — **спитайте** до початку.\n\nУ більшості компаній система безпеки дає кожному члену екіпажу **право зупинити роботу**, що виглядає небезпечною, — і рядовому теж. Сказати «Stop, this is not safe» ніколи не помилка.",
+      "pl": "• **Ocena ryzyka** wymienia **zagrożenia** pracy — upadek, gaz, prąd, gorąco, ruchome części — i środki przeciw każdemu.\n• Na **odprawie** omawia się ją z całym zespołem na miejscu: praca, zagrożenia, kto co robi i co robić, gdy coś pójdzie źle.\n• Jeśli nie rozumiesz swojej części — **zapytaj** przed rozpoczęciem.\n\nW większości firm system bezpieczeństwa daje każdemu członkowi załogi **prawo przerwania pracy**, która wygląda niebezpiecznie — także marynarzowi. Powiedzieć „Stop, this is not safe” nigdy nie jest błędem.",
+      "ro": "• **Evaluarea riscului** enumeră **pericolele** lucrării — căderea, gazul, curentul, căldura, piesele în mișcare — și măsurile pentru fiecare.\n• La **instructaj** se parcurge cu toată echipa la fața locului: lucrarea, pericolele, cine ce face și ce faci dacă ceva merge prost.\n• Dacă nu înțelegi partea ta — **întreabă** înainte să începi.\n\nÎn majoritatea companiilor sistemul de siguranță dă fiecărui membru al echipajului **dreptul de a opri o lucrare** care pare nesigură — inclusiv unui marinar. Să spui „Stop, this is not safe” nu e niciodată greșit."
+     },
+     "tip": {
+      "en": "If something changes during the job — the weather, a new person, a new tool — stop and talk again.",
+      "ru": "Если во время работы что-то изменилось — погода, новый человек, новый инструмент — остановитесь и поговорите снова.",
+      "ua": "Якщо під час роботи щось змінилося — погода, нова людина, новий інструмент — зупиніться й поговоріть знову.",
+      "pl": "Jeśli w trakcie pracy coś się zmieni — pogoda, nowa osoba, nowe narzędzie — przerwij i porozmawiajcie ponownie.",
+      "ro": "Dacă în timpul lucrului se schimbă ceva — vremea, un om nou, o sculă nouă — oprește-te și discutați din nou."
+     }
+    },
+    {
+     "h": {
+      "en": "PPE: the last line of defence",
+      "ru": "СИЗ: последняя линия защиты",
+      "ua": "ЗІЗ: остання лінія захисту",
+      "pl": "ŚOI: ostatnia linia obrony",
+      "ro": "EIP: ultima linie de apărare"
+     },
+     "body": {
+      "en": "**PPE** protects you when everything else has failed. The basic set:\n• **hard hat** and **safety shoes** — on deck and in the engine room\n• **gloves** — the right type: leather for ropes and steel, chemical gloves for paint and chemicals\n• **goggles** or a face shield — chipping, grinding, chemicals\n• **ear defenders** — in noisy spaces such as the engine room\n• a **coverall**, and a lifejacket when working over the side\n\nThe **MLC** (Regulation 4.3) makes the shipowner responsible for health and safety protection on board, and the company supplies the PPE. Check it before use and report anything damaged.",
+      "ru": "**СИЗ** защищают, когда всё остальное уже не сработало. Базовый комплект:\n• **каска** и **защитная обувь** — на палубе и в машине\n• **перчатки** — нужного типа: кожаные для тросов и металла, химические для краски и химикатов\n• **очки** или щиток — обивка ржавчины, шлифовка, химикаты\n• **противошумные наушники** — в шумных помещениях, например в машине\n• **комбинезон**, а при работе за бортом — спасательный жилет\n\n**MLC** (правило 4.3) возлагает на судовладельца охрану здоровья и безопасность на борту, и СИЗ выдаёт компания. Проверяйте их перед использованием и сообщайте о повреждениях.",
+      "ua": "**ЗІЗ** захищають, коли все інше вже не спрацювало. Базовий комплект:\n• **каска** й **захисне взуття** — на палубі та в машині\n• **рукавиці** — потрібного типу: шкіряні для тросів і металу, хімічні для фарби й хімікатів\n• **окуляри** чи щиток — обивання іржі, шліфування, хімікати\n• **протишумові навушники** — у шумних приміщеннях, наприклад у машині\n• **комбінезон**, а при роботі за бортом — рятувальний жилет\n\n**MLC** (правило 4.3) покладає на судновласника охорону здоров'я й безпеку на борту, і ЗІЗ видає компанія. Перевіряйте їх перед використанням і повідомляйте про пошкодження.",
+      "pl": "**ŚOI** chronią, gdy wszystko inne zawiodło. Podstawowy zestaw:\n• **kask** i **obuwie ochronne** — na pokładzie i w maszynowni\n• **rękawice** — odpowiedniego typu: skórzane do lin i stali, chemiczne do farb i chemikaliów\n• **gogle** lub przyłbica — skuwanie, szlifowanie, chemikalia\n• **ochronniki słuchu** — w hałaśliwych pomieszczeniach, np. w maszynowni\n• **kombinezon**, a przy pracy za burtą kamizelka ratunkowa\n\n**MLC** (prawidło 4.3) czyni armatora odpowiedzialnym za ochronę zdrowia i bezpieczeństwo na statku, a ŚOI dostarcza firma. Sprawdzaj je przed użyciem i zgłaszaj uszkodzenia.",
+      "ro": "**EIP** te protejează când tot restul a dat greș. Setul de bază:\n• **casca** și **încălțămintea de protecție** — pe punte și în compartimentul mașini\n• **mănuși** — tipul potrivit: de piele pentru parâme și oțel, chimice pentru vopsea și chimicale\n• **ochelari** sau vizieră — ciocănire, polizare, chimicale\n• **antifoane** — în încăperile zgomotoase, cum e compartimentul mașini\n• o **salopetă**, iar la lucrul peste bord o vestă de salvare\n\n**MLC** (regula 4.3) face armatorul responsabil de protecția sănătății și siguranței la bord, iar compania furnizează EIP. Verifică-l înainte de folosire și raportează orice deteriorare."
+     }
+    },
+    {
+     "h": {
+      "en": "Working aloft and over the side",
+      "ru": "Работа на высоте и за бортом",
+      "ua": "Робота на висоті й за бортом",
+      "pl": "Praca na wysokości i za burtą",
+      "ro": "Lucrul la înălțime și peste bord"
+     },
+     "body": {
+      "en": "• A **permit** and a second person who stays below and can call for help.\n• A **safety harness** with the **lanyard** clipped to a strong point **above you**.\n• **Tools tied** to the belt or carried in a bag on a line; a **barrier** around the area below.\n• Not when the ship is rolling or the wind is strong.\n• Near radar scanners and radio aerials, the bridge **switches them off** and puts a notice on them — they can harm the person working there.\n• Over the side: a lifejacket, and a **lifebuoy with a line** ready at the rail.\n\nEach company sets the height from which \"working aloft\" applies; many use 2 metres. Check your ship's procedures.",
+      "ru": "• **Допуск** и второй человек, который остаётся внизу и может позвать на помощь.\n• **Страховочная привязь** со **стропом**, пристёгнутым к прочной точке **выше вас**.\n• **Инструмент привязан** к поясу или поднимается в сумке на конце; внизу — **ограждение**.\n• Не при качке и не при сильном ветре.\n• Возле антенн радаров и радиостанций мостик **выключает их** и вешает табличку — они могут навредить работающему.\n• За бортом: спасательный жилет и **круг с линем** наготове у леера.\n\nС какой высоты работа считается «на высоте», устанавливает компания; часто это 2 метра. Смотрите процедуры своего судна.",
+      "ua": "• **Допуск** і друга людина, яка лишається внизу й може покликати на допомогу.\n• **Страхувальна прив'язь** зі **стропом**, пристебнутим до міцної точки **вище вас**.\n• **Інструмент прив'язаний** до пояса чи піднімається в сумці на кінці; внизу — **огородження**.\n• Не при хитавиці й не при сильному вітрі.\n• Біля антен радарів і радіостанцій місток **вимикає їх** і вішає табличку — вони можуть зашкодити тому, хто працює.\n• За бортом: рятувальний жилет і **круг із линвою** напоготові біля леєра.\n\nЗ якої висоти робота вважається «на висоті», встановлює компанія; часто це 2 метри. Дивіться процедури свого судна.",
+      "pl": "• **Zezwolenie** i druga osoba, która zostaje na dole i może wezwać pomoc.\n• **Szelki bezpieczeństwa** z **linką** wpiętą w mocny punkt **nad tobą**.\n• **Narzędzia przywiązane** do pasa lub podnoszone w torbie na linie; na dole **bariera**.\n• Nie przy kołysaniu ani silnym wietrze.\n• Przy antenach radarów i radiostacji mostek **je wyłącza** i wiesza tabliczkę — mogą zaszkodzić pracującemu.\n• Za burtą: kamizelka ratunkowa i **koło z linką** gotowe przy relingu.\n\nOd jakiej wysokości obowiązuje „praca na wysokości”, ustala armator; często to 2 metry. Sprawdź procedury swojego statku.",
+      "ro": "• Un **permis** și o a doua persoană care rămâne jos și poate chema ajutor.\n• Un **ham de siguranță** cu **lonja** prinsă de un punct solid **deasupra ta**.\n• **Sculele legate** de centură sau urcate într-o geantă pe o saulă; jos, o **barieră**.\n• Nu când nava ruliază sau bate vânt tare.\n• Lângă antenele radarelor și ale stațiilor radio, puntea de comandă **le oprește** și pune un avertisment — pot face rău celui care lucrează.\n• Peste bord: vestă de salvare și un **colac cu saulă** pregătit la parapet.\n\nCompania stabilește de la ce înălțime se aplică „lucrul la înălțime”; multe folosesc 2 metri. Verifică procedurile navei tale."
+     }
+    },
+    {
+     "h": {
+      "en": "Enclosed space entry",
+      "ru": "Вход в закрытое помещение",
+      "ua": "Вхід у закрите приміщення",
+      "pl": "Wejście do przestrzeni zamkniętej",
+      "ro": "Intrarea în spațiul închis"
+     },
+     "body": {
+      "en": "Tanks, void spaces, cargo holds, cofferdams and some store rooms can hold air with too little **oxygen**, or **toxic** or **flammable** gas. People have died going in to help someone who collapsed.\n\nIMO resolution A.1050(27) gives the conditions for entry:\n• **oxygen 21%** by volume — the same as fresh air\n• **flammable gas** below **1%** of the lower flammable limit\n• **toxic gases** below **50%** of their occupational exposure limit\n\nHow it is done:\n• **ventilate** the space, then **test** the air from outside, at the top, middle and bottom\n• an **attendant** stays at the entrance, never goes in, keeps contact and raises the alarm\n• the person inside carries a personal **gas detector**; rescue equipment and **breathing apparatus** are ready at the entrance\n• the air is tested again during the job, and again before anyone re-enters",
+      "ru": "Танки, пустые отсеки, трюмы, коффердамы и некоторые кладовые могут содержать воздух со слишком малым количеством **кислорода** или с **токсичным** либо **горючим** газом. Люди гибли, входя на помощь потерявшему сознание.\n\nРезолюция ИМО A.1050(27) задаёт условия входа:\n• **кислород 21%** по объёму — как в свежем воздухе\n• **горючий газ** — ниже **1%** нижнего предела воспламеняемости\n• **токсичные газы** — ниже **50%** их предельно допустимой концентрации\n\nКак это делается:\n• **провентилировать** помещение, затем **проверить** воздух снаружи — вверху, посередине и внизу\n• **наблюдающий** стоит у входа, никогда не входит, держит связь и поднимает тревогу\n• у входящего — личный **газоанализатор**; спасательное снаряжение и **дыхательные аппараты** готовы у входа\n• воздух проверяют снова во время работы и ещё раз перед повторным входом",
+      "ua": "Танки, порожні відсіки, трюми, кофердами й деякі комори можуть містити повітря із замалою кількістю **кисню** або з **токсичним** чи **горючим** газом. Люди гинули, заходячи на допомогу тому, хто знепритомнів.\n\nРезолюція ІМО A.1050(27) встановлює умови входу:\n• **кисень 21%** за об'ємом — як у свіжому повітрі\n• **горючий газ** — нижче **1%** нижньої межі займистості\n• **токсичні гази** — нижче **50%** їхньої гранично допустимої концентрації\n\nЯк це робиться:\n• **провентилювати** приміщення, потім **перевірити** повітря ззовні — вгорі, посередині й унизу\n• **спостерігач** стоїть біля входу, ніколи не заходить, тримає зв'язок і здіймає тривогу\n• у того, хто входить, — особистий **газоаналізатор**; рятувальне спорядження й **дихальні апарати** готові біля входу\n• повітря перевіряють знову під час роботи й ще раз перед повторним входом",
+      "pl": "Zbiorniki, puste przestrzenie, ładownie, koferdamy i niektóre magazyny mogą mieć powietrze ze zbyt małą ilością **tlenu** albo z gazem **toksycznym** lub **łatwopalnym**. Ludzie ginęli, wchodząc na pomoc temu, kto zemdlał.\n\nRezolucja IMO A.1050(27) podaje warunki wejścia:\n• **tlen 21%** objętościowo — jak w świeżym powietrzu\n• **gaz palny** poniżej **1%** dolnej granicy palności\n• **gazy toksyczne** poniżej **50%** ich najwyższego dopuszczalnego stężenia\n\nJak to się robi:\n• **przewietrzyć** przestrzeń, potem **zbadać** powietrze z zewnątrz — na górze, w środku i na dole\n• **asekurujący** stoi przy wejściu, nigdy nie wchodzi, utrzymuje łączność i podnosi alarm\n• wchodzący ma osobisty **detektor gazów**; sprzęt ratowniczy i **aparaty oddechowe** są gotowe przy wejściu\n• powietrze bada się ponownie w trakcie pracy i jeszcze raz przed ponownym wejściem",
+      "ro": "Tancurile, spațiile goale, magaziile, coferdamurile și unele magazii de materiale pot avea aer cu prea puțin **oxigen** sau cu gaz **toxic** ori **inflamabil**. Oameni au murit intrând să ajute pe cineva care a leșinat.\n\nRezoluția IMO A.1050(27) dă condițiile de intrare:\n• **oxigen 21%** în volum — ca în aerul curat\n• **gaz inflamabil** sub **1%** din limita inferioară de inflamabilitate\n• **gaze toxice** sub **50%** din limita lor de expunere profesională\n\nCum se face:\n• **ventilezi** spațiul, apoi **testezi** aerul din afară — sus, la mijloc și jos\n• un **om de pază** stă la intrare, nu intră niciodată, ține legătura și dă alarma\n• cel care intră are un **detector de gaze** personal; echipamentul de salvare și **aparatele de respirat** sunt pregătite la intrare\n• aerul se testează din nou în timpul lucrului și încă o dată înainte de reintrare"
+     },
+     "tip": {
+      "en": "Never go in to rescue someone without breathing apparatus. Raise the alarm — that is how you help.",
+      "ru": "Никогда не входите спасать без дыхательного аппарата. Поднимите тревогу — так вы помогаете.",
+      "ua": "Ніколи не заходьте рятувати без дихального апарата. Здійміть тривогу — так ви допомагаєте.",
+      "pl": "Nigdy nie wchodź ratować bez aparatu oddechowego. Podnieś alarm — tak pomagasz.",
+      "ro": "Nu intra niciodată să salvezi pe cineva fără aparat de respirat. Dă alarma — așa ajuți."
+     }
+    },
+    {
+     "h": {
+      "en": "Isolation, lock-out and closing the permit",
+      "ru": "Отключение, блокировка и закрытие допуска",
+      "ua": "Відключення, блокування й закриття допуску",
+      "pl": "Odłączenie, blokada i zamknięcie zezwolenia",
+      "ro": "Izolarea, blocarea și închiderea permisului"
+     },
+     "body": {
+      "en": "Before work on machinery, electrics or pipes:\n• **isolate** every energy source — power, pressure, steam, moving parts\n• **lock out** the switch or valve and hang a **tag**: \"Do not operate — men at work\"\n• **test** that it is really dead before you touch it\n\nWhen the job is finished:\n• remove tools and rubbish, and refit guards and covers\n• only the person who put a lock on removes it\n• tell the officer, who checks the site and **closes** the permit. Equipment is not restarted until then.",
+      "ru": "Перед работой на механизмах, электрике или трубах:\n• **отключить** все источники энергии — питание, давление, пар, движущиеся части\n• **заблокировать** выключатель или клапан замком и повесить **табличку**: «Не включать — работают люди»\n• **проверить**, что всё действительно обесточено, прежде чем трогать\n\nКогда работа закончена:\n• убрать инструмент и мусор, поставить на место ограждения и крышки\n• снимает замок только тот, кто его повесил\n• сообщить офицеру — он проверяет место и **закрывает** допуск. До этого оборудование не включают.",
+      "ua": "Перед роботою на механізмах, електриці чи трубах:\n• **відключити** всі джерела енергії — живлення, тиск, пару, рухомі частини\n• **заблокувати** вимикач чи клапан замком і повісити **табличку**: «Не вмикати — працюють люди»\n• **перевірити**, що все справді знеструмлено, перш ніж торкатися\n\nКоли роботу закінчено:\n• прибрати інструмент і сміття, поставити на місце огородження й кришки\n• знімає замок лише той, хто його повісив\n• повідомити офіцеру — він перевіряє місце й **закриває** допуск. До цього обладнання не вмикають.",
+      "pl": "Przed pracą przy maszynach, elektryce czy rurociągach:\n• **odłącz** każde źródło energii — zasilanie, ciśnienie, parę, ruchome części\n• **zablokuj** wyłącznik lub zawór kłódką i powieś **zawieszkę**: „Nie włączać — ludzie pracują”\n• **sprawdź**, że naprawdę nie ma napięcia, zanim dotkniesz\n\nGdy praca się skończy:\n• zabierz narzędzia i śmieci, załóż osłony i pokrywy\n• kłódkę zdejmuje tylko ten, kto ją założył\n• powiedz oficerowi — sprawdza miejsce i **zamyka** zezwolenie. Do tego czasu urządzenia się nie uruchamia.",
+      "ro": "Înainte de lucrul la mașini, instalații electrice sau tubulaturi:\n• **izolează** orice sursă de energie — curent, presiune, abur, piese în mișcare\n• **blochează** întrerupătorul sau valva cu lacăt și pune o **etichetă**: „Nu porniți — oameni la lucru”\n• **verifică** că e într-adevăr fără tensiune înainte să atingi\n\nCând lucrarea s-a terminat:\n• strânge sculele și gunoiul, pune la loc apărătorile și capacele\n• lacătul îl scoate doar cel care l-a pus\n• anunță ofițerul, care verifică locul și **închide** permisul. Până atunci echipamentul nu se pornește."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "A permit for working aloft",
+    "ru": "Допуск на работу на высоте",
+    "ua": "Допуск на роботу на висоті",
+    "pl": "Zezwolenie na pracę na wysokości",
+    "ro": "Permisul de lucru la înălțime"
+   },
+   "scene": {
+    "en": "The Chief Officer goes through the permit with the Bosun and the AB before a job on the foremast.",
+    "ru": "Chief Officer проходит допуск с Bosun и AB перед работой на фок-мачте.",
+    "ua": "Chief Officer проходить допуск із Bosun і AB перед роботою на фок-щоглі.",
+    "pl": "Chief Officer omawia zezwolenie z Bosunem i AB przed pracą na fokmaszcie.",
+    "ro": "Chief Officer parcurge permisul cu Bosun-ul și AB-ul înainte de o lucrare pe catargul trinchet."
+   },
+   "lines": [
+    {
+     "speaker": "Chief Officer",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Bosun, before you send anyone up the foremast, let's go through the permit for working aloft."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Yes, sir. The job is to change the bulb in the masthead light. Ivan goes up, I stay below."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Ivan, show me your harness. Is the lanyard in good condition?"
+    },
+    {
+     "speaker": "Ivan",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Yes, sir. I checked it this morning. No cuts, and the hook closes properly."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Good. Clip on above your head at all times. Tie your tools to your belt, and put a barrier around the area below."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "russian",
+     "gender": "male",
+     "text": "The barrier is ready. Nobody will walk under the mast."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "australian",
+     "gender": "male",
+     "text": "I've asked the bridge to switch off the radar. The officer of the watch has put a notice on it: men working aloft."
+    },
+    {
+     "speaker": "Ivan",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "What about the weather, sir? The wind is getting stronger."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "australian",
+     "gender": "male",
+     "text": "It's fifteen knots now. If the ship starts rolling, or the wind goes above twenty-five knots, stop work and come down."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Understood. We stop if she starts rolling or the wind goes above twenty-five knots."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "australian",
+     "gender": "male",
+     "text": "The permit is valid until eleven hundred, and I've signed it. Call me when you finish, and we'll close it together."
+    },
+    {
+     "speaker": "Ivan",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Hard hat, gloves, harness. Ready to go up, Bosun."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Bosun, прежде чем отправлять кого-то на фок-мачту, пройдём по допуску на работу на высоте.",
+     "ua": "Bosun, перш ніж відправляти когось на фок-щоглу, пройдемо допуск на роботу на висоті.",
+     "pl": "Bosun, zanim kogoś wyślesz na fokmaszt, przejdźmy przez zezwolenie na pracę na wysokości.",
+     "ro": "Bosun, înainte să trimiți pe cineva pe catargul trinchet, să trecem prin permisul de lucru la înălțime."
+    },
+    {
+     "ru": "Да, сэр. Работа — заменить лампу топового огня. Иван поднимается, я остаюсь внизу.",
+     "ua": "Так, сер. Робота — замінити лампу топового вогню. Іван підіймається, я лишаюся внизу.",
+     "pl": "Tak, sir. Praca to wymiana żarówki w świetle masztowym. Ivan wchodzi, ja zostaję na dole.",
+     "ro": "Da, domnule. Lucrarea e schimbarea becului de la lumina de catarg. Ivan urcă, eu rămân jos."
+    },
+    {
+     "ru": "Иван, покажи привязь. Строп в порядке?",
+     "ua": "Іване, покажи прив'язь. Строп у порядку?",
+     "pl": "Ivan, pokaż szelki. Linka jest w dobrym stanie?",
+     "ro": "Ivan, arată-mi hamul. Lonja e în stare bună?"
+    },
+    {
+     "ru": "Да, сэр. Проверил утром. Порезов нет, карабин закрывается нормально.",
+     "ua": "Так, сер. Перевірив уранці. Порізів немає, карабін закривається нормально.",
+     "pl": "Tak, sir. Sprawdziłem rano. Bez przecięć, karabińczyk zamyka się dobrze.",
+     "ro": "Da, domnule. L-am verificat dimineață. Fără tăieturi, carabiniera se închide bine."
+    },
+    {
+     "ru": "Хорошо. Всё время пристёгивайся выше головы. Привяжи инструмент к поясу и поставь ограждение внизу.",
+     "ua": "Добре. Увесь час пристібайся вище голови. Прив'яжи інструмент до пояса й постав огородження внизу.",
+     "pl": "Dobrze. Cały czas wpinaj się nad głową. Przywiąż narzędzia do pasa i postaw barierę na dole.",
+     "ro": "Bine. Prinde-te mereu deasupra capului. Leagă sculele de centură și pune o barieră jos."
+    },
+    {
+     "ru": "Ограждение готово. Под мачтой никто не пройдёт.",
+     "ua": "Огородження готове. Під щоглою ніхто не пройде.",
+     "pl": "Bariera gotowa. Nikt nie przejdzie pod masztem.",
+     "ro": "Bariera e gata. Nimeni nu trece pe sub catarg."
+    },
+    {
+     "ru": "Я попросил мостик выключить радар. Вахтенный офицер повесил на него табличку: люди работают на высоте.",
+     "ua": "Я попросив місток вимкнути радар. Вахтовий офіцер повісив на нього табличку: люди працюють на висоті.",
+     "pl": "Poprosiłem mostek o wyłączenie radaru. Oficer wachtowy powiesił na nim tabliczkę: ludzie pracują na wysokości.",
+     "ro": "Am cerut punții să oprească radarul. Ofițerul de cart a pus pe el un avertisment: oameni la lucru la înălțime."
+    },
+    {
+     "ru": "А погода, сэр? Ветер усиливается.",
+     "ua": "А погода, сер? Вітер посилюється.",
+     "pl": "A pogoda, sir? Wiatr się wzmaga.",
+     "ro": "Și vremea, domnule? Vântul se întețește."
+    },
+    {
+     "ru": "Сейчас пятнадцать узлов. Если начнётся качка или ветер станет больше двадцати пяти узлов — прекращай работу и спускайся.",
+     "ua": "Зараз п'ятнадцять вузлів. Якщо почнеться хитавиця або вітер стане більше двадцяти п'яти вузлів — припиняй роботу й спускайся.",
+     "pl": "Teraz piętnaście węzłów. Jeśli zacznie kołysać albo wiatr przekroczy dwadzieścia pięć węzłów, przerwij pracę i zejdź.",
+     "ro": "Acum sunt cincisprezece noduri. Dacă nava începe să ruleze sau vântul trece de douăzeci și cinci de noduri, oprește lucrul și coboară."
+    },
+    {
+     "ru": "Понял. Прекращаем, если начнётся качка или ветер станет больше двадцати пяти узлов.",
+     "ua": "Зрозумів. Припиняємо, якщо почнеться хитавиця або вітер стане більше двадцяти п'яти вузлів.",
+     "pl": "Zrozumiałem. Przerywamy, jeśli zacznie kołysać albo wiatr przekroczy dwadzieścia pięć węzłów.",
+     "ro": "Am înțeles. Ne oprim dacă începe ruliul sau vântul trece de douăzeci și cinci de noduri."
+    },
+    {
+     "ru": "Допуск действует до одиннадцати ноль-ноль, я его подписал. Позвони, когда закончишь, и закроем его вместе.",
+     "ua": "Допуск діє до одинадцятої нуль-нуль, я його підписав. Подзвони, коли закінчиш, і закриємо його разом.",
+     "pl": "Zezwolenie jest ważne do jedenastej, podpisałem je. Zadzwoń, jak skończysz, i zamkniemy je razem.",
+     "ro": "Permisul e valabil până la ora unsprezece și l-am semnat. Sună-mă când termini și îl închidem împreună."
+    },
+    {
+     "ru": "Каска, перчатки, привязь. Готов подниматься, Bosun.",
+     "ua": "Каска, рукавиці, прив'язь. Готовий підніматися, Bosun.",
+     "pl": "Kask, rękawice, szelki. Gotowy do wejścia, Bosun.",
+     "ro": "Cască, mănuși, ham. Gata de urcare, Bosun."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the job aloft?",
+     "options": [
+      "Painting the mast",
+      "Changing the bulb in the masthead light",
+      "Repairing the radar",
+      "Cleaning the funnel"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Change the bulb in the masthead light.\"",
+      "ru": "«Change the bulb in the masthead light» — заменить лампу топового огня.",
+      "ua": "«Change the bulb in the masthead light» — замінити лампу топового вогню.",
+      "pl": "„Change the bulb in the masthead light” — wymiana żarówki w świetle masztowym.",
+      "ro": "„Change the bulb in the masthead light” — schimbarea becului de catarg."
+     }
+    },
+    {
+     "q": "Where must Ivan clip his lanyard?",
+     "options": [
+      "Above his head",
+      "Nowhere",
+      "At his feet",
+      "On the handrail below"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Clip on above your head at all times.\"",
+      "ru": "«Clip on above your head» — выше головы.",
+      "ua": "«Clip on above your head» — вище голови.",
+      "pl": "„Clip on above your head” — nad głową.",
+      "ro": "„Clip on above your head” — deasupra capului."
+     }
+    },
+    {
+     "q": "Why is the radar switched off?",
+     "options": [
+      "The pilot asked",
+      "To save power",
+      "It is broken",
+      "It can harm a person working near it"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "Radar near a person working aloft is a hazard.",
+      "ru": "Работающий радар опасен для человека рядом с антенной.",
+      "ua": "Радар, що працює, небезпечний для людини біля антени.",
+      "pl": "Działający radar jest groźny dla człowieka przy antenie.",
+      "ro": "Radarul pornit e periculos pentru omul de lângă antenă."
+     }
+    },
+    {
+     "q": "What is the wind speed now?",
+     "options": [
+      "50 knots",
+      "5 knots",
+      "25 knots",
+      "15 knots"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"It's fifteen knots now.\"",
+      "ru": "«Fifteen knots» — пятнадцать узлов.",
+      "ua": "«Fifteen knots» — п'ятнадцять вузлів.",
+      "pl": "„Fifteen knots” — piętnaście węzłów.",
+      "ro": "„Fifteen knots” — cincisprezece noduri."
+     }
+    },
+    {
+     "q": "When must they stop work?",
+     "options": [
+      "If the ship rolls or the wind goes above 25 knots",
+      "At lunch",
+      "When the Bosun is tired",
+      "Never"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Rolling or wind above twenty-five knots.",
+      "ru": "Качка или ветер выше двадцати пяти узлов.",
+      "ua": "Хитавиця або вітер понад двадцять п'ять вузлів.",
+      "pl": "Kołysanie lub wiatr powyżej dwudziestu pięciu węzłów.",
+      "ro": "Ruliu sau vânt peste douăzeci și cinci de noduri."
+     }
+    },
+    {
+     "q": "Until when is the permit valid?",
+     "options": [
+      "11:00",
+      "Until tomorrow",
+      "17:00",
+      "10:00"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Valid until eleven hundred.\"",
+      "ru": "«Until eleven hundred» — до 11:00.",
+      "ua": "«Until eleven hundred» — до 11:00.",
+      "pl": "„Until eleven hundred” — do 11:00.",
+      "ro": "„Until eleven hundred” — până la 11:00."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "Entering a ballast tank",
+    "ru": "Вход в балластный танк",
+    "ua": "Вхід у баластний танк",
+    "pl": "Wejście do zbiornika balastowego",
+    "ro": "Intrarea într-un tanc de balast"
+   },
+   "scene": {
+    "en": "The air in a ballast tank is tested at three levels, the attendant gets his duty, and the Bosun goes in.",
+    "ru": "Воздух в балластном танке проверяют на трёх уровнях, наблюдающий получает свою обязанность, и Bosun входит.",
+    "ua": "Повітря в баластному танку перевіряють на трьох рівнях, спостерігач отримує свій обов'язок, і Bosun заходить.",
+    "pl": "Powietrze w zbiorniku bada się na trzech poziomach, asekurujący dostaje zadanie, a Bosun wchodzi.",
+    "ro": "Aerul din tancul de balast e testat la trei niveluri, omul de la intrare își primește sarcina, iar Bosun-ul intră."
+   },
+   "lines": [
+    {
+     "speaker": "Chief Officer",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Bosun, number three ballast tank has been ventilated since six o'clock. Let's test the air before anyone goes in."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "russian",
+     "gender": "male",
+     "text": "The gas detector was calibrated last week. I'm lowering the hose to the bottom now."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Read me the figures at the top, the middle and the bottom."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Oxygen twenty point nine percent at all levels. Flammable gas zero. Hydrogen sulphide zero. Carbon monoxide zero."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Good, that's safe for entry. Keep the fan running all the time you are inside."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Who is the attendant?"
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Ivan. Ivan, you stay at the manhole. You never go in. If there's a problem, raise the alarm and call the bridge."
+    },
+    {
+     "speaker": "Ivan",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Understood. I stay at the manhole, I never go in, and I call the bridge on the radio."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Bosun, take your personal gas detector and report every ten minutes. The rescue equipment and breathing apparatus are ready at the entrance."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Personal detector on, report every ten minutes. And if the alarm sounds?"
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Then you come out at once. Don't finish the job. We test again before anyone goes back in."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Understood. Entering the tank now. The time is zero eight fifteen."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Bosun, третий балластный танк вентилируется с шести часов. Проверим воздух, прежде чем кто-то войдёт.",
+     "ua": "Bosun, третій баластний танк вентилюється з шостої години. Перевіримо повітря, перш ніж хтось увійде.",
+     "pl": "Bosun, zbiornik balastowy numer trzy jest wentylowany od szóstej. Zbadajmy powietrze, zanim ktoś wejdzie.",
+     "ro": "Bosun, tancul de balast numărul trei e ventilat de la ora șase. Să testăm aerul înainte să intre cineva."
+    },
+    {
+     "ru": "Газоанализатор калибровали на прошлой неделе. Опускаю шланг до дна.",
+     "ua": "Газоаналізатор калібрували минулого тижня. Опускаю шланг до дна.",
+     "pl": "Detektor był kalibrowany w zeszłym tygodniu. Opuszczam wąż na dno.",
+     "ro": "Detectorul a fost calibrat săptămâna trecută. Cobor furtunul până la fund."
+    },
+    {
+     "ru": "Прочитай показания вверху, посередине и внизу.",
+     "ua": "Прочитай показники вгорі, посередині й унизу.",
+     "pl": "Odczytaj wartości na górze, w środku i na dole.",
+     "ro": "Citește-mi valorile sus, la mijloc și jos."
+    },
+    {
+     "ru": "Кислород двадцать и девять десятых процента на всех уровнях. Горючий газ ноль. Сероводород ноль. Угарный газ ноль.",
+     "ua": "Кисень двадцять і дев'ять десятих відсотка на всіх рівнях. Горючий газ нуль. Сірководень нуль. Чадний газ нуль.",
+     "pl": "Tlen dwadzieścia i dziewięć dziesiątych procent na wszystkich poziomach. Gaz palny zero. Siarkowodór zero. Tlenek węgla zero.",
+     "ro": "Oxigen douăzeci virgulă nouă la sută la toate nivelurile. Gaz inflamabil zero. Hidrogen sulfurat zero. Monoxid de carbon zero."
+    },
+    {
+     "ru": "Хорошо, входить можно. Вентилятор не выключать всё время, пока ты внутри.",
+     "ua": "Добре, входити можна. Вентилятор не вимикати весь час, поки ти всередині.",
+     "pl": "Dobrze, można wchodzić. Wentylator ma pracować cały czas, gdy jesteś w środku.",
+     "ro": "Bine, se poate intra. Ventilatorul merge tot timpul cât ești înăuntru."
+    },
+    {
+     "ru": "Кто наблюдающий?",
+     "ua": "Хто спостерігач?",
+     "pl": "Kto asekuruje?",
+     "ro": "Cine stă la intrare?"
+    },
+    {
+     "ru": "Иван. Иван, ты стоишь у лаза. Ты никогда не входишь. Если что-то не так — поднимай тревогу и вызывай мостик.",
+     "ua": "Іван. Іване, ти стоїш біля лазу. Ти ніколи не заходиш. Якщо щось не так — здіймай тривогу й викликай місток.",
+     "pl": "Ivan. Ivan, stoisz przy włazie. Nigdy nie wchodzisz. Jeśli jest problem, podnieś alarm i wezwij mostek.",
+     "ro": "Ivan. Ivan, stai la gura de vizitare. Nu intri niciodată. Dacă e o problemă, dai alarma și chemi puntea."
+    },
+    {
+     "ru": "Понял. Стою у лаза, никогда не вхожу и вызываю мостик по рации.",
+     "ua": "Зрозумів. Стою біля лазу, ніколи не заходжу й викликаю місток по рації.",
+     "pl": "Zrozumiałem. Stoję przy włazie, nigdy nie wchodzę i wzywam mostek przez radio.",
+     "ro": "Am înțeles. Stau la gura de vizitare, nu intru niciodată și chem puntea prin stație."
+    },
+    {
+     "ru": "Bosun, возьми личный газоанализатор и докладывай каждые десять минут. Спасательное снаряжение и дыхательные аппараты готовы у входа.",
+     "ua": "Bosun, візьми особистий газоаналізатор і доповідай кожні десять хвилин. Рятувальне спорядження й дихальні апарати готові біля входу.",
+     "pl": "Bosun, weź osobisty detektor i melduj co dziesięć minut. Sprzęt ratowniczy i aparaty oddechowe są przy wejściu.",
+     "ro": "Bosun, ia detectorul personal și raportează la fiecare zece minute. Echipamentul de salvare și aparatele de respirat sunt la intrare."
+    },
+    {
+     "ru": "Личный газоанализатор включён, доклад каждые десять минут. А если сработает сигнал?",
+     "ua": "Особистий газоаналізатор увімкнено, доповідь кожні десять хвилин. А якщо спрацює сигнал?",
+     "pl": "Detektor osobisty włączony, meldunek co dziesięć minut. A jeśli zabrzmi alarm?",
+     "ro": "Detectorul personal pornit, raport la fiecare zece minute. Și dacă sună alarma?"
+    },
+    {
+     "ru": "Тогда сразу выходишь. Работу не заканчиваешь. Проверим ещё раз, прежде чем кто-то войдёт снова.",
+     "ua": "Тоді одразу виходиш. Роботу не закінчуєш. Перевіримо ще раз, перш ніж хтось увійде знову.",
+     "pl": "Wtedy wychodzisz natychmiast. Nie kończysz pracy. Badamy ponownie, zanim ktoś znowu wejdzie.",
+     "ro": "Atunci ieși imediat. Nu termini lucrarea. Testăm din nou înainte să intre cineva iar."
+    },
+    {
+     "ru": "Понял. Вхожу в танк. Время — ноль восемь пятнадцать.",
+     "ua": "Зрозумів. Заходжу в танк. Час — нуль вісім п'ятнадцять.",
+     "pl": "Zrozumiałem. Wchodzę do zbiornika. Godzina zero osiem piętnaście.",
+     "ro": "Am înțeles. Intru în tanc. Ora e zero opt cincisprezece."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Since when has the tank been ventilated?",
+     "options": [
+      "Since 06:00",
+      "Since yesterday",
+      "It hasn't",
+      "Since 08:15"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Ventilated since six o'clock.\"",
+      "ru": "«Since six o'clock» — с шести часов.",
+      "ua": "«Since six o'clock» — із шостої.",
+      "pl": "„Since six o'clock” — od szóstej.",
+      "ro": "„Since six o'clock” — de la ora șase."
+     }
+    },
+    {
+     "q": "What is the oxygen reading?",
+     "options": [
+      "19.9%",
+      "20.9%",
+      "2.9%",
+      "29%"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Twenty point nine percent\" — like fresh air.",
+      "ru": "«Twenty point nine percent» — как в свежем воздухе.",
+      "ua": "«Twenty point nine percent» — як у свіжому повітрі.",
+      "pl": "„Twenty point nine percent” — jak świeże powietrze.",
+      "ro": "„Twenty point nine percent” — ca aerul curat."
+     }
+    },
+    {
+     "q": "Why do they test at three levels?",
+     "options": [
+      "Gases can lie at different heights",
+      "The detector needs it",
+      "It is faster",
+      "For the log book only"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Heavy gases sink, light ones rise.",
+      "ru": "Тяжёлые газы опускаются, лёгкие поднимаются.",
+      "ua": "Важкі гази опускаються, легкі піднімаються.",
+      "pl": "Ciężkie gazy opadają, lekkie się unoszą.",
+      "ro": "Gazele grele coboară, cele ușoare urcă."
+     }
+    },
+    {
+     "q": "What must the attendant never do?",
+     "options": [
+      "Call the bridge",
+      "Go into the tank",
+      "Raise the alarm",
+      "Stay at the manhole"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"You never go in.\"",
+      "ru": "«You never go in» — никогда не входит.",
+      "ua": "«You never go in» — ніколи не заходить.",
+      "pl": "„You never go in” — nigdy nie wchodzi.",
+      "ro": "„You never go in” — nu intră niciodată."
+     }
+    },
+    {
+     "q": "How often must the Bosun report?",
+     "options": [
+      "Every 30 minutes",
+      "Every 10 minutes",
+      "Every hour",
+      "Only at the end"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Report every ten minutes.\"",
+      "ru": "«Every ten minutes» — каждые десять минут.",
+      "ua": "«Every ten minutes» — кожні десять хвилин.",
+      "pl": "„Every ten minutes” — co dziesięć minut.",
+      "ro": "„Every ten minutes” — la fiecare zece minute."
+     }
+    },
+    {
+     "q": "What happens if the personal detector alarms?",
+     "options": [
+      "He comes out at once without finishing",
+      "He finishes quickly",
+      "He switches it off",
+      "He waits for the attendant"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Come out at once. Don't finish the job.\"",
+      "ru": "«Come out at once» — сразу выйти, не заканчивая.",
+      "ua": "«Come out at once» — одразу вийти, не закінчуючи.",
+      "pl": "„Come out at once” — natychmiast wyjść, bez kończenia.",
+      "ro": "„Come out at once” — iese imediat, fără să termine."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Before, until, when, as soon as, if + present",
+    "ru": "Before, until, when, as soon as, if + настоящее время",
+    "ua": "Before, until, when, as soon as, if + теперішній час",
+    "pl": "Before, until, when, as soon as, if + czas teraźniejszy",
+    "ro": "Before, until, when, as soon as, if + prezentul"
+   },
+   "body": {
+    "en": "Safety talk is full of **before, after, until, when, as soon as** and **if**. After these words English uses the **present** tense, even about the future:\n• Test the air **before** anyone **goes** in. — not \"will go\"\n• Don't open the panel **until** the power **is** isolated.\n• Call me **when** you **finish**.\n• Come out **as soon as** the alarm **sounds**.\n• **If** the wind **goes** above twenty-five knots, stop work.\n\nThe other half of the sentence is an order or **will**: \"If it starts rolling, **we'll stop**.\" ",
+    "ru": "В разговоре о безопасности много слов **before, after, until, when, as soon as** и **if**. После них в английском ставят **настоящее** время, даже о будущем:\n• Test the air **before** anyone **goes** in. — Проверь воздух до того, как кто-то войдёт. Не «will go».\n• Don't open the panel **until** the power **is** isolated. — Не открывай щит, пока питание не отключено.\n• Call me **when** you **finish**. — Позвони, когда закончишь.\n• Come out **as soon as** the alarm **sounds**. — Выходи, как только сработает сигнал.\n• **If** the wind **goes** above twenty-five knots, stop work. — Если ветер больше 25 узлов — прекращай.\n\nВторая половина предложения — команда или **will**: «If it starts rolling, **we'll stop**.» ",
+    "ua": "У розмові про безпеку багато слів **before, after, until, when, as soon as** і **if**. Після них в англійській ставлять **теперішній** час, навіть про майбутнє:\n• Test the air **before** anyone **goes** in. — Перевір повітря до того, як хтось увійде. Не «will go».\n• Don't open the panel **until** the power **is** isolated. — Не відкривай щит, доки живлення не відключено.\n• Call me **when** you **finish**. — Подзвони, коли закінчиш.\n• Come out **as soon as** the alarm **sounds**. — Виходь, щойно спрацює сигнал.\n• **If** the wind **goes** above twenty-five knots, stop work. — Якщо вітер понад 25 вузлів — припиняй.\n\nДруга половина речення — команда або **will**: «If it starts rolling, **we'll stop**.» ",
+    "pl": "W rozmowie o bezpieczeństwie jest wiele słów **before, after, until, when, as soon as** i **if**. Po nich angielski używa czasu **teraźniejszego**, nawet o przyszłości:\n• Test the air **before** anyone **goes** in. — Zbadaj powietrze, zanim ktoś wejdzie. Nie „will go”.\n• Don't open the panel **until** the power **is** isolated. — Nie otwieraj rozdzielnicy, dopóki zasilanie nie jest odłączone.\n• Call me **when** you **finish**. — Zadzwoń, kiedy skończysz.\n• Come out **as soon as** the alarm **sounds**. — Wyjdź, gdy tylko zabrzmi alarm.\n• **If** the wind **goes** above twenty-five knots, stop work. — Jeśli wiatr przekroczy 25 węzłów, przerwij pracę.\n\nDruga połowa zdania to rozkaz albo **will**: „If it starts rolling, **we'll stop**.” ",
+    "ro": "În vorbirea despre siguranță apar des **before, after, until, when, as soon as** și **if**. După ele engleza folosește **prezentul**, chiar despre viitor:\n• Test the air **before** anyone **goes** in. — Testează aerul înainte să intre cineva. Nu „will go”.\n• Don't open the panel **until** the power **is** isolated. — Nu deschide tabloul până nu e izolată alimentarea.\n• Call me **when** you **finish**. — Sună-mă când termini.\n• Come out **as soon as** the alarm **sounds**. — Ieși de îndată ce sună alarma.\n• **If** the wind **goes** above twenty-five knots, stop work. — Dacă vântul trece de 25 de noduri, oprește lucrul.\n\nCealaltă jumătate a propoziției e un ordin sau **will**: „If it starts rolling, **we'll stop**.” "
+   },
+   "examples": [
+    "Test the air before anyone goes in.",
+    "Don't open the panel until the power is isolated.",
+    "Call me when you finish.",
+    "Come out as soon as the alarm sounds.",
+    "If it starts rolling, we'll stop."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Проверь воздух, прежде чем кто-то войдёт.",
+     "ua": "Перевір повітря, перш ніж хтось увійде.",
+     "pl": "Zbadaj powietrze, zanim ktoś wejdzie.",
+     "ro": "Testează aerul înainte să intre cineva."
+    },
+    {
+     "ru": "Не открывай щит, пока питание не отключено.",
+     "ua": "Не відкривай щит, доки живлення не відключено.",
+     "pl": "Nie otwieraj rozdzielnicy, dopóki zasilanie nie jest odłączone.",
+     "ro": "Nu deschide tabloul până nu e izolată alimentarea."
+    },
+    {
+     "ru": "Позвони, когда закончишь.",
+     "ua": "Подзвони, коли закінчиш.",
+     "pl": "Zadzwoń, kiedy skończysz.",
+     "ro": "Sună-mă când termini."
+    },
+    {
+     "ru": "Выходи, как только сработает сигнал.",
+     "ua": "Виходь, щойно спрацює сигнал.",
+     "pl": "Wyjdź, gdy tylko zabrzmi alarm.",
+     "ro": "Ieși de îndată ce sună alarma."
+    },
+    {
+     "ru": "Если начнётся качка, мы прекратим.",
+     "ua": "Якщо почнеться хитавиця, ми припинимо.",
+     "pl": "Jeśli zacznie kołysać, przerwiemy.",
+     "ro": "Dacă începe ruliul, ne oprim."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Reading instruments: percent, point, ppm",
+     "ru": "Показания приборов: проценты, десятые, ppm",
+     "ua": "Показники приладів: відсотки, десяті, ppm",
+     "pl": "Odczyty przyrządów: procenty, części dziesiętne, ppm",
+     "ro": "Citirea instrumentelor: procente, zecimale, ppm"
+    },
+    "body": {
+     "en": "Read figures digit by digit after the point, and always say the unit:\n• 20.9% — \"twenty **point** nine **percent**\"\n• 0% LFL — \"**zero** percent LFL\" (say \"zero\", not \"nothing\")\n• 5 ppm — \"five **parts per million**\", or \"five **p p m**\"\n• 300 bar — \"three hundred **bar**\"\n• 25 kn — \"twenty-five **knots**\"\n\nA decimal **point**, never a comma: 20.9, not 20,9. And name the gas before the figure: \"**Oxygen** twenty point nine percent. **Hydrogen sulphide** zero.\" ",
+     "ru": "После точки читайте цифры по одной и всегда называйте единицу:\n• 20.9% — «twenty **point** nine **percent**»\n• 0% LFL — «**zero** percent LFL» (говорите «zero», а не «nothing»)\n• 5 ppm — «five **parts per million**» или «five **p p m**»\n• 300 bar — «three hundred **bar**»\n• 25 kn — «twenty-five **knots**»\n\nДесятичная **точка**, не запятая: 20.9, а не 20,9. И называйте газ до цифры: «**Oxygen** twenty point nine percent. **Hydrogen sulphide** zero.» ",
+     "ua": "Після крапки читайте цифри по одній і завжди називайте одиницю:\n• 20.9% — «twenty **point** nine **percent**»\n• 0% LFL — «**zero** percent LFL» (кажіть «zero», а не «nothing»)\n• 5 ppm — «five **parts per million**» або «five **p p m**»\n• 300 bar — «three hundred **bar**»\n• 25 kn — «twenty-five **knots**»\n\nДесяткова **крапка**, не кома: 20.9, а не 20,9. І називайте газ перед цифрою: «**Oxygen** twenty point nine percent. **Hydrogen sulphide** zero.» ",
+     "pl": "Po kropce czytaj cyfry pojedynczo i zawsze podawaj jednostkę:\n• 20.9% — „twenty **point** nine **percent**”\n• 0% LFL — „**zero** percent LFL” (mów „zero”, nie „nothing”)\n• 5 ppm — „five **parts per million**” albo „five **p p m**”\n• 300 bar — „three hundred **bar**”\n• 25 kn — „twenty-five **knots**”\n\nKropka dziesiętna, nie przecinek: 20.9, a nie 20,9. I nazwij gaz przed liczbą: „**Oxygen** twenty point nine percent. **Hydrogen sulphide** zero.” ",
+     "ro": "După punct citește cifrele pe rând și spune mereu unitatea:\n• 20.9% — „twenty **point** nine **percent**”\n• 0% LFL — „**zero** percent LFL” (spune „zero”, nu „nothing”)\n• 5 ppm — „five **parts per million**” sau „five **p p m**”\n• 300 bar — „three hundred **bar**”\n• 25 kn — „twenty-five **knots**”\n\n**Punct** zecimal, nu virgulă: 20.9, nu 20,9. Și numește gazul înaintea cifrei: „**Oxygen** twenty point nine percent. **Hydrogen sulphide** zero.” "
+    },
+    "examples": [
+     "Oxygen twenty point nine percent.",
+     "Flammable gas zero percent LFL.",
+     "Carbon monoxide five parts per million.",
+     "Three hundred bar on both sets.",
+     "The wind is twenty-five knots."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Кислород двадцать и девять десятых процента.",
+      "ua": "Кисень двадцять і дев'ять десятих відсотка.",
+      "pl": "Tlen dwadzieścia i dziewięć dziesiątych procent.",
+      "ro": "Oxigen douăzeci virgulă nouă la sută."
+     },
+     {
+      "ru": "Горючий газ ноль процентов НПВ.",
+      "ua": "Горючий газ нуль відсотків НМЗ.",
+      "pl": "Gaz palny zero procent DGW.",
+      "ro": "Gaz inflamabil zero la sută LII."
+     },
+     {
+      "ru": "Угарный газ — пять частей на миллион.",
+      "ua": "Чадний газ — п'ять частин на мільйон.",
+      "pl": "Tlenek węgla pięć części na milion.",
+      "ro": "Monoxid de carbon cinci părți pe milion."
+     },
+     {
+      "ru": "Триста бар в обоих аппаратах.",
+      "ua": "Триста бар в обох апаратах.",
+      "pl": "Trzysta barów w obu aparatach.",
+      "ro": "Trei sute de bari la ambele aparate."
+     },
+     {
+      "ru": "Ветер двадцать пять узлов.",
+      "ua": "Вітер двадцять п'ять вузлів.",
+      "pl": "Wiatr dwadzieścia pięć węzłów.",
+      "ro": "Vântul e de douăzeci și cinci de noduri."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "goggles",
+    "options": [
+     "giggles",
+     "goggles",
+     "google",
+     "gobbles"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "lanyard",
+    "options": [
+     "vineyard",
+     "landward",
+     "lanyard",
+     "lonely"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Oxygen twenty point nine percent.",
+    "options": [
+     "29%",
+     "19.9%",
+     "2.9%",
+     "20.9%"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Twenty point nine — 20.9.",
+     "ru": "Twenty point nine — 20,9.",
+     "ua": "Twenty point nine — 20,9.",
+     "pl": "Twenty point nine — 20,9.",
+     "ro": "Twenty point nine — 20,9."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Report every ten minutes.",
+    "options": [
+     "every 30 minutes",
+     "every 10 hours",
+     "every 2 minutes",
+     "every 10 minutes"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "hard hat",
+      "tr": {
+       "en": "a safety helmet",
+       "ru": "защитная каска",
+       "ua": "захисна каска",
+       "pl": "kask ochronny",
+       "ro": "cască de protecție"
+      }
+     },
+     {
+      "en": "safety shoes",
+      "tr": {
+       "en": "shoes or boots with steel toes",
+       "ru": "защитная обувь",
+       "ua": "захисне взуття",
+       "pl": "obuwie ochronne",
+       "ro": "încălțăminte de protecție"
+      }
+     },
+     {
+      "en": "gloves",
+      "tr": {
+       "en": "they protect your hands",
+       "ru": "перчатки",
+       "ua": "рукавиці",
+       "pl": "rękawice",
+       "ro": "mănuși"
+      }
+     },
+     {
+      "en": "goggles",
+      "tr": {
+       "en": "tight glasses that protect your eyes",
+       "ru": "защитные очки",
+       "ua": "захисні окуляри",
+       "pl": "gogle ochronne",
+       "ro": "ochelari de protecție"
+      }
+     },
+     {
+      "en": "ear defenders",
+      "tr": {
+       "en": "they protect your hearing from noise",
+       "ru": "противошумные наушники",
+       "ua": "протишумові навушники",
+       "pl": "ochronniki słuchu",
+       "ro": "antifoane"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "oxygen",
+      "tr": {
+       "en": "the gas we need to breathe; about 21% of air",
+       "ru": "кислород",
+       "ua": "кисень",
+       "pl": "tlen",
+       "ro": "oxigen"
+      }
+     },
+     {
+      "en": "toxic",
+      "tr": {
+       "en": "poisonous",
+       "ru": "токсичный, ядовитый",
+       "ua": "токсичний, отруйний",
+       "pl": "toksyczny",
+       "ro": "toxic"
+      }
+     },
+     {
+      "en": "flammable",
+      "tr": {
+       "en": "easily catches fire",
+       "ru": "легковоспламеняющийся",
+       "ua": "легкозаймистий",
+       "pl": "łatwopalny",
+       "ro": "inflamabil"
+      }
+     },
+     {
+      "en": "attendant",
+      "tr": {
+       "en": "the person who stays at the entrance and watches",
+       "ru": "наблюдающий (у входа)",
+       "ua": "спостерігач (біля входу)",
+       "pl": "asekurujący (przy wejściu)",
+       "ro": "om de pază la intrare"
+      }
+     },
+     {
+      "en": "gas detector",
+      "tr": {
+       "en": "an instrument that measures oxygen and gases",
+       "ru": "газоанализатор",
+       "ua": "газоаналізатор",
+       "pl": "detektor gazów",
+       "ro": "detector de gaze"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "harness",
+    "answer": "harness"
+   },
+   {
+    "type": "type",
+    "say": "Clip on above your head.",
+    "answer": "clip on above your head"
+   },
+   {
+    "type": "type",
+    "say": "Stop work and come down.",
+    "answer": "stop work and come down"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask whether the tank has been ventilated",
+     "ru": "Спросите, провентилирован ли танк",
+     "ua": "Спитайте, чи провентильовано танк",
+     "pl": "Zapytaj, czy zbiornik był wentylowany",
+     "ro": "Întreabă dacă tancul a fost ventilat"
+    },
+    "options": [
+     "Tank has air yes?",
+     "Has the tank been ventilated?",
+     "Did you air?",
+     "Is tank wind?"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Has + been + past participle: done before now.",
+     "ru": "Has + been + третья форма — сделано к этому моменту.",
+     "ua": "Has + been + третя форма — зроблено до цього моменту.",
+     "pl": "Has + been + trzecia forma — zrobione do teraz.",
+     "ro": "Has + been + participiul — făcut până acum."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell the attendant his duty",
+     "ru": "Объясните наблюдающему его обязанность",
+     "ua": "Поясніть спостерігачу його обов'язок",
+     "pl": "Wyjaśnij asekurującemu jego obowiązek",
+     "ro": "Explică-i omului de la intrare sarcina lui"
+    },
+    "options": [
+     "Wait in the mess room.",
+     "You stay at the manhole. You never go in.",
+     "Help him inside if needed.",
+     "Go in if he is quiet."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The attendant never enters: he raises the alarm.",
+     "ru": "Наблюдающий не входит — он поднимает тревогу.",
+     "ua": "Спостерігач не заходить — він здіймає тривогу.",
+     "pl": "Asekurujący nie wchodzi — podnosi alarm.",
+     "ro": "Omul de la intrare nu intră — dă alarma."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Stop an unsafe job",
+     "ru": "Остановите опасную работу",
+     "ua": "Зупиніть небезпечну роботу",
+     "pl": "Przerwij niebezpieczną pracę",
+     "ro": "Oprește o lucrare nesigură"
+    },
+    "options": [
+     "Maybe finish later?",
+     "Stop. This is not safe.",
+     "I think it's OK.",
+     "Not my business."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Anyone may stop a job that looks unsafe.",
+     "ru": "Любой может остановить опасную работу.",
+     "ua": "Будь-хто може зупинити небезпечну роботу.",
+     "pl": "Każdy może przerwać niebezpieczną pracę.",
+     "ro": "Oricine poate opri o lucrare nesigură."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Test the air before anyone ___ in.",
+    "options": [
+     "goes",
+     "will go",
+     "went",
+     "going"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "After before: present tense.",
+     "ru": "После before — настоящее время.",
+     "ua": "Після before — теперішній час.",
+     "pl": "Po before — czas teraźniejszy.",
+     "ro": "După before — prezentul."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Call me when you ___.",
+    "options": [
+     "finish",
+     "finished",
+     "will finish",
+     "finishing"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "After when (future): present.",
+     "ru": "После when о будущем — настоящее.",
+     "ua": "Після when про майбутнє — теперішній.",
+     "pl": "Po when o przyszłości — teraźniejszy.",
+     "ro": "După when despre viitor — prezentul."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Don't open the panel ___ the power is isolated.",
+    "options": [
+     "until",
+     "while it",
+     "during",
+     "since"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Until = up to the moment when.",
+     "ru": "Until — до того момента, когда.",
+     "ua": "Until — до того моменту, коли.",
+     "pl": "Until — dopóki nie.",
+     "ro": "Until — până când."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Oxygen twenty ___ nine percent.",
+    "options": [
+     "comma",
+     "and",
+     "dot and",
+     "point"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Decimal point: say \"point\".",
+     "ru": "Десятичная точка: «point».",
+     "ua": "Десяткова крапка: «point».",
+     "pl": "Kropka dziesiętna: „point”.",
+     "ro": "Punct zecimal: „point”."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Clip the lanyard ___ your head.",
+    "options": [
+     "below",
+     "under",
+     "behind",
+     "above"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Above you: the fall is shorter.",
+     "ru": "Выше вас — падение короче.",
+     "ua": "Вище вас — падіння коротше.",
+     "pl": "Nad tobą — upadek krótszy.",
+     "ro": "Deasupra ta — căderea e mai scurtă."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "your tools",
+     "to",
+     "tie",
+     "your belt"
+    ],
+    "answer": "tie your tools to your belt",
+    "hint": {
+     "en": "Tie your tools to your belt.",
+     "ru": "Привяжи инструмент к поясу.",
+     "ua": "Прив'яжи інструмент до пояса.",
+     "pl": "Przywiąż narzędzia do pasa.",
+     "ro": "Leagă sculele de centură."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "come out",
+     "the alarm",
+     "as soon as",
+     "sounds"
+    ],
+    "answer": "come out as soon as the alarm sounds",
+    "hint": {
+     "en": "Come out as soon as the alarm sounds.",
+     "ru": "Выходи, как только сработает сигнал.",
+     "ua": "Виходь, щойно спрацює сигнал.",
+     "pl": "Wyjdź, gdy tylko zabrzmi alarm.",
+     "ro": "Ieși de îndată ce sună alarma."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "has been",
+     "the tank",
+     "ventilated",
+     "since six"
+    ],
+    "answer": "the tank has been ventilated since six",
+    "hint": {
+     "en": "The tank has been ventilated since six.",
+     "ru": "Танк вентилируют с шести.",
+     "ua": "Танк вентилюють із шостої.",
+     "pl": "Zbiornik jest wentylowany od szóstej.",
+     "ro": "Tancul e ventilat de la șase."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Which IMO Code requires companies to have procedures for dangerous work on board?",
+    "options": [
+     "The IMDG Code",
+     "The Grain Code",
+     "The ISM Code",
+     "The LSA Code"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "The ISM Code: procedures for key shipboard operations.",
+     "ru": "Кодекс ISM: процедуры для ключевых судовых операций.",
+     "ua": "Кодекс ISM: процедури для ключових суднових операцій.",
+     "pl": "Kodeks ISM: procedury dla kluczowych operacji.",
+     "ro": "Codul ISM: proceduri pentru operațiunile-cheie."
+    }
+   },
+   {
+    "q": "A permit to work is valid:",
+    "options": [
+     "only for that job and the time written on it",
+     "for the whole contract",
+     "until the next port",
+     "for any job that day"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "One job, one time window.",
+     "ru": "Одна работа, одно время.",
+     "ua": "Одна робота, один час.",
+     "pl": "Jedna praca, jeden czas.",
+     "ro": "O lucrare, un interval."
+    }
+   },
+   {
+    "q": "Under IMO resolution A.1050(27), the oxygen level for entry is:",
+    "options": [
+     "5%",
+     "21% by volume",
+     "15%",
+     "50%"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "21% — the same as fresh air.",
+     "ru": "21% — как в свежем воздухе.",
+     "ua": "21% — як у свіжому повітрі.",
+     "pl": "21% — jak świeże powietrze.",
+     "ro": "21% — ca aerul curat."
+    }
+   },
+   {
+    "q": "Flammable gas must be below ___ of the lower flammable limit.",
+    "options": [
+     "10%",
+     "1%",
+     "100%",
+     "50%"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A.1050(27): below 1% LFL.",
+     "ru": "A.1050(27): ниже 1% НПВ.",
+     "ua": "A.1050(27): нижче 1% НМЗ.",
+     "pl": "A.1050(27): poniżej 1% DGW.",
+     "ro": "A.1050(27): sub 1% LII."
+    }
+   },
+   {
+    "q": "The attendant at a tank entrance:",
+    "options": [
+     "leaves when the job starts",
+     "does the work",
+     "never enters, keeps contact and raises the alarm",
+     "goes in to help"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "The attendant stays outside.",
+     "ru": "Наблюдающий остаётся снаружи.",
+     "ua": "Спостерігач лишається зовні.",
+     "pl": "Asekurujący zostaje na zewnątrz.",
+     "ro": "Omul de la intrare rămâne afară."
+    }
+   },
+   {
+    "q": "Someone collapses inside a tank. You:",
+    "options": [
+     "go for lunch",
+     "go in at once to pull him out",
+     "close the manhole",
+     "raise the alarm and wait for a team with breathing apparatus"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Rescuers without BA often die too.",
+     "ru": "Спасатели без аппаратов часто гибнут сами.",
+     "ua": "Рятувальники без апаратів часто гинуть самі.",
+     "pl": "Ratownicy bez aparatów często sami giną.",
+     "ro": "Salvatorii fără aparate mor deseori și ei."
+    }
+   },
+   {
+    "q": "Where do you clip the lanyard of your harness?",
+    "options": [
+     "To a strong point above you",
+     "To a loose rope",
+     "To the ladder rung below you",
+     "To your boot"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Above you: the shortest fall.",
+     "ru": "Выше вас — самое короткое падение.",
+     "ua": "Вище вас — найкоротше падіння.",
+     "pl": "Nad tobą — najkrótszy upadek.",
+     "ro": "Deasupra ta — cea mai scurtă cădere."
+    }
+   },
+   {
+    "q": "Before work near a radar scanner, the bridge:",
+    "options": [
+     "calls the agent",
+     "does nothing",
+     "turns it to full power",
+     "switches the radar off and puts a notice on it"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "A radar transmitting near a person is a hazard.",
+     "ru": "Работающий радар рядом с человеком опасен.",
+     "ua": "Радар, що працює поруч із людиною, небезпечний.",
+     "pl": "Działający radar przy człowieku jest groźny.",
+     "ro": "Radarul pornit lângă om e periculos."
+    }
+   },
+   {
+    "q": "Under the MLC, who supplies PPE?",
+    "options": [
+     "The seafarer",
+     "The company",
+     "The port",
+     "The crewing agent, for a fee"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "MLC Regulation 4.3: the shipowner protects health and safety.",
+     "ru": "MLC, правило 4.3: охрану здоровья обеспечивает судовладелец.",
+     "ua": "MLC, правило 4.3: охорону здоров'я забезпечує судновласник.",
+     "pl": "MLC, prawidło 4.3: ochronę zdrowia zapewnia armator.",
+     "ro": "MLC, regula 4.3: armatorul asigură protecția sănătății."
+    }
+   },
+   {
+    "q": "Who removes a lock from an isolated switch?",
+    "options": [
+     "Anyone who needs the machine",
+     "The agent",
+     "The cook",
+     "The person who put it on"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Only the person who put the lock on.",
+     "ru": "Только тот, кто повесил замок.",
+     "ua": "Лише той, хто повісив замок.",
+     "pl": "Tylko ten, kto założył kłódkę.",
+     "ro": "Doar cel care a pus lacătul."
+    }
+   },
+   {
+    "q": "Which PPE protects your hearing?",
+    "options": [
+     "Ear defenders",
+     "A hard hat",
+     "Gloves",
+     "Goggles"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Ear defenders.",
+     "ru": "Противошумные наушники.",
+     "ua": "Протишумові навушники.",
+     "pl": "Ochronniki słuchu.",
+     "ro": "Antifoanele."
+    }
+   },
+   {
+    "q": "Test the air before anyone ___ in.",
+    "options": [
+     "will go",
+     "goes",
+     "is going to go",
+     "gone"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Present after before.",
+     "ru": "Настоящее после before.",
+     "ua": "Теперішній після before.",
+     "pl": "Teraźniejszy po before.",
+     "ro": "Prezentul după before."
+    }
+   },
+   {
+    "q": "How do you say 20.9%?",
+    "options": [
+     "two zero nine percent",
+     "twenty and nine",
+     "twenty point nine percent",
+     "twenty comma nine percent"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Point, then digits one by one.",
+     "ru": "Point, затем цифры по одной.",
+     "ua": "Point, потім цифри по одній.",
+     "pl": "Point, potem cyfry pojedynczo.",
+     "ro": "Point, apoi cifrele pe rând."
+    }
+   },
+   {
+    "q": "Can a rating stop a job that looks unsafe?",
+    "options": [
+     "Yes — most company safety systems give everyone that right",
+     "Only with written permission",
+     "Only in port",
+     "No, only the Master"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Stopping an unsafe job is never wrong.",
+     "ru": "Остановить опасную работу никогда не ошибка.",
+     "ua": "Зупинити небезпечну роботу ніколи не помилка.",
+     "pl": "Przerwanie niebezpiecznej pracy nigdy nie jest błędem.",
+     "ro": "Să oprești o lucrare nesigură nu e niciodată greșit."
+    }
+   },
+   {
+    "q": "When is the permit closed?",
+    "options": [
+     "At the end of the contract",
+     "When the job is finished or conditions change",
+     "Before the job starts",
+     "Never"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Finished or changed: close it.",
+     "ru": "Закончено или изменилось — закрыть.",
+     "ua": "Закінчено чи змінилося — закрити.",
+     "pl": "Zakończone lub zmienione — zamknąć.",
+     "ro": "Terminat sau schimbat — se închide."
+    }
+   }
+  ]
+ }
+}

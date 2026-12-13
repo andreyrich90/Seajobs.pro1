@@ -1,0 +1,2212 @@
+{
+ "slug": "drills",
+ "module": 13,
+ "position": 1,
+ "free": false,
+ "track": "common",
+ "audience": "all",
+ "title": {
+  "en": "Fire, abandon ship and man overboard drills",
+  "ru": "Учения: пожар, оставление судна, человек за бортом",
+  "ua": "Навчання: пожежа, залишення судна, людина за бортом",
+  "pl": "Ćwiczenia: pożar, opuszczenie statku, człowiek za burtą",
+  "ro": "Exerciții: incendiu, abandonarea navei, om la apă"
+ },
+ "summary": {
+  "en": "A fire drill and a man-overboard drill: what SOLAS requires, the alarm signals, the fire party, the Williamson turn, abandon ship and the debriefing.",
+  "ru": "Пожарное учение и учение «человек за бортом»: что требует СОЛАС, сигналы тревог, пожарная партия, поворот Вильямсона, оставление судна и разбор.",
+  "ua": "Пожежне навчання й навчання «людина за бортом»: що вимагає СОЛАС, сигнали тривог, пожежна партія, поворот Вільямсона, залишення судна й розбір.",
+  "pl": "Ćwiczenie przeciwpożarowe i „człowiek za burtą”: wymagania SOLAS, sygnały alarmowe, grupa przeciwpożarowa, zwrot Williamsona, opuszczanie statku i omówienie.",
+  "ro": "Exercițiul de incendiu și cel de om la apă: ce cere SOLAS, semnalele de alarmă, echipa de incendiu, întoarcerea Williamson, abandonarea navei și analiza."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for drills: fire party, breathing apparatus, boundary cooling, lifeboat, davit, man overboard, Williamson turn…",
+    "know what SOLAS requires for drills, the alarm signals, the fire drill, man overboard, abandon ship and the debriefing",
+    "follow a fire drill and a man-overboard drill by ear",
+    "give short orders and repeat them back, and say exactly where something is on board"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз для учений: fire party, breathing apparatus, boundary cooling, lifeboat, davit, man overboard, Williamson turn…",
+    "узнаете, что СОЛАС требует от учений, сигналы тревог, пожарное учение, «человек за бортом», оставление судна и разбор",
+    "поймёте на слух пожарное учение и учение «человек за бортом»",
+    "научитесь давать короткие команды и повторять их, и точно говорить, где что-то на судне"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз для навчань: fire party, breathing apparatus, boundary cooling, lifeboat, davit, man overboard, Williamson turn…",
+    "дізнаєтеся, що СОЛАС вимагає від навчань, сигнали тривог, пожежне навчання, «людина за бортом», залишення судна й розбір",
+    "зрозумієте на слух пожежне навчання й навчання «людина за бортом»",
+    "навчитеся давати короткі команди й повторювати їх, і точно казати, де щось на судні"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów do ćwiczeń: fire party, breathing apparatus, boundary cooling, lifeboat, davit, man overboard, Williamson turn…",
+    "dowiesz się, czego SOLAS wymaga od ćwiczeń, poznasz sygnały alarmowe, ćwiczenie przeciwpożarowe, „człowiek za burtą”, opuszczanie statku i omówienie",
+    "zrozumiesz ze słuchu ćwiczenie przeciwpożarowe i „człowiek za burtą”",
+    "nauczysz się wydawać krótkie komendy i je powtarzać oraz dokładnie mówić, gdzie coś jest na statku"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii pentru exerciții: fire party, breathing apparatus, boundary cooling, lifeboat, davit, man overboard, Williamson turn…",
+    "aflați ce cere SOLAS pentru exerciții, semnalele de alarmă, exercițiul de incendiu, om la apă, abandonarea navei și analiza",
+    "înțelegeți după ureche un exercițiu de incendiu și unul de om la apă",
+    "dați ordine scurte și le repetați, și spuneți exact unde e ceva la bord"
+   ]
+  },
+  "words": [
+   {
+    "w": "drill",
+    "ipa": "/drɪl/",
+    "cyr": "дрил",
+    "tr": {
+     "en": "practice of an emergency on board",
+     "ru": "учение (учебная тревога)",
+     "ua": "навчання (навчальна тривога)",
+     "pl": "ćwiczenie (alarm ćwiczebny)",
+     "ro": "exercițiu (alarmă de exercițiu)"
+    },
+    "ex": "This is a drill. Fire in the paint store.",
+    "exTr": {
+     "ru": "Это учение. Пожар в малярной.",
+     "ua": "Це навчання. Пожежа в малярній.",
+     "pl": "To jest ćwiczenie. Pożar w magazynie farb.",
+     "ro": "Acesta este un exercițiu. Incendiu în magazia de vopsea."
+    },
+    "forms": [
+     "drill",
+     "drills"
+    ]
+   },
+   {
+    "w": "general emergency alarm",
+    "ipa": "/ˈdʒenrəl ɪˈmɜːdʒənsi əˈlɑːm/",
+    "cyr": "дже́нрэл имё́:джэнси эла́:м",
+    "tr": {
+     "en": "seven or more short blasts and one long blast",
+     "ru": "общесудовая тревога",
+     "ua": "загальносуднова тривога",
+     "pl": "alarm ogólny",
+     "ro": "alarma generală de urgență"
+    },
+    "ex": "The general emergency alarm is seven short blasts and one long blast.",
+    "exTr": {
+     "ru": "Общесудовая тревога — семь коротких и один длинный сигнал.",
+     "ua": "Загальносуднова тривога — сім коротких і один довгий сигнал.",
+     "pl": "Alarm ogólny to siedem krótkich i jeden długi sygnał.",
+     "ro": "Alarma generală e șapte semnale scurte și unul lung."
+    },
+    "forms": [
+     "general",
+     "alarm",
+     "alarms"
+    ]
+   },
+   {
+    "w": "fire party",
+    "ipa": "/ˈfaɪə ˌpɑːti/",
+    "cyr": "фа́йэ па:ти",
+    "tr": {
+     "en": "the team that fights the fire",
+     "ru": "пожарная партия (аварийная группа)",
+     "ua": "пожежна партія (аварійна група)",
+     "pl": "grupa przeciwpożarowa",
+     "ro": "echipa de incendiu"
+    },
+    "ex": "The fire party is mustering on the main deck.",
+    "exTr": {
+     "ru": "Пожарная партия собирается на главной палубе.",
+     "ua": "Пожежна партія збирається на головній палубі.",
+     "pl": "Grupa przeciwpożarowa zbiera się na pokładzie głównym.",
+     "ro": "Echipa de incendiu se adună pe puntea principală."
+    },
+    "forms": [
+     "party"
+    ]
+   },
+   {
+    "w": "breathing apparatus",
+    "ipa": "/ˈbriːðɪŋ æpəˈreɪtəs/",
+    "cyr": "бри́:зин эпэрэ́йтэс",
+    "tr": {
+     "en": "a mask with an air cylinder; BA for short",
+     "ru": "дыхательный аппарат (ДАСВ)",
+     "ua": "дихальний апарат",
+     "pl": "aparat oddechowy",
+     "ro": "aparat de respirat"
+    },
+    "ex": "Two men in breathing apparatus are ready to enter.",
+    "exTr": {
+     "ru": "Двое в дыхательных аппаратах готовы войти.",
+     "ua": "Двоє в дихальних апаратах готові увійти.",
+     "pl": "Dwóch ludzi w aparatach oddechowych jest gotowych do wejścia.",
+     "ro": "Doi oameni cu aparate de respirat sunt gata să intre."
+    },
+    "forms": [
+     "apparatus",
+     "ba"
+    ]
+   },
+   {
+    "w": "fire hose",
+    "ipa": "/ˈfaɪə həʊz/",
+    "cyr": "фа́йэ хоуз",
+    "tr": {
+     "en": "the long pipe for water from the fire main",
+     "ru": "пожарный рукав (шланг)",
+     "ua": "пожежний рукав",
+     "pl": "wąż pożarniczy",
+     "ro": "furtun de incendiu"
+    },
+    "ex": "Run out the fire hose and charge it.",
+    "exTr": {
+     "ru": "Раскатайте пожарный рукав и дайте воду.",
+     "ua": "Розкатайте пожежний рукав і дайте воду.",
+     "pl": "Rozwiń wąż pożarniczy i podaj wodę.",
+     "ro": "Desfășoară furtunul de incendiu și dă apă."
+    },
+    "forms": [
+     "hose",
+     "hoses"
+    ]
+   },
+   {
+    "w": "nozzle",
+    "ipa": "/ˈnɒzl/",
+    "cyr": "нозл",
+    "tr": {
+     "en": "the end of the hose that makes a jet or spray",
+     "ru": "ствол (насадка) пожарного рукава",
+     "ua": "ствол (насадка) пожежного рукава",
+     "pl": "prądownica",
+     "ro": "țeava de refulare (ajutajul)"
+    },
+    "ex": "Set the nozzle to spray.",
+    "exTr": {
+     "ru": "Поставь ствол на распыл.",
+     "ua": "Постав ствол на розпил.",
+     "pl": "Ustaw prądownicę na prąd rozproszony.",
+     "ro": "Pune țeava pe pulverizare."
+    },
+    "forms": [
+     "nozzle",
+     "nozzles"
+    ]
+   },
+   {
+    "w": "extinguisher",
+    "ipa": "/ɪkˈstɪŋɡwɪʃə/",
+    "cyr": "икстин́гвишэ",
+    "tr": {
+     "en": "a portable bottle to put out a small fire",
+     "ru": "огнетушитель",
+     "ua": "вогнегасник",
+     "pl": "gaśnica",
+     "ro": "stingător"
+    },
+    "ex": "Use the CO2 extinguisher on an electrical fire.",
+    "exTr": {
+     "ru": "На электропожаре используй углекислотный огнетушитель.",
+     "ua": "На електропожежі використовуй вуглекислотний вогнегасник.",
+     "pl": "Przy pożarze elektrycznym użyj gaśnicy CO2.",
+     "ro": "La un incendiu electric folosește stingătorul cu CO2."
+    },
+    "forms": [
+     "extinguisher",
+     "extinguishers",
+     "extinguish",
+     "extinguished"
+    ]
+   },
+   {
+    "w": "boundary cooling",
+    "ipa": "/ˈbaʊndri ˈkuːlɪŋ/",
+    "cyr": "ба́ундри ку́:лин",
+    "tr": {
+     "en": "cooling the decks and bulkheads around a fire",
+     "ru": "охлаждение смежных переборок (границ пожара)",
+     "ua": "охолодження суміжних перегородок",
+     "pl": "chłodzenie przegród (granic pożaru)",
+     "ro": "răcirea pereților învecinați"
+    },
+    "ex": "Start boundary cooling on the deck above.",
+    "exTr": {
+     "ru": "Начните охлаждение палубы сверху.",
+     "ua": "Почніть охолодження палуби зверху.",
+     "pl": "Zacznij chłodzenie pokładu powyżej.",
+     "ro": "Începe răcirea punții de deasupra."
+    },
+    "forms": [
+     "boundary",
+     "cooling"
+    ]
+   },
+   {
+    "w": "smoke",
+    "ipa": "/sməʊk/",
+    "cyr": "смоук",
+    "tr": {
+     "en": "the grey or black cloud from a fire",
+     "ru": "дым",
+     "ua": "дим",
+     "pl": "dym",
+     "ro": "fum"
+    },
+    "ex": "Smoke is coming from under the door.",
+    "exTr": {
+     "ru": "Из-под двери идёт дым.",
+     "ua": "З-під дверей іде дим.",
+     "pl": "Spod drzwi wydobywa się dym.",
+     "ro": "Iese fum de sub ușă."
+    },
+    "forms": [
+     "smoke",
+     "smoky"
+    ]
+   },
+   {
+    "w": "fire door",
+    "ipa": "/ˈfaɪə dɔː/",
+    "cyr": "фа́йэ до:",
+    "tr": {
+     "en": "a door that stops fire and smoke spreading",
+     "ru": "противопожарная дверь",
+     "ua": "протипожежні двері",
+     "pl": "drzwi przeciwpożarowe",
+     "ro": "ușă antifoc"
+    },
+    "ex": "Never wedge a fire door open.",
+    "exTr": {
+     "ru": "Никогда не подпирайте противопожарную дверь открытой.",
+     "ua": "Ніколи не підпирайте протипожежні двері відчиненими.",
+     "pl": "Nigdy nie blokuj drzwi przeciwpożarowych w pozycji otwartej.",
+     "ro": "Nu bloca niciodată o ușă antifoc deschisă."
+    },
+    "forms": [
+     "door",
+     "doors"
+    ]
+   },
+   {
+    "w": "ventilation",
+    "ipa": "/ˌventɪˈleɪʃn/",
+    "cyr": "вентилэ́йшн",
+    "tr": {
+     "en": "fans and ducts that move air",
+     "ru": "вентиляция",
+     "ua": "вентиляція",
+     "pl": "wentylacja",
+     "ro": "ventilație"
+    },
+    "ex": "Stop the ventilation to the paint store.",
+    "exTr": {
+     "ru": "Остановите вентиляцию малярной.",
+     "ua": "Зупиніть вентиляцію малярні.",
+     "pl": "Zatrzymaj wentylację magazynu farb.",
+     "ro": "Oprește ventilația magaziei de vopsea."
+    },
+    "forms": [
+     "ventilation",
+     "fans"
+    ]
+   },
+   {
+    "w": "isolate",
+    "ipa": "/ˈaɪsəleɪt/",
+    "cyr": "а́йсэлэйт",
+    "tr": {
+     "en": "to cut off the power or supply",
+     "ru": "обесточить, отключить (изолировать)",
+     "ua": "знеструмити, відключити",
+     "pl": "odłączyć (odciąć zasilanie)",
+     "ro": "a izola (a deconecta)"
+    },
+    "ex": "The electrician has isolated the power.",
+    "exTr": {
+     "ru": "Электрик обесточил участок.",
+     "ua": "Електрик знеструмив ділянку.",
+     "pl": "Elektryk odłączył zasilanie.",
+     "ro": "Electricianul a izolat alimentarea."
+    },
+    "forms": [
+     "isolate",
+     "isolated",
+     "isolating"
+    ]
+   },
+   {
+    "w": "abandon ship",
+    "ipa": "/əˈbændən ʃɪp/",
+    "cyr": "эбэ́ндэн шип",
+    "tr": {
+     "en": "to leave the ship in the survival craft",
+     "ru": "оставить судно",
+     "ua": "залишити судно",
+     "pl": "opuścić statek",
+     "ro": "a abandona nava"
+    },
+    "ex": "Only the Master gives the order to abandon ship.",
+    "exTr": {
+     "ru": "Приказ оставить судно отдаёт только Master.",
+     "ua": "Наказ залишити судно віддає лише Master.",
+     "pl": "Rozkaz opuszczenia statku wydaje tylko Master.",
+     "ro": "Doar Master-ul dă ordinul de abandonare a navei."
+    },
+    "forms": [
+     "abandon"
+    ]
+   },
+   {
+    "w": "lifeboat",
+    "ipa": "/ˈlaɪfbəʊt/",
+    "cyr": "ла́йфбоут",
+    "tr": {
+     "en": "the ship's covered survival boat",
+     "ru": "спасательная шлюпка",
+     "ua": "рятувальна шлюпка",
+     "pl": "szalupa ratunkowa",
+     "ro": "barcă de salvare"
+    },
+    "ex": "Go to your lifeboat station.",
+    "exTr": {
+     "ru": "Идите к своей шлюпке (на шлюпочный пост).",
+     "ua": "Ідіть до своєї шлюпки.",
+     "pl": "Idź do swojej szalupy.",
+     "ro": "Mergi la postul tău de la barca de salvare."
+    },
+    "forms": [
+     "lifeboat",
+     "lifeboats"
+    ]
+   },
+   {
+    "w": "liferaft",
+    "ipa": "/ˈlaɪfrɑːft/",
+    "cyr": "ла́йфра:фт",
+    "tr": {
+     "en": "an inflatable raft in a white canister",
+     "ru": "спасательный плот",
+     "ua": "рятувальний пліт",
+     "pl": "tratwa ratunkowa",
+     "ro": "plută de salvare"
+    },
+    "ex": "The liferaft floats free if the ship sinks.",
+    "exTr": {
+     "ru": "Плот всплывает сам, если судно тонет.",
+     "ua": "Пліт спливає сам, якщо судно тоне.",
+     "pl": "Tratwa sama wypływa, jeśli statek tonie.",
+     "ro": "Pluta se eliberează singură dacă nava se scufundă."
+    },
+    "forms": [
+     "liferaft",
+     "liferafts",
+     "raft"
+    ]
+   },
+   {
+    "w": "davit",
+    "ipa": "/ˈdævɪt/",
+    "cyr": "дэ́вит",
+    "tr": {
+     "en": "the arm that lowers a boat over the side",
+     "ru": "шлюпбалка",
+     "ua": "шлюпбалка",
+     "pl": "żuraw szalupowy",
+     "ro": "gruie (davită)"
+    },
+    "ex": "Swing out the davit and lower the boat.",
+    "exTr": {
+     "ru": "Выведите шлюпбалку и спустите шлюпку.",
+     "ua": "Виведіть шлюпбалку й спустіть шлюпку.",
+     "pl": "Wychyl żuraw i opuść szalupę.",
+     "ro": "Rotește gruia în afară și coboară barca."
+    },
+    "forms": [
+     "davit",
+     "davits"
+    ]
+   },
+   {
+    "w": "launch",
+    "ipa": "/lɔːntʃ/",
+    "cyr": "ло:нч",
+    "tr": {
+     "en": "to put a boat into the water",
+     "ru": "спустить на воду",
+     "ua": "спустити на воду",
+     "pl": "zwodować (opuścić na wodę)",
+     "ro": "a lansa (a lăsa la apă)"
+    },
+    "ex": "Each lifeboat is launched at least once every three months.",
+    "exTr": {
+     "ru": "Каждую шлюпку спускают на воду минимум раз в три месяца.",
+     "ua": "Кожну шлюпку спускають на воду щонайменше раз на три місяці.",
+     "pl": "Każdą szalupę opuszcza się na wodę co najmniej raz na trzy miesiące.",
+     "ro": "Fiecare barcă e lansată cel puțin o dată la trei luni."
+    },
+    "forms": [
+     "launch",
+     "launched",
+     "launching"
+    ]
+   },
+   {
+    "w": "embark",
+    "ipa": "/ɪmˈbɑːk/",
+    "cyr": "имба́:к",
+    "tr": {
+     "en": "to get into the boat or raft",
+     "ru": "посадка; садиться (в шлюпку)",
+     "ua": "посадка; сідати (у шлюпку)",
+     "pl": "zaokrętować się (wsiąść)",
+     "ro": "a se îmbarca"
+    },
+    "ex": "Embark the lifeboat and fasten your seat belt.",
+    "exTr": {
+     "ru": "Садитесь в шлюпку и пристегните ремень.",
+     "ua": "Сідайте в шлюпку й пристебніть ремінь.",
+     "pl": "Wsiądź do szalupy i zapnij pas.",
+     "ro": "Îmbarcă-te în barcă și pune centura."
+    },
+    "forms": [
+     "embark",
+     "embarked",
+     "embarkation"
+    ]
+   },
+   {
+    "w": "man overboard",
+    "ipa": "/ˌmæn ˈəʊvəbɔːd/",
+    "cyr": "мэн о́увэбо:д",
+    "tr": {
+     "en": "a person has fallen into the sea",
+     "ru": "человек за бортом",
+     "ua": "людина за бортом",
+     "pl": "człowiek za burtą",
+     "ro": "om la apă"
+    },
+    "ex": "Man overboard, starboard side!",
+    "exTr": {
+     "ru": "Человек за бортом, правый борт!",
+     "ua": "Людина за бортом, правий борт!",
+     "pl": "Człowiek za burtą, prawa burta!",
+     "ro": "Om la apă, tribord!"
+    },
+    "forms": [
+     "overboard",
+     "mob"
+    ]
+   },
+   {
+    "w": "lifebuoy",
+    "ipa": "/ˈlaɪfbɔɪ/",
+    "cyr": "ла́йфбой",
+    "tr": {
+     "en": "the ring you throw to a person in the water",
+     "ru": "спасательный круг",
+     "ua": "рятувальний круг",
+     "pl": "koło ratunkowe",
+     "ro": "colac de salvare"
+    },
+    "ex": "Throw the lifebuoy and keep pointing at him.",
+    "exTr": {
+     "ru": "Брось круг и продолжай показывать на него.",
+     "ua": "Кинь круг і продовжуй показувати на нього.",
+     "pl": "Rzuć koło i cały czas pokazuj go ręką.",
+     "ro": "Aruncă colacul și arată-l în continuare cu mâna."
+    },
+    "forms": [
+     "lifebuoy",
+     "lifebuoys"
+    ]
+   },
+   {
+    "w": "rescue boat",
+    "ipa": "/ˈreskjuː bəʊt/",
+    "cyr": "рэ́скью: боут",
+    "tr": {
+     "en": "a fast boat to pick people out of the water",
+     "ru": "дежурная (спасательная) шлюпка",
+     "ua": "чергова (рятувальна) шлюпка",
+     "pl": "łódź ratownicza",
+     "ro": "barcă de urgență (de salvare rapidă)"
+    },
+    "ex": "Rescue boat crew to the rescue boat.",
+    "exTr": {
+     "ru": "Экипаж дежурной шлюпки — к шлюпке.",
+     "ua": "Екіпаж чергової шлюпки — до шлюпки.",
+     "pl": "Załoga łodzi ratowniczej do łodzi.",
+     "ro": "Echipajul bărcii de urgență la barcă."
+    },
+    "forms": [
+     "rescue"
+    ]
+   },
+   {
+    "w": "Williamson turn",
+    "ipa": "/ˈwɪljəmsn tɜːn/",
+    "cyr": "ви́льямсн тё:н",
+    "tr": {
+     "en": "a manoeuvre that brings the ship back on her own track",
+     "ru": "циркуляция (поворот) Вильямсона",
+     "ua": "циркуляція Вільямсона",
+     "pl": "zwrot Williamsona",
+     "ro": "întoarcerea Williamson"
+    },
+    "ex": "Starting a Williamson turn to starboard.",
+    "exTr": {
+     "ru": "Начинаю поворот Вильямсона вправо.",
+     "ua": "Починаю поворот Вільямсона праворуч.",
+     "pl": "Rozpoczynam zwrot Williamsona w prawo.",
+     "ro": "Încep întoarcerea Williamson la tribord."
+    },
+    "forms": [
+     "williamson"
+    ]
+   },
+   {
+    "w": "accounted for",
+    "ipa": "/əˈkaʊntɪd fɔː/",
+    "cyr": "эка́унтид фо:",
+    "tr": {
+     "en": "found and counted at the muster",
+     "ru": "все на месте (учтены)",
+     "ua": "усі на місці (враховані)",
+     "pl": "obecny, policzony",
+     "ro": "prezent, numărat"
+    },
+    "ex": "All crew accounted for, sir.",
+    "exTr": {
+     "ru": "Весь экипаж на месте, сэр.",
+     "ua": "Увесь екіпаж на місці, сер.",
+     "pl": "Cała załoga obecna, sir.",
+     "ro": "Tot echipajul e prezent, domnule."
+    },
+    "forms": [
+     "accounted"
+    ]
+   },
+   {
+    "w": "debriefing",
+    "ipa": "/ˌdiːˈbriːfɪŋ/",
+    "cyr": "ди:бри́:фин",
+    "tr": {
+     "en": "a talk after the drill: what went well, what to change",
+     "ru": "разбор учения",
+     "ua": "розбір навчання",
+     "pl": "omówienie ćwiczenia",
+     "ro": "analiza exercițiului"
+    },
+    "ex": "We'll hold a debriefing in the mess room.",
+    "exTr": {
+     "ru": "Проведём разбор в столовой.",
+     "ua": "Проведемо розбір у їдальні.",
+     "pl": "Zrobimy omówienie w mesie.",
+     "ro": "Facem analiza în sala de mese."
+    },
+    "forms": [
+     "debriefing",
+     "debrief"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "This is a drill. This is a drill.",
+    "tr": {
+     "ru": "Это учение. Это учение.",
+     "ua": "Це навчання. Це навчання.",
+     "pl": "To jest ćwiczenie. To jest ćwiczenie.",
+     "ro": "Acesta este un exercițiu. Acesta este un exercițiu."
+    },
+    "note": {
+     "en": "Every drill message starts and ends with it, so nobody outside the ship takes it for a real emergency.",
+     "ru": "С этого начинается и этим заканчивается каждое сообщение на учении — чтобы никто не принял его за настоящую аварию.",
+     "ua": "З цього починається й цим закінчується кожне повідомлення на навчанні — щоб ніхто не сприйняв його за справжню аварію.",
+     "pl": "Tak zaczyna się i kończy każdy komunikat w ćwiczeniu, żeby nikt nie wziął go za prawdziwy alarm.",
+     "ro": "Așa începe și se termină fiecare mesaj de exercițiu, ca nimeni să nu-l ia drept o urgență reală."
+    }
+   },
+   {
+    "en": "Fire, fire, fire! Fire in the paint store, forward, main deck.",
+    "tr": {
+     "ru": "Пожар, пожар, пожар! Пожар в малярной, в носу, главная палуба.",
+     "ua": "Пожежа, пожежа, пожежа! Пожежа в малярні, у носі, головна палуба.",
+     "pl": "Pożar, pożar, pożar! Pożar w magazynie farb, na dziobie, pokład główny.",
+     "ro": "Foc, foc, foc! Incendiu în magazia de vopsea, la prova, puntea principală."
+    },
+    "note": {
+     "en": "What, then where: the space, forward or aft, and the deck.",
+     "ru": "Сначала что, потом где: помещение, нос или корма, палуба.",
+     "ua": "Спочатку що, потім де: приміщення, ніс чи корма, палуба.",
+     "pl": "Najpierw co, potem gdzie: pomieszczenie, dziób czy rufa, pokład.",
+     "ro": "Întâi ce, apoi unde: încăperea, prova sau pupa, puntea."
+    }
+   },
+   {
+    "en": "Fire party ready. Two men in breathing apparatus.",
+    "tr": {
+     "ru": "Пожарная партия готова. Двое в дыхательных аппаратах.",
+     "ua": "Пожежна партія готова. Двоє в дихальних апаратах.",
+     "pl": "Grupa przeciwpożarowa gotowa. Dwóch ludzi w aparatach.",
+     "ro": "Echipa de incendiu e gata. Doi oameni cu aparate de respirat."
+    }
+   },
+   {
+    "en": "Stop the ventilation and close all fire doors.",
+    "tr": {
+     "ru": "Остановить вентиляцию и закрыть все противопожарные двери.",
+     "ua": "Зупинити вентиляцію й зачинити всі протипожежні двері.",
+     "pl": "Zatrzymać wentylację i zamknąć wszystkie drzwi przeciwpożarowe.",
+     "ro": "Opriți ventilația și închideți toate ușile antifoc."
+    }
+   },
+   {
+    "en": "Start boundary cooling.",
+    "tr": {
+     "ru": "Начать охлаждение смежных переборок.",
+     "ua": "Почати охолодження суміжних перегородок.",
+     "pl": "Zacząć chłodzenie przegród.",
+     "ro": "Începeți răcirea pereților învecinați."
+    }
+   },
+   {
+    "en": "Man overboard, starboard side!",
+    "tr": {
+     "ru": "Человек за бортом, правый борт!",
+     "ua": "Людина за бортом, правий борт!",
+     "pl": "Człowiek za burtą, prawa burta!",
+     "ro": "Om la apă, tribord!"
+    },
+    "note": {
+     "en": "Shout it three times and the side. Then throw the lifebuoy and never take your eyes off the person.",
+     "ru": "Крикните трижды с указанием борта. Потом бросьте круг и не сводите глаз с человека.",
+     "ua": "Крикніть тричі із зазначенням борту. Потім киньте круг і не зводьте очей з людини.",
+     "pl": "Krzyknij trzy razy i podaj burtę. Potem rzuć koło i nie spuszczaj człowieka z oczu.",
+     "ro": "Strigă de trei ori și latura. Apoi aruncă colacul și nu-l pierde din ochi."
+    }
+   },
+   {
+    "en": "Keep pointing at him.",
+    "tr": {
+     "ru": "Продолжай показывать на него рукой.",
+     "ua": "Продовжуй показувати на нього рукою.",
+     "pl": "Cały czas pokazuj go ręką.",
+     "ro": "Arată-l continuu cu mâna."
+    }
+   },
+   {
+    "en": "Rescue boat crew ready, engine tested.",
+    "tr": {
+     "ru": "Экипаж дежурной шлюпки готов, двигатель проверен.",
+     "ua": "Екіпаж чергової шлюпки готовий, двигун перевірено.",
+     "pl": "Załoga łodzi ratowniczej gotowa, silnik sprawdzony.",
+     "ro": "Echipajul bărcii de urgență e gata, motorul verificat."
+    }
+   },
+   {
+    "en": "Abandon ship is ordered by the Master only.",
+    "tr": {
+     "ru": "Оставление судна объявляет только Master.",
+     "ua": "Залишення судна оголошує лише Master.",
+     "pl": "Opuszczenie statku zarządza tylko Master.",
+     "ro": "Abandonarea navei o ordonă doar Master-ul."
+    }
+   },
+   {
+    "en": "All crew accounted for, sir.",
+    "tr": {
+     "ru": "Весь экипаж на месте, сэр.",
+     "ua": "Увесь екіпаж на місці, сер.",
+     "pl": "Cała załoga obecna, sir.",
+     "ro": "Tot echipajul e prezent, domnule."
+    }
+   },
+   {
+    "en": "Request to end the drill.",
+    "tr": {
+     "ru": "Прошу разрешения закончить учение.",
+     "ua": "Прошу дозволу закінчити навчання.",
+     "pl": "Proszę o zgodę na zakończenie ćwiczenia.",
+     "ro": "Cer permisiunea de a încheia exercițiul."
+    }
+   },
+   {
+    "en": "What went well, and what should we do differently?",
+    "tr": {
+     "ru": "Что получилось хорошо и что нужно делать иначе?",
+     "ua": "Що вийшло добре і що треба робити інакше?",
+     "pl": "Co poszło dobrze, a co powinniśmy zrobić inaczej?",
+     "ro": "Ce a mers bine și ce ar trebui să facem altfel?"
+    },
+    "note": {
+     "en": "The two questions of every debriefing.",
+     "ru": "Два вопроса любого разбора.",
+     "ua": "Два питання будь-якого розбору.",
+     "pl": "Dwa pytania każdego omówienia.",
+     "ro": "Cele două întrebări ale oricărei analize."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Drills on board: why, how often and what each person does",
+    "ru": "Учения на борту: зачем, как часто и что делает каждый",
+    "ua": "Навчання на борту: навіщо, як часто й що робить кожен",
+    "pl": "Ćwiczenia na statku: po co, jak często i kto co robi",
+    "ro": "Exercițiile la bord: de ce, cât de des și ce face fiecare"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "How often: what SOLAS requires",
+      "ru": "Как часто: что требует СОЛАС",
+      "ua": "Як часто: що вимагає СОЛАС",
+      "pl": "Jak często: wymagania SOLAS",
+      "ro": "Cât de des: ce cere SOLAS"
+     },
+     "body": {
+      "en": "**SOLAS** chapter III, regulation 19 sets the minimum:\n• Every crew member takes part in at least **one abandon ship drill and one fire drill every month**.\n• If more than **25%** of the crew have not taken part in drills on that ship in the previous month, the drills are held **within 24 hours of leaving port**.\n• Each **lifeboat** is **launched** with its crew and manoeuvred in the water at least **once every three months**.\n• **Enclosed space entry and rescue** drills are held at least **every two months**.\n• Passenger ships hold an abandon ship drill **every week**.\n\nDrills are recorded in the log book. SOLAS also says they should be held, as far as practicable, as if there were a real emergency.",
+      "ru": "**СОЛАС**, глава III, правило 19 задаёт минимум:\n• Каждый член экипажа участвует минимум в **одном учении по оставлению судна и одном пожарном учении в месяц**.\n• Если более **25%** экипажа не участвовали в учениях на этом судне в предыдущем месяце, учения проводят **в течение 24 часов после выхода из порта**.\n• Каждую **шлюпку** **спускают на воду** с её экипажем и маневрируют на воде минимум **раз в три месяца**.\n• Учения по **входу в закрытые помещения и спасению** — минимум **раз в два месяца**.\n• На пассажирских судах учение по оставлению судна — **каждую неделю**.\n\nУчения записывают в судовой журнал. СОЛАС требует проводить их, насколько возможно, как настоящую аварию.",
+      "ua": "**СОЛАС**, розділ III, правило 19 встановлює мінімум:\n• Кожен член екіпажу бере участь щонайменше в **одному навчанні з залишення судна й одному пожежному навчанні на місяць**.\n• Якщо понад **25%** екіпажу не брали участі в навчаннях на цьому судні в попередньому місяці, навчання проводять **протягом 24 годин після виходу з порту**.\n• Кожну **шлюпку** **спускають на воду** з її екіпажем і маневрують на воді щонайменше **раз на три місяці**.\n• Навчання з **входу в закриті приміщення й рятування** — щонайменше **раз на два місяці**.\n• На пасажирських суднах навчання із залишення судна — **щотижня**.\n\nНавчання записують у судновий журнал. СОЛАС вимагає проводити їх, наскільки можливо, як справжню аварію.",
+      "pl": "**SOLAS**, rozdział III, prawidło 19 określa minimum:\n• Każdy członek załogi bierze udział w co najmniej **jednym ćwiczeniu opuszczania statku i jednym przeciwpożarowym w miesiącu**.\n• Jeśli ponad **25%** załogi nie brało udziału w ćwiczeniach na tym statku w poprzednim miesiącu, ćwiczenia odbywają się **w ciągu 24 godzin od wyjścia z portu**.\n• Każda **szalupa** jest **opuszczana na wodę** z załogą i manewruje na wodzie co najmniej **raz na trzy miesiące**.\n• Ćwiczenia **wejścia do przestrzeni zamkniętych i ratowania** — co najmniej **co dwa miesiące**.\n• Statki pasażerskie mają ćwiczenie opuszczania statku **co tydzień**.\n\nĆwiczenia wpisuje się do dziennika okrętowego. SOLAS wymaga, by w miarę możliwości przebiegały jak prawdziwy alarm.",
+      "ro": "**SOLAS**, capitolul III, regula 19 stabilește minimul:\n• Fiecare membru al echipajului participă la cel puțin **un exercițiu de abandonare a navei și unul de incendiu pe lună**.\n• Dacă peste **25%** din echipaj nu au participat la exerciții pe acea navă în luna anterioară, exercițiile se fac **în 24 de ore de la plecarea din port**.\n• Fiecare **barcă de salvare** e **lansată** cu echipajul ei și manevrată pe apă cel puțin **o dată la trei luni**.\n• Exercițiile de **intrare în spații închise și salvare** — cel puțin **o dată la două luni**.\n• Navele de pasageri fac exercițiul de abandonare **în fiecare săptămână**.\n\nExercițiile se trec în jurnalul de bord. SOLAS cere ca ele să se desfășoare, pe cât posibil, ca o urgență reală."
+     },
+     "tip": {
+      "en": "Look at your muster list on the first day: your station and your duty for fire, abandon ship and man overboard.",
+      "ru": "В первый же день найдите себя в расписании по тревогам: ваше место и обязанность при пожаре, оставлении судна и «человек за бортом».",
+      "ua": "Першого ж дня знайдіть себе в розкладі за тривогами: ваше місце й обов'язок при пожежі, залишенні судна й «людина за бортом».",
+      "pl": "Pierwszego dnia znajdź się na liście alarmowej: twoje miejsce i obowiązek przy pożarze, opuszczaniu statku i „człowiek za burtą”.",
+      "ro": "Din prima zi caută-te în rolul de alarmă: locul și sarcina ta la incendiu, abandonare și om la apă."
+     }
+    },
+    {
+     "h": {
+      "en": "Alarms and announcements",
+      "ru": "Сигналы и объявления",
+      "ua": "Сигнали й оголошення",
+      "pl": "Alarmy i komunikaty",
+      "ro": "Alarme și anunțuri"
+     },
+     "body": {
+      "en": "• The **general emergency alarm** is **seven or more short blasts followed by one long blast** on the ship's whistle and the alarm bells. It means: go to your **muster station**.\n• The **fire alarm** signal is not the same on every ship. Your muster list and the notices on board give your ship's signals.\n• A drill announcement says **\"This is a drill\"** at the start and at the end.\n• Abandon ship is ordered **by the Master, by voice** — on the PA or in person. The alarm alone is not the order to leave the ship.",
+      "ru": "• **Общесудовая тревога** — **семь и более коротких и один длинный сигнал** судовым свистком и звонками. Значит: идите на **место сбора**.\n• Сигнал **пожарной тревоги** на разных судах разный. Его дают расписание по тревогам и судовые инструкции.\n• Объявление об учении начинается и заканчивается словами **«This is a drill»**.\n• Оставление судна объявляет **Master голосом** — по трансляции или лично. Один сигнал тревоги — ещё не приказ покинуть судно.",
+      "ua": "• **Загальносуднова тривога** — **сім і більше коротких і один довгий сигнал** судновим свистком і дзвінками. Означає: ідіть на **місце збору**.\n• Сигнал **пожежної тривоги** на різних суднах різний. Його дають розклад за тривогами й суднові інструкції.\n• Оголошення про навчання починається й закінчується словами **«This is a drill»**.\n• Залишення судна оголошує **Master голосом** — трансляцією чи особисто. Сам сигнал тривоги — ще не наказ залишити судно.",
+      "pl": "• **Alarm ogólny** to **siedem lub więcej krótkich i jeden długi sygnał** syreną i dzwonkami. Oznacza: idź na **miejsce zbiórki**.\n• Sygnał **alarmu pożarowego** nie jest taki sam na każdym statku. Podaje go lista alarmowa i instrukcje na statku.\n• Komunikat o ćwiczeniu zaczyna się i kończy słowami **„This is a drill”**.\n• Opuszczenie statku zarządza **Master głosem** — przez rozgłośnię lub osobiście. Sam alarm nie jest rozkazem opuszczenia statku.",
+      "ro": "• **Alarma generală de urgență** e **șapte sau mai multe semnale scurte urmate de unul lung** pe fluierul navei și pe sonerii. Înseamnă: mergi la **locul de adunare**.\n• Semnalul de **alarmă de incendiu** nu e același pe toate navele. Îl găsești în rolul de alarmă și în instrucțiunile de la bord.\n• Anunțul de exercițiu începe și se termină cu **„This is a drill”**.\n• Abandonarea navei o ordonă **Master-ul cu voce** — prin stație sau personal. Alarma singură nu e ordinul de a părăsi nava."
+     }
+    },
+    {
+     "h": {
+      "en": "The fire drill",
+      "ru": "Пожарное учение",
+      "ua": "Пожежне навчання",
+      "pl": "Ćwiczenie przeciwpożarowe",
+      "ro": "Exercițiul de incendiu"
+     },
+     "body": {
+      "en": "• **Raise the alarm** and report **what and where**: the space, forward or aft, the deck.\n• The **fire party** dresses in fire suits and **breathing apparatus**. The BA is checked before entry: cylinder pressure, the face seal and the low-pressure warning whistle.\n• **Isolate** the power and stop the **ventilation**; close **fire doors** and openings.\n• **Boundary cooling** keeps the fire from spreading through hot steel to the next space.\n• The hose team goes in low, the **nozzle** on spray to protect them.\n• A fixed CO2 system is released only **on the Master's order**, after the space has been evacuated and everyone is **accounted for**.",
+      "ru": "• **Объявить тревогу** и доложить **что и где**: помещение, нос или корма, палуба.\n• **Пожарная партия** надевает пожарные костюмы и **дыхательные аппараты**. Перед входом аппарат проверяют: давление в баллоне, прилегание маски и свисток низкого давления.\n• **Обесточить** помещение и остановить **вентиляцию**; закрыть **противопожарные двери** и проёмы.\n• **Охлаждение смежных переборок** не даёт огню перейти через раскалённую сталь в соседнее помещение.\n• Рукавная группа входит низко, **ствол** на распыле — он их прикрывает.\n• Стационарную систему CO2 пускают только **по приказу Master**, после того как помещение покинуто и все **учтены**.",
+      "ua": "• **Оголосити тривогу** й доповісти **що й де**: приміщення, ніс чи корма, палуба.\n• **Пожежна партія** вдягає пожежні костюми й **дихальні апарати**. Перед входом апарат перевіряють: тиск у балоні, прилягання маски й свисток низького тиску.\n• **Знеструмити** приміщення й зупинити **вентиляцію**; зачинити **протипожежні двері** й отвори.\n• **Охолодження суміжних перегородок** не дає вогню перейти крізь розпечену сталь у сусіднє приміщення.\n• Рукавна група входить низько, **ствол** на розпилі — він їх прикриває.\n• Стаціонарну систему CO2 пускають лише **за наказом Master**, після того як приміщення залишено й усіх **враховано**.",
+      "pl": "• **Ogłoś alarm** i zamelduj **co i gdzie**: pomieszczenie, dziób czy rufa, pokład.\n• **Grupa przeciwpożarowa** zakłada ubrania żaroodporne i **aparaty oddechowe**. Przed wejściem aparat się sprawdza: ciśnienie w butli, szczelność maski i gwizdek niskiego ciśnienia.\n• **Odłącz** zasilanie i zatrzymaj **wentylację**; zamknij **drzwi przeciwpożarowe** i otwory.\n• **Chłodzenie przegród** nie pozwala, by ogień przeszedł przez rozgrzaną stal do sąsiedniego pomieszczenia.\n• Rota wężowa wchodzi nisko, z **prądownicą** na prądzie rozproszonym, który ją osłania.\n• Stałą instalację CO2 uruchamia się tylko **na rozkaz Mastera**, po ewakuacji pomieszczenia i gdy wszyscy są **policzeni**.",
+      "ro": "• **Dă alarma** și raportează **ce și unde**: încăperea, prova sau pupa, puntea.\n• **Echipa de incendiu** îmbracă costume de protecție și **aparate de respirat**. Înainte de intrare se verifică aparatul: presiunea buteliei, etanșarea măștii și fluierul de presiune joasă.\n• **Izolează** alimentarea și oprește **ventilația**; închide **ușile antifoc** și deschiderile.\n• **Răcirea pereților învecinați** împiedică focul să treacă prin oțelul încins în încăperea alăturată.\n• Echipa cu furtunul intră jos, cu **țeava** pe pulverizare, care o protejează.\n• Instalația fixă de CO2 se declanșează doar **la ordinul Master-ului**, după evacuarea încăperii și când toți sunt **numărați**."
+     },
+     "tip": {
+      "en": "Know the extinguishers by their use: water for wood and paper, foam for oil, CO2 for electrical equipment, dry powder for most small fires. The label on each one says which fires it is for.",
+      "ru": "Знайте огнетушители по назначению: вода — для дерева и бумаги, пена — для масла, CO2 — для электрооборудования, порошок — для большинства небольших пожаров. На этикетке каждого написано, для каких пожаров он.",
+      "ua": "Знайте вогнегасники за призначенням: вода — для дерева й паперу, піна — для оливи, CO2 — для електрообладнання, порошок — для більшості невеликих пожеж. На етикетці кожного написано, для яких пожеж він.",
+      "pl": "Znaj gaśnice po zastosowaniu: woda do drewna i papieru, piana do oleju, CO2 do urządzeń elektrycznych, proszek do większości małych pożarów. Etykieta każdej mówi, do jakich pożarów służy.",
+      "ro": "Cunoaște stingătoarele după folosire: apa pentru lemn și hârtie, spuma pentru ulei, CO2 pentru echipament electric, pulberea pentru majoritatea incendiilor mici. Eticheta fiecăruia spune pentru ce incendii e."
+     }
+    },
+    {
+     "h": {
+      "en": "Man overboard",
+      "ru": "Человек за бортом",
+      "ua": "Людина за бортом",
+      "pl": "Człowiek za burtą",
+      "ro": "Om la apă"
+     },
+     "body": {
+      "en": "The person who sees it:\n• shouts **\"Man overboard\"** and the **side** — port or starboard;\n• throws a **lifebuoy** — those near the bridge usually carry a self-activating light and smoke signal;\n• **keeps pointing** at the person and reports to the bridge.\n\nThe bridge:\n• presses the **MOB button** on the GPS or ECDIS to mark the position;\n• puts the wheel **hard over to the side the person fell** to swing the stern and propeller away;\n• raises the alarm, posts lookouts and starts a recovery manoeuvre — for example the **Williamson turn**, which brings the ship back along her own track;\n• prepares the **rescue boat**.",
+      "ru": "Кто увидел:\n• кричит **«Man overboard»** и **борт** — левый или правый;\n• бросает **спасательный круг** — круги у мостика обычно снабжены самозажигающимся огнём и дымовым сигналом;\n• **не перестаёт показывать** на человека и докладывает на мостик.\n\nМостик:\n• нажимает **кнопку MOB** на GPS или ECDIS, чтобы отметить место;\n• кладёт руль **на борт в сторону падения**, чтобы отвести корму и винт от человека;\n• объявляет тревогу, выставляет наблюдателей и начинает манёвр — например, **поворот Вильямсона**, который возвращает судно на собственный след;\n• готовит **дежурную шлюпку**.",
+      "ua": "Хто побачив:\n• кричить **«Man overboard»** і **борт** — лівий чи правий;\n• кидає **рятувальний круг** — круги біля містка зазвичай мають самозапальний вогонь і димовий сигнал;\n• **не перестає показувати** на людину й доповідає на місток.\n\nМісток:\n• натискає **кнопку MOB** на GPS чи ECDIS, щоб позначити місце;\n• кладе стерно **на борт у бік падіння**, щоб відвести корму й гвинт від людини;\n• оголошує тривогу, виставляє спостерігачів і починає маневр — наприклад, **поворот Вільямсона**, що повертає судно на власний слід;\n• готує **чергову шлюпку**.",
+      "pl": "Kto zobaczył:\n• krzyczy **„Man overboard”** i **burtę** — lewą czy prawą;\n• rzuca **koło ratunkowe** — koła przy mostku zwykle mają samozapalające się światło i sygnał dymny;\n• **cały czas pokazuje** człowieka ręką i melduje na mostek.\n\nMostek:\n• naciska **przycisk MOB** na GPS lub ECDIS, by zapisać pozycję;\n• kładzie ster **na burtę po stronie upadku**, by odsunąć rufę i śrubę od człowieka;\n• ogłasza alarm, wystawia obserwatorów i zaczyna manewr — np. **zwrot Williamsona**, który sprowadza statek na jego własny ślad;\n• przygotowuje **łódź ratowniczą**.",
+      "ro": "Cine vede:\n• strigă **„Man overboard”** și **latura** — babord sau tribord;\n• aruncă un **colac de salvare** — cei de lângă puntea de comandă au de obicei lumină cu aprindere automată și semnal fumigen;\n• **arată continuu** persoana și raportează pe punte.\n\nPuntea de comandă:\n• apasă **butonul MOB** pe GPS sau ECDIS ca să marcheze poziția;\n• pune cârma **banda în bordul în care a căzut omul**, ca să îndepărteze pupa și elicea;\n• dă alarma, pune oameni de veghe și începe manevra — de exemplu **întoarcerea Williamson**, care aduce nava înapoi pe propriul drum;\n• pregătește **barca de urgență**."
+     },
+     "tip": {
+      "en": "In the drill a dummy goes over the side. Treat it as a person: the lookout's pointing arm is often what finds it again.",
+      "ru": "На учении за борт бросают манекен. Относитесь к нему как к человеку: часто именно вытянутая рука наблюдателя помогает найти его снова.",
+      "ua": "На навчанні за борт кидають манекен. Ставтеся до нього як до людини: часто саме витягнута рука спостерігача допомагає знайти його знову.",
+      "pl": "W ćwiczeniu za burtę wyrzuca się manekina. Traktuj go jak człowieka: często to wyciągnięta ręka obserwatora pozwala go znowu znaleźć.",
+      "ro": "La exercițiu se aruncă un manechin peste bord. Tratează-l ca pe un om: deseori brațul întins al omului de veghe îl regăsește."
+     }
+    },
+    {
+     "h": {
+      "en": "Abandon ship",
+      "ru": "Оставление судна",
+      "ua": "Залишення судна",
+      "pl": "Opuszczenie statku",
+      "ro": "Abandonarea navei"
+     },
+     "body": {
+      "en": "• Go to your **muster station** with warm clothes, your **lifejacket** and **immersion suit**, and do the duty on the muster list — some crew bring the **EPIRB**, the **SART** or the handheld VHF radios.\n• The **LSA Code** says a person must be able to put on a lifejacket correctly within **one minute** and an immersion suit within **two minutes**, without help.\n• Lifeboats are lowered by **davits**; on many newer ships a **free-fall lifeboat** slides off a ramp at the stern.\n• **Liferafts** are thrown over or lowered by a davit. A **hydrostatic release** frees a raft automatically if the ship sinks before it is launched.\n• **Embark** in order, sit where you are told and fasten the seat belt.",
+      "ru": "• Идите на **место сбора** в тёплой одежде, со **спасательным жилетом** и **гидрокостюмом** и выполняйте обязанность по расписанию — кто-то берёт **EPIRB**, **SART** или переносные УКВ-радиостанции.\n• **Кодекс LSA** требует, чтобы человек мог правильно надеть спасательный жилет за **одну минуту**, а гидрокостюм — за **две минуты**, без помощи.\n• Шлюпки спускают **шлюпбалками**; на многих новых судах **шлюпка свободного падения** соскальзывает с аппарели на корме.\n• **Плоты** сбрасывают за борт или спускают плотбалкой. **Гидростат** освобождает плот автоматически, если судно затонет раньше, чем его спустят.\n• **Садитесь** по порядку, занимайте указанное место и пристёгивайтесь.",
+      "ua": "• Ідіть на **місце збору** в теплому одязі, з **рятувальним жилетом** і **гідрокостюмом** і виконуйте обов'язок за розкладом — хтось бере **EPIRB**, **SART** або переносні УКХ-радіостанції.\n• **Кодекс LSA** вимагає, щоб людина могла правильно вдягти рятувальний жилет за **одну хвилину**, а гідрокостюм — за **дві хвилини**, без допомоги.\n• Шлюпки спускають **шлюпбалками**; на багатьох нових суднах **шлюпка вільного падіння** зісковзує з апарелі на кормі.\n• **Плоти** скидають за борт або спускають плотбалкою. **Гідростат** звільняє пліт автоматично, якщо судно затоне раніше, ніж його спустять.\n• **Сідайте** по черзі, займайте вказане місце й пристібайтеся.",
+      "pl": "• Idź na **miejsce zbiórki** w ciepłym ubraniu, z **kamizelką ratunkową** i **kombinezonem ratunkowym**, i wykonaj obowiązek z listy alarmowej — niektórzy biorą **EPIRB**, **SART** lub ręczne radiotelefony UKF.\n• **Kodeks LSA** wymaga, by człowiek umiał poprawnie założyć kamizelkę w **minutę**, a kombinezon w **dwie minuty**, bez pomocy.\n• Szalupy opuszcza się **żurawikami**; na wielu nowszych statkach **szalupa swobodnego spadania** zsuwa się z pochylni na rufie.\n• **Tratwy** wyrzuca się za burtę lub opuszcza żurawikiem. **Zwalniak hydrostatyczny** uwalnia tratwę sam, jeśli statek zatonie przed jej zwodowaniem.\n• **Wsiadaj** po kolei, zajmij wskazane miejsce i zapnij pas.",
+      "ro": "• Mergi la **locul de adunare** cu haine călduroase, **vesta de salvare** și **costumul de imersie** și fă sarcina din rolul de alarmă — unii iau **EPIRB**-ul, **SART**-ul sau stațiile VHF portabile.\n• **Codul LSA** cere ca o persoană să poată îmbrăca corect vesta în **un minut** și costumul de imersie în **două minute**, fără ajutor.\n• Bărcile se coboară cu **gruiele**; pe multe nave noi o **barcă cu cădere liberă** alunecă de pe o rampă la pupa.\n• **Plutele** se aruncă peste bord sau se coboară cu o gruie. Un **dispozitiv hidrostatic** eliberează automat pluta dacă nava se scufundă înainte de lansare.\n• **Îmbarcă-te** pe rând, stai unde ți se spune și pune centura."
+     }
+    },
+    {
+     "h": {
+      "en": "The debriefing",
+      "ru": "Разбор учения",
+      "ua": "Розбір навчання",
+      "pl": "Omówienie ćwiczenia",
+      "ro": "Analiza exercițiului"
+     },
+     "body": {
+      "en": "A drill is finished only after the **debriefing**:\n• What went well? What was slow or unclear?\n• Did the radios work? Could everyone hear the orders?\n• Was everyone **accounted for** quickly?\n• What will we do differently next time?\n\nSpeak up in the debriefing — a rating who saw a problem is often the only one who saw it. The officer writes the drill in the log book, and the lessons go into the next drill.",
+      "ru": "Учение закончено только после **разбора**:\n• Что получилось хорошо? Что было медленно или непонятно?\n• Работали ли рации? Все ли слышали команды?\n• Быстро ли **учли** всех?\n• Что сделаем иначе в следующий раз?\n\nГоворите на разборе — рядовой, заметивший проблему, часто единственный, кто её видел. Офицер записывает учение в журнал, а выводы идут в следующее учение.",
+      "ua": "Навчання закінчено лише після **розбору**:\n• Що вийшло добре? Що було повільно чи незрозуміло?\n• Чи працювали рації? Чи всі чули команди?\n• Чи швидко всіх **врахували**?\n• Що зробимо інакше наступного разу?\n\nГоворіть на розборі — рядовий, що помітив проблему, часто єдиний, хто її бачив. Офіцер записує навчання в журнал, а висновки йдуть у наступне навчання.",
+      "pl": "Ćwiczenie kończy się dopiero po **omówieniu**:\n• Co poszło dobrze? Co było wolne lub niejasne?\n• Czy radiotelefony działały? Czy wszyscy słyszeli komendy?\n• Czy szybko wszystkich **policzono**?\n• Co zrobimy inaczej następnym razem?\n\nMów na omówieniu — marynarz, który zauważył problem, często jest jedynym, który go widział. Oficer wpisuje ćwiczenie do dziennika, a wnioski trafiają do następnego ćwiczenia.",
+      "ro": "Un exercițiu se termină doar după **analiză**:\n• Ce a mers bine? Ce a fost lent sau neclar?\n• Au mers stațiile? Toți au auzit ordinele?\n• Au fost toți **numărați** repede?\n• Ce facem altfel data viitoare?\n\nVorbește la analiză — un marinar care a văzut o problemă e deseori singurul care a văzut-o. Ofițerul trece exercițiul în jurnal, iar concluziile intră în exercițiul următor."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "A fire drill",
+    "ru": "Пожарное учение",
+    "ua": "Пожежне навчання",
+    "pl": "Ćwiczenie przeciwpożarowe",
+    "ro": "Exercițiul de incendiu"
+   },
+   "scene": {
+    "en": "A fire drill in the paint store. The Chief Officer leads at the scene, the Bosun leads the fire party, and the Master gives orders from the bridge.",
+    "ru": "Пожарное учение в малярной. Chief Officer руководит на месте, Bosun — пожарной партией, Master отдаёт команды с мостика.",
+    "ua": "Пожежне навчання в малярні. Chief Officer керує на місці, Bosun — пожежною партією, Master віддає команди з містка.",
+    "pl": "Ćwiczenie przeciwpożarowe w magazynie farb. Chief Officer dowodzi na miejscu, Bosun prowadzi grupę, Master wydaje polecenia z mostka.",
+    "ro": "Exercițiu de incendiu în magazia de vopsea. Chief Officer conduce la fața locului, Bosun-ul conduce echipa, Master-ul dă ordine de pe punte."
+   },
+   "lines": [
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Bridge, Chief Officer. This is a drill. Fire in the paint store, forward, main deck. Fire party is mustering. Over."
+    },
+    {
+     "speaker": "Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Chief Officer, bridge. Fire in the paint store. Forward ventilation is stopped. Report when the fire party is ready. Over."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Chief Officer, Bosun. Fire party ready. Two men in breathing apparatus, one hose charged. Over."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Bosun, check the pressure on both sets. Is the power to the paint store isolated?"
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Three hundred bar on both sets. The electrician has isolated the power."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Good. Start boundary cooling on the deck above and on the bulkhead next to the store. Keep the door closed until the hose team is in position."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Boundary cooling on the deck above and on the bulkhead. Door closed until the hose team is in position."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Bridge, Chief Officer. Fire party in position, boundary cooling started. Two men in breathing apparatus ready to enter. Over."
+    },
+    {
+     "speaker": "Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Chief Officer, bridge. Enter with the nozzle on spray. Report by radio every two minutes. Over."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Enter with the nozzle on spray, report every two minutes. Over."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Fire is out. The smoke is clearing. Nobody is injured."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Bridge, Chief Officer. Fire extinguished, no injuries, all fire party accounted for. Request to end the drill. Over."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Мостик, Chief Officer. Это учение. Пожар в малярной, в носу, главная палуба. Пожарная партия собирается. Приём.",
+     "ua": "Місток, Chief Officer. Це навчання. Пожежа в малярні, у носі, головна палуба. Пожежна партія збирається. Прийом.",
+     "pl": "Mostek, Chief Officer. To jest ćwiczenie. Pożar w magazynie farb, na dziobie, pokład główny. Grupa się zbiera. Odbiór.",
+     "ro": "Puntea, Chief Officer. Acesta este un exercițiu. Incendiu în magazia de vopsea, la prova, puntea principală. Echipa de incendiu se adună. Recepție."
+    },
+    {
+     "ru": "Chief Officer, мостик. Пожар в малярной. Носовая вентиляция остановлена. Доложите, когда партия будет готова. Приём.",
+     "ua": "Chief Officer, місток. Пожежа в малярні. Носову вентиляцію зупинено. Доповідайте, коли партія буде готова. Прийом.",
+     "pl": "Chief Officer, mostek. Pożar w magazynie farb. Wentylacja dziobowa zatrzymana. Zamelduj, gdy grupa będzie gotowa. Odbiór.",
+     "ro": "Chief Officer, puntea. Incendiu în magazia de vopsea. Ventilația de la prova e oprită. Raportați când echipa e gata. Recepție."
+    },
+    {
+     "ru": "Chief Officer, Bosun. Пожарная партия готова. Двое в дыхательных аппаратах, один рукав под водой. Приём.",
+     "ua": "Chief Officer, Bosun. Пожежна партія готова. Двоє в дихальних апаратах, один рукав під водою. Прийом.",
+     "pl": "Chief Officer, Bosun. Grupa gotowa. Dwóch w aparatach oddechowych, jeden wąż pod wodą. Odbiór.",
+     "ro": "Chief Officer, Bosun. Echipa e gata. Doi cu aparate de respirat, un furtun cu apă. Recepție."
+    },
+    {
+     "ru": "Bosun, проверь давление в обоих аппаратах. Малярная обесточена?",
+     "ua": "Bosun, перевір тиск в обох апаратах. Малярню знеструмлено?",
+     "pl": "Bosun, sprawdź ciśnienie w obu aparatach. Czy magazyn farb jest odłączony od zasilania?",
+     "ro": "Bosun, verifică presiunea la ambele aparate. Magazia de vopsea e izolată electric?"
+    },
+    {
+     "ru": "Триста бар в обоих. Электрик обесточил.",
+     "ua": "Триста бар в обох. Електрик знеструмив.",
+     "pl": "Trzysta barów w obu. Elektryk odłączył zasilanie.",
+     "ro": "Trei sute de bari la ambele. Electricianul a izolat alimentarea."
+    },
+    {
+     "ru": "Хорошо. Начинайте охлаждение палубы сверху и переборки рядом с малярной. Дверь не открывать, пока рукавная группа не займёт позицию.",
+     "ua": "Добре. Починайте охолодження палуби зверху й перегородки поруч із малярнею. Двері не відчиняти, доки рукавна група не займе позицію.",
+     "pl": "Dobrze. Zacznijcie chłodzić pokład powyżej i przegrodę obok magazynu. Drzwi zamknięte, dopóki rota wężowa nie zajmie pozycji.",
+     "ro": "Bine. Începeți răcirea punții de deasupra și a peretelui de lângă magazie. Ușa închisă până când echipa cu furtunul e pe poziție."
+    },
+    {
+     "ru": "Охлаждение палубы сверху и переборки. Дверь закрыта до выхода рукавной группы на позицию.",
+     "ua": "Охолодження палуби зверху й перегородки. Двері зачинені до виходу рукавної групи на позицію.",
+     "pl": "Chłodzenie pokładu powyżej i przegrody. Drzwi zamknięte do zajęcia pozycji przez rotę.",
+     "ro": "Răcirea punții de deasupra și a peretelui. Ușa închisă până echipa cu furtunul e pe poziție."
+    },
+    {
+     "ru": "Мостик, Chief Officer. Партия на позиции, охлаждение начато. Двое в дыхательных аппаратах готовы войти. Приём.",
+     "ua": "Місток, Chief Officer. Партія на позиції, охолодження почато. Двоє в дихальних апаратах готові увійти. Прийом.",
+     "pl": "Mostek, Chief Officer. Grupa na pozycji, chłodzenie rozpoczęte. Dwóch w aparatach gotowych do wejścia. Odbiór.",
+     "ro": "Puntea, Chief Officer. Echipa e pe poziție, răcirea a început. Doi cu aparate de respirat sunt gata să intre. Recepție."
+    },
+    {
+     "ru": "Chief Officer, мостик. Входить со стволом на распыле. Докладывать по рации каждые две минуты. Приём.",
+     "ua": "Chief Officer, місток. Входити зі стволом на розпилі. Доповідати по рації кожні дві хвилини. Прийом.",
+     "pl": "Chief Officer, mostek. Wejść z prądownicą na prąd rozproszony. Meldować przez radio co dwie minuty. Odbiór.",
+     "ro": "Chief Officer, puntea. Intrați cu țeava pe pulverizare. Raportați prin stație la fiecare două minute. Recepție."
+    },
+    {
+     "ru": "Входить со стволом на распыле, доклад каждые две минуты. Приём.",
+     "ua": "Входити зі стволом на розпилі, доповідь кожні дві хвилини. Прийом.",
+     "pl": "Wejście z prądownicą na prąd rozproszony, meldunek co dwie minuty. Odbiór.",
+     "ro": "Intrăm cu țeava pe pulverizare, raport la fiecare două minute. Recepție."
+    },
+    {
+     "ru": "Пожар потушен. Дым рассеивается. Пострадавших нет.",
+     "ua": "Пожежу загашено. Дим розсіюється. Потерпілих немає.",
+     "pl": "Pożar ugaszony. Dym się rozwiewa. Nikt nie jest ranny.",
+     "ro": "Focul e stins. Fumul se risipește. Nimeni nu e rănit."
+    },
+    {
+     "ru": "Мостик, Chief Officer. Пожар потушен, пострадавших нет, вся пожарная партия на месте. Прошу разрешения закончить учение. Приём.",
+     "ua": "Місток, Chief Officer. Пожежу загашено, потерпілих немає, уся пожежна партія на місці. Прошу дозволу закінчити навчання. Прийом.",
+     "pl": "Mostek, Chief Officer. Pożar ugaszony, brak rannych, cała grupa policzona. Proszę o zgodę na zakończenie ćwiczenia. Odbiór.",
+     "ro": "Puntea, Chief Officer. Incendiul e stins, fără răniți, toată echipa e prezentă. Cer permisiunea de a încheia exercițiul. Recepție."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the fire in the drill?",
+     "options": [
+      "In the accommodation, aft",
+      "In the engine room",
+      "In the galley",
+      "In the paint store, forward, main deck"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Fire in the paint store, forward, main deck.\"",
+      "ru": "«Fire in the paint store, forward, main deck» — малярная, нос, главная палуба.",
+      "ua": "«Fire in the paint store, forward, main deck» — малярня, ніс, головна палуба.",
+      "pl": "„Fire in the paint store, forward, main deck” — magazyn farb, dziób, pokład główny.",
+      "ro": "„Fire in the paint store, forward, main deck” — magazia de vopsea, prova, puntea principală."
+     }
+    },
+    {
+     "q": "What has the bridge already done?",
+     "options": [
+      "Stopped the forward ventilation",
+      "Called the port",
+      "Started the fire pump only",
+      "Released CO2"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Forward ventilation is stopped.\"",
+      "ru": "«Forward ventilation is stopped» — носовая вентиляция остановлена.",
+      "ua": "«Forward ventilation is stopped» — носову вентиляцію зупинено.",
+      "pl": "„Forward ventilation is stopped” — wentylacja dziobowa zatrzymana.",
+      "ro": "„Forward ventilation is stopped” — ventilația prova e oprită."
+     }
+    },
+    {
+     "q": "What pressure do the breathing apparatus sets show?",
+     "options": [
+      "200 bar",
+      "13 bar",
+      "30 bar",
+      "300 bar"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Three hundred bar on both sets.\"",
+      "ru": "«Three hundred bar» — триста бар.",
+      "ua": "«Three hundred bar» — триста бар.",
+      "pl": "„Three hundred bar” — trzysta barów.",
+      "ro": "„Three hundred bar” — trei sute de bari."
+     }
+    },
+    {
+     "q": "Who isolated the power?",
+     "options": [
+      "Nobody",
+      "The electrician",
+      "The Bosun",
+      "The Master"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"The electrician has isolated the power.\"",
+      "ru": "«The electrician has isolated the power» — обесточил электрик.",
+      "ua": "«The electrician has isolated the power» — знеструмив електрик.",
+      "pl": "„The electrician has isolated the power” — zrobił to elektryk.",
+      "ro": "„The electrician has isolated the power” — electricianul."
+     }
+    },
+    {
+     "q": "Why do they cool the deck above and the bulkhead?",
+     "options": [
+      "To stop the fire spreading to the next space",
+      "To clean the deck",
+      "To make smoke",
+      "To test the hose"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Boundary cooling stops heat passing through the steel.",
+      "ru": "Охлаждение границ не даёт теплу пройти через сталь.",
+      "ua": "Охолодження меж не дає теплу пройти крізь сталь.",
+      "pl": "Chłodzenie przegród nie przepuszcza ciepła przez stal.",
+      "ro": "Răcirea pereților oprește trecerea căldurii prin oțel."
+     }
+    },
+    {
+     "q": "How often must the team report by radio inside?",
+     "options": [
+      "Every twenty minutes",
+      "Every two minutes",
+      "Only at the end",
+      "Every ten seconds"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Report by radio every two minutes.\"",
+      "ru": "«Every two minutes» — каждые две минуты.",
+      "ua": "«Every two minutes» — кожні дві хвилини.",
+      "pl": "„Every two minutes” — co dwie minuty.",
+      "ro": "„Every two minutes” — la fiecare două minute."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "Man overboard!",
+    "ru": "Человек за бортом!",
+    "ua": "Людина за бортом!",
+    "pl": "Człowiek za burtą!",
+    "ro": "Om la apă!"
+   },
+   "scene": {
+    "en": "A man-overboard drill with a dummy: the AB raises the alarm, the Second Officer starts the turn, and the Master sends the rescue boat.",
+    "ru": "Учение «человек за бортом» с манекеном: AB поднимает тревогу, Second Officer начинает поворот, Master отправляет дежурную шлюпку.",
+    "ua": "Навчання «людина за бортом» з манекеном: AB здіймає тривогу, Second Officer починає поворот, Master відправляє чергову шлюпку.",
+    "pl": "Ćwiczenie „człowiek za burtą” z manekinem: AB podnosi alarm, Second Officer zaczyna zwrot, Master wysyła łódź ratowniczą.",
+    "ro": "Exercițiu de om la apă cu un manechin: AB-ul dă alarma, Second Officer începe întoarcerea, Master-ul trimite barca de urgență."
+   },
+   "lines": [
+    {
+     "speaker": "AB",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Man overboard, starboard side! Man overboard, starboard side!"
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Man overboard starboard side! Throw the lifebuoy and keep pointing at him!"
+    },
+    {
+     "speaker": "AB",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Lifebuoy with light and smoke thrown. I can see him, about fifty metres astern, starboard side."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Master, Second Officer. This is a drill. Man overboard, starboard side. I've pressed the MOB button and put the wheel hard to starboard. Starting a Williamson turn."
+    },
+    {
+     "speaker": "Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Good. Sound the alarm, hoist flag Oscar and call the rescue boat crew. I'm coming up."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "All stations, this is the bridge. This is a drill. Man overboard, starboard side. Rescue boat crew to the rescue boat."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Bridge, Bosun. Rescue boat crew ready, engine tested. Ready to launch. Over."
+    },
+    {
+     "speaker": "Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Bosun, bridge. Wait until we have reduced speed. Lookout, do you still see him?"
+    },
+    {
+     "speaker": "AB",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Yes, sir. Fine on the starboard bow, about two hundred metres."
+    },
+    {
+     "speaker": "Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Bosun, launch the rescue boat. Approach him from downwind. Over."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Launching the rescue boat. Approach from downwind. Over."
+    },
+    {
+     "speaker": "Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Well done. When the boat is back on board, everybody to the mess room for the debriefing."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Человек за бортом, правый борт! Человек за бортом, правый борт!",
+     "ua": "Людина за бортом, правий борт! Людина за бортом, правий борт!",
+     "pl": "Człowiek za burtą, prawa burta! Człowiek za burtą, prawa burta!",
+     "ro": "Om la apă, tribord! Om la apă, tribord!"
+    },
+    {
+     "ru": "Человек за бортом, правый борт! Бросай круг и показывай на него!",
+     "ua": "Людина за бортом, правий борт! Кидай круг і показуй на нього!",
+     "pl": "Człowiek za burtą, prawa burta! Rzuć koło i pokazuj go ręką!",
+     "ro": "Om la apă, tribord! Aruncă colacul și arată-l cu mâna!"
+    },
+    {
+     "ru": "Круг с огнём и дымом брошен. Вижу его, примерно пятьдесят метров за кормой, справа.",
+     "ua": "Круг із вогнем і димом кинуто. Бачу його, приблизно п'ятдесят метрів за кормою, праворуч.",
+     "pl": "Koło ze światłem i dymem rzucone. Widzę go, około pięćdziesięciu metrów za rufą, z prawej.",
+     "ro": "Colacul cu lumină și fum e aruncat. Îl văd, cam la cincizeci de metri pupa, la tribord."
+    },
+    {
+     "ru": "Master, Second Officer. Это учение. Человек за бортом, правый борт. Нажала MOB и положила руль право на борт. Начинаю поворот Вильямсона.",
+     "ua": "Master, Second Officer. Це навчання. Людина за бортом, правий борт. Натиснула MOB і поклала стерно право на борт. Починаю поворот Вільямсона.",
+     "pl": "Master, Second Officer. To jest ćwiczenie. Człowiek za burtą, prawa burta. Nacisnęłam MOB i położyłam ster prawo na burtę. Zaczynam zwrot Williamsona.",
+     "ro": "Master, Second Officer. Acesta este un exercițiu. Om la apă, tribord. Am apăsat MOB și am pus cârma banda dreapta. Încep întoarcerea Williamson."
+    },
+    {
+     "ru": "Хорошо. Объявите тревогу, поднимите флаг «О» и вызовите экипаж дежурной шлюпки. Поднимаюсь.",
+     "ua": "Добре. Оголосіть тривогу, підніміть прапор «О» й викличте екіпаж чергової шлюпки. Підіймаюся.",
+     "pl": "Dobrze. Ogłoś alarm, podnieś flagę Oscar i wezwij załogę łodzi ratowniczej. Idę na górę.",
+     "ro": "Bine. Dați alarma, ridicați pavilionul Oscar și chemați echipajul bărcii de urgență. Urc."
+    },
+    {
+     "ru": "Всем постам, говорит мостик. Это учение. Человек за бортом, правый борт. Экипаж дежурной шлюпки — к шлюпке.",
+     "ua": "Усім постам, говорить місток. Це навчання. Людина за бортом, правий борт. Екіпаж чергової шлюпки — до шлюпки.",
+     "pl": "Do wszystkich stanowisk, mówi mostek. To jest ćwiczenie. Człowiek za burtą, prawa burta. Załoga łodzi ratowniczej do łodzi.",
+     "ro": "Către toate posturile, aici puntea. Acesta este un exercițiu. Om la apă, tribord. Echipajul bărcii de urgență la barcă."
+    },
+    {
+     "ru": "Мостик, Bosun. Экипаж дежурной шлюпки готов, двигатель проверен. Готовы к спуску. Приём.",
+     "ua": "Місток, Bosun. Екіпаж чергової шлюпки готовий, двигун перевірено. Готові до спуску. Прийом.",
+     "pl": "Mostek, Bosun. Załoga łodzi gotowa, silnik sprawdzony. Gotowi do opuszczenia. Odbiór.",
+     "ro": "Puntea, Bosun. Echipajul bărcii e gata, motorul verificat. Gata de lansare. Recepție."
+    },
+    {
+     "ru": "Bosun, мостик. Ждите, пока не сбавим ход. Наблюдатель, ещё видишь его?",
+     "ua": "Bosun, місток. Чекайте, доки не зменшимо хід. Спостерігачу, ще бачиш його?",
+     "pl": "Bosun, mostek. Czekajcie, aż zmniejszymy prędkość. Obserwator, nadal go widzisz?",
+     "ro": "Bosun, puntea. Așteptați să reducem viteza. Om de veghe, încă îl vezi?"
+    },
+    {
+     "ru": "Да, сэр. Чуть справа по носу, около двухсот метров.",
+     "ua": "Так, сер. Трохи праворуч по носу, близько двохсот метрів.",
+     "pl": "Tak, sir. Lekko w prawo od dziobu, około dwustu metrów.",
+     "ro": "Da, domnule. Puțin la tribord de prova, cam două sute de metri."
+    },
+    {
+     "ru": "Bosun, спускайте шлюпку. Подходите к нему с подветренной стороны. Приём.",
+     "ua": "Bosun, спускайте шлюпку. Підходьте до нього з підвітряного боку. Прийом.",
+     "pl": "Bosun, opuszczajcie łódź. Podchodźcie do niego od strony zawietrznej. Odbiór.",
+     "ro": "Bosun, lansați barca. Apropiați-vă de el din partea de sub vânt. Recepție."
+    },
+    {
+     "ru": "Спускаем шлюпку. Подход с подветренной стороны. Приём.",
+     "ua": "Спускаємо шлюпку. Підхід із підвітряного боку. Прийом.",
+     "pl": "Opuszczamy łódź. Podejście od zawietrznej. Odbiór.",
+     "ro": "Lansăm barca. Apropiere de sub vânt. Recepție."
+    },
+    {
+     "ru": "Молодцы. Когда шлюпка вернётся на борт, все в столовую на разбор.",
+     "ua": "Молодці. Коли шлюпка повернеться на борт, усі в їдальню на розбір.",
+     "pl": "Dobra robota. Gdy łódź wróci na pokład, wszyscy do mesy na omówienie.",
+     "ro": "Bravo. Când barca e înapoi la bord, toată lumea în sala de mese pentru analiză."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which side did the person fall from?",
+     "options": [
+      "Forward",
+      "Port",
+      "Starboard",
+      "Aft only"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Man overboard, starboard side.\"",
+      "ru": "«Starboard side» — правый борт.",
+      "ua": "«Starboard side» — правий борт.",
+      "pl": "„Starboard side” — prawa burta.",
+      "ro": "„Starboard side” — tribord."
+     }
+    },
+    {
+     "q": "What does the AB do after throwing the lifebuoy?",
+     "options": [
+      "Goes to his cabin",
+      "Calls the agent",
+      "Jumps in",
+      "Keeps watching and reports the distance"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "He keeps pointing and gives the distance: about fifty metres astern.",
+      "ru": "Он продолжает показывать и сообщает расстояние: около пятидесяти метров за кормой.",
+      "ua": "Він продовжує показувати й повідомляє відстань: близько п'ятдесяти метрів за кормою.",
+      "pl": "Dalej pokazuje i podaje odległość: około pięćdziesięciu metrów za rufą.",
+      "ro": "Continuă să arate și dă distanța: cam cincizeci de metri pupa."
+     }
+    },
+    {
+     "q": "Why does the Second Officer put the wheel hard to starboard?",
+     "options": [
+      "To reach port",
+      "To go faster",
+      "To swing the stern away from the person",
+      "To test the steering"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "Wheel to the side the person fell keeps the propeller away from him.",
+      "ru": "Руль в сторону падения уводит винт от человека.",
+      "ua": "Стерно в бік падіння відводить гвинт від людини.",
+      "pl": "Ster na burtę upadku odsuwa śrubę od człowieka.",
+      "ro": "Cârma spre bordul căderii îndepărtează elicea de om."
+     }
+    },
+    {
+     "q": "Which flag does the Master order?",
+     "options": [
+      "Alpha",
+      "Oscar",
+      "Bravo",
+      "Papa"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Flag O (Oscar) means \"Man overboard\" in the International Code of Signals.",
+      "ru": "Флаг «О» (Oscar) по Международному своду сигналов означает «человек за бортом».",
+      "ua": "Прапор «О» (Oscar) за Міжнародним зведенням сигналів означає «людина за бортом».",
+      "pl": "Flaga O (Oscar) w Międzynarodowym Kodzie Sygnałowym znaczy „człowiek za burtą”.",
+      "ro": "Pavilionul O (Oscar) în Codul internațional de semnale înseamnă „om la apă”."
+     }
+    },
+    {
+     "q": "Why does the Master tell the Bosun to wait?",
+     "options": [
+      "The boat has no engine",
+      "The ship must reduce speed first",
+      "It is dark",
+      "The AB is tired"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Wait until we have reduced speed\" — a boat is not launched from a ship going fast.",
+      "ru": "«Wait until we have reduced speed» — шлюпку не спускают на большом ходу.",
+      "ua": "«Wait until we have reduced speed» — шлюпку не спускають на великому ходу.",
+      "pl": "„Wait until we have reduced speed” — łodzi nie opuszcza się przy dużej prędkości.",
+      "ro": "„Wait until we have reduced speed” — barca nu se lansează la viteză mare."
+     }
+    },
+    {
+     "q": "How must the rescue boat approach the person?",
+     "options": [
+      "From astern of the ship",
+      "From downwind",
+      "From any side",
+      "From upwind at full speed"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Approach him from downwind.\"",
+      "ru": "«Approach him from downwind» — с подветренной стороны.",
+      "ua": "«Approach him from downwind» — з підвітряного боку.",
+      "pl": "„Approach him from downwind” — od zawietrznej.",
+      "ro": "„Approach him from downwind” — de sub vânt."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Drill orders and the answers",
+    "ru": "Команды на учении и ответы на них",
+    "ua": "Команди на навчанні й відповіді на них",
+    "pl": "Komendy w ćwiczeniu i odpowiedzi",
+    "ro": "Ordinele la exercițiu și răspunsurile"
+   },
+   "body": {
+    "en": "In a drill, orders are short **imperatives** — the verb first, no \"please\", no \"can you\":\n• **Close** the fire door. **Stop** the ventilation. **Start** boundary cooling.\n• **Don't open** the door until the hose team is ready.\n\nThe answer repeats the order, so the officer knows it was understood:\n• \"Stop the ventilation.\" — \"**Stopping** the ventilation.\" (I'm doing it now)\n• \"Close the door.\" — \"Door **closed**.\" / \"The door **is closed**.\" (it's done)\n\nUse **-ing** while you do it, and the **past participle** (closed, stopped, isolated) when it is done.",
+    "ru": "На учении команды — короткий **повелительный наклон**: глагол первым, без «please» и «can you»:\n• **Close** the fire door. — Закрыть противопожарную дверь. **Stop** the ventilation. — Остановить вентиляцию. **Start** boundary cooling. — Начать охлаждение.\n• **Don't open** the door until the hose team is ready. — Не открывать дверь, пока рукавная группа не готова.\n\nВ ответе повторяют команду, чтобы офицер знал, что его поняли:\n• «Stop the ventilation.» — «**Stopping** the ventilation.» (делаю сейчас)\n• «Close the door.» — «Door **closed**.» / «The door **is closed**.» (сделано)\n\nПока делаете — **-ing**, когда сделано — **третья форма** (closed, stopped, isolated).",
+    "ua": "На навчанні команди — короткий **наказовий спосіб**: дієслово першим, без «please» і «can you»:\n• **Close** the fire door. — Зачинити протипожежні двері. **Stop** the ventilation. — Зупинити вентиляцію. **Start** boundary cooling. — Почати охолодження.\n• **Don't open** the door until the hose team is ready. — Не відчиняти двері, доки рукавна група не готова.\n\nУ відповіді повторюють команду, щоб офіцер знав, що його зрозуміли:\n• «Stop the ventilation.» — «**Stopping** the ventilation.» (роблю зараз)\n• «Close the door.» — «Door **closed**.» / «The door **is closed**.» (зроблено)\n\nПоки робите — **-ing**, коли зроблено — **третя форма** (closed, stopped, isolated).",
+    "pl": "W ćwiczeniu komendy to krótki **tryb rozkazujący** — czasownik pierwszy, bez „please” i „can you”:\n• **Close** the fire door. — Zamknąć drzwi przeciwpożarowe. **Stop** the ventilation. — Zatrzymać wentylację. **Start** boundary cooling. — Zacząć chłodzenie.\n• **Don't open** the door until the hose team is ready. — Nie otwierać drzwi, dopóki rota nie jest gotowa.\n\nOdpowiedź powtarza komendę, żeby oficer wiedział, że ją zrozumiano:\n• „Stop the ventilation.” — „**Stopping** the ventilation.” (robię teraz)\n• „Close the door.” — „Door **closed**.” / „The door **is closed**.” (zrobione)\n\nW trakcie — **-ing**, gdy zrobione — **trzecia forma** (closed, stopped, isolated).",
+    "ro": "La exercițiu, ordinele sunt **imperative** scurte — verbul primul, fără „please” și „can you”:\n• **Close** the fire door. — Închideți ușa antifoc. **Stop** the ventilation. — Opriți ventilația. **Start** boundary cooling. — Începeți răcirea.\n• **Don't open** the door until the hose team is ready. — Nu deschideți ușa până nu e gata echipa cu furtunul.\n\nRăspunsul repetă ordinul, ca ofițerul să știe că a fost înțeles:\n• „Stop the ventilation.” — „**Stopping** the ventilation.” (o fac acum)\n• „Close the door.” — „Door **closed**.” / „The door **is closed**.” (e gata)\n\nÎn timp ce faci — **-ing**, când e gata — **participiul** (closed, stopped, isolated)."
+   },
+   "examples": [
+    "Close the fire door.",
+    "Don't open the door until the hose team is ready.",
+    "Stopping the ventilation.",
+    "The door is closed.",
+    "The power is isolated."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Закрыть противопожарную дверь.",
+     "ua": "Зачинити протипожежні двері.",
+     "pl": "Zamknąć drzwi przeciwpożarowe.",
+     "ro": "Închideți ușa antifoc."
+    },
+    {
+     "ru": "Не открывать дверь, пока рукавная группа не готова.",
+     "ua": "Не відчиняти двері, доки рукавна група не готова.",
+     "pl": "Nie otwierać drzwi, dopóki rota wężowa nie jest gotowa.",
+     "ro": "Nu deschideți ușa până nu e gata echipa cu furtunul."
+    },
+    {
+     "ru": "Останавливаю вентиляцию.",
+     "ua": "Зупиняю вентиляцію.",
+     "pl": "Zatrzymuję wentylację.",
+     "ro": "Opresc ventilația."
+    },
+    {
+     "ru": "Дверь закрыта.",
+     "ua": "Двері зачинені.",
+     "pl": "Drzwi są zamknięte.",
+     "ro": "Ușa e închisă."
+    },
+    {
+     "ru": "Питание отключено.",
+     "ua": "Живлення відключено.",
+     "pl": "Zasilanie jest odłączone.",
+     "ro": "Alimentarea e izolată."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Saying where: places on a ship",
+     "ru": "Как сказать где: места на судне",
+     "ua": "Як сказати де: місця на судні",
+     "pl": "Jak powiedzieć gdzie: miejsca na statku",
+     "ro": "Cum spui unde: locurile pe navă"
+    },
+    "body": {
+     "en": "A report is useless if nobody can find the place. Build it from big to small:\n• **side**: port side, starboard side\n• **length**: forward, aft, amidships\n• **deck**: on the main deck, on the poop deck, in the engine room\n• **space**: in the paint store, in the galley\n\nPrepositions:\n• **on** a deck, **in** a space or room: on the main deck, in the paint store\n• **above / below**: the deck above, the space below\n• **next to / between**: the bulkhead next to the store, between hatch two and three\n• **astern / ahead**, **on the bow**: fifty metres astern, fine on the starboard bow",
+     "ru": "Доклад бесполезен, если место нельзя найти. Стройте его от большого к малому:\n• **борт**: port side — левый, starboard side — правый\n• **по длине**: forward — в носу, aft — в корме, amidships — в середине\n• **палуба**: on the main deck — на главной палубе, on the poop deck — на юте, in the engine room — в машине\n• **помещение**: in the paint store — в малярной, in the galley — на камбузе\n\nПредлоги:\n• **on** — на палубе, **in** — в помещении: on the main deck, in the paint store\n• **above / below** — выше / ниже: the deck above, the space below\n• **next to / between** — рядом / между: the bulkhead next to the store, between hatch two and three\n• **astern / ahead**, **on the bow** — за кормой / впереди, по носу: fifty metres astern, fine on the starboard bow",
+     "ua": "Доповідь марна, якщо місце не можна знайти. Будуйте її від великого до малого:\n• **борт**: port side — лівий, starboard side — правий\n• **по довжині**: forward — у носі, aft — у кормі, amidships — посередині\n• **палуба**: on the main deck — на головній палубі, on the poop deck — на юті, in the engine room — у машині\n• **приміщення**: in the paint store — у малярні, in the galley — на камбузі\n\nПрийменники:\n• **on** — на палубі, **in** — у приміщенні: on the main deck, in the paint store\n• **above / below** — вище / нижче: the deck above, the space below\n• **next to / between** — поруч / між: the bulkhead next to the store, between hatch two and three\n• **astern / ahead**, **on the bow** — за кормою / попереду, по носу: fifty metres astern, fine on the starboard bow",
+     "pl": "Meldunek jest bezużyteczny, jeśli nie da się znaleźć miejsca. Buduj go od ogółu do szczegółu:\n• **burta**: port side — lewa, starboard side — prawa\n• **długość**: forward — na dziobie, aft — na rufie, amidships — na śródokręciu\n• **pokład**: on the main deck — na pokładzie głównym, on the poop deck — na pokładzie rufowym, in the engine room — w maszynowni\n• **pomieszczenie**: in the paint store — w magazynie farb, in the galley — w kambuzie\n\nPrzyimki:\n• **on** — na pokładzie, **in** — w pomieszczeniu: on the main deck, in the paint store\n• **above / below** — nad / pod: the deck above, the space below\n• **next to / between** — obok / między: the bulkhead next to the store, between hatch two and three\n• **astern / ahead**, **on the bow** — za rufą / przed dziobem, na dziobie: fifty metres astern, fine on the starboard bow",
+     "ro": "Un raport nu folosește dacă locul nu poate fi găsit. Construiește-l de la mare la mic:\n• **bordul**: port side — babord, starboard side — tribord\n• **lungimea**: forward — la prova, aft — la pupa, amidships — la mijloc\n• **puntea**: on the main deck — pe puntea principală, on the poop deck — pe duneta, in the engine room — în compartimentul mașini\n• **încăperea**: in the paint store — în magazia de vopsea, in the galley — în bucătărie\n\nPrepoziții:\n• **on** — pe o punte, **in** — într-o încăpere: on the main deck, in the paint store\n• **above / below** — deasupra / dedesubt: the deck above, the space below\n• **next to / between** — lângă / între: the bulkhead next to the store, between hatch two and three\n• **astern / ahead**, **on the bow** — pupa / prova, în prova: fifty metres astern, fine on the starboard bow"
+    },
+    "examples": [
+     "Fire in the paint store, forward, main deck.",
+     "Smoke on the starboard side, between hatch two and three.",
+     "Cool the bulkhead next to the store.",
+     "He is fifty metres astern.",
+     "Fine on the starboard bow, about two hundred metres."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Пожар в малярной, в носу, главная палуба.",
+      "ua": "Пожежа в малярні, у носі, головна палуба.",
+      "pl": "Pożar w magazynie farb, na dziobie, pokład główny.",
+      "ro": "Incendiu în magazia de vopsea, la prova, puntea principală."
+     },
+     {
+      "ru": "Дым по правому борту, между вторым и третьим трюмом.",
+      "ua": "Дим по правому борту, між другим і третім трюмом.",
+      "pl": "Dym na prawej burcie, między ładownią dwa i trzy.",
+      "ro": "Fum la tribord, între magaziile doi și trei."
+     },
+     {
+      "ru": "Охлаждайте переборку рядом с кладовой.",
+      "ua": "Охолоджуйте перегородку поруч із коморою.",
+      "pl": "Chłodźcie przegrodę obok magazynu.",
+      "ro": "Răciți peretele de lângă magazie."
+     },
+     {
+      "ru": "Он в пятидесяти метрах за кормой.",
+      "ua": "Він за п'ятдесят метрів за кормою.",
+      "pl": "Jest pięćdziesiąt metrów za rufą.",
+      "ro": "E la cincizeci de metri pupa."
+     },
+     {
+      "ru": "Чуть справа по носу, около двухсот метров.",
+      "ua": "Трохи праворуч по носу, близько двохсот метрів.",
+      "pl": "Lekko w prawo od dziobu, około dwustu metrów.",
+      "ro": "Puțin la tribord de prova, cam două sute de metri."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "nozzle",
+    "options": [
+     "puzzle",
+     "muzzle",
+     "nozzle",
+     "nasal"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Nozzle [ˈnɒzl] — the end of the fire hose.",
+     "ru": "Nozzle [ˈnɒzl] — ствол пожарного рукава.",
+     "ua": "Nozzle [ˈnɒzl] — ствол пожежного рукава.",
+     "pl": "Nozzle [ˈnɒzl] — prądownica.",
+     "ro": "Nozzle [ˈnɒzl] — țeava furtunului."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "davit",
+    "options": [
+     "davit",
+     "divot",
+     "David",
+     "dead bit"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Fifty metres astern.",
+    "options": [
+     "15 m astern",
+     "5 m astern",
+     "50 m astern",
+     "50 m ahead"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Fifty — stress on FIF; fifteen — stress on TEEN.",
+     "ru": "Fifty — ударение на FIF; fifteen — на TEEN.",
+     "ua": "Fifty — наголос на FIF; fifteen — на TEEN.",
+     "pl": "Fifty — akcent na FIF; fifteen — na TEEN.",
+     "ro": "Fifty — accent pe FIF; fifteen — pe TEEN."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Seven short blasts and one long blast.",
+    "options": [
+     "1 short + 7 long",
+     "7 long + 1 short",
+     "7 short + 1 long",
+     "3 long"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "fire hose",
+      "tr": {
+       "en": "the long pipe for water from the fire main",
+       "ru": "пожарный рукав (шланг)",
+       "ua": "пожежний рукав",
+       "pl": "wąż pożarniczy",
+       "ro": "furtun de incendiu"
+      }
+     },
+     {
+      "en": "nozzle",
+      "tr": {
+       "en": "the end of the hose that makes a jet or spray",
+       "ru": "ствол (насадка) пожарного рукава",
+       "ua": "ствол (насадка) пожежного рукава",
+       "pl": "prądownica",
+       "ro": "țeava de refulare (ajutajul)"
+      }
+     },
+     {
+      "en": "extinguisher",
+      "tr": {
+       "en": "a portable bottle to put out a small fire",
+       "ru": "огнетушитель",
+       "ua": "вогнегасник",
+       "pl": "gaśnica",
+       "ro": "stingător"
+      }
+     },
+     {
+      "en": "smoke",
+      "tr": {
+       "en": "the grey or black cloud from a fire",
+       "ru": "дым",
+       "ua": "дим",
+       "pl": "dym",
+       "ro": "fum"
+      }
+     },
+     {
+      "en": "fire door",
+      "tr": {
+       "en": "a door that stops fire and smoke spreading",
+       "ru": "противопожарная дверь",
+       "ua": "протипожежні двері",
+       "pl": "drzwi przeciwpożarowe",
+       "ro": "ușă antifoc"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "lifeboat",
+      "tr": {
+       "en": "the ship's covered survival boat",
+       "ru": "спасательная шлюпка",
+       "ua": "рятувальна шлюпка",
+       "pl": "szalupa ratunkowa",
+       "ro": "barcă de salvare"
+      }
+     },
+     {
+      "en": "liferaft",
+      "tr": {
+       "en": "an inflatable raft in a white canister",
+       "ru": "спасательный плот",
+       "ua": "рятувальний пліт",
+       "pl": "tratwa ratunkowa",
+       "ro": "plută de salvare"
+      }
+     },
+     {
+      "en": "davit",
+      "tr": {
+       "en": "the arm that lowers a boat over the side",
+       "ru": "шлюпбалка",
+       "ua": "шлюпбалка",
+       "pl": "żuraw szalupowy",
+       "ro": "gruie (davită)"
+      }
+     },
+     {
+      "en": "lifebuoy",
+      "tr": {
+       "en": "the ring you throw to a person in the water",
+       "ru": "спасательный круг",
+       "ua": "рятувальний круг",
+       "pl": "koło ratunkowe",
+       "ro": "colac de salvare"
+      }
+     },
+     {
+      "en": "rescue boat",
+      "tr": {
+       "en": "a fast boat to pick people out of the water",
+       "ru": "дежурная (спасательная) шлюпка",
+       "ua": "чергова (рятувальна) шлюпка",
+       "pl": "łódź ratownicza",
+       "ro": "barcă de urgență (de salvare rapidă)"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "lifebuoy",
+    "answer": "lifebuoy",
+    "alts": [
+     "life buoy"
+    ]
+   },
+   {
+    "type": "type",
+    "say": "This is a drill.",
+    "answer": "this is a drill"
+   },
+   {
+    "type": "type",
+    "say": "Close the fire door.",
+    "answer": "close the fire door"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report a fire",
+     "ru": "Доложите о пожаре",
+     "ua": "Доповідайте про пожежу",
+     "pl": "Zamelduj pożar",
+     "ro": "Raportează un incendiu"
+    },
+    "options": [
+     "Paint store is hot, I think.",
+     "Come quick, problem!",
+     "There is maybe fire somewhere.",
+     "Fire in the paint store, forward, main deck."
+    ],
+    "correct": 3,
+    "why": {
+     "en": "What, then where: space, forward or aft, deck.",
+     "ru": "Что, потом где: помещение, нос или корма, палуба.",
+     "ua": "Що, потім де: приміщення, ніс чи корма, палуба.",
+     "pl": "Co, potem gdzie: pomieszczenie, dziób czy rufa, pokład.",
+     "ro": "Ce, apoi unde: încăperea, prova sau pupa, puntea."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Confirm the door is closed",
+     "ru": "Подтвердите, что дверь закрыта",
+     "ua": "Підтвердіть, що двері зачинені",
+     "pl": "Potwierdź, że drzwi są zamknięte",
+     "ro": "Confirmă că ușa e închisă"
+    },
+    "options": [
+     "The door is closing maybe.",
+     "The door closes.",
+     "I close door.",
+     "The door is closed."
+    ],
+    "correct": 3,
+    "why": {
+     "en": "When it's done: is + past participle.",
+     "ru": "Когда сделано: is + третья форма.",
+     "ua": "Коли зроблено: is + третя форма.",
+     "pl": "Gdy zrobione: is + trzecia forma.",
+     "ro": "Când e gata: is + participiul."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell everyone the drill has finished",
+     "ru": "Сообщите всем, что учение закончено",
+     "ua": "Повідомте всім, що навчання закінчено",
+     "pl": "Powiedz wszystkim, że ćwiczenie się skończyło",
+     "ro": "Anunță-i pe toți că exercițiul s-a terminat"
+    },
+    "options": [
+     "Drill over, go sleep.",
+     "No more drill maybe.",
+     "This is a drill. The drill is finished. This is a drill.",
+     "Finish now, OK?"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Start and end with \"This is a drill\".",
+     "ru": "В начале и в конце — «This is a drill».",
+     "ua": "На початку й наприкінці — «This is a drill».",
+     "pl": "Na początku i na końcu — „This is a drill”.",
+     "ro": "La început și la sfârșit — „This is a drill”."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Fire ___ the paint store.",
+    "options": [
+     "on",
+     "in",
+     "at",
+     "under"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "In a space or room.",
+     "ru": "In — в помещении.",
+     "ua": "In — у приміщенні.",
+     "pl": "In — w pomieszczeniu.",
+     "ro": "In — într-o încăpere."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Smoke ___ the main deck.",
+    "options": [
+     "in",
+     "at",
+     "on",
+     "into"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "On a deck.",
+     "ru": "On — на палубе.",
+     "ua": "On — на палубі.",
+     "pl": "On — na pokładzie.",
+     "ro": "On — pe o punte."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "\"Stop the ventilation.\" — \"___ the ventilation.\"",
+    "options": [
+     "Stop",
+     "Stopping",
+     "Stops",
+     "To stop"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Repeat with -ing while you do it.",
+     "ru": "Повторите с -ing, пока выполняете.",
+     "ua": "Повторіть із -ing, поки виконуєте.",
+     "pl": "Powtórz z -ing w trakcie.",
+     "ro": "Repetă cu -ing în timp ce execuți."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The power is ___.",
+    "options": [
+     "isolates",
+     "isolated",
+     "isolating",
+     "isolate"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Done: is + past participle.",
+     "ru": "Сделано: is + третья форма.",
+     "ua": "Зроблено: is + третя форма.",
+     "pl": "Zrobione: is + trzecia forma.",
+     "ro": "Gata: is + participiul."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "___ open the door until the hose team is ready.",
+    "options": [
+     "Don't",
+     "Not",
+     "Doesn't",
+     "No"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A negative order: Don't + verb.",
+     "ru": "Запрет: Don't + глагол.",
+     "ua": "Заборона: Don't + дієслово.",
+     "pl": "Zakaz: Don't + czasownik.",
+     "ro": "Interdicție: Don't + verb."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the lifebuoy",
+     "and keep",
+     "throw",
+     "pointing"
+    ],
+    "answer": "throw the lifebuoy and keep pointing",
+    "hint": {
+     "en": "Throw the lifebuoy and keep pointing.",
+     "ru": "Брось круг и продолжай показывать.",
+     "ua": "Кинь круг і продовжуй показувати.",
+     "pl": "Rzuć koło i pokazuj dalej.",
+     "ro": "Aruncă colacul și arată în continuare."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "fire party",
+     "ready",
+     "the"
+    ],
+    "answer": "the fire party is ready",
+    "hint": {
+     "en": "The fire party is ready.",
+     "ru": "Пожарная партия готова.",
+     "ua": "Пожежна партія готова.",
+     "pl": "Grupa przeciwpożarowa jest gotowa.",
+     "ro": "Echipa de incendiu e gata."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "on the deck",
+     "start",
+     "above",
+     "boundary cooling"
+    ],
+    "answer": "start boundary cooling on the deck above",
+    "hint": {
+     "en": "Start boundary cooling on the deck above.",
+     "ru": "Начните охлаждение палубы сверху.",
+     "ua": "Почніть охолодження палуби зверху.",
+     "pl": "Zacznij chłodzenie pokładu powyżej.",
+     "ro": "Începe răcirea punții de deasupra."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Under SOLAS, how often must each crew member take part in a fire drill?",
+    "options": [
+     "Only on passenger ships",
+     "Once every five years",
+     "At least once a month",
+     "Once a year"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "SOLAS III/19: one abandon ship and one fire drill every month.",
+     "ru": "СОЛАС III/19: одно учение по оставлению судна и одно пожарное в месяц.",
+     "ua": "СОЛАС III/19: одне навчання із залишення судна й одне пожежне на місяць.",
+     "pl": "SOLAS III/19: jedno ćwiczenie opuszczania statku i jedno przeciwpożarowe w miesiącu.",
+     "ro": "SOLAS III/19: un exercițiu de abandonare și unul de incendiu pe lună."
+    }
+   },
+   {
+    "q": "Drills are held within 24 hours of leaving port if more than ___ of the crew have not taken part in drills on that ship the previous month.",
+    "options": [
+     "75%",
+     "50%",
+     "25%",
+     "5%"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "SOLAS III/19: more than 25%.",
+     "ru": "СОЛАС III/19: более 25%.",
+     "ua": "СОЛАС III/19: понад 25%.",
+     "pl": "SOLAS III/19: ponad 25%.",
+     "ro": "SOLAS III/19: peste 25%."
+    }
+   },
+   {
+    "q": "The general emergency alarm is:",
+    "options": [
+     "Continuous ringing for one minute",
+     "Three long blasts",
+     "One long blast",
+     "Seven or more short blasts and one long blast"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "7+ short and 1 long.",
+     "ru": "7+ коротких и 1 длинный.",
+     "ua": "7+ коротких і 1 довгий.",
+     "pl": "7+ krótkich i 1 długi.",
+     "ro": "7+ scurte și 1 lung."
+    }
+   },
+   {
+    "q": "Who gives the order to abandon ship?",
+    "options": [
+     "The Bosun",
+     "Any officer",
+     "The Master",
+     "The first person who sees danger"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Only the Master, by voice.",
+     "ru": "Только Master, голосом.",
+     "ua": "Лише Master, голосом.",
+     "pl": "Tylko Master, głosem.",
+     "ro": "Doar Master-ul, cu voce."
+    }
+   },
+   {
+    "q": "How often must each lifeboat be launched with its crew and manoeuvred in the water?",
+    "options": [
+     "Never — only in an emergency",
+     "Every week",
+     "Every five years",
+     "At least every three months"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "SOLAS III/19: at least once every three months.",
+     "ru": "СОЛАС III/19: минимум раз в три месяца.",
+     "ua": "СОЛАС III/19: щонайменше раз на три місяці.",
+     "pl": "SOLAS III/19: co najmniej raz na trzy miesiące.",
+     "ro": "SOLAS III/19: cel puțin o dată la trei luni."
+    }
+   },
+   {
+    "q": "Enclosed space entry and rescue drills are held at least:",
+    "options": [
+     "every week",
+     "every year",
+     "every two months",
+     "every five years"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "SOLAS III/19: every two months.",
+     "ru": "СОЛАС III/19: раз в два месяца.",
+     "ua": "СОЛАС III/19: раз на два місяці.",
+     "pl": "SOLAS III/19: co dwa miesiące.",
+     "ro": "SOLAS III/19: o dată la două luni."
+    }
+   },
+   {
+    "q": "You see a person fall overboard. First you:",
+    "options": [
+     "Jump in after him",
+     "Shout \"Man overboard\" and the side, and throw a lifebuoy",
+     "Go to find the Master",
+     "Take a photo"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Shout, throw, keep pointing, report.",
+     "ru": "Крикнуть, бросить круг, показывать, доложить.",
+     "ua": "Крикнути, кинути круг, показувати, доповісти.",
+     "pl": "Krzyknąć, rzucić koło, pokazywać, zameldować.",
+     "ro": "Strigi, arunci colacul, arăți, raportezi."
+    }
+   },
+   {
+    "q": "Someone falls from the port side. The wheel is put:",
+    "options": [
+     "hard to port",
+     "on autopilot",
+     "hard to starboard",
+     "midships"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "To the side the person fell, to swing the stern away.",
+     "ru": "В сторону падения — чтобы отвести корму.",
+     "ua": "У бік падіння — щоб відвести корму.",
+     "pl": "Na burtę upadku, by odsunąć rufę.",
+     "ro": "Spre bordul căderii, ca să îndepărteze pupa."
+    }
+   },
+   {
+    "q": "A Williamson turn:",
+    "options": [
+     "is used for mooring",
+     "stops the engine",
+     "brings the ship back along her own track",
+     "is a fire signal"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "It returns the ship onto her own track.",
+     "ru": "Возвращает судно на собственный след.",
+     "ua": "Повертає судно на власний слід.",
+     "pl": "Sprowadza statek na jego ślad.",
+     "ro": "Aduce nava înapoi pe drumul ei."
+    }
+   },
+   {
+    "q": "Under the LSA Code, a lifejacket must be put on correctly within:",
+    "options": [
+     "ten minutes",
+     "five minutes",
+     "one minute",
+     "two seconds"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "LSA Code: one minute, without help.",
+     "ru": "Кодекс LSA: одна минута, без помощи.",
+     "ua": "Кодекс LSA: одна хвилина, без допомоги.",
+     "pl": "Kodeks LSA: jedna minuta, bez pomocy.",
+     "ro": "Codul LSA: un minut, fără ajutor."
+    }
+   },
+   {
+    "q": "What frees a liferaft automatically if the ship sinks?",
+    "options": [
+     "The davit",
+     "The hydrostatic release",
+     "The SART",
+     "The lifebuoy"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The hydrostatic release unit.",
+     "ru": "Гидростат.",
+     "ua": "Гідростат.",
+     "pl": "Zwalniak hydrostatyczny.",
+     "ro": "Dispozitivul hidrostatic."
+    }
+   },
+   {
+    "q": "Before CO2 is released into a space:",
+    "options": [
+     "the fire party goes in",
+     "the doors are opened",
+     "the space is evacuated and everyone is accounted for, on the Master's order",
+     "nothing is needed"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "CO2 kills people: headcount first, then the Master's order.",
+     "ru": "CO2 убивает людей: сначала подсчёт, потом приказ Master.",
+     "ua": "CO2 вбиває людей: спершу підрахунок, потім наказ Master.",
+     "pl": "CO2 zabija ludzi: najpierw liczenie, potem rozkaz Mastera.",
+     "ro": "CO2 ucide oameni: întâi numărătoarea, apoi ordinul Master-ului."
+    }
+   },
+   {
+    "q": "\"Close the door.\" The correct answer when it is done:",
+    "options": [
+     "Close door yes.",
+     "Door close.",
+     "I closing.",
+     "Door closed."
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Done: past participle.",
+     "ru": "Сделано — третья форма.",
+     "ua": "Зроблено — третя форма.",
+     "pl": "Zrobione — trzecia forma.",
+     "ro": "Gata — participiul."
+    }
+   },
+   {
+    "q": "Smoke is ___ the starboard side, ___ hatch two and three.",
+    "options": [
+     "on / between",
+     "on / next",
+     "at / under",
+     "in / among"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "On the side; between two things.",
+     "ru": "On — по борту; between — между двумя.",
+     "ua": "On — по борту; between — між двома.",
+     "pl": "On — na burcie; between — między dwoma.",
+     "ro": "On — pe bord; between — între două."
+    }
+   },
+   {
+    "q": "Why is a debriefing held after a drill?",
+    "options": [
+     "To learn what went well and what to change",
+     "Because the port asks",
+     "To punish mistakes",
+     "To fill time"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "The lessons go into the next drill.",
+     "ru": "Выводы идут в следующее учение.",
+     "ua": "Висновки йдуть у наступне навчання.",
+     "pl": "Wnioski trafiają do następnego ćwiczenia.",
+     "ro": "Concluziile intră în exercițiul următor."
+    }
+   }
+  ]
+ }
+}

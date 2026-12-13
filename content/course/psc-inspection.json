@@ -1,0 +1,2196 @@
+{
+ "slug": "psc-inspection",
+ "module": 16,
+ "position": 1,
+ "free": false,
+ "track": "common",
+ "audience": "all",
+ "title": {
+  "en": "Port State Control: answering an inspector",
+  "ru": "Port State Control: как отвечать инспектору",
+  "ua": "Port State Control: як відповідати інспектору",
+  "pl": "Port State Control: jak odpowiadać inspektorowi",
+  "ro": "Port State Control: cum răspunzi inspectorului"
+ },
+ "summary": {
+  "en": "An inspector's questions on deck and a demonstration in the engine room: what PSC checks, your documents, hours of rest, deficiency codes and detention, and how to answer.",
+  "ru": "Вопросы инспектора на палубе и демонстрация в машине: что проверяет PSC, ваши документы, часы отдыха, коды замечаний и задержание, и как отвечать.",
+  "ua": "Питання інспектора на палубі й демонстрація в машині: що перевіряє PSC, ваші документи, години відпочинку, коди зауважень і затримання, і як відповідати.",
+  "pl": "Pytania inspektora na pokładzie i pokaz w maszynowni: co sprawdza PSC, twoje dokumenty, godziny odpoczynku, kody uchybień i zatrzymanie oraz jak odpowiadać.",
+  "ro": "Întrebările inspectorului pe punte și o demonstrație în compartimentul mașini: ce verifică PSC, documentele tale, orele de odihnă, codurile deficiențelor și reținerea, și cum răspunzi."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for a PSC inspection: inspector, certificate, endorsement, medical certificate, hours of rest, deficiency, detention, rectify, emergency fire pump…",
+    "know what PSC is, how an inspection runs, which documents you need, the hours of rest rules, the action codes and how to answer an inspector",
+    "follow an inspector's questions to an AB and a demonstration in the engine room by ear",
+    "answer yes/no and wh- questions correctly, and ask when you don't understand"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз для проверки PSC: inspector, certificate, endorsement, medical certificate, hours of rest, deficiency, detention, rectify, emergency fire pump…",
+    "узнаете, что такое PSC, как идёт проверка, какие документы нужны, правила часов отдыха, коды действий и как отвечать инспектору",
+    "поймёте на слух вопросы инспектора к AB и демонстрацию в машине",
+    "научитесь правильно отвечать на вопросы «да / нет» и с what, where, how long и переспрашивать, когда не поняли"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз для перевірки PSC: inspector, certificate, endorsement, medical certificate, hours of rest, deficiency, detention, rectify, emergency fire pump…",
+    "дізнаєтеся, що таке PSC, як іде перевірка, які документи потрібні, правила годин відпочинку, коди дій і як відповідати інспекторові",
+    "зрозумієте на слух питання інспектора до AB і демонстрацію в машині",
+    "навчитеся правильно відповідати на питання «так / ні» й з what, where, how long і перепитувати, коли не зрозуміли"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów do inspekcji PSC: inspector, certificate, endorsement, medical certificate, hours of rest, deficiency, detention, rectify, emergency fire pump…",
+    "dowiesz się, czym jest PSC, jak przebiega inspekcja, jakie dokumenty są potrzebne, zasady godzin odpoczynku, kody działań i jak odpowiadać inspektorowi",
+    "zrozumiesz ze słuchu pytania inspektora do AB i pokaz w maszynowni",
+    "nauczysz się poprawnie odpowiadać na pytania „tak / nie” i z what, where, how long oraz dopytywać, gdy nie rozumiesz"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii pentru o inspecție PSC: inspector, certificate, endorsement, medical certificate, hours of rest, deficiency, detention, rectify, emergency fire pump…",
+    "aflați ce e PSC, cum decurge inspecția, ce documente trebuie, regulile orelor de odihnă, codurile de acțiune și cum îi răspunzi inspectorului",
+    "înțelegeți după ureche întrebările inspectorului către un AB și o demonstrație în compartimentul mașini",
+    "răspundeți corect la întrebări „da / nu” și cu what, where, how long și întrebați când nu înțelegeți"
+   ]
+  },
+  "words": [
+   {
+    "w": "Port State Control",
+    "ipa": "/pɔːt steɪt kənˈtrəʊl/",
+    "cyr": "по:т стэйт кэнтро́ул",
+    "tr": {
+     "en": "inspection of foreign ships by the port's country; PSC",
+     "ru": "контроль государства порта (PSC)",
+     "ua": "контроль держави порту (PSC)",
+     "pl": "kontrola państwa portu (PSC)",
+     "ro": "controlul statului portului (PSC)"
+    },
+    "ex": "Port State Control is coming on board at ten.",
+    "exTr": {
+     "ru": "Port State Control поднимается на борт в десять.",
+     "ua": "Port State Control піднімається на борт о десятій.",
+     "pl": "Port State Control wchodzi na statek o dziesiątej.",
+     "ro": "Port State Control vine la bord la zece."
+    },
+    "forms": [
+     "psc"
+    ]
+   },
+   {
+    "w": "inspector",
+    "ipa": "/ɪnˈspektə/",
+    "cyr": "инспэ́ктэ",
+    "tr": {
+     "en": "the official who checks the ship",
+     "ru": "инспектор",
+     "ua": "інспектор",
+     "pl": "inspektor",
+     "ro": "inspector"
+    },
+    "ex": "The inspector wants to see your certificates.",
+    "exTr": {
+     "ru": "Инспектор хочет посмотреть твои дипломы и свидетельства.",
+     "ua": "Інспектор хоче подивитися твої дипломи й свідоцтва.",
+     "pl": "Inspektor chce zobaczyć twoje świadectwa.",
+     "ro": "Inspectorul vrea să-ți vadă certificatele."
+    },
+    "forms": [
+     "inspector",
+     "inspectors"
+    ]
+   },
+   {
+    "w": "inspection",
+    "ipa": "/ɪnˈspekʃn/",
+    "cyr": "инспэ́кшн",
+    "tr": {
+     "en": "an official check",
+     "ru": "проверка, инспекция",
+     "ua": "перевірка, інспекція",
+     "pl": "inspekcja",
+     "ro": "inspecție"
+    },
+    "ex": "The inspection took four hours.",
+    "exTr": {
+     "ru": "Проверка длилась четыре часа.",
+     "ua": "Перевірка тривала чотири години.",
+     "pl": "Inspekcja trwała cztery godziny.",
+     "ro": "Inspecția a durat patru ore."
+    },
+    "forms": [
+     "inspection",
+     "inspections",
+     "inspect"
+    ]
+   },
+   {
+    "w": "certificate",
+    "ipa": "/səˈtɪfɪkət/",
+    "cyr": "сэти́фикэт",
+    "tr": {
+     "en": "an official paper that proves a qualification",
+     "ru": "свидетельство, сертификат",
+     "ua": "свідоцтво, сертифікат",
+     "pl": "świadectwo, certyfikat",
+     "ro": "certificat"
+    },
+    "ex": "Can I see your certificates, please?",
+    "exTr": {
+     "ru": "Покажите, пожалуйста, ваши свидетельства.",
+     "ua": "Покажіть, будь ласка, ваші свідоцтва.",
+     "pl": "Czy mogę zobaczyć pana świadectwa?",
+     "ro": "Pot să vă văd certificatele, vă rog?"
+    },
+    "forms": [
+     "certificate",
+     "certificates"
+    ]
+   },
+   {
+    "w": "Certificate of Competency",
+    "ipa": "/səˈtɪfɪkət əv ˈkɒmpɪtənsi/",
+    "cyr": "сэти́фикэт эв ко́мпитэнси",
+    "tr": {
+     "en": "an officer's licence under STCW; CoC",
+     "ru": "диплом (рабочий диплом по ПДНВ)",
+     "ua": "диплом (робочий диплом за ПДНВ)",
+     "pl": "dyplom (świadectwo kompetencji)",
+     "ro": "brevet (certificat de competență)"
+    },
+    "ex": "His Certificate of Competency was issued in Ukraine.",
+    "exTr": {
+     "ru": "Его диплом выдан в Украине.",
+     "ua": "Його диплом видано в Україні.",
+     "pl": "Jego dyplom wydano na Ukrainie.",
+     "ro": "Brevetul lui a fost emis în Ucraina."
+    },
+    "forms": [
+     "competency",
+     "coc"
+    ]
+   },
+   {
+    "w": "endorsement",
+    "ipa": "/ɪnˈdɔːsmənt/",
+    "cyr": "индо́:смэнт",
+    "tr": {
+     "en": "the flag state's paper that recognises a foreign CoC",
+     "ru": "подтверждение диплома флагом (эндорсмент)",
+     "ua": "підтвердження диплома прапором (ендорсмент)",
+     "pl": "potwierdzenie dyplomu przez banderę",
+     "ro": "viza statului de pavilion pe brevet"
+    },
+    "ex": "You also need the flag endorsement for your CoC.",
+    "exTr": {
+     "ru": "К диплому нужен ещё эндорсмент флага.",
+     "ua": "До диплома потрібен ще ендорсмент прапора.",
+     "pl": "Do dyplomu potrzebne jest też potwierdzenie bandery.",
+     "ro": "Pentru brevet ai nevoie și de viza pavilionului."
+    },
+    "forms": [
+     "endorsement",
+     "endorsed"
+    ]
+   },
+   {
+    "w": "medical certificate",
+    "ipa": "/ˈmedɪkl səˈtɪfɪkət/",
+    "cyr": "мэ́дикл сэти́фикэт",
+    "tr": {
+     "en": "the paper that says you are fit for work at sea",
+     "ru": "медицинское свидетельство (медкомиссия)",
+     "ua": "медичне свідоцтво (медкомісія)",
+     "pl": "świadectwo zdrowia",
+     "ro": "certificat medical"
+    },
+    "ex": "Your medical certificate expires in February.",
+    "exTr": {
+     "ru": "Твоё медсвидетельство истекает в феврале.",
+     "ua": "Твоє медсвідоцтво спливає в лютому.",
+     "pl": "Twoje świadectwo zdrowia wygasa w lutym.",
+     "ro": "Certificatul tău medical expiră în februarie."
+    },
+    "forms": [
+     "medical"
+    ]
+   },
+   {
+    "w": "expire",
+    "ipa": "/ɪkˈspaɪə/",
+    "cyr": "икспа́йэ",
+    "tr": {
+     "en": "to stop being valid",
+     "ru": "истекать (о сроке)",
+     "ua": "спливати (про строк)",
+     "pl": "wygasać, tracić ważność",
+     "ro": "a expira"
+    },
+    "ex": "Check when your certificates expire.",
+    "exTr": {
+     "ru": "Проверь, когда истекают твои свидетельства.",
+     "ua": "Перевір, коли спливають твої свідоцтва.",
+     "pl": "Sprawdź, kiedy wygasają twoje świadectwa.",
+     "ro": "Verifică când îți expiră certificatele."
+    },
+    "forms": [
+     "expire",
+     "expires",
+     "expired",
+     "expiry"
+    ]
+   },
+   {
+    "w": "hours of rest",
+    "ipa": "/ˈaʊəz əv rest/",
+    "cyr": "а́уэз эв рэст",
+    "tr": {
+     "en": "the time off work you must have each day and week",
+     "ru": "часы отдыха",
+     "ua": "години відпочинку",
+     "pl": "godziny odpoczynku",
+     "ro": "orele de odihnă"
+    },
+    "ex": "The inspector checks the hours of rest records.",
+    "exTr": {
+     "ru": "Инспектор проверяет записи часов отдыха.",
+     "ua": "Інспектор перевіряє записи годин відпочинку.",
+     "pl": "Inspektor sprawdza ewidencję godzin odpoczynku.",
+     "ro": "Inspectorul verifică înregistrările orelor de odihnă."
+    },
+    "forms": [
+     "rest"
+    ]
+   },
+   {
+    "w": "record",
+    "ipa": "/ˈrekɔːd/",
+    "cyr": "рэ́ко:д",
+    "tr": {
+     "en": "a written note of what happened",
+     "ru": "запись, журнал учёта",
+     "ua": "запис, журнал обліку",
+     "pl": "zapis, ewidencja",
+     "ro": "înregistrare"
+    },
+    "ex": "The records must show the real hours.",
+    "exTr": {
+     "ru": "Записи должны показывать реальные часы.",
+     "ua": "Записи мають показувати реальні години.",
+     "pl": "Zapisy muszą pokazywać rzeczywiste godziny.",
+     "ro": "Înregistrările trebuie să arate orele reale."
+    },
+    "forms": [
+     "record",
+     "records"
+    ]
+   },
+   {
+    "w": "deficiency",
+    "ipa": "/dɪˈfɪʃnsi/",
+    "cyr": "дифи́шнси",
+    "tr": {
+     "en": "something found wrong in an inspection",
+     "ru": "замечание, несоответствие",
+     "ua": "зауваження, невідповідність",
+     "pl": "uchybienie, niezgodność",
+     "ro": "deficiență"
+    },
+    "ex": "The inspector found three deficiencies.",
+    "exTr": {
+     "ru": "Инспектор нашёл три замечания.",
+     "ua": "Інспектор знайшов три зауваження.",
+     "pl": "Inspektor stwierdził trzy uchybienia.",
+     "ro": "Inspectorul a găsit trei deficiențe."
+    },
+    "forms": [
+     "deficiency",
+     "deficiencies"
+    ]
+   },
+   {
+    "w": "detention",
+    "ipa": "/dɪˈtenʃn/",
+    "cyr": "дитэ́ншн",
+    "tr": {
+     "en": "the ship is not allowed to sail until things are fixed",
+     "ru": "задержание судна",
+     "ua": "затримання судна",
+     "pl": "zatrzymanie statku",
+     "ro": "reținerea navei"
+    },
+    "ex": "A detention costs the company a lot of money.",
+    "exTr": {
+     "ru": "Задержание дорого обходится компании.",
+     "ua": "Затримання дорого коштує компанії.",
+     "pl": "Zatrzymanie kosztuje firmę dużo pieniędzy.",
+     "ro": "O reținere costă compania mulți bani."
+    },
+    "forms": [
+     "detention",
+     "detained",
+     "detain"
+    ]
+   },
+   {
+    "w": "rectify",
+    "ipa": "/ˈrektɪfaɪ/",
+    "cyr": "рэ́ктифай",
+    "tr": {
+     "en": "to put right, to fix",
+     "ru": "устранить (замечание)",
+     "ua": "усунути (зауваження)",
+     "pl": "usunąć (uchybienie)",
+     "ro": "a remedia"
+    },
+    "ex": "To be rectified before departure.",
+    "exTr": {
+     "ru": "Устранить до отхода.",
+     "ua": "Усунути до відходу.",
+     "pl": "Do usunięcia przed wyjściem.",
+     "ro": "De remediat înainte de plecare."
+    },
+    "forms": [
+     "rectify",
+     "rectified"
+    ]
+   },
+   {
+    "w": "clear grounds",
+    "ipa": "/klɪə ɡraʊndz/",
+    "cyr": "кли́э гра́ундз",
+    "tr": {
+     "en": "a good reason to believe the ship does not comply",
+     "ru": "явные основания (для детальной проверки)",
+     "ua": "явні підстави (для детальної перевірки)",
+     "pl": "wyraźne podstawy",
+     "ro": "motive clare"
+    },
+    "ex": "With clear grounds, the inspector does a more detailed inspection.",
+    "exTr": {
+     "ru": "При явных основаниях инспектор проводит более детальную проверку.",
+     "ua": "За явних підстав інспектор проводить детальнішу перевірку.",
+     "pl": "Przy wyraźnych podstawach inspektor robi szczegółową inspekcję.",
+     "ro": "Cu motive clare, inspectorul face o inspecție mai detaliată."
+    },
+    "forms": [
+     "grounds"
+    ]
+   },
+   {
+    "w": "emergency fire pump",
+    "ipa": "/ɪˈmɜːdʒənsi faɪə pʌmp/",
+    "cyr": "имё́:джэнси фа́йэ памп",
+    "tr": {
+     "en": "a fire pump outside the engine room, for when the main pumps are lost",
+     "ru": "аварийный пожарный насос",
+     "ua": "аварійний пожежний насос",
+     "pl": "awaryjna pompa pożarowa",
+     "ro": "pompa de incendiu de avarie"
+    },
+    "ex": "I'd like to see the emergency fire pump started.",
+    "exTr": {
+     "ru": "Я хотел бы посмотреть пуск аварийного пожарного насоса.",
+     "ua": "Я хотів би подивитися пуск аварійного пожежного насоса.",
+     "pl": "Chciałbym zobaczyć uruchomienie awaryjnej pompy pożarowej.",
+     "ro": "Aș vrea să văd pornirea pompei de incendiu de avarie."
+    },
+    "forms": [
+     "pump",
+     "pumps"
+    ]
+   },
+   {
+    "w": "emergency generator",
+    "ipa": "/ɪˈmɜːdʒənsi ˈdʒenəreɪtə/",
+    "cyr": "имё́:джэнси дже́нэрэйтэ",
+    "tr": {
+     "en": "the generator that gives power when the main ones stop",
+     "ru": "аварийный генератор",
+     "ua": "аварійний генератор",
+     "pl": "generator awaryjny",
+     "ro": "generator de avarie"
+    },
+    "ex": "The emergency generator is tested every week.",
+    "exTr": {
+     "ru": "Аварийный генератор проверяют каждую неделю.",
+     "ua": "Аварійний генератор перевіряють щотижня.",
+     "pl": "Generator awaryjny testuje się co tydzień.",
+     "ro": "Generatorul de avarie se testează săptămânal."
+    },
+    "forms": [
+     "generator",
+     "generators"
+    ]
+   },
+   {
+    "w": "quick-closing valve",
+    "ipa": "/ˌkwɪk ˈkləʊzɪŋ vælv/",
+    "cyr": "квик кло́узин вэлв",
+    "tr": {
+     "en": "a valve on a fuel tank that can be shut from outside the space",
+     "ru": "быстрозапорный клапан",
+     "ua": "швидкозапірний клапан",
+     "pl": "zawór szybkozamykający",
+     "ro": "valvă cu închidere rapidă"
+    },
+    "ex": "Show me where the quick-closing valves are operated from.",
+    "exTr": {
+     "ru": "Покажите, откуда управляются быстрозапорные клапаны.",
+     "ua": "Покажіть, звідки керуються швидкозапірні клапани.",
+     "pl": "Proszę pokazać, skąd się uruchamia zawory szybkozamykające.",
+     "ro": "Arătați-mi de unde se acționează valvele cu închidere rapidă."
+    },
+    "forms": [
+     "quick-closing",
+     "valve",
+     "valves"
+    ]
+   },
+   {
+    "w": "familiar with",
+    "ipa": "/fəˈmɪliə wɪð/",
+    "cyr": "фэми́лиэ виз",
+    "tr": {
+     "en": "knowing something well",
+     "ru": "знать, быть знакомым (с оборудованием)",
+     "ua": "знати, бути знайомим (з обладнанням)",
+     "pl": "znać, być zaznajomionym",
+     "ro": "a fi familiarizat cu"
+    },
+    "ex": "Crew must be familiar with their duties.",
+    "exTr": {
+     "ru": "Экипаж должен знать свои обязанности.",
+     "ua": "Екіпаж має знати свої обов'язки.",
+     "pl": "Załoga musi znać swoje obowiązki.",
+     "ro": "Echipajul trebuie să-și cunoască sarcinile."
+    },
+    "forms": [
+     "familiar"
+    ]
+   },
+   {
+    "w": "demonstrate",
+    "ipa": "/ˈdemənstreɪt/",
+    "cyr": "дэ́мэнстрэйт",
+    "tr": {
+     "en": "to show how something works by doing it",
+     "ru": "продемонстрировать, показать в работе",
+     "ua": "продемонструвати, показати в роботі",
+     "pl": "zademonstrować, pokazać",
+     "ro": "a demonstra"
+    },
+    "ex": "Can you demonstrate how to start it?",
+    "exTr": {
+     "ru": "Можете показать, как его запускают?",
+     "ua": "Можете показати, як його запускають?",
+     "pl": "Może pan pokazać, jak to się uruchamia?",
+     "ro": "Puteți demonstra cum se pornește?"
+    },
+    "forms": [
+     "demonstrate",
+     "demonstration"
+    ]
+   },
+   {
+    "w": "logbook",
+    "ipa": "/ˈlɒɡbʊk/",
+    "cyr": "ло́гбук",
+    "tr": {
+     "en": "the ship's official diary",
+     "ru": "судовой журнал",
+     "ua": "судновий журнал",
+     "pl": "dziennik okrętowy",
+     "ro": "jurnal de bord"
+    },
+    "ex": "Drills are entered in the logbook.",
+    "exTr": {
+     "ru": "Учения записывают в судовой журнал.",
+     "ua": "Навчання записують у судновий журнал.",
+     "pl": "Ćwiczenia wpisuje się do dziennika.",
+     "ro": "Exercițiile se trec în jurnalul de bord."
+    },
+    "forms": [
+     "logbook",
+     "log"
+    ]
+   },
+   {
+    "w": "wedge",
+    "ipa": "/wedʒ/",
+    "cyr": "вэдж",
+    "tr": {
+     "en": "to hold something with a block; a wedged door stays open",
+     "ru": "подпереть (клином)",
+     "ua": "підперти (клином)",
+     "pl": "zaklinować, podeprzeć",
+     "ro": "a bloca (cu o pană)"
+    },
+    "ex": "The fire door was wedged open with a piece of wood.",
+    "exTr": {
+     "ru": "Противопожарную дверь подпёрли открытой деревяшкой.",
+     "ua": "Протипожежні двері підперли відчиненими дерев'яшкою.",
+     "pl": "Drzwi przeciwpożarowe zaklinowano kawałkiem drewna.",
+     "ro": "Ușa antifoc era blocată deschisă cu o bucată de lemn."
+    },
+    "forms": [
+     "wedge",
+     "wedged"
+    ]
+   },
+   {
+    "w": "operational",
+    "ipa": "/ˌɒpəˈreɪʃənl/",
+    "cyr": "опэрэ́йшэнл",
+    "tr": {
+     "en": "working and ready to use",
+     "ru": "в рабочем состоянии, исправный",
+     "ua": "у робочому стані, справний",
+     "pl": "sprawny, gotowy do użycia",
+     "ro": "funcțional"
+    },
+    "ex": "All lifesaving equipment must be operational.",
+    "exTr": {
+     "ru": "Всё спасательное оборудование должно быть исправно.",
+     "ua": "Усе рятувальне обладнання має бути справним.",
+     "pl": "Cały sprzęt ratunkowy musi być sprawny.",
+     "ro": "Tot echipamentul de salvare trebuie să fie funcțional."
+    },
+    "forms": [
+     "operational",
+     "operate",
+     "operating"
+    ]
+   },
+   {
+    "w": "employment agreement",
+    "ipa": "/ɪmˈplɔɪmənt əˈɡriːmənt/",
+    "cyr": "импло́ймэнт эгри́:мэнт",
+    "tr": {
+     "en": "your work contract; SEA — seafarer employment agreement",
+     "ru": "трудовой договор моряка",
+     "ua": "трудовий договір моряка",
+     "pl": "umowa o pracę marynarza",
+     "ro": "contractul de muncă al marinarului"
+    },
+    "ex": "The inspector may ask to see your employment agreement.",
+    "exTr": {
+     "ru": "Инспектор может попросить показать трудовой договор.",
+     "ua": "Інспектор може попросити показати трудовий договір.",
+     "pl": "Inspektor może poprosić o umowę o pracę.",
+     "ro": "Inspectorul poate cere să vadă contractul de muncă."
+    },
+    "forms": [
+     "employment",
+     "agreement"
+    ]
+   },
+   {
+    "w": "flag state",
+    "ipa": "/flæɡ steɪt/",
+    "cyr": "флэг стэйт",
+    "tr": {
+     "en": "the country where the ship is registered",
+     "ru": "государство флага",
+     "ua": "держава прапора",
+     "pl": "państwo bandery",
+     "ro": "statul de pavilion"
+    },
+    "ex": "The flag state issues the ship's certificates.",
+    "exTr": {
+     "ru": "Государство флага выдаёт судовые свидетельства.",
+     "ua": "Держава прапора видає суднові свідоцтва.",
+     "pl": "Państwo bandery wystawia świadectwa statku.",
+     "ro": "Statul de pavilion emite certificatele navei."
+    },
+    "forms": [
+     "flag"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Good morning, sir. My name is Jun Santos. I'm an AB.",
+    "tr": {
+     "ru": "Доброе утро, сэр. Меня зовут Джун Сантос. Я AB.",
+     "ua": "Доброго ранку, сер. Мене звати Джун Сантос. Я AB.",
+     "pl": "Dzień dobry. Nazywam się Jun Santos. Jestem AB.",
+     "ro": "Bună dimineața, domnule. Mă numesc Jun Santos. Sunt AB."
+    },
+    "note": {
+     "en": "Name and rank first — the inspector's first question.",
+     "ru": "Сначала имя и должность — первый вопрос инспектора.",
+     "ua": "Спочатку ім'я й посада — перше питання інспектора.",
+     "pl": "Najpierw imię i stanowisko — pierwsze pytanie inspektora.",
+     "ro": "Întâi numele și funcția — prima întrebare a inspectorului."
+    }
+   },
+   {
+    "en": "Here you are. This is my medical certificate.",
+    "tr": {
+     "ru": "Пожалуйста. Вот моё медсвидетельство.",
+     "ua": "Будь ласка. Ось моє медсвідоцтво.",
+     "pl": "Proszę. To moje świadectwo zdrowia.",
+     "ro": "Poftiți. Acesta e certificatul meu medical."
+    }
+   },
+   {
+    "en": "I joined the ship in Singapore in July.",
+    "tr": {
+     "ru": "Я пришёл на судно в Сингапуре в июле.",
+     "ua": "Я прийшов на судно в Сінгапурі в липні.",
+     "pl": "Zaokrętowałem w Singapurze w lipcu.",
+     "ro": "M-am îmbarcat în Singapore în iulie."
+    }
+   },
+   {
+    "en": "My muster station is on the boat deck, starboard side.",
+    "tr": {
+     "ru": "Моё место сбора — шлюпочная палуба, правый борт.",
+     "ua": "Моє місце збору — шлюпкова палуба, правий борт.",
+     "pl": "Moje miejsce zbiórki jest na pokładzie szalupowym, prawa burta.",
+     "ro": "Locul meu de adunare e pe puntea bărcilor, tribord."
+    }
+   },
+   {
+    "en": "In a fire, I'm the second man on the hose.",
+    "tr": {
+     "ru": "При пожаре я второй номер на рукаве.",
+     "ua": "При пожежі я другий номер на рукаві.",
+     "pl": "Przy pożarze jestem drugim przy wężu.",
+     "ro": "La incendiu sunt al doilea om la furtun."
+    }
+   },
+   {
+    "en": "Sorry, could you say that again, please?",
+    "tr": {
+     "ru": "Извините, не могли бы вы повторить?",
+     "ua": "Вибачте, чи не могли б ви повторити?",
+     "pl": "Przepraszam, czy może pan powtórzyć?",
+     "ro": "Scuzați, puteți repeta, vă rog?"
+    },
+    "note": {
+     "en": "Never guess. Asking to repeat is normal and polite.",
+     "ru": "Никогда не угадывайте. Попросить повторить — нормально и вежливо.",
+     "ua": "Ніколи не вгадуйте. Попросити повторити — нормально й ввічливо.",
+     "pl": "Nigdy nie zgaduj. Prośba o powtórzenie jest normalna i uprzejma.",
+     "ro": "Nu ghici niciodată. Să ceri să se repete e normal și politicos."
+    }
+   },
+   {
+    "en": "I'm not sure. I'll ask the officer.",
+    "tr": {
+     "ru": "Я не уверен. Я спрошу офицера.",
+     "ua": "Я не впевнений. Я спитаю офіцера.",
+     "pl": "Nie jestem pewien. Zapytam oficera.",
+     "ro": "Nu sunt sigur. Îl întreb pe ofițer."
+    }
+   },
+   {
+    "en": "Let me show you.",
+    "tr": {
+     "ru": "Давайте я покажу.",
+     "ua": "Давайте я покажу.",
+     "pl": "Pokażę panu.",
+     "ro": "Să vă arăt."
+    }
+   },
+   {
+    "en": "I check and sign my hours of rest every month.",
+    "tr": {
+     "ru": "Я каждый месяц проверяю и подписываю свои часы отдыха.",
+     "ua": "Я щомісяця перевіряю й підписую свої години відпочинку.",
+     "pl": "Co miesiąc sprawdzam i podpisuję swoje godziny odpoczynku.",
+     "ro": "În fiecare lună îmi verific și semnez orele de odihnă."
+    }
+   },
+   {
+    "en": "I'd like to see the emergency fire pump started, please.",
+    "tr": {
+     "ru": "Я хотел бы посмотреть пуск аварийного пожарного насоса.",
+     "ua": "Я хотів би подивитися пуск аварійного пожежного насоса.",
+     "pl": "Chciałbym zobaczyć uruchomienie awaryjnej pompy pożarowej.",
+     "ro": "Aș vrea să văd pornită pompa de incendiu de avarie, vă rog."
+    },
+    "note": {
+     "en": "Inspectors often ask the crew to operate equipment, not just to show papers.",
+     "ru": "Инспекторы часто просят экипаж запустить оборудование, а не только показать бумаги.",
+     "ua": "Інспектори часто просять екіпаж запустити обладнання, а не лише показати папери.",
+     "pl": "Inspektorzy często proszą załogę o uruchomienie urządzeń, nie tylko o dokumenty.",
+     "ro": "Inspectorii cer deseori echipajului să pornească echipamentul, nu doar să arate acte."
+    }
+   },
+   {
+    "en": "To be rectified before departure.",
+    "tr": {
+     "ru": "Устранить до отхода.",
+     "ua": "Усунути до відходу.",
+     "pl": "Do usunięcia przed wyjściem.",
+     "ro": "De remediat înainte de plecare."
+    }
+   },
+   {
+    "en": "It won't happen again.",
+    "tr": {
+     "ru": "Это больше не повторится.",
+     "ua": "Це більше не повториться.",
+     "pl": "To się więcej nie powtórzy.",
+     "ro": "Nu se va mai întâmpla."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Port State Control: what the inspector checks and how to answer",
+    "ru": "Port State Control: что проверяет инспектор и как отвечать",
+    "ua": "Port State Control: що перевіряє інспектор і як відповідати",
+    "pl": "Port State Control: co sprawdza inspektor i jak odpowiadać",
+    "ro": "Port State Control: ce verifică inspectorul și cum răspunzi"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "What PSC is",
+      "ru": "Что такое PSC",
+      "ua": "Що таке PSC",
+      "pl": "Czym jest PSC",
+      "ro": "Ce este PSC"
+     },
+     "body": {
+      "en": "**Port State Control** is the right of a country to inspect foreign ships in its ports and check they meet the international conventions — **SOLAS**, **MARPOL**, **STCW**, the **MLC**, Load Lines and others.\n\n• Countries work together in regional agreements — the **Paris MoU** in Europe and the North Atlantic, the **Tokyo MoU** in Asia-Pacific, and others. The **US Coast Guard** runs its own system.\n• In the Paris MoU, a ship's **risk profile** — type, age, flag, company and past detentions — decides how often it is inspected.\n• The **flag state** is responsible for its ships; PSC is the second line of checks.",
+      "ru": "**Port State Control** — право государства проверять иностранные суда в своих портах на соответствие международным конвенциям — **СОЛАС**, **МАРПОЛ**, **ПДНВ**, **MLC**, о грузовой марке и другим.\n\n• Государства объединены в региональные соглашения — **Парижский меморандум** в Европе и Северной Атлантике, **Токийский** в Азиатско-Тихоокеанском регионе и другие. **Береговая охрана США** ведёт свою систему.\n• В Парижском меморандуме **профиль риска** судна — тип, возраст, флаг, компания и прошлые задержания — определяет, как часто его проверяют.\n• За свои суда отвечает **государство флага**; PSC — вторая линия проверок.",
+      "ua": "**Port State Control** — право держави перевіряти іноземні судна у своїх портах на відповідність міжнародним конвенціям — **СОЛАС**, **МАРПОЛ**, **ПДНВ**, **MLC**, про вантажну марку та іншим.\n\n• Держави об'єднані в регіональні угоди — **Паризький меморандум** у Європі й Північній Атлантиці, **Токійський** в Азійсько-Тихоокеанському регіоні та інші. **Берегова охорона США** веде свою систему.\n• У Паризькому меморандумі **профіль ризику** судна — тип, вік, прапор, компанія й минулі затримання — визначає, як часто його перевіряють.\n• За свої судна відповідає **держава прапора**; PSC — друга лінія перевірок.",
+      "pl": "**Port State Control** to prawo państwa do kontroli obcych statków w swoich portach pod kątem konwencji międzynarodowych — **SOLAS**, **MARPOL**, **STCW**, **MLC**, o liniach ładunkowych i innych.\n\n• Państwa współpracują w porozumieniach regionalnych — **Paris MoU** w Europie i na Północnym Atlantyku, **Tokyo MoU** w Azji i Pacyfiku i inne. **Straż Przybrzeżna USA** ma własny system.\n• W Paris MoU **profil ryzyka** statku — typ, wiek, bandera, armator i dawne zatrzymania — decyduje, jak często jest kontrolowany.\n• Za swoje statki odpowiada **państwo bandery**; PSC to druga linia kontroli.",
+      "ro": "**Port State Control** e dreptul unei țări de a inspecta navele străine din porturile sale și de a verifica dacă respectă convențiile internaționale — **SOLAS**, **MARPOL**, **STCW**, **MLC**, liniile de încărcare și altele.\n\n• Țările colaborează în acorduri regionale — **Paris MoU** în Europa și Atlanticul de Nord, **Tokyo MoU** în Asia-Pacific și altele. **Garda de Coastă a SUA** are propriul sistem.\n• În Paris MoU, **profilul de risc** al navei — tip, vârstă, pavilion, companie și rețineri anterioare — decide cât de des e inspectată.\n• **Statul de pavilion** răspunde de navele sale; PSC e a doua linie de control."
+     }
+    },
+    {
+     "h": {
+      "en": "How an inspection runs",
+      "ru": "Как проходит проверка",
+      "ua": "Як відбувається перевірка",
+      "pl": "Jak przebiega inspekcja",
+      "ro": "Cum decurge o inspecție"
+     },
+     "body": {
+      "en": "• The **initial inspection**: the ship's certificates and documents, the crew's documents, and a walk round to see the general condition — deck, engine room, accommodation, galley.\n• If the inspector finds **clear grounds** — documents missing, equipment not working, or crew who cannot do their duties — a **more detailed inspection** follows.\n• The inspector may ask the crew to **demonstrate**: start the **emergency fire pump** or the **emergency generator**, close the **quick-closing valves**, or hold a fire or abandon ship drill.\n• Talk to any crew member is possible: on rest hours, food, wages, the contract.",
+      "ru": "• **Первичная проверка**: судовые свидетельства и документы, документы экипажа и обход для оценки общего состояния — палуба, машина, жилые помещения, камбуз.\n• Если инспектор находит **явные основания** — нет документов, не работает оборудование или экипаж не может выполнить свои обязанности, — следует **более детальная проверка**.\n• Инспектор может попросить экипаж **показать в работе**: запустить **аварийный пожарный насос** или **аварийный генератор**, закрыть **быстрозапорные клапаны**, провести пожарное учение или учение по оставлению судна.\n• Возможен разговор с любым членом экипажа: о часах отдыха, еде, зарплате, контракте.",
+      "ua": "• **Первинна перевірка**: суднові свідоцтва й документи, документи екіпажу та обхід для оцінки загального стану — палуба, машина, житлові приміщення, камбуз.\n• Якщо інспектор знаходить **явні підстави** — немає документів, не працює обладнання чи екіпаж не може виконати свої обов'язки, — іде **детальніша перевірка**.\n• Інспектор може попросити екіпаж **показати в роботі**: запустити **аварійний пожежний насос** чи **аварійний генератор**, закрити **швидкозапірні клапани**, провести пожежне навчання чи навчання із залишення судна.\n• Можлива розмова з будь-яким членом екіпажу: про години відпочинку, їжу, зарплату, контракт.",
+      "pl": "• **Inspekcja wstępna**: świadectwa i dokumenty statku, dokumenty załogi i obchód, by ocenić ogólny stan — pokład, maszynownia, pomieszczenia mieszkalne, kambuz.\n• Jeśli inspektor znajdzie **wyraźne podstawy** — brak dokumentów, niesprawne urządzenia albo załoga, która nie umie wykonać obowiązków — następuje **szczegółowa inspekcja**.\n• Inspektor może poprosić załogę o **demonstrację**: uruchomienie **awaryjnej pompy pożarowej** lub **generatora awaryjnego**, zamknięcie **zaworów szybkozamykających**, ćwiczenie przeciwpożarowe lub opuszczania statku.\n• Może porozmawiać z każdym członkiem załogi: o godzinach odpoczynku, jedzeniu, płacy, kontrakcie.",
+      "ro": "• **Inspecția inițială**: certificatele și documentele navei, documentele echipajului și un tur pentru starea generală — puntea, compartimentul mașini, spațiile de locuit, bucătăria.\n• Dacă inspectorul găsește **motive clare** — documente lipsă, echipament nefuncțional sau echipaj care nu-și poate face sarcinile — urmează o **inspecție mai detaliată**.\n• Inspectorul poate cere echipajului să **demonstreze**: să pornească **pompa de incendiu de avarie** sau **generatorul de avarie**, să închidă **valvele cu închidere rapidă**, ori să facă un exercițiu de incendiu sau de abandonare.\n• Poate vorbi cu orice membru al echipajului: despre orele de odihnă, mâncare, salariu, contract."
+     }
+    },
+    {
+     "h": {
+      "en": "Your documents",
+      "ru": "Ваши документы",
+      "ua": "Ваші документи",
+      "pl": "Twoje dokumenty",
+      "ro": "Documentele tale"
+     },
+     "body": {
+      "en": "Keep these ready and in date:\n• your **Certificate of Competency** (officers) and, if it was issued by another country, the **flag endorsement**\n• **certificates of proficiency** — basic training, and others your job needs (for example AB deck, AB engine, survival craft)\n• your **medical certificate** — under the MLC and STCW it is valid for a maximum of **two years** (one year if you are under 18)\n• your **seafarer employment agreement**, and your seaman's book or passport\n\nKnow where they are. An inspector should not wait while you look for papers.",
+      "ru": "Держите наготове и действующими:\n• **диплом** (у офицеров) и, если он выдан другой страной, **эндорсмент флага**\n• **свидетельства о квалификации** — базовая подготовка и другие, нужные для вашей должности (например, AB по палубе, AB по машине, спасательные средства)\n• **медицинское свидетельство** — по MLC и ПДНВ оно действует максимум **два года** (один год, если вам нет 18)\n• **трудовой договор** и мореходную книжку или паспорт\n\nЗнайте, где они лежат. Инспектор не должен ждать, пока вы ищете бумаги.",
+      "ua": "Тримайте напоготові й чинними:\n• **диплом** (в офіцерів) і, якщо його видала інша країна, **ендорсмент прапора**\n• **свідоцтва про кваліфікацію** — базова підготовка та інші, потрібні для вашої посади (наприклад, AB з палуби, AB з машини, рятувальні засоби)\n• **медичне свідоцтво** — за MLC і ПДНВ воно діє максимум **два роки** (один рік, якщо вам немає 18)\n• **трудовий договір** і послужну книжку чи паспорт\n\nЗнайте, де вони лежать. Інспектор не має чекати, поки ви шукаєте папери.",
+      "pl": "Trzymaj gotowe i ważne:\n• **dyplom** (oficerowie) i, jeśli wydał go inny kraj, **potwierdzenie bandery**\n• **świadectwa przeszkolenia** — szkolenie podstawowe i inne, których wymaga stanowisko (np. AB pokładowy, AB maszynowy, środki ratunkowe)\n• **świadectwo zdrowia** — wg MLC i STCW ważne najwyżej **dwa lata** (rok, jeśli masz mniej niż 18 lat)\n• **umowę o pracę marynarza** i książeczkę żeglarską lub paszport\n\nWiedz, gdzie leżą. Inspektor nie powinien czekać, aż znajdziesz papiery.",
+      "ro": "Ține-le pregătite și valabile:\n• **brevetul** (ofițerii) și, dacă a fost emis de altă țară, **viza statului de pavilion**\n• **certificatele de competență profesională** — pregătirea de bază și altele cerute de funcție (de exemplu AB punte, AB mașini, ambarcațiuni de salvare)\n• **certificatul medical** — după MLC și STCW e valabil cel mult **doi ani** (un an dacă ai sub 18 ani)\n• **contractul de muncă** și carnetul de marinar sau pașaportul\n\nSă știi unde sunt. Inspectorul nu trebuie să aștepte cât cauți actele."
+     }
+    },
+    {
+     "h": {
+      "en": "Hours of rest",
+      "ru": "Часы отдыха",
+      "ua": "Години відпочинку",
+      "pl": "Godziny odpoczynku",
+      "ro": "Orele de odihnă"
+     },
+     "body": {
+      "en": "The **MLC** (Standard A2.3) and **STCW** set the minimum rest:\n• at least **10 hours in any 24 hours**\n• at least **77 hours in any 7 days**\n• rest in no more than **two periods**, one of them at least **6 hours** long\n• no more than **14 hours** between two rest periods\n\nRecords are kept for every seafarer, and you get a copy signed by the Master and by you. Inspectors compare them with the logbook, drills and port times. The records must show the **real** hours — never sign records you know are false.",
+      "ru": "**MLC** (стандарт A2.3) и **ПДНВ** задают минимальный отдых:\n• не менее **10 часов в любые 24 часа**\n• не менее **77 часов в любые 7 дней**\n• отдых не более чем **двумя периодами**, один из них — не менее **6 часов**\n• между периодами отдыха — не более **14 часов**\n\nЗаписи ведут на каждого моряка, и вы получаете копию с подписью Master и вашей. Инспекторы сверяют их с судовым журналом, учениями и временем в порту. Записи должны показывать **реальные** часы — никогда не подписывайте записи, которые считаете ложными.",
+      "ua": "**MLC** (стандарт A2.3) і **ПДНВ** встановлюють мінімальний відпочинок:\n• щонайменше **10 годин у будь-які 24 години**\n• щонайменше **77 годин у будь-які 7 днів**\n• відпочинок не більше ніж **двома періодами**, один із них — щонайменше **6 годин**\n• між періодами відпочинку — не більше **14 годин**\n\nЗаписи ведуть на кожного моряка, і ви отримуєте копію з підписом Master і вашим. Інспектори звіряють їх із судновим журналом, навчаннями й часом у порту. Записи мають показувати **реальні** години — ніколи не підписуйте записів, які вважаєте неправдивими.",
+      "pl": "**MLC** (norma A2.3) i **STCW** określają minimalny odpoczynek:\n• co najmniej **10 godzin w każdych 24 godzinach**\n• co najmniej **77 godzin w każdych 7 dniach**\n• odpoczynek w nie więcej niż **dwóch okresach**, z których jeden trwa co najmniej **6 godzin**\n• nie więcej niż **14 godzin** między okresami odpoczynku\n\nEwidencję prowadzi się dla każdego marynarza, a ty dostajesz kopię podpisaną przez Mastera i ciebie. Inspektorzy porównują ją z dziennikiem, ćwiczeniami i godzinami w porcie. Zapisy muszą pokazywać **prawdziwe** godziny — nigdy nie podpisuj zapisów, o których wiesz, że są fałszywe.",
+      "ro": "**MLC** (standardul A2.3) și **STCW** stabilesc odihna minimă:\n• cel puțin **10 ore în orice 24 de ore**\n• cel puțin **77 de ore în orice 7 zile**\n• odihna în cel mult **două perioade**, una de cel puțin **6 ore**\n• cel mult **14 ore** între două perioade de odihnă\n\nSe țin înregistrări pentru fiecare marinar, iar tu primești o copie semnată de Master și de tine. Inspectorii le compară cu jurnalul, exercițiile și orele din port. Înregistrările trebuie să arate orele **reale** — nu semna niciodată înregistrări despre care știi că sunt false."
+     }
+    },
+    {
+     "h": {
+      "en": "Deficiencies and detention",
+      "ru": "Замечания и задержание",
+      "ua": "Зауваження й затримання",
+      "pl": "Uchybienia i zatrzymanie",
+      "ro": "Deficiențele și reținerea"
+     },
+     "body": {
+      "en": "Each **deficiency** gets an action code. The common ones:\n• **10** — rectified during the inspection\n• **16** — to be rectified within 14 days\n• **17** — to be **rectified before departure**\n• **30** — grounds for **detention**: the ship may not sail until the deficiencies are put right\n\nDetentions are published, and they make the ship and the company more likely to be inspected again. A wedged-open **fire door**, a lifeboat engine that won't start or crew who don't know their muster station are classic findings.",
+      "ru": "Каждое **замечание** получает код действия. Самые частые:\n• **10** — устранено во время проверки\n• **16** — устранить в течение 14 дней\n• **17** — **устранить до отхода**\n• **30** — основание для **задержания**: судно не может выйти, пока замечания не устранены\n\nЗадержания публикуют, и после них судно и компанию проверяют чаще. Подпёртая **противопожарная дверь**, не запускающийся двигатель шлюпки или экипаж, не знающий своего места сбора, — классические находки.",
+      "ua": "Кожне **зауваження** отримує код дії. Найчастіші:\n• **10** — усунуто під час перевірки\n• **16** — усунути протягом 14 днів\n• **17** — **усунути до відходу**\n• **30** — підстава для **затримання**: судно не може вийти, доки зауваження не усунуто\n\nЗатримання публікують, і після них судно й компанію перевіряють частіше. Підперті **протипожежні двері**, двигун шлюпки, що не запускається, чи екіпаж, який не знає свого місця збору, — класичні знахідки.",
+      "pl": "Każde **uchybienie** dostaje kod działania. Najczęstsze:\n• **10** — usunięte w trakcie inspekcji\n• **16** — do usunięcia w ciągu 14 dni\n• **17** — do **usunięcia przed wyjściem**\n• **30** — podstawa do **zatrzymania**: statek nie może wyjść, dopóki uchybienia nie zostaną usunięte\n\nZatrzymania są publikowane i sprawiają, że statek i armator są częściej kontrolowani. Zaklinowane **drzwi przeciwpożarowe**, silnik szalupy, który nie odpala, czy załoga nieznająca miejsca zbiórki to klasyczne ustalenia.",
+      "ro": "Fiecare **deficiență** primește un cod de acțiune. Cele mai frecvente:\n• **10** — remediată în timpul inspecției\n• **16** — de remediat în 14 zile\n• **17** — de **remediat înainte de plecare**\n• **30** — motiv de **reținere**: nava nu poate pleca până nu se remediază deficiențele\n\nReținerile se publică și fac ca nava și compania să fie inspectate mai des. O **ușă antifoc** blocată deschisă, un motor de barcă care nu pornește sau un echipaj care nu-și știe locul de adunare sunt constatări clasice."
+     }
+    },
+    {
+     "h": {
+      "en": "How to answer an inspector",
+      "ru": "Как отвечать инспектору",
+      "ua": "Як відповідати інспектору",
+      "pl": "Jak odpowiadać inspektorowi",
+      "ro": "Cum îi răspunzi inspectorului"
+     },
+     "body": {
+      "en": "• Be polite and calm. Give your name and rank.\n• Answer **short and true**. If you don't understand, ask: \"Sorry, could you say that again?\"\n• **Show, don't describe**: \"Let me show you.\" Know your muster station, your duty in a fire and in abandon ship, and the equipment you use.\n• If a question is outside your duties, say so: \"I'm not sure. I'll ask the officer.\"\n• Never invent an answer and never sign false records. A wrong answer said confidently does more harm than \"I don't know\".",
+      "ru": "• Будьте вежливы и спокойны. Назовите имя и должность.\n• Отвечайте **коротко и правдиво**. Если не поняли — спросите: «Sorry, could you say that again?»\n• **Показывайте, а не описывайте**: «Let me show you». Знайте своё место сбора, обязанности при пожаре и оставлении судна и оборудование, с которым работаете.\n• Если вопрос не по вашим обязанностям, так и скажите: «I'm not sure. I'll ask the officer».\n• Никогда не выдумывайте ответ и не подписывайте ложных записей. Неверный ответ, сказанный уверенно, вредит больше, чем «я не знаю».",
+      "ua": "• Будьте ввічливі й спокійні. Назвіть ім'я й посаду.\n• Відповідайте **коротко й правдиво**. Якщо не зрозуміли — спитайте: «Sorry, could you say that again?»\n• **Показуйте, а не описуйте**: «Let me show you». Знайте своє місце збору, обов'язки при пожежі й залишенні судна та обладнання, з яким працюєте.\n• Якщо питання не з ваших обов'язків, так і скажіть: «I'm not sure. I'll ask the officer».\n• Ніколи не вигадуйте відповідь і не підписуйте неправдивих записів. Хибна відповідь, сказана впевнено, шкодить більше, ніж «я не знаю».",
+      "pl": "• Bądź uprzejmy i spokojny. Podaj imię i stanowisko.\n• Odpowiadaj **krótko i zgodnie z prawdą**. Jeśli nie rozumiesz, zapytaj: „Sorry, could you say that again?”\n• **Pokazuj, nie opisuj**: „Let me show you”. Znaj swoje miejsce zbiórki, obowiązki przy pożarze i opuszczaniu statku oraz sprzęt, którego używasz.\n• Jeśli pytanie wykracza poza twoje obowiązki, powiedz to: „I'm not sure. I'll ask the officer”.\n• Nigdy nie wymyślaj odpowiedzi i nie podpisuj fałszywych zapisów. Błędna odpowiedź powiedziana pewnie szkodzi bardziej niż „nie wiem”.",
+      "ro": "• Fii politicos și calm. Spune-ți numele și funcția.\n• Răspunde **scurt și adevărat**. Dacă nu înțelegi, întreabă: „Sorry, could you say that again?”\n• **Arată, nu descrie**: „Let me show you”. Să-ți știi locul de adunare, sarcina la incendiu și la abandonare și echipamentul cu care lucrezi.\n• Dacă întrebarea nu ține de sarcinile tale, spune asta: „I'm not sure. I'll ask the officer”.\n• Nu inventa niciodată un răspuns și nu semna înregistrări false. Un răspuns greșit spus cu încredere face mai mult rău decât „nu știu”."
+     },
+     "tip": {
+      "en": "Before arrival in a port with frequent PSC, walk your own area: fire doors closed, escape routes clear, your equipment working.",
+      "ru": "Перед приходом в порт с частыми проверками обойдите свой участок: противопожарные двери закрыты, пути эвакуации свободны, ваше оборудование работает.",
+      "ua": "Перед приходом у порт із частими перевірками обійдіть свою ділянку: протипожежні двері зачинені, шляхи евакуації вільні, ваше обладнання працює.",
+      "pl": "Przed wejściem do portu z częstymi kontrolami obejdź swój rejon: drzwi przeciwpożarowe zamknięte, drogi ewakuacyjne wolne, twój sprzęt działa.",
+      "ro": "Înainte de sosirea într-un port cu inspecții dese, verifică-ți zona: uși antifoc închise, căi de evacuare libere, echipamentul tău funcțional."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "The inspector's questions",
+    "ru": "Вопросы инспектора",
+    "ua": "Питання інспектора",
+    "pl": "Pytania inspektora",
+    "ro": "Întrebările inspectorului"
+   },
+   "scene": {
+    "en": "A PSC inspector stops an AB on deck: name and rank, certificates, hours of rest, muster station and the alarm signal.",
+    "ru": "Инспектор PSC останавливает AB на палубе: имя и должность, свидетельства, часы отдыха, место сбора и сигнал тревоги.",
+    "ua": "Інспектор PSC зупиняє AB на палубі: ім'я й посада, свідоцтва, години відпочинку, місце збору й сигнал тривоги.",
+    "pl": "Inspektor PSC zatrzymuje AB na pokładzie: imię i stanowisko, świadectwa, godziny odpoczynku, miejsce zbiórki i sygnał alarmowy.",
+    "ro": "Un inspector PSC oprește un AB pe punte: nume și funcție, certificate, orele de odihnă, locul de adunare și semnalul de alarmă."
+   },
+   "lines": [
+    {
+     "speaker": "Inspector",
+     "accent": "american",
+     "gender": "male",
+     "text": "Good morning. I'm from Port State Control. What's your name and rank, please?"
+    },
+    {
+     "speaker": "Jun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Good morning, sir. My name is Jun Santos. I'm an AB."
+    },
+    {
+     "speaker": "Inspector",
+     "accent": "american",
+     "gender": "male",
+     "text": "How long have you been on board, Mr Santos?"
+    },
+    {
+     "speaker": "Jun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Five months. I joined the ship in Singapore in July."
+    },
+    {
+     "speaker": "Inspector",
+     "accent": "american",
+     "gender": "male",
+     "text": "Can I see your certificates, please? Your certificate of proficiency and your medical certificate."
+    },
+    {
+     "speaker": "Jun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Here you are. This is my AB certificate, these are my basic training certificates, and this is my medical certificate."
+    },
+    {
+     "speaker": "Inspector",
+     "accent": "american",
+     "gender": "male",
+     "text": "Your medical certificate expires in February. That's fine. Do you check and sign your hours of rest records?"
+    },
+    {
+     "speaker": "Jun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Yes, sir, I do. I check them and sign them every month."
+    },
+    {
+     "speaker": "Inspector",
+     "accent": "american",
+     "gender": "male",
+     "text": "Good. Where is your muster station, and what is your duty in a fire?"
+    },
+    {
+     "speaker": "Jun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "My muster station is on the boat deck, starboard side. In a fire, I'm in the fire party. I'm the second man on the hose."
+    },
+    {
+     "speaker": "Inspector",
+     "accent": "american",
+     "gender": "male",
+     "text": "And what does seven short blasts and one long blast mean?"
+    },
+    {
+     "speaker": "Jun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "That's the general emergency alarm. I go to my muster station with my lifejacket and immersion suit."
+    },
+    {
+     "speaker": "Inspector",
+     "accent": "american",
+     "gender": "male",
+     "text": "Thank you, Mr Santos. That's all for now."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Доброе утро. Я из Port State Control. Ваше имя и должность, пожалуйста?",
+     "ua": "Доброго ранку. Я з Port State Control. Ваше ім'я й посада, будь ласка?",
+     "pl": "Dzień dobry. Jestem z Port State Control. Proszę podać imię i stanowisko.",
+     "ro": "Bună dimineața. Sunt de la Port State Control. Numele și funcția, vă rog?"
+    },
+    {
+     "ru": "Доброе утро, сэр. Меня зовут Джун Сантос. Я AB.",
+     "ua": "Доброго ранку, сер. Мене звати Джун Сантос. Я AB.",
+     "pl": "Dzień dobry. Nazywam się Jun Santos. Jestem AB.",
+     "ro": "Bună dimineața, domnule. Mă numesc Jun Santos. Sunt AB."
+    },
+    {
+     "ru": "Как долго вы на борту, мистер Сантос?",
+     "ua": "Як довго ви на борту, містере Сантос?",
+     "pl": "Jak długo jest pan na statku, panie Santos?",
+     "ro": "De cât timp sunteți la bord, domnule Santos?"
+    },
+    {
+     "ru": "Пять месяцев. Я пришёл на судно в Сингапуре в июле.",
+     "ua": "П'ять місяців. Я прийшов на судно в Сінгапурі в липні.",
+     "pl": "Pięć miesięcy. Zaokrętowałem w Singapurze w lipcu.",
+     "ro": "Cinci luni. M-am îmbarcat în Singapore în iulie."
+    },
+    {
+     "ru": "Можно ваши свидетельства? Свидетельство о квалификации и медицинское свидетельство.",
+     "ua": "Можна ваші свідоцтва? Свідоцтво про кваліфікацію й медичне свідоцтво.",
+     "pl": "Czy mogę zobaczyć świadectwa? Świadectwo przeszkolenia i świadectwo zdrowia.",
+     "ro": "Pot să vă văd certificatele? Certificatul de competență profesională și certificatul medical."
+    },
+    {
+     "ru": "Пожалуйста. Это моё свидетельство AB, это свидетельства базовой подготовки, а это медсвидетельство.",
+     "ua": "Будь ласка. Це моє свідоцтво AB, це свідоцтва базової підготовки, а це медсвідоцтво.",
+     "pl": "Proszę. To moje świadectwo AB, to świadectwa szkolenia podstawowego, a to świadectwo zdrowia.",
+     "ro": "Poftiți. Acesta e certificatul meu de AB, acestea sunt certificatele de pregătire de bază, iar acesta e certificatul medical."
+    },
+    {
+     "ru": "Медсвидетельство истекает в феврале. Это нормально. Вы проверяете и подписываете записи часов отдыха?",
+     "ua": "Медсвідоцтво спливає в лютому. Це нормально. Ви перевіряєте й підписуєте записи годин відпочинку?",
+     "pl": "Świadectwo zdrowia wygasa w lutym. To w porządku. Czy sprawdza pan i podpisuje ewidencję godzin odpoczynku?",
+     "ro": "Certificatul medical expiră în februarie. E în regulă. Vă verificați și semnați înregistrările orelor de odihnă?"
+    },
+    {
+     "ru": "Да, сэр. Проверяю и подписываю каждый месяц.",
+     "ua": "Так, сер. Перевіряю й підписую щомісяця.",
+     "pl": "Tak. Sprawdzam i podpisuję co miesiąc.",
+     "ro": "Da, domnule. Le verific și le semnez în fiecare lună."
+    },
+    {
+     "ru": "Хорошо. Где ваше место сбора и какая у вас обязанность при пожаре?",
+     "ua": "Добре. Де ваше місце збору і який у вас обов'язок при пожежі?",
+     "pl": "Dobrze. Gdzie jest pana miejsce zbiórki i jaki ma pan obowiązek przy pożarze?",
+     "ro": "Bine. Unde e locul dumneavoastră de adunare și ce sarcină aveți la incendiu?"
+    },
+    {
+     "ru": "Место сбора — шлюпочная палуба, правый борт. При пожаре я в пожарной партии, второй номер на рукаве.",
+     "ua": "Місце збору — шлюпкова палуба, правий борт. При пожежі я в пожежній партії, другий номер на рукаві.",
+     "pl": "Miejsce zbiórki — pokład szalupowy, prawa burta. Przy pożarze jestem w grupie przeciwpożarowej, drugi przy wężu.",
+     "ro": "Locul de adunare — puntea bărcilor, tribord. La incendiu sunt în echipa de incendiu, al doilea om la furtun."
+    },
+    {
+     "ru": "А что означают семь коротких и один длинный сигнал?",
+     "ua": "А що означають сім коротких і один довгий сигнал?",
+     "pl": "A co oznacza siedem krótkich i jeden długi sygnał?",
+     "ro": "Și ce înseamnă șapte semnale scurte și unul lung?"
+    },
+    {
+     "ru": "Это общесудовая тревога. Иду на место сбора со спасательным жилетом и гидрокостюмом.",
+     "ua": "Це загальносуднова тривога. Іду на місце збору з рятувальним жилетом і гідрокостюмом.",
+     "pl": "To alarm ogólny. Idę na miejsce zbiórki z kamizelką i kombinezonem ratunkowym.",
+     "ro": "E alarma generală de urgență. Merg la locul de adunare cu vesta de salvare și costumul de imersie."
+    },
+    {
+     "ru": "Спасибо, мистер Сантос. Пока всё.",
+     "ua": "Дякую, містере Сантос. Поки що все.",
+     "pl": "Dziękuję, panie Santos. Na razie to wszystko.",
+     "ro": "Mulțumesc, domnule Santos. Deocamdată asta e tot."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How long has Jun been on board?",
+     "options": [
+      "Fifteen months",
+      "Five months",
+      "Five weeks",
+      "Since February"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Five months. I joined in July.\"",
+      "ru": "«Five months» — пять месяцев.",
+      "ua": "«Five months» — п'ять місяців.",
+      "pl": "„Five months” — pięć miesięcy.",
+      "ro": "„Five months” — cinci luni."
+     }
+    },
+    {
+     "q": "Where did he join the ship?",
+     "options": [
+      "Manila",
+      "Singapore",
+      "Rotterdam",
+      "Shanghai"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"I joined the ship in Singapore.\"",
+      "ru": "«In Singapore» — в Сингапуре.",
+      "ua": "«In Singapore» — у Сінгапурі.",
+      "pl": "„In Singapore” — w Singapurze.",
+      "ro": "„In Singapore” — în Singapore."
+     }
+    },
+    {
+     "q": "When does his medical certificate expire?",
+     "options": [
+      "In February",
+      "Next week",
+      "In July",
+      "It has expired"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Your medical certificate expires in February.\"",
+      "ru": "«Expires in February» — в феврале.",
+      "ua": "«Expires in February» — у лютому.",
+      "pl": "„Expires in February” — w lutym.",
+      "ro": "„Expires in February” — în februarie."
+     }
+    },
+    {
+     "q": "How often does Jun sign his hours of rest records?",
+     "options": [
+      "Never",
+      "At the end of the contract",
+      "Every month",
+      "Every day"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"I check them and sign them every month.\"",
+      "ru": "«Every month» — каждый месяц.",
+      "ua": "«Every month» — щомісяця.",
+      "pl": "„Every month” — co miesiąc.",
+      "ro": "„Every month” — în fiecare lună."
+     }
+    },
+    {
+     "q": "What is his duty in a fire?",
+     "options": [
+      "Nothing",
+      "Starting the emergency generator",
+      "Second man on the hose in the fire party",
+      "Lookout on the bridge"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"I'm the second man on the hose.\"",
+      "ru": "«Second man on the hose» — второй номер на рукаве.",
+      "ua": "«Second man on the hose» — другий номер на рукаві.",
+      "pl": "„Second man on the hose” — drugi przy wężu.",
+      "ro": "„Second man on the hose” — al doilea la furtun."
+     }
+    },
+    {
+     "q": "Where is his muster station?",
+     "options": [
+      "Engine control room",
+      "Poop deck",
+      "Boat deck, starboard side",
+      "Boat deck, port side"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"On the boat deck, starboard side.\"",
+      "ru": "«Boat deck, starboard side» — шлюпочная палуба, правый борт.",
+      "ua": "«Boat deck, starboard side» — шлюпкова палуба, правий борт.",
+      "pl": "„Boat deck, starboard side” — pokład szalupowy, prawa burta.",
+      "ro": "„Boat deck, starboard side” — puntea bărcilor, tribord."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "A demonstration in the engine room",
+    "ru": "Демонстрация в машине",
+    "ua": "Демонстрація в машині",
+    "pl": "Pokaz w maszynowni",
+    "ro": "O demonstrație în compartimentul mașini"
+   },
+   "scene": {
+    "en": "The inspector watches a Motorman start the emergency fire pump and show the quick-closing valves, then finds a fire door wedged open.",
+    "ru": "Инспектор смотрит, как Motorman запускает аварийный пожарный насос и показывает быстрозапорные клапаны, а потом находит подпёртую противопожарную дверь.",
+    "ua": "Інспектор дивиться, як Motorman запускає аварійний пожежний насос і показує швидкозапірні клапани, а потім знаходить підперті протипожежні двері.",
+    "pl": "Inspektor patrzy, jak Motorman uruchamia awaryjną pompę pożarową i pokazuje zawory szybkozamykające, a potem znajduje zaklinowane drzwi przeciwpożarowe.",
+    "ro": "Inspectorul urmărește cum un Motorman pornește pompa de incendiu de avarie și arată valvele cu închidere rapidă, apoi găsește o ușă antifoc blocată deschisă."
+   },
+   "lines": [
+    {
+     "speaker": "Inspector",
+     "accent": "american",
+     "gender": "male",
+     "text": "Chief, I'd like to see the emergency fire pump started, please."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Of course. Raj, start the emergency fire pump from the local position."
+    },
+    {
+     "speaker": "Raj",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Yes, Chief. Suction and discharge valves open. Starting the pump now."
+    },
+    {
+     "speaker": "Inspector",
+     "accent": "american",
+     "gender": "male",
+     "text": "Has the pressure come up?"
+    },
+    {
+     "speaker": "Raj",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Yes, sir. The pressure is six bar. There's water at the hydrant on deck."
+    },
+    {
+     "speaker": "Inspector",
+     "accent": "american",
+     "gender": "male",
+     "text": "Good. Now show me where the quick-closing valves for the fuel tanks are operated from."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "From the fire control station, outside the engine room. Raj, show the inspector."
+    },
+    {
+     "speaker": "Raj",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Here, sir. When you pull this handle, the valves on the fuel tanks close."
+    },
+    {
+     "speaker": "Inspector",
+     "accent": "american",
+     "gender": "male",
+     "text": "Thank you. Chief, one more thing. The fire door to the purifier room was wedged open with a piece of wood."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "I'm sorry. I'll have it removed at once."
+    },
+    {
+     "speaker": "Inspector",
+     "accent": "american",
+     "gender": "male",
+     "text": "I'm writing it as a deficiency, code seventeen, to be rectified before departure. I'll check it again before you sail."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Understood. Rectified before departure. It won't happen again."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Chief, я хотел бы посмотреть пуск аварийного пожарного насоса.",
+     "ua": "Chief, я хотів би подивитися пуск аварійного пожежного насоса.",
+     "pl": "Chief, chciałbym zobaczyć uruchomienie awaryjnej pompy pożarowej.",
+     "ro": "Chief, aș vrea să văd pornită pompa de incendiu de avarie, vă rog."
+    },
+    {
+     "ru": "Конечно. Радж, запусти аварийный пожарный насос с местного поста.",
+     "ua": "Звісно. Радже, запусти аварійний пожежний насос із місцевого поста.",
+     "pl": "Oczywiście. Raj, uruchom awaryjną pompę pożarową z miejsca.",
+     "ro": "Sigur. Raj, pornește pompa de incendiu de avarie de la postul local."
+    },
+    {
+     "ru": "Есть, Chief. Приёмный и напорный клапаны открыты. Запускаю насос.",
+     "ua": "Є, Chief. Приймальний і напірний клапани відкриті. Запускаю насос.",
+     "pl": "Tak jest, Chief. Zawory ssawny i tłoczny otwarte. Uruchamiam pompę.",
+     "ro": "Da, Chief. Valvele de aspirație și refulare deschise. Pornesc pompa acum."
+    },
+    {
+     "ru": "Давление поднялось?",
+     "ua": "Тиск піднявся?",
+     "pl": "Czy ciśnienie wzrosło?",
+     "ro": "A crescut presiunea?"
+    },
+    {
+     "ru": "Да, сэр. Давление шесть бар. На гидранте на палубе есть вода.",
+     "ua": "Так, сер. Тиск шість бар. На гідранті на палубі є вода.",
+     "pl": "Tak. Ciśnienie sześć barów. Na hydrancie na pokładzie jest woda.",
+     "ro": "Da, domnule. Presiunea e de șase bari. E apă la hidrantul de pe punte."
+    },
+    {
+     "ru": "Хорошо. Теперь покажите, откуда управляются быстрозапорные клапаны топливных танков.",
+     "ua": "Добре. Тепер покажіть, звідки керуються швидкозапірні клапани паливних танків.",
+     "pl": "Dobrze. Teraz proszę pokazać, skąd uruchamia się zawory szybkozamykające zbiorników paliwa.",
+     "ro": "Bine. Acum arătați-mi de unde se acționează valvele cu închidere rapidă ale tancurilor de combustibil."
+    },
+    {
+     "ru": "С поста пожаротушения, снаружи машинного отделения. Радж, покажи инспектору.",
+     "ua": "З поста пожежогасіння, ззовні машинного відділення. Радже, покажи інспекторові.",
+     "pl": "Ze stanowiska przeciwpożarowego, na zewnątrz maszynowni. Raj, pokaż inspektorowi.",
+     "ro": "De la postul de comandă incendiu, din afara compartimentului mașini. Raj, arată-i inspectorului."
+    },
+    {
+     "ru": "Вот здесь, сэр. Если потянуть эту рукоятку, клапаны на топливных танках закрываются.",
+     "ua": "Ось тут, сер. Якщо потягнути цю рукоятку, клапани на паливних танках закриваються.",
+     "pl": "Tutaj. Gdy pociągnie się tę rączkę, zawory na zbiornikach paliwa się zamykają.",
+     "ro": "Aici, domnule. Când tragi de mânerul acesta, valvele de pe tancurile de combustibil se închid."
+    },
+    {
+     "ru": "Спасибо. Chief, ещё одно. Противопожарная дверь в сепараторную была подпёрта деревяшкой.",
+     "ua": "Дякую. Chief, ще одне. Протипожежні двері в сепараторну були підперті дерев'яшкою.",
+     "pl": "Dziękuję. Chief, jeszcze jedno. Drzwi przeciwpożarowe do pomieszczenia wirówek były zaklinowane kawałkiem drewna.",
+     "ro": "Mulțumesc. Chief, încă ceva. Ușa antifoc de la camera separatoarelor era blocată deschisă cu o bucată de lemn."
+    },
+    {
+     "ru": "Извините. Сейчас же уберём.",
+     "ua": "Вибачте. Зараз же приберемо.",
+     "pl": "Przepraszam. Zaraz to usuniemy.",
+     "ro": "Îmi pare rău. O scoatem imediat."
+    },
+    {
+     "ru": "Я записываю это как замечание, код семнадцать — устранить до отхода. Проверю ещё раз перед выходом.",
+     "ua": "Я записую це як зауваження, код сімнадцять — усунути до відходу. Перевірю ще раз перед виходом.",
+     "pl": "Zapisuję to jako uchybienie, kod siedemnaście, do usunięcia przed wyjściem. Sprawdzę jeszcze raz przed wyjściem.",
+     "ro": "Îl trec ca deficiență, cod șaptesprezece, de remediat înainte de plecare. Verific din nou înainte să plecați."
+    },
+    {
+     "ru": "Понял. Устранить до отхода. Это больше не повторится.",
+     "ua": "Зрозумів. Усунути до відходу. Це більше не повториться.",
+     "pl": "Zrozumiałem. Usunąć przed wyjściem. To się więcej nie powtórzy.",
+     "ro": "Am înțeles. Remediat înainte de plecare. Nu se va mai întâmpla."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the inspector ask to see first?",
+     "options": [
+      "The lifeboat launched",
+      "The Oil Record Book",
+      "The emergency generator",
+      "The emergency fire pump started"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"I'd like to see the emergency fire pump started.\"",
+      "ru": "«The emergency fire pump started» — пуск аварийного пожарного насоса.",
+      "ua": "«The emergency fire pump started» — пуск аварійного пожежного насоса.",
+      "pl": "„The emergency fire pump started” — uruchomienie awaryjnej pompy.",
+      "ro": "„The emergency fire pump started” — pornirea pompei de avarie."
+     }
+    },
+    {
+     "q": "What is the pressure?",
+     "options": [
+      "60 bar",
+      "6 bar",
+      "16 bar",
+      "0.6 bar"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"The pressure is six bar.\"",
+      "ru": "«Six bar» — шесть бар.",
+      "ua": "«Six bar» — шість бар.",
+      "pl": "„Six bar” — sześć barów.",
+      "ro": "„Six bar” — șase bari."
+     }
+    },
+    {
+     "q": "Where are the quick-closing valves operated from?",
+     "options": [
+      "The tank top",
+      "The bridge",
+      "The fire control station outside the engine room",
+      "The engine control room"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "From outside the space — you can't go into a burning engine room.",
+      "ru": "Снаружи — в горящую машину не войдёшь.",
+      "ua": "Ззовні — у палаючу машину не ввійдеш.",
+      "pl": "Z zewnątrz — do płonącej maszynowni się nie wejdzie.",
+      "ro": "Din afară — nu poți intra într-un compartiment mașini în flăcări."
+     }
+    },
+    {
+     "q": "What deficiency did the inspector find?",
+     "options": [
+      "A fire door wedged open",
+      "A dirty galley",
+      "A broken pump",
+      "Missing certificates"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"The fire door to the purifier room was wedged open.\"",
+      "ru": "«Fire door… wedged open» — противопожарная дверь подпёрта.",
+      "ua": "«Fire door… wedged open» — протипожежні двері підперті.",
+      "pl": "„Fire door… wedged open” — zaklinowane drzwi przeciwpożarowe.",
+      "ro": "„Fire door… wedged open” — ușă antifoc blocată deschisă."
+     }
+    },
+    {
+     "q": "What does code 17 mean?",
+     "options": [
+      "The ship is detained",
+      "Rectified during the inspection",
+      "Rectify within 14 days",
+      "Rectify before departure"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "17 = rectify before departure.",
+      "ru": "17 — устранить до отхода.",
+      "ua": "17 — усунути до відходу.",
+      "pl": "17 — usunąć przed wyjściem.",
+      "ro": "17 — de remediat înainte de plecare."
+     }
+    },
+    {
+     "q": "What will the inspector do before the ship sails?",
+     "options": [
+      "Check the door again",
+      "Detain the ship",
+      "Call the flag state",
+      "Nothing"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"I'll check it again before you sail.\"",
+      "ru": "«I'll check it again» — проверит ещё раз.",
+      "ua": "«I'll check it again» — перевірить ще раз.",
+      "pl": "„I'll check it again” — sprawdzi ponownie.",
+      "ro": "„I'll check it again” — va verifica din nou."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Short answers and wh- questions",
+    "ru": "Краткие ответы и вопросы с what, where, how long",
+    "ua": "Короткі відповіді й питання з what, where, how long",
+    "pl": "Krótkie odpowiedzi i pytania z what, where, how long",
+    "ro": "Răspunsuri scurte și întrebări cu what, where, how long"
+   },
+   "body": {
+    "en": "Inspectors ask two kinds of questions.\n\n**Yes / no questions** — answer with a **short answer** that repeats the helping verb:\n• **Do** you sign your records? — Yes, I **do**. / No, I **don't**.\n• **Have** you had a fire drill this month? — Yes, we **have**.\n• **Can** you start the pump? — Yes, I **can**.\n• **Is** this your certificate? — Yes, it **is**.\n\n**Wh- questions** — what, where, when, how long — need **information**, not yes or no:\n• **Where** is your muster station? — On the boat deck, starboard side.\n• **How long** have you been on board? — Five months.\n\nA bare \"Yes\" to a wh- question tells the inspector you didn't understand.",
+    "ru": "Инспекторы задают вопросы двух видов.\n\n**Вопросы «да / нет»** — отвечайте **кратким ответом** с тем же вспомогательным глаголом:\n• **Do** you sign your records? — Yes, I **do**. / No, I **don't**.\n• **Have** you had a fire drill this month? — Yes, we **have**.\n• **Can** you start the pump? — Yes, I **can**.\n• **Is** this your certificate? — Yes, it **is**.\n\n**Вопросы с what, where, when, how long** требуют **информации**, а не «да» или «нет»:\n• **Where** is your muster station? — On the boat deck, starboard side.\n• **How long** have you been on board? — Five months.\n\nГолое «Yes» на такой вопрос показывает инспектору, что вы не поняли.",
+    "ua": "Інспектори ставлять питання двох видів.\n\n**Питання «так / ні»** — відповідайте **короткою відповіддю** з тим самим допоміжним дієсловом:\n• **Do** you sign your records? — Yes, I **do**. / No, I **don't**.\n• **Have** you had a fire drill this month? — Yes, we **have**.\n• **Can** you start the pump? — Yes, I **can**.\n• **Is** this your certificate? — Yes, it **is**.\n\n**Питання з what, where, when, how long** потребують **інформації**, а не «так» чи «ні»:\n• **Where** is your muster station? — On the boat deck, starboard side.\n• **How long** have you been on board? — Five months.\n\nГоле «Yes» на таке питання показує інспекторові, що ви не зрозуміли.",
+    "pl": "Inspektorzy zadają dwa rodzaje pytań.\n\n**Pytania „tak / nie”** — odpowiadaj **krótką odpowiedzią** z tym samym czasownikiem posiłkowym:\n• **Do** you sign your records? — Yes, I **do**. / No, I **don't**.\n• **Have** you had a fire drill this month? — Yes, we **have**.\n• **Can** you start the pump? — Yes, I **can**.\n• **Is** this your certificate? — Yes, it **is**.\n\n**Pytania z what, where, when, how long** wymagają **informacji**, a nie „tak” czy „nie”:\n• **Where** is your muster station? — On the boat deck, starboard side.\n• **How long** have you been on board? — Five months.\n\nSamo „Yes” na takie pytanie pokazuje inspektorowi, że nie zrozumiałeś.",
+    "ro": "Inspectorii pun două feluri de întrebări.\n\n**Întrebări „da / nu”** — răspunde cu un **răspuns scurt** care repetă verbul auxiliar:\n• **Do** you sign your records? — Yes, I **do**. / No, I **don't**.\n• **Have** you had a fire drill this month? — Yes, we **have**.\n• **Can** you start the pump? — Yes, I **can**.\n• **Is** this your certificate? — Yes, it **is**.\n\n**Întrebările cu what, where, when, how long** cer **informație**, nu „da” sau „nu”:\n• **Where** is your muster station? — On the boat deck, starboard side.\n• **How long** have you been on board? — Five months.\n\nUn simplu „Yes” la o astfel de întrebare îi arată inspectorului că n-ai înțeles."
+   },
+   "examples": [
+    "Do you sign your records? Yes, I do.",
+    "Have you had a fire drill this month? Yes, we have.",
+    "Can you start the pump? Yes, I can.",
+    "Where is your muster station? On the boat deck.",
+    "How long have you been on board? Five months."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Вы подписываете свои записи? — Да.",
+     "ua": "Ви підписуєте свої записи? — Так.",
+     "pl": "Czy podpisuje pan zapisy? — Tak.",
+     "ro": "Vă semnați înregistrările? — Da."
+    },
+    {
+     "ru": "У вас было пожарное учение в этом месяце? — Да, было.",
+     "ua": "У вас було пожежне навчання цього місяця? — Так, було.",
+     "pl": "Czy mieliście w tym miesiącu ćwiczenie przeciwpożarowe? — Tak.",
+     "ro": "Ați avut un exercițiu de incendiu luna aceasta? — Da."
+    },
+    {
+     "ru": "Можете запустить насос? — Да, могу.",
+     "ua": "Можете запустити насос? — Так, можу.",
+     "pl": "Czy może pan uruchomić pompę? — Tak, mogę.",
+     "ro": "Puteți porni pompa? — Da, pot."
+    },
+    {
+     "ru": "Где ваше место сбора? — На шлюпочной палубе.",
+     "ua": "Де ваше місце збору? — На шлюпковій палубі.",
+     "pl": "Gdzie jest pana miejsce zbiórki? — Na pokładzie szalupowym.",
+     "ro": "Unde e locul de adunare? — Pe puntea bărcilor."
+    },
+    {
+     "ru": "Как долго вы на борту? — Пять месяцев.",
+     "ua": "Як довго ви на борту? — П'ять місяців.",
+     "pl": "Jak długo jest pan na statku? — Pięć miesięcy.",
+     "ro": "De cât timp sunteți la bord? — De cinci luni."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "When you don't understand or don't know",
+     "ru": "Когда не поняли или не знаете",
+     "ua": "Коли не зрозуміли чи не знаєте",
+     "pl": "Gdy nie rozumiesz albo nie wiesz",
+     "ro": "Când nu înțelegi sau nu știi"
+    },
+    "body": {
+     "en": "It is always better to ask than to guess.\n\n**You didn't hear or understand**:\n• Sorry, **could you say that again**, please?\n• Could you **speak more slowly**, please?\n• **Do you mean** the emergency fire pump?\n\n**You don't know** — be honest and offer help:\n• **I'm not sure.** I'll ask the officer.\n• That's not my duty, but **the Third Engineer can show you**.\n\n**You hand something over or show it**:\n• **Here you are.** / **Here it is.** / **This is** my medical certificate.\n• **Let me show you.** ",
+     "ru": "Всегда лучше спросить, чем угадывать.\n\n**Не расслышали или не поняли**:\n• Sorry, **could you say that again**, please? — Извините, можете повторить?\n• Could you **speak more slowly**, please? — Можете говорить медленнее?\n• **Do you mean** the emergency fire pump? — Вы имеете в виду аварийный пожарный насос?\n\n**Не знаете** — скажите честно и предложите помощь:\n• **I'm not sure.** I'll ask the officer. — Не уверен. Спрошу офицера.\n• That's not my duty, but **the Third Engineer can show you**. — Это не моя обязанность, но Third Engineer может показать.\n\n**Передаёте или показываете**:\n• **Here you are.** / **Here it is.** / **This is** my medical certificate. — Пожалуйста. / Вот. / Это моё медсвидетельство.\n• **Let me show you.** — Давайте покажу.",
+     "ua": "Завжди краще спитати, ніж угадувати.\n\n**Не розчули чи не зрозуміли**:\n• Sorry, **could you say that again**, please? — Вибачте, можете повторити?\n• Could you **speak more slowly**, please? — Можете говорити повільніше?\n• **Do you mean** the emergency fire pump? — Ви маєте на увазі аварійний пожежний насос?\n\n**Не знаєте** — скажіть чесно й запропонуйте допомогу:\n• **I'm not sure.** I'll ask the officer. — Не впевнений. Спитаю офіцера.\n• That's not my duty, but **the Third Engineer can show you**. — Це не мій обов'язок, але Third Engineer може показати.\n\n**Передаєте чи показуєте**:\n• **Here you are.** / **Here it is.** / **This is** my medical certificate. — Будь ласка. / Ось. / Це моє медсвідоцтво.\n• **Let me show you.** — Давайте покажу.",
+     "pl": "Zawsze lepiej zapytać, niż zgadywać.\n\n**Nie usłyszałeś lub nie zrozumiałeś**:\n• Sorry, **could you say that again**, please? — Przepraszam, może pan powtórzyć?\n• Could you **speak more slowly**, please? — Może pan mówić wolniej?\n• **Do you mean** the emergency fire pump? — Chodzi panu o awaryjną pompę pożarową?\n\n**Nie wiesz** — powiedz szczerze i zaproponuj pomoc:\n• **I'm not sure.** I'll ask the officer. — Nie jestem pewien. Zapytam oficera.\n• That's not my duty, but **the Third Engineer can show you**. — To nie mój obowiązek, ale Third Engineer może pokazać.\n\n**Podajesz lub pokazujesz**:\n• **Here you are.** / **Here it is.** / **This is** my medical certificate. — Proszę. / Oto. / To moje świadectwo zdrowia.\n• **Let me show you.** — Pokażę panu.",
+     "ro": "Întotdeauna e mai bine să întrebi decât să ghicești.\n\n**N-ai auzit sau n-ai înțeles**:\n• Sorry, **could you say that again**, please? — Scuzați, puteți repeta?\n• Could you **speak more slowly**, please? — Puteți vorbi mai rar?\n• **Do you mean** the emergency fire pump? — Vă referiți la pompa de incendiu de avarie?\n\n**Nu știi** — spune sincer și oferă ajutor:\n• **I'm not sure.** I'll ask the officer. — Nu sunt sigur. Îl întreb pe ofițer.\n• That's not my duty, but **the Third Engineer can show you**. — Nu e sarcina mea, dar Third Engineer vă poate arăta.\n\n**Dai sau arăți ceva**:\n• **Here you are.** / **Here it is.** / **This is** my medical certificate. — Poftiți. / Iată. / Acesta e certificatul meu medical.\n• **Let me show you.** — Să vă arăt."
+    },
+    "examples": [
+     "Sorry, could you say that again, please?",
+     "Could you speak more slowly, please?",
+     "Do you mean the emergency fire pump?",
+     "I'm not sure. I'll ask the officer.",
+     "Here you are. This is my medical certificate."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Извините, не могли бы вы повторить?",
+      "ua": "Вибачте, чи не могли б ви повторити?",
+      "pl": "Przepraszam, czy może pan powtórzyć?",
+      "ro": "Scuzați, puteți repeta, vă rog?"
+     },
+     {
+      "ru": "Не могли бы вы говорить медленнее?",
+      "ua": "Чи не могли б ви говорити повільніше?",
+      "pl": "Czy może pan mówić wolniej?",
+      "ro": "Puteți vorbi mai rar, vă rog?"
+     },
+     {
+      "ru": "Вы имеете в виду аварийный пожарный насос?",
+      "ua": "Ви маєте на увазі аварійний пожежний насос?",
+      "pl": "Chodzi panu o awaryjną pompę pożarową?",
+      "ro": "Vă referiți la pompa de incendiu de avarie?"
+     },
+     {
+      "ru": "Не уверен. Я спрошу офицера.",
+      "ua": "Не впевнений. Я спитаю офіцера.",
+      "pl": "Nie jestem pewien. Zapytam oficera.",
+      "ro": "Nu sunt sigur. Îl întreb pe ofițer."
+     },
+     {
+      "ru": "Пожалуйста. Это моё медсвидетельство.",
+      "ua": "Будь ласка. Це моє медсвідоцтво.",
+      "pl": "Proszę. To moje świadectwo zdrowia.",
+      "ro": "Poftiți. Acesta e certificatul meu medical."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "deficiency",
+    "options": [
+     "efficiency",
+     "sufficiency",
+     "deficiency",
+     "proficiency"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Deficiency — something wrong; proficiency — a skill (certificate of proficiency).",
+     "ru": "Deficiency — замечание; proficiency — квалификация (certificate of proficiency).",
+     "ua": "Deficiency — зауваження; proficiency — кваліфікація (certificate of proficiency).",
+     "pl": "Deficiency — uchybienie; proficiency — umiejętność (certificate of proficiency).",
+     "ro": "Deficiency — deficiență; proficiency — competență (certificate of proficiency)."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "detention",
+    "options": [
+     "retention",
+     "detention",
+     "attention",
+     "detection"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Code seventeen.",
+    "options": [
+     "code 17",
+     "code 16",
+     "code 70",
+     "code 10"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Seventeen — stress on TEEN; seventy — stress on SEV.",
+     "ru": "Seventeen — ударение на TEEN; seventy — на SEV.",
+     "ua": "Seventeen — наголос на TEEN; seventy — на SEV.",
+     "pl": "Seventeen — akcent na TEEN; seventy — na SEV.",
+     "ro": "Seventeen — accent pe TEEN; seventy — pe SEV."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Ten hours in any twenty-four hours.",
+    "options": [
+     "24 h in 10 days",
+     "10 h in 24 h",
+     "10 h in 14 h",
+     "12 h in 24 h"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "inspector",
+      "tr": {
+       "en": "the official who checks the ship",
+       "ru": "инспектор",
+       "ua": "інспектор",
+       "pl": "inspektor",
+       "ro": "inspector"
+      }
+     },
+     {
+      "en": "certificate",
+      "tr": {
+       "en": "an official paper that proves a qualification",
+       "ru": "свидетельство, сертификат",
+       "ua": "свідоцтво, сертифікат",
+       "pl": "świadectwo, certyfikat",
+       "ro": "certificat"
+      }
+     },
+     {
+      "en": "medical certificate",
+      "tr": {
+       "en": "the paper that says you are fit for work at sea",
+       "ru": "медицинское свидетельство (медкомиссия)",
+       "ua": "медичне свідоцтво (медкомісія)",
+       "pl": "świadectwo zdrowia",
+       "ro": "certificat medical"
+      }
+     },
+     {
+      "en": "endorsement",
+      "tr": {
+       "en": "the flag state's paper that recognises a foreign CoC",
+       "ru": "подтверждение диплома флагом (эндорсмент)",
+       "ua": "підтвердження диплома прапором (ендорсмент)",
+       "pl": "potwierdzenie dyplomu przez banderę",
+       "ro": "viza statului de pavilion pe brevet"
+      }
+     },
+     {
+      "en": "flag state",
+      "tr": {
+       "en": "the country where the ship is registered",
+       "ru": "государство флага",
+       "ua": "держава прапора",
+       "pl": "państwo bandery",
+       "ro": "statul de pavilion"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "deficiency",
+      "tr": {
+       "en": "something found wrong in an inspection",
+       "ru": "замечание, несоответствие",
+       "ua": "зауваження, невідповідність",
+       "pl": "uchybienie, niezgodność",
+       "ro": "deficiență"
+      }
+     },
+     {
+      "en": "detention",
+      "tr": {
+       "en": "the ship is not allowed to sail until things are fixed",
+       "ru": "задержание судна",
+       "ua": "затримання судна",
+       "pl": "zatrzymanie statku",
+       "ro": "reținerea navei"
+      }
+     },
+     {
+      "en": "rectify",
+      "tr": {
+       "en": "to put right, to fix",
+       "ru": "устранить (замечание)",
+       "ua": "усунути (зауваження)",
+       "pl": "usunąć (uchybienie)",
+       "ro": "a remedia"
+      }
+     },
+     {
+      "en": "emergency fire pump",
+      "tr": {
+       "en": "a fire pump outside the engine room, for when the main pumps are lost",
+       "ru": "аварийный пожарный насос",
+       "ua": "аварійний пожежний насос",
+       "pl": "awaryjna pompa pożarowa",
+       "ro": "pompa de incendiu de avarie"
+      }
+     },
+     {
+      "en": "logbook",
+      "tr": {
+       "en": "the ship's official diary",
+       "ru": "судовой журнал",
+       "ua": "судновий журнал",
+       "pl": "dziennik okrętowy",
+       "ro": "jurnal de bord"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "certificate",
+    "answer": "certificate"
+   },
+   {
+    "type": "type",
+    "say": "Here you are.",
+    "answer": "here you are"
+   },
+   {
+    "type": "type",
+    "say": "Let me show you.",
+    "answer": "let me show you"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Introduce yourself to the inspector",
+     "ru": "Представьтесь инспектору",
+     "ua": "Представтеся інспекторові",
+     "pl": "Przedstaw się inspektorowi",
+     "ro": "Prezintă-te inspectorului"
+    },
+    "options": [
+     "Me Jun. AB.",
+     "Good morning, sir. My name is Jun Santos. I'm an AB.",
+     "Hello, I am AB, OK?",
+     "Good morning. What do you want?"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Greeting, name, rank.",
+     "ru": "Приветствие, имя, должность.",
+     "ua": "Привітання, ім'я, посада.",
+     "pl": "Powitanie, imię, stanowisko.",
+     "ro": "Salut, nume, funcție."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "You didn't understand the question",
+     "ru": "Вы не поняли вопрос",
+     "ua": "Ви не зрозуміли питання",
+     "pl": "Nie zrozumiałeś pytania",
+     "ro": "N-ai înțeles întrebarea"
+    },
+    "options": [
+     "Yes, yes.",
+     "OK, no problem.",
+     "Sorry, could you say that again, please?",
+     "I think so."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Ask — never guess.",
+     "ru": "Спросите — не угадывайте.",
+     "ua": "Спитайте — не вгадуйте.",
+     "pl": "Zapytaj — nie zgaduj.",
+     "ro": "Întreabă — nu ghici."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "The question is outside your duties",
+     "ru": "Вопрос не по вашим обязанностям",
+     "ua": "Питання не з ваших обов'язків",
+     "pl": "Pytanie wykracza poza twoje obowiązki",
+     "ro": "Întrebarea nu ține de sarcinile tale"
+    },
+    "options": [
+     "I'm not sure. I'll ask the officer.",
+     "Everything is OK, sir.",
+     "I don't care.",
+     "Yes, it's fine, I think."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Honest, and you offer help.",
+     "ru": "Честно, и вы предлагаете помощь.",
+     "ua": "Чесно, і ви пропонуєте допомогу.",
+     "pl": "Szczerze, i proponujesz pomoc.",
+     "ro": "Sincer, și oferi ajutor."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Do you sign your records? — Yes, I ___.",
+    "options": [
+     "do",
+     "yes",
+     "sign",
+     "am"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Short answer repeats the helping verb: do.",
+     "ru": "Краткий ответ повторяет вспомогательный глагол: do.",
+     "ua": "Коротка відповідь повторює допоміжне дієслово: do.",
+     "pl": "Krótka odpowiedź powtarza czasownik posiłkowy: do.",
+     "ro": "Răspunsul scurt repetă auxiliarul: do."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Have you had a fire drill this month? — Yes, we ___.",
+    "options": [
+     "do",
+     "had",
+     "are",
+     "have"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Have…? — Yes, we have.",
+     "ru": "Have…? — Yes, we have.",
+     "ua": "Have…? — Yes, we have.",
+     "pl": "Have…? — Yes, we have.",
+     "ro": "Have…? — Yes, we have."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "___ is your muster station? — On the boat deck.",
+    "options": [
+     "Who",
+     "When",
+     "How",
+     "Where"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "A place: where.",
+     "ru": "Место — where.",
+     "ua": "Місце — where.",
+     "pl": "Miejsce — where.",
+     "ro": "Un loc — where."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "A deficiency with code 17 must be rectified ___ departure.",
+    "options": [
+     "before",
+     "after",
+     "during",
+     "without"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "17 — before departure.",
+     "ru": "17 — до отхода.",
+     "ua": "17 — до відходу.",
+     "pl": "17 — przed wyjściem.",
+     "ro": "17 — înainte de plecare."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Under the MLC, a medical certificate is valid for a maximum of ___ years.",
+    "options": [
+     "two",
+     "five",
+     "ten",
+     "one and a half"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Two years (one year under 18).",
+     "ru": "Два года (один год до 18 лет).",
+     "ua": "Два роки (один рік до 18 років).",
+     "pl": "Dwa lata (rok poniżej 18 lat).",
+     "ro": "Doi ani (un an sub 18 ani)."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "say that",
+     "could you",
+     "sorry",
+     "again"
+    ],
+    "answer": "sorry could you say that again",
+    "hint": {
+     "en": "Sorry, could you say that again?",
+     "ru": "Извините, можете повторить?",
+     "ua": "Вибачте, можете повторити?",
+     "pl": "Przepraszam, może pan powtórzyć?",
+     "ro": "Scuzați, puteți repeta?"
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "my muster station",
+     "on the boat deck"
+    ],
+    "answer": "my muster station is on the boat deck",
+    "hint": {
+     "en": "My muster station is on the boat deck.",
+     "ru": "Моё место сбора на шлюпочной палубе.",
+     "ua": "Моє місце збору на шлюпковій палубі.",
+     "pl": "Moje miejsce zbiórki jest na pokładzie szalupowym.",
+     "ro": "Locul meu de adunare e pe puntea bărcilor."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "I'll ask",
+     "I'm not sure",
+     "the officer"
+    ],
+    "answer": "i'm not sure i'll ask the officer",
+    "hint": {
+     "en": "I'm not sure. I'll ask the officer.",
+     "ru": "Не уверен. Спрошу офицера.",
+     "ua": "Не впевнений. Спитаю офіцера.",
+     "pl": "Nie jestem pewien. Zapytam oficera.",
+     "ro": "Nu sunt sigur. Îl întreb pe ofițer."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Port State Control is:",
+    "options": [
+     "inspection of foreign ships by the country of the port",
+     "the pilot's check of the bridge",
+     "the flag state's annual survey",
+     "the company's internal audit"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "The port's country checks foreign ships.",
+     "ru": "Государство порта проверяет иностранные суда.",
+     "ua": "Держава порту перевіряє іноземні судна.",
+     "pl": "Państwo portu kontroluje obce statki.",
+     "ro": "Statul portului inspectează navele străine."
+    }
+   },
+   {
+    "q": "The PSC agreement for Europe and the North Atlantic is:",
+    "options": [
+     "the ISM Code",
+     "the Paris MoU",
+     "the Load Line Convention",
+     "the Tokyo MoU"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Paris MoU.",
+     "ru": "Парижский меморандум.",
+     "ua": "Паризький меморандум.",
+     "pl": "Paris MoU.",
+     "ro": "Paris MoU."
+    }
+   },
+   {
+    "q": "When does an inspector do a more detailed inspection?",
+    "options": [
+     "Always",
+     "When there are clear grounds",
+     "Only on passenger ships",
+     "Never"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Clear grounds lead to a more detailed inspection.",
+     "ru": "Явные основания ведут к детальной проверке.",
+     "ua": "Явні підстави ведуть до детальної перевірки.",
+     "pl": "Wyraźne podstawy prowadzą do szczegółowej inspekcji.",
+     "ro": "Motivele clare duc la o inspecție detaliată."
+    }
+   },
+   {
+    "q": "Action code 30 means:",
+    "options": [
+     "grounds for detention",
+     "rectify before departure",
+     "rectify within 14 days",
+     "rectified"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "30 — detention.",
+     "ru": "30 — задержание.",
+     "ua": "30 — затримання.",
+     "pl": "30 — zatrzymanie.",
+     "ro": "30 — reținere."
+    }
+   },
+   {
+    "q": "Action code 16 means:",
+    "options": [
+     "detention",
+     "rectify within 14 days",
+     "no action",
+     "rectify before departure"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "16 — within 14 days.",
+     "ru": "16 — в течение 14 дней.",
+     "ua": "16 — протягом 14 днів.",
+     "pl": "16 — w ciągu 14 dni.",
+     "ro": "16 — în 14 zile."
+    }
+   },
+   {
+    "q": "Under MLC Standard A2.3, minimum rest is:",
+    "options": [
+     "70 hours a week",
+     "6 hours in 24 hours",
+     "10 hours in any 24 hours and 77 hours in any 7 days",
+     "8 hours a day"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "10 in 24, 77 in 7 days.",
+     "ru": "10 из 24, 77 за 7 дней.",
+     "ua": "10 із 24, 77 за 7 днів.",
+     "pl": "10 na 24, 77 na 7 dni.",
+     "ro": "10 din 24, 77 în 7 zile."
+    }
+   },
+   {
+    "q": "Rest may be divided into no more than two periods, one of at least:",
+    "options": [
+     "10 hours",
+     "4 hours",
+     "6 hours",
+     "2 hours"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "One period at least 6 hours.",
+     "ru": "Один период — не менее 6 часов.",
+     "ua": "Один період — щонайменше 6 годин.",
+     "pl": "Jeden okres co najmniej 6 godzin.",
+     "ro": "O perioadă de cel puțin 6 ore."
+    }
+   },
+   {
+    "q": "A medical certificate for a seafarer aged 25 is valid for a maximum of:",
+    "options": [
+     "one year",
+     "five years",
+     "two years",
+     "six months"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Two years; one year under 18.",
+     "ru": "Два года; один год до 18 лет.",
+     "ua": "Два роки; один рік до 18 років.",
+     "pl": "Dwa lata; rok poniżej 18 lat.",
+     "ro": "Doi ani; un an sub 18 ani."
+    }
+   },
+   {
+    "q": "An officer with a foreign CoC also needs:",
+    "options": [
+     "a visa for every port",
+     "the flag state endorsement",
+     "nothing else",
+     "a driving licence"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The flag state recognises the CoC with an endorsement.",
+     "ru": "Государство флага признаёт диплом эндорсментом.",
+     "ua": "Держава прапора визнає диплом ендорсментом.",
+     "pl": "Państwo bandery uznaje dyplom potwierdzeniem.",
+     "ro": "Statul de pavilion recunoaște brevetul cu o viză."
+    }
+   },
+   {
+    "q": "Why are quick-closing valves operated from outside the engine room?",
+    "options": [
+     "So fuel can be stopped without entering a burning space",
+     "For the cook",
+     "To save time on rounds",
+     "Because the pilot asks"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "You can't go into a fire to close a valve.",
+     "ru": "В пожар за клапаном не пойдёшь.",
+     "ua": "У пожежу за клапаном не підеш.",
+     "pl": "Do pożaru po zawór się nie wejdzie.",
+     "ro": "Nu intri în foc să închizi o valvă."
+    }
+   },
+   {
+    "q": "Can you start the pump? — ___",
+    "options": [
+     "Yes, I start.",
+     "Yes, start.",
+     "Yes, I do can.",
+     "Yes, I can."
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Can…? — Yes, I can.",
+     "ru": "Can…? — Yes, I can.",
+     "ua": "Can…? — Yes, I can.",
+     "pl": "Can…? — Yes, I can.",
+     "ro": "Can…? — Yes, I can."
+    }
+   },
+   {
+    "q": "How long have you been on board? — ___",
+    "options": [
+     "On the boat deck.",
+     "Five months.",
+     "Yes, I have.",
+     "In July ago."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A wh- question needs information.",
+     "ru": "Вопрос с how long требует информации.",
+     "ua": "Питання з how long потребує інформації.",
+     "pl": "Pytanie how long wymaga informacji.",
+     "ro": "Întrebarea how long cere informație."
+    }
+   },
+   {
+    "q": "You don't know the answer. The best reply is:",
+    "options": [
+     "I make it up.",
+     "Silence",
+     "I'm not sure. I'll ask the officer.",
+     "Yes, everything is fine."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Honest, short, helpful.",
+     "ru": "Честно, коротко, с предложением помощи.",
+     "ua": "Чесно, коротко, з пропозицією допомоги.",
+     "pl": "Szczerze, krótko, pomocnie.",
+     "ro": "Sincer, scurt, de ajutor."
+    }
+   },
+   {
+    "q": "A fire door wedged open is:",
+    "options": [
+     "a common PSC deficiency",
+     "the inspector's problem",
+     "required for ventilation",
+     "normal practice in port"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Fire doors must close by themselves to stop fire and smoke.",
+     "ru": "Противопожарные двери должны закрываться сами.",
+     "ua": "Протипожежні двері мають зачинятися самі.",
+     "pl": "Drzwi przeciwpożarowe muszą zamykać się same.",
+     "ro": "Ușile antifoc trebuie să se închidă singure."
+    }
+   },
+   {
+    "q": "Should you sign hours of rest records you know are false?",
+    "options": [
+     "Only in port",
+     "Yes, if the officer asks",
+     "Never",
+     "Only once"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Records must show the real hours.",
+     "ru": "Записи должны показывать реальные часы.",
+     "ua": "Записи мають показувати реальні години.",
+     "pl": "Zapisy muszą pokazywać prawdziwe godziny.",
+     "ro": "Înregistrările trebuie să arate orele reale."
+    }
+   }
+  ]
+ }
+}
