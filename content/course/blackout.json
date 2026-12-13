@@ -1,0 +1,2211 @@
+{
+ "slug": "blackout",
+ "module": 24,
+ "position": 1,
+ "free": false,
+ "track": "engine",
+ "audience": "officers",
+ "title": {
+  "en": "Blackout and the emergency generator",
+  "ru": "Блэкаут и аварийный генератор",
+  "ua": "Блекаут і аварійний генератор",
+  "pl": "Blackout i generator awaryjny",
+  "ro": "Blackout și generatorul de avarie"
+ },
+ "summary": {
+  "en": "A blackout at sea and a test of the emergency generator: what SOLAS II-1 asks, why generators trip, the order of recovery, what the bridge does under COLREG Rule 27, tests, drills and the ISM incident report.",
+  "ru": "Блэкаут в море и испытание аварийного генератора: требования СОЛАС II-1, почему отключаются генераторы, порядок восстановления, действия мостика по Правилу 27 МППСС, испытания, учения и отчёт по МУБ.",
+  "ua": "Блекаут у морі й випробування аварійного генератора: вимоги СОЛАС II-1, чому відключаються генератори, порядок відновлення, дії містка за Правилом 27 МППЗС, випробування, навчання й звіт за МУБ.",
+  "pl": "Blackout na morzu i próba generatora awaryjnego: wymagania SOLAS II-1, dlaczego wypadają generatory, kolejność przywracania, działania mostka wg prawidła 27 MPZZM, próby, ćwiczenia i raport wg ISM.",
+  "ro": "Un blackout pe mare și testul generatorului de avarie: ce cere SOLAS II-1, de ce declanșează generatoarele, ordinea restabilirii, ce face puntea după Regula 27 COLREG, teste, exerciții și raportul ISM."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for a blackout: emergency generator, standby, trip, breaker, switchboard, overload, preferential trip, power management system, restore, voltage, frequency, not under command…",
+    "know what SOLAS II-1 asks of the emergency generator (45 seconds, 18 hours, three starts), why blackouts happen, the order of recovery, what the bridge does, and how tests and ISM reporting work",
+    "follow a blackout at sea and a test of the emergency generator by ear",
+    "tell what happened with the Past Continuous and Past Simple, and pass on what others said"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз о блэкауте: emergency generator, standby, trip, breaker, switchboard, overload, preferential trip, power management system, restore, voltage, frequency, not under command…",
+    "узнаете, что СОЛАС II-1 требует от аварийного генератора (45 секунд, 18 часов, три пуска), почему случается блэкаут, порядок восстановления, что делает мостик и как устроены испытания и отчётность по МУБ",
+    "поймёте на слух блэкаут в море и испытание аварийного генератора",
+    "научитесь рассказывать о происшествии в Past Continuous и Past Simple и передавать чужие слова"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз про блекаут: emergency generator, standby, trip, breaker, switchboard, overload, preferential trip, power management system, restore, voltage, frequency, not under command…",
+    "дізнаєтеся, що СОЛАС II-1 вимагає від аварійного генератора (45 секунд, 18 годин, три пуски), чому стається блекаут, порядок відновлення, що робить місток і як влаштовані випробування й звітність за МУБ",
+    "зрозумієте на слух блекаут у морі й випробування аварійного генератора",
+    "навчитеся розповідати про подію в Past Continuous і Past Simple та передавати чужі слова"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów o blackoucie: emergency generator, standby, trip, breaker, switchboard, overload, preferential trip, power management system, restore, voltage, frequency, not under command…",
+    "dowiesz się, czego SOLAS II-1 wymaga od generatora awaryjnego (45 sekund, 18 godzin, trzy rozruchy), dlaczego dochodzi do blackoutu, jaka jest kolejność przywracania, co robi mostek i jak wyglądają próby i raportowanie wg ISM",
+    "zrozumiesz ze słuchu blackout na morzu i próbę generatora awaryjnego",
+    "nauczysz się opowiadać o zdarzeniu w Past Continuous i Past Simple i przekazywać cudze słowa"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii despre blackout: emergency generator, standby, trip, breaker, switchboard, overload, preferential trip, power management system, restore, voltage, frequency, not under command…",
+    "aflați ce cere SOLAS II-1 de la generatorul de avarie (45 de secunde, 18 ore, trei porniri), de ce apare blackout-ul, ordinea restabilirii, ce face puntea și cum funcționează testele și raportarea ISM",
+    "înțelegeți după ureche un blackout pe mare și testul generatorului de avarie",
+    "povestiți ce s-a întâmplat cu Past Continuous și Past Simple și transmiteți ce au spus alții"
+   ]
+  },
+  "words": [
+   {
+    "w": "blackout",
+    "ipa": "/ˈblækaʊt/",
+    "cyr": "блэ́каут",
+    "tr": {
+     "en": "loss of all main electric power on board",
+     "ru": "блэкаут — полное обесточивание",
+     "ua": "блекаут — повне знеструмлення",
+     "pl": "blackout — całkowity zanik zasilania",
+     "ro": "blackout — pierderea totală a energiei"
+    },
+    "ex": "We have a blackout.",
+    "exTr": {
+     "ru": "У нас блэкаут.",
+     "ua": "У нас блекаут.",
+     "pl": "Mamy blackout.",
+     "ro": "Avem blackout."
+    },
+    "forms": [
+     "blackout",
+     "blackouts"
+    ]
+   },
+   {
+    "w": "emergency generator",
+    "ipa": "/ɪˈmɜːdʒənsi ˈdʒenəreɪtə/",
+    "cyr": "имё:джэнси дже́нэрэйтэ",
+    "tr": {
+     "en": "a separate generator that feeds essential services when main power is lost",
+     "ru": "аварийный дизель-генератор (АДГ)",
+     "ua": "аварійний дизель-генератор",
+     "pl": "generator awaryjny",
+     "ro": "generatorul de avarie"
+    },
+    "ex": "The emergency generator is running.",
+    "exTr": {
+     "ru": "Аварийный генератор работает.",
+     "ua": "Аварійний генератор працює.",
+     "pl": "Generator awaryjny pracuje.",
+     "ro": "Generatorul de avarie funcționează."
+    },
+    "forms": [
+     "emergency",
+     "generator",
+     "generators"
+    ]
+   },
+   {
+    "w": "standby",
+    "ipa": "/ˈstændbaɪ/",
+    "cyr": "стэ́ндбай",
+    "tr": {
+     "en": "ready to start automatically if needed",
+     "ru": "резервный, в резерве",
+     "ua": "резервний, у резерві",
+     "pl": "rezerwowy (w gotowości)",
+     "ro": "de rezervă (în așteptare)"
+    },
+    "ex": "Start the standby generator.",
+    "exTr": {
+     "ru": "Запускай резервный генератор.",
+     "ua": "Запускай резервний генератор.",
+     "pl": "Uruchom generator rezerwowy.",
+     "ro": "Pornește generatorul de rezervă."
+    },
+    "forms": [
+     "standby"
+    ]
+   },
+   {
+    "w": "trip",
+    "ipa": "/trɪp/",
+    "cyr": "трип",
+    "tr": {
+     "en": "to stop automatically because of a fault",
+     "ru": "отключиться (сработала защита)",
+     "ua": "відключитися (спрацював захист)",
+     "pl": "wyłączyć się (zadziałało zabezpieczenie)",
+     "ro": "a declanșa (a se opri din protecție)"
+    },
+    "ex": "Number one generator tripped.",
+    "exTr": {
+     "ru": "Первый генератор отключился по защите.",
+     "ua": "Перший генератор відключився за захистом.",
+     "pl": "Generator numer jeden wyłączył się.",
+     "ro": "Generatorul unu a declanșat."
+    },
+    "forms": [
+     "trip",
+     "tripped",
+     "tripping",
+     "trips"
+    ]
+   },
+   {
+    "w": "breaker",
+    "ipa": "/ˈbreɪkə/",
+    "cyr": "брэ́йкэ",
+    "tr": {
+     "en": "the automatic switch that connects a generator to the switchboard",
+     "ru": "автоматический выключатель (автомат)",
+     "ua": "автоматичний вимикач (автомат)",
+     "pl": "wyłącznik (automatyczny)",
+     "ro": "întrerupător automat"
+    },
+    "ex": "The breaker didn't close.",
+    "exTr": {
+     "ru": "Автомат не включился.",
+     "ua": "Автомат не ввімкнувся.",
+     "pl": "Wyłącznik się nie zamknął.",
+     "ro": "Întrerupătorul nu s-a închis."
+    },
+    "forms": [
+     "breaker",
+     "breakers"
+    ]
+   },
+   {
+    "w": "switchboard",
+    "ipa": "/ˈswɪtʃbɔːd/",
+    "cyr": "свичбо:д",
+    "tr": {
+     "en": "the panel that distributes electric power; main and emergency",
+     "ru": "распределительный щит (ГРЩ, АРЩ)",
+     "ua": "розподільний щит (ГРЩ, АРЩ)",
+     "pl": "rozdzielnica (główna, awaryjna)",
+     "ro": "tablou de distribuție (principal, de avarie)"
+    },
+    "ex": "Number two is on the switchboard.",
+    "exTr": {
+     "ru": "Второй на ГРЩ.",
+     "ua": "Другий на ГРЩ.",
+     "pl": "Dwójka jest na rozdzielnicy.",
+     "ro": "Doi e pe tablou."
+    },
+    "forms": [
+     "switchboard",
+     "switchboards",
+     "board"
+    ]
+   },
+   {
+    "w": "load",
+    "ipa": "/ləʊd/",
+    "cyr": "лоуд",
+    "tr": {
+     "en": "the electric power the consumers are taking",
+     "ru": "нагрузка",
+     "ua": "навантаження",
+     "pl": "obciążenie",
+     "ro": "sarcină"
+    },
+    "ex": "Number two couldn't take the load.",
+    "exTr": {
+     "ru": "Второй не вытянул нагрузку.",
+     "ua": "Другий не витягнув навантаження.",
+     "pl": "Dwójka nie udźwignęła obciążenia.",
+     "ro": "Doi n-a putut prelua sarcina."
+    },
+    "forms": [
+     "load",
+     "loads"
+    ]
+   },
+   {
+    "w": "overload",
+    "ipa": "/ˌəʊvəˈləʊd/",
+    "cyr": "оувэло́уд",
+    "tr": {
+     "en": "more load than a generator can carry",
+     "ru": "перегрузка",
+     "ua": "перевантаження",
+     "pl": "przeciążenie",
+     "ro": "suprasarcină"
+    },
+    "ex": "The breaker tripped on overload.",
+    "exTr": {
+     "ru": "Автомат отключился по перегрузке.",
+     "ua": "Автомат відключився через перевантаження.",
+     "pl": "Wyłącznik zadziałał od przeciążenia.",
+     "ro": "Întrerupătorul a declanșat la suprasarcină."
+    },
+    "forms": [
+     "overload",
+     "overloaded"
+    ]
+   },
+   {
+    "w": "preferential trip",
+    "ipa": "/ˌprefəˈrenʃl trɪp/",
+    "cyr": "прэфэрэ́ншл трип",
+    "tr": {
+     "en": "automatic disconnection of non-essential consumers to save a generator",
+     "ru": "отключение неответственных потребителей (preferential trip)",
+     "ua": "відключення невідповідальних споживачів (preferential trip)",
+     "pl": "wyłączenie odbiorów nieważnych (preferential trip)",
+     "ro": "deconectarea preferențială a consumatorilor neesențiali"
+    },
+    "ex": "The preferential trip shed the galley and the air conditioning.",
+    "exTr": {
+     "ru": "Preferential trip отключил камбуз и кондиционирование.",
+     "ua": "Preferential trip відключив камбуз і кондиціонування.",
+     "pl": "Preferential trip odłączył kambuz i klimatyzację.",
+     "ro": "Preferential trip a deconectat bucătăria și aerul condiționat."
+    },
+    "forms": [
+     "preferential"
+    ]
+   },
+   {
+    "w": "power management system",
+    "ipa": "/ˈpaʊə ˈmænɪdʒmənt ˈsɪstəm/",
+    "cyr": "па́уэ мэ́ниджмэнт си́стэм",
+    "tr": {
+     "en": "the automation that starts, connects and shares load between generators; PMS",
+     "ru": "система управления электростанцией (PMS)",
+     "ua": "система керування електростанцією (PMS)",
+     "pl": "system zarządzania energią (PMS)",
+     "ro": "sistemul de management al energiei (PMS)"
+    },
+    "ex": "The power management system starts the standby generator.",
+    "exTr": {
+     "ru": "Система управления запускает резервный генератор.",
+     "ua": "Система керування запускає резервний генератор.",
+     "pl": "System PMS uruchamia generator rezerwowy.",
+     "ro": "PMS pornește generatorul de rezervă."
+    },
+    "forms": [
+     "management",
+     "pms"
+    ]
+   },
+   {
+    "w": "shed",
+    "ipa": "/ʃed/",
+    "cyr": "шэд",
+    "tr": {
+     "en": "to disconnect consumers to reduce the load",
+     "ru": "сбросить (нагрузку), отключить",
+     "ua": "скинути (навантаження), відключити",
+     "pl": "zrzucić (obciążenie), odłączyć",
+     "ro": "a deconecta (consumatori), a reduce sarcina"
+    },
+    "ex": "Shed the non-essential load.",
+    "exTr": {
+     "ru": "Сбрось неответственную нагрузку.",
+     "ua": "Скинь невідповідальне навантаження.",
+     "pl": "Zrzuć obciążenia nieważne.",
+     "ro": "Deconectează consumatorii neesențiali."
+    },
+    "forms": [
+     "shed",
+     "shedding"
+    ]
+   },
+   {
+    "w": "restore",
+    "ipa": "/rɪˈstɔː/",
+    "cyr": "ристо́:",
+    "tr": {
+     "en": "to bring back",
+     "ru": "восстановить",
+     "ua": "відновити",
+     "pl": "przywrócić",
+     "ro": "a restabili"
+    },
+    "ex": "Power is restored.",
+    "exTr": {
+     "ru": "Питание восстановлено.",
+     "ua": "Живлення відновлено.",
+     "pl": "Zasilanie przywrócone.",
+     "ro": "Energia e restabilită."
+    },
+    "forms": [
+     "restore",
+     "restored",
+     "restoring"
+    ]
+   },
+   {
+    "w": "voltage",
+    "ipa": "/ˈvəʊltɪdʒ/",
+    "cyr": "во́ултидж",
+    "tr": {
+     "en": "the electric pressure, in volts",
+     "ru": "напряжение",
+     "ua": "напруга",
+     "pl": "napięcie",
+     "ro": "tensiune"
+    },
+    "ex": "Four hundred and forty volts.",
+    "exTr": {
+     "ru": "Четыреста сорок вольт.",
+     "ua": "Чотириста сорок вольт.",
+     "pl": "Czterysta czterdzieści woltów.",
+     "ro": "Patru sute patruzeci de volți."
+    },
+    "forms": [
+     "voltage",
+     "volts",
+     "volt"
+    ]
+   },
+   {
+    "w": "frequency",
+    "ipa": "/ˈfriːkwənsi/",
+    "cyr": "фри́:квэнси",
+    "tr": {
+     "en": "how many times a second the current changes, in hertz",
+     "ru": "частота",
+     "ua": "частота",
+     "pl": "częstotliwość",
+     "ro": "frecvență"
+    },
+    "ex": "Sixty hertz.",
+    "exTr": {
+     "ru": "Шестьдесят герц.",
+     "ua": "Шістдесят герц.",
+     "pl": "Sześćdziesiąt herców.",
+     "ro": "Șaizeci de herți."
+    },
+    "forms": [
+     "frequency",
+     "hertz"
+    ]
+   },
+   {
+    "w": "lube oil pressure",
+    "ipa": "/ˈluːb ɔɪl ˈpreʃə/",
+    "cyr": "лю:б ойл прэ́шэ",
+    "tr": {
+     "en": "the pressure of the lubricating oil in an engine",
+     "ru": "давление смазочного масла",
+     "ua": "тиск мастильної оливи",
+     "pl": "ciśnienie oleju smarnego",
+     "ro": "presiunea uleiului de ungere"
+    },
+    "ex": "It tripped on low lube oil pressure.",
+    "exTr": {
+     "ru": "Отключился по низкому давлению масла.",
+     "ua": "Відключився через низький тиск оливи.",
+     "pl": "Wyłączył się od niskiego ciśnienia oleju.",
+     "ro": "A declanșat la presiune mică de ulei."
+    },
+    "forms": [
+     "lube",
+     "pressure"
+    ]
+   },
+   {
+    "w": "filter",
+    "ipa": "/ˈfɪltə/",
+    "cyr": "фи́лтэ",
+    "tr": {
+     "en": "a part that cleans oil or fuel",
+     "ru": "фильтр",
+     "ua": "фільтр",
+     "pl": "filtr",
+     "ro": "filtru"
+    },
+    "ex": "The filter on number one was blocked.",
+    "exTr": {
+     "ru": "Фильтр на первом был забит.",
+     "ua": "Фільтр на першому був забитий.",
+     "pl": "Filtr na jedynce był zatkany.",
+     "ro": "Filtrul de la unu era înfundat."
+    },
+    "forms": [
+     "filter",
+     "filters"
+    ]
+   },
+   {
+    "w": "differential pressure",
+    "ipa": "/ˌdɪfəˈrenʃl ˈpreʃə/",
+    "cyr": "дифэрэ́ншл прэ́шэ",
+    "tr": {
+     "en": "the difference in pressure across a filter; high means dirty",
+     "ru": "перепад давления",
+     "ua": "перепад тиску",
+     "pl": "różnica ciśnień",
+     "ro": "presiune diferențială"
+    },
+    "ex": "The differential pressure alarm came in at noon.",
+    "exTr": {
+     "ru": "Сигнал по перепаду давления пришёл в полдень.",
+     "ua": "Сигнал за перепадом тиску надійшов опівдні.",
+     "pl": "Alarm różnicy ciśnień pojawił się w południe.",
+     "ro": "Alarma de presiune diferențială a apărut la prânz."
+    },
+    "forms": [
+     "differential"
+    ]
+   },
+   {
+    "w": "steering gear",
+    "ipa": "/ˈstɪərɪŋ ɡɪə/",
+    "cyr": "сти́эрин гиэ",
+    "tr": {
+     "en": "the machinery that turns the rudder",
+     "ru": "рулевая машина",
+     "ua": "стернова машина",
+     "pl": "maszyna sterowa",
+     "ro": "mașina de cârmă"
+    },
+    "ex": "Steering gear pumps first.",
+    "exTr": {
+     "ru": "Сначала насосы рулевой машины.",
+     "ua": "Спочатку насоси стернової машини.",
+     "pl": "Najpierw pompy maszyny sterowej.",
+     "ro": "Întâi pompele mașinii de cârmă."
+    },
+    "forms": [
+     "steering",
+     "gear"
+    ]
+   },
+   {
+    "w": "not under command",
+    "ipa": "/nɒt ˌʌndə kəˈmɑːnd/",
+    "cyr": "нот а́ндэ кэма́:нд",
+    "tr": {
+     "en": "a ship that cannot manoeuvre as the rules require; NUC",
+     "ru": "судно, лишённое возможности управляться",
+     "ua": "судно, позбавлене можливості керуватися",
+     "pl": "statek nieodpowiadający za swoje ruchy",
+     "ro": "navă nestăpână pe manevră"
+    },
+    "ex": "I'm showing not-under-command lights.",
+    "exTr": {
+     "ru": "Несу огни судна, лишённого возможности управляться.",
+     "ua": "Несу вогні судна, позбавленого можливості керуватися.",
+     "pl": "Pokazuję światła statku nieodpowiadającego za swoje ruchy.",
+     "ro": "Arăt luminile de navă nestăpână pe manevră."
+    },
+    "forms": [
+     "command",
+     "nuc"
+    ]
+   },
+   {
+    "w": "restart",
+    "ipa": "/ˌriːˈstɑːt/",
+    "cyr": "ри:ста́:т",
+    "tr": {
+     "en": "to start again",
+     "ru": "перезапустить",
+     "ua": "перезапустити",
+     "pl": "uruchomić ponownie",
+     "ro": "a reporni"
+    },
+    "ex": "We'll restart the main engine in ten minutes.",
+    "exTr": {
+     "ru": "Через десять минут перезапустим главный двигатель.",
+     "ua": "За десять хвилин перезапустимо головний двигун.",
+     "pl": "Za dziesięć minut uruchomimy silnik główny.",
+     "ro": "Repornim motorul principal în zece minute."
+    },
+    "forms": [
+     "restart",
+     "restarted",
+     "restarting"
+    ]
+   },
+   {
+    "w": "acknowledge",
+    "ipa": "/əkˈnɒlɪdʒ/",
+    "cyr": "экно́лидж",
+    "tr": {
+     "en": "to confirm you have seen an alarm",
+     "ru": "квитировать (подтвердить) сигнал",
+     "ua": "квитувати (підтвердити) сигнал",
+     "pl": "potwierdzić (skwitować) alarm",
+     "ro": "a confirma (achita) o alarmă"
+    },
+    "ex": "The alarm was acknowledged, but nobody fixed the cause.",
+    "exTr": {
+     "ru": "Сигнал квитировали, но причину не устранили.",
+     "ua": "Сигнал квитували, але причину не усунули.",
+     "pl": "Alarm potwierdzono, ale przyczyny nie usunięto.",
+     "ro": "Alarma a fost confirmată, dar cauza n-a fost remediată."
+    },
+    "forms": [
+     "acknowledge",
+     "acknowledged"
+    ]
+   },
+   {
+    "w": "incident report",
+    "ipa": "/ˈɪnsɪdənt rɪˈpɔːt/",
+    "cyr": "и́нсидэнт рипо́:т",
+    "tr": {
+     "en": "a written report of what happened, for the company",
+     "ru": "отчёт об инциденте",
+     "ua": "звіт про інцидент",
+     "pl": "raport z incydentu",
+     "ro": "raport de incident"
+    },
+    "ex": "I'll write the incident report today.",
+    "exTr": {
+     "ru": "Сегодня напишу отчёт об инциденте.",
+     "ua": "Сьогодні напишу звіт про інцидент.",
+     "pl": "Dziś napiszę raport z incydentu.",
+     "ro": "Scriu azi raportul de incident."
+    },
+    "forms": [
+     "incident",
+     "report",
+     "reports"
+    ]
+   },
+   {
+    "w": "parallel",
+    "ipa": "/ˈpærəlel/",
+    "cyr": "пэ́рэлэл",
+    "tr": {
+     "en": "two generators connected together, sharing the load",
+     "ru": "параллельная работа (в параллели)",
+     "ua": "паралельна робота (у паралелі)",
+     "pl": "praca równoległa",
+     "ro": "funcționare în paralel"
+    },
+    "ex": "Run two generators in parallel for the port approach.",
+    "exTr": {
+     "ru": "На подходе к порту — два генератора в параллели.",
+     "ua": "На підході до порту — два генератори в паралелі.",
+     "pl": "Na podejściu do portu dwa generatory w równoległej.",
+     "ro": "La apropierea de port, două generatoare în paralel."
+    },
+    "forms": [
+     "parallel"
+    ]
+   },
+   {
+    "w": "cause",
+    "ipa": "/kɔːz/",
+    "cyr": "ко:з",
+    "tr": {
+     "en": "the reason something happened",
+     "ru": "причина",
+     "ua": "причина",
+     "pl": "przyczyna",
+     "ro": "cauză"
+    },
+    "ex": "Find the cause before you close the breaker again.",
+    "exTr": {
+     "ru": "Найди причину, прежде чем снова включать автомат.",
+     "ua": "Знайди причину, перш ніж знову вмикати автомат.",
+     "pl": "Znajdź przyczynę, zanim znów zamkniesz wyłącznik.",
+     "ro": "Găsește cauza înainte să închizi din nou întrerupătorul."
+    },
+    "forms": [
+     "cause",
+     "causes"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Bridge, engine room. We have a blackout.",
+    "tr": {
+     "ru": "Мостик, машина. У нас блэкаут.",
+     "ua": "Місток, машина. У нас блекаут.",
+     "pl": "Mostek, maszynownia. Mamy blackout.",
+     "ro": "Puntea, mașina. Avem blackout."
+    },
+    "note": {
+     "en": "The bridge is told first, in one sentence. Details come after.",
+     "ru": "Первым узнаёт мостик — одной фразой. Подробности потом.",
+     "ua": "Першим дізнається місток — однією фразою. Подробиці потім.",
+     "pl": "Mostek dowiaduje się pierwszy, jednym zdaniem. Szczegóły potem.",
+     "ro": "Puntea află prima, într-o propoziție. Detaliile după."
+    }
+   },
+   {
+    "en": "The main engine has stopped. The emergency generator is running.",
+    "tr": {
+     "ru": "Главный двигатель остановился. Аварийный генератор работает.",
+     "ua": "Головний двигун зупинився. Аварійний генератор працює.",
+     "pl": "Silnik główny stanął. Generator awaryjny pracuje.",
+     "ro": "Motorul principal s-a oprit. Generatorul de avarie funcționează."
+    }
+   },
+   {
+    "en": "I'll report again in five minutes.",
+    "tr": {
+     "ru": "Доложу снова через пять минут.",
+     "ua": "Доповім знову за п'ять хвилин.",
+     "pl": "Zamelduję znowu za pięć minut.",
+     "ro": "Raportez din nou în cinci minute."
+    },
+    "note": {
+     "en": "If you can't say how long yet, say when you will report again — and do it.",
+     "ru": "Если не можете сказать, сколько это продлится, скажите, когда доложите снова, — и доложите.",
+     "ua": "Якщо не можете сказати, скільки це триватиме, скажіть, коли доповісте знову, — і доповідайте.",
+     "pl": "Jeśli nie wiesz jeszcze, jak długo to potrwa, powiedz, kiedy zameldujesz znowu — i zamelduj.",
+     "ro": "Dacă nu știi încă cât durează, spune când raportezi din nou — și raportează."
+    }
+   },
+   {
+    "en": "Number one generator tripped on low lube oil pressure.",
+    "tr": {
+     "ru": "Первый генератор отключился по низкому давлению масла.",
+     "ua": "Перший генератор відключився через низький тиск оливи.",
+     "pl": "Generator numer jeden wyłączył się od niskiego ciśnienia oleju.",
+     "ro": "Generatorul unu a declanșat la presiune mică de ulei."
+    }
+   },
+   {
+    "en": "Number three started, but the breaker didn't close.",
+    "tr": {
+     "ru": "Третий запустился, но автомат не включился.",
+     "ua": "Третій запустився, але автомат не ввімкнувся.",
+     "pl": "Trójka ruszyła, ale wyłącznik się nie zamknął.",
+     "ro": "Trei a pornit, dar întrerupătorul nu s-a închis."
+    }
+   },
+   {
+    "en": "Don't force it. Find the cause first.",
+    "tr": {
+     "ru": "Не дожимай. Сначала найди причину.",
+     "ua": "Не дотискай. Спершу знайди причину.",
+     "pl": "Nie na siłę. Najpierw znajdź przyczynę.",
+     "ro": "Nu forța. Întâi găsește cauza."
+    },
+    "note": {
+     "en": "Closing a breaker again and again onto a fault can make the damage worse — or start a fire.",
+     "ru": "Повторное включение автомата на неисправность может усугубить повреждение или вызвать пожар.",
+     "ua": "Повторне ввімкнення автомата на несправність може погіршити пошкодження чи спричинити пожежу.",
+     "pl": "Ponowne zamykanie wyłącznika na zwarcie może pogłębić uszkodzenie albo wywołać pożar.",
+     "ro": "Închiderea repetată a unui întrerupător pe un defect poate agrava avaria sau provoca un incendiu."
+    }
+   },
+   {
+    "en": "Steering gear and lube oil pumps first.",
+    "tr": {
+     "ru": "Сначала насосы рулевой машины и масляные.",
+     "ua": "Спочатку насоси стернової машини й оливні.",
+     "pl": "Najpierw pompy maszyny sterowej i oleju.",
+     "ro": "Întâi pompele mașinii de cârmă și de ulei."
+    }
+   },
+   {
+    "en": "Power is restored. You have steering.",
+    "tr": {
+     "ru": "Питание восстановлено. Руль у вас есть.",
+     "ua": "Живлення відновлено. Кермо у вас є.",
+     "pl": "Zasilanie przywrócone. Macie ster.",
+     "ro": "Energia e restabilită. Aveți cârmă."
+    }
+   },
+   {
+    "en": "Main engine ready in about ten minutes.",
+    "tr": {
+     "ru": "Главный двигатель будет готов примерно через десять минут.",
+     "ua": "Головний двигун буде готовий приблизно за десять хвилин.",
+     "pl": "Silnik główny gotowy za około dziesięć minut.",
+     "ro": "Motorul principal gata în cam zece minute."
+    }
+   },
+   {
+    "en": "It took the load after twenty-two seconds.",
+    "tr": {
+     "ru": "Он принял нагрузку через двадцать две секунды.",
+     "ua": "Він прийняв навантаження через двадцять дві секунди.",
+     "pl": "Przejął obciążenie po dwudziestu dwóch sekundach.",
+     "ro": "A preluat sarcina după douăzeci și două de secunde."
+    }
+   },
+   {
+    "en": "An acknowledged alarm is not a fixed problem.",
+    "tr": {
+     "ru": "Квитированный сигнал — не устранённая неисправность.",
+     "ua": "Квитований сигнал — не усунута несправність.",
+     "pl": "Potwierdzony alarm to nie usunięty problem.",
+     "ro": "O alarmă confirmată nu e o problemă rezolvată."
+    }
+   },
+   {
+    "en": "We'll run two generators in parallel for the port approach.",
+    "tr": {
+     "ru": "На подходе к порту пустим два генератора в параллель.",
+     "ua": "На підході до порту пустимо два генератори в паралель.",
+     "pl": "Na podejściu do portu puścimy dwa generatory równolegle.",
+     "ro": "La apropierea de port mergem cu două generatoare în paralel."
+    },
+    "note": {
+     "en": "Many companies require two generators on the board when manoeuvring, in narrow waters and near the coast — if one trips, the other keeps the ship alive.",
+     "ru": "Многие компании требуют двух генераторов на шинах при манёврах, в узкостях и у берега: если один отключится, второй удержит судно.",
+     "ua": "Багато компаній вимагають двох генераторів на шинах під час маневрів, у вузькостях і біля берега: якщо один відключиться, другий утримає судно.",
+     "pl": "Wiele firm wymaga dwóch generatorów na szynach podczas manewrów, w wąskich przejściach i przy brzegu — gdy jeden wypadnie, drugi utrzyma statek.",
+     "ro": "Multe companii cer două generatoare pe bare la manevră, în ape înguste și lângă coastă — dacă unul declanșează, celălalt ține nava în viață."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Blackout: causes, the emergency generator and recovery",
+    "ru": "Блэкаут: причины, аварийный генератор и восстановление",
+    "ua": "Блекаут: причини, аварійний генератор і відновлення",
+    "pl": "Blackout: przyczyny, generator awaryjny i przywrócenie zasilania",
+    "ro": "Blackout: cauze, generatorul de avarie și restabilirea"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Why a blackout is dangerous",
+      "ru": "Чем опасен блэкаут",
+      "ua": "Чим небезпечний блекаут",
+      "pl": "Dlaczego blackout jest groźny",
+      "ro": "De ce e periculos un blackout"
+     },
+     "body": {
+      "en": "In a **blackout** the main switchboard loses all power. On most ships:\n• the main engine stops, because its pumps — lube oil, cooling water, fuel — are electric\n• the **steering gear** stops until power comes back, and the ship drifts\n• lights, ventilation and most pumps stop, the fire pumps among them\n\nAt sea in open water this is serious; in a channel, in traffic or near the shore it can become a grounding or a collision within minutes. That is why the engine room's first job is to tell the bridge, and the second is to give it **steering** and propulsion back.",
+      "ru": "При **блэкауте** главный распределительный щит полностью обесточен. На большинстве судов:\n• главный двигатель останавливается: его насосы — масляные, охлаждающей воды, топливные — электрические\n• **рулевая машина** стоит, пока не вернётся питание, и судно дрейфует\n• гаснет свет, останавливаются вентиляция и большинство насосов, в том числе пожарные\n\nВ открытом море это серьёзно; в канале, в потоке судов или у берега это за минуты может стать посадкой на мель или столкновением. Поэтому первое дело машины — сообщить на мостик, второе — вернуть ему **руль** и ход.",
+      "ua": "Під час **блекауту** головний розподільний щит повністю знеструмлений. На більшості суден:\n• головний двигун зупиняється: його насоси — оливні, охолоджувальної води, паливні — електричні\n• **стернова машина** стоїть, доки не повернеться живлення, і судно дрейфує\n• гасне світло, зупиняються вентиляція й більшість насосів, зокрема пожежні\n\nУ відкритому морі це серйозно; у каналі, у потоці суден чи біля берега це за хвилини може стати посадкою на мілину чи зіткненням. Тому перша справа машини — повідомити місток, друга — повернути йому **кермо** й хід.",
+      "pl": "Przy **blackoucie** rozdzielnica główna traci całe zasilanie. Na większości statków:\n• silnik główny staje, bo jego pompy — oleju, wody chłodzącej, paliwa — są elektryczne\n• **maszyna sterowa** stoi, dopóki nie wróci zasilanie, a statek dryfuje\n• gaśnie światło, stają wentylacja i większość pomp, w tym pożarowe\n\nNa otwartym morzu to poważne; w kanale, w ruchu lub przy brzegu może w kilka minut skończyć się wejściem na mieliznę lub zderzeniem. Dlatego pierwsze zadanie maszynowni to powiadomić mostek, drugie — oddać mu **ster** i napęd.",
+      "ro": "La un **blackout**, tabloul principal pierde toată energia. Pe majoritatea navelor:\n• motorul principal se oprește, pentru că pompele lui — de ulei, de apă de răcire, de combustibil — sunt electrice\n• **mașina de cârmă** stă până revine energia, iar nava derivează\n• se sting luminile, se opresc ventilația și majoritatea pompelor, inclusiv cele de incendiu\n\nÎn larg e grav; într-un canal, în trafic sau lângă coastă poate deveni în câteva minute eșuare sau abordaj. De aceea prima treabă a mașinii e să anunțe puntea, iar a doua — să-i redea **cârma** și propulsia."
+     }
+    },
+    {
+     "h": {
+      "en": "The emergency generator and what SOLAS asks",
+      "ru": "Аварийный генератор и требования СОЛАС",
+      "ua": "Аварійний генератор і вимоги СОЛАС",
+      "pl": "Generator awaryjny i wymagania SOLAS",
+      "ro": "Generatorul de avarie și ce cere SOLAS"
+     },
+     "body": {
+      "en": "SOLAS chapter II-1 requires a self-contained emergency source of power, usually an **emergency generator** in its own space above the uppermost continuous deck, outside the machinery spaces. It must:\n• start automatically when main power fails and take the load on the emergency **switchboard** within 45 seconds\n• carry the essential services for 18 hours on a cargo ship (36 hours on a passenger ship)\n• have starting devices with stored energy for at least three starts in a row\n\nIt feeds what the ship needs to stay safe: emergency lighting, navigation lights, radio and alarm systems, the emergency fire pump and, where required, the steering gear. It is not there to run the ship normally.",
+      "ru": "Глава II-1 СОЛАС требует автономного аварийного источника энергии — обычно **аварийного генератора** в отдельном помещении выше самой верхней непрерывной палубы, вне машинных помещений. Он должен:\n• запускаться автоматически при потере основного питания и принимать нагрузку на аварийном **щите** в течение 45 секунд\n• питать ответственных потребителей 18 часов на грузовом судне (36 часов на пассажирском)\n• иметь пусковые устройства с запасом энергии не менее чем на три пуска подряд\n\nОн питает то, что нужно для безопасности: аварийное освещение, навигационные огни, радио и сигнализацию, аварийный пожарный насос и, где требуется, рулевую машину. Он не предназначен для обычной работы судна.",
+      "ua": "Розділ II-1 СОЛАС вимагає автономного аварійного джерела енергії — зазвичай **аварійного генератора** в окремому приміщенні вище найвищої безперервної палуби, поза машинними приміщеннями. Він має:\n• запускатися автоматично в разі втрати основного живлення й приймати навантаження на аварійному **щиті** протягом 45 секунд\n• живити відповідальних споживачів 18 годин на вантажному судні (36 годин на пасажирському)\n• мати пускові пристрої із запасом енергії щонайменше на три пуски поспіль\n\nВін живить те, що потрібне для безпеки: аварійне освітлення, навігаційні вогні, радіо й сигналізацію, аварійний пожежний насос і, де потрібно, стернову машину. Він не призначений для звичайної роботи судна.",
+      "pl": "Rozdział II-1 SOLAS wymaga niezależnego awaryjnego źródła energii — zwykle **generatora awaryjnego** w osobnym pomieszczeniu nad najwyższym pokładem ciągłym, poza przedziałami maszynowymi. Musi on:\n• uruchamiać się samoczynnie po zaniku zasilania głównego i przejmować obciążenie na **rozdzielnicy** awaryjnej w ciągu 45 sekund\n• zasilać odbiory ważne przez 18 godzin na statku towarowym (36 godzin na pasażerskim)\n• mieć urządzenia rozruchowe z zapasem energii na co najmniej trzy rozruchy z rzędu\n\nZasila to, czego statek potrzebuje dla bezpieczeństwa: oświetlenie awaryjne, światła nawigacyjne, radio i systemy alarmowe, awaryjną pompę pożarową i, tam gdzie wymagane, maszynę sterową. Nie służy do normalnej pracy statku.",
+      "ro": "Capitolul II-1 SOLAS cere o sursă de energie de avarie independentă — de obicei un **generator de avarie** într-un compartiment propriu, deasupra celei mai înalte punți continue, în afara compartimentelor de mașini. El trebuie:\n• să pornească automat la pierderea energiei principale și să preia sarcina pe **tabloul** de avarie în 45 de secunde\n• să alimenteze serviciile esențiale 18 ore pe o navă de mărfuri (36 de ore pe o navă de pasageri)\n• să aibă dispozitive de pornire cu energie stocată pentru cel puțin trei porniri consecutive\n\nAlimentează ce îi trebuie navei ca să rămână în siguranță: iluminatul de avarie, luminile de navigație, radioul și sistemele de alarmă, pompa de incendiu de avarie și, unde se cere, mașina de cârmă. Nu e făcut pentru funcționarea normală a navei."
+     }
+    },
+    {
+     "h": {
+      "en": "Why blackouts happen, and what prevents them",
+      "ru": "Почему случается блэкаут и что его предотвращает",
+      "ua": "Чому стається блекаут і що йому запобігає",
+      "pl": "Dlaczego dochodzi do blackoutu i co mu zapobiega",
+      "ro": "De ce apare blackout-ul și ce îl previne"
+     },
+     "body": {
+      "en": "Common causes:\n• a generator **trips** on its own protection: low **lube oil pressure**, high cooling water temperature, overspeed\n• fuel trouble: a blocked **filter**, water in the fuel, a badly done fuel changeover\n• **overload**: one generator left alone with too much load, often after another one trips\n• a fault in a **breaker** or the switchboard, or a standby generator that fails to connect\n\nWhat protects the ship:\n• the **power management system** starts the **standby** generator and connects it, and closes it onto a dead board after a blackout\n• the **preferential trip** sheds non-essential consumers — galley, air conditioning — to save the generators that are left\n• two generators in **parallel** when manoeuvring and in narrow waters\n• alarms that are answered: a rising **differential pressure** across a filter is a warning hours before a trip",
+      "ru": "Частые причины:\n• генератор **отключается** собственной защитой: низкое **давление масла**, высокая температура охлаждающей воды, разнос\n• проблемы с топливом: забитый **фильтр**, вода в топливе, неправильно сделанный перевод топлива\n• **перегрузка**: один генератор остался с чрезмерной нагрузкой, часто после отключения другого\n• неисправность **автомата** или щита, либо резервный генератор, который не подключился\n\nЧто защищает судно:\n• **система управления электростанцией** запускает **резервный** генератор и подключает его, а после блэкаута включает его на обесточенные шины\n• **preferential trip** отключает неответственных потребителей — камбуз, кондиционирование, — чтобы спасти оставшиеся генераторы\n• два генератора в **параллели** на манёврах и в узкостях\n• сигналы, на которые реагируют: растущий **перепад давления** на фильтре предупреждает за часы до отключения",
+      "ua": "Часті причини:\n• генератор **відключається** власним захистом: низький **тиск оливи**, висока температура охолоджувальної води, рознос\n• проблеми з паливом: забитий **фільтр**, вода в паливі, неправильно зроблене переведення палива\n• **перевантаження**: один генератор залишився з надмірним навантаженням, часто після відключення іншого\n• несправність **автомата** чи щита або резервний генератор, що не підключився\n\nЩо захищає судно:\n• **система керування електростанцією** запускає **резервний** генератор і підключає його, а після блекауту вмикає його на знеструмлені шини\n• **preferential trip** відключає невідповідальних споживачів — камбуз, кондиціонування, — щоб урятувати решту генераторів\n• два генератори в **паралелі** на маневрах і у вузькостях\n• сигнали, на які реагують: зростання **перепаду тиску** на фільтрі попереджає за години до відключення",
+      "pl": "Częste przyczyny:\n• generator **wyłącza się** własnym zabezpieczeniem: niskie **ciśnienie oleju**, wysoka temperatura wody chłodzącej, nadobroty\n• kłopoty z paliwem: zatkany **filtr**, woda w paliwie, źle przeprowadzona zmiana paliwa\n• **przeciążenie**: jeden generator zostaje sam ze zbyt dużym obciążeniem, często po wypadnięciu drugiego\n• usterka **wyłącznika** lub rozdzielnicy albo generator rezerwowy, który się nie dołączył\n\nCo chroni statek:\n• **system zarządzania energią** uruchamia generator **rezerwowy** i go dołącza, a po blackoucie zamyka go na martwe szyny\n• **preferential trip** odłącza odbiory nieważne — kambuz, klimatyzację — by ratować pozostałe generatory\n• dwa generatory w pracy **równoległej** podczas manewrów i w wąskich przejściach\n• alarmy, na które się reaguje: rosnąca **różnica ciśnień** na filtrze ostrzega na godziny przed wyłączeniem",
+      "ro": "Cauze frecvente:\n• un generator **declanșează** din propria protecție: **presiune mică de ulei**, temperatură mare a apei de răcire, supraturație\n• probleme de combustibil: un **filtru** înfundat, apă în combustibil, o schimbare de combustibil făcută greșit\n• **suprasarcină**: un generator rămas singur cu prea multă sarcină, adesea după ce altul declanșează\n• un defect la un **întrerupător** sau la tablou, ori un generator de rezervă care nu se cuplează\n\nCe protejează nava:\n• **sistemul de management al energiei** pornește generatorul de **rezervă** și îl cuplează, iar după blackout îl închide pe barele moarte\n• **preferential trip** deconectează consumatorii neesențiali — bucătăria, aerul condiționat — ca să salveze generatoarele rămase\n• două generatoare în **paralel** la manevră și în ape înguste\n• alarme la care se reacționează: o **presiune diferențială** în creștere pe un filtru avertizează cu ore înainte de declanșare"
+     }
+    },
+    {
+     "h": {
+      "en": "Getting power back",
+      "ru": "Как вернуть питание",
+      "ua": "Як повернути живлення",
+      "pl": "Jak przywrócić zasilanie",
+      "ro": "Cum readuci energia"
+     },
+     "body": {
+      "en": "Each ship has its own blackout procedure on the bulkhead. The order is usually:\n• tell the bridge: blackout, main engine stopped, emergency generator running or not\n• check the emergency generator has taken the emergency switchboard\n• start a healthy generator and put it on the main switchboard; if one tripped on a fault, find the **cause** before you close its breaker again\n• **restore** the essential services in sequence: steering gear, lube oil and cooling water pumps, fuel supply, compressed air\n• tell the bridge when they have steering, and when the main engine is ready\n• **restart** the main engine only when the bridge asks for it\n• then the non-essential consumers, and a careful look at what really happened\n\nReport to the bridge at fixed times, even if the news is \"no change yet\".",
+      "ru": "На каждом судне своя процедура действий при блэкауте, она висит на переборке. Порядок обычно такой:\n• сообщить на мостик: блэкаут, главный двигатель стоит, аварийный генератор работает или нет\n• проверить, что аварийный генератор принял аварийный щит\n• запустить исправный генератор и подключить его к ГРЩ; если какой-то отключился по неисправности — найти **причину**, прежде чем снова включать его автомат\n• **восстановить** ответственных потребителей по очереди: рулевая машина, масляные насосы и насосы охлаждающей воды, подача топлива, сжатый воздух\n• сообщить на мостик, когда есть руль и когда готов главный двигатель\n• **перезапускать** главный двигатель только по запросу мостика\n• затем неответственные потребители и внимательный разбор того, что произошло\n\nДокладывайте на мостик в назначенное время, даже если новость — «пока без изменений».",
+      "ua": "На кожному судні своя процедура дій під час блекауту, вона висить на перегородці. Порядок зазвичай такий:\n• повідомити місток: блекаут, головний двигун стоїть, аварійний генератор працює чи ні\n• перевірити, що аварійний генератор прийняв аварійний щит\n• запустити справний генератор і підключити його до ГРЩ; якщо якийсь відключився через несправність — знайти **причину**, перш ніж знову вмикати його автомат\n• **відновити** відповідальних споживачів по черзі: стернова машина, оливні насоси й насоси охолоджувальної води, подача палива, стиснене повітря\n• повідомити місток, коли є кермо й коли готовий головний двигун\n• **перезапускати** головний двигун лише на запит містка\n• потім невідповідальні споживачі й уважний розбір того, що сталося\n\nДоповідайте на місток у призначений час, навіть якщо новина — «поки без змін».",
+      "pl": "Każdy statek ma własną procedurę na blackout, wiszącą na grodzi. Kolejność jest zwykle taka:\n• powiadomić mostek: blackout, silnik główny stoi, generator awaryjny pracuje lub nie\n• sprawdzić, czy generator awaryjny przejął rozdzielnicę awaryjną\n• uruchomić sprawny generator i dołączyć go do rozdzielnicy głównej; jeśli któryś wyłączył się z powodu usterki — znaleźć **przyczynę**, zanim znów zamkniesz jego wyłącznik\n• **przywracać** odbiory ważne po kolei: maszyna sterowa, pompy oleju i wody chłodzącej, zasilanie paliwem, sprężone powietrze\n• powiedzieć mostkowi, kiedy ma ster i kiedy silnik główny jest gotowy\n• **uruchamiać** silnik główny dopiero na prośbę mostka\n• potem odbiory nieważne i uważne wyjaśnienie, co się naprawdę stało\n\nMelduj na mostek o ustalonych porach, nawet jeśli wiadomość brzmi „na razie bez zmian”.",
+      "ro": "Fiecare navă are procedura ei de blackout, afișată pe perete. Ordinea e de obicei:\n• anunți puntea: blackout, motorul principal oprit, generatorul de avarie pornit sau nu\n• verifici că generatorul de avarie a preluat tabloul de avarie\n• pornești un generator bun și îl cuplezi la tabloul principal; dacă unul a declanșat din cauza unui defect, găsești **cauza** înainte să-i închizi din nou întrerupătorul\n• **restabilești** serviciile esențiale pe rând: mașina de cârmă, pompele de ulei și de apă de răcire, alimentarea cu combustibil, aerul comprimat\n• anunți puntea când are cârmă și când motorul principal e gata\n• **repornești** motorul principal doar când cere puntea\n• apoi consumatorii neesențiali și o analiză atentă a ce s-a întâmplat de fapt\n\nRaportează punții la ore stabilite, chiar dacă vestea e „încă nicio schimbare”."
+     },
+     "tip": {
+      "en": "Read your ship's blackout procedure on a quiet day, and walk it with your hands on the switchboard. At night with alarms ringing there is no time to read.",
+      "ru": "Прочитайте процедуру при блэкауте в спокойный день и пройдите её руками у щита. Ночью под звон сигналов читать некогда.",
+      "ua": "Прочитайте процедуру під час блекауту в спокійний день і пройдіть її руками біля щита. Уночі під дзвін сигналів читати ніколи.",
+      "pl": "Przeczytaj procedurę na blackout w spokojny dzień i przejdź ją z rękami na rozdzielnicy. W nocy, przy dzwoniących alarmach, nie ma czasu na czytanie.",
+      "ro": "Citește procedura de blackout într-o zi liniștită și parcurge-o cu mâinile pe tablou. Noaptea, cu alarmele sunând, nu e timp de citit."
+     }
+    },
+    {
+     "h": {
+      "en": "What the bridge does meanwhile",
+      "ru": "Что в это время делает мостик",
+      "ua": "Що тим часом робить місток",
+      "pl": "Co w tym czasie robi mostek",
+      "ro": "Ce face puntea între timp"
+     },
+     "body": {
+      "en": "• calls the Master and tells the engine room what the ship's situation is — open sea, traffic, shallow water\n• shows the lights or shapes of a ship **not under command** (COLREG Rule 27): two all-round red lights in a vertical line, or two black balls by day\n• warns ships nearby and the VTS where there is one, so they keep clear\n• prepares the anchor if the water is shallow enough and the ship is drifting towards danger\n• goes to the emergency steering position if power reaches the steering gear but not the bridge controls\n\nThe engine room's reports — what happened, what is being done, when the next report comes — let the bridge plan. \"Working on it\" is not a report.",
+      "ru": "• вызывает капитана и сообщает машине, в какой ситуации судно — открытое море, поток судов, мелководье\n• поднимает огни или знаки судна, **лишённого возможности управляться** (Правило 27 МППСС): два красных круговых огня по вертикали или днём два чёрных шара\n• предупреждает суда поблизости и VTS, если она есть, чтобы держались в стороне\n• готовит якорь, если глубина позволяет, а судно дрейфует к опасности\n• переходит на аварийное управление рулём, если питание дошло до рулевой машины, но не до пультов мостика\n\nДоклады машины — что произошло, что делается, когда следующий доклад — позволяют мостику планировать. «Работаем» — это не доклад.",
+      "ua": "• викликає капітана й повідомляє машині, у якій ситуації судно — відкрите море, потік суден, мілководдя\n• піднімає вогні чи знаки судна, **позбавленого можливості керуватися** (Правило 27 МППЗС): два червоні кругові вогні по вертикалі чи вдень дві чорні кулі\n• попереджає судна поблизу й VTS, якщо вона є, щоб трималися осторонь\n• готує якір, якщо глибина дозволяє, а судно дрейфує до небезпеки\n• переходить на аварійне керування кермом, якщо живлення дійшло до стернової машини, але не до пультів містка\n\nДоповіді машини — що сталося, що робиться, коли наступна доповідь — дають місткові планувати. «Працюємо» — це не доповідь.",
+      "pl": "• wzywa kapitana i mówi maszynowni, w jakiej sytuacji jest statek — otwarte morze, ruch, płytka woda\n• pokazuje światła lub znaki statku **nieodpowiadającego za swoje ruchy** (prawidło 27 MPZZM): dwa czerwone światła widoczne dookoła, jedno nad drugim, albo w dzień dwie czarne kule\n• ostrzega statki w pobliżu i VTS, jeśli jest, żeby trzymały się z dala\n• przygotowuje kotwicę, jeśli głębokość na to pozwala, a statek dryfuje w stronę niebezpieczeństwa\n• przechodzi na awaryjne sterowanie, jeśli zasilanie dotarło do maszyny sterowej, ale nie do pulpitów mostka\n\nMeldunki maszynowni — co się stało, co się robi, kiedy następny meldunek — pozwalają mostkowi planować. „Pracujemy nad tym” to nie meldunek.",
+      "ro": "• cheamă comandantul și spune mașinii în ce situație e nava — larg, trafic, ape mici\n• arată luminile sau semnele de navă **nestăpână pe manevră** (Regula 27 COLREG): două lumini roșii vizibile de jur împrejur, una deasupra celeilalte, sau ziua două bile negre\n• avertizează navele din apropiere și VTS-ul, dacă există, ca să se ferească\n• pregătește ancora dacă adâncimea permite și nava derivează spre pericol\n• trece la guvernarea de avarie dacă energia ajunge la mașina de cârmă, dar nu și la comenzile de pe punte\n\nRapoartele mașinii — ce s-a întâmplat, ce se face, când vine raportul următor — îi permit punții să planifice. „Lucrăm la asta” nu e un raport."
+     }
+    },
+    {
+     "h": {
+      "en": "Tests, drills and the report",
+      "ru": "Испытания, учения и отчёт",
+      "ua": "Випробування, навчання та звіт",
+      "pl": "Próby, ćwiczenia i raport",
+      "ro": "Teste, exerciții și raportul"
+     },
+     "body": {
+      "en": "• the emergency generator and its automatic start are tested regularly, as the ship's safety management system and planned maintenance say — usually a short run every week and a test on load at set intervals; write the start time, the time to take the load, the **voltage** and the **frequency** in the log\n• many ships practise a blackout drill: who goes where, who talks to the bridge\n• after a real blackout, the Chief Engineer writes an **incident report**. Under the ISM Code (section 9), accidents, hazardous occurrences and non-conformities are reported to the company, investigated, and action is taken so they do not happen again\n\nThe real lesson is usually small: an alarm that was **acknowledged** but not acted on, a filter not changed, a breaker not tested.",
+      "ru": "• аварийный генератор и его автоматический пуск регулярно испытывают, как предписывают система управления безопасностью и план ТО, — обычно короткий пуск раз в неделю и испытание под нагрузкой с установленной периодичностью; время пуска, время приёма нагрузки, **напряжение** и **частоту** записывают в журнал\n• на многих судах проводят учения по блэкауту: кто куда идёт, кто говорит с мостиком\n• после реального блэкаута старший механик пишет **отчёт об инциденте**. По Кодексу МУБ (раздел 9) об авариях, опасных происшествиях и несоответствиях сообщают компании, их расследуют и принимают меры, чтобы они не повторились\n\nНастоящий урок обычно мелкий: сигнал, который **квитировали**, но не отработали, не заменённый фильтр, не проверенный автомат.",
+      "ua": "• аварійний генератор і його автоматичний пуск регулярно випробовують, як приписують система управління безпекою й план ТО, — зазвичай короткий пуск щотижня й випробування під навантаженням із визначеною періодичністю; час пуску, час прийняття навантаження, **напругу** й **частоту** записують у журнал\n• на багатьох суднах проводять навчання з блекауту: хто куди йде, хто говорить із містком\n• після реального блекауту старший механік пише **звіт про інцидент**. За Кодексом МУБ (розділ 9) про аварії, небезпечні події й невідповідності повідомляють компанії, їх розслідують і вживають заходів, щоб вони не повторилися\n\nСправжній урок зазвичай дрібний: сигнал, який **квитували**, але не відпрацювали, незамінений фільтр, неперевірений автомат.",
+      "pl": "• generator awaryjny i jego samoczynny rozruch próbuje się regularnie, tak jak każe system zarządzania bezpieczeństwem i plan konserwacji — zwykle krótki rozruch co tydzień i próba pod obciążeniem w ustalonych odstępach; godzinę rozruchu, czas przejęcia obciążenia, **napięcie** i **częstotliwość** wpisuje się do dziennika\n• na wielu statkach ćwiczy się blackout: kto dokąd idzie, kto rozmawia z mostkiem\n• po prawdziwym blackoucie Chief Engineer pisze **raport z incydentu**. Zgodnie z Kodeksem ISM (sekcja 9) wypadki, zdarzenia niebezpieczne i niezgodności zgłasza się armatorowi, bada i podejmuje działania, by się nie powtórzyły\n\nPrawdziwa lekcja jest zwykle drobna: alarm, który **potwierdzono**, ale nic z nim nie zrobiono, niewymieniony filtr, niesprawdzony wyłącznik.",
+      "ro": "• generatorul de avarie și pornirea lui automată se testează regulat, cum cer sistemul de management al siguranței și planul de întreținere — de obicei o scurtă pornire în fiecare săptămână și o probă în sarcină la intervale stabilite; ora pornirii, timpul de preluare a sarcinii, **tensiunea** și **frecvența** se trec în jurnal\n• pe multe nave se face exercițiu de blackout: cine unde merge, cine vorbește cu puntea\n• după un blackout real, Chief Engineer scrie un **raport de incident**. După Codul ISM (secțiunea 9), accidentele, situațiile periculoase și neconformitățile se raportează companiei, se investighează și se iau măsuri ca să nu se repete\n\nLecția adevărată e de obicei mică: o alarmă **confirmată**, dar la care nu s-a reacționat, un filtru neschimbat, un întrerupător netestat."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "Blackout at sea",
+    "ru": "Блэкаут в море",
+    "ua": "Блекаут у морі",
+    "pl": "Blackout na morzu",
+    "ro": "Blackout pe mare"
+   },
+   "scene": {
+    "en": "A generator trips, the second one is overloaded and the ship loses power. The Second Engineer reports to the bridge, the Chief Engineer arrives, and power and steering come back step by step.",
+    "ru": "Генератор отключается, второй перегружен, и судно теряет питание. Второй механик докладывает на мостик, приходит старший механик, и питание и руль возвращаются шаг за шагом.",
+    "ua": "Генератор відключається, другий перевантажений, і судно втрачає живлення. Другий механік доповідає на місток, приходить старший механік, і живлення та кермо повертаються крок за кроком.",
+    "pl": "Generator wypada, drugi jest przeciążony i statek traci zasilanie. Second Engineer melduje na mostek, przychodzi Chief Engineer, a zasilanie i ster wracają krok po kroku.",
+    "ro": "Un generator declanșează, al doilea e suprasolicitat și nava pierde energia. Second Engineer raportează punții, vine Chief Engineer, iar energia și cârma revin pas cu pas."
+   },
+   "lines": [
+    {
+     "speaker": "Second Engineer",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Bridge, engine room. We have a blackout. The main engine has stopped. The emergency generator is running."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Engine room, bridge. Understood: blackout, main engine stopped. We have no steering. How long?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Not known yet. We're starting a generator now. I'll report again in five minutes."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Five minutes. I'm showing not-under-command lights and calling the Master."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "What happened?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Number one tripped at fourteen twenty on low lube oil pressure. Number two was running alone and couldn't take the load. The preferential trip shed the galley and the air conditioning, but its breaker tripped on overload."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "And number three?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "It started automatically, but the breaker didn't close."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Don't force it. Start number two again and put it on the board by hand. Then steering gear and lube oil pumps first."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Number two is on the board. Steering gear pumps running. Lube oil pressure is coming up."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Tell the bridge."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Bridge, engine room. Power is restored on the main switchboard. You have steering. Main engine ready in about ten minutes."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Engine room, bridge. We have steering, main engine in ten minutes. Thank you."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Мостик, машина. У нас блэкаут. Главный двигатель остановился. Аварийный генератор работает.",
+     "ua": "Місток, машина. У нас блекаут. Головний двигун зупинився. Аварійний генератор працює.",
+     "pl": "Mostek, maszynownia. Mamy blackout. Silnik główny stanął. Generator awaryjny pracuje.",
+     "ro": "Puntea, mașina. Avem blackout. Motorul principal s-a oprit. Generatorul de avarie funcționează."
+    },
+    {
+     "ru": "Машина, мостик. Поняла: блэкаут, главный стоит. Руля у нас нет. Сколько это займёт?",
+     "ua": "Машина, місток. Зрозуміла: блекаут, головний стоїть. Керма в нас немає. Скільки це триватиме?",
+     "pl": "Maszynownia, mostek. Zrozumiałam: blackout, silnik główny stoi. Nie mamy steru. Jak długo?",
+     "ro": "Mașina, puntea. Am înțeles: blackout, motorul principal oprit. N-avem cârmă. Cât durează?"
+    },
+    {
+     "ru": "Пока неизвестно. Сейчас запускаем генератор. Доложу снова через пять минут.",
+     "ua": "Поки невідомо. Зараз запускаємо генератор. Доповім знову за п'ять хвилин.",
+     "pl": "Jeszcze nie wiadomo. Uruchamiamy teraz generator. Zamelduję znowu za pięć minut.",
+     "ro": "Încă nu se știe. Pornim acum un generator. Raportez din nou în cinci minute."
+    },
+    {
+     "ru": "Пять минут. Включаю огни «лишён возможности управляться» и вызываю капитана.",
+     "ua": "П'ять хвилин. Вмикаю вогні «позбавлений можливості керуватися» й викликаю капітана.",
+     "pl": "Pięć minut. Zapalam światła statku nieodpowiadającego za swoje ruchy i wzywam kapitana.",
+     "ro": "Cinci minute. Aprind luminile de navă nestăpână pe manevră și chem comandantul."
+    },
+    {
+     "ru": "Что случилось?",
+     "ua": "Що сталося?",
+     "pl": "Co się stało?",
+     "ro": "Ce s-a întâmplat?"
+    },
+    {
+     "ru": "Первый отключился в 14:20 по низкому давлению масла. Второй работал один и не вытянул нагрузку. Preferential trip сбросил камбуз и кондиционирование, но его автомат отключился по перегрузке.",
+     "ua": "Перший відключився о 14:20 через низький тиск оливи. Другий працював сам і не витягнув навантаження. Preferential trip скинув камбуз і кондиціонування, але його автомат відключився через перевантаження.",
+     "pl": "Jedynka wyłączyła się o 14:20 od niskiego ciśnienia oleju. Dwójka pracowała sama i nie udźwignęła obciążenia. Preferential trip odłączył kambuz i klimatyzację, ale jej wyłącznik zadziałał od przeciążenia.",
+     "ro": "Unu a declanșat la 14:20 la presiune mică de ulei. Doi mergea singur și n-a putut prelua sarcina. Preferential trip a deconectat bucătăria și aerul condiționat, dar întrerupătorul lui a declanșat la suprasarcină."
+    },
+    {
+     "ru": "А третий?",
+     "ua": "А третій?",
+     "pl": "A trójka?",
+     "ro": "Și trei?"
+    },
+    {
+     "ru": "Запустился автоматически, но автомат не включился.",
+     "ua": "Запустився автоматично, але автомат не ввімкнувся.",
+     "pl": "Ruszyła automatycznie, ale wyłącznik się nie zamknął.",
+     "ro": "A pornit automat, dar întrerupătorul nu s-a închis."
+    },
+    {
+     "ru": "Не дожимай. Запусти снова второй и включи его на щит вручную. Потом в первую очередь рулевая машина и масляные насосы.",
+     "ua": "Не дотискай. Запусти знову другий і ввімкни його на щит вручну. Потім насамперед стернова машина й оливні насоси.",
+     "pl": "Nie na siłę. Uruchom znowu dwójkę i dołącz ją ręcznie. Potem najpierw maszyna sterowa i pompy oleju.",
+     "ro": "Nu forța. Pornește din nou doi și cuplează-l manual pe tablou. Apoi întâi mașina de cârmă și pompele de ulei."
+    },
+    {
+     "ru": "Второй на щите. Насосы рулевой машины работают. Давление масла поднимается.",
+     "ua": "Другий на щиті. Насоси стернової машини працюють. Тиск оливи піднімається.",
+     "pl": "Dwójka na rozdzielnicy. Pompy maszyny sterowej pracują. Ciśnienie oleju rośnie.",
+     "ro": "Doi e pe tablou. Pompele mașinii de cârmă merg. Presiunea uleiului crește."
+    },
+    {
+     "ru": "Сообщи на мостик.",
+     "ua": "Повідом місток.",
+     "pl": "Powiedz mostkowi.",
+     "ro": "Anunță puntea."
+    },
+    {
+     "ru": "Мостик, машина. Питание на ГРЩ восстановлено. Руль у вас есть. Главный двигатель будет готов примерно через десять минут.",
+     "ua": "Місток, машина. Живлення на ГРЩ відновлено. Кермо у вас є. Головний двигун буде готовий приблизно за десять хвилин.",
+     "pl": "Mostek, maszynownia. Zasilanie na rozdzielnicy głównej przywrócone. Macie ster. Silnik główny gotowy za około dziesięć minut.",
+     "ro": "Puntea, mașina. Energia pe tabloul principal e restabilită. Aveți cârmă. Motorul principal gata în cam zece minute."
+    },
+    {
+     "ru": "Машина, мостик. Руль есть, главный через десять минут. Спасибо.",
+     "ua": "Машина, місток. Кермо є, головний за десять хвилин. Дякую.",
+     "pl": "Maszynownia, mostek. Mamy ster, silnik główny za dziesięć minut. Dziękuję.",
+     "ro": "Mașina, puntea. Avem cârmă, motorul principal în zece minute. Mulțumesc."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the Second Engineer tell the bridge first?",
+     "options": [
+      "Blackout, main engine stopped, emergency generator running",
+      "The cause of the blackout",
+      "That everything is fine",
+      "The fuel consumption"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "The bridge needs the situation first; the cause can wait.",
+      "ru": "Мостику сначала нужна обстановка; причина подождёт.",
+      "ua": "Місткові спершу потрібна обстановка; причина почекає.",
+      "pl": "Mostek najpierw potrzebuje sytuacji; przyczyna może poczekać.",
+      "ro": "Puntea are nevoie întâi de situație; cauza poate aștepta."
+     }
+    },
+    {
+     "q": "What does the Chief Officer do on the bridge?",
+     "options": [
+      "Drops both anchors at once",
+      "Goes to the engine room",
+      "Shows not-under-command lights and calls the Master",
+      "Nothing"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"I'm showing not-under-command lights and calling the Master.\"",
+      "ru": "«Not-under-command lights… calling the Master».",
+      "ua": "«Not-under-command lights… calling the Master».",
+      "pl": "„Not-under-command lights… calling the Master”.",
+      "ro": "„Not-under-command lights… calling the Master”."
+     }
+    },
+    {
+     "q": "Why did number one generator trip?",
+     "options": [
+      "High voltage",
+      "Overload",
+      "Low lube oil pressure",
+      "No fuel"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Number one tripped at fourteen twenty on low lube oil pressure.\"",
+      "ru": "«On low lube oil pressure» — по низкому давлению масла.",
+      "ua": "«On low lube oil pressure» — через низький тиск оливи.",
+      "pl": "„On low lube oil pressure” — niskie ciśnienie oleju.",
+      "ro": "„On low lube oil pressure” — presiune mică de ulei."
+     }
+    },
+    {
+     "q": "What happened to number two?",
+     "options": [
+      "It was alone, couldn't take the load and its breaker tripped on overload",
+      "It caught fire",
+      "It was isolated",
+      "It never started"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Running alone, too much load, breaker tripped on overload.",
+      "ru": "Работал один, перегрузка, автомат отключился.",
+      "ua": "Працював сам, перевантаження, автомат відключився.",
+      "pl": "Pracowała sama, przeciążenie, wyłącznik zadziałał.",
+      "ro": "Mergea singur, suprasarcină, întrerupătorul a declanșat."
+     }
+    },
+    {
+     "q": "What does the Chief say about number three?",
+     "options": [
+      "Restart the main engine first",
+      "Don't force it — use number two by hand",
+      "Stop the emergency generator",
+      "Close its breaker again and again"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Closing a breaker onto an unknown fault can make it worse.",
+      "ru": "Включать автомат на неизвестную неисправность — опасно.",
+      "ua": "Вмикати автомат на невідому несправність — небезпечно.",
+      "pl": "Zamykanie wyłącznika na nieznaną usterkę jest groźne.",
+      "ro": "Închiderea întrerupătorului pe un defect necunoscut e periculoasă."
+     }
+    },
+    {
+     "q": "Which consumers are restored first?",
+     "options": [
+      "Galley and air conditioning",
+      "Steering gear and lube oil pumps",
+      "The laundry",
+      "Lighting in the cabins"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Steering for the bridge, lube oil for the engines.",
+      "ru": "Руль — для мостика, масло — для двигателей.",
+      "ua": "Кермо — для містка, олива — для двигунів.",
+      "pl": "Ster dla mostka, olej dla silników.",
+      "ro": "Cârma pentru punte, uleiul pentru motoare."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "Testing the emergency generator",
+    "ru": "Испытание аварийного генератора",
+    "ua": "Випробування аварійного генератора",
+    "pl": "Próba generatora awaryjnego",
+    "ro": "Testarea generatorului de avarie"
+   },
+   "scene": {
+    "en": "The next day the Chief Engineer and the Third Engineer test the emergency generator on load, and talk about what really caused the blackout.",
+    "ru": "На следующий день старший и третий механики испытывают аварийный генератор под нагрузкой и обсуждают настоящую причину блэкаута.",
+    "ua": "Наступного дня старший і третій механіки випробовують аварійний генератор під навантаженням і обговорюють справжню причину блекауту.",
+    "pl": "Następnego dnia Chief Engineer i Third Engineer próbują generator awaryjny pod obciążeniem i rozmawiają o prawdziwej przyczynie blackoutu.",
+    "ro": "A doua zi, Chief Engineer și Third Engineer testează generatorul de avarie în sarcină și vorbesc despre cauza reală a blackout-ului."
+   },
+   "lines": [
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Third, today we test the emergency generator on load, as the planned maintenance says. Have you informed the bridge?"
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Yes, Chief. They said we can start at ten hundred."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Good. Open the breaker that feeds the emergency switchboard from the main board. That simulates a blackout."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Breaker open. The emergency generator started... It took the load after twenty-two seconds."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Inside forty-five seconds. Check the voltage and the frequency."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Four hundred and forty volts, sixty hertz. Emergency lighting and the emergency fire pump are working."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Write the start time, the twenty-two seconds and the readings in the log."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Done. Chief, what did you find about yesterday's blackout?"
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "The Second told me that the filter on number one had been blocked. The differential pressure alarm came in at noon, but nobody changed the filter."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "So the alarm was acknowledged, but the cause wasn't fixed."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Exactly. And number three's breaker had a faulty undervoltage coil. We've replaced it. I'll write the incident report for the company today."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Shall I add the filter differential pressure to my rounds?"
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Yes, please. An acknowledged alarm is not a fixed problem."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Третий, сегодня по плану ТО испытываем аварийный генератор под нагрузкой. Мостик предупредила?",
+     "ua": "Третій, сьогодні за планом ТО випробовуємо аварійний генератор під навантаженням. Місток попередила?",
+     "pl": "Third, dziś zgodnie z planem konserwacji próbujemy generator awaryjny pod obciążeniem. Uprzedziłaś mostek?",
+     "ro": "Third, azi testăm generatorul de avarie în sarcină, cum spune întreținerea planificată. Ai anunțat puntea?"
+    },
+    {
+     "ru": "Да, чиф. Сказали, можно начинать в 10:00.",
+     "ua": "Так, чифе. Сказали, можна починати о 10:00.",
+     "pl": "Tak, Chief. Powiedzieli, że możemy zacząć o 10:00.",
+     "ro": "Da, Chief. Au zis că putem începe la 10:00."
+    },
+    {
+     "ru": "Хорошо. Отключи автомат, которым аварийный щит питается от главного. Это имитирует блэкаут.",
+     "ua": "Добре. Вимкни автомат, яким аварійний щит живиться від головного. Це імітує блекаут.",
+     "pl": "Dobrze. Otwórz wyłącznik zasilający rozdzielnicę awaryjną z głównej. To symuluje blackout.",
+     "ro": "Bine. Deschide întrerupătorul care alimentează tabloul de avarie din cel principal. Asta simulează un blackout."
+    },
+    {
+     "ru": "Автомат отключён. Аварийный генератор запустился... Принял нагрузку через двадцать две секунды.",
+     "ua": "Автомат вимкнено. Аварійний генератор запустився... Прийняв навантаження через двадцять дві секунди.",
+     "pl": "Wyłącznik otwarty. Generator awaryjny ruszył... Przejął obciążenie po dwudziestu dwóch sekundach.",
+     "ro": "Întrerupătorul deschis. Generatorul de avarie a pornit... A preluat sarcina după douăzeci și două de secunde."
+    },
+    {
+     "ru": "В пределах сорока пяти секунд. Проверь напряжение и частоту.",
+     "ua": "У межах сорока п'яти секунд. Перевір напругу й частоту.",
+     "pl": "W granicach czterdziestu pięciu sekund. Sprawdź napięcie i częstotliwość.",
+     "ro": "Sub patruzeci și cinci de secunde. Verifică tensiunea și frecvența."
+    },
+    {
+     "ru": "Четыреста сорок вольт, шестьдесят герц. Аварийное освещение и аварийный пожарный насос работают.",
+     "ua": "Чотириста сорок вольт, шістдесят герц. Аварійне освітлення й аварійний пожежний насос працюють.",
+     "pl": "Czterysta czterdzieści woltów, sześćdziesiąt herców. Oświetlenie awaryjne i awaryjna pompa pożarowa działają.",
+     "ro": "Patru sute patruzeci de volți, șaizeci de herți. Iluminatul de avarie și pompa de incendiu de avarie merg."
+    },
+    {
+     "ru": "Запиши в журнал время пуска, двадцать две секунды и показания.",
+     "ua": "Запиши в журнал час пуску, двадцять дві секунди й показники.",
+     "pl": "Wpisz do dziennika godzinę rozruchu, dwadzieścia dwie sekundy i odczyty.",
+     "ro": "Trece în jurnal ora pornirii, cele douăzeci și două de secunde și citirile."
+    },
+    {
+     "ru": "Записала. Чиф, а что выяснили по вчерашнему блэкауту?",
+     "ua": "Записала. Чифе, а що з'ясували щодо вчорашнього блекауту?",
+     "pl": "Zrobione. Chief, co ustaliłeś w sprawie wczorajszego blackoutu?",
+     "ro": "Gata. Chief, ce ați aflat despre blackout-ul de ieri?"
+    },
+    {
+     "ru": "Второй сказал мне, что фильтр на первом был забит. Сигнал по перепаду давления пришёл в полдень, но фильтр никто не поменял.",
+     "ua": "Другий сказав мені, що фільтр на першому був забитий. Сигнал за перепадом тиску надійшов опівдні, але фільтр ніхто не поміняв.",
+     "pl": "Second powiedział mi, że filtr na jedynce był zatkany. Alarm różnicy ciśnień pojawił się w południe, ale nikt nie wymienił filtra.",
+     "ro": "Second mi-a spus că filtrul de la unu fusese înfundat. Alarma de presiune diferențială a apărut la prânz, dar nimeni n-a schimbat filtrul."
+    },
+    {
+     "ru": "То есть сигнал квитировали, а причину не устранили.",
+     "ua": "Тобто сигнал квитували, а причину не усунули.",
+     "pl": "Czyli alarm potwierdzono, ale przyczyny nie usunięto.",
+     "ro": "Deci alarma a fost confirmată, dar cauza n-a fost remediată."
+    },
+    {
+     "ru": "Именно. А у автомата третьего была неисправна катушка минимального напряжения. Заменили. Сегодня напишу отчёт об инциденте для компании.",
+     "ua": "Саме так. А в автомата третього була несправна котушка мінімальної напруги. Замінили. Сьогодні напишу звіт про інцидент для компанії.",
+     "pl": "Właśnie. A wyłącznik trójki miał uszkodzoną cewkę podnapięciową. Wymieniliśmy ją. Dziś napiszę raport z incydentu dla armatora.",
+     "ro": "Exact. Iar întrerupătorul lui trei avea bobina de minimă tensiune defectă. Am înlocuit-o. Azi scriu raportul de incident pentru companie."
+    },
+    {
+     "ru": "Добавить перепад давления на фильтрах в мой обход?",
+     "ua": "Додати перепад тиску на фільтрах до мого обходу?",
+     "pl": "Mam dodać różnicę ciśnień na filtrach do mojego obchodu?",
+     "ro": "Să adaug presiunea diferențială pe filtre la rondul meu?"
+    },
+    {
+     "ru": "Да, пожалуйста. Квитированный сигнал — не устранённая неисправность.",
+     "ua": "Так, будь ласка. Квитований сигнал — не усунута несправність.",
+     "pl": "Tak, proszę. Potwierdzony alarm to nie usunięty problem.",
+     "ro": "Da, te rog. O alarmă confirmată nu e o problemă rezolvată."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How do they simulate a blackout for the test?",
+     "options": [
+      "By opening the breaker that feeds the emergency switchboard from the main board",
+      "By stopping the main engine",
+      "By pressing the fire alarm",
+      "By switching off the lights"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Losing the feed from the main board is what starts the emergency generator.",
+      "ru": "Потеря питания от ГРЩ и запускает аварийный генератор.",
+      "ua": "Втрата живлення від ГРЩ і запускає аварійний генератор.",
+      "pl": "Utrata zasilania z rozdzielnicy głównej uruchamia generator awaryjny.",
+      "ro": "Pierderea alimentării din tabloul principal pornește generatorul de avarie."
+     }
+    },
+    {
+     "q": "How long did the emergency generator take to take the load?",
+     "options": [
+      "22 seconds",
+      "45 seconds",
+      "2 seconds",
+      "12 seconds"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"It took the load after twenty-two seconds\" — inside the 45 seconds SOLAS allows.",
+      "ru": "«Twenty-two seconds» — в пределах 45 секунд по СОЛАС.",
+      "ua": "«Twenty-two seconds» — у межах 45 секунд за СОЛАС.",
+      "pl": "„Twenty-two seconds” — w granicach 45 sekund SOLAS.",
+      "ro": "„Twenty-two seconds” — sub cele 45 de secunde SOLAS."
+     }
+    },
+    {
+     "q": "What are the voltage and frequency?",
+     "options": [
+      "440 V, 50 Hz",
+      "400 V, 16 Hz",
+      "440 V, 60 Hz",
+      "220 V, 50 Hz"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Four hundred and forty volts, sixty hertz.\"",
+      "ru": "«Four hundred and forty volts, sixty hertz».",
+      "ua": "«Four hundred and forty volts, sixty hertz».",
+      "pl": "„Four hundred and forty volts, sixty hertz”.",
+      "ro": "„Four hundred and forty volts, sixty hertz”."
+     }
+    },
+    {
+     "q": "What was the real cause of yesterday's trip?",
+     "options": [
+      "A storm",
+      "A blocked filter that nobody changed after the alarm",
+      "A crew strike",
+      "A software update"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "The differential pressure alarm came at noon, but the filter was not changed.",
+      "ru": "Сигнал по перепаду пришёл в полдень, фильтр не поменяли.",
+      "ua": "Сигнал за перепадом надійшов опівдні, фільтр не поміняли.",
+      "pl": "Alarm różnicy ciśnień w południe, filtra nie wymieniono.",
+      "ro": "Alarma de presiune diferențială la prânz, filtrul neschimbat."
+     }
+    },
+    {
+     "q": "Why didn't number three's breaker close?",
+     "options": [
+      "No fuel",
+      "The engine was too cold",
+      "A faulty undervoltage coil",
+      "Someone locked it"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Number three's breaker had a faulty undervoltage coil.\"",
+      "ru": "«Faulty undervoltage coil» — неисправна катушка минимального напряжения.",
+      "ua": "«Faulty undervoltage coil» — несправна котушка мінімальної напруги.",
+      "pl": "„Faulty undervoltage coil” — uszkodzona cewka podnapięciowa.",
+      "ro": "„Faulty undervoltage coil” — bobina de minimă tensiune defectă."
+     }
+    },
+    {
+     "q": "What will the Chief write today?",
+     "options": [
+      "A crew list",
+      "Nothing",
+      "An incident report for the company",
+      "A letter to the cook"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "ISM section 9: hazardous occurrences are reported and investigated.",
+      "ru": "Раздел 9 МУБ: опасные происшествия сообщают и расследуют.",
+      "ua": "Розділ 9 МУБ: про небезпечні події повідомляють і їх розслідують.",
+      "pl": "Sekcja 9 ISM: zdarzenia niebezpieczne zgłasza się i bada.",
+      "ro": "Secțiunea 9 ISM: situațiile periculoase se raportează și se investighează."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Telling what happened: was running… when it tripped",
+    "ru": "Рассказ о происшествии: was running… when it tripped",
+    "ua": "Розповідь про подію: was running… when it tripped",
+    "pl": "Opowiadanie o zdarzeniu: was running… when it tripped",
+    "ro": "Povestirea unui incident: was running… when it tripped"
+   },
+   "body": {
+    "en": "To tell what happened, put the background and the event together:\n• **Past Continuous** (was/were + -ing) — what was going on: Number two **was running** alone.\n• **Past Simple** — the event that happened: Number one **tripped** at fourteen twenty.\n• together with **when** or **while**: We **were manoeuvring when** the blackout **happened**. / **While** we **were changing** the filter, the alarm **came in**.\n\nAdd the time to the event, not to the background: \"tripped **at 14:20**\".\n\nFor the result now, use the **Present Perfect**: The main engine **has stopped**. Power **has been restored**.",
+    "ru": "Чтобы рассказать, что произошло, соедините фон и событие:\n• **Past Continuous** (was/were + -ing) — что происходило: Number two **was running** alone. — Второй работал один.\n• **Past Simple** — само событие: Number one **tripped** at fourteen twenty. — Первый отключился в 14:20.\n• вместе с **when** или **while**: We **were manoeuvring when** the blackout **happened**. — Мы маневрировали, когда случился блэкаут. / **While** we **were changing** the filter, the alarm **came in**. — Пока мы меняли фильтр, пришёл сигнал.\n\nВремя ставьте к событию, а не к фону: «tripped **at 14:20**».\n\nДля результата сейчас — **Present Perfect**: The main engine **has stopped**. — Главный двигатель остановился. Power **has been restored**. — Питание восстановлено.",
+    "ua": "Щоб розповісти, що сталося, поєднайте тло й подію:\n• **Past Continuous** (was/were + -ing) — що відбувалося: Number two **was running** alone. — Другий працював сам.\n• **Past Simple** — сама подія: Number one **tripped** at fourteen twenty. — Перший відключився о 14:20.\n• разом із **when** чи **while**: We **were manoeuvring when** the blackout **happened**. — Ми маневрували, коли стався блекаут. / **While** we **were changing** the filter, the alarm **came in**. — Поки ми міняли фільтр, надійшов сигнал.\n\nЧас ставте до події, а не до тла: «tripped **at 14:20**».\n\nДля результату зараз — **Present Perfect**: The main engine **has stopped**. — Головний двигун зупинився. Power **has been restored**. — Живлення відновлено.",
+    "pl": "Żeby opowiedzieć, co się stało, połącz tło i zdarzenie:\n• **Past Continuous** (was/were + -ing) — co się działo: Number two **was running** alone. — Dwójka pracowała sama.\n• **Past Simple** — samo zdarzenie: Number one **tripped** at fourteen twenty. — Jedynka wyłączyła się o 14:20.\n• razem z **when** lub **while**: We **were manoeuvring when** the blackout **happened**. — Manewrowaliśmy, kiedy doszło do blackoutu. / **While** we **were changing** the filter, the alarm **came in**. — Gdy wymienialiśmy filtr, pojawił się alarm.\n\nGodzinę dodaj do zdarzenia, nie do tła: „tripped **at 14:20**”.\n\nNa skutek teraz — **Present Perfect**: The main engine **has stopped**. — Silnik główny stanął. Power **has been restored**. — Zasilanie przywrócono.",
+    "ro": "Ca să povestești ce s-a întâmplat, pune laolaltă fundalul și evenimentul:\n• **Past Continuous** (was/were + -ing) — ce era în desfășurare: Number two **was running** alone. — Doi mergea singur.\n• **Past Simple** — evenimentul: Number one **tripped** at fourteen twenty. — Unu a declanșat la 14:20.\n• împreună cu **when** sau **while**: We **were manoeuvring when** the blackout **happened**. — Manevram când a venit blackout-ul. / **While** we **were changing** the filter, the alarm **came in**. — Pe când schimbam filtrul, a venit alarma.\n\nOra se pune la eveniment, nu la fundal: „tripped **at 14:20**”.\n\nPentru rezultatul de acum — **Present Perfect**: The main engine **has stopped**. — Motorul principal s-a oprit. Power **has been restored**. — Energia a fost restabilită."
+   },
+   "examples": [
+    "Number two was running alone.",
+    "Number one tripped at fourteen twenty.",
+    "We were manoeuvring when the blackout happened.",
+    "While we were changing the filter, the alarm came in.",
+    "The main engine has stopped."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Второй работал один.",
+     "ua": "Другий працював сам.",
+     "pl": "Dwójka pracowała sama.",
+     "ro": "Doi mergea singur."
+    },
+    {
+     "ru": "Первый отключился в 14:20.",
+     "ua": "Перший відключився о 14:20.",
+     "pl": "Jedynka wyłączyła się o 14:20.",
+     "ro": "Unu a declanșat la 14:20."
+    },
+    {
+     "ru": "Мы маневрировали, когда случился блэкаут.",
+     "ua": "Ми маневрували, коли стався блекаут.",
+     "pl": "Manewrowaliśmy, kiedy doszło do blackoutu.",
+     "ro": "Manevram când a venit blackout-ul."
+    },
+    {
+     "ru": "Пока мы меняли фильтр, пришёл сигнал.",
+     "ua": "Поки ми міняли фільтр, надійшов сигнал.",
+     "pl": "Gdy wymienialiśmy filtr, pojawił się alarm.",
+     "ro": "Pe când schimbam filtrul, a venit alarma."
+    },
+    {
+     "ru": "Главный двигатель остановился.",
+     "ua": "Головний двигун зупинився.",
+     "pl": "Silnik główny stanął.",
+     "ro": "Motorul principal s-a oprit."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Reporting what others said: said that, told me, asked",
+     "ru": "Передача чужих слов: said that, told me, asked",
+     "ua": "Передача чужих слів: said that, told me, asked",
+     "pl": "Mowa zależna: said that, told me, asked",
+     "ro": "Vorbirea indirectă: said that, told me, asked"
+    },
+    "body": {
+     "en": "In a report you pass on what people said. The verb usually goes **one step back** in time:\n• \"The filter **is** blocked.\" → The Second **said that** the filter **was** blocked.\n• \"The filter **was** blocked.\" / \"**has been** blocked\" → He **told me that** the filter **had been** blocked.\n• \"We **will** restart in ten minutes.\" → They **said** they **would** restart in ten minutes.\n• questions: \"How long **will** it take?\" → The bridge **asked how long** it **would** take. / \"**Is** it running?\" → She **asked whether** it **was** running.\n• orders: \"Start number two.\" → The Chief **told me to start** number two.\n\n**say** takes no person: said that…; **tell** needs one: told **me** that…",
+     "ru": "В отчёте вы передаёте, кто что сказал. Глагол обычно сдвигается **на шаг назад** во времени:\n• «The filter **is** blocked.» → The Second **said that** the filter **was** blocked. — Второй сказал, что фильтр забит.\n• «The filter **was** blocked.» / «**has been** blocked» → He **told me that** the filter **had been** blocked. — Он сказал мне, что фильтр был забит.\n• «We **will** restart in ten minutes.» → They **said** they **would** restart in ten minutes. — Сказали, что перезапустят через десять минут.\n• вопросы: «How long **will** it take?» → The bridge **asked how long** it **would** take. — Мостик спросил, сколько это займёт. / «**Is** it running?» → She **asked whether** it **was** running. — Она спросила, работает ли он.\n• приказы: «Start number two.» → The Chief **told me to start** number two. — Chief велел мне запустить второй.\n\n**say** — без лица: said that…; **tell** — с лицом: told **me** that…",
+     "ua": "У звіті ви передаєте, хто що сказав. Дієслово зазвичай зсувається **на крок назад** у часі:\n• «The filter **is** blocked.» → The Second **said that** the filter **was** blocked. — Другий сказав, що фільтр забитий.\n• «The filter **was** blocked.» / «**has been** blocked» → He **told me that** the filter **had been** blocked. — Він сказав мені, що фільтр був забитий.\n• «We **will** restart in ten minutes.» → They **said** they **would** restart in ten minutes. — Сказали, що перезапустять за десять хвилин.\n• питання: «How long **will** it take?» → The bridge **asked how long** it **would** take. — Місток спитав, скільки це триватиме. / «**Is** it running?» → She **asked whether** it **was** running. — Вона спитала, чи він працює.\n• накази: «Start number two.» → The Chief **told me to start** number two. — Chief звелів мені запустити другий.\n\n**say** — без особи: said that…; **tell** — з особою: told **me** that…",
+     "pl": "W raporcie przekazujesz, kto co powiedział. Czasownik zwykle cofa się **o krok** w czasie:\n• „The filter **is** blocked.” → The Second **said that** the filter **was** blocked. — Second powiedział, że filtr jest zatkany.\n• „The filter **was** blocked.” / „**has been** blocked” → He **told me that** the filter **had been** blocked. — Powiedział mi, że filtr był zatkany.\n• „We **will** restart in ten minutes.” → They **said** they **would** restart in ten minutes. — Powiedzieli, że uruchomią za dziesięć minut.\n• pytania: „How long **will** it take?” → The bridge **asked how long** it **would** take. — Mostek zapytał, jak długo to potrwa. / „**Is** it running?” → She **asked whether** it **was** running. — Zapytała, czy pracuje.\n• polecenia: „Start number two.” → The Chief **told me to start** number two. — Chief kazał mi uruchomić dwójkę.\n\n**say** — bez osoby: said that…; **tell** — z osobą: told **me** that…",
+     "ro": "Într-un raport transmiți ce au spus alții. Verbul se mută de obicei **cu un pas înapoi** în timp:\n• „The filter **is** blocked.” → The Second **said that** the filter **was** blocked. — Second a spus că filtrul e înfundat.\n• „The filter **was** blocked.” / „**has been** blocked” → He **told me that** the filter **had been** blocked. — Mi-a spus că filtrul fusese înfundat.\n• „We **will** restart in ten minutes.” → They **said** they **would** restart in ten minutes. — Au spus că vor reporni în zece minute.\n• întrebări: „How long **will** it take?” → The bridge **asked how long** it **would** take. — Puntea a întrebat cât va dura. / „**Is** it running?” → She **asked whether** it **was** running. — A întrebat dacă merge.\n• ordine: „Start number two.” → The Chief **told me to start** number two. — Chief mi-a spus să pornesc doi.\n\n**say** — fără persoană: said that…; **tell** — cu persoană: told **me** that…"
+    },
+    "examples": [
+     "The Second said that the filter was blocked.",
+     "He told me that the filter had been blocked.",
+     "The bridge asked how long it would take.",
+     "She asked whether the emergency generator was running.",
+     "The Chief told me to start number two."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Второй сказал, что фильтр забит.",
+      "ua": "Другий сказав, що фільтр забитий.",
+      "pl": "Second powiedział, że filtr jest zatkany.",
+      "ro": "Second a spus că filtrul era înfundat."
+     },
+     {
+      "ru": "Он сказал мне, что фильтр был забит.",
+      "ua": "Він сказав мені, що фільтр був забитий.",
+      "pl": "Powiedział mi, że filtr był zatkany.",
+      "ro": "Mi-a spus că filtrul fusese înfundat."
+     },
+     {
+      "ru": "Мостик спросил, сколько это займёт.",
+      "ua": "Місток спитав, скільки це триватиме.",
+      "pl": "Mostek zapytał, jak długo to potrwa.",
+      "ro": "Puntea a întrebat cât va dura."
+     },
+     {
+      "ru": "Она спросила, работает ли аварийный генератор.",
+      "ua": "Вона спитала, чи працює аварійний генератор.",
+      "pl": "Zapytała, czy generator awaryjny pracuje.",
+      "ro": "A întrebat dacă generatorul de avarie funcționa."
+     },
+     {
+      "ru": "Chief велел мне запустить второй.",
+      "ua": "Chief звелів мені запустити другий.",
+      "pl": "Chief kazał mi uruchomić dwójkę.",
+      "ro": "Chief mi-a spus să pornesc doi."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "breaker",
+    "options": [
+     "brake",
+     "breather",
+     "baker",
+     "breaker"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "tripped",
+    "options": [
+     "dripped",
+     "stripped",
+     "tripped",
+     "trapped"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Tripped — stopped by its protection; trapped — caught.",
+     "ru": "Tripped — отключился защитой; trapped — пойман, заперт.",
+     "ua": "Tripped — відключився захистом; trapped — спійманий, замкнений.",
+     "pl": "Tripped — wyłączony przez zabezpieczenie; trapped — uwięziony.",
+     "ro": "Tripped — oprit de protecție; trapped — prins."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "It took the load after twenty-two seconds.",
+    "options": [
+     "22 s",
+     "2 s",
+     "42 s",
+     "20 s"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Four hundred and forty volts, sixty hertz.",
+    "options": [
+     "414 V, 60 Hz",
+     "400 V, 40 Hz",
+     "440 V, 60 Hz",
+     "440 V, 16 Hz"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "blackout",
+      "tr": {
+       "en": "loss of all main electric power on board",
+       "ru": "блэкаут — полное обесточивание",
+       "ua": "блекаут — повне знеструмлення",
+       "pl": "blackout — całkowity zanik zasilania",
+       "ro": "blackout — pierderea totală a energiei"
+      }
+     },
+     {
+      "en": "emergency generator",
+      "tr": {
+       "en": "a separate generator that feeds essential services when main power is lost",
+       "ru": "аварийный дизель-генератор (АДГ)",
+       "ua": "аварійний дизель-генератор",
+       "pl": "generator awaryjny",
+       "ro": "generatorul de avarie"
+      }
+     },
+     {
+      "en": "standby",
+      "tr": {
+       "en": "ready to start automatically if needed",
+       "ru": "резервный, в резерве",
+       "ua": "резервний, у резерві",
+       "pl": "rezerwowy (w gotowości)",
+       "ro": "de rezervă (în așteptare)"
+      }
+     },
+     {
+      "en": "breaker",
+      "tr": {
+       "en": "the automatic switch that connects a generator to the switchboard",
+       "ru": "автоматический выключатель (автомат)",
+       "ua": "автоматичний вимикач (автомат)",
+       "pl": "wyłącznik (automatyczny)",
+       "ro": "întrerupător automat"
+      }
+     },
+     {
+      "en": "switchboard",
+      "tr": {
+       "en": "the panel that distributes electric power; main and emergency",
+       "ru": "распределительный щит (ГРЩ, АРЩ)",
+       "ua": "розподільний щит (ГРЩ, АРЩ)",
+       "pl": "rozdzielnica (główna, awaryjna)",
+       "ro": "tablou de distribuție (principal, de avarie)"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "overload",
+      "tr": {
+       "en": "more load than a generator can carry",
+       "ru": "перегрузка",
+       "ua": "перевантаження",
+       "pl": "przeciążenie",
+       "ro": "suprasarcină"
+      }
+     },
+     {
+      "en": "restore",
+      "tr": {
+       "en": "to bring back",
+       "ru": "восстановить",
+       "ua": "відновити",
+       "pl": "przywrócić",
+       "ro": "a restabili"
+      }
+     },
+     {
+      "en": "steering gear",
+      "tr": {
+       "en": "the machinery that turns the rudder",
+       "ru": "рулевая машина",
+       "ua": "стернова машина",
+       "pl": "maszyna sterowa",
+       "ro": "mașina de cârmă"
+      }
+     },
+     {
+      "en": "acknowledge",
+      "tr": {
+       "en": "to confirm you have seen an alarm",
+       "ru": "квитировать (подтвердить) сигнал",
+       "ua": "квитувати (підтвердити) сигнал",
+       "pl": "potwierdzić (skwitować) alarm",
+       "ro": "a confirma (achita) o alarmă"
+      }
+     },
+     {
+      "en": "incident report",
+      "tr": {
+       "en": "a written report of what happened, for the company",
+       "ru": "отчёт об инциденте",
+       "ua": "звіт про інцидент",
+       "pl": "raport z incydentu",
+       "ro": "raport de incident"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "filter",
+    "answer": "filter"
+   },
+   {
+    "type": "type",
+    "say": "We have a blackout.",
+    "answer": "we have a blackout"
+   },
+   {
+    "type": "type",
+    "say": "Power is restored.",
+    "answer": "power is restored"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Give the bridge the first report",
+     "ru": "Дайте мостику первый доклад",
+     "ua": "Дайте місткові першу доповідь",
+     "pl": "Złóż mostkowi pierwszy meldunek",
+     "ro": "Dați punții primul raport"
+    },
+    "options": [
+     "Bridge, engine room. We have a blackout. The main engine has stopped.",
+     "Bridge, small problem, wait please.",
+     "Blackout happened because filter maybe.",
+     "Engine room is dark, I don't know."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Who is calling, what happened, the state of the main engine. The cause comes later.",
+     "ru": "Кто вызывает, что случилось, что с главным. Причина — потом.",
+     "ua": "Хто викликає, що сталося, що з головним. Причина — потім.",
+     "pl": "Kto wywołuje, co się stało, co z silnikiem głównym. Przyczyna później.",
+     "ro": "Cine apelează, ce s-a întâmplat, starea motorului principal. Cauza mai târziu."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "You can't say how long yet",
+     "ru": "Вы пока не можете сказать, сколько это займёт",
+     "ua": "Ви поки не можете сказати, скільки це триватиме",
+     "pl": "Nie wiesz jeszcze, jak długo to potrwa",
+     "ro": "Încă nu știți cât durează"
+    },
+    "options": [
+     "Long time, many problems.",
+     "I don't know. Bye.",
+     "Maybe soon, maybe not.",
+     "Not known yet. I'll report again in five minutes."
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Say when the next report comes — and keep to it.",
+     "ru": "Скажите, когда следующий доклад, — и соблюдите.",
+     "ua": "Скажіть, коли наступна доповідь, — і дотримайтеся.",
+     "pl": "Powiedz, kiedy następny meldunek — i dotrzymaj.",
+     "ro": "Spuneți când vine următorul raport — și respectați-l."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Pass on what the Second said",
+     "ru": "Передайте, что сказал второй",
+     "ua": "Передайте, що сказав другий",
+     "pl": "Przekaż, co powiedział Second",
+     "ro": "Transmiteți ce a spus Second"
+    },
+    "options": [
+     "The Second told that the filter blocked.",
+     "The Second says filter had blocked me.",
+     "The Second said me the filter is blocked yesterday.",
+     "The Second told me that the filter had been blocked."
+    ],
+    "correct": 3,
+    "why": {
+     "en": "told me that + a step back in time.",
+     "ru": "told me that + сдвиг времени назад.",
+     "ua": "told me that + зсув часу назад.",
+     "pl": "told me that + cofnięcie czasu.",
+     "ro": "told me that + un pas înapoi în timp."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Number two ___ running alone when number one tripped.",
+    "options": [
+     "is",
+     "was",
+     "did",
+     "has"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Past Continuous for the background.",
+     "ru": "Past Continuous — фон.",
+     "ua": "Past Continuous — тло.",
+     "pl": "Past Continuous — tło.",
+     "ro": "Past Continuous — fundalul."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Number one ___ at fourteen twenty.",
+    "options": [
+     "tripped",
+     "has tripped",
+     "trips",
+     "was tripping"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Past Simple with an exact time.",
+     "ru": "Past Simple с точным временем.",
+     "ua": "Past Simple з точним часом.",
+     "pl": "Past Simple z dokładną godziną.",
+     "ro": "Past Simple cu ora exactă."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The bridge asked how long it ___ take.",
+    "options": [
+     "will",
+     "is",
+     "does",
+     "would"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "will → would after a past reporting verb.",
+     "ru": "will → would после asked.",
+     "ua": "will → would після asked.",
+     "pl": "will → would po asked.",
+     "ro": "will → would după asked."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The Chief told me ___ number two.",
+    "options": [
+     "start",
+     "that start",
+     "to start",
+     "starting"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "told + person + to + verb.",
+     "ru": "told + кому + to + глагол.",
+     "ua": "told + кому + to + дієслово.",
+     "pl": "told + komu + to + czasownik.",
+     "ro": "told + cui + to + verb."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The emergency generator must take the load within ___ seconds.",
+    "options": [
+     "15",
+     "90",
+     "45",
+     "120"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "SOLAS chapter II-1.",
+     "ru": "Глава II-1 СОЛАС.",
+     "ua": "Розділ II-1 СОЛАС.",
+     "pl": "Rozdział II-1 SOLAS.",
+     "ro": "Capitolul II-1 SOLAS."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "a blackout",
+     "we",
+     "have"
+    ],
+    "answer": "we have a blackout",
+    "hint": {
+     "en": "We have a blackout.",
+     "ru": "У нас блэкаут.",
+     "ua": "У нас блекаут.",
+     "pl": "Mamy blackout.",
+     "ro": "Avem blackout."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "in five minutes",
+     "report again",
+     "I'll"
+    ],
+    "answer": "i'll report again in five minutes",
+    "hint": {
+     "en": "I'll report again in five minutes.",
+     "ru": "Доложу снова через пять минут.",
+     "ua": "Доповім знову за п'ять хвилин.",
+     "pl": "Zamelduję znowu za pięć minut.",
+     "ro": "Raportez din nou în cinci minute."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "is restored",
+     "power",
+     "on the main switchboard"
+    ],
+    "answer": "power is restored on the main switchboard",
+    "hint": {
+     "en": "Power is restored on the main switchboard.",
+     "ru": "Питание на ГРЩ восстановлено.",
+     "ua": "Живлення на ГРЩ відновлено.",
+     "pl": "Zasilanie na rozdzielnicy głównej przywrócone.",
+     "ro": "Energia pe tabloul principal e restabilită."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "On a cargo ship, the emergency source of power must supply essential services for:",
+    "options": [
+     "3 hours",
+     "18 hours",
+     "36 hours",
+     "7 days"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "SOLAS II-1: 18 hours on cargo ships, 36 hours on passenger ships.",
+     "ru": "СОЛАС II-1: 18 часов на грузовых, 36 на пассажирских.",
+     "ua": "СОЛАС II-1: 18 годин на вантажних, 36 на пасажирських.",
+     "pl": "SOLAS II-1: 18 godzin na towarowych, 36 na pasażerskich.",
+     "ro": "SOLAS II-1: 18 ore pe navele de mărfuri, 36 pe cele de pasageri."
+    }
+   },
+   {
+    "q": "An emergency generator must start automatically and take the load within:",
+    "options": [
+     "2 seconds",
+     "10 minutes",
+     "45 seconds",
+     "5 minutes"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "SOLAS chapter II-1.",
+     "ru": "Глава II-1 СОЛАС.",
+     "ua": "Розділ II-1 СОЛАС.",
+     "pl": "Rozdział II-1 SOLAS.",
+     "ro": "Capitolul II-1 SOLAS."
+    }
+   },
+   {
+    "q": "Its starting devices must store energy for at least:",
+    "options": [
+     "ten starts",
+     "one start",
+     "one hour of cranking",
+     "three starts in a row"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "At least three consecutive starts.",
+     "ru": "Не менее трёх пусков подряд.",
+     "ua": "Щонайменше три пуски поспіль.",
+     "pl": "Co najmniej trzy rozruchy z rzędu.",
+     "ro": "Cel puțin trei porniri consecutive."
+    }
+   },
+   {
+    "q": "Where is the emergency generator usually placed?",
+    "options": [
+     "In the double bottom",
+     "In its own space above the uppermost continuous deck, outside the machinery spaces",
+     "Next to the main generators",
+     "In the galley"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "So that what knocks out the engine room does not knock it out too.",
+     "ru": "Чтобы то, что выведет из строя машину, не вывело и его.",
+     "ua": "Щоб те, що виведе з ладу машину, не вивело й його.",
+     "pl": "Żeby to, co unieruchomi maszynownię, nie unieruchomiło i jego.",
+     "ro": "Ca ce scoate din uz compartimentul mașini să nu-l scoată și pe el."
+    }
+   },
+   {
+    "q": "What does the preferential trip do?",
+    "options": [
+     "Starts the main engine",
+     "Opens all breakers",
+     "Disconnects non-essential consumers to save the remaining generators",
+     "Stops the emergency generator"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Galley, air conditioning and similar loads go first.",
+     "ru": "Первыми отключаются камбуз, кондиционирование и т. п.",
+     "ua": "Першими відключаються камбуз, кондиціонування тощо.",
+     "pl": "Najpierw odpadają kambuz, klimatyzacja itp.",
+     "ro": "Primele se deconectează bucătăria, aerul condiționat etc."
+    }
+   },
+   {
+    "q": "After a generator trips on a fault, before closing its breaker again you:",
+    "options": [
+     "restart the main engine",
+     "switch off the emergency generator",
+     "close it several times quickly",
+     "find the cause"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Closing onto a fault can make it worse or start a fire.",
+     "ru": "Включение на неисправность может её усугубить или вызвать пожар.",
+     "ua": "Ввімкнення на несправність може її погіршити чи спричинити пожежу.",
+     "pl": "Zamknięcie na usterkę może ją pogłębić lub wywołać pożar.",
+     "ro": "Închiderea pe un defect îl poate agrava sau poate provoca incendiu."
+    }
+   },
+   {
+    "q": "Which consumers come back first?",
+    "options": [
+     "Steering gear, lube oil and cooling water pumps",
+     "Deck lighting for painting",
+     "Galley and laundry",
+     "Cabin air conditioning"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Steering for the bridge, then what the engines need.",
+     "ru": "Руль для мостика, затем то, что нужно двигателям.",
+     "ua": "Кермо для містка, потім те, що потрібно двигунам.",
+     "pl": "Ster dla mostka, potem to, czego potrzebują silniki.",
+     "ro": "Cârma pentru punte, apoi ce le trebuie motoarelor."
+    }
+   },
+   {
+    "q": "A ship that cannot manoeuvre after a blackout shows by night:",
+    "options": [
+     "a flashing yellow light",
+     "three green lights",
+     "one white light",
+     "two all-round red lights in a vertical line"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "COLREG Rule 27: not under command.",
+     "ru": "Правило 27 МППСС: лишённое возможности управляться.",
+     "ua": "Правило 27 МППЗС: позбавлене можливості керуватися.",
+     "pl": "Prawidło 27 MPZZM: statek nieodpowiadający za swoje ruchy.",
+     "ro": "Regula 27 COLREG: navă nestăpână pe manevră."
+    }
+   },
+   {
+    "q": "By day, the same ship shows:",
+    "options": [
+     "a black cone",
+     "two black balls in a vertical line",
+     "a red flag",
+     "a black diamond"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Rule 27(a).",
+     "ru": "Правило 27(a).",
+     "ua": "Правило 27(a).",
+     "pl": "Prawidło 27(a).",
+     "ro": "Regula 27(a)."
+    }
+   },
+   {
+    "q": "The main engine is restarted:",
+    "options": [
+     "as soon as possible, without telling anyone",
+     "when the bridge asks for it",
+     "only in port",
+     "by the cook"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The bridge decides when propulsion is safe to use.",
+     "ru": "Мостик решает, когда безопасно давать ход.",
+     "ua": "Місток вирішує, коли безпечно давати хід.",
+     "pl": "Mostek decyduje, kiedy bezpiecznie dać napęd.",
+     "ro": "Puntea decide când e sigur să folosească propulsia."
+    }
+   },
+   {
+    "q": "Many companies require two generators in parallel:",
+    "options": [
+     "when manoeuvring and in narrow waters",
+     "only at anchor",
+     "never",
+     "only in dry dock"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "If one trips, the other keeps power on.",
+     "ru": "Если один отключится, второй удержит питание.",
+     "ua": "Якщо один відключиться, другий утримає живлення.",
+     "pl": "Gdy jeden wypadnie, drugi utrzyma zasilanie.",
+     "ro": "Dacă unul declanșează, celălalt ține energia."
+    }
+   },
+   {
+    "q": "Under the ISM Code, a blackout at sea is:",
+    "options": [
+     "forgotten if nobody was hurt",
+     "written on the whiteboard only",
+     "reported to the company and investigated",
+     "reported only to the agent"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "ISM section 9.",
+     "ru": "Раздел 9 МУБ.",
+     "ua": "Розділ 9 МУБ.",
+     "pl": "Sekcja 9 ISM.",
+     "ro": "Secțiunea 9 ISM."
+    }
+   },
+   {
+    "q": "We ___ manoeuvring when the blackout happened.",
+    "options": [
+     "were",
+     "have been",
+     "are",
+     "did"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Past Continuous for the background.",
+     "ru": "Past Continuous — фон.",
+     "ua": "Past Continuous — тло.",
+     "pl": "Past Continuous — tło.",
+     "ro": "Past Continuous — fundalul."
+    }
+   },
+   {
+    "q": "\"The filter is blocked.\" → He said that the filter ___ blocked.",
+    "options": [
+     "be",
+     "will",
+     "is being",
+     "was"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "is → was after said.",
+     "ru": "is → was после said.",
+     "ua": "is → was після said.",
+     "pl": "is → was po said.",
+     "ro": "is → was după said."
+    }
+   },
+   {
+    "q": "A rising differential pressure across a fuel or oil filter means:",
+    "options": [
+     "the voltage is high",
+     "the tank is empty",
+     "the filter is getting dirty — change it before it trips the engine",
+     "everything is fine"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "An acknowledged alarm is not a fixed problem.",
+     "ru": "Квитированный сигнал — не устранённая неисправность.",
+     "ua": "Квитований сигнал — не усунута несправність.",
+     "pl": "Potwierdzony alarm to nie usunięty problem.",
+     "ro": "O alarmă confirmată nu e o problemă rezolvată."
+    }
+   }
+  ]
+ }
+}
