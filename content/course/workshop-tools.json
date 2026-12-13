@@ -1,0 +1,2208 @@
+{
+ "slug": "workshop-tools",
+ "module": 23,
+ "position": 1,
+ "free": false,
+ "track": "engine",
+ "audience": "ratings",
+ "title": {
+  "en": "Tools and spare parts in the workshop",
+  "ru": "Инструмент и запчасти в мастерской",
+  "ua": "Інструмент і запчастини в майстерні",
+  "pl": "Narzędzia i części zamienne w warsztacie",
+  "ro": "Scule și piese de schimb în atelier"
+ },
+ "summary": {
+  "en": "A pump overhaul and a search in the spare-parts store: hand tools, measuring and saying figures, tightening a flange, safety at the grinder, drill and lathe, isolation before work, and finding and ordering spares.",
+  "ru": "Переборка насоса и поиск в кладовой запчастей: ручной инструмент, измерения и цифры, затяжка фланца, безопасность на точиле, сверлильном и токарном станке, вывод из работы и поиск и заказ запчастей.",
+  "ua": "Перебирання насоса й пошук у коморі запчастин: ручний інструмент, вимірювання й цифри, затягування фланця, безпека на точилі, свердлильному й токарному верстаті, виведення з роботи та пошук і замовлення запчастин.",
+  "pl": "Remont pompy i szukanie w magazynie części: narzędzia ręczne, pomiary i liczby, dokręcanie kołnierza, bezpieczeństwo przy szlifierce, wiertarce i tokarce, odłączenie przed pracą oraz szukanie i zamawianie części.",
+  "ro": "Revizia unei pompe și căutarea în magazia de piese: scule de mână, măsurători și cifre, strângerea unei flanșe, siguranța la polizor, mașina de găurit și strung, izolarea înainte de lucru și găsirea și comanda pieselor."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for the workshop: ring and open-end spanner, socket, torque wrench, Allen key, feeler gauge, micrometer, vernier calliper, gasket, mechanical seal, bearing, spare part, drawing…",
+    "know how to use hand tools, measure and say the figures, tighten a flange, work safely at the grinder, drill and lathe, isolate a pump and find and order spare parts",
+    "follow a pump overhaul and a search in the spare-parts store by ear",
+    "ask for tools politely and describe sizes: a twenty-four-millimetre spanner, one size bigger"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз для мастерской: ring и open-end spanner, socket, torque wrench, Allen key, feeler gauge, micrometer, vernier calliper, gasket, mechanical seal, bearing, spare part, drawing…",
+    "узнаете, как работать ручным инструментом, измерять и называть цифры, затягивать фланец, безопасно работать на точиле, сверлильном и токарном станке, выводить насос и находить и заказывать запчасти",
+    "поймёте на слух переборку насоса и поиск детали в кладовой",
+    "научитесь вежливо просить инструмент и называть размеры: a twenty-four-millimetre spanner, one size bigger"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз для майстерні: ring і open-end spanner, socket, torque wrench, Allen key, feeler gauge, micrometer, vernier calliper, gasket, mechanical seal, bearing, spare part, drawing…",
+    "дізнаєтеся, як працювати ручним інструментом, вимірювати й називати цифри, затягувати фланець, безпечно працювати на точилі, свердлильному й токарному верстаті, виводити насос і знаходити й замовляти запчастини",
+    "зрозумієте на слух перебирання насоса й пошук деталі в коморі",
+    "навчитеся ввічливо просити інструмент і називати розміри: a twenty-four-millimetre spanner, one size bigger"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów do warsztatu: ring i open-end spanner, socket, torque wrench, Allen key, feeler gauge, micrometer, vernier calliper, gasket, mechanical seal, bearing, spare part, drawing…",
+    "dowiesz się, jak używać narzędzi ręcznych, mierzyć i podawać liczby, dokręcać kołnierz, bezpiecznie pracować przy szlifierce, wiertarce i tokarce, odłączać pompę oraz znajdować i zamawiać części",
+    "zrozumiesz ze słuchu remont pompy i szukanie części w magazynie",
+    "nauczysz się grzecznie prosić o narzędzia i podawać rozmiary: a twenty-four-millimetre spanner, one size bigger"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii pentru atelier: ring și open-end spanner, socket, torque wrench, Allen key, feeler gauge, micrometer, vernier calliper, gasket, mechanical seal, bearing, spare part, drawing…",
+    "aflați cum se folosesc sculele de mână, cum se măsoară și se spun cifrele, cum se strânge o flanșă, cum lucrați sigur la polizor, mașina de găurit și strung, cum se izolează o pompă și cum se găsesc și comandă piesele",
+    "înțelegeți după ureche revizia unei pompe și căutarea unei piese în magazie",
+    "cereți scule politicos și descrieți mărimi: a twenty-four-millimetre spanner, one size bigger"
+   ]
+  },
+  "words": [
+   {
+    "w": "spanner",
+    "ipa": "/ˈspænə/",
+    "cyr": "спэ́нэ",
+    "tr": {
+     "en": "a tool for turning nuts and bolts; in American English a wrench",
+     "ru": "гаечный ключ",
+     "ua": "гайковий ключ",
+     "pl": "klucz (do nakrętek)",
+     "ro": "cheie (fixă)"
+    },
+    "ex": "Which spanner do you need?",
+    "exTr": {
+     "ru": "Какой ключ тебе нужен?",
+     "ua": "Який ключ тобі потрібен?",
+     "pl": "Którego klucza potrzebujesz?",
+     "ro": "Ce cheie îți trebuie?"
+    },
+    "forms": [
+     "spanner",
+     "spanners",
+     "wrench",
+     "wrenches"
+    ]
+   },
+   {
+    "w": "ring spanner",
+    "ipa": "/ˈrɪŋ ˌspænə/",
+    "cyr": "рин спэ́нэ",
+    "tr": {
+     "en": "a spanner with a closed ring that goes round the nut",
+     "ru": "накидной ключ",
+     "ua": "накидний ключ",
+     "pl": "klucz oczkowy",
+     "ro": "cheie inelară"
+    },
+    "ex": "Pass me the twenty-four millimetre ring spanner.",
+    "exTr": {
+     "ru": "Подай накидной ключ на двадцать четыре.",
+     "ua": "Подай накидний ключ на двадцять чотири.",
+     "pl": "Podaj mi klucz oczkowy dwadzieścia cztery.",
+     "ro": "Dă-mi cheia inelară de douăzeci și patru."
+    },
+    "forms": [
+     "ring"
+    ]
+   },
+   {
+    "w": "open-end spanner",
+    "ipa": "/ˌəʊpən ˈend ˈspænə/",
+    "cyr": "о́упэн энд спэ́нэ",
+    "tr": {
+     "en": "a spanner with an open jaw",
+     "ru": "рожковый ключ",
+     "ua": "ріжковий ключ",
+     "pl": "klucz płaski",
+     "ro": "cheie fixă deschisă"
+    },
+    "ex": "An open-end spanner can slip on a tight nut.",
+    "exTr": {
+     "ru": "Рожковый ключ может сорваться с тугой гайки.",
+     "ua": "Ріжковий ключ може зірватися з тугої гайки.",
+     "pl": "Klucz płaski może ześlizgnąć się z mocno dokręconej nakrętki.",
+     "ro": "O cheie deschisă poate aluneca pe o piuliță strânsă."
+    },
+    "forms": [
+     "open-end"
+    ]
+   },
+   {
+    "w": "socket",
+    "ipa": "/ˈsɒkɪt/",
+    "cyr": "со́кит",
+    "tr": {
+     "en": "a short tube that fits over a nut, used with a handle",
+     "ru": "торцевая головка",
+     "ua": "торцева головка",
+     "pl": "nasadka",
+     "ro": "cheie tubulară (tub)"
+    },
+    "ex": "Use a socket and an extension.",
+    "exTr": {
+     "ru": "Возьми головку с удлинителем.",
+     "ua": "Візьми головку з подовжувачем.",
+     "pl": "Użyj nasadki z przedłużką.",
+     "ro": "Folosește un tub cu prelungitor."
+    },
+    "forms": [
+     "socket",
+     "sockets"
+    ]
+   },
+   {
+    "w": "torque wrench",
+    "ipa": "/ˈtɔːk ˌrentʃ/",
+    "cyr": "то:к рэнч",
+    "tr": {
+     "en": "a wrench that tightens to an exact force",
+     "ru": "динамометрический ключ",
+     "ua": "динамометричний ключ",
+     "pl": "klucz dynamometryczny",
+     "ro": "cheie dinamometrică"
+    },
+    "ex": "Set the torque wrench to one hundred and twenty newton metres.",
+    "exTr": {
+     "ru": "Выставь динамометрический ключ на сто двадцать ньютон-метров.",
+     "ua": "Вистав динамометричний ключ на сто двадцять ньютон-метрів.",
+     "pl": "Ustaw klucz dynamometryczny na sto dwadzieścia niutonometrów.",
+     "ro": "Reglează cheia dinamometrică la o sută douăzeci de newton-metri."
+    },
+    "forms": [
+     "torque"
+    ]
+   },
+   {
+    "w": "Allen key",
+    "ipa": "/ˈælən kiː/",
+    "cyr": "э́лэн ки:",
+    "tr": {
+     "en": "an L-shaped hexagon key",
+     "ru": "шестигранник (ключ)",
+     "ua": "шестигранник (ключ)",
+     "pl": "klucz imbusowy",
+     "ro": "cheie imbus"
+    },
+    "ex": "The guard is held by two Allen screws.",
+    "exTr": {
+     "ru": "Кожух держится на двух винтах под шестигранник.",
+     "ua": "Кожух тримається на двох гвинтах під шестигранник.",
+     "pl": "Osłona trzyma się na dwóch śrubach imbusowych.",
+     "ro": "Apărătoarea e prinsă cu două șuruburi imbus."
+    },
+    "forms": [
+     "allen",
+     "key",
+     "keys"
+    ]
+   },
+   {
+    "w": "screwdriver",
+    "ipa": "/ˈskruːdraɪvə/",
+    "cyr": "скру́:драйвэ",
+    "tr": {
+     "en": "a tool for turning screws",
+     "ru": "отвёртка",
+     "ua": "викрутка",
+     "pl": "śrubokręt",
+     "ro": "șurubelniță"
+    },
+    "ex": "A flat screwdriver, not a Phillips.",
+    "exTr": {
+     "ru": "Плоскую отвёртку, не крестовую.",
+     "ua": "Пласку викрутку, не хрестову.",
+     "pl": "Płaski śrubokręt, nie krzyżak.",
+     "ro": "O șurubelniță dreaptă, nu cruce."
+    },
+    "forms": [
+     "screwdriver",
+     "screwdrivers"
+    ]
+   },
+   {
+    "w": "hammer",
+    "ipa": "/ˈhæmə/",
+    "cyr": "хэ́мэ",
+    "tr": {
+     "en": "a tool for hitting",
+     "ru": "молоток",
+     "ua": "молоток",
+     "pl": "młotek",
+     "ro": "ciocan"
+    },
+    "ex": "Use a soft hammer on the shaft.",
+    "exTr": {
+     "ru": "По валу — только мягким молотком.",
+     "ua": "По валу — лише м'яким молотком.",
+     "pl": "Na wał tylko miękkim młotkiem.",
+     "ro": "Pe arbore folosește un ciocan moale."
+    },
+    "forms": [
+     "hammer",
+     "hammers",
+     "mallet"
+    ]
+   },
+   {
+    "w": "pliers",
+    "ipa": "/ˈplaɪəz/",
+    "cyr": "пла́йэз",
+    "tr": {
+     "en": "a tool with two jaws for holding and bending",
+     "ru": "плоскогубцы",
+     "ua": "плоскогубці",
+     "pl": "szczypce, kombinerki",
+     "ro": "clește"
+    },
+    "ex": "Hold the pin with the pliers.",
+    "exTr": {
+     "ru": "Подержи шплинт плоскогубцами.",
+     "ua": "Потримай шплінт плоскогубцями.",
+     "pl": "Przytrzymaj zawleczkę szczypcami.",
+     "ro": "Ține știftul cu clește."
+    },
+    "forms": [
+     "pliers"
+    ]
+   },
+   {
+    "w": "feeler gauge",
+    "ipa": "/ˈfiːlə ɡeɪdʒ/",
+    "cyr": "фи:лэ гэйдж",
+    "tr": {
+     "en": "thin steel blades for measuring small gaps",
+     "ru": "щуп",
+     "ua": "щуп",
+     "pl": "szczelinomierz",
+     "ro": "spion (lere)"
+    },
+    "ex": "Check the clearance with a feeler gauge.",
+    "exTr": {
+     "ru": "Проверь зазор щупом.",
+     "ua": "Перевір зазор щупом.",
+     "pl": "Sprawdź luz szczelinomierzem.",
+     "ro": "Verifică jocul cu spionul."
+    },
+    "forms": [
+     "feeler",
+     "gauge"
+    ]
+   },
+   {
+    "w": "micrometer",
+    "ipa": "/maɪˈkrɒmɪtə/",
+    "cyr": "майкро́митэ",
+    "tr": {
+     "en": "an instrument that measures to a hundredth of a millimetre",
+     "ru": "микрометр",
+     "ua": "мікрометр",
+     "pl": "mikrometr",
+     "ro": "micrometru"
+    },
+    "ex": "Measure the shaft with the micrometer.",
+    "exTr": {
+     "ru": "Измерь вал микрометром.",
+     "ua": "Виміряй вал мікрометром.",
+     "pl": "Zmierz wał mikrometrem.",
+     "ro": "Măsoară arborele cu micrometrul."
+    },
+    "forms": [
+     "micrometer"
+    ]
+   },
+   {
+    "w": "vernier calliper",
+    "ipa": "/ˈvɜːniə ˈkælɪpə/",
+    "cyr": "вё:ниэ кэ́липэ",
+    "tr": {
+     "en": "a sliding measuring tool for lengths and diameters",
+     "ru": "штангенциркуль",
+     "ua": "штангенциркуль",
+     "pl": "suwmiarka",
+     "ro": "șubler"
+    },
+    "ex": "The vernier calliper reads forty point two.",
+    "exTr": {
+     "ru": "Штангенциркуль показывает сорок и две десятых.",
+     "ua": "Штангенциркуль показує сорок і дві десятих.",
+     "pl": "Suwmiarka pokazuje czterdzieści i dwie dziesiąte.",
+     "ro": "Șublerul arată patruzeci virgulă doi."
+    },
+    "forms": [
+     "vernier",
+     "calliper",
+     "caliper"
+    ]
+   },
+   {
+    "w": "grinder",
+    "ipa": "/ˈɡraɪndə/",
+    "cyr": "гра́йндэ",
+    "tr": {
+     "en": "a machine with a turning abrasive wheel",
+     "ru": "шлифмашина, точило",
+     "ua": "шліфмашина, точило",
+     "pl": "szlifierka",
+     "ro": "polizor"
+    },
+    "ex": "Put your goggles on before you use the grinder.",
+    "exTr": {
+     "ru": "Надень очки, прежде чем работать на точиле.",
+     "ua": "Надягни окуляри, перш ніж працювати на точилі.",
+     "pl": "Załóż okulary, zanim użyjesz szlifierki.",
+     "ro": "Pune-ți ochelarii înainte să folosești polizorul."
+    },
+    "forms": [
+     "grinder",
+     "grinders",
+     "grind",
+     "grinding"
+    ]
+   },
+   {
+    "w": "vice",
+    "ipa": "/vaɪs/",
+    "cyr": "вайс",
+    "tr": {
+     "en": "a tool on the bench that holds work tightly",
+     "ru": "тиски",
+     "ua": "лещата",
+     "pl": "imadło",
+     "ro": "menghină"
+    },
+    "ex": "Clamp the part in the vice.",
+    "exTr": {
+     "ru": "Зажми деталь в тисках.",
+     "ua": "Затисни деталь у лещатах.",
+     "pl": "Zaciśnij część w imadle.",
+     "ro": "Prinde piesa în menghină."
+    },
+    "forms": [
+     "vice"
+    ]
+   },
+   {
+    "w": "bolt",
+    "ipa": "/bəʊlt/",
+    "cyr": "боулт",
+    "tr": {
+     "en": "a metal pin with a thread, used with a nut",
+     "ru": "болт",
+     "ua": "болт",
+     "pl": "śruba",
+     "ro": "șurub (bolț)"
+    },
+    "ex": "Tighten the bolts in a cross pattern.",
+    "exTr": {
+     "ru": "Затягивай болты крест-накрест.",
+     "ua": "Затягуй болти навхрест.",
+     "pl": "Dokręcaj śruby na krzyż.",
+     "ro": "Strânge șuruburile în cruce."
+    },
+    "forms": [
+     "bolt",
+     "bolts"
+    ]
+   },
+   {
+    "w": "nut",
+    "ipa": "/nʌt/",
+    "cyr": "нат",
+    "tr": {
+     "en": "a metal piece with a hole and thread, turned onto a bolt",
+     "ru": "гайка",
+     "ua": "гайка",
+     "pl": "nakrętka",
+     "ro": "piuliță"
+    },
+    "ex": "The nut is rounded — use a ring spanner.",
+    "exTr": {
+     "ru": "Гайка сбита — возьми накидной ключ.",
+     "ua": "Гайка збита — візьми накидний ключ.",
+     "pl": "Nakrętka jest zaokrąglona — użyj klucza oczkowego.",
+     "ro": "Piulița e rotunjită — folosește cheia inelară."
+    },
+    "forms": [
+     "nut",
+     "nuts"
+    ]
+   },
+   {
+    "w": "washer",
+    "ipa": "/ˈwɒʃə/",
+    "cyr": "во́шэ",
+    "tr": {
+     "en": "a flat ring under a nut or bolt head",
+     "ru": "шайба",
+     "ua": "шайба",
+     "pl": "podkładka",
+     "ro": "șaibă"
+    },
+    "ex": "Don't forget the washer.",
+    "exTr": {
+     "ru": "Не забудь шайбу.",
+     "ua": "Не забудь шайбу.",
+     "pl": "Nie zapomnij podkładki.",
+     "ro": "Nu uita șaiba."
+    },
+    "forms": [
+     "washer",
+     "washers"
+    ]
+   },
+   {
+    "w": "gasket",
+    "ipa": "/ˈɡæskɪt/",
+    "cyr": "гэ́скит",
+    "tr": {
+     "en": "a flat seal between two surfaces",
+     "ru": "прокладка",
+     "ua": "прокладка",
+     "pl": "uszczelka",
+     "ro": "garnitură"
+    },
+    "ex": "Always fit a new gasket.",
+    "exTr": {
+     "ru": "Всегда ставь новую прокладку.",
+     "ua": "Завжди став нову прокладку.",
+     "pl": "Zawsze zakładaj nową uszczelkę.",
+     "ro": "Montează întotdeauna o garnitură nouă."
+    },
+    "forms": [
+     "gasket",
+     "gaskets"
+    ]
+   },
+   {
+    "w": "mechanical seal",
+    "ipa": "/məˈkænɪkl siːl/",
+    "cyr": "мэкэ́никл си:л",
+    "tr": {
+     "en": "the seal that stops a pump leaking along its shaft",
+     "ru": "торцевое уплотнение",
+     "ua": "торцеве ущільнення",
+     "pl": "uszczelnienie mechaniczne",
+     "ro": "etanșare mecanică"
+    },
+    "ex": "The mechanical seal is leaking.",
+    "exTr": {
+     "ru": "Течёт торцевое уплотнение.",
+     "ua": "Тече торцеве ущільнення.",
+     "pl": "Uszczelnienie mechaniczne przecieka.",
+     "ro": "Etanșarea mecanică curge."
+    },
+    "forms": [
+     "mechanical",
+     "seal",
+     "seals"
+    ]
+   },
+   {
+    "w": "bearing",
+    "ipa": "/ˈbeərɪŋ/",
+    "cyr": "бэ́эрин",
+    "tr": {
+     "en": "a part with balls or rollers that lets a shaft turn",
+     "ru": "подшипник",
+     "ua": "підшипник",
+     "pl": "łożysko",
+     "ro": "rulment"
+    },
+    "ex": "This bearing is worn.",
+    "exTr": {
+     "ru": "Этот подшипник изношен.",
+     "ua": "Цей підшипник зношений.",
+     "pl": "To łożysko jest zużyte.",
+     "ro": "Rulmentul acesta e uzat."
+    },
+    "forms": [
+     "bearing",
+     "bearings"
+    ]
+   },
+   {
+    "w": "spare part",
+    "ipa": "/ˌspeə ˈpɑːt/",
+    "cyr": "спэа па:т",
+    "tr": {
+     "en": "a new part kept on board to replace a worn one",
+     "ru": "запасная часть, запчасть",
+     "ua": "запасна частина, запчастина",
+     "pl": "część zamienna",
+     "ro": "piesă de schimb"
+    },
+    "ex": "Do we have a spare?",
+    "exTr": {
+     "ru": "Запасной у нас есть?",
+     "ua": "Запасний у нас є?",
+     "pl": "Mamy część zamienną?",
+     "ro": "Avem una de rezervă?"
+    },
+    "forms": [
+     "spare",
+     "spares",
+     "part",
+     "parts"
+    ]
+   },
+   {
+    "w": "drawing",
+    "ipa": "/ˈdrɔːɪŋ/",
+    "cyr": "дро́:ин",
+    "tr": {
+     "en": "a picture in the maker's manual that numbers every part",
+     "ru": "чертёж",
+     "ua": "креслення",
+     "pl": "rysunek",
+     "ro": "desen"
+    },
+    "ex": "It's item twelve on drawing three.",
+    "exTr": {
+     "ru": "Это позиция двенадцать на третьем чертеже.",
+     "ua": "Це позиція дванадцять на третьому кресленні.",
+     "pl": "To pozycja dwanaście na rysunku trzecim.",
+     "ro": "E poziția doisprezece pe desenul trei."
+    },
+    "forms": [
+     "drawing",
+     "drawings",
+     "item"
+    ]
+   },
+   {
+    "w": "store",
+    "ipa": "/stɔː/",
+    "cyr": "сто:",
+    "tr": {
+     "en": "the room where spare parts are kept",
+     "ru": "кладовая запчастей, склад",
+     "ua": "комора запчастин, склад",
+     "pl": "magazyn części",
+     "ro": "magazia de piese"
+    },
+    "ex": "I'll check in the store.",
+    "exTr": {
+     "ru": "Посмотрю в кладовой.",
+     "ua": "Подивлюся в коморі.",
+     "pl": "Sprawdzę w magazynie.",
+     "ro": "Mă uit în magazie."
+    },
+    "forms": [
+     "store",
+     "stores",
+     "storeroom"
+    ]
+   },
+   {
+    "w": "worn",
+    "ipa": "/wɔːn/",
+    "cyr": "во:н",
+    "tr": {
+     "en": "damaged by long use",
+     "ru": "изношенный",
+     "ua": "зношений",
+     "pl": "zużyty",
+     "ro": "uzat"
+    },
+    "ex": "The bearing is worn out.",
+    "exTr": {
+     "ru": "Подшипник изношен.",
+     "ua": "Підшипник зношений.",
+     "pl": "Łożysko jest zużyte.",
+     "ro": "Rulmentul e uzat."
+    },
+    "forms": [
+     "worn",
+     "wear"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Could you pass me the twenty-four millimetre ring spanner?",
+    "tr": {
+     "ru": "Подай, пожалуйста, накидной ключ на двадцать четыре.",
+     "ua": "Подай, будь ласка, накидний ключ на двадцять чотири.",
+     "pl": "Możesz podać mi klucz oczkowy dwadzieścia cztery?",
+     "ro": "Îmi dai, te rog, cheia inelară de douăzeci și patru?"
+    }
+   },
+   {
+    "en": "Here you are.",
+    "tr": {
+     "ru": "Вот, держи.",
+     "ua": "Ось, тримай.",
+     "pl": "Proszę.",
+     "ro": "Poftim."
+    },
+    "note": {
+     "en": "Said when you hand something over. Not \"Take\".",
+     "ru": "Говорят, когда что-то передают. Не «Take».",
+     "ua": "Кажуть, коли щось передають. Не «Take».",
+     "pl": "Mówi się, podając coś. Nie „Take”.",
+     "ro": "Se spune când dai ceva cuiva. Nu „Take”."
+    }
+   },
+   {
+    "en": "This one is too small. I need one size bigger.",
+    "tr": {
+     "ru": "Этот маленький. Нужен на размер больше.",
+     "ua": "Цей замалий. Потрібен на розмір більший.",
+     "pl": "Ten jest za mały. Potrzebuję o rozmiar większy.",
+     "ro": "Asta e prea mică. Îmi trebuie una cu o mărime mai mare."
+    }
+   },
+   {
+    "en": "Is the pump isolated? — Yes, the breaker is locked off and tagged.",
+    "tr": {
+     "ru": "Насос выведен? — Да, автомат заблокирован и с табличкой.",
+     "ua": "Насос виведено? — Так, автомат заблоковано й з табличкою.",
+     "pl": "Pompa odłączona? — Tak, wyłącznik zablokowany i oznakowany.",
+     "ro": "Pompa e izolată? — Da, întrerupătorul e blocat și etichetat."
+    },
+    "note": {
+     "en": "Never open a pump until it is isolated: power locked off, valves shut, pressure at zero.",
+     "ru": "Никогда не вскрывайте насос, пока он не выведен: питание заблокировано, клапаны закрыты, давление ноль.",
+     "ua": "Ніколи не розкривайте насос, поки його не виведено: живлення заблоковане, клапани закриті, тиск нуль.",
+     "pl": "Nigdy nie otwieraj pompy, zanim nie zostanie odłączona: zasilanie zablokowane, zawory zamknięte, ciśnienie zero.",
+     "ro": "Nu deschide niciodată o pompă până nu e izolată: alimentarea blocată, valvele închise, presiunea zero."
+    }
+   },
+   {
+    "en": "Tighten the bolts in a cross pattern, in two stages.",
+    "tr": {
+     "ru": "Затягивай болты крест-накрест, в два приёма.",
+     "ua": "Затягуй болти навхрест, у два прийоми.",
+     "pl": "Dokręcaj śruby na krzyż, w dwóch etapach.",
+     "ro": "Strânge șuruburile în cruce, în două etape."
+    },
+    "note": {
+     "en": "Even tightening keeps the flange flat and the gasket sealing.",
+     "ru": "Равномерная затяжка не даёт перекосить фланец и сохраняет уплотнение.",
+     "ua": "Рівномірне затягування не дає перекосити фланець і зберігає ущільнення.",
+     "pl": "Równe dokręcanie trzyma kołnierz płasko, a uszczelka uszczelnia.",
+     "ro": "Strângerea uniformă ține flanșa dreaptă și garnitura etanșă."
+    }
+   },
+   {
+    "en": "Set the torque wrench to one hundred and twenty newton metres.",
+    "tr": {
+     "ru": "Выставь динамометрический ключ на сто двадцать ньютон-метров.",
+     "ua": "Вистав динамометричний ключ на сто двадцять ньютон-метрів.",
+     "pl": "Ustaw klucz dynamometryczny na sto dwadzieścia niutonometrów.",
+     "ro": "Reglează cheia dinamometrică la o sută douăzeci de newton-metri."
+    }
+   },
+   {
+    "en": "The bearing is worn, and the mechanical seal is leaking.",
+    "tr": {
+     "ru": "Подшипник изношен, торцевое уплотнение течёт.",
+     "ua": "Підшипник зношений, торцеве ущільнення тече.",
+     "pl": "Łożysko zużyte, uszczelnienie mechaniczne przecieka.",
+     "ro": "Rulmentul e uzat, iar etanșarea mecanică curge."
+    }
+   },
+   {
+    "en": "What's the part number? — It's item twelve on drawing three.",
+    "tr": {
+     "ru": "Какой номер детали? — Позиция двенадцать на третьем чертеже.",
+     "ua": "Який номер деталі? — Позиція дванадцять на третьому кресленні.",
+     "pl": "Jaki jest numer części? — Pozycja dwanaście na rysunku trzecim.",
+     "ro": "Care e codul piesei? — Poziția doisprezece pe desenul trei."
+    }
+   },
+   {
+    "en": "We have two left. After this one, only one.",
+    "tr": {
+     "ru": "Осталось два. После этого — только один.",
+     "ua": "Залишилося два. Після цього — лише один.",
+     "pl": "Zostały dwa. Po tym tylko jeden.",
+     "ro": "Mai avem două. După asta, doar una."
+    },
+    "note": {
+     "en": "Tell the engineer when stock gets low, so it can be ordered in time.",
+     "ru": "Скажите механику, когда запас кончается, чтобы успели заказать.",
+     "ua": "Скажіть механіку, коли запас закінчується, щоб устигли замовити.",
+     "pl": "Powiedz mechanikowi, gdy zapas się kończy, żeby zdążyć zamówić.",
+     "ro": "Spune-i mecanicului când stocul scade, ca să se comande la timp."
+    }
+   },
+   {
+    "en": "Put your goggles on before you use the grinder.",
+    "tr": {
+     "ru": "Надень очки, прежде чем работать на точиле.",
+     "ua": "Надягни окуляри, перш ніж працювати на точилі.",
+     "pl": "Załóż okulary, zanim użyjesz szlifierki.",
+     "ro": "Pune-ți ochelarii înainte să folosești polizorul."
+    }
+   },
+   {
+    "en": "Take your gloves off at the drill.",
+    "tr": {
+     "ru": "У сверлильного станка сними перчатки.",
+     "ua": "Біля свердлильного верстата зніми рукавиці.",
+     "pl": "Przy wiertarce zdejmij rękawice.",
+     "ro": "La mașina de găurit scoate-ți mănușile."
+    },
+    "note": {
+     "en": "Gloves, sleeves, rings and long hair can be caught by a turning chuck.",
+     "ru": "Перчатки, рукава, кольца и длинные волосы может затянуть вращающийся патрон.",
+     "ua": "Рукавиці, рукави, каблучки й довге волосся може затягти патрон, що обертається.",
+     "pl": "Rękawice, rękawy, pierścionki i długie włosy mogą zostać wciągnięte przez obracający się uchwyt.",
+     "ro": "Mănușile, mânecile, inelele și părul lung pot fi prinse de mandrina care se rotește."
+    }
+   },
+   {
+    "en": "Clean the tools and put them back where they belong.",
+    "tr": {
+     "ru": "Почисти инструмент и положи на место.",
+     "ua": "Почисть інструмент і поклади на місце.",
+     "pl": "Wyczyść narzędzia i odłóż je na miejsce.",
+     "ro": "Curăță sculele și pune-le la locul lor."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Tools, measurements and spare parts",
+    "ru": "Инструмент, измерения и запчасти",
+    "ua": "Інструмент, вимірювання й запчастини",
+    "pl": "Narzędzia, pomiary i części zamienne",
+    "ro": "Scule, măsurători și piese de schimb"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Hand tools and their right use",
+      "ru": "Ручной инструмент и как им работать",
+      "ua": "Ручний інструмент і як ним працювати",
+      "pl": "Narzędzia ręczne i ich właściwe użycie",
+      "ro": "Sculele de mână și folosirea lor corectă"
+     },
+     "body": {
+      "en": "The names you will hear every day:\n• **spanners**: **ring**, **open-end** and combination; **sockets** with a ratchet handle; the **torque wrench**\n• **Allen keys**, flat and Phillips **screwdrivers**, **pliers**, chisels\n• **hammers**: an ordinary one, and a soft one (copper, brass or rubber) for shafts and machined parts\n\nUse the right size. An adjustable spanner, an open-end on a tight nut or a pipe slipped over the handle can round off the **nut** or slip — and hands get hurt. Most machinery on board is metric, but some is in inches; check before you force a tool on.",
+      "ru": "Названия, которые вы будете слышать каждый день:\n• **ключи**: **накидные**, **рожковые** и комбинированные; **торцевые головки** с трещоткой; **динамометрический ключ**\n• **шестигранники**, плоские и крестовые **отвёртки**, **плоскогубцы**, зубила\n• **молотки**: обычный и мягкий (медный, латунный или резиновый) — для валов и обработанных деталей\n\nБерите нужный размер. Разводной ключ, рожковый на тугой гайке или труба на рукоятке могут сбить **гайку** или сорваться — и пострадают руки. Большинство механизмов на судне метрические, но есть и дюймовые — проверьте, прежде чем натягивать ключ силой.",
+      "ua": "Назви, які ви чутимете щодня:\n• **ключі**: **накидні**, **ріжкові** й комбіновані; **торцеві головки** з тріскачкою; **динамометричний ключ**\n• **шестигранники**, пласкі й хрестові **викрутки**, **плоскогубці**, зубила\n• **молотки**: звичайний і м'який (мідний, латунний чи гумовий) — для валів і оброблених деталей\n\nБеріть потрібний розмір. Розвідний ключ, ріжковий на тугій гайці чи труба на руків'ї можуть збити **гайку** чи зірватися — і постраждають руки. Більшість механізмів на судні метричні, але є й дюймові — перевірте, перш ніж натягувати ключ силою.",
+      "pl": "Nazwy, które usłyszysz codziennie:\n• **klucze**: **oczkowe**, **płaskie** i płasko-oczkowe; **nasadki** z grzechotką; **klucz dynamometryczny**\n• **klucze imbusowe**, **śrubokręty** płaskie i krzyżowe, **szczypce**, przecinaki\n• **młotki**: zwykły i miękki (miedziany, mosiężny lub gumowy) — do wałów i obrobionych części\n\nUżywaj właściwego rozmiaru. Klucz nastawny, płaski na mocno dokręconej nakrętce albo rura na rączce mogą zaokrąglić **nakrętkę** lub się ześlizgnąć — a cierpią dłonie. Większość maszyn na statku jest metryczna, ale niektóre są calowe; sprawdź, zanim wciśniesz klucz na siłę.",
+      "ro": "Numele pe care le vei auzi zilnic:\n• **chei**: **inelare**, **deschise** și combinate; **tuburi** cu clichet; **cheia dinamometrică**\n• **chei imbus**, **șurubelnițe** drepte și cruce, **clești**, dălți\n• **ciocane**: unul obișnuit și unul moale (cupru, alamă sau cauciuc) pentru arbori și piese prelucrate\n\nFolosește mărimea potrivită. O cheie reglabilă, o cheie deschisă pe o piuliță strânsă sau o țeavă pusă pe mâner pot rotunji **piulița** sau aluneca — și se rănesc mâinile. Majoritatea mașinilor de la bord sunt metrice, dar unele sunt în țoli; verifică înainte să forțezi o cheie."
+     }
+    },
+    {
+     "h": {
+      "en": "Measuring and saying the figures",
+      "ru": "Измерения и как называть цифры",
+      "ua": "Вимірювання і як називати цифри",
+      "pl": "Pomiary i jak podawać liczby",
+      "ro": "Măsurătorile și cum spui cifrele"
+     },
+     "body": {
+      "en": "• a **feeler gauge** measures small gaps — a valve clearance, a bearing clearance\n• a **micrometer** measures a diameter to a hundredth of a millimetre\n• a **vernier calliper** measures lengths, inside and outside diameters and depths\n\nSay the figures the way engineers do: 34.98 — \"thirty-four point nine eight\"; 0.3 mm — \"zero point three millimetres\"; 0.05 — \"five hundredths\".\n\nCompare every reading with the maker's limits in the manual, and give it to the engineer: he or she records it in the maintenance system, where the next person will look for it.",
+      "ru": "• **щуп** измеряет малые зазоры — зазор в клапанах, в подшипнике\n• **микрометр** измеряет диаметр с точностью до сотой миллиметра\n• **штангенциркуль** измеряет длину, внутренние и наружные диаметры, глубину\n\nНазывайте цифры так, как это делают механики: 34,98 — «thirty-four point nine eight»; 0,3 мм — «zero point three millimetres»; 0,05 — «five hundredths».\n\nСравнивайте каждое показание с допусками изготовителя из инструкции и передавайте механику: он записывает его в систему ТО, где его будет искать следующий.",
+      "ua": "• **щуп** вимірює малі зазори — зазор у клапанах, у підшипнику\n• **мікрометр** вимірює діаметр із точністю до сотої міліметра\n• **штангенциркуль** вимірює довжину, внутрішні й зовнішні діаметри, глибину\n\nНазивайте цифри так, як це роблять механіки: 34,98 — «thirty-four point nine eight»; 0,3 мм — «zero point three millimetres»; 0,05 — «five hundredths».\n\nПорівнюйте кожен показник із допусками виробника з інструкції й передавайте механіку: він записує його в систему ТО, де його шукатиме наступний.",
+      "pl": "• **szczelinomierz** mierzy małe szczeliny — luz zaworowy, luz łożyska\n• **mikrometr** mierzy średnicę z dokładnością do setnej milimetra\n• **suwmiarka** mierzy długości, średnice wewnętrzne i zewnętrzne oraz głębokości\n\nPodawaj liczby tak jak mechanicy: 34,98 — „thirty-four point nine eight”; 0,3 mm — „zero point three millimetres”; 0,05 — „five hundredths”.\n\nPorównuj każdy odczyt z tolerancjami producenta z instrukcji i przekazuj go mechanikowi: wpisuje go do systemu konserwacji, gdzie następna osoba będzie go szukać.",
+      "ro": "• **spionul** măsoară jocuri mici — jocul la supape, jocul la lagăr\n• **micrometrul** măsoară un diametru la sutimea de milimetru\n• **șublerul** măsoară lungimi, diametre interioare și exterioare și adâncimi\n\nSpune cifrele cum le spun mecanicii: 34,98 — „thirty-four point nine eight”; 0,3 mm — „zero point three millimetres”; 0,05 — „five hundredths”.\n\nCompară fiecare citire cu limitele producătorului din manual și dă-i-o mecanicului: el o trece în sistemul de întreținere, unde o va căuta următorul."
+     },
+     "tip": {
+      "en": "English uses a point, not a comma: \"thirty-four point nine eight\". A comma in a figure confuses a foreign engineer.",
+      "ru": "В английском — точка, а не запятая: «thirty-four point nine eight». Запятая в числе собьёт иностранного механика.",
+      "ua": "В англійській — крапка, а не кома: «thirty-four point nine eight». Кома в числі зіб'є іноземного механіка.",
+      "pl": "W angielskim jest kropka, nie przecinek: „thirty-four point nine eight”. Przecinek w liczbie zmyli zagranicznego mechanika.",
+      "ro": "În engleză se folosește punctul, nu virgula: „thirty-four point nine eight”. O virgulă într-o cifră încurcă un mecanic străin."
+     }
+    },
+    {
+     "h": {
+      "en": "Tightening the right way",
+      "ru": "Как правильно затягивать",
+      "ua": "Як правильно затягувати",
+      "pl": "Jak prawidłowo dokręcać",
+      "ro": "Cum strângi corect"
+     },
+     "body": {
+      "en": "• take the tightening torque from the maker's manual, and set the **torque wrench** to it\n• clean and check the threads; fit a new **gasket** and **washers** where the manual asks\n• tighten flange **bolts** in a cross (star) pattern, in two or three stages, not one bolt fully and then the next\n• never lengthen a spanner with a pipe, and never use a torque wrench to undo a seized nut\n• the manual says which bolts and nuts must not be used twice — self-locking nuts often among them\n\nA flange tightened unevenly leaks, and a bolt tightened too far stretches and breaks later, often at sea.",
+      "ru": "• момент затяжки берите из инструкции изготовителя и выставляйте его на **динамометрическом ключе**\n• очистите и проверьте резьбу; ставьте новую **прокладку** и **шайбы**, где этого требует инструкция\n• **болты** фланца затягивайте крест-накрест (звездой), в два-три приёма, а не один до конца, потом следующий\n• никогда не удлиняйте ключ трубой и не откручивайте прикипевшую гайку динамометрическим ключом\n• инструкция говорит, какие болты и гайки нельзя ставить повторно, — часто среди них самоконтрящиеся гайки\n\nНеравномерно затянутый фланец течёт, а перетянутый болт вытягивается и рвётся потом — нередко в море.",
+      "ua": "• момент затягування беріть з інструкції виробника й виставляйте його на **динамометричному ключі**\n• очистьте й перевірте різьбу; ставте нову **прокладку** й **шайби**, де цього вимагає інструкція\n• **болти** фланця затягуйте навхрест (зіркою), у два-три прийоми, а не один до кінця, потім наступний\n• ніколи не подовжуйте ключ трубою й не відкручуйте прикипілу гайку динамометричним ключем\n• інструкція каже, які болти й гайки не можна ставити повторно, — часто серед них самоконтрувальні гайки\n\nНерівномірно затягнутий фланець тече, а перетягнутий болт витягується й рветься потім — нерідко в морі.",
+      "pl": "• moment dokręcania bierz z instrukcji producenta i ustaw go na **kluczu dynamometrycznym**\n• oczyść i sprawdź gwinty; zakładaj nową **uszczelkę** i **podkładki** tam, gdzie wymaga tego instrukcja\n• **śruby** kołnierza dokręcaj na krzyż (gwiazdę), w dwóch-trzech etapach, a nie jedną do końca, potem następną\n• nigdy nie przedłużaj klucza rurą i nie odkręcaj zapieczonej nakrętki kluczem dynamometrycznym\n• instrukcja mówi, których śrub i nakrętek nie wolno używać drugi raz — często są wśród nich nakrętki samohamowne\n\nKołnierz dokręcony nierówno przecieka, a śruba przeciągnięta wydłuża się i pęka później — często na morzu.",
+      "ro": "• momentul de strângere îl iei din manualul producătorului și îl reglezi pe **cheia dinamometrică**\n• curăță și verifică filetele; montează **garnitură** și **șaibe** noi unde cere manualul\n• **șuruburile** flanșei se strâng în cruce (stea), în două-trei etape, nu unul complet și apoi următorul\n• nu lungi niciodată o cheie cu o țeavă și nu desface o piuliță gripată cu cheia dinamometrică\n• manualul spune ce șuruburi și piulițe nu se refolosesc — adesea printre ele piulițele autoblocante\n\nO flanșă strânsă inegal curge, iar un șurub strâns prea tare se alungește și se rupe mai târziu — adesea pe mare."
+     }
+    },
+    {
+     "h": {
+      "en": "Workshop machines: grinder, drill, lathe",
+      "ru": "Станки в мастерской: точило, сверлильный, токарный",
+      "ua": "Верстати в майстерні: точило, свердлильний, токарний",
+      "pl": "Maszyny w warsztacie: szlifierka, wiertarka, tokarka",
+      "ro": "Mașinile din atelier: polizor, mașină de găurit, strung"
+     },
+     "body": {
+      "en": "• **grinder**: the guard and the tool rest in place, the wheel rated for the machine's speed and not cracked; goggles or a face shield; stand to the side when you switch it on\n• drill and lathe: no gloves, loose sleeves, rings or loose long hair near the turning chuck; take the chuck key out before you start; hold the work in a **vice** or clamp, never by hand\n• portable electric tools: check the cable and plug before use\n• a damaged tool is reported and taken out of use, not \"used carefully\"\n\nHot work — welding, cutting, grinding outside the workshop — needs its own permit. That is a separate lesson.",
+      "ru": "• **точило**: кожух и подручник на месте, круг рассчитан на обороты станка и без трещин; очки или щиток; при включении стойте сбоку\n• сверлильный и токарный станок: никаких перчаток, свободных рукавов, колец и распущенных длинных волос у вращающегося патрона; ключ из патрона вынуть до пуска; деталь держит **тиски** или прижим, никогда не рука\n• переносной электроинструмент: перед работой проверьте кабель и вилку\n• о повреждённом инструменте докладывают и выводят его из работы, а не «работают аккуратно»\n\nОгневые работы — сварка, резка, шлифовка вне мастерской — требуют отдельного допуска. Это отдельный урок.",
+      "ua": "• **точило**: кожух і підручник на місці, круг розрахований на оберти верстата й без тріщин; окуляри чи щиток; під час увімкнення стійте збоку\n• свердлильний і токарний верстат: жодних рукавиць, вільних рукавів, каблучок і розпущеного довгого волосся біля патрона, що обертається; ключ із патрона вийняти до пуску; деталь тримають **лещата** чи притиск, ніколи не рука\n• переносний електроінструмент: перед роботою перевірте кабель і вилку\n• про пошкоджений інструмент доповідають і виводять його з роботи, а не «працюють обережно»\n\nВогневі роботи — зварювання, різання, шліфування поза майстернею — потребують окремого допуску. Це окремий урок.",
+      "pl": "• **szlifierka**: osłona i podpórka na miejscu, tarcza dopasowana do obrotów maszyny i bez pęknięć; okulary lub przyłbica; przy włączaniu stój z boku\n• wiertarka i tokarka: żadnych rękawic, luźnych rękawów, pierścionków ani rozpuszczonych długich włosów przy obracającym się uchwycie; klucz z uchwytu wyjmij przed uruchomieniem; detal trzyma **imadło** lub docisk, nigdy ręka\n• przenośne elektronarzędzia: przed pracą sprawdź kabel i wtyczkę\n• uszkodzone narzędzie zgłasza się i wycofuje z użycia, a nie „używa ostrożnie”\n\nPrace gorące — spawanie, cięcie, szlifowanie poza warsztatem — wymagają osobnego zezwolenia. To osobna lekcja.",
+      "ro": "• **polizor**: apărătoarea și suportul de sprijin la locul lor, discul adecvat turației mașinii și nefisurat; ochelari sau vizieră; stai lateral când îl pornești\n• mașina de găurit și strungul: fără mănuși, mâneci largi, inele sau păr lung desfăcut lângă mandrina care se rotește; scoate cheia din mandrină înainte de pornire; piesa e ținută în **menghină** sau cu o clemă, niciodată cu mâna\n• sculele electrice portabile: verifică cablul și ștecherul înainte de folosire\n• o sculă deteriorată se raportează și se scoate din uz, nu se „folosește cu grijă”\n\nLucrul la cald — sudură, tăiere, polizare în afara atelierului — cere un permis separat. Asta e altă lecție."
+     }
+    },
+    {
+     "h": {
+      "en": "Before you open a machine",
+      "ru": "Прежде чем вскрывать механизм",
+      "ua": "Перш ніж розкривати механізм",
+      "pl": "Zanim otworzysz maszynę",
+      "ro": "Înainte să deschizi o mașină"
+     },
+     "body": {
+      "en": "The engineer decides the job; you check that it is safe to start:\n• the machine is stopped and **isolated**: the breaker locked off and tagged, so nobody can start it\n• suction and discharge valves are shut and tagged; the casing is drained and the pressure is zero\n• hot parts have cooled; oil and water are caught in a tray, not on the floor plates\n• you have the manual, the drawing and the **spare parts** before you take anything apart\n\nUnder the ISM Code the company sets the procedures for such work, and the ship follows its own permit and lock-out rules. When you finish, the engineer removes the locks and tags — not you, unless that is your ship's procedure.",
+      "ru": "Работу определяет механик; вы проверяете, что начинать безопасно:\n• механизм остановлен и **выведен**: автомат заблокирован и с табличкой, чтобы никто не запустил\n• приёмный и нагнетательный клапаны закрыты и с табличками; корпус осушен, давление ноль\n• горячие части остыли; масло и воду собирают в поддон, а не на плиты настила\n• инструкция, чертёж и **запчасти** у вас до того, как что-то разбирать\n\nПо Кодексу МУБ компания устанавливает процедуры таких работ, а судно следует своим правилам допуска и блокировки. Когда закончили, замки и таблички снимает механик — не вы, если только так не предусмотрено на вашем судне.",
+      "ua": "Роботу визначає механік; ви перевіряєте, що починати безпечно:\n• механізм зупинено й **виведено**: автомат заблоковано й з табличкою, щоб ніхто не запустив\n• приймальний і нагнітальний клапани закриті й з табличками; корпус осушений, тиск нуль\n• гарячі частини охололи; оливу й воду збирають у піддон, а не на плити настилу\n• інструкція, креслення й **запчастини** у вас до того, як щось розбирати\n\nЗа Кодексом МУБ компанія встановлює процедури таких робіт, а судно дотримується своїх правил допуску й блокування. Коли закінчили, замки й таблички знімає механік — не ви, якщо тільки так не передбачено на вашому судні.",
+      "pl": "Pracę zleca mechanik; ty sprawdzasz, czy można bezpiecznie zacząć:\n• maszyna jest zatrzymana i **odłączona**: wyłącznik zablokowany i oznakowany, żeby nikt jej nie uruchomił\n• zawory ssawny i tłoczny zamknięte i oznakowane; korpus opróżniony, ciśnienie zero\n• gorące części ostygły; olej i woda spływają do tacy, nie na płyty podłogi\n• masz instrukcję, rysunek i **części zamienne**, zanim cokolwiek rozbierzesz\n\nZgodnie z Kodeksem ISM procedury takich prac ustala armator, a statek stosuje własne zasady zezwoleń i blokad. Po zakończeniu kłódki i zawieszki zdejmuje mechanik — nie ty, chyba że tak stanowi procedura twojego statku.",
+      "ro": "Lucrarea o decide mecanicul; tu verifici că se poate începe în siguranță:\n• mașina e oprită și **izolată**: întrerupătorul blocat și etichetat, ca nimeni să n-o pornească\n• valvele de aspirație și refulare sunt închise și etichetate; carcasa e golită și presiunea zero\n• piesele fierbinți s-au răcit; uleiul și apa se strâng într-o tavă, nu pe paiolul\n• ai manualul, desenul și **piesele de schimb** înainte să desfaci ceva\n\nDupă Codul ISM, compania stabilește procedurile pentru astfel de lucrări, iar nava își urmează regulile de permis și blocare. La final, încuietorile și etichetele le scoate mecanicul — nu tu, decât dacă așa e procedura navei tale."
+     }
+    },
+    {
+     "h": {
+      "en": "Spare parts: finding, using, ordering",
+      "ru": "Запчасти: найти, поставить, заказать",
+      "ua": "Запчастини: знайти, поставити, замовити",
+      "pl": "Części zamienne: znaleźć, założyć, zamówić",
+      "ro": "Piesele de schimb: găsire, folosire, comandă"
+     },
+     "body": {
+      "en": "• a part is identified from the maker's manual: the machine's type and serial number, the **drawing** and the item number on it — \"item twelve on drawing three\"\n• the **store** is organised by location (shelf, box), and the planned maintenance system shows how many are on board and where\n• when you take a part, tell the engineer, so the stock in the system stays true\n• many companies set a minimum stock for critical equipment; when it is reached, the part is ordered — ships often wait weeks for spares\n• old parts are labelled and kept until the engineer decides: some are sent back to the maker or inspected\n\nA wrong part found on the shelf at sea is no part at all. Check the number before you start, not after you have opened the pump.",
+      "ru": "• деталь определяют по инструкции изготовителя: тип и заводской номер механизма, **чертёж** и номер позиции на нём — «позиция двенадцать на третьем чертеже»\n• **кладовая** устроена по местам (полка, ящик), а система ТО показывает, сколько деталей на борту и где они\n• взяли деталь — скажите механику, чтобы остаток в системе был верным\n• многие компании задают минимальный запас для ответственного оборудования; когда он достигнут, деталь заказывают — запчасти на судно часто идут неделями\n• старые детали маркируют и хранят, пока не решит механик: некоторые отправляют изготовителю или на проверку\n\nНе та деталь на полке в море — это всё равно что никакой. Проверьте номер до начала работы, а не после того, как вскрыли насос.",
+      "ua": "• деталь визначають за інструкцією виробника: тип і заводський номер механізму, **креслення** й номер позиції на ньому — «позиція дванадцять на третьому кресленні»\n• **комора** влаштована за місцями (полиця, ящик), а система ТО показує, скільки деталей на борту і де вони\n• узяли деталь — скажіть механіку, щоб залишок у системі був правильним\n• багато компаній задають мінімальний запас для відповідального обладнання; коли його досягнуто, деталь замовляють — запчастини на судно часто йдуть тижнями\n• старі деталі маркують і зберігають, доки не вирішить механік: деякі відправляють виробнику чи на перевірку\n\nНе та деталь на полиці в морі — однаково що жодної. Перевірте номер до початку роботи, а не після того, як розкрили насос.",
+      "pl": "• część identyfikuje się z instrukcji producenta: typ i numer seryjny maszyny, **rysunek** i numer pozycji na nim — „pozycja dwanaście na rysunku trzecim”\n• **magazyn** jest uporządkowany według miejsc (półka, skrzynka), a system planowej konserwacji pokazuje, ile sztuk jest na statku i gdzie\n• gdy bierzesz część, powiedz mechanikowi, żeby stan w systemie się zgadzał\n• wiele firm ustala minimalny zapas dla urządzeń krytycznych; gdy zostanie osiągnięty, część się zamawia — na statek części idą często tygodniami\n• stare części oznacza się i przechowuje, aż zdecyduje mechanik: niektóre odsyła się producentowi lub do badania\n\nZła część na półce w morzu to żadna część. Sprawdź numer przed rozpoczęciem pracy, a nie po otwarciu pompy.",
+      "ro": "• o piesă se identifică din manualul producătorului: tipul și seria mașinii, **desenul** și numărul poziției de pe el — „poziția doisprezece pe desenul trei”\n• **magazia** e organizată pe locuri (raft, cutie), iar sistemul de întreținere planificată arată câte sunt la bord și unde\n• când iei o piesă, spune-i mecanicului, ca stocul din sistem să rămână corect\n• multe companii fixează un stoc minim pentru echipamentul critic; când e atins, piesa se comandă — piesele ajung la navă adesea în săptămâni\n• piesele vechi se etichetează și se păstrează până decide mecanicul: unele se trimit producătorului sau la inspecție\n\nO piesă greșită pe raft în larg e ca și cum n-ai avea nicio piesă. Verifică numărul înainte să începi, nu după ce ai deschis pompa."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "Overhauling the fresh water pump",
+    "ru": "Переборка пресноводного насоса",
+    "ua": "Перебирання прісноводного насоса",
+    "pl": "Remont pompy wody słodkiej",
+    "ro": "Revizia pompei de apă dulce"
+   },
+   "scene": {
+    "en": "In the engine room the Second Engineer and the Fitter open a pump: isolation, the right spanner, a worn bearing, a micrometer reading and the torque for the bolts.",
+    "ru": "В машине второй механик и фиттер вскрывают насос: вывод из работы, нужный ключ, изношенный подшипник, показание микрометра и момент затяжки болтов.",
+    "ua": "У машині другий механік і фітер розкривають насос: виведення з роботи, потрібний ключ, зношений підшипник, показник мікрометра й момент затягування болтів.",
+    "pl": "W maszynowni Second Engineer i Fitter otwierają pompę: odłączenie, właściwy klucz, zużyte łożysko, odczyt mikrometru i moment dokręcania śrub.",
+    "ro": "În compartimentul mașini, Second Engineer și Fitter-ul deschid o pompă: izolarea, cheia potrivită, un rulment uzat, o citire la micrometru și momentul de strângere."
+   },
+   "lines": [
+    {
+     "speaker": "Second Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Fitter, we're overhauling the fresh water pump this morning. Is it isolated?"
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Yes, Second. The breaker is locked off and tagged, both valves are shut, and the pressure is zero."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Good. Could you pass me the twenty-four millimetre ring spanner?"
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Here you are."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Hmm, this one is too small. These nuts are twenty-seven. I need one size bigger."
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Twenty-seven, here. And a soft hammer, for the coupling?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Yes, the copper one. Now look at this. The bearing is worn, and the mechanical seal is leaking."
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Shall I measure the shaft?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Please. Use the micrometer where the bearing sits."
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Thirty-four point nine eight millimetres."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "The minimum is thirty-four point nine five, so the shaft is OK. We'll change the bearing and the seal, and fit a new gasket."
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "And the torque for the cover bolts?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "One hundred and twenty newton metres. Tighten them in a cross pattern, in two stages."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Фиттер, сегодня утром перебираем пресноводный насос. Он выведен?",
+     "ua": "Фітере, сьогодні вранці перебираємо прісноводний насос. Його виведено?",
+     "pl": "Fitter, dziś rano remontujemy pompę wody słodkiej. Jest odłączona?",
+     "ro": "Fitter, azi-dimineață revizuim pompa de apă dulce. E izolată?"
+    },
+    {
+     "ru": "Да, Second. Автомат заблокирован и с табличкой, оба клапана закрыты, давление ноль.",
+     "ua": "Так, Second. Автомат заблоковано й з табличкою, обидва клапани закриті, тиск нуль.",
+     "pl": "Tak, Second. Wyłącznik zablokowany i oznakowany, oba zawory zamknięte, ciśnienie zero.",
+     "ro": "Da, Second. Întrerupătorul e blocat și etichetat, ambele valve închise, presiunea zero."
+    },
+    {
+     "ru": "Хорошо. Подай, пожалуйста, накидной ключ на двадцать четыре.",
+     "ua": "Добре. Подай, будь ласка, накидний ключ на двадцять чотири.",
+     "pl": "Dobrze. Możesz podać mi klucz oczkowy dwadzieścia cztery?",
+     "ro": "Bine. Îmi dai, te rog, cheia inelară de douăzeci și patru?"
+    },
+    {
+     "ru": "Вот, держи.",
+     "ua": "Ось, тримай.",
+     "pl": "Proszę.",
+     "ro": "Poftim."
+    },
+    {
+     "ru": "Хм, этот маленький. Гайки тут на двадцать семь. Нужен на размер больше.",
+     "ua": "Хм, цей замалий. Гайки тут на двадцять сім. Потрібен на розмір більший.",
+     "pl": "Hmm, ten jest za mały. Te nakrętki to dwadzieścia siedem. Potrzebuję o rozmiar większy.",
+     "ro": "Hm, asta e prea mică. Piulițele sunt de douăzeci și șapte. Îmi trebuie una mai mare."
+    },
+    {
+     "ru": "На двадцать семь — держи. И мягкий молоток для муфты?",
+     "ua": "На двадцять сім — тримай. І м'який молоток для муфти?",
+     "pl": "Dwadzieścia siedem, proszę. I miękki młotek do sprzęgła?",
+     "ro": "De douăzeci și șapte, poftim. Și un ciocan moale pentru cuplaj?"
+    },
+    {
+     "ru": "Да, медный. Теперь посмотри. Подшипник изношен, торцевое уплотнение течёт.",
+     "ua": "Так, мідний. Тепер подивись. Підшипник зношений, торцеве ущільнення тече.",
+     "pl": "Tak, miedziany. Teraz zobacz. Łożysko zużyte, uszczelnienie mechaniczne przecieka.",
+     "ro": "Da, cel de cupru. Acum uită-te. Rulmentul e uzat, iar etanșarea mecanică curge."
+    },
+    {
+     "ru": "Измерить вал?",
+     "ua": "Виміряти вал?",
+     "pl": "Zmierzyć wał?",
+     "ro": "Să măsor arborele?"
+    },
+    {
+     "ru": "Да. Микрометром, в месте посадки подшипника.",
+     "ua": "Так. Мікрометром, у місці посадки підшипника.",
+     "pl": "Tak. Mikrometrem, w miejscu osadzenia łożyska.",
+     "ro": "Da. Cu micrometrul, unde stă rulmentul."
+    },
+    {
+     "ru": "Тридцать четыре и девяносто восемь сотых миллиметра.",
+     "ua": "Тридцять чотири і дев'яносто вісім сотих міліметра.",
+     "pl": "Trzydzieści cztery i dziewięćdziesiąt osiem setnych milimetra.",
+     "ro": "Treizeci și patru virgulă nouăzeci și opt de milimetri."
+    },
+    {
+     "ru": "Минимум — тридцать четыре и девяносто пять сотых, значит, вал в норме. Меняем подшипник и уплотнение и ставим новую прокладку.",
+     "ua": "Мінімум — тридцять чотири і дев'яносто п'ять сотих, отже, вал у нормі. Міняємо підшипник і ущільнення й ставимо нову прокладку.",
+     "pl": "Minimum to trzydzieści cztery i dziewięćdziesiąt pięć setnych, więc wał jest dobry. Wymieniamy łożysko i uszczelnienie i zakładamy nową uszczelkę.",
+     "ro": "Minimul e treizeci și patru virgulă nouăzeci și cinci, deci arborele e bun. Schimbăm rulmentul și etanșarea și punem o garnitură nouă."
+    },
+    {
+     "ru": "А момент для болтов крышки?",
+     "ua": "А момент для болтів кришки?",
+     "pl": "A moment dla śrub pokrywy?",
+     "ro": "Și momentul pentru șuruburile capacului?"
+    },
+    {
+     "ru": "Сто двадцать ньютон-метров. Затягивай крест-накрест, в два приёма.",
+     "ua": "Сто двадцять ньютон-метрів. Затягуй навхрест, у два прийоми.",
+     "pl": "Sto dwadzieścia niutonometrów. Dokręcaj na krzyż, w dwóch etapach.",
+     "ro": "O sută douăzeci de newton-metri. Strânge-le în cruce, în două etape."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How is the pump isolated?",
+     "options": [
+      "The pump is still running",
+      "Nobody checked",
+      "Only the valves are shut",
+      "Breaker locked off and tagged, valves shut, pressure zero"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"The breaker is locked off and tagged, both valves are shut, and the pressure is zero.\"",
+      "ru": "Автомат заблокирован, клапаны закрыты, давление ноль.",
+      "ua": "Автомат заблоковано, клапани закриті, тиск нуль.",
+      "pl": "Wyłącznik zablokowany, zawory zamknięte, ciśnienie zero.",
+      "ro": "Întrerupătorul blocat, valvele închise, presiunea zero."
+     }
+    },
+    {
+     "q": "Why is the 24 mm spanner no good?",
+     "options": [
+      "It is an open-end spanner",
+      "The nuts are 27 mm",
+      "It is broken",
+      "The nuts are 22 mm"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"These nuts are twenty-seven. I need one size bigger.\"",
+      "ru": "«These nuts are twenty-seven» — гайки на 27.",
+      "ua": "«These nuts are twenty-seven» — гайки на 27.",
+      "pl": "„These nuts are twenty-seven” — nakrętki 27.",
+      "ro": "„These nuts are twenty-seven” — piulițele sunt de 27."
+     }
+    },
+    {
+     "q": "Which hammer will they use on the coupling?",
+     "options": [
+      "A soft copper hammer",
+      "A rubber mallet only",
+      "A big steel hammer",
+      "No hammer"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Yes, the copper one\" — a soft hammer doesn't damage machined parts.",
+      "ru": "«The copper one» — мягкий молоток не портит обработанные детали.",
+      "ua": "«The copper one» — м'який молоток не псує оброблені деталі.",
+      "pl": "„The copper one” — miękki młotek nie niszczy obrobionych części.",
+      "ro": "„The copper one” — ciocanul moale nu strică piesele prelucrate."
+     }
+    },
+    {
+     "q": "What is wrong with the pump?",
+     "options": [
+      "The impeller is missing",
+      "The bearing is worn and the mechanical seal leaks",
+      "The motor is burnt",
+      "The shaft is broken"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"The bearing is worn, and the mechanical seal is leaking.\"",
+      "ru": "Подшипник изношен, уплотнение течёт.",
+      "ua": "Підшипник зношений, ущільнення тече.",
+      "pl": "Łożysko zużyte, uszczelnienie przecieka.",
+      "ro": "Rulmentul uzat, etanșarea curge."
+     }
+    },
+    {
+     "q": "What does the micrometer read, and is the shaft OK?",
+     "options": [
+      "43.98 mm — OK",
+      "34.98 mm — OK, the minimum is 34.95",
+      "34.89 mm — too small",
+      "34.95 mm — too small"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "34.98 is above the 34.95 minimum.",
+      "ru": "34,98 больше минимума 34,95.",
+      "ua": "34,98 більше за мінімум 34,95.",
+      "pl": "34,98 to więcej niż minimum 34,95.",
+      "ro": "34,98 e peste minimul de 34,95."
+     }
+    },
+    {
+     "q": "How must the cover bolts be tightened?",
+     "options": [
+      "To 120 Nm, in a cross pattern, in two stages",
+      "By hand only",
+      "To 210 Nm, one by one",
+      "As tight as possible"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"One hundred and twenty newton metres… in a cross pattern, in two stages.\"",
+      "ru": "120 Н·м, крест-накрест, в два приёма.",
+      "ua": "120 Н·м, навхрест, у два прийоми.",
+      "pl": "120 Nm, na krzyż, w dwóch etapach.",
+      "ro": "120 Nm, în cruce, în două etape."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "In the spare-parts store",
+    "ru": "В кладовой запчастей",
+    "ua": "У коморі запчастин",
+    "pl": "W magazynie części",
+    "ro": "În magazia de piese"
+   },
+   "scene": {
+    "en": "The Fitter and the Motorman find a seal and a bearing by drawing and number, notice the stock is low, and get ready to use the grinder safely.",
+    "ru": "Фиттер и моторист находят уплотнение и подшипник по чертежу и номеру, замечают, что запас кончается, и готовятся безопасно работать на точиле.",
+    "ua": "Фітер і моторист знаходять ущільнення й підшипник за кресленням і номером, помічають, що запас закінчується, і готуються безпечно працювати на точилі.",
+    "pl": "Fitter i Motorman znajdują uszczelnienie i łożysko po rysunku i numerze, zauważają, że zapas się kończy, i przygotowują się do bezpiecznej pracy przy szlifierce.",
+    "ro": "Fitter-ul și Motorman-ul găsesc o etanșare și un rulment după desen și număr, observă că stocul e mic și se pregătesc să lucreze sigur la polizor."
+   },
+   "lines": [
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Motorman, can you help me find a mechanical seal for the fresh water pump?"
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Sure. What's the part number?"
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "It's item twelve on drawing three in the maker's manual. The store list says shelf B four."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Shelf B four... Here. We have two left. After this one, only one."
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Then tell the Second, please, so he can order more. Spares take weeks to reach the ship."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "indian",
+     "gender": "male",
+     "text": "I will. And the bearing? Number six three zero eight?"
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Yes, six three zero eight. Check the number on the box before we open it."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Six three zero eight, correct. I also need to grind the edge of this plate."
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "OK, but put your goggles on before you use the grinder, and check that the guard and the tool rest are in place."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Goggles on. Guard and rest are OK."
+    },
+    {
+     "speaker": "Fitter",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "And take that ring off. Stand to the side when you switch it on."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Ring off. Thanks, Fitter. I'll clean the tools and put them back after."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Моторист, поможешь найти торцевое уплотнение для пресноводного насоса?",
+     "ua": "Мотористе, допоможеш знайти торцеве ущільнення для прісноводного насоса?",
+     "pl": "Motorman, pomożesz mi znaleźć uszczelnienie mechaniczne do pompy wody słodkiej?",
+     "ro": "Motorman, mă ajuți să găsesc o etanșare mecanică pentru pompa de apă dulce?"
+    },
+    {
+     "ru": "Конечно. Какой номер детали?",
+     "ua": "Звісно. Який номер деталі?",
+     "pl": "Jasne. Jaki numer części?",
+     "ro": "Sigur. Care e codul piesei?"
+    },
+    {
+     "ru": "Позиция двенадцать на третьем чертеже в инструкции изготовителя. По списку кладовой — полка B4.",
+     "ua": "Позиція дванадцять на третьому кресленні в інструкції виробника. За списком комори — полиця B4.",
+     "pl": "Pozycja dwanaście na rysunku trzecim w instrukcji producenta. Według listy magazynu — półka B4.",
+     "ro": "Poziția doisprezece pe desenul trei din manualul producătorului. Lista magaziei spune raftul B4."
+    },
+    {
+     "ru": "Полка B4... Вот. Осталось два. После этого — только один.",
+     "ua": "Полиця B4... Ось. Залишилося два. Після цього — лише один.",
+     "pl": "Półka B4... Jest. Zostały dwa. Po tym tylko jeden.",
+     "ro": "Raftul B4... Uite. Mai avem două. După asta, doar una."
+    },
+    {
+     "ru": "Тогда скажи, пожалуйста, второму механику, чтобы заказал ещё. Запчасти идут на судно неделями.",
+     "ua": "Тоді скажи, будь ласка, другому механіку, щоб замовив ще. Запчастини йдуть на судно тижнями.",
+     "pl": "To powiedz proszę Second, żeby zamówił więcej. Części idą na statek tygodniami.",
+     "ro": "Atunci spune-i, te rog, lui Second să mai comande. Piesele ajung la navă în săptămâni."
+    },
+    {
+     "ru": "Скажу. А подшипник? Номер шесть-три-ноль-восемь?",
+     "ua": "Скажу. А підшипник? Номер шість-три-нуль-вісім?",
+     "pl": "Powiem. A łożysko? Numer sześć trzy zero osiem?",
+     "ro": "Îi spun. Și rulmentul? Numărul șase trei zero opt?"
+    },
+    {
+     "ru": "Да, шесть-три-ноль-восемь. Сверь номер на коробке до того, как откроем.",
+     "ua": "Так, шість-три-нуль-вісім. Звір номер на коробці до того, як відкриємо.",
+     "pl": "Tak, sześć trzy zero osiem. Sprawdź numer na pudełku, zanim je otworzymy.",
+     "ro": "Da, șase trei zero opt. Verifică numărul pe cutie înainte s-o deschidem."
+    },
+    {
+     "ru": "Шесть-три-ноль-восемь, верно. Мне ещё надо снять фаску на этой пластине на точиле.",
+     "ua": "Шість-три-нуль-вісім, правильно. Мені ще треба зняти фаску на цій пластині на точилі.",
+     "pl": "Sześć trzy zero osiem, zgadza się. Muszę jeszcze zeszlifować krawędź tej płytki.",
+     "ro": "Șase trei zero opt, corect. Mai trebuie să polizez marginea plăcii ăsteia."
+    },
+    {
+     "ru": "Ладно, но надень очки, прежде чем работать на точиле, и проверь, что кожух и подручник на месте.",
+     "ua": "Гаразд, але надягни окуляри, перш ніж працювати на точилі, і перевір, що кожух і підручник на місці.",
+     "pl": "Dobra, ale załóż okulary, zanim użyjesz szlifierki, i sprawdź, czy osłona i podpórka są na miejscu.",
+     "ro": "Bine, dar pune-ți ochelarii înainte să folosești polizorul și verifică dacă apărătoarea și suportul sunt la locul lor."
+    },
+    {
+     "ru": "Очки надел. Кожух и подручник в порядке.",
+     "ua": "Окуляри надягнув. Кожух і підручник у порядку.",
+     "pl": "Okulary założone. Osłona i podpórka w porządku.",
+     "ro": "Ochelarii puși. Apărătoarea și suportul sunt în regulă."
+    },
+    {
+     "ru": "И сними кольцо. При включении стой сбоку.",
+     "ua": "І зніми каблучку. Під час увімкнення стій збоку.",
+     "pl": "I zdejmij pierścionek. Przy włączaniu stój z boku.",
+     "ro": "Și scoate-ți inelul. Stai lateral când îl pornești."
+    },
+    {
+     "ru": "Кольцо снял. Спасибо, фиттер. Потом почищу инструмент и положу на место.",
+     "ua": "Каблучку зняв. Дякую, фітере. Потім почищу інструмент і покладу на місце.",
+     "pl": "Pierścionek zdjęty. Dzięki, Fitter. Potem wyczyszczę narzędzia i odłożę je na miejsce.",
+     "ro": "Inelul scos. Mulțumesc, Fitter. După aceea curăț sculele și le pun la loc."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the mechanical seal in the manual?",
+     "options": [
+      "Item 12 on drawing 3",
+      "Shelf B4 on drawing 12",
+      "Item 3 on drawing 12",
+      "Page 6308"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Item twelve on drawing three.\"",
+      "ru": "«Item twelve on drawing three» — позиция 12, чертёж 3.",
+      "ua": "«Item twelve on drawing three» — позиція 12, креслення 3.",
+      "pl": "„Item twelve on drawing three” — pozycja 12, rysunek 3.",
+      "ro": "„Item twelve on drawing three” — poziția 12, desenul 3."
+     }
+    },
+    {
+     "q": "Where is it in the store?",
+     "options": [
+      "Box 12",
+      "Shelf B3",
+      "Shelf D4",
+      "Shelf B4"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"The store list says shelf B four.\"",
+      "ru": "«Shelf B four» — полка B4.",
+      "ua": "«Shelf B four» — полиця B4.",
+      "pl": "„Shelf B four” — półka B4.",
+      "ro": "„Shelf B four” — raftul B4."
+     }
+    },
+    {
+     "q": "How many seals will be left after this job?",
+     "options": [
+      "One",
+      "None",
+      "Three",
+      "Two"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"We have two left. After this one, only one.\"",
+      "ru": "Осталось два, после этого — один.",
+      "ua": "Залишилося два, після цього — один.",
+      "pl": "Zostały dwa, po tym jeden.",
+      "ro": "Mai sunt două, după asta una."
+     }
+    },
+    {
+     "q": "Why must the Second Engineer be told?",
+     "options": [
+      "Because he likes reports",
+      "So he can order more — spares take weeks",
+      "He wants the old seal",
+      "To change the drawing"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"So he can order more. Spares take weeks to reach the ship.\"",
+      "ru": "Чтобы заказал: запчасти идут неделями.",
+      "ua": "Щоб замовив: запчастини йдуть тижнями.",
+      "pl": "Żeby zamówił: części idą tygodniami.",
+      "ro": "Ca să comande: piesele vin în săptămâni."
+     }
+    },
+    {
+     "q": "What is the bearing number?",
+     "options": [
+      "3608",
+      "6803",
+      "6308",
+      "6380"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Six three zero eight.\"",
+      "ru": "«Six three zero eight» — 6308.",
+      "ua": "«Six three zero eight» — 6308.",
+      "pl": "„Six three zero eight” — 6308.",
+      "ro": "„Six three zero eight” — 6308."
+     }
+    },
+    {
+     "q": "What must the Motorman do before using the grinder?",
+     "options": [
+      "Remove the guard",
+      "Nothing special",
+      "Goggles on, check guard and rest, take off the ring, stand to the side",
+      "Put gloves on and stand in front"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "Goggles, guard and tool rest, no ring, stand to the side.",
+      "ru": "Очки, кожух и подручник, без кольца, стоять сбоку.",
+      "ua": "Окуляри, кожух і підручник, без каблучки, стояти збоку.",
+      "pl": "Okulary, osłona i podpórka, bez pierścionka, stać z boku.",
+      "ro": "Ochelari, apărătoare și suport, fără inel, lateral."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Asking for things: Pass me, Can you, Could you, Would you mind",
+    "ru": "Просьбы: Pass me, Can you, Could you, Would you mind",
+    "ua": "Прохання: Pass me, Can you, Could you, Would you mind",
+    "pl": "Prośby: Pass me, Can you, Could you, Would you mind",
+    "ro": "Cereri: Pass me, Can you, Could you, Would you mind"
+   },
+   "body": {
+    "en": "In the workshop you ask for things all day. From most direct to most polite:\n• **Pass me** the hammer. / **Hold** this. — fine between workmates, with a tone that is friendly\n• **Can you** bring the torque wrench? — normal\n• **Could you** pass me the ring spanner? — polite, always safe\n• **Would you mind** hold**ing** this for a moment? — very polite; after *mind* the verb takes **-ing**\n\nAnswers: **Here you are.** / **Sure.** / **Just a moment.**\nAsking what is needed: **Which size?** **Which one?** **Shall I** measure the shaft?\n\n\"Please\" at the end makes any of them softer.",
+    "ru": "В мастерской вы весь день что-то просите. От самой прямой формы к самой вежливой:\n• **Pass me** the hammer. / **Hold** this. — подай молоток / подержи; нормально между своими, если тон дружелюбный\n• **Can you** bring the torque wrench? — можешь принести? — обычная просьба\n• **Could you** pass me the ring spanner? — не мог бы ты подать? — вежливо, подходит всегда\n• **Would you mind** hold**ing** this for a moment? — не мог бы ты подержать? — очень вежливо; после *mind* глагол с **-ing**\n\nОтветы: **Here you are.** — Вот, держи. / **Sure.** — Конечно. / **Just a moment.** — Секунду.\nУточнить: **Which size?** — Какой размер? **Which one?** — Какой именно? **Shall I** measure the shaft? — Мне измерить вал?\n\n«Please» в конце смягчает любую из них.",
+    "ua": "У майстерні ви весь день щось просите. Від найпрямішої форми до найввічливішої:\n• **Pass me** the hammer. / **Hold** this. — подай молоток / потримай; нормально між своїми, якщо тон дружній\n• **Can you** bring the torque wrench? — можеш принести? — звичайне прохання\n• **Could you** pass me the ring spanner? — чи не міг би ти подати? — ввічливо, підходить завжди\n• **Would you mind** hold**ing** this for a moment? — чи не міг би ти потримати? — дуже ввічливо; після *mind* дієслово з **-ing**\n\nВідповіді: **Here you are.** — Ось, тримай. / **Sure.** — Звісно. / **Just a moment.** — Секунду.\nУточнити: **Which size?** — Який розмір? **Which one?** — Який саме? **Shall I** measure the shaft? — Мені виміряти вал?\n\n«Please» наприкінці пом'якшує будь-яку з них.",
+    "pl": "W warsztacie cały dzień o coś prosisz. Od najbardziej bezpośredniej formy do najgrzeczniejszej:\n• **Pass me** the hammer. / **Hold** this. — podaj młotek / potrzymaj; w porządku między kolegami, jeśli ton jest przyjazny\n• **Can you** bring the torque wrench? — możesz przynieść? — zwykła prośba\n• **Could you** pass me the ring spanner? — czy mógłbyś podać? — grzecznie, zawsze pasuje\n• **Would you mind** hold**ing** this for a moment? — czy mógłbyś potrzymać? — bardzo grzecznie; po *mind* czasownik z **-ing**\n\nOdpowiedzi: **Here you are.** — Proszę. / **Sure.** — Jasne. / **Just a moment.** — Chwileczkę.\nDopytać: **Which size?** — Jaki rozmiar? **Which one?** — Który? **Shall I** measure the shaft? — Mam zmierzyć wał?\n\n„Please” na końcu łagodzi każdą z nich.",
+    "ro": "În atelier ceri lucruri toată ziua. De la forma cea mai directă la cea mai politicoasă:\n• **Pass me** the hammer. / **Hold** this. — dă-mi ciocanul / ține asta; e în regulă între colegi, cu un ton prietenos\n• **Can you** bring the torque wrench? — poți aduce? — cerere obișnuită\n• **Could you** pass me the ring spanner? — ai putea să-mi dai? — politicos, merge mereu\n• **Would you mind** hold**ing** this for a moment? — te deranjează să ții asta? — foarte politicos; după *mind* verbul ia **-ing**\n\nRăspunsuri: **Here you are.** — Poftim. / **Sure.** — Sigur. / **Just a moment.** — O clipă.\nCa să întrebi ce trebuie: **Which size?** — Ce mărime? **Which one?** — Care? **Shall I** measure the shaft? — Să măsor arborele?\n\n„Please” la final o face pe oricare mai blândă."
+   },
+   "examples": [
+    "Could you pass me the ring spanner?",
+    "Can you bring the torque wrench?",
+    "Would you mind holding this for a moment?",
+    "Here you are.",
+    "Shall I measure the shaft?"
+   ],
+   "exampleTr": [
+    {
+     "ru": "Не подашь накидной ключ?",
+     "ua": "Не подаси накидний ключ?",
+     "pl": "Możesz podać mi klucz oczkowy?",
+     "ro": "Îmi dai cheia inelară?"
+    },
+    {
+     "ru": "Можешь принести динамометрический ключ?",
+     "ua": "Можеш принести динамометричний ключ?",
+     "pl": "Możesz przynieść klucz dynamometryczny?",
+     "ro": "Poți aduce cheia dinamometrică?"
+    },
+    {
+     "ru": "Не подержишь это минутку?",
+     "ua": "Не потримаєш це хвилинку?",
+     "pl": "Możesz to chwilę potrzymać?",
+     "ro": "Te deranjează să ții asta o clipă?"
+    },
+    {
+     "ru": "Вот, держи.",
+     "ua": "Ось, тримай.",
+     "pl": "Proszę.",
+     "ro": "Poftim."
+    },
+    {
+     "ru": "Мне измерить вал?",
+     "ua": "Мені виміряти вал?",
+     "pl": "Mam zmierzyć wał?",
+     "ro": "Să măsor arborele?"
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Sizes before a noun: a twenty-four-millimetre spanner",
+     "ru": "Размер перед существительным: a twenty-four-millimetre spanner",
+     "ua": "Розмір перед іменником: a twenty-four-millimetre spanner",
+     "pl": "Rozmiar przed rzeczownikiem: a twenty-four-millimetre spanner",
+     "ro": "Mărimea înaintea substantivului: a twenty-four-millimetre spanner"
+    },
+    "body": {
+     "en": "A number and a unit can describe a thing. Then the unit stays **singular** and is joined by hyphens:\n• a **twenty-four-millimetre** spanner — not \"millimetres\"\n• a **ten-litre** can, a **two-metre** bar, a **three-day** job\n\nAfter the verb, the unit is **plural** as usual:\n• The spanner **is twenty-four millimetres**. The job **takes three days**.\n\nComparing sizes:\n• **too small** / **too big**; **one size bigger** / **smaller**\n• **bigger than**, **the same size as**\n\nOn board people often drop the unit: \"Pass me a twenty-four.\" — everyone knows it means millimetres.",
+     "ru": "Число и единица могут описывать предмет. Тогда единица стоит в **единственном** числе и пишется через дефис:\n• a **twenty-four-millimetre** spanner — ключ на 24 мм, не «millimetres»\n• a **ten-litre** can — десятилитровая канистра, a **two-metre** bar — двухметровая штанга, a **three-day** job — работа на три дня\n\nПосле глагола единица, как обычно, во **множественном**:\n• The spanner **is twenty-four millimetres**. — Ключ — 24 мм. The job **takes three days**. — Работа занимает три дня.\n\nСравнение размеров:\n• **too small** / **too big** — слишком маленький / большой; **one size bigger** / **smaller** — на размер больше / меньше\n• **bigger than** — больше чем, **the same size as** — того же размера, что\n\nНа судне единицу часто опускают: «Pass me a twenty-four.» — все понимают, что миллиметры.",
+     "ua": "Число й одиниця можуть описувати предмет. Тоді одиниця стоїть в **однині** й пишеться через дефіс:\n• a **twenty-four-millimetre** spanner — ключ на 24 мм, не «millimetres»\n• a **ten-litre** can — десятилітрова каністра, a **two-metre** bar — двометрова штанга, a **three-day** job — робота на три дні\n\nПісля дієслова одиниця, як завжди, у **множині**:\n• The spanner **is twenty-four millimetres**. — Ключ — 24 мм. The job **takes three days**. — Робота триває три дні.\n\nПорівняння розмірів:\n• **too small** / **too big** — замалий / завеликий; **one size bigger** / **smaller** — на розмір більший / менший\n• **bigger than** — більший ніж, **the same size as** — того самого розміру, що\n\nНа судні одиницю часто пропускають: «Pass me a twenty-four.» — усі розуміють, що міліметри.",
+     "pl": "Liczba i jednostka mogą opisywać przedmiot. Wtedy jednostka jest w **liczbie pojedynczej** i łączy się łącznikami:\n• a **twenty-four-millimetre** spanner — klucz 24 mm, nie „millimetres”\n• a **ten-litre** can — kanister dziesięciolitrowy, a **two-metre** bar — dwumetrowy pręt, a **three-day** job — praca na trzy dni\n\nPo czasowniku jednostka, jak zwykle, w **liczbie mnogiej**:\n• The spanner **is twenty-four millimetres**. — Klucz ma 24 mm. The job **takes three days**. — Praca trwa trzy dni.\n\nPorównywanie rozmiarów:\n• **too small** / **too big** — za mały / za duży; **one size bigger** / **smaller** — o rozmiar większy / mniejszy\n• **bigger than** — większy niż, **the same size as** — tego samego rozmiaru co\n\nNa statku często pomija się jednostkę: „Pass me a twenty-four.” — wszyscy wiedzą, że chodzi o milimetry.",
+     "ro": "Un număr și o unitate pot descrie un obiect. Atunci unitatea rămâne la **singular** și se leagă cu cratime:\n• a **twenty-four-millimetre** spanner — o cheie de 24 mm, nu „millimetres”\n• a **ten-litre** can — un bidon de zece litri, a **two-metre** bar — o bară de doi metri, a **three-day** job — o lucrare de trei zile\n\nDupă verb, unitatea e la **plural**, ca de obicei:\n• The spanner **is twenty-four millimetres**. — Cheia are 24 mm. The job **takes three days**. — Lucrarea durează trei zile.\n\nCompararea mărimilor:\n• **too small** / **too big** — prea mică / prea mare; **one size bigger** / **smaller** — cu o mărime mai mare / mai mică\n• **bigger than** — mai mare decât, **the same size as** — de aceeași mărime cu\n\nLa bord, unitatea se omite des: „Pass me a twenty-four.” — toată lumea știe că sunt milimetri."
+    },
+    "examples": [
+     "Pass me the twenty-four-millimetre spanner.",
+     "The nut is twenty-seven millimetres.",
+     "Bring a ten-litre can.",
+     "This one is too small.",
+     "I need one size bigger."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Подай ключ на двадцать четыре миллиметра.",
+      "ua": "Подай ключ на двадцять чотири міліметри.",
+      "pl": "Podaj klucz dwadzieścia cztery milimetry.",
+      "ro": "Dă-mi cheia de douăzeci și patru de milimetri."
+     },
+     {
+      "ru": "Гайка — двадцать семь миллиметров.",
+      "ua": "Гайка — двадцять сім міліметрів.",
+      "pl": "Nakrętka ma dwadzieścia siedem milimetrów.",
+      "ro": "Piulița are douăzeci și șapte de milimetri."
+     },
+     {
+      "ru": "Принеси десятилитровую канистру.",
+      "ua": "Принеси десятилітрову каністру.",
+      "pl": "Przynieś kanister dziesięciolitrowy.",
+      "ro": "Adu un bidon de zece litri."
+     },
+     {
+      "ru": "Этот слишком маленький.",
+      "ua": "Цей замалий.",
+      "pl": "Ten jest za mały.",
+      "ro": "Asta e prea mică."
+     },
+     {
+      "ru": "Мне нужен на размер больше.",
+      "ua": "Мені потрібен на розмір більший.",
+      "pl": "Potrzebuję o rozmiar większego.",
+      "ro": "Îmi trebuie una cu o mărime mai mare."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "spanner",
+    "options": [
+     "scanner",
+     "spinner",
+     "spanner",
+     "banner"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "gasket",
+    "options": [
+     "basket",
+     "gasket",
+     "casket",
+     "gadget"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Gasket — a flat seal; basket — a container for carrying things.",
+     "ru": "Gasket — прокладка; basket — корзина.",
+     "ua": "Gasket — прокладка; basket — кошик.",
+     "pl": "Gasket — uszczelka; basket — koszyk.",
+     "ro": "Gasket — garnitură; basket — coș."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Thirty-four point nine eight millimetres.",
+    "options": [
+     "43.98 mm",
+     "34.89 mm",
+     "34.08 mm",
+     "34.98 mm"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "One hundred and twenty newton metres.",
+    "options": [
+     "210 Nm",
+     "20 Nm",
+     "120 Nm",
+     "112 Nm"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "ring spanner",
+      "tr": {
+       "en": "a spanner with a closed ring that goes round the nut",
+       "ru": "накидной ключ",
+       "ua": "накидний ключ",
+       "pl": "klucz oczkowy",
+       "ro": "cheie inelară"
+      }
+     },
+     {
+      "en": "open-end spanner",
+      "tr": {
+       "en": "a spanner with an open jaw",
+       "ru": "рожковый ключ",
+       "ua": "ріжковий ключ",
+       "pl": "klucz płaski",
+       "ro": "cheie fixă deschisă"
+      }
+     },
+     {
+      "en": "torque wrench",
+      "tr": {
+       "en": "a wrench that tightens to an exact force",
+       "ru": "динамометрический ключ",
+       "ua": "динамометричний ключ",
+       "pl": "klucz dynamometryczny",
+       "ro": "cheie dinamometrică"
+      }
+     },
+     {
+      "en": "Allen key",
+      "tr": {
+       "en": "an L-shaped hexagon key",
+       "ru": "шестигранник (ключ)",
+       "ua": "шестигранник (ключ)",
+       "pl": "klucz imbusowy",
+       "ro": "cheie imbus"
+      }
+     },
+     {
+      "en": "pliers",
+      "tr": {
+       "en": "a tool with two jaws for holding and bending",
+       "ru": "плоскогубцы",
+       "ua": "плоскогубці",
+       "pl": "szczypce, kombinerki",
+       "ro": "clește"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "feeler gauge",
+      "tr": {
+       "en": "thin steel blades for measuring small gaps",
+       "ru": "щуп",
+       "ua": "щуп",
+       "pl": "szczelinomierz",
+       "ro": "spion (lere)"
+      }
+     },
+     {
+      "en": "micrometer",
+      "tr": {
+       "en": "an instrument that measures to a hundredth of a millimetre",
+       "ru": "микрометр",
+       "ua": "мікрометр",
+       "pl": "mikrometr",
+       "ro": "micrometru"
+      }
+     },
+     {
+      "en": "vernier calliper",
+      "tr": {
+       "en": "a sliding measuring tool for lengths and diameters",
+       "ru": "штангенциркуль",
+       "ua": "штангенциркуль",
+       "pl": "suwmiarka",
+       "ro": "șubler"
+      }
+     },
+     {
+      "en": "gasket",
+      "tr": {
+       "en": "a flat seal between two surfaces",
+       "ru": "прокладка",
+       "ua": "прокладка",
+       "pl": "uszczelka",
+       "ro": "garnitură"
+      }
+     },
+     {
+      "en": "bearing",
+      "tr": {
+       "en": "a part with balls or rollers that lets a shaft turn",
+       "ru": "подшипник",
+       "ua": "підшипник",
+       "pl": "łożysko",
+       "ro": "rulment"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "washer",
+    "answer": "washer"
+   },
+   {
+    "type": "type",
+    "say": "Here you are.",
+    "answer": "here you are"
+   },
+   {
+    "type": "type",
+    "say": "Do we have a spare?",
+    "answer": "do we have a spare"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask politely for the 27 mm spanner",
+     "ru": "Вежливо попросите ключ на 27",
+     "ua": "Ввічливо попросіть ключ на 27",
+     "pl": "Grzecznie poproś o klucz 27",
+     "ro": "Cere politicos cheia de 27"
+    },
+    "options": [
+     "Twenty-seven! Quick!",
+     "Give twenty-seven now.",
+     "You pass me twenty-sevens?",
+     "Could you pass me the twenty-seven, please?"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Could you… please — polite and normal on board.",
+     "ru": "Could you… please — вежливо и нормально на судне.",
+     "ua": "Could you… please — ввічливо й нормально на судні.",
+     "pl": "Could you… please — grzecznie i normalnie na statku.",
+     "ro": "Could you… please — politicos și firesc la bord."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report what is wrong with the pump",
+     "ru": "Доложите, что не так с насосом",
+     "ua": "Доповідайте, що не так із насосом",
+     "pl": "Zamelduj, co jest nie tak z pompą",
+     "ro": "Raportează ce e în neregulă cu pompa"
+    },
+    "options": [
+     "The bearing wear and the seal leak it.",
+     "The bearing is worn, and the mechanical seal is leaking.",
+     "Pump is bad, broken things inside.",
+     "Something maybe not good."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Name the part and say what is wrong with it.",
+     "ru": "Назовите деталь и что с ней не так.",
+     "ua": "Назвіть деталь і що з нею не так.",
+     "pl": "Nazwij część i powiedz, co jest z nią nie tak.",
+     "ro": "Numește piesa și spune ce are."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell a workmate to protect his eyes",
+     "ru": "Скажите товарищу защитить глаза",
+     "ua": "Скажіть товаришу захистити очі",
+     "pl": "Powiedz koledze, żeby chronił oczy",
+     "ro": "Spune-i unui coleg să-și protejeze ochii"
+    },
+    "options": [
+     "You will put goggles after.",
+     "Goggles maybe good idea, no?",
+     "Eyes careful, grinder.",
+     "Put your goggles on before you use the grinder."
+    ],
+    "correct": 3,
+    "why": {
+     "en": "An instruction plus \"before you…\".",
+     "ru": "Указание плюс «before you…».",
+     "ua": "Вказівка плюс «before you…».",
+     "pl": "Polecenie plus „before you…”.",
+     "ro": "O instrucțiune plus „before you…”."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Pass me the twenty-four-___ spanner.",
+    "options": [
+     "millimetre",
+     "millimetre's",
+     "millimetres",
+     "millimetres'"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Before a noun the unit stays singular.",
+     "ru": "Перед существительным единица в ед. числе.",
+     "ua": "Перед іменником одиниця в однині.",
+     "pl": "Przed rzeczownikiem jednostka w l. pojedynczej.",
+     "ro": "Înaintea substantivului unitatea rămâne la singular."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The nut is twenty-seven ___.",
+    "options": [
+     "millimetre",
+     "millimetres-long",
+     "millimetres",
+     "millimetre-long"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "After the verb the unit is plural.",
+     "ru": "После глагола — множественное число.",
+     "ua": "Після дієслова — множина.",
+     "pl": "Po czasowniku — liczba mnoga.",
+     "ro": "După verb — plural."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Would you mind ___ this for a moment?",
+    "options": [
+     "held",
+     "to hold",
+     "holding",
+     "hold"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "mind + -ing.",
+     "ru": "mind + -ing.",
+     "ua": "mind + -ing.",
+     "pl": "mind + -ing.",
+     "ro": "mind + -ing."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "This spanner is too small. I need one size ___.",
+    "options": [
+     "biggest",
+     "big",
+     "bigger",
+     "more big"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "one size bigger.",
+     "ru": "one size bigger — на размер больше.",
+     "ua": "one size bigger — на розмір більший.",
+     "pl": "one size bigger — o rozmiar większy.",
+     "ro": "one size bigger — cu o mărime mai mare."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Tighten the bolts in a ___ pattern.",
+    "options": [
+     "cross",
+     "line",
+     "random",
+     "circle"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Cross (star) pattern, so the flange stays flat.",
+     "ru": "Крест-накрест, чтобы фланец не перекосило.",
+     "ua": "Навхрест, щоб фланець не перекосило.",
+     "pl": "Na krzyż, żeby kołnierz się nie przekosił.",
+     "ro": "În cruce, ca flanșa să rămână dreaptă."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the ring spanner",
+     "could you",
+     "pass me"
+    ],
+    "answer": "could you pass me the ring spanner",
+    "hint": {
+     "en": "Could you pass me the ring spanner?",
+     "ru": "Подай, пожалуйста, накидной ключ.",
+     "ua": "Подай, будь ласка, накидний ключ.",
+     "pl": "Możesz podać mi klucz oczkowy?",
+     "ro": "Îmi dai cheia inelară?"
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "two left",
+     "we",
+     "have"
+    ],
+    "answer": "we have two left",
+    "hint": {
+     "en": "We have two left.",
+     "ru": "Осталось два.",
+     "ua": "Залишилося два.",
+     "pl": "Zostały dwa.",
+     "ro": "Mai avem două."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the shaft",
+     "shall I",
+     "measure"
+    ],
+    "answer": "shall i measure the shaft",
+    "hint": {
+     "en": "Shall I measure the shaft?",
+     "ru": "Мне измерить вал?",
+     "ua": "Мені виміряти вал?",
+     "pl": "Mam zmierzyć wał?",
+     "ro": "Să măsor arborele?"
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Which tool tightens a bolt to an exact force?",
+    "options": [
+     "A hammer",
+     "A torque wrench",
+     "A pipe on a spanner",
+     "Pliers"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The torque comes from the manual, set on the torque wrench.",
+     "ru": "Момент из инструкции выставляют на динамометрическом ключе.",
+     "ua": "Момент з інструкції виставляють на динамометричному ключі.",
+     "pl": "Moment z instrukcji ustawia się na kluczu dynamometrycznym.",
+     "ro": "Momentul din manual se reglează pe cheia dinamometrică."
+    }
+   },
+   {
+    "q": "Which tool measures a small gap such as a valve clearance?",
+    "options": [
+     "A feeler gauge",
+     "A micrometer",
+     "A vice",
+     "A screwdriver"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Thin blades of known thickness.",
+     "ru": "Тонкие пластины известной толщины.",
+     "ua": "Тонкі пластини відомої товщини.",
+     "pl": "Cienkie płytki o znanej grubości.",
+     "ro": "Lame subțiri de grosime cunoscută."
+    }
+   },
+   {
+    "q": "A micrometer usually reads to:",
+    "options": [
+     "a centimetre",
+     "a hundredth of a millimetre",
+     "a metre",
+     "a millimetre"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "0.01 mm.",
+     "ru": "0,01 мм.",
+     "ua": "0,01 мм.",
+     "pl": "0,01 mm.",
+     "ro": "0,01 mm."
+    }
+   },
+   {
+    "q": "How do you say 34.98 mm?",
+    "options": [
+     "three four nine eight millimetres",
+     "thirty-four comma ninety-eight millimetre",
+     "thirty-four and ninety-eight",
+     "thirty-four point nine eight millimetres"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "English uses a point, and digits after it one by one.",
+     "ru": "В английском — point, а цифры после него по одной.",
+     "ua": "В англійській — point, а цифри після нього по одній.",
+     "pl": "W angielskim — point, a cyfry po nim pojedynczo.",
+     "ro": "În engleză — point, iar cifrele după el una câte una."
+    }
+   },
+   {
+    "q": "Flange bolts are tightened:",
+    "options": [
+     "one fully, then the next",
+     "in a cross pattern, in stages",
+     "as tight as possible",
+     "only by feel"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Even tightening keeps the flange flat and sealing.",
+     "ru": "Равномерная затяжка — фланец ровный и не течёт.",
+     "ua": "Рівномірне затягування — фланець рівний і не тече.",
+     "pl": "Równe dokręcanie — kołnierz płaski i szczelny.",
+     "ro": "Strângerea uniformă — flanșa dreaptă și etanșă."
+    }
+   },
+   {
+    "q": "Lengthening a spanner with a pipe is:",
+    "options": [
+     "the best way",
+     "wrong — the nut can round off or the bolt break",
+     "fine for torque wrenches",
+     "required by the manual"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "It overloads the tool, the nut and your hands.",
+     "ru": "Это перегружает инструмент, гайку и руки.",
+     "ua": "Це перевантажує інструмент, гайку й руки.",
+     "pl": "To przeciąża narzędzie, nakrętkę i dłonie.",
+     "ro": "Supraîncarcă scula, piulița și mâinile."
+    }
+   },
+   {
+    "q": "Near a turning drill or lathe chuck you must NOT wear:",
+    "options": [
+     "safety glasses",
+     "a boiler suit with tight cuffs",
+     "safety shoes",
+     "gloves, loose sleeves or rings"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "They can be caught and pull the hand in.",
+     "ru": "Их может затянуть вместе с рукой.",
+     "ua": "Їх може затягти разом із рукою.",
+     "pl": "Mogą zostać wciągnięte razem z dłonią.",
+     "ro": "Pot fi prinse și trag mâna înăuntru."
+    }
+   },
+   {
+    "q": "Before using a grinder you check:",
+    "options": [
+     "only the plug",
+     "the guard, the tool rest, the wheel, and your goggles",
+     "nothing",
+     "the weather"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Guard, rest, an uncracked wheel rated for the speed, eye protection.",
+     "ru": "Кожух, подручник, целый круг под нужные обороты, защита глаз.",
+     "ua": "Кожух, підручник, цілий круг під потрібні оберти, захист очей.",
+     "pl": "Osłona, podpórka, cała tarcza na właściwe obroty, ochrona oczu.",
+     "ro": "Apărătoarea, suportul, discul nefisurat și potrivit turației, protecția ochilor."
+    }
+   },
+   {
+    "q": "A pump is ready to open when:",
+    "options": [
+     "the motor is warm",
+     "it is isolated, locked off and tagged, valves shut, pressure zero",
+     "it has just stopped",
+     "the engineer says \"quickly\""
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Isolation first, always.",
+     "ru": "Сначала — вывод из работы.",
+     "ua": "Спочатку — виведення з роботи.",
+     "pl": "Najpierw odłączenie.",
+     "ro": "Întâi izolarea."
+    }
+   },
+   {
+    "q": "A spare part is identified by:",
+    "options": [
+     "the shelf only",
+     "guessing",
+     "its colour",
+     "the machine's type, the drawing and the item number"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "The maker's manual gives the drawing and item numbers.",
+     "ru": "Инструкция изготовителя даёт чертёж и номер позиции.",
+     "ua": "Інструкція виробника дає креслення й номер позиції.",
+     "pl": "Instrukcja producenta podaje rysunek i numer pozycji.",
+     "ro": "Manualul producătorului dă desenul și numărul poziției."
+    }
+   },
+   {
+    "q": "When you take a spare part from the store, you:",
+    "options": [
+     "say nothing",
+     "order it yourself from the maker",
+     "take two",
+     "tell the engineer, so the stock in the system is right"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "The planned maintenance system must show the true stock.",
+     "ru": "Система ТО должна показывать реальный остаток.",
+     "ua": "Система ТО має показувати реальний залишок.",
+     "pl": "System konserwacji musi pokazywać prawdziwy stan.",
+     "ro": "Sistemul de întreținere trebuie să arate stocul real."
+    }
+   },
+   {
+    "q": "\"Pass me the ten-___ can.\"",
+    "options": [
+     "litres",
+     "litre's",
+     "litre",
+     "liters'"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Before a noun: singular unit, with a hyphen.",
+     "ru": "Перед существительным — единица в ед. числе, через дефис.",
+     "ua": "Перед іменником — одиниця в однині, через дефіс.",
+     "pl": "Przed rzeczownikiem — jednostka w l. poj., z łącznikiem.",
+     "ro": "Înaintea substantivului — unitate la singular, cu cratimă."
+    }
+   },
+   {
+    "q": "\"Could you pass me the spanner?\" — The best answer:",
+    "options": [
+     "It is passing.",
+     "Here you are.",
+     "Yes, I can pass.",
+     "Take."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "\"Here you are\" is what you say when you hand something over.",
+     "ru": "«Here you are» говорят, когда передают вещь.",
+     "ua": "«Here you are» кажуть, коли передають річ.",
+     "pl": "„Here you are” mówi się, podając coś.",
+     "ro": "„Here you are” se spune când dai ceva."
+    }
+   },
+   {
+    "q": "A soft (copper or rubber) hammer is used:",
+    "options": [
+     "for nails only",
+     "to break concrete",
+     "never on board",
+     "on shafts and machined parts"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "It doesn't damage the surface.",
+     "ru": "Он не портит поверхность.",
+     "ua": "Він не псує поверхню.",
+     "pl": "Nie niszczy powierzchni.",
+     "ro": "Nu strică suprafața."
+    }
+   },
+   {
+    "q": "Hot work outside the workshop, such as grinding on deck, needs:",
+    "options": [
+     "a hot work permit",
+     "nothing",
+     "only goggles",
+     "the cook's permission"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Hot work is done under its own permit.",
+     "ru": "Огневые работы ведут по отдельному допуску.",
+     "ua": "Вогневі роботи ведуть за окремим допуском.",
+     "pl": "Prace gorące wykonuje się na osobne zezwolenie.",
+     "ro": "Lucrul la cald se face cu permis separat."
+    }
+   }
+  ]
+ }
+}

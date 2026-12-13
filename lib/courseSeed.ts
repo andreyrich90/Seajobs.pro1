@@ -21,6 +21,10 @@ import deckMaintenance from "@/content/course/deck-maintenance.json";
 import vhfReporting from "@/content/course/vhf-reporting.json";
 import bunkering from "@/content/course/bunkering.json";
 import erHandover from "@/content/course/er-handover.json";
+import cargoHatches from "@/content/course/cargo-hatches.json";
+import colregVhf from "@/content/course/colreg-vhf.json";
+import workshopTools from "@/content/course/workshop-tools.json";
+import blackout from "@/content/course/blackout.json";
 
 // Lessons kept in the repository (content/course/<slug>.json), written in a
 // Claude Code session. "Загрузить уроки из репозитория" on /admin/english-course
@@ -57,6 +61,10 @@ export const COURSE_SEED: SeedLesson[] = [
   vhfReporting as unknown as SeedLesson,
   bunkering as unknown as SeedLesson,
   erHandover as unknown as SeedLesson,
+  cargoHatches as unknown as SeedLesson,
+  colregVhf as unknown as SeedLesson,
+  workshopTools as unknown as SeedLesson,
+  blackout as unknown as SeedLesson,
 ];
 
 /**

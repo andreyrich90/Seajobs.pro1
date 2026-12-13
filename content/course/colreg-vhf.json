@@ -1,0 +1,2183 @@
+{
+ "slug": "colreg-vhf",
+ "module": 22,
+ "position": 1,
+ "free": false,
+ "track": "deck",
+ "audience": "officers",
+ "title": {
+  "en": "Collision avoidance on VHF: overtaking and crossing",
+  "ru": "Расхождение по УКВ: обгон и пересечение курсов",
+  "ua": "Розходження по УКХ: обгін і перетин курсів",
+  "pl": "Unikanie kolizji przez UKF: wyprzedzanie i przecinanie kursów",
+  "ro": "Evitarea coliziunii pe VHF: depășire și traversare"
+ },
+ "summary": {
+  "en": "A crossing ship with a steady bearing and an overtaking agreement in a narrow channel: COLREG Rules 5–10 and 13–17, action under Rule 8, sound signals, and how to use VHF without letting it replace the rules.",
+  "ru": "Судно на пересекающемся курсе с постоянным пеленгом и согласование обгона в узком проходе: Правила 5–10 и 13–17 МППСС, манёвр по Правилу 8, звуковые сигналы и как пользоваться УКВ, не подменяя им правила.",
+  "ua": "Судно на курсі, що перетинається, з постійним пеленгом і погодження обгону у вузькому проході: Правила 5–10 і 13–17 МППЗС, маневр за Правилом 8, звукові сигнали та як користуватися УКХ, не підмінюючи ним правила.",
+  "pl": "Statek przecinający kurs ze stałym namiarem i uzgodnienie wyprzedzania w wąskim przejściu: prawidła 5–10 i 13–17 MPZZM, manewr wg prawidła 8, sygnały dźwiękowe i jak używać UKF, nie zastępując nim prawideł.",
+  "ro": "O navă care traversează cu relevment constant și o înțelegere de depășire într-un canal îngust: Regulile 5–10 și 13–17 COLREG, manevra după Regula 8, semnalele sonore și cum folosești VHF fără să înlocuiască regulile."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for collision avoidance: risk of collision, bearing, CPA, give-way and stand-on vessel, overtake, head-on, keep clear, short and prolonged blast, narrow channel, TSS…",
+    "know COLREG Rules 5–10 and 13–17, what Rule 8 says about action, the sound signals of Rules 32 and 34, and why a VHF call never replaces the rules",
+    "follow a crossing situation and an overtaking agreement in a narrow channel by ear",
+    "say what you intend, are doing and have done, and where the other ship is and how her bearing moves"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз для расхождения: risk of collision, bearing, CPA, give-way и stand-on vessel, overtake, head-on, keep clear, short и prolonged blast, narrow channel, TSS…",
+    "узнаете Правила 5–10 и 13–17 МППСС, что Правило 8 говорит о манёвре, звуковые сигналы Правил 32 и 34 и почему вызов по УКВ не заменяет правил",
+    "поймёте на слух ситуацию пересечения курсов и согласование обгона в узком проходе",
+    "научитесь говорить, что намерены, делаете и сделали, где другое судно и как меняется пеленг"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз для розходження: risk of collision, bearing, CPA, give-way і stand-on vessel, overtake, head-on, keep clear, short і prolonged blast, narrow channel, TSS…",
+    "дізнаєтеся Правила 5–10 і 13–17 МППЗС, що Правило 8 каже про маневр, звукові сигнали Правил 32 і 34 і чому виклик по УКХ не замінює правил",
+    "зрозумієте на слух ситуацію перетину курсів і погодження обгону у вузькому проході",
+    "навчитеся казати, що маєте намір, робите й зробили, де інше судно і як змінюється пеленг"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów do unikania zderzeń: risk of collision, bearing, CPA, give-way i stand-on vessel, overtake, head-on, keep clear, short i prolonged blast, narrow channel, TSS…",
+    "poznasz prawidła 5–10 i 13–17 MPZZM, co prawidło 8 mówi o manewrze, sygnały dźwiękowe z prawideł 32 i 34 i dlaczego wywołanie przez UKF nie zastępuje prawideł",
+    "zrozumiesz ze słuchu sytuację przecinania kursów i uzgodnienie wyprzedzania w wąskim przejściu",
+    "nauczysz się mówić, co zamierzasz, robisz i zrobiłeś, gdzie jest drugi statek i jak zmienia się namiar"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii pentru evitarea abordajului: risk of collision, bearing, CPA, give-way și stand-on vessel, overtake, head-on, keep clear, short și prolonged blast, narrow channel, TSS…",
+    "aflați Regulile 5–10 și 13–17 COLREG, ce spune Regula 8 despre manevră, semnalele sonore din Regulile 32 și 34 și de ce un apel VHF nu înlocuiește regulile",
+    "înțelegeți după ureche o situație de traversare și o înțelegere de depășire într-un canal îngust",
+    "spuneți ce intenționați, faceți și ați făcut, unde e cealaltă navă și cum se mișcă relevmentul"
+   ]
+  },
+  "words": [
+   {
+    "w": "risk of collision",
+    "ipa": "/rɪsk əv kəˈlɪʒn/",
+    "cyr": "риск эв кэли́жн",
+    "tr": {
+     "en": "the danger that two ships will hit each other",
+     "ru": "опасность столкновения",
+     "ua": "небезпека зіткнення",
+     "pl": "ryzyko zderzenia",
+     "ro": "risc de abordaj"
+    },
+    "ex": "Risk of collision exists if the bearing does not change.",
+    "exTr": {
+     "ru": "Опасность столкновения есть, если пеленг не меняется.",
+     "ua": "Небезпека зіткнення є, якщо пеленг не змінюється.",
+     "pl": "Ryzyko zderzenia istnieje, jeśli namiar się nie zmienia.",
+     "ro": "Există risc de abordaj dacă relevmentul nu se schimbă."
+    },
+    "forms": [
+     "risk",
+     "collision"
+    ]
+   },
+   {
+    "w": "bearing",
+    "ipa": "/ˈbeərɪŋ/",
+    "cyr": "бэ́эрин",
+    "tr": {
+     "en": "the direction of an object from your ship, in degrees",
+     "ru": "пеленг",
+     "ua": "пеленг",
+     "pl": "namiar",
+     "ro": "relevment"
+    },
+    "ex": "The bearing is steady.",
+    "exTr": {
+     "ru": "Пеленг не меняется.",
+     "ua": "Пеленг не змінюється.",
+     "pl": "Namiar jest stały.",
+     "ro": "Relevmentul e constant."
+    },
+    "forms": [
+     "bearing",
+     "bearings"
+    ]
+   },
+   {
+    "w": "CPA",
+    "ipa": "/ˌsiː piː ˈeɪ/",
+    "cyr": "си пи эй",
+    "tr": {
+     "en": "closest point of approach — how near the other ship will pass",
+     "ru": "дистанция кратчайшего сближения (ДКС, CPA)",
+     "ua": "дистанція найкоротшого зближення (CPA)",
+     "pl": "najmniejsza odległość zbliżenia (CPA)",
+     "ro": "distanța minimă de apropiere (CPA)"
+    },
+    "ex": "The CPA is zero point three miles.",
+    "exTr": {
+     "ru": "ДКС — три десятых мили.",
+     "ua": "CPA — три десятих милі.",
+     "pl": "CPA wynosi trzy dziesiąte mili.",
+     "ro": "CPA e de trei zecimi de milă."
+    },
+    "forms": [
+     "cpa",
+     "tcpa"
+    ]
+   },
+   {
+    "w": "give-way vessel",
+    "ipa": "/ˌɡɪv ˈweɪ ˈvesl/",
+    "cyr": "гив уэй вэсл",
+    "tr": {
+     "en": "the ship that must keep out of the way",
+     "ru": "судно, уступающее дорогу",
+     "ua": "судно, що поступається дорогою",
+     "pl": "statek ustępujący z drogi",
+     "ro": "nava care trebuie să se ferească"
+    },
+    "ex": "She is the give-way vessel.",
+    "exTr": {
+     "ru": "Она — судно, уступающее дорогу.",
+     "ua": "Вона — судно, що поступається дорогою.",
+     "pl": "On jest statkiem ustępującym z drogi.",
+     "ro": "Ea e nava care trebuie să se ferească."
+    },
+    "forms": [
+     "give-way"
+    ]
+   },
+   {
+    "w": "stand-on vessel",
+    "ipa": "/ˌstænd ˈɒn ˈvesl/",
+    "cyr": "стэнд он вэсл",
+    "tr": {
+     "en": "the ship that keeps her course and speed",
+     "ru": "судно, сохраняющее курс и скорость",
+     "ua": "судно, що зберігає курс і швидкість",
+     "pl": "statek uprzywilejowany (zachowujący kurs i prędkość)",
+     "ro": "nava care își menține drumul și viteza"
+    },
+    "ex": "We are the stand-on vessel.",
+    "exTr": {
+     "ru": "Мы — судно, сохраняющее курс и скорость.",
+     "ua": "Ми — судно, що зберігає курс і швидкість.",
+     "pl": "Jesteśmy statkiem uprzywilejowanym.",
+     "ro": "Noi suntem nava care își menține drumul."
+    },
+    "forms": [
+     "stand-on"
+    ]
+   },
+   {
+    "w": "crossing",
+    "ipa": "/ˈkrɒsɪŋ/",
+    "cyr": "кро́син",
+    "tr": {
+     "en": "when two ships' courses cross",
+     "ru": "пересечение курсов",
+     "ua": "перетин курсів",
+     "pl": "przecinanie się kursów",
+     "ro": "traversare (drumuri care se intersectează)"
+    },
+    "ex": "This is a crossing situation.",
+    "exTr": {
+     "ru": "Это ситуация пересечения курсов.",
+     "ua": "Це ситуація перетину курсів.",
+     "pl": "To sytuacja przecinania się kursów.",
+     "ro": "E o situație de traversare."
+    },
+    "forms": [
+     "crossing",
+     "cross",
+     "crosses"
+    ]
+   },
+   {
+    "w": "overtake",
+    "ipa": "/ˌəʊvəˈteɪk/",
+    "cyr": "оувэтэ́йк",
+    "tr": {
+     "en": "to pass a slower ship going the same way",
+     "ru": "обгонять",
+     "ua": "обганяти",
+     "pl": "wyprzedzać",
+     "ro": "a depăși"
+    },
+    "ex": "I wish to overtake you on your port side.",
+    "exTr": {
+     "ru": "Хочу обогнать вас по вашему левому борту.",
+     "ua": "Хочу обігнати вас по вашому лівому борту.",
+     "pl": "Chcę wyprzedzić was z waszej lewej burty.",
+     "ro": "Doresc să vă depășesc prin babordul dumneavoastră."
+    },
+    "forms": [
+     "overtake",
+     "overtaking",
+     "overtaken",
+     "overtakes"
+    ]
+   },
+   {
+    "w": "head-on",
+    "ipa": "/ˌhed ˈɒn/",
+    "cyr": "хэд он",
+    "tr": {
+     "en": "meeting on opposite courses, bow to bow",
+     "ru": "на встречных курсах",
+     "ua": "на зустрічних курсах",
+     "pl": "na kursach przeciwnych",
+     "ro": "pe drumuri opuse"
+    },
+    "ex": "In a head-on situation both ships alter to starboard.",
+    "exTr": {
+     "ru": "На встречных курсах оба судна отворачивают вправо.",
+     "ua": "На зустрічних курсах обидва судна відвертають праворуч.",
+     "pl": "Na kursach przeciwnych oba statki zmieniają kurs w prawo.",
+     "ro": "Pe drumuri opuse ambele nave vin la tribord."
+    },
+    "forms": [
+     "head-on"
+    ]
+   },
+   {
+    "w": "keep clear",
+    "ipa": "/kiːp ˈklɪə/",
+    "cyr": "ки:п клиэ",
+    "tr": {
+     "en": "to stay out of another ship's way",
+     "ru": "держаться в стороне, уступать дорогу",
+     "ua": "триматися осторонь, поступатися дорогою",
+     "pl": "schodzić z drogi, trzymać się z dala",
+     "ro": "a se feri, a rămâne la distanță"
+    },
+    "ex": "The overtaking vessel must keep clear.",
+    "exTr": {
+     "ru": "Обгоняющее судно должно держаться в стороне.",
+     "ua": "Судно, що обганяє, має триматися осторонь.",
+     "pl": "Statek wyprzedzający musi schodzić z drogi.",
+     "ro": "Nava care depășește trebuie să se ferească."
+    },
+    "forms": [
+     "clear",
+     "keep"
+    ]
+   },
+   {
+    "w": "alter course",
+    "ipa": "/ˈɔːltə kɔːs/",
+    "cyr": "о́:лтэ ко:с",
+    "tr": {
+     "en": "to change the ship's course",
+     "ru": "изменить курс",
+     "ua": "змінити курс",
+     "pl": "zmienić kurs",
+     "ro": "a schimba drumul"
+    },
+    "ex": "I am altering course to starboard.",
+    "exTr": {
+     "ru": "Меняю курс вправо.",
+     "ua": "Змінюю курс праворуч.",
+     "pl": "Zmieniam kurs w prawo.",
+     "ro": "Schimb drumul la tribord."
+    },
+    "forms": [
+     "alter",
+     "altering",
+     "altered",
+     "alteration"
+    ]
+   },
+   {
+    "w": "starboard",
+    "ipa": "/ˈstɑːbəd/",
+    "cyr": "ста́:бэд",
+    "tr": {
+     "en": "the right side of the ship, looking forward",
+     "ru": "правый борт; вправо",
+     "ua": "правий борт; праворуч",
+     "pl": "prawa burta; w prawo",
+     "ro": "tribord; la dreapta"
+    },
+    "ex": "Alter course to starboard.",
+    "exTr": {
+     "ru": "Измените курс вправо.",
+     "ua": "Змініть курс праворуч.",
+     "pl": "Zmień kurs w prawo.",
+     "ro": "Vino la tribord."
+    },
+    "forms": [
+     "starboard"
+    ]
+   },
+   {
+    "w": "port",
+    "ipa": "/pɔːt/",
+    "cyr": "по:т",
+    "tr": {
+     "en": "the left side of the ship, looking forward",
+     "ru": "левый борт; влево",
+     "ua": "лівий борт; ліворуч",
+     "pl": "lewa burta; w lewo",
+     "ro": "babord; la stânga"
+    },
+    "ex": "She is on my port bow.",
+    "exTr": {
+     "ru": "Она у меня слева по носу.",
+     "ua": "Вона в мене ліворуч по носу.",
+     "pl": "On jest z mojej lewej burty na dziobie.",
+     "ro": "Ea e în prova babord."
+    },
+    "forms": [
+     "port"
+    ]
+   },
+   {
+    "w": "intention",
+    "ipa": "/ɪnˈtenʃn/",
+    "cyr": "интэ́ншн",
+    "tr": {
+     "en": "what you plan to do",
+     "ru": "намерение",
+     "ua": "намір",
+     "pl": "zamiar",
+     "ro": "intenție"
+    },
+    "ex": "What are your intentions?",
+    "exTr": {
+     "ru": "Каковы ваши намерения?",
+     "ua": "Які ваші наміри?",
+     "pl": "Jakie są wasze zamiary?",
+     "ro": "Care sunt intențiile dumneavoastră?"
+    },
+    "forms": [
+     "intention",
+     "intentions",
+     "intend"
+    ]
+   },
+   {
+    "w": "bow",
+    "ipa": "/baʊ/",
+    "cyr": "бау",
+    "tr": {
+     "en": "the front of the ship; \"on my port bow\" = ahead and to the left",
+     "ru": "нос судна; «слева по носу»",
+     "ua": "ніс судна; «ліворуч по носу»",
+     "pl": "dziób; „lewy dziób” = z przodu po lewej",
+     "ro": "prova; „în prova babord” = în față, spre stânga"
+    },
+    "ex": "A container vessel on my port bow.",
+    "exTr": {
+     "ru": "Контейнеровоз слева по носу.",
+     "ua": "Контейнеровоз ліворуч по носу.",
+     "pl": "Kontenerowiec na lewym dziobie.",
+     "ro": "Un portcontainer în prova babord."
+    },
+    "forms": [
+     "bow",
+     "bows"
+    ]
+   },
+   {
+    "w": "astern",
+    "ipa": "/əˈstɜːn/",
+    "cyr": "эстё:н",
+    "tr": {
+     "en": "behind the ship",
+     "ru": "за кормой, позади",
+     "ua": "за кормою, позаду",
+     "pl": "za rufą, z tyłu",
+     "ro": "la pupa, în urmă"
+    },
+    "ex": "I will pass astern of you.",
+    "exTr": {
+     "ru": "Я пройду у вас за кормой.",
+     "ua": "Я пройду у вас за кормою.",
+     "pl": "Przejdę za waszą rufą.",
+     "ro": "Voi trece pe la pupa dumneavoastră."
+    },
+    "forms": [
+     "astern"
+    ]
+   },
+   {
+    "w": "ahead",
+    "ipa": "/əˈhed/",
+    "cyr": "эхэ́д",
+    "tr": {
+     "en": "in front of the ship",
+     "ru": "впереди, по носу",
+     "ua": "попереду, по носу",
+     "pl": "przed dziobem, z przodu",
+     "ro": "în față, înainte"
+    },
+    "ex": "Avoid crossing ahead of the other ship.",
+    "exTr": {
+     "ru": "Избегайте пересекать курс впереди другого судна.",
+     "ua": "Уникайте перетинати курс попереду іншого судна.",
+     "pl": "Unikaj przecinania kursu przed dziobem drugiego statku.",
+     "ro": "Evitați să traversați prin fața celeilalte nave."
+    },
+    "forms": [
+     "ahead"
+    ]
+   },
+   {
+    "w": "short blast",
+    "ipa": "/ʃɔːt blɑːst/",
+    "cyr": "шо:т бла:ст",
+    "tr": {
+     "en": "a whistle sound of about one second",
+     "ru": "короткий звук (около секунды)",
+     "ua": "короткий звук (близько секунди)",
+     "pl": "krótki dźwięk (około sekundy)",
+     "ro": "sunet scurt (cam o secundă)"
+    },
+    "ex": "One short blast: I am altering my course to starboard.",
+    "exTr": {
+     "ru": "Один короткий: изменяю курс вправо.",
+     "ua": "Один короткий: змінюю курс праворуч.",
+     "pl": "Jeden krótki: zmieniam kurs w prawo.",
+     "ro": "Un sunet scurt: schimb drumul la tribord."
+    },
+    "forms": [
+     "blast",
+     "blasts",
+     "short"
+    ]
+   },
+   {
+    "w": "prolonged",
+    "ipa": "/prəˈlɒŋd/",
+    "cyr": "прэло́нд",
+    "tr": {
+     "en": "a whistle sound of four to six seconds",
+     "ru": "продолжительный (звук 4–6 секунд)",
+     "ua": "тривалий (звук 4–6 секунд)",
+     "pl": "długi (dźwięk 4–6 sekund)",
+     "ro": "prelung (sunet de 4–6 secunde)"
+    },
+    "ex": "Two prolonged and two short blasts.",
+    "exTr": {
+     "ru": "Два продолжительных и два коротких.",
+     "ua": "Два тривалих і два коротких.",
+     "pl": "Dwa długie i dwa krótkie.",
+     "ro": "Două sunete prelungi și două scurte."
+    },
+    "forms": [
+     "prolonged"
+    ]
+   },
+   {
+    "w": "narrow channel",
+    "ipa": "/ˈnærəʊ ˈtʃænl/",
+    "cyr": "нэ́роу чэнл",
+    "tr": {
+     "en": "a narrow passage or fairway where ships must keep to the right",
+     "ru": "узкий проход, фарватер",
+     "ua": "вузький прохід, фарватер",
+     "pl": "wąskie przejście, tor wodny",
+     "ro": "canal îngust, șenal"
+    },
+    "ex": "In a narrow channel keep to the starboard side.",
+    "exTr": {
+     "ru": "В узком проходе держитесь правой стороны.",
+     "ua": "У вузькому проході тримайтеся правого боку.",
+     "pl": "W wąskim przejściu trzymaj się prawej strony.",
+     "ro": "Într-un canal îngust ține partea de tribord."
+    },
+    "forms": [
+     "narrow",
+     "channel"
+    ]
+   },
+   {
+    "w": "traffic separation scheme",
+    "ipa": "/ˈtræfɪk ˌsepəˈreɪʃn skiːm/",
+    "cyr": "трэ́фик сэпэрэ́йшн ски:м",
+    "tr": {
+     "en": "lanes at sea for traffic in each direction; TSS",
+     "ru": "система разделения движения (СРД)",
+     "ua": "система розділення руху",
+     "pl": "system rozgraniczenia ruchu (TSS)",
+     "ro": "schemă de separare a traficului (TSS)"
+    },
+    "ex": "Cross a traffic separation scheme at right angles.",
+    "exTr": {
+     "ru": "Систему разделения движения пересекайте под прямым углом.",
+     "ua": "Систему розділення руху перетинайте під прямим кутом.",
+     "pl": "System rozgraniczenia ruchu przecinaj pod kątem prostym.",
+     "ro": "Traversați o schemă de separare a traficului în unghi drept."
+    },
+    "forms": [
+     "traffic",
+     "separation",
+     "scheme",
+     "tss"
+    ]
+   },
+   {
+    "w": "AIS",
+    "ipa": "/ˌeɪ aɪ ˈes/",
+    "cyr": "эй ай эс",
+    "tr": {
+     "en": "the system that shows ships' names, positions and courses",
+     "ru": "АИС — автоматическая идентификационная система",
+     "ua": "АІС — автоматична ідентифікаційна система",
+     "pl": "AIS — system automatycznej identyfikacji",
+     "ro": "AIS — sistemul de identificare automată"
+    },
+    "ex": "Ocean Pearl on the AIS.",
+    "exTr": {
+     "ru": "На АИС — «Ocean Pearl».",
+     "ua": "На АІС — «Ocean Pearl».",
+     "pl": "Na AIS — „Ocean Pearl”.",
+     "ro": "Pe AIS — „Ocean Pearl”."
+    },
+    "forms": [
+     "ais"
+    ]
+   },
+   {
+    "w": "identify",
+    "ipa": "/aɪˈdentɪfaɪ/",
+    "cyr": "айдэ́нтифай",
+    "tr": {
+     "en": "to say clearly which ship you mean",
+     "ru": "опознать, обозначить",
+     "ua": "розпізнати, позначити",
+     "pl": "zidentyfikować",
+     "ro": "a identifica"
+    },
+    "ex": "Identify the ship by name and position.",
+    "exTr": {
+     "ru": "Обозначьте судно по названию и месту.",
+     "ua": "Позначте судно за назвою й місцем.",
+     "pl": "Zidentyfikuj statek po nazwie i pozycji.",
+     "ro": "Identificați nava după nume și poziție."
+    },
+    "forms": [
+     "identify",
+     "identified",
+     "identification"
+    ]
+   },
+   {
+    "w": "close-quarters situation",
+    "ipa": "/ˌkləʊs ˈkwɔːtəz/",
+    "cyr": "клоус кво́:тэз",
+    "tr": {
+     "en": "ships so close that one action may not be enough to avoid collision",
+     "ru": "ситуация чрезмерного сближения",
+     "ua": "ситуація надмірного зближення",
+     "pl": "sytuacja nadmiernego zbliżenia",
+     "ro": "situație de foarte mare apropiere"
+    },
+    "ex": "Act early to avoid a close-quarters situation.",
+    "exTr": {
+     "ru": "Действуйте заранее, чтобы не допустить чрезмерного сближения.",
+     "ua": "Дійте заздалегідь, щоб не допустити надмірного зближення.",
+     "pl": "Działaj wcześnie, by uniknąć nadmiernego zbliżenia.",
+     "ro": "Acționați din timp ca să evitați o situație de foarte mare apropiere."
+    },
+    "forms": [
+     "close-quarters",
+     "quarters"
+    ]
+   },
+   {
+    "w": "safe distance",
+    "ipa": "/seɪf ˈdɪstəns/",
+    "cyr": "сэйф ди́стэнс",
+    "tr": {
+     "en": "a distance that leaves room for error",
+     "ru": "безопасное расстояние",
+     "ua": "безпечна відстань",
+     "pl": "bezpieczna odległość",
+     "ro": "distanță sigură"
+    },
+    "ex": "Pass at a safe distance.",
+    "exTr": {
+     "ru": "Расходитесь на безопасном расстоянии.",
+     "ua": "Розходьтеся на безпечній відстані.",
+     "pl": "Mijaj w bezpiecznej odległości.",
+     "ro": "Treceți la o distanță sigură."
+    },
+    "forms": [
+     "distance",
+     "safe"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Ocean Pearl, this is Baltic Star. You are on my port bow, bearing three zero zero, distance four miles.",
+    "tr": {
+     "ru": "«Ocean Pearl», я «Baltic Star». Вы у меня слева по носу, пеленг триста, дистанция четыре мили.",
+     "ua": "«Ocean Pearl», я «Baltic Star». Ви в мене ліворуч по носу, пеленг триста, дистанція чотири милі.",
+     "pl": "Ocean Pearl, tu Baltic Star. Jesteście na moim lewym dziobie, namiar trzysta, odległość cztery mile.",
+     "ro": "Ocean Pearl, aici Baltic Star. Sunteți în prova babord, relevment trei sute, distanța patru mile."
+    },
+    "note": {
+     "en": "Name the ship from the AIS and give where she is from you. \"Ship on my port bow\" alone may be answered by the wrong ship.",
+     "ru": "Назовите судно по АИС и укажите, где оно от вас. На одно «судно слева по носу» может ответить не то судно.",
+     "ua": "Назвіть судно за АІС і вкажіть, де воно від вас. На саме «судно ліворуч по носу» може відповісти не те судно.",
+     "pl": "Nazwij statek z AIS i powiedz, gdzie jest względem ciebie. Na samo „statek na lewym dziobie” może odpowiedzieć niewłaściwy statek.",
+     "ro": "Numiți nava după AIS și spuneți unde e față de voi. La un simplu „nava din prova babord” poate răspunde altă navă."
+    }
+   },
+   {
+    "en": "What are your intentions?",
+    "tr": {
+     "ru": "Каковы ваши намерения?",
+     "ua": "Які ваші наміри?",
+     "pl": "Jakie są wasze zamiary?",
+     "ro": "Care sunt intențiile dumneavoastră?"
+    }
+   },
+   {
+    "en": "I intend to alter course to starboard and pass astern of you.",
+    "tr": {
+     "ru": "Намерен изменить курс вправо и пройти у вас за кормой.",
+     "ua": "Маю намір змінити курс праворуч і пройти у вас за кормою.",
+     "pl": "Zamierzam zmienić kurs w prawo i przejść za waszą rufą.",
+     "ro": "Intenționez să vin la tribord și să trec pe la pupa dumneavoastră."
+    }
+   },
+   {
+    "en": "I am keeping my course and speed.",
+    "tr": {
+     "ru": "Сохраняю курс и скорость.",
+     "ua": "Зберігаю курс і швидкість.",
+     "pl": "Utrzymuję kurs i prędkość.",
+     "ro": "Îmi mențin drumul și viteza."
+    },
+    "note": {
+     "en": "This is what the stand-on vessel says — and does (COLREG Rule 17).",
+     "ru": "Так говорит — и так делает — судно, сохраняющее курс и скорость (Правило 17 МППСС).",
+     "ua": "Так каже — і так робить — судно, що зберігає курс і швидкість (Правило 17 МППЗС).",
+     "pl": "Tak mówi — i tak robi — statek uprzywilejowany (prawidło 17 MPZZM).",
+     "ro": "Asta spune — și face — nava care își menține drumul (Regula 17 COLREG)."
+    }
+   },
+   {
+    "en": "The bearing is steady and the range is closing.",
+    "tr": {
+     "ru": "Пеленг не меняется, дистанция сокращается.",
+     "ua": "Пеленг не змінюється, дистанція скорочується.",
+     "pl": "Namiar stały, odległość maleje.",
+     "ro": "Relevmentul e constant și distanța scade."
+    },
+    "note": {
+     "en": "A steady bearing with a closing range means risk of collision.",
+     "ru": "Постоянный пеленг при сокращающейся дистанции — опасность столкновения.",
+     "ua": "Постійний пеленг за скорочення дистанції — небезпека зіткнення.",
+     "pl": "Stały namiar przy malejącej odległości oznacza ryzyko zderzenia.",
+     "ro": "Relevment constant cu distanță în scădere înseamnă risc de abordaj."
+    }
+   },
+   {
+    "en": "The bearing is drawing aft. She will pass clear.",
+    "tr": {
+     "ru": "Пеленг уходит на корму. Она разойдётся чисто.",
+     "ua": "Пеленг іде на корму. Вона розійдеться чисто.",
+     "pl": "Namiar przesuwa się ku rufie. Przejdzie bezpiecznie.",
+     "ro": "Relevmentul se deplasează spre pupa. Va trece liber."
+    }
+   },
+   {
+    "en": "I wish to overtake you on your port side.",
+    "tr": {
+     "ru": "Хочу обогнать вас по вашему левому борту.",
+     "ua": "Хочу обігнати вас по вашому лівому борту.",
+     "pl": "Chcę wyprzedzić was z waszej lewej burty.",
+     "ro": "Doresc să vă depășesc prin babordul dumneavoastră."
+    }
+   },
+   {
+    "en": "You may overtake on my port side.",
+    "tr": {
+     "ru": "Можете обгонять по моему левому борту.",
+     "ua": "Можете обганяти по моєму лівому борту.",
+     "pl": "Możecie wyprzedzać z mojej lewej burty.",
+     "ro": "Puteți depăși prin babordul meu."
+    }
+   },
+   {
+    "en": "I am altering course to starboard.",
+    "tr": {
+     "ru": "Изменяю курс вправо.",
+     "ua": "Змінюю курс праворуч.",
+     "pl": "Zmieniam kurs w prawo.",
+     "ro": "Schimb drumul la tribord."
+    },
+    "note": {
+     "en": "Said on VHF, or given as one short blast on the whistle.",
+     "ru": "Говорят по УКВ или дают одним коротким звуком.",
+     "ua": "Кажуть по УКХ або дають одним коротким звуком.",
+     "pl": "Mówi się przez UKF albo daje jednym krótkim dźwiękiem.",
+     "ro": "Se spune pe VHF sau se dă printr-un sunet scurt."
+    }
+   },
+   {
+    "en": "Please confirm: you are the container vessel on my port bow?",
+    "tr": {
+     "ru": "Подтвердите: вы — контейнеровоз у меня слева по носу?",
+     "ua": "Підтвердьте: ви — контейнеровоз у мене ліворуч по носу?",
+     "pl": "Proszę potwierdzić: jesteście kontenerowcem na moim lewym dziobie?",
+     "ro": "Confirmați: sunteți portcontainerul din prova mea babord?"
+    }
+   },
+   {
+    "en": "We will pass port to port.",
+    "tr": {
+     "ru": "Расходимся левыми бортами.",
+     "ua": "Розходимося лівими бортами.",
+     "pl": "Mijamy się lewymi burtami.",
+     "ro": "Trecem babord la babord."
+    }
+   },
+   {
+    "en": "Call the Master.",
+    "tr": {
+     "ru": "Вызовите капитана.",
+     "ua": "Викличте капітана.",
+     "pl": "Wezwij kapitana.",
+     "ro": "Chemați comandantul."
+    },
+    "note": {
+     "en": "Standing orders say when the OOW must call the Master — a close-quarters situation is always one of them.",
+     "ru": "Постоянные распоряжения говорят, когда вахтенный обязан вызвать капитана, — чрезмерное сближение всегда в их числе.",
+     "ua": "Постійні розпорядження кажуть, коли вахтовий зобов'язаний викликати капітана, — надмірне зближення завжди серед них.",
+     "pl": "Polecenia stałe mówią, kiedy oficer wachtowy musi wezwać kapitana — nadmierne zbliżenie zawsze do nich należy.",
+     "ro": "Ordinele permanente spun când ofițerul de cart trebuie să cheme comandantul — o situație de foarte mare apropiere e mereu printre ele."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "COLREG and VHF: who gives way, and how to talk about it",
+    "ru": "МППСС и УКВ: кто уступает и как об этом говорить",
+    "ua": "МППЗС і УКХ: хто поступається і як про це говорити",
+    "pl": "MPZZM i UKF: kto ustępuje i jak o tym mówić",
+    "ro": "COLREG și VHF: cine se ferește și cum vorbești despre asta"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Is there a risk of collision? (Rules 5–7)",
+      "ru": "Есть ли опасность столкновения? (Правила 5–7)",
+      "ua": "Чи є небезпека зіткнення? (Правила 5–7)",
+      "pl": "Czy jest ryzyko zderzenia? (prawidła 5–7)",
+      "ro": "Există risc de abordaj? (Regulile 5–7)"
+     },
+     "body": {
+      "en": "Everything starts with a proper lookout by sight, hearing and radar (Rule 5) and a safe speed (Rule 6). Rule 7 then asks whether a **risk of collision** exists:\n• it does if the compass **bearing** of an approaching ship does not change appreciably\n• it may exist even when the bearing changes — with a very large ship, a tow, or at close range\n• radar and ARPA give the **CPA** and the time to it (TCPA), but only when plotted long enough; don't decide on scanty radar information\n• if in doubt, risk of collision is deemed to exist\n\nA steady bearing and a closing range is the picture to act on.",
+      "ru": "Всё начинается с надлежащего наблюдения — зрением, слухом и радаром (Правило 5) — и безопасной скорости (Правило 6). Затем Правило 7 спрашивает, есть ли **опасность столкновения**:\n• есть, если компасный **пеленг** приближающегося судна заметно не меняется\n• может быть и при меняющемся пеленге — с очень большим судном, буксиром с возом или на малой дистанции\n• радар и САРП дают **ДКС** и время до неё, но только при достаточно долгой прокладке; не делайте выводов по скудной радиолокационной информации\n• при сомнении считается, что опасность есть\n\nПостоянный пеленг при сокращающейся дистанции — картина, по которой надо действовать.",
+      "ua": "Усе починається з належного спостереження — зором, слухом і радаром (Правило 5) — і безпечної швидкості (Правило 6). Далі Правило 7 питає, чи є **небезпека зіткнення**:\n• є, якщо компасний **пеленг** судна, що наближається, помітно не змінюється\n• може бути й за змінного пеленга — з дуже великим судном, буксиром із возом чи на малій дистанції\n• радар і САРП дають **CPA** й час до неї, але лише за досить довгої прокладки; не робіть висновків за скупою радіолокаційною інформацією\n• у разі сумніву вважається, що небезпека є\n\nПостійний пеленг за скорочення дистанції — картина, за якою треба діяти.",
+      "pl": "Wszystko zaczyna się od właściwej obserwacji — wzrokiem, słuchem i radarem (prawidło 5) — i bezpiecznej prędkości (prawidło 6). Potem prawidło 7 pyta, czy istnieje **ryzyko zderzenia**:\n• istnieje, jeśli **namiar** kompasowy zbliżającego się statku wyraźnie się nie zmienia\n• może istnieć nawet przy zmiennym namiarze — przy bardzo dużym statku, holu lub na małej odległości\n• radar i ARPA dają **CPA** i czas do niej, ale tylko przy dostatecznie długim ploterowaniu; nie wyciągaj wniosków z niepełnej informacji radarowej\n• w razie wątpliwości przyjmuje się, że ryzyko istnieje\n\nStały namiar przy malejącej odległości to obraz, na który trzeba zareagować.",
+      "ro": "Totul începe cu o veghe corespunzătoare — vizual, auditiv și cu radarul (Regula 5) — și o viteză de siguranță (Regula 6). Apoi Regula 7 întreabă dacă există **risc de abordaj**:\n• există dacă **relevmentul** la compas al navei care se apropie nu se schimbă apreciabil\n• poate exista chiar dacă relevmentul se schimbă — cu o navă foarte mare, un convoi remorcat sau la distanță mică\n• radarul și ARPA dau **CPA** și timpul până la ea, dar numai după o plotare suficient de lungă; nu decideți pe informații radar insuficiente\n• în caz de îndoială, se consideră că riscul există\n\nRelevment constant cu distanță în scădere — asta e imaginea la care trebuie să acționați."
+     }
+    },
+    {
+     "h": {
+      "en": "Who gives way (Rules 13–17)",
+      "ru": "Кто уступает дорогу (Правила 13–17)",
+      "ua": "Хто поступається дорогою (Правила 13–17)",
+      "pl": "Kto ustępuje z drogi (prawidła 13–17)",
+      "ro": "Cine se ferește (Regulile 13–17)"
+     },
+     "body": {
+      "en": "Between two power-driven ships in sight of one another:\n• **overtaking** (Rule 13): coming up from more than 22.5° abaft the other ship's beam. The overtaking ship **keeps clear** until she is finally past and clear — a later change of bearing does not make her a crossing ship.\n• **head-on** (Rule 14): each alters course to **starboard**, so they pass **port** to port.\n• **crossing** (Rule 15): the ship that has the other on her own starboard side keeps out of the way and, if she can, avoids crossing **ahead** of her.\n• the **give-way vessel** (Rule 16) takes early and substantial action.\n• the **stand-on vessel** (Rule 17) keeps her course and speed. She may act once it is clear the give-way ship is not acting, and must act when collision cannot be avoided by the other alone. In a crossing she should not alter to port for a ship on her own port side.",
+      "ru": "Между двумя судами с механическим двигателем, видящими друг друга:\n• **обгон** (Правило 13): приближение с направления более 22,5° позади траверза другого судна. Обгоняющее судно **держится в стороне**, пока окончательно не пройдёт и не отойдёт; последующее изменение пеленга не делает его пересекающим.\n• **встречные курсы** (Правило 14): каждое изменяет курс **вправо** и расходятся **левыми** бортами.\n• **пересечение курсов** (Правило 15): судно, которое видит другое со своего правого борта, уступает дорогу и, если позволяют обстоятельства, не пересекает курс **впереди** него.\n• **судно, уступающее дорогу** (Правило 16), действует заблаговременно и решительно.\n• **судно, сохраняющее курс и скорость** (Правило 17), сохраняет их. Оно может действовать, когда ясно, что другое не предпринимает нужных действий, и обязано действовать, когда столкновения не избежать действиями одного другого. При пересечении оно не должно отворачивать влево от судна, находящегося слева.",
+      "ua": "Між двома суднами з механічним двигуном, що бачать одне одного:\n• **обгін** (Правило 13): наближення з напрямку понад 22,5° позаду траверзу іншого судна. Судно, що обганяє, **тримається осторонь**, доки остаточно не пройде й не відійде; подальша зміна пеленга не робить його тим, що перетинає курс.\n• **зустрічні курси** (Правило 14): кожне змінює курс **праворуч**, і розходяться **лівими** бортами.\n• **перетин курсів** (Правило 15): судно, яке бачить інше зі свого правого борту, поступається дорогою й, якщо дозволяють обставини, не перетинає курс **попереду** нього.\n• **судно, що поступається дорогою** (Правило 16), діє заздалегідь і рішуче.\n• **судно, що зберігає курс і швидкість** (Правило 17), зберігає їх. Воно може діяти, коли ясно, що інше не вживає потрібних дій, і зобов'язане діяти, коли зіткнення не уникнути діями лише іншого. Під час перетину воно не повинно відвертати ліворуч від судна, що ліворуч.",
+      "pl": "Między dwoma statkami o napędzie mechanicznym, które się widzą:\n• **wyprzedzanie** (prawidło 13): zbliżanie się z kierunku ponad 22,5° za trawersem drugiego statku. Statek wyprzedzający **schodzi z drogi**, aż ostatecznie minie i oddali się; późniejsza zmiana namiaru nie czyni go statkiem przecinającym.\n• **kursy przeciwne** (prawidło 14): każdy zmienia kurs **w prawo** i mijają się **lewymi** burtami.\n• **przecinanie się kursów** (prawidło 15): statek, który ma drugi po swojej prawej burcie, ustępuje mu z drogi i w miarę możliwości nie przecina kursu **przed** jego dziobem.\n• **statek ustępujący z drogi** (prawidło 16) działa wcześnie i zdecydowanie.\n• **statek uprzywilejowany** (prawidło 17) zachowuje kurs i prędkość. Może działać, gdy jasne jest, że drugi nie podejmuje działań, a musi, gdy zderzenia nie da się uniknąć działaniem samego drugiego. Przy przecinaniu kursów nie powinien zmieniać kursu w lewo względem statku po swojej lewej burcie.",
+      "ro": "Între două nave cu propulsie mecanică care se văd:\n• **depășirea** (Regula 13): apropierea dintr-o direcție de peste 22,5° înapoia traversului celeilalte nave. Nava care depășește **se ferește** până trece definitiv și se îndepărtează; o schimbare ulterioară de relevment nu o face navă care traversează.\n• **drumuri opuse** (Regula 14): fiecare vine la **tribord**, ca să treacă **babord** la babord.\n• **traversarea** (Regula 15): nava care o are pe cealaltă în tribordul ei se ferește și, dacă se poate, evită să treacă prin **fața** ei.\n• **nava care se ferește** (Regula 16) acționează din timp și hotărât.\n• **nava care își menține drumul** (Regula 17) își păstrează drumul și viteza. Poate acționa când e clar că cealaltă nu acționează și trebuie să acționeze când abordajul nu poate fi evitat doar de cealaltă. La traversare nu trebuie să vină la babord pentru o navă aflată în babordul ei."
+     }
+    },
+    {
+     "h": {
+      "en": "Action that the other ship can see (Rule 8)",
+      "ru": "Действия, которые видны другому судну (Правило 8)",
+      "ua": "Дії, які видно іншому судну (Правило 8)",
+      "pl": "Działanie widoczne dla drugiego statku (prawidło 8)",
+      "ro": "Manevre pe care cealaltă navă le vede (Regula 8)"
+     },
+     "body": {
+      "en": "Action to avoid collision must be:\n• positive, in ample time and in good seamanship\n• large enough to be readily apparent to the other ship, by eye or by radar — avoid a series of small **alterations**\n• a course alteration alone is often best when there is sea room, provided it is in good time and does not lead into another **close-quarters situation**\n• such that the ships pass at a **safe distance** — and its effect is checked until the other ship is finally past and clear\n• if needed, slow down, stop or go astern\n\nTen degrees at night may look like nothing on the other bridge. Thirty or more, made early, tells them what you are doing.",
+      "ru": "Действия для предупреждения столкновения должны быть:\n• уверенными, своевременными и соответствовать хорошей морской практике\n• достаточно большими, чтобы другое судно сразу заметило их визуально или по радару, — избегайте серии мелких **изменений**\n• при достаточном пространстве часто лучше всего одно изменение курса, если оно сделано вовремя и не ведёт к другой **ситуации чрезмерного сближения**\n• такими, чтобы суда разошлись на **безопасном расстоянии**, — и их результат проверяют, пока другое судно окончательно не пройдёт\n• при необходимости уменьшите ход, остановитесь или дайте задний\n\nДесять градусов ночью на другом мостике могут остаться незамеченными. Тридцать и больше, сделанные заранее, ясно говорят, что вы делаете.",
+      "ua": "Дії для запобігання зіткненню мають бути:\n• упевненими, своєчасними й відповідати добрій морській практиці\n• досить великими, щоб інше судно одразу помітило їх візуально чи радаром, — уникайте серії дрібних **змін**\n• за достатнього простору часто найкраще одна зміна курсу, якщо вона вчасна й не веде до іншої **ситуації надмірного зближення**\n• такими, щоб судна розійшлися на **безпечній відстані**, — і їхній результат перевіряють, поки інше судно остаточно не пройде\n• за потреби зменште хід, зупиніться чи дайте задній\n\nДесять градусів уночі на іншому містку можуть лишитися непоміченими. Тридцять і більше, зроблені заздалегідь, ясно кажуть, що ви робите.",
+      "pl": "Działanie dla uniknięcia zderzenia musi być:\n• zdecydowane, podjęte w porę i zgodne z dobrą praktyką morską\n• na tyle duże, by drugi statek łatwo je zauważył wzrokiem lub radarem — unikaj serii małych **zmian**\n• przy wystarczającej przestrzeni często najlepsza jest sama zmiana kursu, jeśli jest w porę i nie prowadzi do kolejnego **nadmiernego zbliżenia**\n• takie, by statki minęły się w **bezpiecznej odległości** — a jego skutek sprawdza się, aż drugi statek ostatecznie minie\n• w razie potrzeby zmniejsz prędkość, zatrzymaj się lub daj wstecz\n\nDziesięć stopni w nocy może zostać niezauważone na drugim mostku. Trzydzieści i więcej, zrobione wcześnie, mówi jasno, co robisz.",
+      "ro": "Manevra de evitare a abordajului trebuie să fie:\n• hotărâtă, făcută din timp și conformă bunei practici marinărești\n• destul de mare ca cealaltă navă s-o observe imediat, vizual sau la radar — evitați o serie de **schimbări** mici\n• o simplă schimbare de drum e adesea cea mai bună când e spațiu, dacă e făcută la timp și nu duce la o altă **situație de foarte mare apropiere**\n• astfel încât navele să treacă la o **distanță sigură** — iar efectul ei se urmărește până cealaltă navă trece definitiv\n• la nevoie, reduceți viteza, opriți sau dați înapoi\n\nZece grade noaptea pot trece neobservate pe cealaltă punte de comandă. Treizeci sau mai mult, făcute din timp, spun clar ce faceți."
+     }
+    },
+    {
+     "h": {
+      "en": "VHF: useful, but not a rule",
+      "ru": "УКВ: полезно, но это не правило",
+      "ua": "УКХ: корисно, але це не правило",
+      "pl": "UKF: przydatne, ale to nie prawidło",
+      "ro": "VHF: util, dar nu e o regulă"
+     },
+     "body": {
+      "en": "The COLREG say nothing about agreements made on VHF, and no conversation changes what the rules require of you. Collisions have followed VHF calls: the wrong ship answered, each bridge understood something different, or the time spent talking was the time needed to act.\n\nIf you call:\n• **identify** the ship exactly — name from the **AIS**, her bearing and distance from you, her course\n• use Standard Marine Communication Phrases: \"What are your **intentions**?\", \"I intend to…\", \"I am altering course to…\"\n• keep it short, repeat back what you understood, and agree only to what the rules already ask\n• keep watching: radar, bearing, lights — the action, not the call, avoids the collision",
+      "ru": "МППСС ничего не говорят о договорённостях по УКВ, и никакой разговор не меняет того, что правила требуют от вас. Столкновения случались после вызовов по УКВ: ответило не то судно, мостики поняли разное, или время на разговор было временем, нужным для манёвра.\n\nЕсли вызываете:\n• **обозначьте** судно точно — название по **АИС**, его пеленг и дистанцию от вас, его курс\n• используйте Стандартные фразы ИМО для общения на море: «What are your **intentions**?», «I intend to…», «I am altering course to…»\n• говорите коротко, повторите, что поняли, и соглашайтесь только на то, что и так требуют правила\n• продолжайте наблюдать: радар, пеленг, огни — столкновение предупреждает манёвр, а не вызов",
+      "ua": "МППЗС нічого не кажуть про домовленості по УКХ, і жодна розмова не змінює того, що правила вимагають від вас. Зіткнення траплялися після викликів по УКХ: відповіло не те судно, містки зрозуміли різне, або час на розмову був часом, потрібним для маневру.\n\nЯкщо викликаєте:\n• **позначте** судно точно — назва за **АІС**, його пеленг і дистанція від вас, його курс\n• використовуйте Стандартні фрази ІМО для спілкування на морі: «What are your **intentions**?», «I intend to…», «I am altering course to…»\n• кажіть коротко, повторіть, що зрозуміли, і погоджуйтеся лише на те, що й так вимагають правила\n• продовжуйте спостерігати: радар, пеленг, вогні — зіткненню запобігає маневр, а не виклик",
+      "pl": "MPZZM nic nie mówią o uzgodnieniach przez UKF i żadna rozmowa nie zmienia tego, czego prawidła od ciebie wymagają. Do zderzeń dochodziło po wywołaniach przez UKF: odpowiedział niewłaściwy statek, każdy mostek zrozumiał co innego albo czas rozmowy był czasem potrzebnym na manewr.\n\nJeśli wywołujesz:\n• **zidentyfikuj** statek dokładnie — nazwa z **AIS**, jego namiar i odległość od ciebie, jego kurs\n• używaj Standardowych Zwrotów IMO: „What are your **intentions**?”, „I intend to…”, „I am altering course to…”\n• mów krótko, powtórz, co zrozumiałeś, i zgadzaj się tylko na to, czego i tak wymagają prawidła\n• obserwuj dalej: radar, namiar, światła — zderzeniu zapobiega manewr, nie wywołanie",
+      "ro": "COLREG nu spun nimic despre înțelegeri făcute pe VHF și nicio convorbire nu schimbă ce vă cer regulile. Au fost abordaje după apeluri pe VHF: a răspuns altă navă, fiecare punte a înțeles altceva sau timpul vorbit era timpul necesar manevrei.\n\nDacă apelați:\n• **identificați** nava exact — numele de pe **AIS**, relevmentul și distanța ei față de voi, drumul ei\n• folosiți Frazele standard IMO de comunicare pe mare: „What are your **intentions**?”, „I intend to…”, „I am altering course to…”\n• vorbiți scurt, repetați ce ați înțeles și acceptați doar ce cer oricum regulile\n• urmăriți în continuare: radar, relevment, lumini — manevra, nu apelul, evită abordajul"
+     },
+     "tip": {
+      "en": "Before you call, decide what you will do if nobody answers. Then you lose nothing by calling.",
+      "ru": "Прежде чем вызывать, решите, что будете делать, если никто не ответит. Тогда вызов ничего у вас не отнимет.",
+      "ua": "Перш ніж викликати, вирішіть, що робитимете, якщо ніхто не відповість. Тоді виклик нічого у вас не забере.",
+      "pl": "Zanim wywołasz, zdecyduj, co zrobisz, jeśli nikt nie odpowie. Wtedy wywołanie nic ci nie odbierze.",
+      "ro": "Înainte să apelați, hotărâți ce faceți dacă nu răspunde nimeni. Atunci apelul nu vă costă nimic."
+     }
+    },
+    {
+     "h": {
+      "en": "Sound signals (Rules 32 and 34)",
+      "ru": "Звуковые сигналы (Правила 32 и 34)",
+      "ua": "Звукові сигнали (Правила 32 і 34)",
+      "pl": "Sygnały dźwiękowe (prawidła 32 i 34)",
+      "ro": "Semnale sonore (Regulile 32 și 34)"
+     },
+     "body": {
+      "en": "A **short blast** lasts about one second, a **prolonged** blast four to six seconds. Ships in sight of one another use:\n• one short — I am altering my course to starboard\n• two short — I am altering my course to port\n• three short — I am operating astern propulsion\n• at least five short and rapid — I don't understand your intentions or doubt your action is enough\n\nIn a **narrow channel** or fairway, when the ship ahead must make room to be overtaken:\n• two prolonged + one short — I intend to overtake you on your starboard side\n• two prolonged + two short — I intend to overtake you on your port side\n• prolonged, short, prolonged, short — the ship ahead agrees\n\nLight flashes may be used as well, with the same meaning.",
+      "ru": "**Короткий звук** длится около секунды, **продолжительный** — от четырёх до шести секунд. Суда, видящие друг друга, используют:\n• один короткий — изменяю курс вправо\n• два коротких — изменяю курс влево\n• три коротких — мои движители работают на задний ход\n• не менее пяти коротких частых — не понимаю ваших намерений или сомневаюсь, что ваших действий достаточно\n\nВ **узком проходе** или на фарватере, когда судно впереди должно дать место для обгона:\n• два продолжительных + один короткий — намерен обогнать вас по вашему правому борту\n• два продолжительных + два коротких — намерен обогнать вас по вашему левому борту\n• продолжительный, короткий, продолжительный, короткий — судно впереди согласно\n\nМожно дополнять световыми проблесками с тем же значением.",
+      "ua": "**Короткий звук** триває близько секунди, **тривалий** — від чотирьох до шести секунд. Судна, що бачать одне одного, використовують:\n• один короткий — змінюю курс праворуч\n• два короткі — змінюю курс ліворуч\n• три короткі — мої рушії працюють на задній хід\n• щонайменше п'ять коротких частих — не розумію ваших намірів або сумніваюся, що ваших дій досить\n\nУ **вузькому проході** чи на фарватері, коли судно попереду має дати місце для обгону:\n• два тривалі + один короткий — маю намір обігнати вас по вашому правому борту\n• два тривалі + два короткі — маю намір обігнати вас по вашому лівому борту\n• тривалий, короткий, тривалий, короткий — судно попереду згодне\n\nМожна доповнювати світловими проблисками з тим самим значенням.",
+      "pl": "**Krótki dźwięk** trwa około sekundy, **długi** — od czterech do sześciu sekund. Statki, które się widzą, używają:\n• jeden krótki — zmieniam kurs w prawo\n• dwa krótkie — zmieniam kurs w lewo\n• trzy krótkie — pracuję napędem wstecz\n• co najmniej pięć krótkich, szybkich — nie rozumiem twoich zamiarów lub wątpię, czy twoje działanie wystarczy\n\nW **wąskim przejściu** lub torze wodnym, gdy statek z przodu musi zrobić miejsce do wyprzedzenia:\n• dwa długie + jeden krótki — zamierzam wyprzedzić cię z twojej prawej burty\n• dwa długie + dwa krótkie — zamierzam wyprzedzić cię z twojej lewej burty\n• długi, krótki, długi, krótki — statek z przodu się zgadza\n\nMożna je uzupełniać błyskami światła o tym samym znaczeniu.",
+      "ro": "Un **sunet scurt** durează cam o secundă, unul **prelung** — patru până la șase secunde. Navele care se văd folosesc:\n• un scurt — schimb drumul la tribord\n• două scurte — schimb drumul la babord\n• trei scurte — mașina mea dă înapoi\n• cel puțin cinci scurte și rapide — nu vă înțeleg intențiile sau mă îndoiesc că manevra voastră e suficientă\n\nÎntr-un **canal îngust** sau șenal, când nava din față trebuie să facă loc pentru depășire:\n• două prelungi + unul scurt — intenționez să vă depășesc prin tribordul dumneavoastră\n• două prelungi + două scurte — intenționez să vă depășesc prin babordul dumneavoastră\n• prelung, scurt, prelung, scurt — nava din față e de acord\n\nSe pot adăuga semnale luminoase cu același înțeles."
+     }
+    },
+    {
+     "h": {
+      "en": "Narrow channels and traffic separation schemes (Rules 9 and 10)",
+      "ru": "Узкие проходы и системы разделения движения (Правила 9 и 10)",
+      "ua": "Вузькі проходи та системи розділення руху (Правила 9 і 10)",
+      "pl": "Wąskie przejścia i systemy rozgraniczenia ruchu (prawidła 9 i 10)",
+      "ro": "Canale înguste și scheme de separare a traficului (Regulile 9 și 10)"
+     },
+     "body": {
+      "en": "• In a **narrow channel** keep as near the outer limit on your starboard side as is safe and practicable, and do not impede a ship that can navigate only inside it.\n• Overtake there only when the ship ahead has agreed and made room — with the sound signals above — and still keep clear.\n• In a **traffic separation scheme** follow the lane in the general direction of traffic and keep out of the separation zone.\n• If you must cross a lane, do it on a heading as nearly as practicable at right angles to the traffic flow.\n• The rules for overtaking, crossing and the rest still apply inside a channel or a scheme.\n\nNote every call, signal and alteration in the log with the time, and call the Master as your standing orders say.",
+      "ru": "• В **узком проходе** держитесь как можно ближе к внешней кромке с правой стороны, насколько это безопасно и практически возможно, и не затрудняйте движение судна, которое может идти только в нём.\n• Обгоняйте там лишь когда судно впереди согласилось и дало место — со звуковыми сигналами выше, — и всё равно держитесь в стороне.\n• В **системе разделения движения** идите по полосе в общем направлении потока и не заходите в зону разделения.\n• Если нужно пересечь полосу, делайте это курсом, как можно ближе к прямому углу к направлению потока.\n• Правила обгона, пересечения и остальные действуют и в проходе, и в системе.\n\nКаждый вызов, сигнал и изменение курса записывайте в журнал со временем и вызывайте капитана, как требуют постоянные распоряжения.",
+      "ua": "• У **вузькому проході** тримайтеся якомога ближче до зовнішньої межі з правого боку, наскільки це безпечно й практично можливо, і не заважайте судну, яке може йти лише в ньому.\n• Обганяйте там лише коли судно попереду погодилося й дало місце — зі звуковими сигналами вище, — і все одно тримайтеся осторонь.\n• У **системі розділення руху** йдіть смугою в загальному напрямку потоку й не заходьте в зону розділення.\n• Якщо треба перетнути смугу, робіть це курсом, якомога ближчим до прямого кута до напрямку потоку.\n• Правила обгону, перетину та інші діють і в проході, і в системі.\n\nКожен виклик, сигнал і зміну курсу записуйте в журнал із часом і викликайте капітана, як вимагають постійні розпорядження.",
+      "pl": "• W **wąskim przejściu** trzymaj się jak najbliżej zewnętrznej granicy po prawej stronie, na ile to bezpieczne i wykonalne, i nie utrudniaj ruchu statkowi, który może płynąć tylko w nim.\n• Wyprzedzaj tam tylko wtedy, gdy statek z przodu się zgodził i zrobił miejsce — z sygnałami jak wyżej — i nadal schodź z drogi.\n• W **systemie rozgraniczenia ruchu** płyń torem w ogólnym kierunku ruchu i nie wchodź w strefę rozgraniczenia.\n• Jeśli musisz przeciąć tor, rób to kursem możliwie bliskim kąta prostego do kierunku ruchu.\n• Prawidła o wyprzedzaniu, przecinaniu kursów i pozostałe obowiązują także w przejściu i w systemie.\n\nKażde wywołanie, sygnał i zmianę kursu zapisuj w dzienniku z godziną i wzywaj kapitana zgodnie z poleceniami stałymi.",
+      "ro": "• Într-un **canal îngust** țineți-vă cât mai aproape de limita exterioară din tribord, cât e sigur și practic, și nu stânjeniți o navă care poate naviga doar în el.\n• Depășiți acolo doar când nava din față a acceptat și a făcut loc — cu semnalele de mai sus — și tot vă feriți.\n• Într-o **schemă de separare a traficului** urmați culoarul în direcția generală a traficului și stați în afara zonei de separare.\n• Dacă trebuie să traversați un culoar, faceți-o cu un drum cât mai aproape de unghiul drept față de fluxul traficului.\n• Regulile de depășire, traversare și celelalte se aplică și în canal, și în schemă.\n\nTreceți în jurnal fiecare apel, semnal și schimbare de drum cu ora și chemați comandantul cum cer ordinele permanente."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "A ship on the port bow",
+    "ru": "Судно слева по носу",
+    "ua": "Судно ліворуч по носу",
+    "pl": "Statek na lewym dziobie",
+    "ro": "O navă în prova babord"
+   },
+   "scene": {
+    "en": "At night in open sea, the Second Officer and the Master watch a crossing ship with a steady bearing, call her on VHF and check that she gives way.",
+    "ru": "Ночью в открытом море второй помощник и капитан наблюдают за судном, пересекающим курс с постоянным пеленгом, вызывают его по УКВ и проверяют, что оно уступает дорогу.",
+    "ua": "Уночі у відкритому морі другий помічник і капітан спостерігають за судном, що перетинає курс із постійним пеленгом, викликають його по УКХ і перевіряють, що воно поступається дорогою.",
+    "pl": "Nocą na otwartym morzu Second Officer i kapitan obserwują statek przecinający kurs ze stałym namiarem, wywołują go przez UKF i sprawdzają, czy ustępuje z drogi.",
+    "ro": "Noaptea, în larg, ofițerul doi și comandantul urmăresc o navă care traversează cu relevment constant, o apelează pe VHF și verifică dacă se ferește."
+   },
+   "lines": [
+    {
+     "speaker": "Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "What's that ship on the port bow?"
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "A container vessel, Captain. Ocean Pearl on the AIS. Bearing three zero zero, four miles. The bearing is steady, and the CPA is zero point three miles."
+    },
+    {
+     "speaker": "Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "She's crossing from our port side, so she's the give-way vessel. We keep our course and speed. Is she doing anything?"
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Nothing yet. Time to CPA, eleven minutes."
+    },
+    {
+     "speaker": "Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Call her. Use her name and position, and keep it short."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Ocean Pearl, Ocean Pearl, this is Baltic Star. You are on my port bow, bearing three zero zero, distance four miles. What are your intentions? Over."
+    },
+    {
+     "speaker": "Ocean Pearl",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Baltic Star, this is Ocean Pearl. I intend to alter course to starboard and pass astern of you. Over."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Ocean Pearl, Baltic Star. Understood: you will alter course to starboard and pass astern of me. I am keeping my course and speed. Out."
+    },
+    {
+     "speaker": "Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "There — one short blast. She's altering to starboard."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Her heading is changing, Captain. The bearing is drawing aft, and the CPA is now one point five miles."
+    },
+    {
+     "speaker": "Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Good. Watch her until she's past and clear. If she had done nothing, we would act ourselves — but not to port."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Understood. I'll write the call and the times in the log."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Что это за судно слева по носу?",
+     "ua": "Що це за судно ліворуч по носу?",
+     "pl": "Co to za statek na lewym dziobie?",
+     "ro": "Ce navă e aceea în prova babord?"
+    },
+    {
+     "ru": "Контейнеровоз, капитан. На АИС — «Ocean Pearl». Пеленг триста, четыре мили. Пеленг не меняется, ДКС — три десятых мили.",
+     "ua": "Контейнеровоз, капітане. На АІС — «Ocean Pearl». Пеленг триста, чотири милі. Пеленг не змінюється, CPA — три десятих милі.",
+     "pl": "Kontenerowiec, kapitanie. Na AIS „Ocean Pearl”. Namiar trzysta, cztery mile. Namiar stały, CPA trzy dziesiąte mili.",
+     "ro": "Un portcontainer, comandante. Pe AIS — „Ocean Pearl”. Relevment trei sute, patru mile. Relevmentul e constant, CPA trei zecimi de milă."
+    },
+    {
+     "ru": "Она пересекает наш курс слева, значит, уступает дорогу она. Мы сохраняем курс и скорость. Она что-нибудь делает?",
+     "ua": "Вона перетинає наш курс ліворуч, отже, поступається вона. Ми зберігаємо курс і швидкість. Вона щось робить?",
+     "pl": "Przecina nasz kurs z lewej, więc to on ustępuje z drogi. My utrzymujemy kurs i prędkość. Robi coś?",
+     "ro": "Traversează din babordul nostru, deci ea trebuie să se ferească. Noi ne menținem drumul și viteza. Face ceva?"
+    },
+    {
+     "ru": "Пока ничего. До ДКС одиннадцать минут.",
+     "ua": "Поки нічого. До CPA одинадцять хвилин.",
+     "pl": "Na razie nic. Czas do CPA jedenaście minut.",
+     "ro": "Încă nimic. Timp până la CPA, unsprezece minute."
+    },
+    {
+     "ru": "Вызовите её. Назовите судно и место — и коротко.",
+     "ua": "Викличте її. Назвіть судно й місце — і коротко.",
+     "pl": "Wywołaj go. Podaj nazwę i pozycję — i krótko.",
+     "ro": "Apelați-o. Folosiți numele și poziția ei și scurt."
+    },
+    {
+     "ru": "«Ocean Pearl», «Ocean Pearl», я «Baltic Star». Вы у меня слева по носу, пеленг триста, дистанция четыре мили. Каковы ваши намерения? Приём.",
+     "ua": "«Ocean Pearl», «Ocean Pearl», я «Baltic Star». Ви в мене ліворуч по носу, пеленг триста, дистанція чотири милі. Які ваші наміри? Прийом.",
+     "pl": "Ocean Pearl, Ocean Pearl, tu Baltic Star. Jesteście na moim lewym dziobie, namiar trzysta, odległość cztery mile. Jakie są wasze zamiary? Odbiór.",
+     "ro": "Ocean Pearl, Ocean Pearl, aici Baltic Star. Sunteți în prova mea babord, relevment trei sute, distanța patru mile. Care sunt intențiile dumneavoastră? Recepție."
+    },
+    {
+     "ru": "«Baltic Star», я «Ocean Pearl». Намерен изменить курс вправо и пройти у вас за кормой. Приём.",
+     "ua": "«Baltic Star», я «Ocean Pearl». Маю намір змінити курс праворуч і пройти у вас за кормою. Прийом.",
+     "pl": "Baltic Star, tu Ocean Pearl. Zamierzam zmienić kurs w prawo i przejść za waszą rufą. Odbiór.",
+     "ro": "Baltic Star, aici Ocean Pearl. Intenționez să vin la tribord și să trec pe la pupa dumneavoastră. Recepție."
+    },
+    {
+     "ru": "«Ocean Pearl», «Baltic Star». Понятно: вы изменяете курс вправо и проходите у меня за кормой. Я сохраняю курс и скорость. Конец связи.",
+     "ua": "«Ocean Pearl», «Baltic Star». Зрозуміло: ви змінюєте курс праворуч і проходите в мене за кормою. Я зберігаю курс і швидкість. Кінець зв'язку.",
+     "pl": "Ocean Pearl, Baltic Star. Zrozumiałam: zmieniacie kurs w prawo i przechodzicie za moją rufą. Utrzymuję kurs i prędkość. Bez odbioru.",
+     "ro": "Ocean Pearl, Baltic Star. Am înțeles: veniți la tribord și treceți pe la pupa mea. Îmi mențin drumul și viteza. Terminat."
+    },
+    {
+     "ru": "Вот — один короткий. Она отворачивает вправо.",
+     "ua": "Ось — один короткий. Вона відвертає праворуч.",
+     "pl": "Proszę — jeden krótki. Zmienia kurs w prawo.",
+     "ro": "Iată — un sunet scurt. Vine la tribord."
+    },
+    {
+     "ru": "Её курс меняется, капитан. Пеленг уходит на корму, ДКС теперь полторы мили.",
+     "ua": "Її курс змінюється, капітане. Пеленг іде на корму, CPA тепер півтори милі.",
+     "pl": "Jego kurs się zmienia, kapitanie. Namiar przesuwa się ku rufie, CPA teraz półtorej mili.",
+     "ro": "Drumul ei se schimbă, comandante. Relevmentul se deplasează spre pupa, CPA acum o milă și jumătate."
+    },
+    {
+     "ru": "Хорошо. Следите, пока она окончательно не пройдёт. Если бы она ничего не делала, мы бы действовали сами — но не влево.",
+     "ua": "Добре. Стежте, поки вона остаточно не пройде. Якби вона нічого не робила, ми б діяли самі — але не ліворуч.",
+     "pl": "Dobrze. Obserwuj go, aż minie. Gdyby nic nie zrobił, działalibyśmy sami — ale nie w lewo.",
+     "ro": "Bine. Urmăriți-o până trece definitiv. Dacă n-ar fi făcut nimic, am fi acționat noi — dar nu la babord."
+    },
+    {
+     "ru": "Понятно. Запишу вызов и время в журнал.",
+     "ua": "Зрозуміло. Запишу виклик і час у журнал.",
+     "pl": "Zrozumiałam. Wpiszę wywołanie i godziny do dziennika.",
+     "ro": "Am înțeles. Trec apelul și orele în jurnal."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is Ocean Pearl?",
+     "options": [
+      "Right astern, 3 miles",
+      "On the starboard bow, bearing 030, 4 miles",
+      "Abeam, 0.3 miles",
+      "On the port bow, bearing 300, 4 miles"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Bearing three zero zero, four miles\", on the port bow.",
+      "ru": "«Bearing three zero zero, four miles» — слева по носу.",
+      "ua": "«Bearing three zero zero, four miles» — ліворуч по носу.",
+      "pl": "„Bearing three zero zero, four miles” — na lewym dziobie.",
+      "ro": "„Bearing three zero zero, four miles” — în prova babord."
+     }
+    },
+    {
+     "q": "Why is there a risk of collision?",
+     "options": [
+      "She is very fast",
+      "The bearing is steady and the CPA is only 0.3 miles",
+      "She has no AIS",
+      "It is night"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "A steady bearing with a small CPA.",
+      "ru": "Пеленг не меняется, ДКС мала.",
+      "ua": "Пеленг не змінюється, CPA мала.",
+      "pl": "Stały namiar i mała CPA.",
+      "ro": "Relevment constant și CPA mică."
+     }
+    },
+    {
+     "q": "Which ship must give way, and why?",
+     "options": [
+      "Ocean Pearl — she has Baltic Star on her starboard side",
+      "Neither",
+      "Baltic Star — she called first",
+      "Baltic Star — she is bigger"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Rule 15: the ship that has the other on her own starboard side gives way.",
+      "ru": "Правило 15: уступает то, у кого другое справа.",
+      "ua": "Правило 15: поступається те, у кого інше праворуч.",
+      "pl": "Prawidło 15: ustępuje ten, kto ma drugi po prawej burcie.",
+      "ro": "Regula 15: se ferește cea care o are pe cealaltă în tribord."
+     }
+    },
+    {
+     "q": "What does Ocean Pearl intend to do?",
+     "options": [
+      "Alter course to starboard and pass astern",
+      "Stop",
+      "Alter course to port and pass ahead",
+      "Keep her course and speed"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"I intend to alter course to starboard and pass astern of you.\"",
+      "ru": "«Alter course to starboard and pass astern» — вправо и за кормой.",
+      "ua": "«Alter course to starboard and pass astern» — праворуч і за кормою.",
+      "pl": "„Alter course to starboard and pass astern” — w prawo i za rufą.",
+      "ro": "„Alter course to starboard and pass astern” — la tribord și pe la pupa."
+     }
+    },
+    {
+     "q": "What does one short blast mean?",
+     "options": [
+      "I am altering my course to starboard",
+      "I am altering my course to port",
+      "I doubt your intentions",
+      "I am going astern"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Rule 34: one short = starboard.",
+      "ru": "Правило 34: один короткий — вправо.",
+      "ua": "Правило 34: один короткий — праворуч.",
+      "pl": "Prawidło 34: jeden krótki — w prawo.",
+      "ro": "Regula 34: un scurt — tribord."
+     }
+    },
+    {
+     "q": "If Ocean Pearl had done nothing, what would Baltic Star NOT do?",
+     "options": [
+      "Act herself",
+      "Call the Master",
+      "Sound five short blasts",
+      "Alter course to port"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "Rule 17: the stand-on ship should not alter to port for a ship on her own port side.",
+      "ru": "Правило 17: не отворачивать влево от судна, находящегося слева.",
+      "ua": "Правило 17: не відвертати ліворуч від судна, що ліворуч.",
+      "pl": "Prawidło 17: nie zmieniać kursu w lewo względem statku po lewej burcie.",
+      "ro": "Regula 17: nu veni la babord pentru o navă din babordul tău."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "Overtaking in a narrow channel",
+    "ru": "Обгон в узком проходе",
+    "ua": "Обгін у вузькому проході",
+    "pl": "Wyprzedzanie w wąskim przejściu",
+    "ro": "Depășirea într-un canal îngust"
+   },
+   "scene": {
+    "en": "In a river fairway, the Third Officer asks a slower ship ahead to let them overtake, gives the whistle signal and passes her at a safe distance.",
+    "ru": "На речном фарватере третий помощник просит идущее впереди медленное судно разрешить обгон, подаёт звуковой сигнал и проходит его на безопасном расстоянии.",
+    "ua": "На річковому фарватері третій помічник просить повільне судно попереду дозволити обгін, подає звуковий сигнал і проходить його на безпечній відстані.",
+    "pl": "Na torze rzecznym Third Officer prosi wolniejszy statek z przodu o zgodę na wyprzedzenie, daje sygnał gwizdkiem i mija go w bezpiecznej odległości.",
+    "ro": "Pe un șenal fluvial, ofițerul trei cere navei mai lente din față să-i permită depășirea, dă semnalul cu fluierul și o trece la distanță sigură."
+   },
+   "lines": [
+    {
+     "speaker": "Third Officer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Captain, the general cargo ship ahead, Elbe Trader, is making eight knots. We're making twelve. The channel is narrow here."
+    },
+    {
+     "speaker": "Master",
+     "accent": "american",
+     "gender": "male",
+     "text": "We'll overtake her. Ask her first — in a channel she may have to make room for us."
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Elbe Trader, this is Nordic Wind, on your stern, distance one mile. I wish to overtake you on your port side. Over."
+    },
+    {
+     "speaker": "Elbe Trader",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Nordic Wind, Elbe Trader. You may overtake on my port side. I will keep to the starboard side of the channel. Over."
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Elbe Trader, Nordic Wind. I may overtake on your port side. Thank you. Out."
+    },
+    {
+     "speaker": "Master",
+     "accent": "american",
+     "gender": "male",
+     "text": "Now the whistle: two prolonged and two short blasts."
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Two prolonged, two short, sounded. She's answered: prolonged, short, prolonged, short."
+    },
+    {
+     "speaker": "Master",
+     "accent": "american",
+     "gender": "male",
+     "text": "She agrees. Remember, we're the overtaking vessel until we're past and clear. Keep at least two cables off her."
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "At least two cables. Passing her now. Distance abeam, two and a half cables."
+    },
+    {
+     "speaker": "Master",
+     "accent": "american",
+     "gender": "male",
+     "text": "Watch for interaction. Ships close together in shallow water can pull towards each other. Don't come back to starboard too early."
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "She's well astern now, Captain. Coming back to the starboard side of the channel."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Капитан, сухогруз впереди, «Elbe Trader», идёт восемь узлов. Мы — двенадцать. Здесь узкий проход.",
+     "ua": "Капітане, суховантаж попереду, «Elbe Trader», іде вісім вузлів. Ми — дванадцять. Тут вузький прохід.",
+     "pl": "Kapitanie, drobnicowiec przed nami, „Elbe Trader”, płynie osiem węzłów. My dwanaście. Tu jest wąskie przejście.",
+     "ro": "Comandante, nava de mărfuri generale din față, „Elbe Trader”, merge cu opt noduri. Noi cu doisprezece. Canalul e îngust aici."
+    },
+    {
+     "ru": "Будем обгонять. Сначала спросите — в проходе ей, возможно, придётся дать нам место.",
+     "ua": "Обганятимемо. Спершу спитайте — у проході їй, можливо, доведеться дати нам місце.",
+     "pl": "Wyprzedzimy go. Najpierw zapytaj — w przejściu może musieć zrobić nam miejsce.",
+     "ro": "O depășim. Întrebați-o întâi — în canal s-ar putea să trebuiască să ne facă loc."
+    },
+    {
+     "ru": "«Elbe Trader», я «Nordic Wind», у вас за кормой, дистанция одна миля. Хочу обогнать вас по вашему левому борту. Приём.",
+     "ua": "«Elbe Trader», я «Nordic Wind», у вас за кормою, дистанція одна миля. Хочу обігнати вас по вашому лівому борту. Прийом.",
+     "pl": "Elbe Trader, tu Nordic Wind, za waszą rufą, odległość jedna mila. Chcę wyprzedzić was z waszej lewej burty. Odbiór.",
+     "ro": "Elbe Trader, aici Nordic Wind, la pupa dumneavoastră, distanța o milă. Doresc să vă depășesc prin babordul dumneavoastră. Recepție."
+    },
+    {
+     "ru": "«Nordic Wind», «Elbe Trader». Можете обгонять по моему левому борту. Я буду держаться правой стороны прохода. Приём.",
+     "ua": "«Nordic Wind», «Elbe Trader». Можете обганяти по моєму лівому борту. Я триматимуся правого боку проходу. Прийом.",
+     "pl": "Nordic Wind, Elbe Trader. Możecie wyprzedzać z mojej lewej burty. Będę trzymał się prawej strony przejścia. Odbiór.",
+     "ro": "Nordic Wind, Elbe Trader. Puteți depăși prin babordul meu. Mă țin pe partea de tribord a canalului. Recepție."
+    },
+    {
+     "ru": "«Elbe Trader», «Nordic Wind». Могу обгонять по вашему левому борту. Спасибо. Конец связи.",
+     "ua": "«Elbe Trader», «Nordic Wind». Можу обганяти по вашому лівому борту. Дякую. Кінець зв'язку.",
+     "pl": "Elbe Trader, Nordic Wind. Mogę wyprzedzać z waszej lewej burty. Dziękuję. Bez odbioru.",
+     "ro": "Elbe Trader, Nordic Wind. Pot depăși prin babordul dumneavoastră. Mulțumesc. Terminat."
+    },
+    {
+     "ru": "Теперь свисток: два продолжительных и два коротких.",
+     "ua": "Тепер свисток: два тривалі й два короткі.",
+     "pl": "Teraz gwizdek: dwa długie i dwa krótkie.",
+     "ro": "Acum fluierul: două prelungi și două scurte."
+    },
+    {
+     "ru": "Два продолжительных, два коротких — дал. Она ответила: продолжительный, короткий, продолжительный, короткий.",
+     "ua": "Два тривалі, два короткі — дав. Вона відповіла: тривалий, короткий, тривалий, короткий.",
+     "pl": "Dwa długie, dwa krótkie — podane. Odpowiedział: długi, krótki, długi, krótki.",
+     "ro": "Două prelungi, două scurte — date. A răspuns: prelung, scurt, prelung, scurt."
+    },
+    {
+     "ru": "Она согласна. Помните: мы обгоняющее судно, пока окончательно не пройдём. Держитесь от неё не ближе двух кабельтовых.",
+     "ua": "Вона згодна. Пам'ятайте: ми судно, що обганяє, поки остаточно не пройдемо. Тримайтеся від неї не ближче двох кабельтових.",
+     "pl": "Zgadza się. Pamiętaj: jesteśmy statkiem wyprzedzającym, aż ostatecznie miniemy. Trzymaj się co najmniej dwa kable od niego.",
+     "ro": "E de acord. Țineți minte: suntem nava care depășește până trecem definitiv. Păstrați cel puțin două cabluri față de ea."
+    },
+    {
+     "ru": "Не ближе двух кабельтовых. Проходим её. Дистанция на траверзе — два с половиной кабельтова.",
+     "ua": "Не ближче двох кабельтових. Проходимо її. Дистанція на траверзі — два з половиною кабельтових.",
+     "pl": "Co najmniej dwa kable. Mijamy go. Odległość na trawersie dwa i pół kabla.",
+     "ro": "Cel puțin două cabluri. O trecem acum. Distanța la travers, două cabluri și jumătate."
+    },
+    {
+     "ru": "Следите за взаимодействием. Суда близко друг к другу на мелководье могут притягиваться. Не возвращайтесь вправо слишком рано.",
+     "ua": "Стежте за взаємодією. Судна близько одне до одного на мілководді можуть притягуватися. Не повертайтеся праворуч зарано.",
+     "pl": "Uważaj na oddziaływanie. Statki blisko siebie na płytkiej wodzie mogą się przyciągać. Nie wracaj w prawo za wcześnie.",
+     "ro": "Atenție la interacțiune. Navele apropiate în ape mici se pot atrage una pe alta. Nu reveniți la tribord prea devreme."
+    },
+    {
+     "ru": "Она уже далеко за кормой, капитан. Возвращаемся к правой стороне прохода.",
+     "ua": "Вона вже далеко за кормою, капітане. Повертаємося до правого боку проходу.",
+     "pl": "Jest już daleko za rufą, kapitanie. Wracamy na prawą stronę przejścia.",
+     "ro": "E mult în urmă acum, comandante. Revenim pe partea de tribord a canalului."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How fast are the two ships?",
+     "options": [
+      "Both 8",
+      "Elbe Trader 8 knots, Nordic Wind 12",
+      "Elbe Trader 12, Nordic Wind 8",
+      "Both 12"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"She is making eight knots. We're making twelve.\"",
+      "ru": "«Eight knots… twelve» — восемь и двенадцать.",
+      "ua": "«Eight knots… twelve» — вісім і дванадцять.",
+      "pl": "„Eight knots… twelve” — osiem i dwanaście.",
+      "ro": "„Eight knots… twelve” — opt și doisprezece."
+     }
+    },
+    {
+     "q": "Why does the Master want to ask Elbe Trader first?",
+     "options": [
+      "In a narrow channel she may have to make room",
+      "Because she is bigger",
+      "To ask her cargo",
+      "He wants to talk"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Rule 9: in a channel the ship ahead may need to act to let you pass.",
+      "ru": "Правило 9: в проходе судну впереди, возможно, придётся действовать.",
+      "ua": "Правило 9: у проході судну попереду, можливо, доведеться діяти.",
+      "pl": "Prawidło 9: w przejściu statek z przodu może musieć działać.",
+      "ro": "Regula 9: în canal, nava din față poate trebui să acționeze."
+     }
+    },
+    {
+     "q": "On which side will Nordic Wind overtake?",
+     "options": [
+      "Elbe Trader's port side",
+      "Either side",
+      "She won't overtake",
+      "Elbe Trader's starboard side"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"You may overtake on my port side.\"",
+      "ru": "«On my port side» — по её левому борту.",
+      "ua": "«On my port side» — по її лівому борту.",
+      "pl": "„On my port side” — z jego lewej burty.",
+      "ro": "„On my port side” — prin babordul ei."
+     }
+    },
+    {
+     "q": "Which whistle signal does Nordic Wind give?",
+     "options": [
+      "One short",
+      "Two prolonged and two short",
+      "Two prolonged and one short",
+      "Five short"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Two prolonged + two short = overtaking on your port side.",
+      "ru": "Два продолжительных + два коротких — обгон по вашему левому борту.",
+      "ua": "Два тривалі + два короткі — обгін по вашому лівому борту.",
+      "pl": "Dwa długie + dwa krótkie — wyprzedzanie z twojej lewej burty.",
+      "ro": "Două prelungi + două scurte — depășire prin babordul tău."
+     }
+    },
+    {
+     "q": "What does \"prolonged, short, prolonged, short\" mean here?",
+     "options": [
+      "The ship ahead agrees",
+      "She is going astern",
+      "The ship ahead refuses",
+      "Danger"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Rule 34(c): the agreement signal.",
+      "ru": "Правило 34(c): сигнал согласия.",
+      "ua": "Правило 34(c): сигнал згоди.",
+      "pl": "Prawidło 34(c): sygnał zgody.",
+      "ro": "Regula 34(c): semnalul de acord."
+     }
+    },
+    {
+     "q": "What danger does the Master mention while passing?",
+     "options": [
+      "Engine failure",
+      "Pirates",
+      "Fog",
+      "Interaction — ships pulling towards each other in shallow water"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Ships close together in shallow water can pull towards each other.\"",
+      "ru": "«Ships close together in shallow water can pull towards each other» — взаимодействие на мелководье.",
+      "ua": "«Ships close together in shallow water can pull towards each other» — взаємодія на мілководді.",
+      "pl": "„Ships close together in shallow water can pull towards each other” — oddziaływanie na płytkiej wodzie.",
+      "ro": "„Ships close together in shallow water can pull towards each other” — interacțiunea în ape mici."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Intentions and actions: I intend to, I am altering, I will, I have altered",
+    "ru": "Намерения и действия: I intend to, I am altering, I will, I have altered",
+    "ua": "Наміри й дії: I intend to, I am altering, I will, I have altered",
+    "pl": "Zamiary i działania: I intend to, I am altering, I will, I have altered",
+    "ro": "Intenții și acțiuni: I intend to, I am altering, I will, I have altered"
+   },
+   "body": {
+    "en": "On VHF, say clearly what you **plan**, what you are **doing** and what you **have done**:\n• **I intend to** + verb — a plan: **I intend to** alter course to starboard.\n• **I am** + -ing — happening now: **I am altering** course to starboard.\n• **I will** + verb — a decision or promise: **I will** pass astern of you.\n• **I have** + past participle — done: **I have altered** course to starboard.\n• for the other ship: **What are your intentions?** / **Are you altering course?**\n\nAvoid \"maybe\", \"I think\" and \"I can\": they tell the other bridge nothing it can rely on.",
+    "ru": "По УКВ ясно говорите, что вы **планируете**, что **делаете** и что **сделали**:\n• **I intend to** + глагол — план: **I intend to** alter course to starboard. — Намерен изменить курс вправо.\n• **I am** + -ing — происходит сейчас: **I am altering** course to starboard. — Изменяю курс вправо.\n• **I will** + глагол — решение или обещание: **I will** pass astern of you. — Пройду у вас за кормой.\n• **I have** + 3-я форма — сделано: **I have altered** course to starboard. — Я изменил курс вправо.\n• о другом судне: **What are your intentions?** / **Are you altering course?** — Вы меняете курс?\n\nИзбегайте «maybe», «I think» и «I can»: на них другой мостик не может положиться.",
+    "ua": "По УКХ ясно кажіть, що ви **плануєте**, що **робите** і що **зробили**:\n• **I intend to** + дієслово — план: **I intend to** alter course to starboard. — Маю намір змінити курс праворуч.\n• **I am** + -ing — відбувається зараз: **I am altering** course to starboard. — Змінюю курс праворуч.\n• **I will** + дієслово — рішення чи обіцянка: **I will** pass astern of you. — Пройду у вас за кормою.\n• **I have** + 3-тя форма — зроблено: **I have altered** course to starboard. — Я змінив курс праворуч.\n• про інше судно: **What are your intentions?** / **Are you altering course?** — Ви змінюєте курс?\n\nУникайте «maybe», «I think» і «I can»: на них інший місток не може покластися.",
+    "pl": "Przez UKF mów jasno, co **planujesz**, co **robisz** i co **zrobiłeś**:\n• **I intend to** + czasownik — plan: **I intend to** alter course to starboard. — Zamierzam zmienić kurs w prawo.\n• **I am** + -ing — dzieje się teraz: **I am altering** course to starboard. — Zmieniam kurs w prawo.\n• **I will** + czasownik — decyzja lub obietnica: **I will** pass astern of you. — Przejdę za waszą rufą.\n• **I have** + 3. forma — zrobione: **I have altered** course to starboard. — Zmieniłem kurs w prawo.\n• o drugim statku: **What are your intentions?** / **Are you altering course?** — Czy zmieniacie kurs?\n\nUnikaj „maybe”, „I think” i „I can”: drugi mostek nie może na nich polegać.",
+    "ro": "Pe VHF spuneți clar ce **planificați**, ce **faceți** și ce **ați făcut**:\n• **I intend to** + verb — un plan: **I intend to** alter course to starboard. — Intenționez să vin la tribord.\n• **I am** + -ing — se întâmplă acum: **I am altering** course to starboard. — Vin la tribord.\n• **I will** + verb — o decizie sau o promisiune: **I will** pass astern of you. — Voi trece pe la pupa dumneavoastră.\n• **I have** + participiu — făcut: **I have altered** course to starboard. — Am venit la tribord.\n• despre cealaltă navă: **What are your intentions?** / **Are you altering course?** — Schimbați drumul?\n\nEvitați „maybe”, „I think” și „I can”: cealaltă punte nu se poate baza pe ele."
+   },
+   "examples": [
+    "I intend to alter course to starboard.",
+    "I am altering course to starboard.",
+    "I will pass astern of you.",
+    "I have altered course to starboard.",
+    "What are your intentions?"
+   ],
+   "exampleTr": [
+    {
+     "ru": "Намерен изменить курс вправо.",
+     "ua": "Маю намір змінити курс праворуч.",
+     "pl": "Zamierzam zmienić kurs w prawo.",
+     "ro": "Intenționez să vin la tribord."
+    },
+    {
+     "ru": "Изменяю курс вправо.",
+     "ua": "Змінюю курс праворуч.",
+     "pl": "Zmieniam kurs w prawo.",
+     "ro": "Vin la tribord."
+    },
+    {
+     "ru": "Я пройду у вас за кормой.",
+     "ua": "Я пройду у вас за кормою.",
+     "pl": "Przejdę za waszą rufą.",
+     "ro": "Voi trece pe la pupa dumneavoastră."
+    },
+    {
+     "ru": "Я изменил курс вправо.",
+     "ua": "Я змінив курс праворуч.",
+     "pl": "Zmieniłem kurs w prawo.",
+     "ro": "Am venit la tribord."
+    },
+    {
+     "ru": "Каковы ваши намерения?",
+     "ua": "Які ваші наміри?",
+     "pl": "Jakie są wasze zamiary?",
+     "ro": "Care sunt intențiile dumneavoastră?"
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Where the other ship is: on my port bow, abeam, astern, drawing aft",
+     "ru": "Где другое судно: on my port bow, abeam, astern, drawing aft",
+     "ua": "Де інше судно: on my port bow, abeam, astern, drawing aft",
+     "pl": "Gdzie jest drugi statek: on my port bow, abeam, astern, drawing aft",
+     "ro": "Unde e cealaltă navă: on my port bow, abeam, astern, drawing aft"
+    },
+    "body": {
+     "en": "Relative positions, from your own ship:\n• **right ahead** / **right astern** — on the bow line / directly behind\n• **on my port bow** / **on my starboard bow** — ahead and to one side\n• **abeam** (to port / to starboard) — at right angles to the ship\n• **on my port quarter** / **starboard quarter** — behind and to one side\n• **pass ahead of** / **pass astern of** another ship; **port to port**, **starboard to starboard**\n\nHow the bearing moves:\n• **steady** — not changing: risk of collision\n• **drawing aft** / **drawing forward** — moving towards the stern / the bow\n\nBearings are said digit by digit: three zero zero, zero four five.",
+     "ru": "Относительное положение — от вашего судна:\n• **right ahead** / **right astern** — прямо по носу / прямо за кормой\n• **on my port bow** / **on my starboard bow** — слева / справа по носу\n• **abeam** (to port / to starboard) — на траверзе (слева / справа)\n• **on my port quarter** / **starboard quarter** — слева / справа по корме\n• **pass ahead of** / **pass astern of** — пройти впереди / за кормой другого судна; **port to port** — левыми бортами, **starboard to starboard** — правыми\n\nКак движется пеленг:\n• **steady** — не меняется: опасность столкновения\n• **drawing aft** / **drawing forward** — уходит на корму / на нос\n\nПеленг произносят по цифрам: three zero zero, zero four five.",
+     "ua": "Відносне положення — від вашого судна:\n• **right ahead** / **right astern** — прямо по носу / прямо за кормою\n• **on my port bow** / **on my starboard bow** — ліворуч / праворуч по носу\n• **abeam** (to port / to starboard) — на траверзі (ліворуч / праворуч)\n• **on my port quarter** / **starboard quarter** — ліворуч / праворуч по кормі\n• **pass ahead of** / **pass astern of** — пройти попереду / за кормою іншого судна; **port to port** — лівими бортами, **starboard to starboard** — правими\n\nЯк рухається пеленг:\n• **steady** — не змінюється: небезпека зіткнення\n• **drawing aft** / **drawing forward** — іде на корму / на ніс\n\nПеленг вимовляють по цифрах: three zero zero, zero four five.",
+     "pl": "Położenie względne — od twojego statku:\n• **right ahead** / **right astern** — prosto przed dziobem / prosto za rufą\n• **on my port bow** / **on my starboard bow** — na lewym / prawym dziobie\n• **abeam** (to port / to starboard) — na trawersie (lewym / prawym)\n• **on my port quarter** / **starboard quarter** — na lewej / prawej rufie\n• **pass ahead of** / **pass astern of** — przejść przed dziobem / za rufą drugiego statku; **port to port** — lewymi burtami, **starboard to starboard** — prawymi\n\nJak zmienia się namiar:\n• **steady** — stały: ryzyko zderzenia\n• **drawing aft** / **drawing forward** — przesuwa się ku rufie / ku dziobowi\n\nNamiar wymawia się cyfra po cyfrze: three zero zero, zero four five.",
+     "ro": "Pozițiile relative, de la nava voastră:\n• **right ahead** / **right astern** — drept în prova / drept în pupa\n• **on my port bow** / **on my starboard bow** — în prova babord / prova tribord\n• **abeam** (to port / to starboard) — la travers (babord / tribord)\n• **on my port quarter** / **starboard quarter** — în pupa babord / pupa tribord\n• **pass ahead of** / **pass astern of** — a trece prin fața / pe la pupa altei nave; **port to port** — babord la babord, **starboard to starboard** — tribord la tribord\n\nCum se mișcă relevmentul:\n• **steady** — constant: risc de abordaj\n• **drawing aft** / **drawing forward** — se deplasează spre pupa / spre prova\n\nRelevmentele se spun cifră cu cifră: three zero zero, zero four five."
+    },
+    "examples": [
+     "She is on my port bow.",
+     "The ship is right astern, two miles.",
+     "The bearing is drawing aft.",
+     "We will pass port to port.",
+     "I will pass astern of you."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Она у меня слева по носу.",
+      "ua": "Вона в мене ліворуч по носу.",
+      "pl": "Jest na moim lewym dziobie.",
+      "ro": "E în prova mea babord."
+     },
+     {
+      "ru": "Судно прямо за кормой, две мили.",
+      "ua": "Судно прямо за кормою, дві милі.",
+      "pl": "Statek prosto za rufą, dwie mile.",
+      "ro": "Nava e drept în pupa, două mile."
+     },
+     {
+      "ru": "Пеленг уходит на корму.",
+      "ua": "Пеленг іде на корму.",
+      "pl": "Namiar przesuwa się ku rufie.",
+      "ro": "Relevmentul se deplasează spre pupa."
+     },
+     {
+      "ru": "Расходимся левыми бортами.",
+      "ua": "Розходимося лівими бортами.",
+      "pl": "Mijamy się lewymi burtami.",
+      "ro": "Trecem babord la babord."
+     },
+     {
+      "ru": "Я пройду у вас за кормой.",
+      "ua": "Я пройду у вас за кормою.",
+      "pl": "Przejdę za waszą rufą.",
+      "ro": "Voi trece pe la pupa dumneavoastră."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "astern",
+    "options": [
+     "eastern",
+     "asterisk",
+     "astern",
+     "a stern"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "prolonged",
+    "options": [
+     "pronounced",
+     "prologue",
+     "protected",
+     "prolonged"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Bearing three zero zero, distance four miles.",
+    "options": [
+     "003°, 4 miles",
+     "030°, 4 miles",
+     "300°, 4 miles",
+     "300°, 14 miles"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Two prolonged and two short blasts.",
+    "options": [
+     "· · · · ·",
+     "— — · ·",
+     "— — ·",
+     "— · — ·"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Two prolonged + two short = I intend to overtake you on your port side.",
+     "ru": "Два продолжительных + два коротких — обгон по вашему левому борту.",
+     "ua": "Два тривалі + два короткі — обгін по вашому лівому борту.",
+     "pl": "Dwa długie + dwa krótkie — wyprzedzanie z twojej lewej burty.",
+     "ro": "Două prelungi + două scurte — depășire prin babordul tău."
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "risk of collision",
+      "tr": {
+       "en": "the danger that two ships will hit each other",
+       "ru": "опасность столкновения",
+       "ua": "небезпека зіткнення",
+       "pl": "ryzyko zderzenia",
+       "ro": "risc de abordaj"
+      }
+     },
+     {
+      "en": "bearing",
+      "tr": {
+       "en": "the direction of an object from your ship, in degrees",
+       "ru": "пеленг",
+       "ua": "пеленг",
+       "pl": "namiar",
+       "ro": "relevment"
+      }
+     },
+     {
+      "en": "CPA",
+      "tr": {
+       "en": "closest point of approach — how near the other ship will pass",
+       "ru": "дистанция кратчайшего сближения (ДКС, CPA)",
+       "ua": "дистанція найкоротшого зближення (CPA)",
+       "pl": "najmniejsza odległość zbliżenia (CPA)",
+       "ro": "distanța minimă de apropiere (CPA)"
+      }
+     },
+     {
+      "en": "give-way vessel",
+      "tr": {
+       "en": "the ship that must keep out of the way",
+       "ru": "судно, уступающее дорогу",
+       "ua": "судно, що поступається дорогою",
+       "pl": "statek ustępujący z drogi",
+       "ro": "nava care trebuie să se ferească"
+      }
+     },
+     {
+      "en": "stand-on vessel",
+      "tr": {
+       "en": "the ship that keeps her course and speed",
+       "ru": "судно, сохраняющее курс и скорость",
+       "ua": "судно, що зберігає курс і швидкість",
+       "pl": "statek uprzywilejowany (zachowujący kurs i prędkość)",
+       "ro": "nava care își menține drumul și viteza"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "overtake",
+      "tr": {
+       "en": "to pass a slower ship going the same way",
+       "ru": "обгонять",
+       "ua": "обганяти",
+       "pl": "wyprzedzać",
+       "ro": "a depăși"
+      }
+     },
+     {
+      "en": "keep clear",
+      "tr": {
+       "en": "to stay out of another ship's way",
+       "ru": "держаться в стороне, уступать дорогу",
+       "ua": "триматися осторонь, поступатися дорогою",
+       "pl": "schodzić z drogi, trzymać się z dala",
+       "ro": "a se feri, a rămâne la distanță"
+      }
+     },
+     {
+      "en": "short blast",
+      "tr": {
+       "en": "a whistle sound of about one second",
+       "ru": "короткий звук (около секунды)",
+       "ua": "короткий звук (близько секунди)",
+       "pl": "krótki dźwięk (około sekundy)",
+       "ro": "sunet scurt (cam o secundă)"
+      }
+     },
+     {
+      "en": "narrow channel",
+      "tr": {
+       "en": "a narrow passage or fairway where ships must keep to the right",
+       "ru": "узкий проход, фарватер",
+       "ua": "вузький прохід, фарватер",
+       "pl": "wąskie przejście, tor wodny",
+       "ro": "canal îngust, șenal"
+      }
+     },
+     {
+      "en": "close-quarters situation",
+      "tr": {
+       "en": "ships so close that one action may not be enough to avoid collision",
+       "ru": "ситуация чрезмерного сближения",
+       "ua": "ситуація надмірного зближення",
+       "pl": "sytuacja nadmiernego zbliżenia",
+       "ro": "situație de foarte mare apropiere"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "ahead",
+    "answer": "ahead"
+   },
+   {
+    "type": "type",
+    "say": "What are your intentions?",
+    "answer": "what are your intentions"
+   },
+   {
+    "type": "type",
+    "say": "I am keeping my course and speed.",
+    "answer": "i am keeping my course and speed",
+    "alts": [
+     "i'm keeping my course and speed"
+    ]
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask the other ship what she will do",
+     "ru": "Спросите другое судно, что оно будет делать",
+     "ua": "Спитайте інше судно, що воно робитиме",
+     "pl": "Zapytaj drugi statek, co zrobi",
+     "ro": "Întrebați cealaltă navă ce va face"
+    },
+    "options": [
+     "What are your intentions?",
+     "Why you are there?",
+     "What you will do maybe?",
+     "Tell me your plan quickly, please, now."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "The Standard Marine Communication Phrase.",
+     "ru": "Стандартная фраза ИМО.",
+     "ua": "Стандартна фраза ІМО.",
+     "pl": "Standardowy zwrot IMO.",
+     "ro": "Fraza standard IMO."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask to overtake on the other ship's port side",
+     "ru": "Попросите обгон по левому борту другого судна",
+     "ua": "Попросіть обгін по лівому борту іншого судна",
+     "pl": "Poproś o wyprzedzenie z lewej burty drugiego statku",
+     "ro": "Cereți să depășiți prin babordul celeilalte nave"
+    },
+    "options": [
+     "I overtake you left, OK?",
+     "I wish to overtake you on your port side.",
+     "Port side overtake, I want.",
+     "Maybe I can go past on port?"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "\"I wish to overtake you on your port side\" — clear and in SMCP form.",
+     "ru": "«I wish to overtake you on your port side» — ясно и по SMCP.",
+     "ua": "«I wish to overtake you on your port side» — ясно й за SMCP.",
+     "pl": "„I wish to overtake you on your port side” — jasno i wg SMCP.",
+     "ro": "„I wish to overtake you on your port side” — clar și după SMCP."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell the Master that the danger is passing",
+     "ru": "Доложите капитану, что опасность уходит",
+     "ua": "Доповідайте капітану, що небезпека минає",
+     "pl": "Zamelduj kapitanowi, że zagrożenie mija",
+     "ro": "Raportați comandantului că pericolul trece"
+    },
+    "options": [
+     "The bearing is drawing aft. She will pass clear.",
+     "She go away, no problem.",
+     "The bearing is steady, she will pass clear.",
+     "The bearing is going back maybe."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Drawing aft = she will pass astern of you. A steady bearing would mean danger.",
+     "ru": "Drawing aft — пройдёт за кормой. Постоянный пеленг означал бы опасность.",
+     "ua": "Drawing aft — пройде за кормою. Постійний пеленг означав би небезпеку.",
+     "pl": "Drawing aft — przejdzie za rufą. Stały namiar oznaczałby zagrożenie.",
+     "ro": "Drawing aft — va trece pe la pupa. Relevmentul constant ar însemna pericol."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "I intend ___ alter course to starboard.",
+    "options": [
+     "for",
+     "to",
+     "of",
+     "—"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "intend + to + verb.",
+     "ru": "intend + to + глагол.",
+     "ua": "intend + to + дієслово.",
+     "pl": "intend + to + czasownik.",
+     "ro": "intend + to + verb."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "I ___ altering course to starboard now.",
+    "options": [
+     "am",
+     "have",
+     "will",
+     "do"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Happening now: am + -ing.",
+     "ru": "Сейчас: am + -ing.",
+     "ua": "Зараз: am + -ing.",
+     "pl": "Teraz: am + -ing.",
+     "ro": "Acum: am + -ing."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "A container vessel is on my port ___.",
+    "options": [
+     "beam",
+     "quarterly",
+     "stern",
+     "bow"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "on my port bow = ahead and to the left.",
+     "ru": "on my port bow — слева по носу.",
+     "ua": "on my port bow — ліворуч по носу.",
+     "pl": "on my port bow — na lewym dziobie.",
+     "ro": "on my port bow — în prova babord."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "In a head-on situation we will pass port ___ port.",
+    "options": [
+     "by",
+     "with",
+     "to",
+     "and"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "port to port — left side to left side.",
+     "ru": "port to port — левыми бортами.",
+     "ua": "port to port — лівими бортами.",
+     "pl": "port to port — lewymi burtami.",
+     "ro": "port to port — babord la babord."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The bearing is ___ aft.",
+    "options": [
+     "drawing",
+     "pulling",
+     "making",
+     "going on"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "The fixed phrase is \"drawing aft\".",
+     "ru": "Устойчивое выражение — drawing aft.",
+     "ua": "Стале вираження — drawing aft.",
+     "pl": "Utarty zwrot to drawing aft.",
+     "ro": "Expresia fixă e drawing aft."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "your intentions",
+     "what",
+     "are"
+    ],
+    "answer": "what are your intentions",
+    "hint": {
+     "en": "What are your intentions?",
+     "ru": "Каковы ваши намерения?",
+     "ua": "Які ваші наміри?",
+     "pl": "Jakie są wasze zamiary?",
+     "ro": "Care sunt intențiile dumneavoastră?"
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "astern of you",
+     "I will",
+     "pass"
+    ],
+    "answer": "i will pass astern of you",
+    "hint": {
+     "en": "I will pass astern of you.",
+     "ru": "Я пройду у вас за кормой.",
+     "ua": "Я пройду у вас за кормою.",
+     "pl": "Przejdę za waszą rufą.",
+     "ro": "Voi trece pe la pupa dumneavoastră."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "on my port side",
+     "may",
+     "you",
+     "overtake"
+    ],
+    "answer": "you may overtake on my port side",
+    "hint": {
+     "en": "You may overtake on my port side.",
+     "ru": "Можете обгонять по моему левому борту.",
+     "ua": "Можете обганяти по моєму лівому борту.",
+     "pl": "Możecie wyprzedzać z mojej lewej burty.",
+     "ro": "Puteți depăși prin babordul meu."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Risk of collision exists if the compass bearing of an approaching ship:",
+    "options": [
+     "is unknown — then there is never a risk",
+     "does not change appreciably",
+     "is exactly 090",
+     "changes quickly"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Rule 7(d).",
+     "ru": "Правило 7(d).",
+     "ua": "Правило 7(d).",
+     "pl": "Prawidło 7(d).",
+     "ro": "Regula 7(d)."
+    }
+   },
+   {
+    "q": "A ship is overtaking when she comes up from more than ___ abaft the other's beam.",
+    "options": [
+     "10°",
+     "22.5°",
+     "45°",
+     "90°"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Rule 13(b): more than 22.5° abaft the beam.",
+     "ru": "Правило 13(b): более 22,5° позади траверза.",
+     "ua": "Правило 13(b): понад 22,5° позаду траверзу.",
+     "pl": "Prawidło 13(b): ponad 22,5° za trawersem.",
+     "ro": "Regula 13(b): peste 22,5° înapoia traversului."
+    }
+   },
+   {
+    "q": "In a head-on situation, each power-driven ship:",
+    "options": [
+     "stops",
+     "alters course to port",
+     "keeps course and speed",
+     "alters course to starboard"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Rule 14: both to starboard, port to port.",
+     "ru": "Правило 14: обе вправо, левыми бортами.",
+     "ua": "Правило 14: обидва праворуч, лівими бортами.",
+     "pl": "Prawidło 14: oba w prawo, lewymi burtami.",
+     "ro": "Regula 14: ambele la tribord, babord la babord."
+    }
+   },
+   {
+    "q": "In a crossing situation, the give-way ship is the one that has the other:",
+    "options": [
+     "abeam to port",
+     "on her own starboard side",
+     "right astern",
+     "on her own port side"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Rule 15.",
+     "ru": "Правило 15.",
+     "ua": "Правило 15.",
+     "pl": "Prawidło 15.",
+     "ro": "Regula 15."
+    }
+   },
+   {
+    "q": "The give-way ship's action must be:",
+    "options": [
+     "small and slow",
+     "only at night",
+     "only by VHF",
+     "early and substantial"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Rule 16.",
+     "ru": "Правило 16.",
+     "ua": "Правило 16.",
+     "pl": "Prawidło 16.",
+     "ro": "Regula 16."
+    }
+   },
+   {
+    "q": "The stand-on ship first:",
+    "options": [
+     "keeps her course and speed",
+     "calls the agent",
+     "stops at once",
+     "alters to port"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Rule 17(a)(i).",
+     "ru": "Правило 17(a)(i).",
+     "ua": "Правило 17(a)(i).",
+     "pl": "Prawidło 17(a)(i).",
+     "ro": "Regula 17(a)(i)."
+    }
+   },
+   {
+    "q": "Rule 8 says to avoid:",
+    "options": [
+     "using radar",
+     "any alteration at night",
+     "large alterations",
+     "a succession of small alterations"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Small alterations may not be seen by the other ship.",
+     "ru": "Мелкие изменения другое судно может не заметить.",
+     "ua": "Дрібні зміни інше судно може не помітити.",
+     "pl": "Małe zmiany mogą zostać niezauważone.",
+     "ro": "Schimbările mici pot trece neobservate."
+    }
+   },
+   {
+    "q": "An agreement made on VHF:",
+    "options": [
+     "is required by Rule 34",
+     "must be signed",
+     "does not change what the COLREG require",
+     "replaces the COLREG"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "The rules say nothing of VHF agreements; your duties stay the same.",
+     "ru": "В правилах нет договорённостей по УКВ; ваши обязанности те же.",
+     "ua": "У правилах немає домовленостей по УКХ; ваші обов'язки ті самі.",
+     "pl": "Prawidła nie mówią o uzgodnieniach przez UKF; obowiązki są te same.",
+     "ro": "Regulile nu prevăd înțelegeri pe VHF; obligațiile rămân aceleași."
+    }
+   },
+   {
+    "q": "Two short blasts mean:",
+    "options": [
+     "I am altering my course to starboard",
+     "I am altering my course to port",
+     "I am operating astern propulsion",
+     "I doubt your intentions"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Rule 34(a).",
+     "ru": "Правило 34(a).",
+     "ua": "Правило 34(a).",
+     "pl": "Prawidło 34(a).",
+     "ro": "Regula 34(a)."
+    }
+   },
+   {
+    "q": "At least five short and rapid blasts mean:",
+    "options": [
+     "All is well",
+     "I doubt your intentions or action",
+     "I am overtaking",
+     "I am at anchor"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Rule 34(d).",
+     "ru": "Правило 34(d).",
+     "ua": "Правило 34(d).",
+     "pl": "Prawidło 34(d).",
+     "ro": "Regula 34(d)."
+    }
+   },
+   {
+    "q": "A prolonged blast lasts:",
+    "options": [
+     "4 to 6 seconds",
+     "about 1 second",
+     "10 seconds",
+     "1 minute"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Rule 32(c).",
+     "ru": "Правило 32(c).",
+     "ua": "Правило 32(c).",
+     "pl": "Prawidło 32(c).",
+     "ro": "Regula 32(c)."
+    }
+   },
+   {
+    "q": "In a narrow channel a ship keeps:",
+    "options": [
+     "near the port side",
+     "in the middle",
+     "near the outer limit on her starboard side",
+     "anywhere"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Rule 9(a).",
+     "ru": "Правило 9(a).",
+     "ua": "Правило 9(a).",
+     "pl": "Prawidło 9(a).",
+     "ro": "Regula 9(a)."
+    }
+   },
+   {
+    "q": "A ship that must cross a traffic lane does so:",
+    "options": [
+     "only at night",
+     "against the traffic",
+     "on a heading as nearly as practicable at right angles to the traffic flow",
+     "at a small angle"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Rule 10(c).",
+     "ru": "Правило 10(c).",
+     "ua": "Правило 10(c).",
+     "pl": "Prawidło 10(c).",
+     "ro": "Regula 10(c)."
+    }
+   },
+   {
+    "q": "\"I ___ to alter course to starboard.\"",
+    "options": [
+     "am intend",
+     "will intending",
+     "intending",
+     "intend"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "I intend to + verb.",
+     "ru": "I intend to + глагол.",
+     "ua": "I intend to + дієслово.",
+     "pl": "I intend to + czasownik.",
+     "ro": "I intend to + verb."
+    }
+   },
+   {
+    "q": "Before calling a ship on VHF, you should:",
+    "options": [
+     "identify her exactly and decide what you will do if she doesn't answer",
+     "use her colour only",
+     "wait until the CPA is zero",
+     "switch off the radar"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Name, bearing and distance; and a plan that does not depend on the answer.",
+     "ru": "Название, пеленг и дистанция — и план, не зависящий от ответа.",
+     "ua": "Назва, пеленг і дистанція — і план, що не залежить від відповіді.",
+     "pl": "Nazwa, namiar i odległość — i plan niezależny od odpowiedzi.",
+     "ro": "Nume, relevment și distanță — și un plan care nu depinde de răspuns."
+    }
+   }
+  ]
+ }
+}

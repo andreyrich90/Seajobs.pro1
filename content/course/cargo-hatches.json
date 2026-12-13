@@ -1,0 +1,2226 @@
+{
+ "slug": "cargo-hatches",
+ "module": 21,
+ "position": 1,
+ "free": false,
+ "track": "deck",
+ "audience": "ratings",
+ "title": {
+  "en": "Hatch covers, lashing and cargo checks",
+  "ru": "Крышки трюмов, крепление груза и проверки",
+  "ua": "Кришки трюмів, кріплення вантажу й перевірки",
+  "pl": "Pokrywy luków, mocowanie ładunku i kontrole",
+  "ro": "Capace de magazie, amarare și verificarea mărfii"
+ },
+ "summary": {
+  "en": "Opening a hatch before loading and a lashing report before departure: weathertight covers and their tests, the safe way to move them, a hold ready for cargo, the IMSBC Code, SOLAS VI and the Cargo Securing Manual.",
+  "ru": "Открытие люка перед погрузкой и доклад о креплениях перед отходом: непроницаемые крышки и их испытания, безопасная работа с ними, готовый трюм, Кодекс IMSBC, глава VI СОЛАС и Наставление по креплению.",
+  "ua": "Відкриття люка перед навантаженням і доповідь про кріплення перед відходом: погодонепроникні кришки та їх випробування, безпечна робота з ними, готовий трюм, Кодекс IMSBC, розділ VI СОЛАС і Посібник з кріплення.",
+  "pl": "Otwieranie luku przed załadunkiem i meldunek o odciągach przed wyjściem: strugoszczelne pokrywy i ich próby, bezpieczna praca przy nich, ładownia gotowa do ładunku, Kodeks IMSBC, rozdział VI SOLAS i Instrukcja mocowania.",
+  "ro": "Deschiderea unei magazii înainte de încărcare și raportul de amarare înainte de plecare: capace etanșe și testele lor, lucrul sigur cu ele, magazia pregătită, Codul IMSBC, capitolul VI SOLAS și Manualul de amarare."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for hatch covers and lashing: coaming, cleat, rubber packing, compression bar, drain valve, residue, twistlock, lashing bar, turnbuckle, slack, tier…",
+    "know how hatch covers keep the sea out, how to open and close them safely, how tightness is tested, how a hold is made ready, and what SOLAS and the Cargo Securing Manual ask of lashings",
+    "follow a hatch opening before loading and a lashing report before departure by ear",
+    "say exactly where on deck, and count with all, every, none of and two of"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз о люковых крышках и креплении: coaming, cleat, rubber packing, compression bar, drain valve, residue, twistlock, lashing bar, turnbuckle, slack, tier…",
+    "узнаете, как крышки держат воду снаружи, как безопасно их открывать и закрывать, как проверяют непроницаемость, как готовят трюм и что СОЛАС и Наставление по креплению требуют от креплений",
+    "поймёте на слух открытие люка перед погрузкой и доклад о креплениях перед отходом",
+    "научитесь точно говорить, где на палубе, и считать с all, every, none of, two of"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз про кришки трюмів й кріплення: coaming, cleat, rubber packing, compression bar, drain valve, residue, twistlock, lashing bar, turnbuckle, slack, tier…",
+    "дізнаєтеся, як кришки тримають воду ззовні, як безпечно їх відкривати й закривати, як перевіряють непроникність, як готують трюм і що СОЛАС і Посібник з кріплення вимагають від кріплень",
+    "зрозумієте на слух відкриття люка перед навантаженням і доповідь про кріплення перед відходом",
+    "навчитеся точно казати, де на палубі, і рахувати з all, every, none of, two of"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów o pokrywach luków i mocowaniu: coaming, cleat, rubber packing, compression bar, drain valve, residue, twistlock, lashing bar, turnbuckle, slack, tier…",
+    "dowiesz się, jak pokrywy trzymają morze na zewnątrz, jak bezpiecznie je otwierać i zamykać, jak bada się szczelność, jak przygotować ładownię i czego SOLAS i Instrukcja mocowania wymagają od odciągów",
+    "zrozumiesz ze słuchu otwieranie luku przed załadunkiem i meldunek o odciągach przed wyjściem",
+    "nauczysz się mówić dokładnie, gdzie na pokładzie, i liczyć z all, every, none of, two of"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii despre capace și amarare: coaming, cleat, rubber packing, compression bar, drain valve, residue, twistlock, lashing bar, turnbuckle, slack, tier…",
+    "aflați cum țin capacele marea afară, cum le deschideți și închideți în siguranță, cum se testează etanșeitatea, cum se pregătește magazia și ce cer SOLAS și Manualul de amarare",
+    "înțelegeți după ureche deschiderea unei magazii înainte de încărcare și raportul de amarare înainte de plecare",
+    "spuneți exact unde pe punte și numărați cu all, every, none of, two of"
+   ]
+  },
+  "words": [
+   {
+    "w": "hatch cover",
+    "ipa": "/ˈhætʃ ˌkʌvə/",
+    "cyr": "хэтч ка́вэ",
+    "tr": {
+     "en": "the steel lid that closes the opening of a cargo hold",
+     "ru": "крышка трюма (люковая крышка)",
+     "ua": "кришка трюму (люкова кришка)",
+     "pl": "pokrywa luku",
+     "ro": "capac de magazie"
+    },
+    "ex": "Stand clear of the hatch cover!",
+    "exTr": {
+     "ru": "Отойди от крышки трюма!",
+     "ua": "Відійди від кришки трюму!",
+     "pl": "Odsuń się od pokrywy luku!",
+     "ro": "Stai departe de capacul de magazie!"
+    },
+    "forms": [
+     "hatch",
+     "hatches",
+     "cover",
+     "covers"
+    ]
+   },
+   {
+    "w": "hold",
+    "ipa": "/həʊld/",
+    "cyr": "хоулд",
+    "tr": {
+     "en": "the space below deck where cargo is carried",
+     "ru": "трюм",
+     "ua": "трюм",
+     "pl": "ładownia",
+     "ro": "magazie (de marfă)"
+    },
+    "ex": "Is anyone in the hold?",
+    "exTr": {
+     "ru": "В трюме кто-нибудь есть?",
+     "ua": "У трюмі хтось є?",
+     "pl": "Czy ktoś jest w ładowni?",
+     "ro": "E cineva în magazie?"
+    },
+    "forms": [
+     "hold",
+     "holds"
+    ]
+   },
+   {
+    "w": "coaming",
+    "ipa": "/ˈkəʊmɪŋ/",
+    "cyr": "ко́умин",
+    "tr": {
+     "en": "the raised steel frame around a hatch opening",
+     "ru": "комингс",
+     "ua": "комінгс",
+     "pl": "zrębnica",
+     "ro": "ramă de magazie (coaming)"
+    },
+    "ex": "Keep the top of the coaming clear of tools.",
+    "exTr": {
+     "ru": "На комингсе не должно быть инструмента.",
+     "ua": "На комінгсі не має бути інструмента.",
+     "pl": "Na zrębnicy nie może leżeć żadne narzędzie.",
+     "ro": "Pe ramă nu trebuie să rămână scule."
+    },
+    "forms": [
+     "coaming",
+     "coamings"
+    ]
+   },
+   {
+    "w": "cleat",
+    "ipa": "/kliːt/",
+    "cyr": "кли:т",
+    "tr": {
+     "en": "a clamp that holds the hatch cover down on the coaming",
+     "ru": "задрайка",
+     "ua": "задрайка",
+     "pl": "zacisk (klamra) pokrywy",
+     "ro": "zăvor (cleat)"
+    },
+    "ex": "All cleats on hatch three are released.",
+    "exTr": {
+     "ru": "Все задрайки на третьем люке отданы.",
+     "ua": "Усі задрайки на третьому люку віддано.",
+     "pl": "Wszystkie zaciski na luku trzecim są zwolnione.",
+     "ro": "Toate zăvoarele de la magazia trei sunt desfăcute."
+    },
+    "forms": [
+     "cleat",
+     "cleats"
+    ]
+   },
+   {
+    "w": "rubber packing",
+    "ipa": "/ˈrʌbə ˈpækɪŋ/",
+    "cyr": "ра́бэ пэ́кин",
+    "tr": {
+     "en": "the rubber seal that keeps water out between cover and coaming",
+     "ru": "резиновое уплотнение",
+     "ua": "гумове ущільнення",
+     "pl": "uszczelka gumowa",
+     "ro": "garnitură de cauciuc"
+    },
+    "ex": "The rubber packing is damaged here.",
+    "exTr": {
+     "ru": "Здесь повреждено резиновое уплотнение.",
+     "ua": "Тут пошкоджено гумове ущільнення.",
+     "pl": "Tu uszczelka gumowa jest uszkodzona.",
+     "ro": "Aici garnitura de cauciuc e deteriorată."
+    },
+    "forms": [
+     "rubber",
+     "packing"
+    ]
+   },
+   {
+    "w": "compression bar",
+    "ipa": "/kəmˈpreʃn bɑː/",
+    "cyr": "кэмпрэ́шн ба:",
+    "tr": {
+     "en": "the steel bar on the coaming that presses into the rubber packing",
+     "ru": "нажимная планка (уплотнительный пояс)",
+     "ua": "притискна планка",
+     "pl": "listwa dociskowa",
+     "ro": "bară de compresie"
+    },
+    "ex": "The compression bar must be straight and clean.",
+    "exTr": {
+     "ru": "Нажимная планка должна быть ровной и чистой.",
+     "ua": "Притискна планка має бути рівною й чистою.",
+     "pl": "Listwa dociskowa musi być prosta i czysta.",
+     "ro": "Bara de compresie trebuie să fie dreaptă și curată."
+    },
+    "forms": [
+     "compression"
+    ]
+   },
+   {
+    "w": "drain valve",
+    "ipa": "/ˈdreɪn vælv/",
+    "cyr": "дрэйн вэлв",
+    "tr": {
+     "en": "a non-return valve that lets water run out of the cover's drain channel",
+     "ru": "сливной (невозвратный) клапан",
+     "ua": "зливний (зворотний) клапан",
+     "pl": "zawór odwadniający",
+     "ro": "valvă de drenaj"
+    },
+    "ex": "The drain valves are clear.",
+    "exTr": {
+     "ru": "Сливные клапаны чистые.",
+     "ua": "Зливні клапани чисті.",
+     "pl": "Zawory odwadniające są drożne.",
+     "ro": "Valvele de drenaj sunt libere."
+    },
+    "forms": [
+     "drain",
+     "drains"
+    ]
+   },
+   {
+    "w": "hydraulic",
+    "ipa": "/haɪˈdrɒlɪk/",
+    "cyr": "хайдро́лик",
+    "tr": {
+     "en": "worked by oil under pressure",
+     "ru": "гидравлический",
+     "ua": "гідравлічний",
+     "pl": "hydrauliczny",
+     "ro": "hidraulic"
+    },
+    "ex": "There's a hydraulic leak at the aft hinge.",
+    "exTr": {
+     "ru": "Течь гидравлики у кормового шарнира.",
+     "ua": "Теча гідравліки біля кормового шарніра.",
+     "pl": "Wyciek hydrauliki przy rufowym zawiasie.",
+     "ro": "E o scurgere hidraulică la balamaua de la pupa."
+    },
+    "forms": [
+     "hydraulic",
+     "hydraulics"
+    ]
+   },
+   {
+    "w": "weathertight",
+    "ipa": "/ˈweðətaɪt/",
+    "cyr": "вэ́зэтайт",
+    "tr": {
+     "en": "closed so that sea and rain cannot get in",
+     "ru": "непроницаемый при воздействии моря (погодонепроницаемый)",
+     "ua": "погодонепроникний",
+     "pl": "strugoszczelny",
+     "ro": "etanș la intemperii"
+    },
+    "ex": "Hatch covers must be weathertight at sea.",
+    "exTr": {
+     "ru": "В море крышки трюмов должны быть непроницаемы.",
+     "ua": "У морі кришки трюмів мають бути погодонепроникні.",
+     "pl": "W morzu pokrywy luków muszą być strugoszczelne.",
+     "ro": "Pe mare, capacele trebuie să fie etanșe la intemperii."
+    },
+    "forms": [
+     "weathertight"
+    ]
+   },
+   {
+    "w": "hose test",
+    "ipa": "/ˈhəʊz test/",
+    "cyr": "хоуз тэст",
+    "tr": {
+     "en": "checking a cover by spraying water at its joints",
+     "ru": "испытание струёй воды из шланга",
+     "ua": "випробування струменем води зі шланга",
+     "pl": "próba szczelności strumieniem wody",
+     "ro": "test cu jet de apă"
+    },
+    "ex": "We'll do a hose test on hatch two this afternoon.",
+    "exTr": {
+     "ru": "Сегодня после обеда проверим второй люк струёй воды.",
+     "ua": "Сьогодні по обіді перевіримо другий люк струменем води.",
+     "pl": "Po południu zrobimy próbę wodą na luku drugim.",
+     "ro": "După-amiază facem testul cu jet de apă la magazia doi."
+    },
+    "forms": [
+     "hose"
+    ]
+   },
+   {
+    "w": "residue",
+    "ipa": "/ˈrezɪdjuː/",
+    "cyr": "рэ́зидью:",
+    "tr": {
+     "en": "what is left of the last cargo",
+     "ru": "остатки груза",
+     "ua": "залишки вантажу",
+     "pl": "pozostałości ładunku",
+     "ro": "reziduuri de marfă"
+    },
+    "ex": "The hold must be free of residue.",
+    "exTr": {
+     "ru": "В трюме не должно быть остатков груза.",
+     "ua": "У трюмі не має бути залишків вантажу.",
+     "pl": "W ładowni nie może być pozostałości ładunku.",
+     "ro": "Magazia trebuie să fie fără reziduuri."
+    },
+    "forms": [
+     "residue",
+     "residues"
+    ]
+   },
+   {
+    "w": "sweep",
+    "ipa": "/swiːp/",
+    "cyr": "сви:п",
+    "tr": {
+     "en": "to clean with a broom",
+     "ru": "подметать",
+     "ua": "підмітати",
+     "pl": "zamiatać",
+     "ro": "a mătura"
+    },
+    "ex": "The hold is swept and dry.",
+    "exTr": {
+     "ru": "Трюм подметён и сухой.",
+     "ua": "Трюм підметений і сухий.",
+     "pl": "Ładownia jest zamieciona i sucha.",
+     "ro": "Magazia e măturată și uscată."
+    },
+    "forms": [
+     "sweep",
+     "swept",
+     "sweeping"
+    ]
+   },
+   {
+    "w": "bilge well",
+    "ipa": "/ˈbɪldʒ wel/",
+    "cyr": "билдж вэл",
+    "tr": {
+     "en": "a small well at the bottom of the hold where water collects",
+     "ru": "льяльный колодец",
+     "ua": "лляльний колодязь",
+     "pl": "studzienka zęzowa",
+     "ro": "puț de santină"
+    },
+    "ex": "Check the bilge wells and the alarms.",
+    "exTr": {
+     "ru": "Проверь льяльные колодцы и сигнализацию.",
+     "ua": "Перевір лляльні колодязі й сигналізацію.",
+     "pl": "Sprawdź studzienki zęzowe i alarmy.",
+     "ro": "Verifică puțurile de santină și alarmele."
+    },
+    "forms": [
+     "bilge",
+     "bilges",
+     "well",
+     "wells"
+    ]
+   },
+   {
+    "w": "lashing",
+    "ipa": "/ˈlæʃɪŋ/",
+    "cyr": "лэ́шин",
+    "tr": {
+     "en": "the bars, chains or wires that hold cargo in place",
+     "ru": "крепление груза (найтовы)",
+     "ua": "кріплення вантажу (найтови)",
+     "pl": "mocowanie ładunku (odciągi)",
+     "ro": "amarare (legături)"
+    },
+    "ex": "All lashings checked and tight.",
+    "exTr": {
+     "ru": "Все крепления проверены и обтянуты.",
+     "ua": "Усі кріплення перевірено й обтягнуто.",
+     "pl": "Wszystkie odciągi sprawdzone i napięte.",
+     "ro": "Toate amarările verificate și strânse."
+    },
+    "forms": [
+     "lashing",
+     "lashings",
+     "lash"
+    ]
+   },
+   {
+    "w": "twistlock",
+    "ipa": "/ˈtwɪstlɒk/",
+    "cyr": "тви́стлок",
+    "tr": {
+     "en": "a lock that joins the corners of two containers",
+     "ru": "твистлок",
+     "ua": "твістлок",
+     "pl": "twistlock (zamek kontenerowy)",
+     "ro": "twistlock"
+    },
+    "ex": "Two twistlocks are unlocked.",
+    "exTr": {
+     "ru": "Два твистлока не закрыты.",
+     "ua": "Два твістлоки не закриті.",
+     "pl": "Dwa twistlocki są otwarte.",
+     "ro": "Două twistlock-uri sunt deblocate."
+    },
+    "forms": [
+     "twistlock",
+     "twistlocks"
+    ]
+   },
+   {
+    "w": "lashing bar",
+    "ipa": "/ˈlæʃɪŋ bɑː/",
+    "cyr": "лэ́шин ба:",
+    "tr": {
+     "en": "a long steel rod that holds a container down",
+     "ru": "штанга крепления",
+     "ua": "штанга кріплення",
+     "pl": "pręt mocujący",
+     "ro": "bară de amarare"
+    },
+    "ex": "A lashing bar is slack in bay eighteen.",
+    "exTr": {
+     "ru": "В восемнадцатом бэе ослаблена штанга крепления.",
+     "ua": "У вісімнадцятому беї ослаблена штанга кріплення.",
+     "pl": "W bayu osiemnastym pręt mocujący jest luźny.",
+     "ro": "În bay-ul optsprezece o bară de amarare e slăbită."
+    },
+    "forms": [
+     "bar",
+     "bars"
+    ]
+   },
+   {
+    "w": "turnbuckle",
+    "ipa": "/ˈtɜːnbʌkl/",
+    "cyr": "тё:нбакл",
+    "tr": {
+     "en": "a screw fitting that tightens a lashing bar",
+     "ru": "талреп",
+     "ua": "талреп",
+     "pl": "ściągacz (śruba rzymska)",
+     "ro": "întinzător"
+    },
+    "ex": "Tighten the turnbuckle.",
+    "exTr": {
+     "ru": "Обтяни талреп.",
+     "ua": "Обтягни талреп.",
+     "pl": "Dokręć ściągacz.",
+     "ro": "Strânge întinzătorul."
+    },
+    "forms": [
+     "turnbuckle",
+     "turnbuckles"
+    ]
+   },
+   {
+    "w": "locked",
+    "ipa": "/lɒkt/",
+    "cyr": "локт",
+    "tr": {
+     "en": "closed and secured; for a twistlock, in the closed position",
+     "ru": "закрыт, заперт",
+     "ua": "закритий, замкнений",
+     "pl": "zablokowany",
+     "ro": "blocat"
+    },
+    "ex": "Check that every twistlock is locked.",
+    "exTr": {
+     "ru": "Проверь, что каждый твистлок закрыт.",
+     "ua": "Перевір, що кожен твістлок закритий.",
+     "pl": "Sprawdź, czy każdy twistlock jest zablokowany.",
+     "ro": "Verifică dacă fiecare twistlock e blocat."
+    },
+    "forms": [
+     "locked",
+     "unlocked",
+     "lock"
+    ]
+   },
+   {
+    "w": "slack",
+    "ipa": "/slæk/",
+    "cyr": "слэк",
+    "tr": {
+     "en": "loose, not tight",
+     "ru": "ослабленный, провисший",
+     "ua": "ослаблений, провислий",
+     "pl": "luźny",
+     "ro": "slăbit, moale"
+    },
+    "ex": "The lashing is slack.",
+    "exTr": {
+     "ru": "Крепление ослабло.",
+     "ua": "Кріплення ослабло.",
+     "pl": "Odciąg jest luźny.",
+     "ro": "Amararea e slăbită."
+    },
+    "forms": [
+     "slack"
+    ]
+   },
+   {
+    "w": "tighten",
+    "ipa": "/ˈtaɪtn/",
+    "cyr": "тайтн",
+    "tr": {
+     "en": "to make tighter",
+     "ru": "обтянуть, подтянуть",
+     "ua": "обтягнути, підтягнути",
+     "pl": "dociągnąć, dokręcić",
+     "ro": "a strânge"
+    },
+    "ex": "Don't over-tighten it.",
+    "exTr": {
+     "ru": "Не перетягивай.",
+     "ua": "Не перетягуй.",
+     "pl": "Nie przeciągaj.",
+     "ro": "Nu-l strânge prea tare."
+    },
+    "forms": [
+     "tighten",
+     "tightened",
+     "tightening",
+     "tight"
+    ]
+   },
+   {
+    "w": "Cargo Securing Manual",
+    "ipa": "/ˈkɑːɡəʊ sɪˈkjʊərɪŋ ˈmænjuəl/",
+    "cyr": "ка́:гоу сикью́эрин мэ́ньюэл",
+    "tr": {
+     "en": "the ship's approved book on how to stow and secure cargo",
+     "ru": "Наставление по креплению грузов",
+     "ua": "Посібник з кріплення вантажів",
+     "pl": "Instrukcja mocowania ładunku",
+     "ro": "Manualul de amarare a mărfii"
+    },
+    "ex": "The Cargo Securing Manual shows how many lashings we need.",
+    "exTr": {
+     "ru": "Наставление по креплению показывает, сколько креплений нужно.",
+     "ua": "Посібник з кріплення показує, скільки кріплень потрібно.",
+     "pl": "Instrukcja mocowania pokazuje, ile odciągów potrzeba.",
+     "ro": "Manualul de amarare arată câte amarări ne trebuie."
+    },
+    "forms": [
+     "securing",
+     "manual"
+    ]
+   },
+   {
+    "w": "container",
+    "ipa": "/kənˈteɪnə/",
+    "cyr": "кэнтэ́йнэ",
+    "tr": {
+     "en": "a standard steel box for cargo",
+     "ru": "контейнер",
+     "ua": "контейнер",
+     "pl": "kontener",
+     "ro": "container"
+    },
+    "ex": "A container in bay twenty has a dent in the door.",
+    "exTr": {
+     "ru": "У контейнера в двадцатом бэе вмятина на двери.",
+     "ua": "Контейнер у двадцятому беї має вм'ятину на дверях.",
+     "pl": "Kontener w bayu dwudziestym ma wgniecione drzwi.",
+     "ro": "Un container din bay-ul douăzeci are ușa îndoită."
+    },
+    "forms": [
+     "container",
+     "containers"
+    ]
+   },
+   {
+    "w": "tier",
+    "ipa": "/tɪə/",
+    "cyr": "тиэ",
+    "tr": {
+     "en": "one level of containers in a stack",
+     "ru": "ярус",
+     "ua": "ярус",
+     "pl": "warstwa (tier)",
+     "ro": "nivel (tier)"
+    },
+    "ex": "Two twistlocks are unlocked on the first tier.",
+    "exTr": {
+     "ru": "На первом ярусе два твистлока не закрыты.",
+     "ua": "На першому ярусі два твістлоки не закриті.",
+     "pl": "Na pierwszej warstwie dwa twistlocki są otwarte.",
+     "ro": "Pe primul nivel două twistlock-uri sunt deblocate."
+    },
+    "forms": [
+     "tier",
+     "tiers"
+    ]
+   },
+   {
+    "w": "heavy weather",
+    "ipa": "/ˈhevi ˈweðə/",
+    "cyr": "хэ́ви вэ́зэ",
+    "tr": {
+     "en": "storm, strong wind and big waves",
+     "ru": "штормовая погода",
+     "ua": "штормова погода",
+     "pl": "sztorm, ciężka pogoda",
+     "ro": "vreme rea, furtună"
+    },
+    "ex": "We'll check all lashings again after the heavy weather.",
+    "exTr": {
+     "ru": "После шторма снова проверим все крепления.",
+     "ua": "Після шторму знову перевіримо всі кріплення.",
+     "pl": "Po sztormie znów sprawdzimy wszystkie odciągi.",
+     "ro": "După furtună verificăm din nou toate amarările."
+    },
+    "forms": [
+     "heavy",
+     "weather"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Stand clear of the hatch cover!",
+    "tr": {
+     "ru": "Отойди от крышки трюма!",
+     "ua": "Відійди від кришки трюму!",
+     "pl": "Odsuń się od pokrywy luku!",
+     "ro": "Stai departe de capacul de magazie!"
+    },
+    "note": {
+     "en": "Shouted before the covers move. Never stand on a panel, between panels or near the hinges while they open or close.",
+     "ru": "Кричат перед тем, как крышки пойдут. Никогда не стойте на секции, между секциями или у шарниров, пока они открываются или закрываются.",
+     "ua": "Кричать перед тим, як кришки підуть. Ніколи не стійте на секції, між секціями чи біля шарнірів, поки вони відкриваються чи закриваються.",
+     "pl": "Woła się, zanim pokrywy ruszą. Nigdy nie stój na panelu, między panelami ani przy zawiasach, gdy się otwierają lub zamykają.",
+     "ro": "Se strigă înainte ca panourile să se miște. Nu sta niciodată pe un panou, între panouri sau lângă balamale cât se deschid sau se închid."
+    }
+   },
+   {
+    "en": "All cleats on hatch three are released.",
+    "tr": {
+     "ru": "Все задрайки на третьем люке отданы.",
+     "ua": "Усі задрайки на третьому люку віддано.",
+     "pl": "Wszystkie zaciski na luku trzecim zwolnione.",
+     "ro": "Toate zăvoarele de la magazia trei sunt desfăcute."
+    }
+   },
+   {
+    "en": "Is anyone in the hold? — Nobody. The hold is clear.",
+    "tr": {
+     "ru": "В трюме кто-нибудь есть? — Никого. Трюм свободен.",
+     "ua": "У трюмі хтось є? — Нікого. Трюм вільний.",
+     "pl": "Ktoś jest w ładowni? — Nikt. Ładownia wolna.",
+     "ro": "E cineva în magazie? — Nimeni. Magazia e liberă."
+    }
+   },
+   {
+    "en": "Opening hatch three now.",
+    "tr": {
+     "ru": "Открываю третий люк.",
+     "ua": "Відкриваю третій люк.",
+     "pl": "Otwieram teraz luk trzeci.",
+     "ro": "Deschid acum magazia trei."
+    }
+   },
+   {
+    "en": "Stop! There's a hydraulic leak at the aft hinge, starboard side.",
+    "tr": {
+     "ru": "Стоп! Течь гидравлики у кормового шарнира, правый борт.",
+     "ua": "Стоп! Теча гідравліки біля кормового шарніра, правий борт.",
+     "pl": "Stop! Wyciek hydrauliki przy rufowym zawiasie, prawa burta.",
+     "ro": "Stop! E o scurgere hidraulică la balamaua de la pupa, tribord."
+    },
+    "note": {
+     "en": "Anyone may say \"Stop!\" when they see danger. Say what and where right after it.",
+     "ru": "Любой может крикнуть «Stop!», если видит опасность. Сразу после — что и где.",
+     "ua": "Будь-хто може крикнути «Stop!», якщо бачить небезпеку. Одразу після — що й де.",
+     "pl": "Każdy może krzyknąć „Stop!”, gdy widzi zagrożenie. Zaraz potem — co i gdzie.",
+     "ro": "Oricine poate striga „Stop!” când vede un pericol. Imediat după — ce și unde."
+    }
+   },
+   {
+    "en": "The covers are open and secured.",
+    "tr": {
+     "ru": "Крышки открыты и закреплены.",
+     "ua": "Кришки відкриті й закріплені.",
+     "pl": "Pokrywy otwarte i zabezpieczone.",
+     "ro": "Capacele sunt deschise și asigurate."
+    }
+   },
+   {
+    "en": "The hold is swept, clean and dry.",
+    "tr": {
+     "ru": "Трюм подметён, чистый и сухой.",
+     "ua": "Трюм підметений, чистий і сухий.",
+     "pl": "Ładownia zamieciona, czysta i sucha.",
+     "ro": "Magazia e măturată, curată și uscată."
+    }
+   },
+   {
+    "en": "The rubber packing is damaged forward, port side, about one metre.",
+    "tr": {
+     "ru": "Уплотнение повреждено в носовой части, левый борт, около метра.",
+     "ua": "Ущільнення пошкоджене в носовій частині, лівий борт, близько метра.",
+     "pl": "Uszczelka uszkodzona na dziobie, lewa burta, około metra.",
+     "ro": "Garnitura e deteriorată la prova, babord, cam un metru."
+    }
+   },
+   {
+    "en": "Two twistlocks are unlocked in bay twelve, row three, first tier.",
+    "tr": {
+     "ru": "В двенадцатом бэе, третий ряд, первый ярус — два твистлока не закрыты.",
+     "ua": "У дванадцятому беї, третій ряд, перший ярус — два твістлоки не закриті.",
+     "pl": "Bay dwunasty, rząd trzeci, pierwsza warstwa — dwa twistlocki otwarte.",
+     "ro": "Bay doisprezece, rândul trei, primul nivel — două twistlock-uri deblocate."
+    },
+    "note": {
+     "en": "Container positions are given as bay, row, tier. Say all three, and the side.",
+     "ru": "Место контейнера называют так: бэй, ряд, ярус. Назовите все три и борт.",
+     "ua": "Місце контейнера називають так: бей, ряд, ярус. Назвіть усі три й борт.",
+     "pl": "Miejsce kontenera podaje się jako bay, rząd, warstwa. Podaj wszystkie trzy i burtę.",
+     "ro": "Poziția unui container se dă ca bay, rând, nivel. Spune-le pe toate trei și bordul."
+    }
+   },
+   {
+    "en": "The lashing bar is slack. We're tightening the turnbuckle.",
+    "tr": {
+     "ru": "Штанга ослабла. Обтягиваем талреп.",
+     "ua": "Штанга ослабла. Обтягуємо талреп.",
+     "pl": "Pręt jest luźny. Dokręcamy ściągacz.",
+     "ro": "Bara e slăbită. Strângem întinzătorul."
+    }
+   },
+   {
+    "en": "Don't over-tighten it.",
+    "tr": {
+     "ru": "Не перетягивай.",
+     "ua": "Не перетягуй.",
+     "pl": "Nie przeciągaj.",
+     "ro": "Nu-l strânge prea tare."
+    },
+    "note": {
+     "en": "A lashing that is too tight adds load to the container corners. Tight, not forced — and lock the nut.",
+     "ru": "Перетянутое крепление нагружает углы контейнера. Обтянуть, но не пережать — и законтрить гайку.",
+     "ua": "Перетягнуте кріплення навантажує кути контейнера. Обтягнути, але не перетиснути — і законтрити гайку.",
+     "pl": "Za mocno napięty odciąg obciąża naroża kontenera. Napiąć, nie przeciągać — i zabezpieczyć nakrętkę.",
+     "ro": "O amarare prea strânsă încarcă colțurile containerului. Strânsă, nu forțată — și asigură piulița."
+    }
+   },
+   {
+    "en": "Report it to the Chief Officer at once.",
+    "tr": {
+     "ru": "Сразу доложи старшему помощнику.",
+     "ua": "Одразу доповідай старшому помічнику.",
+     "pl": "Natychmiast zamelduj Chief Officerowi.",
+     "ro": "Raportează imediat ofițerului secund (Chief Officer)."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Hatch covers, holds and cargo securing",
+    "ru": "Крышки трюмов и крепление груза",
+    "ua": "Кришки трюмів і кріплення вантажу",
+    "pl": "Pokrywy luków, ładownie i mocowanie ładunku",
+    "ro": "Capace de magazie, magazii și amararea mărfii"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Why hatch covers matter",
+      "ru": "Почему крышки трюмов так важны",
+      "ua": "Чому кришки трюмів такі важливі",
+      "pl": "Dlaczego pokrywy luków są tak ważne",
+      "ro": "De ce contează capacele de magazie"
+     },
+     "body": {
+      "en": "A **hatch cover** closes the opening of a cargo **hold**. At sea it must be **weathertight**: the Load Line Convention asks for hatchways that keep the sea out. Water in a hold spoils cargo, and on a bulk carrier flooded holds have sunk ships.\n\nThe parts you will name every day:\n• the **coaming** — the raised frame around the opening\n• the **rubber packing** on the cover and the **compression bar** on the coaming that presses into it\n• the **cleats** that hold the cover down\n• the drain channels and their non-return **drain valves**\n• on folding and side-rolling covers, the **hydraulic** system, hinges, wheels and chains\n\nContainer ships usually have pontoon covers that the crane lifts away.",
+      "ru": "**Крышка трюма** (люковая крышка) закрывает просвет **трюма**. В море она должна быть **непроницаемой**: Конвенция о грузовой марке требует, чтобы люки не пропускали воду. Вода в трюме портит груз, а на балкерах затопленные трюмы губили суда.\n\nЧасти, которые вы будете называть каждый день:\n• **комингс** — поднятая рама вокруг просвета\n• **резиновое уплотнение** на крышке и **нажимная планка** на комингсе, которая в него входит\n• **задрайки**, прижимающие крышку\n• сливные каналы и их невозвратные **сливные клапаны**\n• на складных и откатных крышках — **гидравлика**, шарниры, колёса и цепи\n\nНа контейнеровозах обычно понтонные крышки, которые снимает кран.",
+      "ua": "**Кришка трюму** (люкова кришка) закриває просвіт **трюму**. У морі вона має бути **погодонепроникною**: Конвенція про вантажну марку вимагає, щоб люки не пропускали воду. Вода в трюмі псує вантаж, а на балкерах затоплені трюми губили судна.\n\nЧастини, які ви називатимете щодня:\n• **комінгс** — піднята рама навколо просвіту\n• **гумове ущільнення** на кришці й **притискна планка** на комінгсі, що в нього входить\n• **задрайки**, що притискають кришку\n• зливні канали та їхні зворотні **зливні клапани**\n• на складних і відкатних кришках — **гідравліка**, шарніри, колеса й ланцюги\n\nНа контейнеровозах зазвичай понтонні кришки, які знімає кран.",
+      "pl": "**Pokrywa luku** zamyka otwór **ładowni**. W morzu musi być **strugoszczelna**: Konwencja o liniach ładunkowych wymaga, by luki nie przepuszczały morza. Woda w ładowni niszczy ładunek, a na masowcach zalane ładownie zatapiały statki.\n\nCzęści, które będziesz nazywać codziennie:\n• **zrębnica** — podniesiona rama wokół otworu\n• **uszczelka gumowa** na pokrywie i **listwa dociskowa** na zrębnicy, która w nią wchodzi\n• **zaciski**, które dociskają pokrywę\n• kanały odwadniające i ich zwrotne **zawory odwadniające**\n• na pokrywach składanych i przesuwnych — **hydraulika**, zawiasy, koła i łańcuchy\n\nKontenerowce mają zwykle pokrywy pontonowe, które zdejmuje dźwig.",
+      "ro": "Un **capac de magazie** închide deschiderea unei **magazii** de marfă. Pe mare trebuie să fie **etanș la intemperii**: Convenția liniilor de încărcare cere guri de magazie care să țină marea afară. Apa în magazie strică marfa, iar pe vrachiere magaziile inundate au scufundat nave.\n\nPărțile pe care le vei numi zilnic:\n• **rama** (coaming) — cadrul înălțat din jurul deschiderii\n• **garnitura de cauciuc** de pe capac și **bara de compresie** de pe ramă, care apasă în ea\n• **zăvoarele** care țin capacul strâns\n• canalele de drenaj și **valvele de drenaj** de sens unic\n• la capacele pliante și culisante — sistemul **hidraulic**, balamalele, roțile și lanțurile\n\nPortcontainerele au de obicei capace-ponton pe care le ridică macaraua."
+     }
+    },
+    {
+     "h": {
+      "en": "Opening and closing safely",
+      "ru": "Как безопасно открывать и закрывать",
+      "ua": "Як безпечно відкривати й закривати",
+      "pl": "Bezpieczne otwieranie i zamykanie",
+      "ro": "Deschiderea și închiderea în siguranță"
+     },
+     "body": {
+      "en": "Moving covers weigh tens of tonnes and crush anything in their way. Before they move:\n• one person is in charge and can see the whole cover\n• nobody is on the covers, between panels or near hinges, wheels and chains\n• the top of the **coaming** is clear of tools, wedges and ropes\n• every **cleat** is released — a cover pulled against one cleat bends\n• the **hydraulic** oil level is normal, and nobody hears or sees a leak\n• everyone hears \"Stand clear!\"\n\nWhen the cover is open, secure it with its hooks or pins. An open hold is a fall: keep to the rails and use a harness where there are none.\n\nWhen closing, check that the **packing** and **compression bar** are clean, that the **drain valves** are clear, and put every cleat back on.",
+      "ru": "Движущиеся крышки весят десятки тонн и давят всё на пути. Прежде чем они пойдут:\n• руководит один человек, и он видит всю крышку\n• никого нет на крышках, между секциями, у шарниров, колёс и цепей\n• верх **комингса** свободен от инструмента, клиньев и концов\n• все **задрайки** отданы — крышку, которую тянут против одной задрайки, гнёт\n• уровень **гидравлического** масла в норме, течи не видно и не слышно\n• все слышат «Stand clear!»\n\nОткрытую крышку закрепите крюками или штырями. Открытый трюм — это падение: держитесь лееров, где их нет — работайте в страховочной привязи.\n\nПри закрытии проверьте, что **уплотнение** и **нажимная планка** чистые, **сливные клапаны** свободны, и обжаты все задрайки.",
+      "ua": "Кришки, що рухаються, важать десятки тонн і давлять усе на шляху. Перш ніж вони підуть:\n• керує одна людина, і вона бачить усю кришку\n• нікого немає на кришках, між секціями, біля шарнірів, коліс і ланцюгів\n• верх **комінгса** вільний від інструмента, клинів і кінців\n• усі **задрайки** віддано — кришку, яку тягнуть проти однієї задрайки, гне\n• рівень **гідравлічної** оливи в нормі, течі не видно й не чути\n• усі чують «Stand clear!»\n\nВідкриту кришку закріпіть гаками чи штирями. Відкритий трюм — це падіння: тримайтеся лєєрів, де їх немає — працюйте в страхувальній прив'язі.\n\nПід час закриття перевірте, що **ущільнення** й **притискна планка** чисті, **зливні клапани** вільні, і обтиснуто всі задрайки.",
+      "pl": "Ruchome pokrywy ważą dziesiątki ton i miażdżą wszystko na swojej drodze. Zanim ruszą:\n• kieruje jedna osoba, która widzi całą pokrywę\n• nikogo nie ma na pokrywach, między panelami, przy zawiasach, kołach i łańcuchach\n• góra **zrębnicy** jest wolna od narzędzi, klinów i lin\n• każdy **zacisk** jest zwolniony — pokrywa ciągnięta przeciw jednemu zaciskowi się wygina\n• poziom oleju **hydraulicznego** jest w normie, nie widać i nie słychać wycieku\n• wszyscy słyszą „Stand clear!”\n\nOtwartą pokrywę zabezpiecz hakami lub sworzniami. Otwarta ładownia to upadek: trzymaj się relingów, a gdzie ich nie ma — pracuj w szelkach.\n\nPrzy zamykaniu sprawdź, czy **uszczelka** i **listwa dociskowa** są czyste, **zawory odwadniające** drożne, i załóż z powrotem wszystkie zaciski.",
+      "ro": "Capacele în mișcare cântăresc zeci de tone și strivesc orice le stă în cale. Înainte să se miște:\n• o singură persoană conduce și vede tot capacul\n• nimeni nu stă pe capace, între panouri sau lângă balamale, roți și lanțuri\n• partea de sus a **ramei** e liberă de scule, pene și parâme\n• toate **zăvoarele** sunt desfăcute — un capac tras contra unui zăvor se îndoaie\n• nivelul uleiului **hidraulic** e normal și nu se vede și nu se aude nicio scurgere\n• toată lumea aude „Stand clear!”\n\nCapacul deschis se asigură cu cârligele sau bolțurile lui. O magazie deschisă înseamnă cădere: ține-te de balustradă, iar unde nu există, lucrează cu ham.\n\nLa închidere verifică dacă **garnitura** și **bara de compresie** sunt curate, **valvele de drenaj** libere și pune la loc toate zăvoarele."
+     },
+     "tip": {
+      "en": "If a cover stops or makes a new noise, stop and look — don't push it on with more pressure.",
+      "ru": "Если крышка встала или зашумела по-новому — остановитесь и посмотрите, не дожимайте давлением.",
+      "ua": "Якщо кришка стала або зашуміла по-новому — зупиніться й подивіться, не дотискайте тиском.",
+      "pl": "Jeśli pokrywa stanie albo wyda nowy dźwięk, zatrzymaj się i zobacz — nie dociskaj ciśnieniem.",
+      "ro": "Dacă un capac se oprește sau scoate un zgomot nou, oprește-te și uită-te — nu-l forța cu mai multă presiune."
+     }
+    },
+    {
+     "h": {
+      "en": "Keeping covers weathertight",
+      "ru": "Как сохранить крышки непроницаемыми",
+      "ua": "Як зберегти кришки погодонепроникними",
+      "pl": "Jak utrzymać szczelność pokryw",
+      "ro": "Cum păstrezi capacele etanșe"
+     },
+     "body": {
+      "en": "The **rubber packing** and the **compression bar** do the work. The crew checks them:\n• packing that is hard, cracked, torn or permanently pressed in is replaced\n• the compression bar must be straight, not rusted away and free of cargo dust\n• cleats are adjusted so the cover sits evenly, and their rubber washers are not worn out\n• drain channels are clean, and the non-return drain valves open and close\n\nTightness is tested in three common ways: the **chalk test** (chalk on the compression bar shows where the packing touches), the **hose test** (water sprayed at the joints from outside while someone watches inside) and the **ultrasonic test** (a sound source inside the hold, a detector outside, no water). The distance and pressure for a hose test come from the class society or the cover's maker.",
+      "ru": "Работу делают **резиновое уплотнение** и **нажимная планка**. Экипаж их проверяет:\n• жёсткое, треснувшее, порванное или «продавленное» уплотнение заменяют\n• нажимная планка — ровная, не съеденная ржавчиной, без пыли от груза\n• задрайки отрегулированы так, чтобы крышка ложилась ровно, их резиновые шайбы не изношены\n• сливные каналы чистые, невозвратные клапаны открываются и закрываются\n\nНепроницаемость обычно проверяют тремя способами: **меловая проба** (мел на нажимной планке показывает, где ложится уплотнение), **испытание струёй из шланга** (снаружи поливают стыки, а внутри кто-то смотрит) и **ультразвуковое испытание** (источник звука в трюме, детектор снаружи, без воды). Расстояние и давление для испытания струёй дают классификационное общество или изготовитель крышек.",
+      "ua": "Роботу роблять **гумове ущільнення** й **притискна планка**. Екіпаж їх перевіряє:\n• тверде, тріснуте, порване чи «продавлене» ущільнення замінюють\n• притискна планка — рівна, не з'їдена іржею, без пилу від вантажу\n• задрайки відрегульовані так, щоб кришка лягала рівно, їхні гумові шайби не зношені\n• зливні канали чисті, зворотні клапани відкриваються й закриваються\n\nПогодонепроникність зазвичай перевіряють трьома способами: **крейдова проба** (крейда на притискній планці показує, де лягає ущільнення), **випробування струменем зі шланга** (зовні поливають стики, а всередині хтось дивиться) і **ультразвукове випробування** (джерело звуку в трюмі, детектор зовні, без води). Відстань і тиск для випробування струменем дають класифікаційне товариство чи виробник кришок.",
+      "pl": "Pracę wykonują **uszczelka gumowa** i **listwa dociskowa**. Załoga je sprawdza:\n• uszczelkę twardą, pękniętą, rozdartą lub trwale wgniecioną się wymienia\n• listwa dociskowa — prosta, nie zjedzona przez rdzę, bez pyłu z ładunku\n• zaciski wyregulowane tak, by pokrywa leżała równo, ich gumowe podkładki niezużyte\n• kanały odwadniające czyste, zawory zwrotne otwierają się i zamykają\n\nSzczelność sprawdza się zwykle na trzy sposoby: **próba kredowa** (kreda na listwie pokazuje, gdzie styka się uszczelka), **próba strumieniem wody** (z zewnątrz polewa się styki, a ktoś patrzy w środku) i **próba ultradźwiękowa** (nadajnik w ładowni, detektor na zewnątrz, bez wody). Odległość i ciśnienie do próby wodą podaje towarzystwo klasyfikacyjne lub producent pokryw.",
+      "ro": "Munca o fac **garnitura de cauciuc** și **bara de compresie**. Echipajul le verifică:\n• garnitura tare, crăpată, ruptă sau turtită permanent se înlocuiește\n• bara de compresie — dreaptă, nemâncată de rugină, fără praf de marfă\n• zăvoarele sunt reglate ca să așeze capacul uniform, iar șaibele lor de cauciuc nu sunt uzate\n• canalele de drenaj sunt curate, iar valvele de sens unic se deschid și se închid\n\nEtanșeitatea se verifică de obicei în trei feluri: **testul cu cretă** (creta pe bara de compresie arată unde atinge garnitura), **testul cu jet de apă** (se stropesc îmbinările din afară, iar cineva privește din interior) și **testul cu ultrasunete** (o sursă de sunet în magazie, un detector afară, fără apă). Distanța și presiunea pentru testul cu apă le dau societatea de clasificare sau producătorul capacelor."
+     }
+    },
+    {
+     "h": {
+      "en": "Getting a hold ready for cargo",
+      "ru": "Подготовка трюма к погрузке",
+      "ua": "Підготовка трюму до навантаження",
+      "pl": "Przygotowanie ładowni do ładunku",
+      "ro": "Pregătirea magaziei pentru marfă"
+     },
+     "body": {
+      "en": "Before loading, a surveyor or the charterer may inspect the hold. It must be:\n• **swept**, washed if needed, and dry\n• free of **residue** from the last cargo and of loose rust scale\n• with clean **bilge wells**, their covers in place and the bilge alarms working\n• with ladders, lights and air pipes in order\n\nBulk cargoes are carried under the **IMSBC Code**, which also warns which cargoes take oxygen out of the air or give off gas — coal, wood products and some metal ores among them. A closed cargo hold can be an enclosed space: go in only with a permit, after the air has been tested.",
+      "ru": "Перед погрузкой трюм может осматривать сюрвейер или фрахтователь. Он должен быть:\n• **подметён**, при необходимости вымыт, и сухой\n• без **остатков** прошлого груза и отслоившейся ржавчины\n• с чистыми **льяльными колодцами**, их крышки на месте, льяльная сигнализация работает\n• с исправными трапами, светом и воздушными трубами\n\nНавалочные грузы перевозят по **Кодексу МКМТНГ (IMSBC)**; он же предупреждает, какие грузы поглощают кислород или выделяют газ, — среди них уголь, лесные грузы и некоторые руды. Закрытый трюм может быть закрытым помещением: входить только по допуску и после проверки воздуха.",
+      "ua": "Перед навантаженням трюм може оглядати сюрвеєр або фрахтувальник. Він має бути:\n• **підметений**, за потреби вимитий, і сухий\n• без **залишків** минулого вантажу й відшарованої іржі\n• з чистими **лляльними колодязями**, їхні кришки на місці, сигналізація працює\n• зі справними трапами, світлом і повітряними трубами\n\nНавалювальні вантажі перевозять за **Кодексом IMSBC**; він же попереджає, які вантажі поглинають кисень чи виділяють газ, — серед них вугілля, лісові вантажі й деякі руди. Закритий трюм може бути закритим приміщенням: входити лише за допуском і після перевірки повітря.",
+      "pl": "Przed załadunkiem ładownię może obejrzeć inspektor lub czarterujący. Musi być:\n• **zamieciona**, w razie potrzeby umyta, i sucha\n• bez **pozostałości** poprzedniego ładunku i odpadającej rdzy\n• z czystymi **studzienkami zęzowymi**, ich pokrywy na miejscu, alarmy zęzowe sprawne\n• ze sprawnymi drabinami, oświetleniem i odpowietrznikami\n\nŁadunki masowe przewozi się według **Kodeksu IMSBC**, który ostrzega też, które ładunki pochłaniają tlen lub wydzielają gaz — m.in. węgiel, drewno i niektóre rudy. Zamknięta ładownia może być przestrzenią zamkniętą: wchodzi się tylko na zezwolenie i po zbadaniu powietrza.",
+      "ro": "Înainte de încărcare, magazia poate fi inspectată de un inspector sau de navlositor. Trebuie să fie:\n• **măturată**, spălată dacă e nevoie, și uscată\n• fără **reziduuri** de la marfa trecută și fără rugină desprinsă\n• cu **puțurile de santină** curate, capacele lor la locul lor și alarmele de santină funcționale\n• cu scările, iluminatul și tubulaturile de aerisire în ordine\n\nMărfurile în vrac se transportă după **Codul IMSBC**, care avertizează și ce mărfuri consumă oxigenul sau degajă gaze — printre ele cărbunele, produsele din lemn și unele minereuri. O magazie închisă poate fi spațiu închis: intri doar cu permis, după ce aerul a fost testat."
+     },
+     "tip": {
+      "en": "A hold that was closed for days is not \"just a hold\". Treat it as an enclosed space until the air has been tested.",
+      "ru": "Трюм, закрытый несколько дней, — не «просто трюм». Считайте его закрытым помещением, пока не проверен воздух.",
+      "ua": "Трюм, закритий кілька днів, — не «просто трюм». Вважайте його закритим приміщенням, поки не перевірено повітря.",
+      "pl": "Ładownia zamknięta od kilku dni to nie „zwykła ładownia”. Traktuj ją jak przestrzeń zamkniętą, dopóki nie zbadasz powietrza.",
+      "ro": "O magazie închisă de câteva zile nu e „doar o magazie”. Trateaz-o ca spațiu închis până se testează aerul."
+     }
+    },
+    {
+     "h": {
+      "en": "Lashing containers",
+      "ru": "Крепление контейнеров",
+      "ua": "Кріплення контейнерів",
+      "pl": "Mocowanie kontenerów",
+      "ro": "Amararea containerelor"
+     },
+     "body": {
+      "en": "SOLAS chapter VI asks for cargo to be stowed and secured as the **Cargo Securing Manual**, approved by the flag State, says. On a container ship that means:\n• **twistlocks** between containers — manual, semi-automatic or fully automatic; the handle or indicator shows whether each one is **locked**\n• **lashing bars** from the lashing bridge or the deck to the container corners\n• **turnbuckles** that **tighten** the bars, with their lock nuts\n\nLashings are checked before departure, regularly during the voyage and always after **heavy weather**: a bar that is **slack** lets the stack move, and one stack can push the next one over. Tight is right; forced is not.\n\nThe work is dangerous: never stand under a container that is being lifted, wear a helmet, gloves and high-visibility clothing, and clip on where you could fall.",
+      "ru": "Глава VI СОЛАС требует размещать и крепить груз так, как сказано в **Наставлении по креплению грузов**, одобренном государством флага. На контейнеровозе это:\n• **твистлоки** между контейнерами — ручные, полуавтоматические или автоматические; ручка или указатель показывает, **закрыт** ли каждый\n• **штанги крепления** от лашинг-мостика или палубы к углам контейнеров\n• **талрепы**, которыми штанги **обтягивают**, с контргайками\n\nКрепления проверяют перед отходом, регулярно в рейсе и обязательно после **шторма**: **ослабшая** штанга даёт штабелю сдвинуться, а один штабель может повалить следующий. Обтянуто — правильно; пережато — нет.\n\nРабота опасная: никогда не стойте под контейнером, который поднимают, носите каску, перчатки и сигнальную одежду, пристёгивайтесь там, где можно упасть.",
+      "ua": "Розділ VI СОЛАС вимагає розміщувати й кріпити вантаж так, як сказано в **Посібнику з кріплення вантажів**, схваленому державою прапора. На контейнеровозі це:\n• **твістлоки** між контейнерами — ручні, напівавтоматичні чи автоматичні; ручка або покажчик показує, чи **закритий** кожен\n• **штанги кріплення** від лашинг-містка чи палуби до кутів контейнерів\n• **талрепи**, якими штанги **обтягують**, з контргайками\n\nКріплення перевіряють перед відходом, регулярно в рейсі й обов'язково після **шторму**: **ослаблена** штанга дає штабелю зрушити, а один штабель може повалити наступний. Обтягнуто — правильно; перетиснуто — ні.\n\nРобота небезпечна: ніколи не стійте під контейнером, який піднімають, носіть каску, рукавиці й сигнальний одяг, пристібайтеся там, де можна впасти.",
+      "pl": "Rozdział VI SOLAS wymaga sztauowania i mocowania ładunku tak, jak mówi **Instrukcja mocowania ładunku** zatwierdzona przez państwo bandery. Na kontenerowcu to:\n• **twistlocki** między kontenerami — ręczne, półautomatyczne lub automatyczne; rączka lub wskaźnik pokazuje, czy każdy jest **zablokowany**\n• **pręty mocujące** z mostka lashingowego lub pokładu do naroży kontenerów\n• **ściągacze**, którymi pręty się **dociąga**, z przeciwnakrętkami\n\nOdciągi sprawdza się przed wyjściem, regularnie w podróży i zawsze po **sztormie**: **luźny** pręt pozwala przesunąć się stosowi, a jeden stos może przewrócić następny. Napięty — dobrze; przeciągnięty — nie.\n\nPraca jest niebezpieczna: nigdy nie stój pod podnoszonym kontenerem, noś kask, rękawice i odzież ostrzegawczą, wpinaj się tam, gdzie możesz spaść.",
+      "ro": "Capitolul VI SOLAS cere ca marfa să fie stivuită și amarată cum spune **Manualul de amarare a mărfii** aprobat de statul de pavilion. Pe un portcontainer asta înseamnă:\n• **twistlock-uri** între containere — manuale, semiautomate sau automate; mânerul sau indicatorul arată dacă fiecare e **blocat**\n• **bare de amarare** de la puntea de amarare sau de pe punte la colțurile containerelor\n• **întinzătoare** care **strâng** barele, cu contrapiulițele lor\n\nAmarările se verifică înainte de plecare, regulat în voiaj și obligatoriu după **vreme rea**: o bară **slăbită** lasă stiva să se miște, iar o stivă o poate răsturna pe următoarea. Strâns e bine; forțat nu.\n\nMunca e periculoasă: nu sta niciodată sub un container ridicat, poartă cască, mănuși și îmbrăcăminte reflectorizantă, prinde-te cu ham unde poți cădea."
+     }
+    },
+    {
+     "h": {
+      "en": "Reporting what you find",
+      "ru": "Как докладывать о найденном",
+      "ua": "Як доповідати про знайдене",
+      "pl": "Jak meldować o tym, co znalazłeś",
+      "ro": "Cum raportezi ce găsești"
+     },
+     "body": {
+      "en": "Tell the Bosun or the Chief Officer at once about:\n• damaged **packing**, bent **cleats**, a **hydraulic** leak\n• water in a hold — a bilge alarm or a sounding that rises\n• **unlocked** twistlocks, **slack** or missing lashings\n• a damaged **container**, and above all one that leaks or smells — dangerous goods are carried under the IMDG Code: keep clear and report\n\nSay exactly where: the hatch or hold number, port or starboard, forward or aft; for a container, its bay, row and tier. \"Somewhere on hatch three\" sends someone to search; \"hatch three, forward end, port side\" sends them to fix it.",
+      "ru": "Сразу сообщайте боцману или старпому о:\n• повреждённом **уплотнении**, погнутых **задрайках**, течи **гидравлики**\n• воде в трюме — сработала льяльная сигнализация или растёт замер\n• **незакрытых** твистлоках, **ослабших** или отсутствующих креплениях\n• повреждённом **контейнере**, а особенно о том, что течёт или пахнет, — опасные грузы перевозят по Кодексу МКМПОГ (IMDG): держитесь в стороне и докладывайте\n\nГоворите точно где: номер люка или трюма, левый или правый борт, в нос или в корму; для контейнера — бэй, ряд и ярус. «Где-то на третьем люке» отправляет человека искать; «третий люк, носовая часть, левый борт» — чинить.",
+      "ua": "Одразу повідомляйте боцмана чи старпома про:\n• пошкоджене **ущільнення**, погнуті **задрайки**, течу **гідравліки**\n• воду в трюмі — спрацювала лляльна сигналізація чи росте замір\n• **незакриті** твістлоки, **ослаблені** чи відсутні кріплення\n• пошкоджений **контейнер**, а надто той, що тече чи пахне, — небезпечні вантажі перевозять за Кодексом IMDG: тримайтеся осторонь і доповідайте\n\nКажіть точно де: номер люка чи трюму, лівий чи правий борт, у ніс чи в корму; для контейнера — бей, ряд і ярус. «Десь на третьому люку» відправляє людину шукати; «третій люк, носова частина, лівий борт» — ремонтувати.",
+      "pl": "Od razu meldujesz bosmanowi lub Chief Officerowi o:\n• uszkodzonej **uszczelce**, wygiętych **zaciskach**, wycieku **hydrauliki**\n• wodzie w ładowni — alarm zęzowy albo rosnący sondaż\n• **otwartych** twistlockach, **luźnych** lub brakujących odciągach\n• uszkodzonym **kontenerze**, a zwłaszcza takim, który cieknie lub pachnie — towary niebezpieczne przewozi się według Kodeksu IMDG: trzymaj się z daleka i melduj\n\nMów dokładnie gdzie: numer luku lub ładowni, lewa czy prawa burta, dziób czy rufa; dla kontenera — bay, rząd i warstwa. „Gdzieś na luku trzecim” wysyła kogoś na poszukiwania; „luk trzeci, część dziobowa, lewa burta” — do naprawy.",
+      "ro": "Anunță imediat bocmanul sau ofițerul secund despre:\n• **garnitură** deteriorată, **zăvoare** îndoite, o scurgere **hidraulică**\n• apă în magazie — o alarmă de santină sau un sondaj care crește\n• twistlock-uri **deblocate**, amarări **slăbite** sau lipsă\n• un **container** deteriorat, mai ales unul care curge sau miroase — mărfurile periculoase se transportă după Codul IMDG: stai departe și raportează\n\nSpune exact unde: numărul capacului sau al magaziei, babord sau tribord, prova sau pupa; pentru un container, bay-ul, rândul și nivelul. „Undeva pe magazia trei” trimite pe cineva să caute; „magazia trei, capătul prova, babord” îl trimite să repare."
+     }
+    },
+    {
+     "h": {
+      "en": "Who does what",
+      "ru": "Кто за что отвечает",
+      "ua": "Хто за що відповідає",
+      "pl": "Kto za co odpowiada",
+      "ro": "Cine ce face"
+     },
+     "body": {
+      "en": "• The **Chief Officer** is responsible for the cargo, the holds and the hatch covers, and plans the loading with the terminal.\n• The **Bosun** organises the deck crew: opening and closing covers, cleaning holds, lashing checks and repairs to packing and cleats.\n• The **AB** does the work and is the eyes on deck: he or she releases cleats, watches the covers move, sweeps holds, checks twistlocks and lashings, and reports.\n• The **OOW** on the bridge or in the cargo office keeps the log of what was opened, closed, loaded and found.\n\nCovers, cleats and lashings are part of the ship's planned maintenance, so a repair you do is written down too.",
+      "ru": "• **Старпом** отвечает за груз, трюмы и крышки трюмов и планирует погрузку с терминалом.\n• **Боцман** организует палубную команду: открытие и закрытие крышек, мойку трюмов, проверку креплений, ремонт уплотнений и задраек.\n• **Матрос (AB)** делает работу и смотрит за палубой: отдаёт задрайки, следит за движением крышек, подметает трюмы, проверяет твистлоки и крепления и докладывает.\n• **Вахтенный помощник** на мостике или в грузовом офисе записывает, что открыто, закрыто, погружено и найдено.\n\nКрышки, задрайки и крепления входят в планово-предупредительное обслуживание, поэтому сделанный вами ремонт тоже записывают.",
+      "ua": "• **Старпом** відповідає за вантаж, трюми й кришки трюмів та планує навантаження з терміналом.\n• **Боцман** організовує палубну команду: відкриття й закриття кришок, миття трюмів, перевірку кріплень, ремонт ущільнень і задрайок.\n• **Матрос (AB)** виконує роботу й стежить за палубою: віддає задрайки, стежить за рухом кришок, підмітає трюми, перевіряє твістлоки й кріплення та доповідає.\n• **Вахтовий помічник** на містку чи у вантажному офісі записує, що відкрито, закрито, навантажено й знайдено.\n\nКришки, задрайки й кріплення входять до планово-попереджувального обслуговування, тому зроблений вами ремонт теж записують.",
+      "pl": "• **Chief Officer** odpowiada za ładunek, ładownie i pokrywy luków oraz planuje załadunek z terminalem.\n• **Bosman** organizuje załogę pokładową: otwieranie i zamykanie pokryw, mycie ładowni, kontrolę odciągów, naprawy uszczelek i zacisków.\n• **AB** wykonuje pracę i jest oczami na pokładzie: zwalnia zaciski, obserwuje ruch pokryw, zamiata ładownie, sprawdza twistlocki i odciągi oraz melduje.\n• **Oficer wachtowy** na mostku lub w biurze ładunkowym zapisuje, co otwarto, zamknięto, załadowano i znaleziono.\n\nPokrywy, zaciski i odciągi są częścią planowej konserwacji, więc naprawę, którą zrobisz, też się zapisuje.",
+      "ro": "• **Ofițerul secund (Chief Officer)** răspunde de marfă, magazii și capace și planifică încărcarea cu terminalul.\n• **Bocmanul** organizează echipajul de punte: deschiderea și închiderea capacelor, curățarea magaziilor, verificarea amarărilor, repararea garniturilor și zăvoarelor.\n• **AB-ul** face munca și e ochii de pe punte: desface zăvoarele, urmărește mișcarea capacelor, mătură magaziile, verifică twistlock-urile și amarările și raportează.\n• **Ofițerul de cart** de pe punte sau din biroul de marfă trece în jurnal ce s-a deschis, închis, încărcat și găsit.\n\nCapacele, zăvoarele și amarările fac parte din întreținerea planificată, așa că o reparație făcută de tine se trece și ea în scris."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "Opening hatch three",
+    "ru": "Открываем третий люк",
+    "ua": "Відкриваємо третій люк",
+    "pl": "Otwieramy luk trzeci",
+    "ro": "Deschidem magazia trei"
+   },
+   "scene": {
+    "en": "On a bulk carrier in port, the Chief Officer, the Bosun and an AB open hatch three before loading: cleats, a hydraulic leak, the hold, the packing and the bilge wells.",
+    "ru": "На балкере в порту старпом, боцман и матрос открывают третий люк перед погрузкой: задрайки, течь гидравлики, трюм, уплотнение и льяльные колодцы.",
+    "ua": "На балкері в порту старпом, боцман і матрос відкривають третій люк перед навантаженням: задрайки, теча гідравліки, трюм, ущільнення й лляльні колодязі.",
+    "pl": "Na masowcu w porcie Chief Officer, bosman i AB otwierają luk trzeci przed załadunkiem: zaciski, wyciek hydrauliki, ładownia, uszczelka i studzienki zęzowe.",
+    "ro": "Pe un vrachier în port, ofițerul secund, bocmanul și un AB deschid magazia trei înainte de încărcare: zăvoare, o scurgere hidraulică, magazia, garnitura și puțurile de santină."
+   },
+   "lines": [
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Bosun, we start loading hold three at ten hundred. Let's open the hatch covers."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Yes, Chief. All cleats on hatch three are released, and the hydraulic oil level is normal."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Good. Is anyone on the covers or near the coaming?"
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Nobody. Marek, stand clear of the hatch cover! Stay forward of the coaming."
+    },
+    {
+     "speaker": "AB Marek",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Standing clear, Bosun."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Opening hatch three now."
+    },
+    {
+     "speaker": "AB Marek",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Stop! There's a hydraulic leak at the aft hinge, starboard side."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Stopped. It's a hose fitting. I'll tighten it and clean the oil, then we continue."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Fine. When the covers are open, secure them with the hooks, and check the hold. It must be swept, clean and dry."
+    },
+    {
+     "speaker": "AB Marek",
+     "accent": "polish",
+     "gender": "male",
+     "text": "The hold is swept and dry, Chief, no residue. But the rubber packing on the cover is damaged forward, port side, about one metre."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Good that you saw it. We'll replace that piece before we close. And the bilge wells?"
+    },
+    {
+     "speaker": "AB Marek",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Both bilge wells are clean, and the alarms work. I tested them with the Third Officer."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Well done. Tell the surveyor the hold is ready at nine thirty."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Боцман, в 10:00 начинаем грузить третий трюм. Открываем крышки трюмов.",
+     "ua": "Боцмане, о 10:00 починаємо вантажити третій трюм. Відкриваємо кришки трюмів.",
+     "pl": "Bosmanie, o 10:00 zaczynamy ładować ładownię trzecią. Otwieramy pokrywy.",
+     "ro": "Bocmane, la 10:00 începem încărcarea magaziei trei. Deschidem capacele."
+    },
+    {
+     "ru": "Есть, чиф. Все задрайки на третьем люке отданы, уровень гидравлического масла в норме.",
+     "ua": "Є, чифе. Усі задрайки на третьому люку віддано, рівень гідравлічної оливи в нормі.",
+     "pl": "Tak jest, Chief. Wszystkie zaciski na luku trzecim zwolnione, poziom oleju hydraulicznego w normie.",
+     "ro": "Da, Chief. Toate zăvoarele de la magazia trei sunt desfăcute, iar nivelul uleiului hidraulic e normal."
+    },
+    {
+     "ru": "Хорошо. На крышках или у комингса кто-нибудь есть?",
+     "ua": "Добре. На кришках чи біля комінгса хтось є?",
+     "pl": "Dobrze. Czy ktoś jest na pokrywach albo przy zrębnicy?",
+     "ro": "Bine. E cineva pe capace sau lângă ramă?"
+    },
+    {
+     "ru": "Никого. Марек, отойди от крышки! Стой в нос от комингса.",
+     "ua": "Нікого. Мареку, відійди від кришки! Стій у ніс від комінгса.",
+     "pl": "Nikogo. Marek, odsuń się od pokrywy! Stój przed zrębnicą od strony dziobu.",
+     "ro": "Nimeni. Marek, stai departe de capac! Rămâi spre prova de ramă."
+    },
+    {
+     "ru": "Отошёл, боцман.",
+     "ua": "Відійшов, боцмане.",
+     "pl": "Odsunięty, bosmanie.",
+     "ro": "M-am îndepărtat, bocmane."
+    },
+    {
+     "ru": "Открываю третий люк.",
+     "ua": "Відкриваю третій люк.",
+     "pl": "Otwieram luk trzeci.",
+     "ro": "Deschid magazia trei."
+    },
+    {
+     "ru": "Стоп! Течь гидравлики у кормового шарнира, правый борт.",
+     "ua": "Стоп! Теча гідравліки біля кормового шарніра, правий борт.",
+     "pl": "Stop! Wyciek hydrauliki przy rufowym zawiasie, prawa burta.",
+     "ro": "Stop! E o scurgere hidraulică la balamaua de la pupa, tribord."
+    },
+    {
+     "ru": "Остановил. Это фитинг шланга. Подтяну и уберу масло, потом продолжим.",
+     "ua": "Зупинив. Це фітинг шланга. Підтягну й приберу оливу, потім продовжимо.",
+     "pl": "Zatrzymane. To złączka węża. Dokręcę ją i wytrę olej, potem kontynuujemy.",
+     "ro": "Oprit. E un racord de furtun. Îl strâng și curăț uleiul, apoi continuăm."
+    },
+    {
+     "ru": "Ладно. Когда крышки откроются, закрепите их крюками и проверьте трюм. Он должен быть подметён, чистый и сухой.",
+     "ua": "Гаразд. Коли кришки відкриються, закріпіть їх гаками й перевірте трюм. Він має бути підметений, чистий і сухий.",
+     "pl": "Dobrze. Gdy pokrywy się otworzą, zabezpieczcie je hakami i sprawdźcie ładownię. Ma być zamieciona, czysta i sucha.",
+     "ro": "Bine. Când capacele sunt deschise, asigurați-le cu cârligele și verificați magazia. Trebuie să fie măturată, curată și uscată."
+    },
+    {
+     "ru": "Трюм подметён и сухой, чиф, остатков нет. Но уплотнение на крышке повреждено в носовой части, левый борт, около метра.",
+     "ua": "Трюм підметений і сухий, чифе, залишків немає. Але ущільнення на кришці пошкоджене в носовій частині, лівий борт, близько метра.",
+     "pl": "Ładownia zamieciona i sucha, Chief, bez pozostałości. Ale uszczelka na pokrywie jest uszkodzona na dziobie, lewa burta, około metra.",
+     "ro": "Magazia e măturată și uscată, Chief, fără reziduuri. Dar garnitura de pe capac e deteriorată la prova, babord, cam un metru."
+    },
+    {
+     "ru": "Хорошо, что заметил. Заменим этот кусок до закрытия. А льяльные колодцы?",
+     "ua": "Добре, що помітив. Замінимо цей шматок до закриття. А лляльні колодязі?",
+     "pl": "Dobrze, że to zauważyłeś. Wymienimy ten kawałek przed zamknięciem. A studzienki zęzowe?",
+     "ro": "Bine că ai văzut. Înlocuim bucata aceea înainte să închidem. Și puțurile de santină?"
+    },
+    {
+     "ru": "Оба колодца чистые, сигнализация работает. Проверил с третьим помощником.",
+     "ua": "Обидва колодязі чисті, сигналізація працює. Перевірив із третім помічником.",
+     "pl": "Obie studzienki czyste, alarmy działają. Sprawdziłem z Third Officerem.",
+     "ro": "Ambele puțuri sunt curate și alarmele merg. Le-am testat cu ofițerul trei."
+    },
+    {
+     "ru": "Молодец. Скажи сюрвейеру, что трюм готов в 09:30.",
+     "ua": "Молодець. Скажи сюрвеєру, що трюм готовий о 09:30.",
+     "pl": "Dobra robota. Powiedz inspektorowi, że ładownia jest gotowa o 9:30.",
+     "ro": "Bravo. Spune-i inspectorului că magazia e gata la 9:30."
+    }
+   ],
+   "questions": [
+    {
+     "q": "When does loading start at hold three?",
+     "options": [
+      "At 03:00",
+      "At 10:00",
+      "At 13:00",
+      "At 09:30"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"We start loading hold three at ten hundred.\"",
+      "ru": "«At ten hundred» — в 10:00.",
+      "ua": "«At ten hundred» — о 10:00.",
+      "pl": "„At ten hundred” — o 10:00.",
+      "ro": "„At ten hundred” — la 10:00."
+     }
+    },
+    {
+     "q": "What does the Bosun check before opening?",
+     "options": [
+      "The crew list",
+      "All cleats are released and the hydraulic oil level is normal",
+      "Only the weather",
+      "The cargo papers"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Cleats released, hydraulic oil level normal.",
+      "ru": "Задрайки отданы, уровень масла в норме.",
+      "ua": "Задрайки віддано, рівень оливи в нормі.",
+      "pl": "Zaciski zwolnione, poziom oleju w normie.",
+      "ro": "Zăvoarele desfăcute, nivelul uleiului normal."
+     }
+    },
+    {
+     "q": "Why does Marek shout \"Stop!\"?",
+     "options": [
+      "He sees a hydraulic leak at the aft hinge",
+      "A person is in the hold",
+      "The surveyor arrives",
+      "The cover is closed"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"There's a hydraulic leak at the aft hinge, starboard side.\"",
+      "ru": "«Hydraulic leak at the aft hinge» — течь гидравлики у кормового шарнира.",
+      "ua": "«Hydraulic leak at the aft hinge» — теча гідравліки біля кормового шарніра.",
+      "pl": "„Hydraulic leak at the aft hinge” — wyciek przy rufowym zawiasie.",
+      "ro": "„Hydraulic leak at the aft hinge” — scurgere la balamaua de la pupa."
+     }
+    },
+    {
+     "q": "How are the open covers secured?",
+     "options": [
+      "With tape",
+      "With ropes",
+      "They are not secured",
+      "With the hooks"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Secure them with the hooks.\"",
+      "ru": "«Secure them with the hooks» — закрепить крюками.",
+      "ua": "«Secure them with the hooks» — закріпити гаками.",
+      "pl": "„Secure them with the hooks” — zabezpieczyć hakami.",
+      "ro": "„Secure them with the hooks” — asigurate cu cârligele."
+     }
+    },
+    {
+     "q": "Where is the packing damaged?",
+     "options": [
+      "In the bilge well",
+      "On the compression bar only",
+      "Aft, starboard side, two metres",
+      "Forward, port side, about one metre"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Damaged forward, port side, about one metre.\"",
+      "ru": "«Forward, port side, about one metre» — нос, левый борт, около метра.",
+      "ua": "«Forward, port side, about one metre» — ніс, лівий борт, близько метра.",
+      "pl": "„Forward, port side, about one metre” — dziób, lewa burta, ok. metra.",
+      "ro": "„Forward, port side, about one metre” — prova, babord, cam un metru."
+     }
+    },
+    {
+     "q": "What will the crew do with the damaged packing?",
+     "options": [
+      "Paint it",
+      "Replace that piece before closing",
+      "Leave it until the next port",
+      "Report it to the terminal"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"We'll replace that piece before we close.\"",
+      "ru": "«We'll replace that piece before we close» — заменим до закрытия.",
+      "ua": "«We'll replace that piece before we close» — замінимо до закриття.",
+      "pl": "„We'll replace that piece before we close” — wymienimy przed zamknięciem.",
+      "ro": "„We'll replace that piece before we close” — o înlocuim înainte de închidere."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "The lashing report",
+    "ru": "Доклад о креплениях",
+    "ua": "Доповідь про кріплення",
+    "pl": "Meldunek o odciągach",
+    "ro": "Raportul de amarare"
+   },
+   "scene": {
+    "en": "On a container ship before departure, the Bosun reports the lashing check to the Chief Officer by radio: unlocked twistlocks, a slack bar and a damaged container.",
+    "ru": "На контейнеровозе перед отходом боцман по рации докладывает старпому о проверке креплений: незакрытые твистлоки, ослабшая штанга и повреждённый контейнер.",
+    "ua": "На контейнеровозі перед відходом боцман по рації доповідає старпому про перевірку кріплень: незакриті твістлоки, ослаблена штанга й пошкоджений контейнер.",
+    "pl": "Na kontenerowcu przed wyjściem bosman melduje Chief Officerowi przez radio o kontroli odciągów: otwarte twistlocki, luźny pręt i uszkodzony kontener.",
+    "ro": "Pe un portcontainer înainte de plecare, bocmanul raportează prin stație ofițerului secund verificarea amarărilor: twistlock-uri deblocate, o bară slăbită și un container deteriorat."
+   },
+   "lines": [
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Chief Officer, Bosun. Lashing check on deck completed, bays one to twenty."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "Bosun, Chief Officer. Go ahead."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "All lashings checked and tight, except in two places. Bay twelve, row three, first tier: two twistlocks are unlocked."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "Lock them now and tell me when it's done. And the second place?"
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Bay eighteen, starboard side. One lashing bar is slack. We're tightening the turnbuckle."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "Don't over-tighten it, and put the lock nut on. Anything else?"
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Yes. A container in bay twenty, row one, second tier has a dent in the door."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "Is it leaking? Any smell?"
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "No leak and no smell. It's a dry container."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "Take a photo of the door and the container number. I'll inform the terminal before we sail."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Photo and number, understood. The twistlocks in bay twelve are locked now."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "Thank you. The forecast says heavy weather tomorrow afternoon, so we'll check all lashings again in the morning."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Старпом, это боцман. Проверка креплений на палубе закончена, бэи с первого по двадцатый.",
+     "ua": "Старпоме, це боцман. Перевірку кріплень на палубі закінчено, беї з першого по двадцятий.",
+     "pl": "Chief Officer, tu bosman. Kontrola odciągów na pokładzie zakończona, bay od pierwszego do dwudziestego.",
+     "ro": "Chief Officer, aici bocmanul. Verificarea amarărilor pe punte e gata, bay-urile unu–douăzeci."
+    },
+    {
+     "ru": "Боцман, это старпом. Слушаю.",
+     "ua": "Боцмане, це старпом. Слухаю.",
+     "pl": "Bosmanie, tu Chief Officer. Słucham.",
+     "ro": "Bocmane, aici Chief Officer. Te ascult."
+    },
+    {
+     "ru": "Все крепления проверены и обтянуты, кроме двух мест. Бэй двенадцать, ряд три, первый ярус: два твистлока не закрыты.",
+     "ua": "Усі кріплення перевірено й обтягнуто, крім двох місць. Бей дванадцять, ряд три, перший ярус: два твістлоки не закриті.",
+     "pl": "Wszystkie odciągi sprawdzone i napięte, oprócz dwóch miejsc. Bay dwanaście, rząd trzy, pierwsza warstwa: dwa twistlocki otwarte.",
+     "ro": "Toate amarările verificate și strânse, cu excepția a două locuri. Bay doisprezece, rândul trei, primul nivel: două twistlock-uri deblocate."
+    },
+    {
+     "ru": "Закройте их сейчас и доложите, когда сделаете. А второе место?",
+     "ua": "Закрийте їх зараз і доповідайте, коли зробите. А друге місце?",
+     "pl": "Zablokujcie je teraz i zameldujcie, gdy skończycie. A drugie miejsce?",
+     "ro": "Blocați-le acum și spune-mi când e gata. Și al doilea loc?"
+    },
+    {
+     "ru": "Бэй восемнадцать, правый борт. Одна штанга ослабла. Обтягиваем талреп.",
+     "ua": "Бей вісімнадцять, правий борт. Одна штанга ослабла. Обтягуємо талреп.",
+     "pl": "Bay osiemnaście, prawa burta. Jeden pręt jest luźny. Dokręcamy ściągacz.",
+     "ro": "Bay optsprezece, tribord. O bară e slăbită. Strângem întinzătorul."
+    },
+    {
+     "ru": "Не перетягивайте и законтрите гайку. Что-то ещё?",
+     "ua": "Не перетягуйте й законтріть гайку. Щось іще?",
+     "pl": "Nie przeciągajcie i załóżcie przeciwnakrętkę. Coś jeszcze?",
+     "ro": "Nu-l strângeți prea tare și puneți contrapiulița. Altceva?"
+    },
+    {
+     "ru": "Да. У контейнера в бэе двадцать, ряд один, второй ярус, вмятина на двери.",
+     "ua": "Так. Контейнер у беї двадцять, ряд один, другий ярус, має вм'ятину на дверях.",
+     "pl": "Tak. Kontener w bayu dwadzieścia, rząd jeden, druga warstwa, ma wgniecione drzwi.",
+     "ro": "Da. Un container din bay-ul douăzeci, rândul unu, nivelul doi, are ușa îndoită."
+    },
+    {
+     "ru": "Течёт? Есть запах?",
+     "ua": "Тече? Є запах?",
+     "pl": "Cieknie? Czuć zapach?",
+     "ro": "Curge? Miroase?"
+    },
+    {
+     "ru": "Не течёт и не пахнет. Это сухой контейнер.",
+     "ua": "Не тече й не пахне. Це сухий контейнер.",
+     "pl": "Nie cieknie i nie pachnie. To kontener suchy.",
+     "ro": "Nu curge și nu miroase. E un container uscat."
+    },
+    {
+     "ru": "Сфотографируйте дверь и номер контейнера. Я сообщу терминалу до отхода.",
+     "ua": "Сфотографуйте двері й номер контейнера. Я повідомлю терміналу до відходу.",
+     "pl": "Zróbcie zdjęcie drzwi i numeru kontenera. Poinformuję terminal przed wyjściem.",
+     "ro": "Faceți o poză ușii și numărului containerului. Anunț terminalul înainte de plecare."
+    },
+    {
+     "ru": "Фото и номер — понял. Твистлоки в двенадцатом бэе теперь закрыты.",
+     "ua": "Фото й номер — зрозумів. Твістлоки в дванадцятому беї тепер закриті.",
+     "pl": "Zdjęcie i numer, zrozumiałem. Twistlocki w bayu dwunastym są już zablokowane.",
+     "ro": "Poză și număr, am înțeles. Twistlock-urile din bay-ul doisprezece sunt acum blocate."
+    },
+    {
+     "ru": "Спасибо. По прогнозу завтра после обеда шторм, поэтому утром снова проверим все крепления.",
+     "ua": "Дякую. За прогнозом завтра по обіді шторм, тому вранці знову перевіримо всі кріплення.",
+     "pl": "Dziękuję. Prognoza mówi o sztormie jutro po południu, więc rano znów sprawdzimy wszystkie odciągi.",
+     "ro": "Mulțumesc. Prognoza dă vreme rea mâine după-amiază, așa că dimineață verificăm din nou toate amarările."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which bays did the Bosun check?",
+     "options": [
+      "Twelve to eighteen",
+      "One to twelve",
+      "Only bay twenty",
+      "One to twenty"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Bays one to twenty.\"",
+      "ru": "«Bays one to twenty» — с первого по двадцатый.",
+      "ua": "«Bays one to twenty» — з першого по двадцятий.",
+      "pl": "„Bays one to twenty” — od pierwszego do dwudziestego.",
+      "ro": "„Bays one to twenty” — de la unu la douăzeci."
+     }
+    },
+    {
+     "q": "Where are the twistlocks unlocked?",
+     "options": [
+      "Bay 18, starboard side",
+      "Bay 3, row 12",
+      "Bay 20, row 1, second tier",
+      "Bay 12, row 3, first tier"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Bay twelve, row three, first tier.\"",
+      "ru": "«Bay twelve, row three, first tier» — бэй 12, ряд 3, первый ярус.",
+      "ua": "«Bay twelve, row three, first tier» — бей 12, ряд 3, перший ярус.",
+      "pl": "„Bay twelve, row three, first tier” — bay 12, rząd 3, warstwa 1.",
+      "ro": "„Bay twelve, row three, first tier” — bay 12, rândul 3, nivelul 1."
+     }
+    },
+    {
+     "q": "What is wrong in bay eighteen?",
+     "options": [
+      "A twistlock is missing",
+      "The hatch cover is open",
+      "A container is leaking",
+      "A lashing bar is slack"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"One lashing bar is slack.\"",
+      "ru": "«One lashing bar is slack» — штанга ослабла.",
+      "ua": "«One lashing bar is slack» — штанга ослабла.",
+      "pl": "„One lashing bar is slack” — pręt jest luźny.",
+      "ro": "„One lashing bar is slack” — o bară e slăbită."
+     }
+    },
+    {
+     "q": "What does the Chief Officer ask about the dented container first?",
+     "options": [
+      "Its port of loading",
+      "Its owner",
+      "Its weight",
+      "Whether it is leaking or smells"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Is it leaking? Any smell?\" A leak or a smell can mean dangerous goods.",
+      "ru": "«Is it leaking? Any smell?» — течь или запах могут означать опасный груз.",
+      "ua": "«Is it leaking? Any smell?» — теча чи запах можуть означати небезпечний вантаж.",
+      "pl": "„Is it leaking? Any smell?” — wyciek lub zapach mogą oznaczać towar niebezpieczny.",
+      "ro": "„Is it leaking? Any smell?” — o scurgere sau un miros pot însemna marfă periculoasă."
+     }
+    },
+    {
+     "q": "What must the Bosun photograph?",
+     "options": [
+      "The weather",
+      "The turnbuckle",
+      "The door and the container number",
+      "The whole ship"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Take a photo of the door and the container number.\"",
+      "ru": "«The door and the container number» — дверь и номер.",
+      "ua": "«The door and the container number» — двері й номер.",
+      "pl": "„The door and the container number” — drzwi i numer.",
+      "ro": "„The door and the container number” — ușa și numărul."
+     }
+    },
+    {
+     "q": "Why will they check the lashings again in the morning?",
+     "options": [
+      "The Bosun forgot some bays",
+      "Heavy weather is forecast for the afternoon",
+      "The terminal asked",
+      "It is Sunday"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"The forecast says heavy weather tomorrow afternoon.\"",
+      "ru": "«Heavy weather tomorrow afternoon» — завтра после обеда шторм.",
+      "ua": "«Heavy weather tomorrow afternoon» — завтра по обіді шторм.",
+      "pl": "„Heavy weather tomorrow afternoon” — jutro po południu sztorm.",
+      "ro": "„Heavy weather tomorrow afternoon” — mâine după-amiază vreme rea."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Saying where on deck: forward, aft, port, starboard, between",
+    "ru": "Где на палубе: forward, aft, port, starboard, between",
+    "ua": "Де на палубі: forward, aft, port, starboard, between",
+    "pl": "Gdzie na pokładzie: forward, aft, port, starboard, between",
+    "ro": "Unde pe punte: forward, aft, port, starboard, between"
+   },
+   "body": {
+    "en": "On deck \"there\" is never enough. Say **where**:\n• **forward** / **aft** — towards the bow / the stern: the damage is **forward**, at the **aft** hinge\n• **port side** / **starboard side**: **port side**, about one metre\n• **forward of** / **aft of** + a place: stay **forward of** the coaming\n• **on** a surface, **in** a space, **under** / **above**, **between**, **next to**: **on** hatch three, **in** the hold, **between** the panels\n• **at the forward end** / **at the aft end** of something\n• containers: **bay** (along the ship), **row** (across), **tier** (up): bay twelve, row three, first tier\n\nStart big and go small: hatch three — forward end — port side.",
+    "ru": "На палубе «там» — это ничего. Говорите **где**:\n• **forward** / **aft** — в нос / в корму: повреждение **в носовой части**, у **кормового** шарнира\n• **port side** / **starboard side** — левый / правый борт\n• **forward of** / **aft of** + место — в нос от / в корму от: stay **forward of** the coaming — стой в нос от комингса\n• **on** — на поверхности, **in** — внутри, **under** / **above** — под / над, **between** — между, **next to** — рядом: **on** hatch three, **in** the hold, **between** the panels\n• **at the forward end** / **at the aft end** — в носовом / кормовом конце чего-то\n• контейнеры: **bay** (вдоль судна), **row** (поперёк), **tier** (по высоте): бэй 12, ряд 3, первый ярус\n\nИдите от большого к малому: третий люк — носовой конец — левый борт.",
+    "ua": "На палубі «там» — це нічого. Кажіть **де**:\n• **forward** / **aft** — у ніс / у корму: пошкодження **в носовій частині**, біля **кормового** шарніра\n• **port side** / **starboard side** — лівий / правий борт\n• **forward of** / **aft of** + місце — у ніс від / у корму від: stay **forward of** the coaming — стій у ніс від комінгса\n• **on** — на поверхні, **in** — усередині, **under** / **above** — під / над, **between** — між, **next to** — поруч: **on** hatch three, **in** the hold, **between** the panels\n• **at the forward end** / **at the aft end** — у носовому / кормовому кінці чогось\n• контейнери: **bay** (уздовж судна), **row** (поперек), **tier** (по висоті): бей 12, ряд 3, перший ярус\n\nІдіть від великого до малого: третій люк — носовий кінець — лівий борт.",
+    "pl": "Na pokładzie „tam” to za mało. Mów **gdzie**:\n• **forward** / **aft** — w stronę dziobu / rufy: uszkodzenie jest **na dziobie**, przy **rufowym** zawiasie\n• **port side** / **starboard side** — lewa / prawa burta\n• **forward of** / **aft of** + miejsce — przed / za czymś (od dziobu / od rufy): stay **forward of** the coaming — stój przed zrębnicą od strony dziobu\n• **on** — na powierzchni, **in** — w środku, **under** / **above** — pod / nad, **between** — między, **next to** — obok: **on** hatch three, **in** the hold, **between** the panels\n• **at the forward end** / **at the aft end** — na dziobowym / rufowym końcu czegoś\n• kontenery: **bay** (wzdłuż statku), **row** (w poprzek), **tier** (w górę): bay 12, rząd 3, warstwa 1\n\nIdź od dużego do małego: luk trzeci — koniec dziobowy — lewa burta.",
+    "ro": "Pe punte „acolo” nu ajunge. Spune **unde**:\n• **forward** / **aft** — spre prova / spre pupa: deteriorarea e **la prova**, la balamaua de la **pupa**\n• **port side** / **starboard side** — babord / tribord\n• **forward of** / **aft of** + un loc — spre prova de / spre pupa de: stay **forward of** the coaming — rămâi spre prova de ramă\n• **on** — pe o suprafață, **in** — înăuntru, **under** / **above** — sub / deasupra, **between** — între, **next to** — lângă: **on** hatch three, **in** the hold, **between** the panels\n• **at the forward end** / **at the aft end** — la capătul prova / pupa al unui lucru\n• containere: **bay** (de-a lungul navei), **row** (transversal), **tier** (pe înălțime): bay 12, rândul 3, nivelul 1\n\nMergi de la mare la mic: magazia trei — capătul prova — babord."
+   },
+   "examples": [
+    "Stay forward of the coaming.",
+    "The packing is damaged at the forward end, port side.",
+    "There's a leak at the aft hinge, starboard side.",
+    "Nobody is between the panels.",
+    "Bay twelve, row three, first tier."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Стой в нос от комингса.",
+     "ua": "Стій у ніс від комінгса.",
+     "pl": "Stój przed zrębnicą od strony dziobu.",
+     "ro": "Rămâi spre prova de ramă."
+    },
+    {
+     "ru": "Уплотнение повреждено в носовом конце, левый борт.",
+     "ua": "Ущільнення пошкоджене в носовому кінці, лівий борт.",
+     "pl": "Uszczelka uszkodzona na końcu dziobowym, lewa burta.",
+     "ro": "Garnitura e deteriorată la capătul prova, babord."
+    },
+    {
+     "ru": "Течь у кормового шарнира, правый борт.",
+     "ua": "Теча біля кормового шарніра, правий борт.",
+     "pl": "Wyciek przy rufowym zawiasie, prawa burta.",
+     "ro": "E o scurgere la balamaua de la pupa, tribord."
+    },
+    {
+     "ru": "Между секциями никого нет.",
+     "ua": "Між секціями нікого немає.",
+     "pl": "Nikogo nie ma między panelami.",
+     "ro": "Nu e nimeni între panouri."
+    },
+    {
+     "ru": "Бэй двенадцать, ряд три, первый ярус.",
+     "ua": "Бей дванадцять, ряд три, перший ярус.",
+     "pl": "Bay dwanaście, rząd trzy, pierwsza warstwa.",
+     "ro": "Bay doisprezece, rândul trei, primul nivel."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "All, every, each, none, two of",
+     "ru": "All, every, each, none, two of",
+     "ua": "All, every, each, none, two of",
+     "pl": "All, every, each, none, two of",
+     "ro": "All, every, each, none, two of"
+    },
+    "body": {
+     "en": "A check ends in a count. Say how many:\n• **all** + plural: **All** cleats **are** released. / **All** lashings checked.\n• **every** / **each** + singular: **Every** twistlock **must** be locked. **Each** hatch **has** four drain valves.\n• **none of** + plural (a verb in the singular is the careful form): **None of** the drains **is** blocked.\n• **two of**, **some of**, **most of** + the + plural: **Two of** the twistlocks **are** unlocked.\n• **except**: All lashings are tight, **except** in two places.\n• **both** for two things: **Both** bilge wells **are** clean.\n\nNever \"all twistlock is locked\" — **all** takes a plural noun, **every** a singular one.",
+     "ru": "Проверка заканчивается числом. Скажите сколько:\n• **all** + мн. число — все: **All** cleats **are** released. — Все задрайки отданы.\n• **every** / **each** + ед. число — каждый: **Every** twistlock **must** be locked. — Каждый твистлок должен быть закрыт. **Each** hatch **has** four drain valves. — На каждом люке четыре сливных клапана.\n• **none of** + мн. число — ни один из (аккуратнее с глаголом в ед. числе): **None of** the drains **is** blocked. — Ни один слив не забит.\n• **two of**, **some of**, **most of** + the + мн. число — два из, некоторые, большинство: **Two of** the twistlocks **are** unlocked. — Два твистлока не закрыты.\n• **except** — кроме: All lashings are tight, **except** in two places.\n• **both** — оба: **Both** bilge wells **are** clean. — Оба колодца чистые.\n\nНикогда не «all twistlock is locked»: после **all** — мн. число, после **every** — ед. число.",
+     "ua": "Перевірка закінчується числом. Скажіть скільки:\n• **all** + мн. число — усі: **All** cleats **are** released. — Усі задрайки віддано.\n• **every** / **each** + одн. число — кожен: **Every** twistlock **must** be locked. — Кожен твістлок має бути закритий. **Each** hatch **has** four drain valves. — На кожному люку чотири зливні клапани.\n• **none of** + мн. число — жоден із (акуратніше з дієсловом в одн. числі): **None of** the drains **is** blocked. — Жоден злив не забитий.\n• **two of**, **some of**, **most of** + the + мн. число — два з, деякі, більшість: **Two of** the twistlocks **are** unlocked. — Два твістлоки не закриті.\n• **except** — крім: All lashings are tight, **except** in two places.\n• **both** — обидва: **Both** bilge wells **are** clean. — Обидва колодязі чисті.\n\nНіколи не «all twistlock is locked»: після **all** — мн. число, після **every** — одн. число.",
+     "pl": "Kontrola kończy się liczbą. Powiedz ile:\n• **all** + l. mnoga — wszystkie: **All** cleats **are** released. — Wszystkie zaciski zwolnione.\n• **every** / **each** + l. pojedyncza — każdy: **Every** twistlock **must** be locked. — Każdy twistlock musi być zablokowany. **Each** hatch **has** four drain valves. — Każdy luk ma cztery zawory odwadniające.\n• **none of** + l. mnoga — żaden z (staranniej z czasownikiem w l. pojedynczej): **None of** the drains **is** blocked. — Żaden odpływ nie jest zatkany.\n• **two of**, **some of**, **most of** + the + l. mnoga — dwa z, niektóre, większość: **Two of** the twistlocks **are** unlocked. — Dwa twistlocki są otwarte.\n• **except** — oprócz: All lashings are tight, **except** in two places.\n• **both** — oba: **Both** bilge wells **are** clean. — Obie studzienki są czyste.\n\nNigdy „all twistlock is locked”: po **all** — l. mnoga, po **every** — l. pojedyncza.",
+     "ro": "O verificare se termină cu un număr. Spune câte:\n• **all** + plural — toate: **All** cleats **are** released. — Toate zăvoarele sunt desfăcute.\n• **every** / **each** + singular — fiecare: **Every** twistlock **must** be locked. — Fiecare twistlock trebuie blocat. **Each** hatch **has** four drain valves. — Fiecare capac are patru valve de drenaj.\n• **none of** + plural — niciunul dintre (mai îngrijit cu verbul la singular): **None of** the drains **is** blocked. — Niciun drenaj nu e înfundat.\n• **two of**, **some of**, **most of** + the + plural — două dintre, unele, majoritatea: **Two of** the twistlocks **are** unlocked. — Două twistlock-uri sunt deblocate.\n• **except** — cu excepția: All lashings are tight, **except** in two places.\n• **both** — amândouă: **Both** bilge wells **are** clean. — Ambele puțuri sunt curate.\n\nNiciodată „all twistlock is locked”: după **all** — plural, după **every** — singular."
+    },
+    "examples": [
+     "All cleats are released.",
+     "Every twistlock must be locked.",
+     "None of the drains is blocked.",
+     "Two of the twistlocks are unlocked.",
+     "Both bilge wells are clean."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Все задрайки отданы.",
+      "ua": "Усі задрайки віддано.",
+      "pl": "Wszystkie zaciski zwolnione.",
+      "ro": "Toate zăvoarele sunt desfăcute."
+     },
+     {
+      "ru": "Каждый твистлок должен быть закрыт.",
+      "ua": "Кожен твістлок має бути закритий.",
+      "pl": "Każdy twistlock musi być zablokowany.",
+      "ro": "Fiecare twistlock trebuie blocat."
+     },
+     {
+      "ru": "Ни один слив не забит.",
+      "ua": "Жоден злив не забитий.",
+      "pl": "Żaden odpływ nie jest zatkany.",
+      "ro": "Niciun drenaj nu e înfundat."
+     },
+     {
+      "ru": "Два твистлока не закрыты.",
+      "ua": "Два твістлоки не закриті.",
+      "pl": "Dwa twistlocki są otwarte.",
+      "ro": "Două twistlock-uri sunt deblocate."
+     },
+     {
+      "ru": "Оба льяльных колодца чистые.",
+      "ua": "Обидва лляльні колодязі чисті.",
+      "pl": "Obie studzienki zęzowe są czyste.",
+      "ro": "Ambele puțuri de santină sunt curate."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "coaming",
+    "options": [
+     "combing",
+     "coming",
+     "calming",
+     "coaming"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Coaming — the frame around a hatch; coming — arriving.",
+     "ru": "Coaming — комингс; coming — «приходящий».",
+     "ua": "Coaming — комінгс; coming — «що приходить».",
+     "pl": "Coaming — zrębnica; coming — „przychodzący”.",
+     "ro": "Coaming — rama gurii de magazie; coming — „care vine”."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "turnbuckle",
+    "options": [
+     "turntable",
+     "turnstile",
+     "turnbuckle",
+     "buckle"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Bay twelve, row three, first tier.",
+    "options": [
+     "Bay 12, row 13, tier 3",
+     "Bay 20, row 3, tier 1",
+     "Bay 12, row 3, tier 1",
+     "Bay 2, row 3, tier 1"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "The packing is damaged forward, port side.",
+    "options": [
+     "forward, starboard side",
+     "forward, port side",
+     "aft, port side",
+     "aft, starboard side"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "hatch cover",
+      "tr": {
+       "en": "the steel lid that closes the opening of a cargo hold",
+       "ru": "крышка трюма (люковая крышка)",
+       "ua": "кришка трюму (люкова кришка)",
+       "pl": "pokrywa luku",
+       "ro": "capac de magazie"
+      }
+     },
+     {
+      "en": "coaming",
+      "tr": {
+       "en": "the raised steel frame around a hatch opening",
+       "ru": "комингс",
+       "ua": "комінгс",
+       "pl": "zrębnica",
+       "ro": "ramă de magazie (coaming)"
+      }
+     },
+     {
+      "en": "cleat",
+      "tr": {
+       "en": "a clamp that holds the hatch cover down on the coaming",
+       "ru": "задрайка",
+       "ua": "задрайка",
+       "pl": "zacisk (klamra) pokrywy",
+       "ro": "zăvor (cleat)"
+      }
+     },
+     {
+      "en": "rubber packing",
+      "tr": {
+       "en": "the rubber seal that keeps water out between cover and coaming",
+       "ru": "резиновое уплотнение",
+       "ua": "гумове ущільнення",
+       "pl": "uszczelka gumowa",
+       "ro": "garnitură de cauciuc"
+      }
+     },
+     {
+      "en": "drain valve",
+      "tr": {
+       "en": "a non-return valve that lets water run out of the cover's drain channel",
+       "ru": "сливной (невозвратный) клапан",
+       "ua": "зливний (зворотний) клапан",
+       "pl": "zawór odwadniający",
+       "ro": "valvă de drenaj"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "twistlock",
+      "tr": {
+       "en": "a lock that joins the corners of two containers",
+       "ru": "твистлок",
+       "ua": "твістлок",
+       "pl": "twistlock (zamek kontenerowy)",
+       "ro": "twistlock"
+      }
+     },
+     {
+      "en": "lashing bar",
+      "tr": {
+       "en": "a long steel rod that holds a container down",
+       "ru": "штанга крепления",
+       "ua": "штанга кріплення",
+       "pl": "pręt mocujący",
+       "ro": "bară de amarare"
+      }
+     },
+     {
+      "en": "turnbuckle",
+      "tr": {
+       "en": "a screw fitting that tightens a lashing bar",
+       "ru": "талреп",
+       "ua": "талреп",
+       "pl": "ściągacz (śruba rzymska)",
+       "ro": "întinzător"
+      }
+     },
+     {
+      "en": "slack",
+      "tr": {
+       "en": "loose, not tight",
+       "ru": "ослабленный, провисший",
+       "ua": "ослаблений, провислий",
+       "pl": "luźny",
+       "ro": "slăbit, moale"
+      }
+     },
+     {
+      "en": "tier",
+      "tr": {
+       "en": "one level of containers in a stack",
+       "ru": "ярус",
+       "ua": "ярус",
+       "pl": "warstwa (tier)",
+       "ro": "nivel (tier)"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "hold",
+    "answer": "hold"
+   },
+   {
+    "type": "type",
+    "say": "Stand clear of the hatch cover!",
+    "answer": "stand clear of the hatch cover"
+   },
+   {
+    "type": "type",
+    "say": "All lashings checked and tight.",
+    "answer": "all lashings checked and tight",
+    "alts": [
+     "all lashings are checked and tight"
+    ]
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Warn people before the cover moves",
+     "ru": "Предупредите людей, прежде чем крышка пойдёт",
+     "ua": "Попередьте людей, перш ніж кришка піде",
+     "pl": "Ostrzeż ludzi, zanim pokrywa ruszy",
+     "ro": "Avertizează oamenii înainte să se miște capacul"
+    },
+    "options": [
+     "Cover go, maybe careful.",
+     "Please be near the cover.",
+     "Stand on the cover, please.",
+     "Stand clear of the hatch cover!"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Short and clear: Stand clear of…",
+     "ru": "Коротко и ясно: Stand clear of…",
+     "ua": "Коротко й ясно: Stand clear of…",
+     "pl": "Krótko i jasno: Stand clear of…",
+     "ro": "Scurt și clar: Stand clear of…"
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report where the damage is",
+     "ru": "Доложите, где повреждение",
+     "ua": "Доповідайте, де пошкодження",
+     "pl": "Zamelduj, gdzie jest uszkodzenie",
+     "ro": "Raportează unde e deteriorarea"
+    },
+    "options": [
+     "Packing bad.",
+     "The packing damaged in forward on port.",
+     "The packing is damaged there somewhere.",
+     "The packing is damaged at the forward end, port side."
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Big to small: the end, then the side.",
+     "ru": "От большого к малому: конец, потом борт.",
+     "ua": "Від великого до малого: кінець, потім борт.",
+     "pl": "Od dużego do małego: koniec, potem burta.",
+     "ro": "De la mare la mic: capătul, apoi bordul."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Say that two twistlocks are open",
+     "ru": "Скажите, что два твистлока не закрыты",
+     "ua": "Скажіть, що два твістлоки не закриті",
+     "pl": "Powiedz, że dwa twistlocki są otwarte",
+     "ro": "Spune că două twistlock-uri sunt deschise"
+    },
+    "options": [
+     "Two of twistlock is unlocked.",
+     "Two of the twistlocks are unlocked.",
+     "Twistlocks two is open.",
+     "Two the twistlocks unlocked are."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "two of + the + plural + are.",
+     "ru": "two of + the + мн. число + are.",
+     "ua": "two of + the + мн. число + are.",
+     "pl": "two of + the + l. mnoga + are.",
+     "ro": "two of + the + plural + are."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "___ cleats on hatch three are released.",
+    "options": [
+     "All",
+     "None",
+     "Every",
+     "Each"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "all + plural noun + are.",
+     "ru": "all + мн. число + are.",
+     "ua": "all + мн. число + are.",
+     "pl": "all + l. mnoga + are.",
+     "ro": "all + plural + are."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "___ twistlock must be locked.",
+    "options": [
+     "Most",
+     "Both",
+     "Every",
+     "All"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "every + singular noun.",
+     "ru": "every + ед. число.",
+     "ua": "every + одн. число.",
+     "pl": "every + l. pojedyncza.",
+     "ro": "every + singular."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Stay ___ of the coaming.",
+    "options": [
+     "ahead",
+     "forward",
+     "front",
+     "before"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "On board: forward of / aft of.",
+     "ru": "На судне: forward of / aft of.",
+     "ua": "На судні: forward of / aft of.",
+     "pl": "Na statku: forward of / aft of.",
+     "ro": "La bord: forward of / aft of."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Nobody is ___ the panels.",
+    "options": [
+     "between",
+     "through",
+     "inside of",
+     "among"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "between = in the space separating two things.",
+     "ru": "between — между (двумя предметами).",
+     "ua": "between — між (двома предметами).",
+     "pl": "between — między (dwiema rzeczami).",
+     "ro": "between — între (două lucruri)."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "All lashings are tight, ___ in two places.",
+    "options": [
+     "besides of",
+     "unless",
+     "without",
+     "except"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "except = but not.",
+     "ru": "except — кроме.",
+     "ua": "except — крім.",
+     "pl": "except — oprócz.",
+     "ro": "except — cu excepția."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "of the hatch cover",
+     "clear",
+     "stand"
+    ],
+    "answer": "stand clear of the hatch cover",
+    "hint": {
+     "en": "Stand clear of the hatch cover!",
+     "ru": "Отойди от крышки трюма!",
+     "ua": "Відійди від кришки трюму!",
+     "pl": "Odsuń się od pokrywy luku!",
+     "ro": "Stai departe de capac!"
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "are",
+     "both bilge wells",
+     "clean"
+    ],
+    "answer": "both bilge wells are clean",
+    "hint": {
+     "en": "Both bilge wells are clean.",
+     "ru": "Оба льяльных колодца чистые.",
+     "ua": "Обидва лляльні колодязі чисті.",
+     "pl": "Obie studzienki są czyste.",
+     "ro": "Ambele puțuri sunt curate."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the turnbuckle",
+     "tightening",
+     "we're"
+    ],
+    "answer": "we're tightening the turnbuckle",
+    "hint": {
+     "en": "We're tightening the turnbuckle.",
+     "ru": "Обтягиваем талреп.",
+     "ua": "Обтягуємо талреп.",
+     "pl": "Dokręcamy ściągacz.",
+     "ro": "Strângem întinzătorul."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Which convention asks for hatchways to be weathertight?",
+    "options": [
+     "The Load Line Convention",
+     "COLREG",
+     "MARPOL",
+     "The MLC"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Load Line: freeboard and closing appliances such as hatch covers.",
+     "ru": "Конвенция о грузовой марке: надводный борт и закрытия, в том числе люки.",
+     "ua": "Конвенція про вантажну марку: надводний борт і закриття, зокрема люки.",
+     "pl": "Konwencja o liniach ładunkowych: wolna burta i zamknięcia, w tym luki.",
+     "ro": "Convenția liniilor de încărcare: bordul liber și închiderile, inclusiv capacele."
+    }
+   },
+   {
+    "q": "What presses into the rubber packing when a cover is closed?",
+    "options": [
+     "The twistlock",
+     "The compression bar on the coaming",
+     "The turnbuckle",
+     "The drain valve"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The compression bar on the coaming meets the packing on the cover.",
+     "ru": "Нажимная планка на комингсе входит в уплотнение крышки.",
+     "ua": "Притискна планка на комінгсі входить в ущільнення кришки.",
+     "pl": "Listwa dociskowa na zrębnicy wchodzi w uszczelkę pokrywy.",
+     "ro": "Bara de compresie de pe ramă apasă în garnitura capacului."
+    }
+   },
+   {
+    "q": "Before a cover moves, the cleats must be:",
+    "options": [
+     "removed from the ship",
+     "half released",
+     "all on",
+     "all released"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "A cover pulled against one cleat bends.",
+     "ru": "Крышку, которую тянут против задрайки, гнёт.",
+     "ua": "Кришку, яку тягнуть проти задрайки, гне.",
+     "pl": "Pokrywa ciągnięta przeciw zaciskowi się wygina.",
+     "ro": "Un capac tras contra unui zăvor se îndoaie."
+    }
+   },
+   {
+    "q": "Where must nobody stand while covers move?",
+    "options": [
+     "On the bridge",
+     "In the galley",
+     "Behind the person in charge",
+     "On panels, between panels or near hinges and chains"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Moving covers weigh tens of tonnes.",
+     "ru": "Крышки весят десятки тонн.",
+     "ua": "Кришки важать десятки тонн.",
+     "pl": "Pokrywy ważą dziesiątki ton.",
+     "ro": "Capacele cântăresc zeci de tone."
+    }
+   },
+   {
+    "q": "A chalk test shows:",
+    "options": [
+     "where the packing touches the compression bar",
+     "the oxygen in the hold",
+     "the lashing tension",
+     "the weight of the cargo"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Chalk on the bar leaves a mark on the packing where they touch.",
+     "ru": "Мел на планке оставляет след на уплотнении там, где они касаются.",
+     "ua": "Крейда на планці залишає слід на ущільненні там, де вони торкаються.",
+     "pl": "Kreda na listwie zostawia ślad na uszczelce tam, gdzie się stykają.",
+     "ro": "Creta de pe bară lasă urme pe garnitură unde se ating."
+    }
+   },
+   {
+    "q": "Which test checks tightness without water?",
+    "options": [
+     "The ultrasonic test",
+     "The drop test",
+     "The hose test",
+     "The chalk test"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A sound source inside, a detector outside.",
+     "ru": "Источник звука внутри, детектор снаружи.",
+     "ua": "Джерело звуку всередині, детектор зовні.",
+     "pl": "Nadajnik w środku, detektor na zewnątrz.",
+     "ro": "Sursă de sunet înăuntru, detector afară."
+    }
+   },
+   {
+    "q": "Packing that is hard, cracked or permanently pressed in should be:",
+    "options": [
+     "painted",
+     "turned over",
+     "greased and left",
+     "replaced"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "It no longer seals.",
+     "ru": "Оно больше не уплотняет.",
+     "ua": "Воно вже не ущільнює.",
+     "pl": "Już nie uszczelnia.",
+     "ro": "Nu mai etanșează."
+    }
+   },
+   {
+    "q": "Which code covers solid bulk cargoes?",
+    "options": [
+     "The ISPS Code",
+     "The IMSBC Code",
+     "The IMDG Code",
+     "The LSA Code"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "IMSBC — solid bulk cargoes; IMDG — dangerous goods in packages and containers.",
+     "ru": "IMSBC — навалочные грузы; IMDG — опасные грузы в упаковке и контейнерах.",
+     "ua": "IMSBC — навалювальні вантажі; IMDG — небезпечні вантажі в упаковці й контейнерах.",
+     "pl": "IMSBC — ładunki masowe stałe; IMDG — towary niebezpieczne w opakowaniach i kontenerach.",
+     "ro": "IMSBC — mărfuri solide în vrac; IMDG — mărfuri periculoase ambalate și în containere."
+    }
+   },
+   {
+    "q": "A hold closed for days with coal in it should be treated as:",
+    "options": [
+     "a smoking area",
+     "an enclosed space — enter only with a permit after the air is tested",
+     "a normal workplace",
+     "a store room"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Some cargoes use up oxygen or give off gas.",
+     "ru": "Некоторые грузы поглощают кислород или выделяют газ.",
+     "ua": "Деякі вантажі поглинають кисень чи виділяють газ.",
+     "pl": "Niektóre ładunki pochłaniają tlen lub wydzielają gaz.",
+     "ro": "Unele mărfuri consumă oxigenul sau degajă gaze."
+    }
+   },
+   {
+    "q": "Cargo must be stowed and secured according to:",
+    "options": [
+     "the cook's list",
+     "the terminal's wishes only",
+     "the agent's email",
+     "the Cargo Securing Manual approved by the flag State"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "SOLAS chapter VI.",
+     "ru": "Глава VI СОЛАС.",
+     "ua": "Розділ VI СОЛАС.",
+     "pl": "Rozdział VI SOLAS.",
+     "ro": "Capitolul VI SOLAS."
+    }
+   },
+   {
+    "q": "When must lashings be checked?",
+    "options": [
+     "Never at sea",
+     "Before departure, during the voyage and after heavy weather",
+     "Only in port",
+     "Only once a month"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A slack lashing lets a stack move.",
+     "ru": "Ослабшее крепление даёт штабелю сдвинуться.",
+     "ua": "Ослаблене кріплення дає штабелю зрушити.",
+     "pl": "Luźny odciąg pozwala stosowi się przesunąć.",
+     "ro": "O amarare slăbită lasă stiva să se miște."
+    }
+   },
+   {
+    "q": "A turnbuckle should be:",
+    "options": [
+     "as tight as possible with a bar",
+     "tight, with the lock nut on — not over-tightened",
+     "removed at sea",
+     "left loose"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Over-tightening adds load to the container corners.",
+     "ru": "Перетяжка нагружает углы контейнера.",
+     "ua": "Перетяжка навантажує кути контейнера.",
+     "pl": "Przeciągnięcie obciąża naroża kontenera.",
+     "ro": "Strângerea excesivă încarcă colțurile containerului."
+    }
+   },
+   {
+    "q": "A container position is given as:",
+    "options": [
+     "bay, row, tier",
+     "deck, hold, hatch",
+     "left, right, middle",
+     "port, starboard, centre"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Bay — along, row — across, tier — up.",
+     "ru": "Бэй — вдоль, ряд — поперёк, ярус — по высоте.",
+     "ua": "Бей — уздовж, ряд — поперек, ярус — по висоті.",
+     "pl": "Bay — wzdłuż, rząd — w poprzek, warstwa — w górę.",
+     "ro": "Bay — longitudinal, rând — transversal, nivel — pe înălțime."
+    }
+   },
+   {
+    "q": "___ of the drains is blocked.",
+    "options": [
+     "None",
+     "Every",
+     "Both",
+     "All"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "none of + plural, with is in careful English.",
+     "ru": "none of + мн. число, аккуратнее с is.",
+     "ua": "none of + мн. число, акуратніше з is.",
+     "pl": "none of + l. mnoga, staranniej z is.",
+     "ro": "none of + plural, mai îngrijit cu is."
+    }
+   },
+   {
+    "q": "A container leaks and smells. You:",
+    "options": [
+     "say nothing",
+     "keep clear and report it at once",
+     "open the door to look",
+     "wash it with a hose"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "It may be dangerous goods under the IMDG Code.",
+     "ru": "Это может быть опасный груз по IMDG.",
+     "ua": "Це може бути небезпечний вантаж за IMDG.",
+     "pl": "To może być towar niebezpieczny wg IMDG.",
+     "ro": "Poate fi marfă periculoasă după IMDG."
+    }
+   }
+  ]
+ }
+}
