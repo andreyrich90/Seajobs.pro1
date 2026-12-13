@@ -13,6 +13,7 @@ import { pick } from "@/lib/course";
 import { COURSE_PLAN, TRACKS, audienceLabel, groupRanks, planTitle, trackLabel } from "@/lib/coursePlan";
 import { liveLessons } from "@/lib/courseData";
 import { courseFaq } from "@/lib/courseFaq";
+import { ContinueCard, LessonStatus } from "./CourseProgress";
 
 // /english-courses-for-seafarers — the maritime English course: what a lesson holds, the
 // free trial lesson, and the plan (modules without a live lesson read "in
@@ -61,6 +62,13 @@ export default async function EnglishCoursePage({ params }: { params: Promise<{ 
     url: canonicalUrl("/english-courses-for-seafarers", locale),
     provider: { "@type": "Organization", name: "SeaJobs.pro", sameAs: "https://seajobs.pro" },
   };
+  // Live lessons in the plan's order (then any the plan does not name), for "continue".
+  const planOrder = COURSE_PLAN.flatMap((g) => g.lessons.map((x) => x.slug));
+  const liveOrder = [
+    ...planOrder.filter((s) => lessons.some((l) => l.slug === s)),
+    ...lessons.map((l) => l.slug).filter((s) => !planOrder.includes(s)),
+  ];
+  const liveTitles = Object.fromEntries(lessons.map((l) => [l.slug, pick(l.title, lang)]));
   // The FAQ in the reader's language; the same strings are shown and marked up.
   const faq = courseFaq(lang, lessons.length);
   const faqLd = {
@@ -103,6 +111,8 @@ export default async function EnglishCoursePage({ params }: { params: Promise<{ 
               );
             })}
           </div>
+
+          <ContinueCard order={liveOrder} titles={liveTitles} t={c.cont} />
 
           {trial && (
             <div className="mt-8 rounded-2xl border border-brass/40 bg-gradient-to-br from-brass/15 to-transparent p-5 sm:p-6">
@@ -164,9 +174,11 @@ export default async function EnglishCoursePage({ params }: { params: Promise<{ 
                                 ) : (
                                   <span className="text-mist">{it.title}</span>
                                 )}
-                                <span className={`shrink-0 text-xs ${it.live ? (it.live.free ? "text-teal" : "text-brassInk") : "text-mist/70"}`}>
-                                  {it.live ? (it.live.free ? c.free : c.paid) : c.soon}
-                                </span>
+                                {it.live ? (
+                                  <LessonStatus slug={it.slug} label={it.live.free ? c.free : c.paid} className={it.live.free ? "text-teal" : "text-brassInk"} />
+                                ) : (
+                                  <span className="shrink-0 text-xs text-mist/70">{c.soon}</span>
+                                )}
                               </li>
                             ))}
                           </ul>
