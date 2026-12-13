@@ -1,8 +1,9 @@
 "use client";
 
 import { Link } from "@/i18n/navigation";
-import { ChevronRight, Calendar, GraduationCap, ArrowRight } from "lucide-react";
+import { ChevronRight, Calendar, GraduationCap, ArrowRight, BookOpen } from "lucide-react";
 import type { TestLink } from "@/lib/testPrepLinks";
+import type { CourseLink } from "@/lib/courseLinks";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PopularJobLinks from "@/components/PopularJobLinks";
@@ -28,8 +29,8 @@ export type ResolvedGuide = {
 // client cannot rebuild it from the URL it was given. `section` picks the
 // chrome and the breadcrumb: the handbook renders through this same component.
 export default function GuideArticle({
-  guide, shareUrl, section = "guide", testLink = null,
-}: { guide: ResolvedGuide; shareUrl: string; section?: GuideSection; testLink?: TestLink | null }) {
+  guide, shareUrl, section = "guide", testLink = null, courseLink = null,
+}: { guide: ResolvedGuide; shareUrl: string; section?: GuideSection; testLink?: TestLink | null; courseLink?: CourseLink | null }) {
   const { lang } = useLang();
   const { path, ui: uiMap } = GUIDE_SECTIONS[section];
   const ui = uiMap[lang] ?? uiMap.en;
@@ -92,6 +93,27 @@ export default function GuideArticle({
             >
               {testLink.btn} <ArrowRight size={15} />
             </Link>
+          </aside>
+        )}
+
+        {/* An article on English leads to the course (lib/courseLinks.ts). */}
+        {courseLink && (
+          <aside className="mt-4 rounded-2xl border border-teal/30 bg-teal/10 p-5">
+            <p className="flex items-center gap-2 font-semibold text-white">
+              <BookOpen size={18} className="shrink-0 text-teal" /> {courseLink.title}
+            </p>
+            <p className="mt-1 text-sm leading-relaxed text-mist">{courseLink.body}</p>
+            <div className="mt-3 flex flex-wrap items-center gap-3">
+              <Link
+                href={courseLink.href}
+                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-br from-brass to-brass2 px-4 py-2 text-sm font-bold text-[#061523] transition hover:-translate-y-0.5"
+              >
+                {courseLink.btn} <ArrowRight size={15} />
+              </Link>
+              <Link href={courseLink.allHref} className="text-sm text-brassInk underline hover:text-brass">
+                {courseLink.allBtn}
+              </Link>
+            </div>
           </aside>
         )}
 
