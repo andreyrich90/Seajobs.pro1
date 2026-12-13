@@ -1,0 +1,2200 @@
+{
+ "slug": "cargo-terminal",
+ "module": 25,
+ "position": 1,
+ "free": false,
+ "track": "deck",
+ "audience": "officers",
+ "title": {
+  "en": "Cargo operations with the terminal",
+  "ru": "Грузовые операции с терминалом",
+  "ua": "Вантажні операції з терміналом",
+  "pl": "Operacje ładunkowe z terminalem",
+  "ro": "Operațiuni de marfă cu terminalul"
+ },
+ "summary": {
+  "en": "A pre-loading meeting and a stop for a list at an ore terminal: SOLAS VI and XII, the BLU Code checklist, stresses and the loading instrument, drafts and the draft survey, wet cargo under the IMSBC Code, and the deck watch during loading.",
+  "ru": "Предпогрузочное совещание и остановка из-за крена у рудного терминала: главы VI и XII СОЛАС, контрольный лист Кодекса BLU, напряжения и загрузочный компьютер, осадки и драфт-сюрвей, влажный груз по Кодексу IMSBC и палубная вахта при погрузке.",
+  "ua": "Переднавантажувальна нарада й зупинка через крен біля рудного терміналу: розділи VI і XII СОЛАС, контрольний лист Кодексу BLU, напруження й вантажний комп'ютер, осадки й драфт-сюрвей, вологий вантаж за Кодексом IMSBC і палубна вахта під час навантаження.",
+  "pl": "Odprawa przed załadunkiem i zatrzymanie z powodu przechyłu przy terminalu rudy: rozdziały VI i XII SOLAS, lista kontrolna Kodeksu BLU, naprężenia i kalkulator ładunkowy, zanurzenia i draft survey, mokry ładunek wg Kodeksu IMSBC i wachta pokładowa podczas załadunku.",
+  "ro": "Ședința dinaintea încărcării și o oprire din cauza benzii la un terminal de minereu: capitolele VI și XII SOLAS, lista Codului BLU, tensiunile și calculatorul de încărcare, pescajele și draft survey-ul, marfa umedă după Codul IMSBC și cartul de punte la încărcare."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for cargo work with a terminal: loading plan, loading rate, pour, draft, trim, list, ballast, shear force, bending moment, air draft, draft survey, moisture content…",
+    "know what SOLAS VI and XII and the BLU Code ask, why loading must keep pace with deballasting, how drafts and the draft survey work, what the IMSBC Code says about wet cargo, and the deck watch during loading",
+    "follow a pre-loading meeting and a stop for a list during loading by ear",
+    "agree with conditions — if, unless, as long as, in case — and say cargo figures correctly"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз для грузовых операций с терминалом: loading plan, loading rate, pour, draft, trim, list, ballast, shear force, bending moment, air draft, draft survey, moisture content…",
+    "узнаете, что требуют главы VI и XII СОЛАС и Кодекс BLU, почему погрузка должна идти в темпе дебалластировки, как работают осадки и драфт-сюрвей, что Кодекс IMSBC говорит о влажном грузе, и о палубной вахте при погрузке",
+    "поймёте на слух предпогрузочное совещание и остановку погрузки из-за крена",
+    "научитесь договариваться с условиями — if, unless, as long as, in case — и правильно называть грузовые цифры"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз для вантажних операцій із терміналом: loading plan, loading rate, pour, draft, trim, list, ballast, shear force, bending moment, air draft, draft survey, moisture content…",
+    "дізнаєтеся, що вимагають розділи VI і XII СОЛАС і Кодекс BLU, чому навантаження має йти в темпі дебаластування, як працюють осадки й драфт-сюрвей, що Кодекс IMSBC каже про вологий вантаж, і про палубну вахту під час навантаження",
+    "зрозумієте на слух переднавантажувальну нараду й зупинку навантаження через крен",
+    "навчитеся домовлятися з умовами — if, unless, as long as, in case — і правильно називати вантажні цифри"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów do operacji ładunkowych z terminalem: loading plan, loading rate, pour, draft, trim, list, ballast, shear force, bending moment, air draft, draft survey, moisture content…",
+    "dowiesz się, czego wymagają rozdziały VI i XII SOLAS i Kodeks BLU, dlaczego załadunek musi nadążać za odbalastowaniem, jak działają zanurzenia i draft survey, co Kodeks IMSBC mówi o mokrym ładunku, oraz o wachcie pokładowej podczas załadunku",
+    "zrozumiesz ze słuchu odprawę przed załadunkiem i zatrzymanie załadunku z powodu przechyłu",
+    "nauczysz się uzgadniać z warunkami — if, unless, as long as, in case — i poprawnie podawać liczby ładunkowe"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii pentru operațiunile de marfă cu terminalul: loading plan, loading rate, pour, draft, trim, list, ballast, shear force, bending moment, air draft, draft survey, moisture content…",
+    "aflați ce cer capitolele VI și XII SOLAS și Codul BLU, de ce încărcarea trebuie să țină pasul cu debalastarea, cum funcționează pescajele și draft survey-ul, ce spune Codul IMSBC despre marfa umedă și cartul de punte la încărcare",
+    "înțelegeți după ureche ședința dinaintea încărcării și o oprire din cauza unei benzi",
+    "conveniți cu condiții — if, unless, as long as, in case — și spuneți corect cifrele de marfă"
+   ]
+  },
+  "words": [
+   {
+    "w": "loading plan",
+    "ipa": "/ˈləʊdɪŋ plæn/",
+    "cyr": "ло́удин плэн",
+    "tr": {
+     "en": "the agreed order of loading: which hold, how much, when",
+     "ru": "грузовой план (план погрузки)",
+     "ua": "вантажний план (план навантаження)",
+     "pl": "plan załadunku",
+     "ro": "planul de încărcare"
+    },
+    "ex": "Let's go through the loading plan.",
+    "exTr": {
+     "ru": "Давайте пройдём по грузовому плану.",
+     "ua": "Давайте пройдемося грузовим планом.",
+     "pl": "Przejdźmy przez plan załadunku.",
+     "ro": "Hai să parcurgem planul de încărcare."
+    },
+    "forms": [
+     "plan",
+     "plans"
+    ]
+   },
+   {
+    "w": "loading rate",
+    "ipa": "/ˈləʊdɪŋ reɪt/",
+    "cyr": "ло́удин рэйт",
+    "tr": {
+     "en": "how many tonnes the terminal loads per hour",
+     "ru": "интенсивность (норма) погрузки",
+     "ua": "інтенсивність навантаження",
+     "pl": "wydajność załadunku",
+     "ro": "rata de încărcare"
+    },
+    "ex": "Our maximum loading rate is four thousand tonnes an hour.",
+    "exTr": {
+     "ru": "Наша максимальная интенсивность — четыре тысячи тонн в час.",
+     "ua": "Наша максимальна інтенсивність — чотири тисячі тонн на годину.",
+     "pl": "Nasza maksymalna wydajność to cztery tysiące ton na godzinę.",
+     "ro": "Rata noastră maximă e de patru mii de tone pe oră."
+    },
+    "forms": [
+     "rate",
+     "rates"
+    ]
+   },
+   {
+    "w": "pour",
+    "ipa": "/pɔː/",
+    "cyr": "по:",
+    "tr": {
+     "en": "one portion of cargo loaded into a hold in the sequence",
+     "ru": "порция (отсыпка) груза",
+     "ua": "порція (відсипка) вантажу",
+     "pl": "porcja ładunku",
+     "ro": "tranșă (porție) de marfă"
+    },
+    "ex": "We'll load in eleven pours.",
+    "exTr": {
+     "ru": "Грузим в одиннадцать порций.",
+     "ua": "Вантажимо в одинадцять порцій.",
+     "pl": "Ładujemy w jedenastu porcjach.",
+     "ro": "Încărcăm în unsprezece tranșe."
+    },
+    "forms": [
+     "pour",
+     "pours"
+    ]
+   },
+   {
+    "w": "ship/shore safety checklist",
+    "ipa": "/ʃɪp ʃɔː ˈseɪfti ˈtʃeklɪst/",
+    "cyr": "шип шо: сэ́йфти че́клист",
+    "tr": {
+     "en": "the list ship and terminal check and sign together before loading",
+     "ru": "контрольный лист безопасности «судно–берег»",
+     "ua": "контрольний лист безпеки «судно–берег»",
+     "pl": "lista kontrolna bezpieczeństwa statek–ląd",
+     "ro": "lista de verificare a siguranței navă–terminal"
+    },
+    "ex": "Let's sign the checklist.",
+    "exTr": {
+     "ru": "Давайте подпишем контрольный лист.",
+     "ua": "Давайте підпишемо контрольний лист.",
+     "pl": "Podpiszmy listę kontrolną.",
+     "ro": "Hai să semnăm lista de verificare."
+    },
+    "forms": [
+     "checklist"
+    ]
+   },
+   {
+    "w": "terminal representative",
+    "ipa": "/ˈtɜːmɪnl ˌreprɪˈzentətɪv/",
+    "cyr": "тё:минл рэпризэ́нтэтив",
+    "tr": {
+     "en": "the person who speaks for the terminal; often the loading master",
+     "ru": "представитель терминала",
+     "ua": "представник терміналу",
+     "pl": "przedstawiciel terminalu",
+     "ro": "reprezentantul terminalului"
+    },
+    "ex": "The terminal representative agrees the plan with the Master.",
+    "exTr": {
+     "ru": "Представитель терминала согласовывает план с капитаном.",
+     "ua": "Представник терміналу погоджує план із капітаном.",
+     "pl": "Przedstawiciel terminalu uzgadnia plan z kapitanem.",
+     "ro": "Reprezentantul terminalului convine planul cu comandantul."
+    },
+    "forms": [
+     "terminal",
+     "representative"
+    ]
+   },
+   {
+    "w": "draft",
+    "ipa": "/drɑːft/",
+    "cyr": "дра:фт",
+    "tr": {
+     "en": "how deep the ship is in the water (also spelt draught)",
+     "ru": "осадка",
+     "ua": "осадка",
+     "pl": "zanurzenie",
+     "ro": "pescaj"
+    },
+    "ex": "The final draft is twelve point eight metres.",
+    "exTr": {
+     "ru": "Конечная осадка — двенадцать и восемь десятых метра.",
+     "ua": "Кінцева осадка — дванадцять і вісім десятих метра.",
+     "pl": "Końcowe zanurzenie to dwanaście i osiem dziesiątych metra.",
+     "ro": "Pescajul final e de doisprezece virgulă opt metri."
+    },
+    "forms": [
+     "draft",
+     "drafts",
+     "draught"
+    ]
+   },
+   {
+    "w": "trim",
+    "ipa": "/trɪm/",
+    "cyr": "трим",
+    "tr": {
+     "en": "the difference between the draft aft and forward",
+     "ru": "дифферент",
+     "ua": "диферент",
+     "pl": "przegłębienie",
+     "ro": "asietă"
+    },
+    "ex": "Trim by the stern, thirty centimetres.",
+    "exTr": {
+     "ru": "Дифферент на корму тридцать сантиметров.",
+     "ua": "Диферент на корму тридцять сантиметрів.",
+     "pl": "Przegłębienie na rufę trzydzieści centymetrów.",
+     "ro": "Asietă pupa, treizeci de centimetri."
+    },
+    "forms": [
+     "trim"
+    ]
+   },
+   {
+    "w": "list",
+    "ipa": "/lɪst/",
+    "cyr": "лист",
+    "tr": {
+     "en": "when the ship leans to one side",
+     "ru": "крен",
+     "ua": "крен",
+     "pl": "przechył",
+     "ro": "înclinare transversală (bandă)"
+    },
+    "ex": "We have a list of one degree to port.",
+    "exTr": {
+     "ru": "У нас крен один градус на левый борт.",
+     "ua": "У нас крен один градус на лівий борт.",
+     "pl": "Mamy przechył jednego stopnia na lewą burtę.",
+     "ro": "Avem o bandă de un grad la babord."
+    },
+    "forms": [
+     "list",
+     "listing"
+    ]
+   },
+   {
+    "w": "ballast",
+    "ipa": "/ˈbæləst/",
+    "cyr": "бэ́лэст",
+    "tr": {
+     "en": "sea water carried in tanks for stability; deballast = pump it out",
+     "ru": "балласт; дебалластировка",
+     "ua": "баласт; дебаластування",
+     "pl": "balast; odbalastowanie",
+     "ro": "balast; debalastare"
+    },
+    "ex": "We can deballast at about three thousand tonnes an hour.",
+    "exTr": {
+     "ru": "Мы можем откачивать балласт примерно по три тысячи тонн в час.",
+     "ua": "Ми можемо відкачувати баласт приблизно по три тисячі тонн на годину.",
+     "pl": "Możemy odbalastowywać około trzech tysięcy ton na godzinę.",
+     "ro": "Putem debalasta cam trei mii de tone pe oră."
+    },
+    "forms": [
+     "ballast",
+     "deballast",
+     "deballasting"
+    ]
+   },
+   {
+    "w": "shear force",
+    "ipa": "/ˈʃɪə fɔːs/",
+    "cyr": "ши́э фо:с",
+    "tr": {
+     "en": "the force that tries to cut the hull across",
+     "ru": "перерезывающая сила",
+     "ua": "перерізувальна сила",
+     "pl": "siła tnąca",
+     "ro": "forță tăietoare"
+    },
+    "ex": "Shear forces must stay within the limits at every stage.",
+    "exTr": {
+     "ru": "Перерезывающие силы на каждом этапе должны быть в пределах.",
+     "ua": "Перерізувальні сили на кожному етапі мають бути в межах.",
+     "pl": "Siły tnące muszą być w granicach na każdym etapie.",
+     "ro": "Forțele tăietoare trebuie să rămână în limite la fiecare etapă."
+    },
+    "forms": [
+     "shear",
+     "force",
+     "forces"
+    ]
+   },
+   {
+    "w": "bending moment",
+    "ipa": "/ˈbendɪŋ ˈməʊmənt/",
+    "cyr": "бэ́ндин мо́умэнт",
+    "tr": {
+     "en": "the force that tries to bend the hull along its length",
+     "ru": "изгибающий момент",
+     "ua": "згинальний момент",
+     "pl": "moment zginający",
+     "ro": "moment încovoietor"
+    },
+    "ex": "Check the bending moments after each pour.",
+    "exTr": {
+     "ru": "Проверяй изгибающие моменты после каждой порции.",
+     "ua": "Перевіряй згинальні моменти після кожної порції.",
+     "pl": "Sprawdzaj momenty zginające po każdej porcji.",
+     "ro": "Verifică momentele încovoietoare după fiecare tranșă."
+    },
+    "forms": [
+     "bending",
+     "moment",
+     "moments"
+    ]
+   },
+   {
+    "w": "loading instrument",
+    "ipa": "/ˈləʊdɪŋ ˈɪnstrəmənt/",
+    "cyr": "ло́удин и́нстрэмэнт",
+    "tr": {
+     "en": "the approved computer that calculates stability and hull stresses",
+     "ru": "загрузочный компьютер (прибор контроля загрузки)",
+     "ua": "прилад контролю завантаження (вантажний комп'ютер)",
+     "pl": "kalkulator ładunkowy",
+     "ro": "calculatorul de încărcare"
+    },
+    "ex": "Put each stage into the loading instrument.",
+    "exTr": {
+     "ru": "Внеси каждый этап в загрузочный компьютер.",
+     "ua": "Внеси кожен етап у вантажний комп'ютер.",
+     "pl": "Wprowadź każdy etap do kalkulatora ładunkowego.",
+     "ro": "Introdu fiecare etapă în calculatorul de încărcare."
+    },
+    "forms": [
+     "instrument"
+    ]
+   },
+   {
+    "w": "air draft",
+    "ipa": "/ˈeə drɑːft/",
+    "cyr": "эа дра:фт",
+    "tr": {
+     "en": "the height of the ship above the water",
+     "ru": "надводный габарит",
+     "ua": "надводний габарит",
+     "pl": "wysokość nad wodą (air draft)",
+     "ro": "pescaj aerian"
+    },
+    "ex": "What's your maximum air draft at the loader?",
+    "exTr": {
+     "ru": "Какой у вас максимальный надводный габарит у погрузчика?",
+     "ua": "Який у вас максимальний надводний габарит біля навантажувача?",
+     "pl": "Jaka jest maksymalna wysokość nad wodą przy ładowarce?",
+     "ro": "Care e pescajul aerian maxim la încărcător?"
+    },
+    "forms": [
+     "air"
+    ]
+   },
+   {
+    "w": "draft survey",
+    "ipa": "/ˈdrɑːft ˈsɜːveɪ/",
+    "cyr": "дра:фт сё:вэй",
+    "tr": {
+     "en": "finding the cargo weight from the drafts before and after loading",
+     "ru": "драфт-сюрвей (определение веса груза по осадкам)",
+     "ua": "драфт-сюрвей (визначення ваги вантажу за осадками)",
+     "pl": "pomiar zanurzenia (draft survey)",
+     "ro": "draft survey (determinarea mărfii după pescaje)"
+    },
+    "ex": "The surveyor will do the final draft survey.",
+    "exTr": {
+     "ru": "Сюрвейер проведёт финальный драфт-сюрвей.",
+     "ua": "Сюрвеєр проведе фінальний драфт-сюрвей.",
+     "pl": "Inspektor zrobi końcowy draft survey.",
+     "ro": "Inspectorul va face draft survey-ul final."
+    },
+    "forms": [
+     "survey",
+     "surveyor"
+    ]
+   },
+   {
+    "w": "stevedore",
+    "ipa": "/ˈstiːvədɔː/",
+    "cyr": "сти́:вэдо:",
+    "tr": {
+     "en": "a dock worker who loads and unloads ships",
+     "ru": "стивидор, докер",
+     "ua": "стивідор, докер",
+     "pl": "sztauer, doker",
+     "ro": "docher (stivuitor)"
+    },
+    "ex": "The stevedores damaged the hatch coaming.",
+    "exTr": {
+     "ru": "Стивидоры повредили комингс.",
+     "ua": "Стивідори пошкодили комінгс.",
+     "pl": "Sztauerzy uszkodzili zrębnicę.",
+     "ro": "Docherii au deteriorat rama magaziei."
+    },
+    "forms": [
+     "stevedore",
+     "stevedores"
+    ]
+   },
+   {
+    "w": "moisture content",
+    "ipa": "/ˈmɔɪstʃə ˈkɒntent/",
+    "cyr": "мо́йсчэ ко́нтэнт",
+    "tr": {
+     "en": "how much water the cargo holds, in per cent",
+     "ru": "влажность груза",
+     "ua": "вологість вантажу",
+     "pl": "wilgotność ładunku",
+     "ro": "umiditatea mărfii"
+    },
+    "ex": "The moisture content is eight point one per cent.",
+    "exTr": {
+     "ru": "Влажность — восемь и одна десятая процента.",
+     "ua": "Вологість — вісім і одна десята відсотка.",
+     "pl": "Wilgotność wynosi osiem i jedną dziesiątą procent.",
+     "ro": "Umiditatea e de opt virgulă unu la sută."
+    },
+    "forms": [
+     "moisture"
+    ]
+   },
+   {
+    "w": "liquefaction",
+    "ipa": "/ˌlɪkwɪˈfækʃn/",
+    "cyr": "ликвифэ́кшн",
+    "tr": {
+     "en": "when a wet bulk cargo turns to a fluid and shifts",
+     "ru": "разжижение груза",
+     "ua": "розрідження вантажу",
+     "pl": "upłynnienie ładunku",
+     "ro": "lichefierea mărfii"
+    },
+    "ex": "Wet cargo can liquefy at sea.",
+    "exTr": {
+     "ru": "Влажный груз может разжижиться в море.",
+     "ua": "Вологий вантаж може розрідитися в морі.",
+     "pl": "Mokry ładunek może się upłynnić w morzu.",
+     "ro": "Marfa umedă se poate lichefia pe mare."
+    },
+    "forms": [
+     "liquefaction",
+     "liquefy"
+    ]
+   },
+   {
+    "w": "berth",
+    "ipa": "/bɜːθ/",
+    "cyr": "бё:с",
+    "tr": {
+     "en": "the place at a quay where a ship lies",
+     "ru": "причал",
+     "ua": "причал",
+     "pl": "nabrzeże (stanowisko)",
+     "ro": "dană"
+    },
+    "ex": "We have fifteen metres alongside the berth.",
+    "exTr": {
+     "ru": "У причала у нас пятнадцать метров.",
+     "ua": "Біля причалу в нас п'ятнадцять метрів.",
+     "pl": "Przy nabrzeżu mamy piętnaście metrów.",
+     "ro": "La dană avem cincisprezece metri."
+    },
+    "forms": [
+     "berth",
+     "berths"
+    ]
+   },
+   {
+    "w": "loader",
+    "ipa": "/ˈləʊdə/",
+    "cyr": "ло́удэ",
+    "tr": {
+     "en": "the machine that pours cargo into the hold",
+     "ru": "погрузочная машина (погрузчик)",
+     "ua": "навантажувальна машина",
+     "pl": "ładowarka (statkowa)",
+     "ro": "încărcător (shiploader)"
+    },
+    "ex": "Move the loader to hold two.",
+    "exTr": {
+     "ru": "Переведите погрузчик на второй трюм.",
+     "ua": "Переведіть навантажувач на другий трюм.",
+     "pl": "Przestawcie ładowarkę na ładownię drugą.",
+     "ro": "Mutați încărcătorul la magazia doi."
+    },
+    "forms": [
+     "loader",
+     "loaders"
+    ]
+   },
+   {
+    "w": "suspend",
+    "ipa": "/səˈspend/",
+    "cyr": "сэспэ́нд",
+    "tr": {
+     "en": "to stop for a while",
+     "ru": "приостановить",
+     "ua": "призупинити",
+     "pl": "wstrzymać",
+     "ro": "a suspenda (a opri temporar)"
+    },
+    "ex": "We'll suspend loading for a draft check.",
+    "exTr": {
+     "ru": "Приостановим погрузку для проверки осадки.",
+     "ua": "Призупинимо навантаження для перевірки осадки.",
+     "pl": "Wstrzymamy załadunek dla kontroli zanurzenia.",
+     "ro": "Suspendăm încărcarea pentru verificarea pescajului."
+    },
+    "forms": [
+     "suspend",
+     "suspended"
+    ]
+   },
+   {
+    "w": "resume",
+    "ipa": "/rɪˈzjuːm/",
+    "cyr": "ризью́:м",
+    "tr": {
+     "en": "to start again after a stop",
+     "ru": "возобновить",
+     "ua": "відновити",
+     "pl": "wznowić",
+     "ro": "a relua"
+    },
+    "ex": "You may resume loading at hold four.",
+    "exTr": {
+     "ru": "Можете возобновить погрузку в четвёртый трюм.",
+     "ua": "Можете відновити навантаження в четвертий трюм.",
+     "pl": "Możecie wznowić załadunek ładowni czwartej.",
+     "ro": "Puteți relua încărcarea la magazia patru."
+    },
+    "forms": [
+     "resume",
+     "resumed",
+     "resuming"
+    ]
+   },
+   {
+    "w": "completion",
+    "ipa": "/kəmˈpliːʃn/",
+    "cyr": "кэмпли́:шн",
+    "tr": {
+     "en": "the end of loading",
+     "ru": "окончание (погрузки)",
+     "ua": "закінчення (навантаження)",
+     "pl": "zakończenie (załadunku)",
+     "ro": "finalizarea (încărcării)"
+    },
+    "ex": "Completion is expected at twenty-two hundred.",
+    "exTr": {
+     "ru": "Окончание погрузки ожидается в 22:00.",
+     "ua": "Закінчення навантаження очікується о 22:00.",
+     "pl": "Zakończenie przewidywane o 22:00.",
+     "ro": "Finalizarea e estimată la 22:00."
+    },
+    "forms": [
+     "completion",
+     "complete",
+     "completed"
+    ]
+   },
+   {
+    "w": "mooring line",
+    "ipa": "/ˈmʊərɪŋ laɪn/",
+    "cyr": "му́эрин лайн",
+    "tr": {
+     "en": "a rope that holds the ship to the berth",
+     "ru": "швартовный конец",
+     "ua": "швартовий кінець",
+     "pl": "cuma",
+     "ro": "parâmă de legare"
+    },
+    "ex": "Tend the mooring lines as the ship goes down.",
+    "exTr": {
+     "ru": "Следите за швартовами, пока судно садится.",
+     "ua": "Стежте за швартовами, поки судно сідає.",
+     "pl": "Pilnujcie cum, gdy statek się zanurza.",
+     "ro": "Urmăriți parâmele pe măsură ce nava se afundă."
+    },
+    "forms": [
+     "mooring",
+     "moorings",
+     "line",
+     "lines"
+    ]
+   },
+   {
+    "w": "damage report",
+    "ipa": "/ˈdæmɪdʒ rɪˈpɔːt/",
+    "cyr": "дэ́мидж рипо́:т",
+    "tr": {
+     "en": "a written record of damage caused, for the terminal to sign",
+     "ru": "акт о повреждении",
+     "ua": "акт про пошкодження",
+     "pl": "protokół szkody",
+     "ro": "raport de avarie"
+    },
+    "ex": "We'll write a damage report and ask the terminal to sign it.",
+    "exTr": {
+     "ru": "Составим акт о повреждении и попросим терминал подписать.",
+     "ua": "Складемо акт про пошкодження й попросимо термінал підписати.",
+     "pl": "Spiszemy protokół szkody i poprosimy terminal o podpis.",
+     "ro": "Scriem un raport de avarie și cerem terminalului să-l semneze."
+    },
+    "forms": [
+     "damage"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Let's go through the loading plan and the safety checklist.",
+    "tr": {
+     "ru": "Давайте пройдём по грузовому плану и контрольному листу.",
+     "ua": "Давайте пройдемося вантажним планом і контрольним листом.",
+     "pl": "Przejdźmy przez plan załadunku i listę kontrolną.",
+     "ro": "Hai să parcurgem planul de încărcare și lista de verificare."
+    }
+   },
+   {
+    "en": "Please keep to three thousand tonnes an hour.",
+    "tr": {
+     "ru": "Пожалуйста, не больше трёх тысяч тонн в час.",
+     "ua": "Будь ласка, не більше трьох тисяч тонн на годину.",
+     "pl": "Proszę trzymać się trzech tysięcy ton na godzinę.",
+     "ro": "Vă rog să păstrați trei mii de tone pe oră."
+    },
+    "note": {
+     "en": "The loading rate must not run ahead of the ballast pumps: if it does, the hull stresses go above the limits.",
+     "ru": "Погрузка не должна обгонять балластные насосы — иначе напряжения в корпусе выйдут за пределы.",
+     "ua": "Навантаження не має випереджати баластні насоси — інакше напруження в корпусі вийдуть за межі.",
+     "pl": "Załadunek nie może wyprzedzać pomp balastowych — inaczej naprężenia kadłuba przekroczą granice.",
+     "ro": "Încărcarea nu trebuie să depășească pompele de balast — altfel tensiunile din corp ies din limite."
+    }
+   },
+   {
+    "en": "What's the maximum air draft at the loader?",
+    "tr": {
+     "ru": "Какой максимальный надводный габарит у погрузчика?",
+     "ua": "Який максимальний надводний габарит біля навантажувача?",
+     "pl": "Jaka jest maksymalna wysokość nad wodą przy ładowarce?",
+     "ro": "Care e pescajul aerian maxim la încărcător?"
+    }
+   },
+   {
+    "en": "If I ask you to stop, please stop at once.",
+    "tr": {
+     "ru": "Если я попрошу остановиться — остановитесь сразу.",
+     "ua": "Якщо я попрошу зупинитися — зупиніться одразу.",
+     "pl": "Jeśli poproszę o zatrzymanie, proszę zatrzymać od razu.",
+     "ro": "Dacă vă cer să opriți, opriți imediat."
+    },
+    "note": {
+     "en": "Agree the stop signal and the radio channel before the first tonne goes in.",
+     "ru": "Сигнал остановки и канал связи согласуйте до первой тонны.",
+     "ua": "Сигнал зупинки й канал зв'язку погодьте до першої тонни.",
+     "pl": "Sygnał zatrzymania i kanał radiowy uzgodnij przed pierwszą toną.",
+     "ro": "Semnalul de oprire și canalul radio se convin înainte de prima tonă."
+    }
+   },
+   {
+    "en": "Stop loading hold four. Stop loading hold four.",
+    "tr": {
+     "ru": "Остановите погрузку в четвёртый трюм. Остановите погрузку в четвёртый трюм.",
+     "ua": "Зупиніть навантаження в четвертий трюм. Зупиніть навантаження в четвертий трюм.",
+     "pl": "Zatrzymać załadunek ładowni czwartej. Zatrzymać załadunek ładowni czwartej.",
+     "ro": "Opriți încărcarea la magazia patru. Opriți încărcarea la magazia patru."
+    },
+    "note": {
+     "en": "An order to stop is said twice, with the hold number.",
+     "ru": "Команду остановки повторяют дважды, с номером трюма.",
+     "ua": "Команду зупинки повторюють двічі, з номером трюму.",
+     "pl": "Polecenie zatrzymania powtarza się dwa razy, z numerem ładowni.",
+     "ro": "Ordinul de oprire se spune de două ori, cu numărul magaziei."
+    }
+   },
+   {
+    "en": "We have a list of one degree to port.",
+    "tr": {
+     "ru": "У нас крен один градус на левый борт.",
+     "ua": "У нас крен один градус на лівий борт.",
+     "pl": "Mamy przechył jednego stopnia na lewą burtę.",
+     "ro": "Avem o bandă de un grad la babord."
+    }
+   },
+   {
+    "en": "The ship is upright. You may resume loading.",
+    "tr": {
+     "ru": "Крена нет. Можете возобновить погрузку.",
+     "ua": "Судно без крену. Можете відновити навантаження.",
+     "pl": "Statek stoi prosto. Możecie wznowić załadunek.",
+     "ro": "Nava e dreaptă. Puteți relua încărcarea."
+    }
+   },
+   {
+    "en": "We'll suspend loading at the end of pour nine for a draft check.",
+    "tr": {
+     "ru": "После девятой порции приостановим погрузку для проверки осадки.",
+     "ua": "Після дев'ятої порції призупинимо навантаження для перевірки осадки.",
+     "pl": "Po dziewiątej porcji wstrzymamy załadunek dla kontroli zanurzenia.",
+     "ro": "După tranșa nouă suspendăm încărcarea pentru verificarea pescajului."
+    }
+   },
+   {
+    "en": "Forward twelve point six, aft twelve point nine.",
+    "tr": {
+     "ru": "Нос двенадцать и шесть, корма двенадцать и девять.",
+     "ua": "Ніс дванадцять і шість, корма дванадцять і дев'ять.",
+     "pl": "Dziób dwanaście i sześć, rufa dwanaście i dziewięć.",
+     "ro": "Prova doisprezece virgulă șase, pupa doisprezece virgulă nouă."
+    }
+   },
+   {
+    "en": "Moisture content eight point one per cent, below the TML.",
+    "tr": {
+     "ru": "Влажность восемь и одна десятая процента — ниже предельной (TML).",
+     "ua": "Вологість вісім і одна десята відсотка — нижче граничної (TML).",
+     "pl": "Wilgotność osiem i jedna dziesiąta procent — poniżej TML.",
+     "ro": "Umiditate opt virgulă unu la sută — sub TML."
+    },
+    "note": {
+     "en": "For cargoes that may liquefy, the moisture content must be below the transportable moisture limit (TML).",
+     "ru": "Для грузов, которые могут разжижаться, влажность должна быть ниже предельной влажности для транспортировки (TML).",
+     "ua": "Для вантажів, що можуть розріджуватися, вологість має бути нижчою за граничну вологість для транспортування (TML).",
+     "pl": "Dla ładunków, które mogą się upłynniać, wilgotność musi być poniżej granicznej wilgotności transportowej (TML).",
+     "ro": "Pentru mărfurile care se pot lichefia, umiditatea trebuie să fie sub limita de umiditate transportabilă (TML)."
+    }
+   },
+   {
+    "en": "Tend the mooring lines and adjust the gangway.",
+    "tr": {
+     "ru": "Следите за швартовами и регулируйте трап.",
+     "ua": "Стежте за швартовами й регулюйте трап.",
+     "pl": "Pilnujcie cum i regulujcie trap.",
+     "ro": "Urmăriți parâmele și ajustați pasarela."
+    }
+   },
+   {
+    "en": "We'll write a damage report and ask the terminal to sign it.",
+    "tr": {
+     "ru": "Составим акт о повреждении и попросим терминал подписать.",
+     "ua": "Складемо акт про пошкодження й попросимо термінал підписати.",
+     "pl": "Spiszemy protokół szkody i poprosimy terminal o podpis.",
+     "ro": "Scriem un raport de avarie și cerem terminalului să-l semneze."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Loading with the terminal: plan, stresses, drafts and records",
+    "ru": "Погрузка с терминалом: план, напряжения, осадки и записи",
+    "ua": "Навантаження з терміналом: план, напруження, осадки й записи",
+    "pl": "Załadunek z terminalem: plan, naprężenia, zanurzenia i zapisy",
+    "ro": "Încărcarea cu terminalul: plan, tensiuni, pescaje și înregistrări"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "The plan is agreed before loading starts",
+      "ru": "План согласуют до начала погрузки",
+      "ua": "План погоджують до початку навантаження",
+      "pl": "Plan uzgadnia się przed załadunkiem",
+      "ro": "Planul se convine înainte de încărcare"
+     },
+     "body": {
+      "en": "On a bulk carrier, SOLAS chapter VI asks the Master and the **terminal representative** to agree a **loading plan** before loading starts, and the BLU Code (the IMO code for safe loading and unloading of bulk carriers) gives the **ship/shore safety checklist** both sides check and sign. The plan sets:\n• the cargo in each hold and the order of the **pours**\n• the **loading rate** and the ship's **deballasting** rate, so that one keeps pace with the other\n• stops for draft checks and for the final trimming\n• the maximum draft at the **berth** and the **air draft** under the **loader**\n• the radio channel, the contact persons and the stop signal\n\nA change to the plan is agreed again — not decided by one side.",
+      "ru": "На балкере глава VI СОЛАС требует, чтобы капитан и **представитель терминала** согласовали **грузовой план** до начала погрузки, а Кодекс BLU (кодекс ИМО о безопасной погрузке и выгрузке навалочных судов) даёт **контрольный лист «судно–берег»**, который обе стороны проверяют и подписывают. План задаёт:\n• груз в каждом трюме и порядок **порций**\n• **интенсивность погрузки** и скорость **дебалластировки**, чтобы одно поспевало за другим\n• остановки для проверки осадки и для финальной штивки\n• максимальную осадку у **причала** и **надводный габарит** под **погрузчиком**\n• канал связи, ответственных лиц и сигнал остановки\n\nИзменение плана снова согласуют, а не решают в одностороннем порядке.",
+      "ua": "На балкері розділ VI СОЛАС вимагає, щоб капітан і **представник терміналу** погодили **вантажний план** до початку навантаження, а Кодекс BLU (кодекс ІМО про безпечне навантаження й вивантаження навалювальних суден) дає **контрольний лист «судно–берег»**, який обидві сторони перевіряють і підписують. План задає:\n• вантаж у кожному трюмі й порядок **порцій**\n• **інтенсивність навантаження** й швидкість **дебаластування**, щоб одне встигало за іншим\n• зупинки для перевірки осадки й фінальної штивки\n• максимальну осадку біля **причалу** й **надводний габарит** під **навантажувачем**\n• канал зв'язку, відповідальних осіб і сигнал зупинки\n\nЗміну плану знову погоджують, а не вирішують одноосібно.",
+      "pl": "Na masowcu rozdział VI SOLAS wymaga, by kapitan i **przedstawiciel terminalu** uzgodnili **plan załadunku** przed jego rozpoczęciem, a Kodeks BLU (kodeks IMO o bezpiecznym załadunku i wyładunku masowców) daje **listę kontrolną statek–ląd**, którą obie strony sprawdzają i podpisują. Plan określa:\n• ładunek w każdej ładowni i kolejność **porcji**\n• **wydajność załadunku** i tempo **odbalastowania**, żeby jedno nadążało za drugim\n• przerwy na kontrolę zanurzenia i na końcowe trymowanie\n• maksymalne zanurzenie przy **nabrzeżu** i **wysokość nad wodą** pod **ładowarką**\n• kanał radiowy, osoby kontaktowe i sygnał zatrzymania\n\nZmianę planu uzgadnia się ponownie — nie decyduje o niej jedna strona.",
+      "ro": "Pe un vrachier, capitolul VI SOLAS cere ca comandantul și **reprezentantul terminalului** să convină **planul de încărcare** înainte de începere, iar Codul BLU (codul IMO pentru încărcarea și descărcarea sigură a vrachierelor) dă **lista de verificare navă–terminal** pe care ambele părți o verifică și o semnează. Planul stabilește:\n• marfa din fiecare magazie și ordinea **tranșelor**\n• **rata de încărcare** și rata de **debalastare** a navei, ca una să țină pasul cu cealaltă\n• opririle pentru verificarea pescajului și pentru nivelarea finală\n• pescajul maxim la **dană** și **pescajul aerian** sub **încărcător**\n• canalul radio, persoanele de contact și semnalul de oprire\n\nO schimbare a planului se convine din nou — nu o decide o singură parte."
+     }
+    },
+    {
+     "h": {
+      "en": "Hull stresses and the loading instrument",
+      "ru": "Напряжения в корпусе и загрузочный компьютер",
+      "ua": "Напруження в корпусі й вантажний комп'ютер",
+      "pl": "Naprężenia kadłuba i kalkulator ładunkowy",
+      "ro": "Tensiunile din corp și calculatorul de încărcare"
+     },
+     "body": {
+      "en": "Dense cargoes such as iron ore are loaded fast, in a few holds at a time. If the order is wrong, the hull bends and twists beyond what it was built for. So:\n• every stage of the plan is checked in the approved **loading instrument** — **shear forces**, **bending moments**, stability and drafts — and must stay within the limits at every stage, not only at the end\n• the ballast must come out as the cargo goes in; if the pumps fall behind, the terminal slows down or stops\n• the Chief Officer compares the real drafts with the plan after the pours, and corrects the plan when they differ\n\nA bulk carrier of 150 metres or more must carry a loading instrument able to give these figures (SOLAS chapter XII).",
+      "ru": "Тяжёлые грузы вроде железной руды грузят быстро, по нескольку трюмов. При неверном порядке корпус изгибается и скручивается сильнее, чем рассчитан. Поэтому:\n• каждый этап плана проверяют в одобренном **загрузочном компьютере** — **перерезывающие силы**, **изгибающие моменты**, остойчивость и осадки — и они должны быть в пределах на каждом этапе, а не только в конце\n• балласт откачивают по мере поступления груза; если насосы отстают, терминал снижает темп или останавливается\n• старпом сравнивает реальные осадки с планом после порций и корректирует план, если они расходятся\n\nБалкер длиной 150 метров и более должен иметь загрузочный прибор, который даёт эти величины (глава XII СОЛАС).",
+      "ua": "Важкі вантажі на кшталт залізної руди вантажать швидко, по кілька трюмів. За неправильного порядку корпус згинається й скручується сильніше, ніж розрахований. Тому:\n• кожен етап плану перевіряють в схваленому **вантажному комп'ютері** — **перерізувальні сили**, **згинальні моменти**, остійність і осадки — і вони мають бути в межах на кожному етапі, а не лише наприкінці\n• баласт відкачують у міру надходження вантажу; якщо насоси відстають, термінал знижує темп чи зупиняється\n• старпом порівнює реальні осадки з планом після порцій і коригує план, якщо вони розходяться\n\nБалкер завдовжки 150 метрів і більше має мати вантажний прилад, що дає ці величини (розділ XII СОЛАС).",
+      "pl": "Ciężkie ładunki, takie jak ruda żelaza, ładuje się szybko, po kilka ładowni naraz. Przy złej kolejności kadłub wygina się i skręca bardziej, niż go zbudowano. Dlatego:\n• każdy etap planu sprawdza się w zatwierdzonym **kalkulatorze ładunkowym** — **siły tnące**, **momenty zginające**, stateczność i zanurzenia — i muszą one być w granicach na każdym etapie, nie tylko na końcu\n• balast musi wychodzić, gdy wchodzi ładunek; jeśli pompy nie nadążają, terminal zwalnia lub staje\n• Chief Officer porównuje rzeczywiste zanurzenia z planem po porcjach i poprawia plan, gdy się różnią\n\nMasowiec o długości 150 metrów i więcej musi mieć kalkulator ładunkowy podający te wartości (rozdział XII SOLAS).",
+      "ro": "Mărfurile grele, ca minereul de fier, se încarcă repede, câteva magazii deodată. Dacă ordinea e greșită, corpul se îndoaie și se răsucește mai mult decât a fost construit. De aceea:\n• fiecare etapă a planului se verifică în **calculatorul de încărcare** aprobat — **forțe tăietoare**, **momente încovoietoare**, stabilitate și pescaje — și trebuie să rămână în limite la fiecare etapă, nu doar la final\n• balastul trebuie să iasă pe măsură ce intră marfa; dacă pompele rămân în urmă, terminalul încetinește sau oprește\n• Chief Officer compară pescajele reale cu planul după tranșe și corectează planul când diferă\n\nUn vrachier de 150 de metri sau mai mult trebuie să aibă un calculator de încărcare care să dea aceste valori (capitolul XII SOLAS)."
+     },
+     "tip": {
+      "en": "If the drafts after a pour are not what the plan said, stop and find out why before the next pour. Small differences grow.",
+      "ru": "Если осадки после порции не совпали с планом — остановитесь и выясните почему до следующей порции. Мелкие расхождения растут.",
+      "ua": "Якщо осадки після порції не збіглися з планом — зупиніться й з'ясуйте чому до наступної порції. Дрібні розбіжності ростуть.",
+      "pl": "Jeśli zanurzenia po porcji nie zgadzają się z planem, zatrzymaj się i ustal dlaczego przed następną porcją. Małe różnice rosną.",
+      "ro": "Dacă pescajele după o tranșă nu sunt cele din plan, oprește-te și află de ce înainte de următoarea tranșă. Diferențele mici cresc."
+     }
+    },
+    {
+     "h": {
+      "en": "Drafts, trim, list and the draft survey",
+      "ru": "Осадки, дифферент, крен и драфт-сюрвей",
+      "ua": "Осадки, диферент, крен і драфт-сюрвей",
+      "pl": "Zanurzenia, przegłębienie, przechył i draft survey",
+      "ro": "Pescaje, asietă, bandă și draft survey"
+     },
+     "body": {
+      "en": "• **draft** is read at the marks forward, aft and midships on both sides; the average tells how deep the ship is\n• **trim** is the difference between aft and forward — \"by the stern\" or \"by the head\"; even keel means no trim\n• a **list** is a lean to one side, usually from uneven cargo or ballast; it is corrected before loading goes on\n• the final drafts must keep the under-keel clearance the berth and the channel need\n\nThe **draft survey** finds the weight of cargo from the drafts read before and after loading, corrected for the water density, the ballast, fuel and fresh water on board. A surveyor usually does it with the Chief Officer, and the figure often goes on the bill of lading — so the drafts are read carefully and both sides agree them.",
+      "ru": "• **осадку** снимают по маркам в носу, корме и на миделе с обоих бортов; среднее показывает, насколько судно в воде\n• **дифферент** — разница между осадкой кормы и носа: «на корму» или «на нос»; на ровном киле дифферента нет\n• **крен** — наклон на борт, обычно от неравномерного груза или балласта; его устраняют, прежде чем грузить дальше\n• конечные осадки должны сохранять запас воды под килем, нужный у причала и в канале\n\n**Драфт-сюрвей** определяет вес груза по осадкам до и после погрузки с поправками на плотность воды, балласт, топливо и пресную воду на борту. Обычно его проводит сюрвейер вместе со старпомом, и цифра часто идёт в коносамент — поэтому осадки снимают внимательно и обе стороны их согласуют.",
+      "ua": "• **осадку** знімають за марками в носі, кормі й на мідельшпангоуті з обох бортів; середнє показує, наскільки судно у воді\n• **диферент** — різниця між осадкою корми й носа: «на корму» чи «на ніс»; на рівному кілі диференту немає\n• **крен** — нахил на борт, зазвичай від нерівномірного вантажу чи баласту; його усувають, перш ніж вантажити далі\n• кінцеві осадки мають зберігати запас води під кілем, потрібний біля причалу й у каналі\n\n**Драфт-сюрвей** визначає вагу вантажу за осадками до й після навантаження з поправками на густину води, баласт, паливо й прісну воду на борту. Зазвичай його проводить сюрвеєр разом зі старпомом, і цифра часто йде в коносамент — тому осадки знімають уважно й обидві сторони їх погоджують.",
+      "pl": "• **zanurzenie** odczytuje się na podziałkach na dziobie, rufie i śródokręciu z obu burt; średnia mówi, jak głęboko siedzi statek\n• **przegłębienie** to różnica między rufą a dziobem — „na rufę” lub „na dziób”; na równej stępce przegłębienia nie ma\n• **przechył** to pochylenie na burtę, zwykle od nierównego ładunku lub balastu; usuwa się go, zanim załadunek pójdzie dalej\n• końcowe zanurzenia muszą zostawić zapas wody pod stępką, jakiego wymaga nabrzeże i kanał\n\n**Draft survey** ustala masę ładunku z zanurzeń odczytanych przed i po załadunku, z poprawkami na gęstość wody, balast, paliwo i wodę słodką na statku. Zwykle robi go inspektor z Chief Officerem, a liczba często trafia do konosamentu — dlatego zanurzenia odczytuje się starannie i obie strony je uzgadniają.",
+      "ro": "• **pescajul** se citește la scările de la prova, pupa și mijloc, pe ambele borduri; media arată cât de adânc stă nava\n• **asieta** e diferența dintre pupa și prova — „pupa” sau „prova”; chilă dreaptă înseamnă fără asietă\n• **banda** e o înclinare pe un bord, de obicei din marfă sau balast inegal; se corectează înainte să continue încărcarea\n• pescajele finale trebuie să păstreze apa sub chilă necesară la dană și în canal\n\n**Draft survey-ul** află greutatea mărfii din pescajele citite înainte și după încărcare, corectate pentru densitatea apei, balastul, combustibilul și apa dulce de la bord. De obicei îl face un inspector cu Chief Officer-ul, iar cifra ajunge adesea în conosament — de aceea pescajele se citesc atent și ambele părți le convin."
+     }
+    },
+    {
+     "h": {
+      "en": "Talking to the terminal",
+      "ru": "Связь с терминалом",
+      "ua": "Зв'язок із терміналом",
+      "pl": "Łączność z terminalem",
+      "ro": "Comunicarea cu terminalul"
+     },
+     "body": {
+      "en": "• use the agreed VHF or UHF channel, and name the hold every time: \"Stop loading hold four\"\n• an order to stop is short, repeated and answered with a confirmation; the BLU Code expects the terminal to stop when the ship asks\n• tell the terminal why you stopped and how long you need — then they can plan the loader and the trucks or belts\n• confirm a resume with the hold and the quantity: \"Resume hold four, two thousand tonnes in this pour\"\n• write the times of every stop, resume and change in the deck log; they become the statement of facts that decides who pays for waiting time\n\nIf you do not understand the terminal, say so and ask again. A wrong \"OK\" on a cargo radio is expensive.",
+      "ru": "• пользуйтесь согласованным каналом УКВ или УВЧ и каждый раз называйте трюм: «Stop loading hold four»\n• команда остановки — короткая, повторяется, на неё отвечают подтверждением; Кодекс BLU ждёт, что терминал остановится по просьбе судна\n• скажите терминалу, почему остановились и сколько времени нужно, — тогда он спланирует погрузчик, машины или конвейеры\n• возобновление подтверждайте с трюмом и количеством: «Resume hold four, two thousand tonnes in this pour»\n• время каждой остановки, возобновления и изменения записывайте в судовой журнал; из этого складывается акт учёта времени (statement of facts), по которому решают, кто платит за простой\n\nЕсли не поняли терминал — так и скажите и переспросите. Ошибочное «OK» на грузовой связи дорого обходится.",
+      "ua": "• користуйтеся погодженим каналом УКХ чи УВЧ і щоразу називайте трюм: «Stop loading hold four»\n• команда зупинки — коротка, повторюється, на неї відповідають підтвердженням; Кодекс BLU чекає, що термінал зупиниться на прохання судна\n• скажіть терміналу, чому зупинилися й скільки часу потрібно, — тоді він спланує навантажувач, машини чи конвеєри\n• відновлення підтверджуйте з трюмом і кількістю: «Resume hold four, two thousand tonnes in this pour»\n• час кожної зупинки, відновлення й зміни записуйте в судновий журнал; із цього складається акт обліку часу (statement of facts), за яким вирішують, хто платить за простій\n\nЯкщо не зрозуміли термінал — так і скажіть і перепитайте. Помилкове «OK» на вантажному зв'язку дорого коштує.",
+      "pl": "• używaj uzgodnionego kanału UKF lub UHF i za każdym razem podawaj ładownię: „Stop loading hold four”\n• polecenie zatrzymania jest krótkie, powtórzone i potwierdzane; Kodeks BLU oczekuje, że terminal zatrzyma się na prośbę statku\n• powiedz terminalowi, dlaczego zatrzymałeś i ile czasu potrzebujesz — wtedy zaplanuje ładowarkę, ciężarówki lub taśmy\n• wznowienie potwierdzaj z ładownią i ilością: „Resume hold four, two thousand tonnes in this pour”\n• godziny każdego zatrzymania, wznowienia i zmiany wpisuj do dziennika pokładowego; z nich powstaje statement of facts, który decyduje, kto płaci za postój\n\nJeśli nie rozumiesz terminalu, powiedz to i zapytaj ponownie. Błędne „OK” w radiu ładunkowym drogo kosztuje.",
+      "ro": "• folosește canalul VHF sau UHF convenit și numește magazia de fiecare dată: „Stop loading hold four”\n• ordinul de oprire e scurt, repetat și primește o confirmare; Codul BLU așteaptă ca terminalul să oprească la cererea navei\n• spune-i terminalului de ce ai oprit și cât timp îți trebuie — așa își planifică încărcătorul, camioanele sau benzile\n• confirmă reluarea cu magazia și cantitatea: „Resume hold four, two thousand tonnes in this pour”\n• trece în jurnalul de punte orele fiecărei opriri, reluări și schimbări; din ele se face statement of facts, care decide cine plătește timpul de așteptare\n\nDacă nu înțelegi terminalul, spune-o și întreabă din nou. Un „OK” greșit pe radioul de marfă costă scump."
+     }
+    },
+    {
+     "h": {
+      "en": "Cargo information and wet cargo",
+      "ru": "Сведения о грузе и влажный груз",
+      "ua": "Відомості про вантаж і вологий вантаж",
+      "pl": "Informacja o ładunku i mokry ładunek",
+      "ro": "Informațiile despre marfă și marfa umedă"
+     },
+     "body": {
+      "en": "Under the **IMSBC Code** the shipper gives the ship information about a bulk cargo before loading: its name, properties and, for cargoes that may liquefy (Group A, such as many ore concentrates and iron ore fines), a certificate of the **moisture content** and of the transportable moisture limit (TML).\n• the moisture content must be below the TML; a cargo that is too wet can turn to a fluid at sea and shift — **liquefaction** has capsized bulk carriers\n• the ship can check doubtful cargo with the \"can test\" from the IMSBC Code; it is a check, not a laboratory result\n• if the cargo looks or tests too wet, the Master may refuse it\n\nKeep hatches closed in rain when the cargo must stay dry — and write it in the log.",
+      "ru": "По **Кодексу МКМТНГ (IMSBC)** грузоотправитель до погрузки даёт судну сведения о навалочном грузе: название, свойства, а для грузов, которые могут разжижаться (группа A — многие рудные концентраты и мелочь железной руды), — сертификат **влажности** и предельной влажности для транспортировки (TML).\n• влажность должна быть ниже TML; слишком влажный груз может в море превратиться в жидкость и сместиться — **разжижение** опрокидывало балкеры\n• сомнительный груз судно может проверить «пробой в банке» из Кодекса IMSBC; это проверка, а не лабораторный результат\n• если груз выглядит или проверяется слишком влажным, капитан может от него отказаться\n\nВ дождь держите люки закрытыми, если груз должен оставаться сухим, — и записывайте это в журнал.",
+      "ua": "За **Кодексом IMSBC** вантажовідправник до навантаження дає судну відомості про навалювальний вантаж: назву, властивості, а для вантажів, що можуть розріджуватися (група A — багато рудних концентратів і дрібниця залізної руди), — сертифікат **вологості** й граничної вологості для транспортування (TML).\n• вологість має бути нижчою за TML; надто вологий вантаж може в морі перетворитися на рідину й зміститися — **розрідження** перекидало балкери\n• сумнівний вантаж судно може перевірити «пробою в банці» з Кодексу IMSBC; це перевірка, а не лабораторний результат\n• якщо вантаж виглядає чи перевіряється надто вологим, капітан може від нього відмовитися\n\nУ дощ тримайте люки закритими, якщо вантаж має лишатися сухим, — і записуйте це в журнал.",
+      "pl": "Zgodnie z **Kodeksem IMSBC** załadowca przekazuje statkowi przed załadunkiem informację o ładunku masowym: nazwę, właściwości, a dla ładunków, które mogą się upłynniać (grupa A, np. wiele koncentratów rud i miał rudy żelaza), świadectwo **wilgotności** i granicznej wilgotności transportowej (TML).\n• wilgotność musi być poniżej TML; zbyt mokry ładunek może w morzu zamienić się w ciecz i przesunąć — **upłynnienie** wywracało masowce\n• wątpliwy ładunek statek może sprawdzić „próbą puszkową” z Kodeksu IMSBC; to kontrola, nie wynik laboratoryjny\n• jeśli ładunek wygląda lub wychodzi w próbie na zbyt mokry, kapitan może go odmówić\n\nW deszczu trzymaj luki zamknięte, jeśli ładunek ma pozostać suchy — i zapisz to w dzienniku.",
+      "ro": "După **Codul IMSBC**, expeditorul dă navei înainte de încărcare informații despre marfa în vrac: denumirea, proprietățile și, pentru mărfurile care se pot lichefia (Grupa A, ca multe concentrate de minereu și fine de minereu de fier), un certificat al **umidității** și al limitei de umiditate transportabile (TML).\n• umiditatea trebuie să fie sub TML; o marfă prea umedă se poate transforma pe mare în fluid și se poate deplasa — **lichefierea** a răsturnat vrachiere\n• nava poate verifica o marfă îndoielnică cu „testul cutiei” din Codul IMSBC; e o verificare, nu un rezultat de laborator\n• dacă marfa pare sau iese la test prea umedă, comandantul o poate refuza\n\nPe ploaie ține capacele închise dacă marfa trebuie să rămână uscată — și trece asta în jurnal."
+     }
+    },
+    {
+     "h": {
+      "en": "The deck watch during loading",
+      "ru": "Палубная вахта во время погрузки",
+      "ua": "Палубна вахта під час навантаження",
+      "pl": "Wachta pokładowa podczas załadunku",
+      "ro": "Cartul de punte în timpul încărcării"
+     },
+     "body": {
+      "en": "• **mooring lines**: as the ship goes down, lines go slack or tight — tend them, so the ship stays alongside and under the loader\n• the gangway is adjusted as the ship goes down, with its net and lifebuoy in place\n• watch the loader and the **stevedores**: cargo spilt on deck, a loader touching a hatch coaming, dust\n• **damage** by stevedores or terminal equipment is written in a **damage report** at once, with photos, and given to the terminal to sign — later nobody remembers\n• close hatch covers in rain if the cargo must stay dry, and know who on board can do it fast\n\nAt **completion**: final drafts, trim and the draft survey, hatches closed and cleated, cargo documents, and the times in the log.",
+      "ru": "• **швартовы**: по мере того как судно садится, концы слабнут или натягиваются — следите за ними, чтобы судно оставалось у причала и под погрузчиком\n• трап регулируют по мере посадки судна, сетка и спасательный круг на месте\n• следите за погрузчиком и **стивидорами**: просыпанный на палубу груз, погрузчик, задевающий комингс, пыль\n• **повреждения** от стивидоров или техники терминала сразу записывают в **акт о повреждении** с фото и дают терминалу на подпись — потом никто не вспомнит\n• в дождь закрывайте люки, если груз должен оставаться сухим, и знайте, кто на борту сделает это быстро\n\nПо **окончании**: конечные осадки, дифферент и драфт-сюрвей, люки закрыты и задраены, грузовые документы и время в журнале.",
+      "ua": "• **швартови**: у міру того як судно сідає, кінці слабнуть чи натягуються — стежте за ними, щоб судно лишалося біля причалу й під навантажувачем\n• трап регулюють у міру посадки судна, сітка й рятувальний круг на місці\n• стежте за навантажувачем і **стивідорами**: просипаний на палубу вантаж, навантажувач, що зачіпає комінгс, пил\n• **пошкодження** від стивідорів чи техніки терміналу одразу записують в **акт про пошкодження** з фото й дають терміналу на підпис — потім ніхто не згадає\n• у дощ закривайте люки, якщо вантаж має лишатися сухим, і знайте, хто на борту зробить це швидко\n\nПісля **закінчення**: кінцеві осадки, диферент і драфт-сюрвей, люки закриті й задраєні, вантажні документи й час у журналі.",
+      "pl": "• **cumy**: gdy statek się zanurza, liny luzują się lub napinają — pilnuj ich, żeby statek stał przy nabrzeżu i pod ładowarką\n• trap reguluje się w miarę zanurzania statku, z siatką i kołem ratunkowym na miejscu\n• obserwuj ładowarkę i **sztauerów**: ładunek rozsypany na pokładzie, ładowarka ocierająca o zrębnicę, pył\n• **szkody** wyrządzone przez sztauerów lub sprzęt terminalu od razu spisuje się w **protokole szkody**, ze zdjęciami, i daje terminalowi do podpisu — później nikt nie pamięta\n• w deszczu zamykaj luki, jeśli ładunek ma pozostać suchy, i wiedz, kto na statku zrobi to szybko\n\nPo **zakończeniu**: końcowe zanurzenia, przegłębienie i draft survey, luki zamknięte i zaciśnięte, dokumenty ładunkowe i godziny w dzienniku.",
+      "ro": "• **parâmele de legare**: pe măsură ce nava se afundă, parâmele se slăbesc sau se întind — urmărește-le, ca nava să rămână la dană și sub încărcător\n• pasarela se ajustează pe măsură ce nava se afundă, cu plasa și colacul de salvare la locul lor\n• urmărește încărcătorul și **docherii**: marfă vărsată pe punte, încărcătorul care atinge rama magaziei, praf\n• **avariile** făcute de docheri sau de echipamentul terminalului se trec imediat într-un **raport de avarie**, cu poze, și se dau terminalului la semnat — mai târziu nu-și mai amintește nimeni\n• pe ploaie închide capacele dacă marfa trebuie să rămână uscată și știi cine de la bord o face repede\n\nLa **finalizare**: pescajele finale, asieta și draft survey-ul, capacele închise și cu zăvoarele puse, documentele de marfă și orele în jurnal."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "The pre-loading meeting",
+    "ru": "Предпогрузочное совещание",
+    "ua": "Переднавантажувальна нарада",
+    "pl": "Odprawa przed załadunkiem",
+    "ro": "Ședința dinaintea încărcării"
+   },
+   "scene": {
+    "en": "On a bulk carrier at an ore terminal, the Chief Officer and the loading master agree the plan: the pours, the loading rate against the ballast, drafts, the radio channel, stops and the cargo's moisture.",
+    "ru": "На балкере у рудного терминала старпом и лоадинг-мастер согласуют план: порции, темп погрузки против балласта, осадки, канал связи, остановки и влажность груза.",
+    "ua": "На балкері біля рудного терміналу старпом і лоадинг-мастер погоджують план: порції, темп навантаження проти баласту, осадки, канал зв'язку, зупинки й вологість вантажу.",
+    "pl": "Na masowcu przy terminalu rudy Chief Officer i loading master uzgadniają plan: porcje, wydajność wobec balastu, zanurzenia, kanał radiowy, przerwy i wilgotność ładunku.",
+    "ro": "Pe un vrachier la un terminal de minereu, Chief Officer și loading master-ul convin planul: tranșele, rata de încărcare față de balast, pescajele, canalul radio, opririle și umiditatea mărfii."
+   },
+   "lines": [
+    {
+     "speaker": "Loading master",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Good morning, Chief. I'm the loading master. Let's go through the loading plan and the safety checklist."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Good morning. We'll load sixty-two thousand tonnes of iron ore in five holds, in eleven pours. Here's the sequence."
+    },
+    {
+     "speaker": "Loading master",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Our maximum loading rate is four thousand tonnes an hour."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "We can deballast at about three thousand tonnes an hour, so please keep to three thousand. If the rate goes higher, the ballast won't keep up, and the stresses will go above the limits."
+    },
+    {
+     "speaker": "Loading master",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Three thousand tonnes an hour, agreed. What's your maximum air draft at the loader?"
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Fifteen point five metres at the start. The final draft will be twelve point eight metres, even keel. Is that OK at this berth?"
+    },
+    {
+     "speaker": "Loading master",
+     "accent": "australian",
+     "gender": "male",
+     "text": "No problem, we have fifteen metres alongside. Our working channel is VHF channel twelve."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Channel twelve. If I ask you to stop, please stop at once."
+    },
+    {
+     "speaker": "Loading master",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Of course. Just say stop loading and the hold number."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "We'll suspend at the end of pour nine for a draft check, and again before the final trimming."
+    },
+    {
+     "speaker": "Loading master",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Understood. The shipper's declaration says moisture content eight point one per cent, TML ten per cent."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Below the limit. Good. Let's sign the checklist."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Доброе утро, чиф. Я лоадинг-мастер. Давайте пройдём по грузовому плану и контрольному листу.",
+     "ua": "Доброго ранку, чифе. Я лоадинг-мастер. Давайте пройдемося вантажним планом і контрольним листом.",
+     "pl": "Dzień dobry, Chief. Jestem loading masterem. Przejdźmy przez plan załadunku i listę kontrolną.",
+     "ro": "Bună dimineața, Chief. Sunt loading master-ul. Hai să parcurgem planul de încărcare și lista de verificare."
+    },
+    {
+     "ru": "Доброе утро. Грузим шестьдесят две тысячи тонн железной руды в пять трюмов, в одиннадцать порций. Вот последовательность.",
+     "ua": "Доброго ранку. Вантажимо шістдесят дві тисячі тонн залізної руди в п'ять трюмів, в одинадцять порцій. Ось послідовність.",
+     "pl": "Dzień dobry. Ładujemy sześćdziesiąt dwa tysiące ton rudy żelaza do pięciu ładowni, w jedenastu porcjach. Oto kolejność.",
+     "ro": "Bună dimineața. Încărcăm șaizeci și două de mii de tone de minereu de fier în cinci magazii, în unsprezece tranșe. Iată secvența."
+    },
+    {
+     "ru": "Наша максимальная интенсивность — четыре тысячи тонн в час.",
+     "ua": "Наша максимальна інтенсивність — чотири тисячі тонн на годину.",
+     "pl": "Nasza maksymalna wydajność to cztery tysiące ton na godzinę.",
+     "ro": "Rata noastră maximă de încărcare e de patru mii de tone pe oră."
+    },
+    {
+     "ru": "Балласт мы откачиваем примерно по три тысячи тонн в час, так что, пожалуйста, не больше трёх тысяч. Если темп будет выше, балласт не успеет, и напряжения выйдут за пределы.",
+     "ua": "Баласт ми відкачуємо приблизно по три тисячі тонн на годину, тож, будь ласка, не більше трьох тисяч. Якщо темп буде вищий, баласт не встигне, і напруження вийдуть за межі.",
+     "pl": "Odbalastowujemy około trzech tysięcy ton na godzinę, więc proszę trzymać się trzech tysięcy. Jeśli tempo będzie wyższe, balast nie nadąży, a naprężenia przekroczą granice.",
+     "ro": "Putem debalasta cam trei mii de tone pe oră, deci vă rog să păstrați trei mii. Dacă rata e mai mare, balastul nu ține pasul și tensiunile ies din limite."
+    },
+    {
+     "ru": "Три тысячи тонн в час, согласовано. Какой у вас максимальный надводный габарит у погрузчика?",
+     "ua": "Три тисячі тонн на годину, погоджено. Який у вас максимальний надводний габарит біля навантажувача?",
+     "pl": "Trzy tysiące ton na godzinę, uzgodnione. Jaka jest wasza maksymalna wysokość nad wodą przy ładowarce?",
+     "ro": "Trei mii de tone pe oră, de acord. Care e pescajul aerian maxim la încărcător?"
+    },
+    {
+     "ru": "Пятнадцать с половиной метров в начале. Конечная осадка — двенадцать и восемь десятых метра на ровном киле. У этого причала это нормально?",
+     "ua": "П'ятнадцять із половиною метрів на початку. Кінцева осадка — дванадцять і вісім десятих метра на рівному кілі. Біля цього причалу це нормально?",
+     "pl": "Piętnaście i pół metra na początku. Końcowe zanurzenie dwanaście i osiem dziesiątych metra na równej stępce. Czy przy tym nabrzeżu to w porządku?",
+     "ro": "Cincisprezece metri și jumătate la început. Pescajul final va fi doisprezece virgulă opt metri, chilă dreaptă. E în regulă la dana asta?"
+    },
+    {
+     "ru": "Без проблем, у причала пятнадцать метров. Наш рабочий канал — УКВ двенадцатый.",
+     "ua": "Без проблем, біля причалу п'ятнадцять метрів. Наш робочий канал — УКХ дванадцятий.",
+     "pl": "Bez problemu, przy nabrzeżu mamy piętnaście metrów. Nasz kanał roboczy to UKF dwanaście.",
+     "ro": "Nicio problemă, avem cincisprezece metri la dană. Canalul nostru de lucru e VHF doisprezece."
+    },
+    {
+     "ru": "Двенадцатый. Если я попрошу остановиться — пожалуйста, остановитесь сразу.",
+     "ua": "Дванадцятий. Якщо я попрошу зупинитися — будь ласка, зупиніться одразу.",
+     "pl": "Dwanaście. Jeśli poproszę o zatrzymanie, proszę zatrzymać od razu.",
+     "ro": "Doisprezece. Dacă vă cer să opriți, vă rog opriți imediat."
+    },
+    {
+     "ru": "Конечно. Просто скажите «stop loading» и номер трюма.",
+     "ua": "Звісно. Просто скажіть «stop loading» і номер трюму.",
+     "pl": "Oczywiście. Wystarczy powiedzieć „stop loading” i numer ładowni.",
+     "ro": "Desigur. Spuneți doar „stop loading” și numărul magaziei."
+    },
+    {
+     "ru": "После девятой порции приостановим погрузку для проверки осадки и ещё раз — перед финальной штивкой.",
+     "ua": "Після дев'ятої порції призупинимо навантаження для перевірки осадки й ще раз — перед фінальною штивкою.",
+     "pl": "Po dziewiątej porcji wstrzymamy załadunek dla kontroli zanurzenia i jeszcze raz przed końcowym trymowaniem.",
+     "ro": "După tranșa nouă suspendăm pentru verificarea pescajului și încă o dată înainte de nivelarea finală."
+    },
+    {
+     "ru": "Понятно. В декларации грузоотправителя — влажность восемь и одна десятая процента, TML десять процентов.",
+     "ua": "Зрозуміло. У декларації вантажовідправника — вологість вісім і одна десята відсотка, TML десять відсотків.",
+     "pl": "Zrozumiałem. Deklaracja załadowcy podaje wilgotność osiem i jedna dziesiąta procent, TML dziesięć procent.",
+     "ro": "Am înțeles. Declarația expeditorului dă umiditate opt virgulă unu la sută, TML zece la sută."
+    },
+    {
+     "ru": "Ниже предела. Хорошо. Давайте подпишем контрольный лист.",
+     "ua": "Нижче межі. Добре. Давайте підпишемо контрольний лист.",
+     "pl": "Poniżej granicy. Dobrze. Podpiszmy listę kontrolną.",
+     "ro": "Sub limită. Bine. Hai să semnăm lista de verificare."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How much cargo will the ship load?",
+     "options": [
+      "26,000 t in 11 holds",
+      "62,000 t in 11 holds, 5 pours",
+      "62,000 t of iron ore in 5 holds, 11 pours",
+      "6,200 t of coal"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Sixty-two thousand tonnes of iron ore in five holds, in eleven pours.\"",
+      "ru": "62 000 т руды, пять трюмов, одиннадцать порций.",
+      "ua": "62 000 т руди, п'ять трюмів, одинадцять порцій.",
+      "pl": "62 000 t rudy, pięć ładowni, jedenaście porcji.",
+      "ro": "62.000 t de minereu, cinci magazii, unsprezece tranșe."
+     }
+    },
+    {
+     "q": "Why does the Chief Officer ask for 3,000 t/h, not 4,000?",
+     "options": [
+      "The terminal is closing",
+      "The loader is broken",
+      "To save time",
+      "The ballast can only come out at about 3,000 t/h"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "If loading runs ahead of deballasting, the hull stresses go above the limits.",
+      "ru": "Если погрузка обгоняет дебалластировку, напряжения выходят за пределы.",
+      "ua": "Якщо навантаження випереджає дебаластування, напруження виходять за межі.",
+      "pl": "Jeśli załadunek wyprzedza odbalastowanie, naprężenia przekraczają granice.",
+      "ro": "Dacă încărcarea depășește debalastarea, tensiunile ies din limite."
+     }
+    },
+    {
+     "q": "What is the final draft?",
+     "options": [
+      "12.8 m, even keel",
+      "12.08 m",
+      "15 m by the stern",
+      "15.5 m"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Twelve point eight metres, even keel.\" 15.5 m is the air draft at the start.",
+      "ru": "«Twelve point eight metres, even keel». 15,5 м — надводный габарит в начале.",
+      "ua": "«Twelve point eight metres, even keel». 15,5 м — надводний габарит на початку.",
+      "pl": "„Twelve point eight metres, even keel”. 15,5 m to wysokość nad wodą na początku.",
+      "ro": "„Twelve point eight metres, even keel”. 15,5 m e pescajul aerian la început."
+     }
+    },
+    {
+     "q": "Which VHF channel will they use?",
+     "options": [
+      "12",
+      "20",
+      "16",
+      "2"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Our working channel is VHF channel twelve.\"",
+      "ru": "«Channel twelve».",
+      "ua": "«Channel twelve».",
+      "pl": "„Channel twelve”.",
+      "ro": "„Channel twelve”."
+     }
+    },
+    {
+     "q": "When will loading be suspended?",
+     "options": [
+      "Never",
+      "Only at completion",
+      "After pour 9 and before the final trimming",
+      "After every pour"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"At the end of pour nine… and again before the final trimming.\"",
+      "ru": "После девятой порции и перед финальной штивкой.",
+      "ua": "Після дев'ятої порції й перед фінальною штивкою.",
+      "pl": "Po dziewiątej porcji i przed końcowym trymowaniem.",
+      "ro": "După tranșa nouă și înainte de nivelarea finală."
+     }
+    },
+    {
+     "q": "Is the cargo's moisture content acceptable?",
+     "options": [
+      "Only if it rains",
+      "Yes — 8.1% is below the TML of 10%",
+      "No — it is above the TML",
+      "Nobody knows"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "The moisture content must be below the TML.",
+      "ru": "Влажность должна быть ниже TML.",
+      "ua": "Вологість має бути нижчою за TML.",
+      "pl": "Wilgotność musi być poniżej TML.",
+      "ro": "Umiditatea trebuie să fie sub TML."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "Stop loading hold four",
+    "ru": "Остановите погрузку в четвёртый трюм",
+    "ua": "Зупиніть навантаження в четвертий трюм",
+    "pl": "Zatrzymać załadunek ładowni czwartej",
+    "ro": "Opriți încărcarea la magazia patru"
+   },
+   "scene": {
+    "en": "During loading the ship takes a list. The Chief Officer stops the terminal, corrects the ballast, resumes, checks the drafts with the Third Officer and deals with damage to a coaming.",
+    "ru": "Во время погрузки появляется крен. Старпом останавливает терминал, исправляет балласт, возобновляет погрузку, проверяет осадки с третьим помощником и разбирается с повреждением комингса.",
+    "ua": "Під час навантаження з'являється крен. Старпом зупиняє термінал, виправляє баласт, відновлює навантаження, перевіряє осадки з третім помічником і розбирається з пошкодженням комінгса.",
+    "pl": "Podczas załadunku statek łapie przechył. Chief Officer zatrzymuje terminal, poprawia balast, wznawia, sprawdza zanurzenia z Third Officerem i zajmuje się uszkodzoną zrębnicą.",
+    "ro": "În timpul încărcării nava ia bandă. Chief Officer oprește terminalul, corectează balastul, reia, verifică pescajele cu ofițerul trei și se ocupă de o ramă deteriorată."
+   },
+   "lines": [
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Terminal, ship. Stop loading hold four. Stop loading hold four."
+    },
+    {
+     "speaker": "Terminal",
+     "accent": "american",
+     "gender": "male",
+     "text": "Ship, terminal. Loading stopped at hold four. What's the problem?"
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "We have a list of one degree to port. A starboard ballast tank is slow. We need about ten minutes."
+    },
+    {
+     "speaker": "Terminal",
+     "accent": "american",
+     "gender": "male",
+     "text": "Ten minutes, understood. Shall we move the loader to hold two meanwhile?"
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Negative. Hold two is finished in this pour. Please wait."
+    },
+    {
+     "speaker": "Terminal",
+     "accent": "american",
+     "gender": "male",
+     "text": "Waiting."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Terminal, ship. The ship is upright. You may resume loading hold four, two thousand tonnes in this pour."
+    },
+    {
+     "speaker": "Terminal",
+     "accent": "american",
+     "gender": "male",
+     "text": "Resuming hold four, two thousand tonnes."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Third Officer, read the drafts, please."
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Forward twelve point six, aft twelve point nine. Midships twelve point seven on both sides."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Trim thirty centimetres by the stern. That's fine for the final trimming. And note the stop and resume times in the log."
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Stop at sixteen forty, resume at sixteen fifty-two. Also, the loader touched the hatch coaming on hold three."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Take photos. We'll write a damage report and ask the terminal to sign it today."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Терминал, судно. Остановите погрузку в четвёртый трюм. Остановите погрузку в четвёртый трюм.",
+     "ua": "Термінал, судно. Зупиніть навантаження в четвертий трюм. Зупиніть навантаження в четвертий трюм.",
+     "pl": "Terminal, statek. Zatrzymać załadunek ładowni czwartej. Zatrzymać załadunek ładowni czwartej.",
+     "ro": "Terminalul, nava. Opriți încărcarea la magazia patru. Opriți încărcarea la magazia patru."
+    },
+    {
+     "ru": "Судно, терминал. Погрузка в четвёртый остановлена. В чём проблема?",
+     "ua": "Судно, термінал. Навантаження в четвертий зупинено. У чому проблема?",
+     "pl": "Statek, terminal. Załadunek ładowni czwartej zatrzymany. Jaki problem?",
+     "ro": "Nava, terminalul. Încărcarea la patru e oprită. Care e problema?"
+    },
+    {
+     "ru": "У нас крен один градус на левый борт. Один из балластных танков правого борта откачивается медленно. Нужно минут десять.",
+     "ua": "У нас крен один градус на лівий борт. Один із баластних танків правого борту відкачується повільно. Потрібно хвилин десять.",
+     "pl": "Mamy przechył jednego stopnia na lewą burtę. Jeden zbiornik balastowy prawej burty opróżnia się wolno. Potrzebujemy około dziesięciu minut.",
+     "ro": "Avem o bandă de un grad la babord. Un tanc de balast din tribord se golește greu. Ne trebuie vreo zece minute."
+    },
+    {
+     "ru": "Десять минут, понял. Перевести пока погрузчик на второй трюм?",
+     "ua": "Десять хвилин, зрозумів. Перевести поки навантажувач на другий трюм?",
+     "pl": "Dziesięć minut, zrozumiałem. Przestawić w tym czasie ładowarkę na ładownię drugą?",
+     "ro": "Zece minute, am înțeles. Mutăm între timp încărcătorul la magazia doi?"
+    },
+    {
+     "ru": "Отрицательно. Второй трюм в этой порции закончен. Ждите, пожалуйста.",
+     "ua": "Негативно. Другий трюм у цій порції закінчено. Чекайте, будь ласка.",
+     "pl": "Negatywnie. Ładownia druga w tej porcji jest skończona. Proszę czekać.",
+     "ro": "Negativ. Magazia doi e terminată în tranșa asta. Vă rog așteptați."
+    },
+    {
+     "ru": "Ждём.",
+     "ua": "Чекаємо.",
+     "pl": "Czekamy.",
+     "ro": "Așteptăm."
+    },
+    {
+     "ru": "Терминал, судно. Крена нет. Можете возобновить погрузку в четвёртый трюм, две тысячи тонн в этой порции.",
+     "ua": "Термінал, судно. Крену немає. Можете відновити навантаження в четвертий трюм, дві тисячі тонн у цій порції.",
+     "pl": "Terminal, statek. Statek stoi prosto. Możecie wznowić załadunek ładowni czwartej, dwa tysiące ton w tej porcji.",
+     "ro": "Terminalul, nava. Nava e dreaptă. Puteți relua încărcarea la magazia patru, două mii de tone în tranșa asta."
+    },
+    {
+     "ru": "Возобновляем четвёртый, две тысячи тонн.",
+     "ua": "Відновлюємо четвертий, дві тисячі тонн.",
+     "pl": "Wznawiamy ładownię czwartą, dwa tysiące ton.",
+     "ro": "Reluăm la patru, două mii de tone."
+    },
+    {
+     "ru": "Третий помощник, снимите осадки, пожалуйста.",
+     "ua": "Третій помічнику, зніміть осадки, будь ласка.",
+     "pl": "Third Officer, odczytaj proszę zanurzenia.",
+     "ro": "Ofițer trei, citește pescajele, te rog."
+    },
+    {
+     "ru": "Нос двенадцать и шесть, корма двенадцать и девять. Мидель двенадцать и семь с обоих бортов.",
+     "ua": "Ніс дванадцять і шість, корма дванадцять і дев'ять. Мідель дванадцять і сім з обох бортів.",
+     "pl": "Dziób dwanaście i sześć, rufa dwanaście i dziewięć. Śródokręcie dwanaście i siedem po obu burtach.",
+     "ro": "Prova doisprezece virgulă șase, pupa doisprezece virgulă nouă. La mijloc doisprezece virgulă șapte pe ambele borduri."
+    },
+    {
+     "ru": "Дифферент тридцать сантиметров на корму. Для финальной штивки нормально. И запишите время остановки и возобновления в журнал.",
+     "ua": "Диферент тридцять сантиметрів на корму. Для фінальної штивки нормально. І запишіть час зупинки й відновлення в журнал.",
+     "pl": "Przegłębienie trzydzieści centymetrów na rufę. Dobrze na końcowe trymowanie. I wpisz godziny zatrzymania i wznowienia do dziennika.",
+     "ro": "Asietă treizeci de centimetri pupa. E bine pentru nivelarea finală. Și trece orele de oprire și reluare în jurnal."
+    },
+    {
+     "ru": "Остановка в 16:40, возобновление в 16:52. И ещё: погрузчик задел комингс третьего трюма.",
+     "ua": "Зупинка о 16:40, відновлення о 16:52. І ще: навантажувач зачепив комінгс третього трюму.",
+     "pl": "Zatrzymanie o 16:40, wznowienie o 16:52. I jeszcze: ładowarka uderzyła w zrębnicę ładowni trzeciej.",
+     "ro": "Oprire la 16:40, reluare la 16:52. Și încă ceva: încărcătorul a atins rama magaziei trei."
+    },
+    {
+     "ru": "Сфотографируйте. Составим акт о повреждении и сегодня же попросим терминал подписать.",
+     "ua": "Сфотографуйте. Складемо акт про пошкодження й сьогодні ж попросимо термінал підписати.",
+     "pl": "Zrób zdjęcia. Spiszemy protokół szkody i jeszcze dziś poprosimy terminal o podpis.",
+     "ro": "Fă poze. Scriem un raport de avarie și cerem terminalului să-l semneze azi."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why does the Chief Officer stop loading hold four?",
+     "options": [
+      "The cargo is wet",
+      "A list of 1° to port — a starboard ballast tank is slow",
+      "The loader is broken",
+      "It is raining"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"We have a list of one degree to port. A starboard ballast tank is slow.\"",
+      "ru": "Крен 1° на левый борт, танк правого борта откачивается медленно.",
+      "ua": "Крен 1° на лівий борт, танк правого борту відкачується повільно.",
+      "pl": "Przechył 1° na lewą burtę, zbiornik prawej burty opróżnia się wolno.",
+      "ro": "Bandă 1° la babord, un tanc din tribord se golește greu."
+     }
+    },
+    {
+     "q": "Why doesn't he let the loader move to hold two?",
+     "options": [
+      "The terminal asked him not to",
+      "Hold two is finished in this pour",
+      "Hold two is full of water",
+      "Hold two is closed for rain"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Loading outside the plan could take the stresses out of limits.",
+      "ru": "Погрузка вне плана может вывести напряжения за пределы.",
+      "ua": "Навантаження поза планом може вивести напруження за межі.",
+      "pl": "Załadunek poza planem może wyprowadzić naprężenia poza granice.",
+      "ro": "Încărcarea în afara planului poate scoate tensiunile din limite."
+     }
+    },
+    {
+     "q": "How much will go into hold four in this pour?",
+     "options": [
+      "3,000 t",
+      "200 t",
+      "1,000 t",
+      "2,000 t"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Two thousand tonnes in this pour.\"",
+      "ru": "«Two thousand tonnes».",
+      "ua": "«Two thousand tonnes».",
+      "pl": "„Two thousand tonnes”.",
+      "ro": "„Two thousand tonnes”."
+     }
+    },
+    {
+     "q": "What is the trim?",
+     "options": [
+      "30 cm by the stern",
+      "30 cm by the head",
+      "Even keel",
+      "3 m by the stern"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Aft 12.9 − forward 12.6 = 0.3 m by the stern.",
+      "ru": "Корма 12,9 − нос 12,6 = 0,3 м на корму.",
+      "ua": "Корма 12,9 − ніс 12,6 = 0,3 м на корму.",
+      "pl": "Rufa 12,9 − dziób 12,6 = 0,3 m na rufę.",
+      "ro": "Pupa 12,9 − prova 12,6 = 0,3 m pupa."
+     }
+    },
+    {
+     "q": "When did loading stop and resume?",
+     "options": [
+      "16:40 and 17:52",
+      "16:14 and 16:25",
+      "14:40 and 15:20",
+      "16:40 and 16:52"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Stop at sixteen forty, resume at sixteen fifty-two.\"",
+      "ru": "«Sixteen forty… sixteen fifty-two».",
+      "ua": "«Sixteen forty… sixteen fifty-two».",
+      "pl": "„Sixteen forty… sixteen fifty-two”.",
+      "ro": "„Sixteen forty… sixteen fifty-two”."
+     }
+    },
+    {
+     "q": "What will they do about the damaged coaming?",
+     "options": [
+      "Report it next month",
+      "Take photos and have the terminal sign a damage report",
+      "Nothing",
+      "Repair it secretly"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Damage is recorded at once and signed by the terminal.",
+      "ru": "Повреждение фиксируют сразу, терминал подписывает.",
+      "ua": "Пошкодження фіксують одразу, термінал підписує.",
+      "pl": "Szkodę spisuje się od razu, terminal podpisuje.",
+      "ro": "Avaria se consemnează imediat și terminalul semnează."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Conditions in an agreement: if, unless, as long as, in case",
+    "ru": "Условия в договорённости: if, unless, as long as, in case",
+    "ua": "Умови в домовленості: if, unless, as long as, in case",
+    "pl": "Warunki w uzgodnieniu: if, unless, as long as, in case",
+    "ro": "Condiții într-o înțelegere: if, unless, as long as, in case"
+   },
+   "body": {
+    "en": "An agreement with a terminal is full of conditions. Use the **first conditional** — **if** + present, **will** in the result:\n• **If** the rate **goes** higher, the ballast **won't** keep up.\n• **If** I **ask** you to stop, please **stop** at once. — an instruction in the result\n\nOther words for conditions:\n• **unless** = if not: We **won't** resume **unless** the ship **is** upright.\n• **as long as** = only if: The stresses **stay** inside the limits **as long as** you **keep** to three thousand tonnes an hour.\n• **in case** = to be ready if: Keep a man at the hatch **in case** it **rains**.\n\nAfter **if**, **unless**, **as long as** and **in case**, use the present, even about the future.",
+    "ru": "Договорённость с терминалом полна условий. Используйте **first conditional** — **if** + настоящее, **will** в результате:\n• **If** the rate **goes** higher, the ballast **won't** keep up. — Если темп будет выше, балласт не успеет.\n• **If** I **ask** you to stop, please **stop** at once. — Если я попрошу остановиться, остановитесь сразу (в результате — указание).\n\nДругие слова для условий:\n• **unless** = если не: We **won't** resume **unless** the ship **is** upright. — Не возобновим, пока судно не выровняется.\n• **as long as** = при условии, что: The stresses **stay** inside the limits **as long as** you **keep** to three thousand tonnes an hour. — Напряжения в пределах, пока вы держите три тысячи тонн в час.\n• **in case** = на случай, если: Keep a man at the hatch **in case** it **rains**. — Держите человека у люка на случай дождя.\n\nПосле **if**, **unless**, **as long as** и **in case** — настоящее время, даже о будущем.",
+    "ua": "Домовленість із терміналом повна умов. Використовуйте **first conditional** — **if** + теперішній, **will** у результаті:\n• **If** the rate **goes** higher, the ballast **won't** keep up. — Якщо темп буде вищий, баласт не встигне.\n• **If** I **ask** you to stop, please **stop** at once. — Якщо я попрошу зупинитися, зупиніться одразу (у результаті — вказівка).\n\nІнші слова для умов:\n• **unless** = якщо не: We **won't** resume **unless** the ship **is** upright. — Не відновимо, поки судно не вирівняється.\n• **as long as** = за умови, що: The stresses **stay** inside the limits **as long as** you **keep** to three thousand tonnes an hour. — Напруження в межах, поки ви тримаєте три тисячі тонн на годину.\n• **in case** = на випадок, якщо: Keep a man at the hatch **in case** it **rains**. — Тримайте людину біля люка на випадок дощу.\n\nПісля **if**, **unless**, **as long as** і **in case** — теперішній час, навіть про майбутнє.",
+    "pl": "Uzgodnienie z terminalem jest pełne warunków. Używaj **first conditional** — **if** + czas teraźniejszy, **will** w skutku:\n• **If** the rate **goes** higher, the ballast **won't** keep up. — Jeśli tempo będzie wyższe, balast nie nadąży.\n• **If** I **ask** you to stop, please **stop** at once. — Jeśli poproszę o zatrzymanie, zatrzymajcie od razu (w skutku polecenie).\n\nInne słowa warunku:\n• **unless** = jeśli nie: We **won't** resume **unless** the ship **is** upright. — Nie wznowimy, dopóki statek nie stanie prosto.\n• **as long as** = pod warunkiem, że: The stresses **stay** inside the limits **as long as** you **keep** to three thousand tonnes an hour. — Naprężenia są w granicach, dopóki trzymacie trzy tysiące ton na godzinę.\n• **in case** = na wypadek, gdyby: Keep a man at the hatch **in case** it **rains**. — Trzymajcie człowieka przy luku na wypadek deszczu.\n\nPo **if**, **unless**, **as long as** i **in case** — czas teraźniejszy, nawet o przyszłości.",
+    "ro": "O înțelegere cu terminalul e plină de condiții. Folosește **first conditional** — **if** + prezent, **will** în rezultat:\n• **If** the rate **goes** higher, the ballast **won't** keep up. — Dacă rata crește, balastul nu ține pasul.\n• **If** I **ask** you to stop, please **stop** at once. — Dacă vă cer să opriți, opriți imediat (în rezultat — o instrucțiune).\n\nAlte cuvinte pentru condiții:\n• **unless** = dacă nu: We **won't** resume **unless** the ship **is** upright. — Nu reluăm decât dacă nava e dreaptă.\n• **as long as** = cu condiția ca: The stresses **stay** inside the limits **as long as** you **keep** to three thousand tonnes an hour. — Tensiunile rămân în limite cât timp păstrați trei mii de tone pe oră.\n• **in case** = în caz că: Keep a man at the hatch **in case** it **rains**. — Țineți un om la capac în caz că plouă.\n\nDupă **if**, **unless**, **as long as** și **in case** — prezentul, chiar despre viitor."
+   },
+   "examples": [
+    "If the rate goes higher, the ballast won't keep up.",
+    "If I ask you to stop, please stop at once.",
+    "We won't resume unless the ship is upright.",
+    "The stresses stay inside the limits as long as you keep to three thousand tonnes an hour.",
+    "Keep a man at the hatch in case it rains."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Если темп будет выше, балласт не успеет.",
+     "ua": "Якщо темп буде вищий, баласт не встигне.",
+     "pl": "Jeśli tempo będzie wyższe, balast nie nadąży.",
+     "ro": "Dacă rata crește, balastul nu ține pasul."
+    },
+    {
+     "ru": "Если я попрошу остановиться — остановитесь сразу.",
+     "ua": "Якщо я попрошу зупинитися — зупиніться одразу.",
+     "pl": "Jeśli poproszę o zatrzymanie, zatrzymajcie od razu.",
+     "ro": "Dacă vă cer să opriți, opriți imediat."
+    },
+    {
+     "ru": "Не возобновим, пока судно не выровняется.",
+     "ua": "Не відновимо, поки судно не вирівняється.",
+     "pl": "Nie wznowimy, dopóki statek nie stanie prosto.",
+     "ro": "Nu reluăm decât dacă nava e dreaptă."
+    },
+    {
+     "ru": "Напряжения в пределах, пока вы держите три тысячи тонн в час.",
+     "ua": "Напруження в межах, поки ви тримаєте три тисячі тонн на годину.",
+     "pl": "Naprężenia są w granicach, dopóki trzymacie trzy tysiące ton na godzinę.",
+     "ro": "Tensiunile rămân în limite cât timp păstrați trei mii de tone pe oră."
+    },
+    {
+     "ru": "Держите человека у люка на случай дождя.",
+     "ua": "Тримайте людину біля люка на випадок дощу.",
+     "pl": "Trzymajcie człowieka przy luku na wypadek deszczu.",
+     "ro": "Țineți un om la capac în caz că plouă."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Cargo figures: tonnes an hour, drafts, trim and list",
+     "ru": "Грузовые цифры: тонны в час, осадки, дифферент и крен",
+     "ua": "Вантажні цифри: тонни на годину, осадки, диферент і крен",
+     "pl": "Liczby ładunkowe: tony na godzinę, zanurzenia, przegłębienie, przechył",
+     "ro": "Cifre de marfă: tone pe oră, pescaje, asietă și bandă"
+    },
+    "body": {
+     "en": "• rates: three thousand tonnes **an hour** (or **per hour**) — not \"in hour\"\n• drafts: twelve **point** eight metres; forward, aft, midships, port, starboard\n• trim: thirty centimetres **by the stern** / **by the head**; **even keel** = no trim\n• list: a list **of** one degree **to** port; the ship is **upright** = no list\n• quantities: sixty-two thousand tonnes — **thousand** and **hundred** take no -s after a number\n\nSay the figure, then the unit, then the direction: \"one degree — to port\", \"thirty centimetres — by the stern\".",
+     "ru": "• темп: three thousand tonnes **an hour** (или **per hour**) — три тысячи тонн в час, не «in hour»\n• осадки: twelve **point** eight metres — двенадцать и восемь десятых метра; forward, aft, midships, port, starboard — нос, корма, мидель, левый, правый борт\n• дифферент: thirty centimetres **by the stern** / **by the head** — на корму / на нос; **even keel** — на ровном киле\n• крен: a list **of** one degree **to** port — крен один градус на левый борт; the ship is **upright** — крена нет\n• количество: sixty-two thousand tonnes — **thousand** и **hundred** после числа без -s\n\nГоворите число, потом единицу, потом направление: «one degree — to port», «thirty centimetres — by the stern».",
+     "ua": "• темп: three thousand tonnes **an hour** (або **per hour**) — три тисячі тонн на годину, не «in hour»\n• осадки: twelve **point** eight metres — дванадцять і вісім десятих метра; forward, aft, midships, port, starboard — ніс, корма, мідель, лівий, правий борт\n• диферент: thirty centimetres **by the stern** / **by the head** — на корму / на ніс; **even keel** — на рівному кілі\n• крен: a list **of** one degree **to** port — крен один градус на лівий борт; the ship is **upright** — крену немає\n• кількість: sixty-two thousand tonnes — **thousand** і **hundred** після числа без -s\n\nКажіть число, потім одиницю, потім напрямок: «one degree — to port», «thirty centimetres — by the stern».",
+     "pl": "• tempo: three thousand tonnes **an hour** (lub **per hour**) — trzy tysiące ton na godzinę, nie „in hour”\n• zanurzenia: twelve **point** eight metres — dwanaście i osiem dziesiątych metra; forward, aft, midships, port, starboard — dziób, rufa, śródokręcie, lewa, prawa burta\n• przegłębienie: thirty centimetres **by the stern** / **by the head** — na rufę / na dziób; **even keel** — równa stępka\n• przechył: a list **of** one degree **to** port — przechył jednego stopnia na lewą burtę; the ship is **upright** — bez przechyłu\n• ilości: sixty-two thousand tonnes — **thousand** i **hundred** po liczbie bez -s\n\nMów liczbę, potem jednostkę, potem kierunek: „one degree — to port”, „thirty centimetres — by the stern”.",
+     "ro": "• rate: three thousand tonnes **an hour** (sau **per hour**) — trei mii de tone pe oră, nu „in hour”\n• pescaje: twelve **point** eight metres — doisprezece virgulă opt metri; forward, aft, midships, port, starboard — prova, pupa, mijloc, babord, tribord\n• asietă: thirty centimetres **by the stern** / **by the head** — pupa / prova; **even keel** — chilă dreaptă\n• bandă: a list **of** one degree **to** port — o bandă de un grad la babord; the ship is **upright** — nava e dreaptă\n• cantități: sixty-two thousand tonnes — **thousand** și **hundred** după un număr fără -s\n\nSpune cifra, apoi unitatea, apoi direcția: „one degree — to port”, „thirty centimetres — by the stern”."
+    },
+    "examples": [
+     "Three thousand tonnes an hour.",
+     "The final draft is twelve point eight metres, even keel.",
+     "Trim thirty centimetres by the stern.",
+     "We have a list of one degree to port.",
+     "Sixty-two thousand tonnes of iron ore."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Три тысячи тонн в час.",
+      "ua": "Три тисячі тонн на годину.",
+      "pl": "Trzy tysiące ton na godzinę.",
+      "ro": "Trei mii de tone pe oră."
+     },
+     {
+      "ru": "Конечная осадка двенадцать и восемь десятых метра, на ровном киле.",
+      "ua": "Кінцева осадка дванадцять і вісім десятих метра, на рівному кілі.",
+      "pl": "Końcowe zanurzenie dwanaście i osiem dziesiątych metra, na równej stępce.",
+      "ro": "Pescajul final e doisprezece virgulă opt metri, chilă dreaptă."
+     },
+     {
+      "ru": "Дифферент тридцать сантиметров на корму.",
+      "ua": "Диферент тридцять сантиметрів на корму.",
+      "pl": "Przegłębienie trzydzieści centymetrów na rufę.",
+      "ro": "Asietă treizeci de centimetri pupa."
+     },
+     {
+      "ru": "У нас крен один градус на левый борт.",
+      "ua": "У нас крен один градус на лівий борт.",
+      "pl": "Mamy przechył jednego stopnia na lewą burtę.",
+      "ro": "Avem o bandă de un grad la babord."
+     },
+     {
+      "ru": "Шестьдесят две тысячи тонн железной руды.",
+      "ua": "Шістдесят дві тисячі тонн залізної руди.",
+      "pl": "Sześćdziesiąt dwa tysiące ton rudy żelaza.",
+      "ro": "Șaizeci și două de mii de tone de minereu de fier."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "berth",
+    "options": [
+     "berth",
+     "birth",
+     "booth",
+     "bath"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Berth — a place at the quay; birth — being born.",
+     "ru": "Berth — причал; birth — рождение.",
+     "ua": "Berth — причал; birth — народження.",
+     "pl": "Berth — nabrzeże; birth — narodziny.",
+     "ro": "Berth — dană; birth — naștere."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "ballast",
+    "options": [
+     "ballast",
+     "palace",
+     "balance",
+     "ballot"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Three thousand tonnes an hour.",
+    "options": [
+     "300 t/h",
+     "3,000 t/day",
+     "3,000 t/h",
+     "13,000 t/h"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Forward twelve point six, aft twelve point nine.",
+    "options": [
+     "F 12.06 / A 12.09",
+     "F 12.6 / A 12.9",
+     "F 20.6 / A 20.9",
+     "F 12.9 / A 12.6"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "loading plan",
+      "tr": {
+       "en": "the agreed order of loading: which hold, how much, when",
+       "ru": "грузовой план (план погрузки)",
+       "ua": "вантажний план (план навантаження)",
+       "pl": "plan załadunku",
+       "ro": "planul de încărcare"
+      }
+     },
+     {
+      "en": "loading rate",
+      "tr": {
+       "en": "how many tonnes the terminal loads per hour",
+       "ru": "интенсивность (норма) погрузки",
+       "ua": "інтенсивність навантаження",
+       "pl": "wydajność załadunku",
+       "ro": "rata de încărcare"
+      }
+     },
+     {
+      "en": "pour",
+      "tr": {
+       "en": "one portion of cargo loaded into a hold in the sequence",
+       "ru": "порция (отсыпка) груза",
+       "ua": "порція (відсипка) вантажу",
+       "pl": "porcja ładunku",
+       "ro": "tranșă (porție) de marfă"
+      }
+     },
+     {
+      "en": "draft",
+      "tr": {
+       "en": "how deep the ship is in the water (also spelt draught)",
+       "ru": "осадка",
+       "ua": "осадка",
+       "pl": "zanurzenie",
+       "ro": "pescaj"
+      }
+     },
+     {
+      "en": "trim",
+      "tr": {
+       "en": "the difference between the draft aft and forward",
+       "ru": "дифферент",
+       "ua": "диферент",
+       "pl": "przegłębienie",
+       "ro": "asietă"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "list",
+      "tr": {
+       "en": "when the ship leans to one side",
+       "ru": "крен",
+       "ua": "крен",
+       "pl": "przechył",
+       "ro": "înclinare transversală (bandă)"
+      }
+     },
+     {
+      "en": "shear force",
+      "tr": {
+       "en": "the force that tries to cut the hull across",
+       "ru": "перерезывающая сила",
+       "ua": "перерізувальна сила",
+       "pl": "siła tnąca",
+       "ro": "forță tăietoare"
+      }
+     },
+     {
+      "en": "air draft",
+      "tr": {
+       "en": "the height of the ship above the water",
+       "ru": "надводный габарит",
+       "ua": "надводний габарит",
+       "pl": "wysokość nad wodą (air draft)",
+       "ro": "pescaj aerian"
+      }
+     },
+     {
+      "en": "stevedore",
+      "tr": {
+       "en": "a dock worker who loads and unloads ships",
+       "ru": "стивидор, докер",
+       "ua": "стивідор, докер",
+       "pl": "sztauer, doker",
+       "ro": "docher (stivuitor)"
+      }
+     },
+     {
+      "en": "berth",
+      "tr": {
+       "en": "the place at a quay where a ship lies",
+       "ru": "причал",
+       "ua": "причал",
+       "pl": "nabrzeże (stanowisko)",
+       "ro": "dană"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "resume",
+    "answer": "resume"
+   },
+   {
+    "type": "type",
+    "say": "Stop loading hold four.",
+    "answer": "stop loading hold four",
+    "alts": [
+     "stop loading hold 4"
+    ]
+   },
+   {
+    "type": "type",
+    "say": "The ship is upright.",
+    "answer": "the ship is upright"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask the terminal to stop loading hold four",
+     "ru": "Попросите терминал остановить погрузку в четвёртый трюм",
+     "ua": "Попросіть термінал зупинити навантаження в четвертий трюм",
+     "pl": "Poproś terminal o zatrzymanie załadunku ładowni czwartej",
+     "ro": "Cereți terminalului să oprească încărcarea la magazia patru"
+    },
+    "options": [
+     "Hold four, finish soon OK?",
+     "Stop loading hold four. Stop loading hold four.",
+     "Please loading stop in four hold later.",
+     "Maybe you can stop a little, please?"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Short, with the hold number, said twice.",
+     "ru": "Коротко, с номером трюма, дважды.",
+     "ua": "Коротко, з номером трюму, двічі.",
+     "pl": "Krótko, z numerem ładowni, dwa razy.",
+     "ro": "Scurt, cu numărul magaziei, de două ori."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report a list",
+     "ru": "Доложите о крене",
+     "ua": "Доповідайте про крен",
+     "pl": "Zamelduj przechył",
+     "ro": "Raportați o bandă"
+    },
+    "options": [
+     "The ship is one degree port list have.",
+     "We have a list of one degree to port.",
+     "Ship falling to port side little.",
+     "We are lean left one."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "a list of + figure + to + side.",
+     "ru": "a list of + число + to + борт.",
+     "ua": "a list of + число + to + борт.",
+     "pl": "a list of + liczba + to + burta.",
+     "ro": "a list of + cifră + to + bord."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Agree the rate with a condition",
+     "ru": "Согласуйте темп с условием",
+     "ua": "Погодьте темп з умовою",
+     "pl": "Uzgodnij tempo z warunkiem",
+     "ro": "Conveniți rata cu o condiție"
+    },
+    "options": [
+     "The rate higher if, ballast won't.",
+     "If the rate will go higher, the ballast doesn't keep up.",
+     "When rate higher, ballast no.",
+     "If the rate goes higher, the ballast won't keep up."
+    ],
+    "correct": 3,
+    "why": {
+     "en": "if + present, will in the result.",
+     "ru": "if + настоящее, will в результате.",
+     "ua": "if + теперішній, will у результаті.",
+     "pl": "if + teraźniejszy, will w skutku.",
+     "ro": "if + prezent, will în rezultat."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Please keep to three thousand tonnes ___ hour.",
+    "options": [
+     "for",
+     "in",
+     "the",
+     "an"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "tonnes an hour (or per hour).",
+     "ru": "tonnes an hour (или per hour).",
+     "ua": "tonnes an hour (або per hour).",
+     "pl": "tonnes an hour (lub per hour).",
+     "ro": "tonnes an hour (sau per hour)."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Trim thirty centimetres by the ___.",
+    "options": [
+     "stern",
+     "end",
+     "back",
+     "aft side"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "by the stern / by the head.",
+     "ru": "by the stern / by the head.",
+     "ua": "by the stern / by the head.",
+     "pl": "by the stern / by the head.",
+     "ro": "by the stern / by the head."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "We won't resume ___ the ship is upright.",
+    "options": [
+     "because",
+     "unless",
+     "if",
+     "as"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "unless = if not.",
+     "ru": "unless — если не.",
+     "ua": "unless — якщо не.",
+     "pl": "unless — jeśli nie.",
+     "ro": "unless — dacă nu."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "If I ___ you to stop, please stop at once.",
+    "options": [
+     "ask",
+     "asking",
+     "asked",
+     "will ask"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Present after if, even about the future.",
+     "ru": "После if — настоящее, даже о будущем.",
+     "ua": "Після if — теперішній, навіть про майбутнє.",
+     "pl": "Po if — teraźniejszy, nawet o przyszłości.",
+     "ro": "După if — prezent, chiar despre viitor."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The moisture content must be ___ the TML.",
+    "options": [
+     "below",
+     "twice",
+     "above",
+     "equal to"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Above the TML, a cargo may liquefy.",
+     "ru": "Выше TML груз может разжижиться.",
+     "ua": "Вище TML вантаж може розрідитися.",
+     "pl": "Powyżej TML ładunek może się upłynnić.",
+     "ro": "Peste TML marfa se poate lichefia."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the loading plan",
+     "let's",
+     "go through"
+    ],
+    "answer": "let's go through the loading plan",
+    "hint": {
+     "en": "Let's go through the loading plan.",
+     "ru": "Давайте пройдём по грузовому плану.",
+     "ua": "Давайте пройдемося вантажним планом.",
+     "pl": "Przejdźmy przez plan załadunku.",
+     "ro": "Hai să parcurgem planul de încărcare."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "loading",
+     "you may",
+     "resume"
+    ],
+    "answer": "you may resume loading",
+    "hint": {
+     "en": "You may resume loading.",
+     "ru": "Можете возобновить погрузку.",
+     "ua": "Можете відновити навантаження.",
+     "pl": "Możecie wznowić załadunek.",
+     "ro": "Puteți relua încărcarea."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "a damage report",
+     "we'll",
+     "write"
+    ],
+    "answer": "we'll write a damage report",
+    "hint": {
+     "en": "We'll write a damage report.",
+     "ru": "Составим акт о повреждении.",
+     "ua": "Складемо акт про пошкодження.",
+     "pl": "Spiszemy protokół szkody.",
+     "ro": "Scriem un raport de avarie."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "On a bulk carrier, the loading plan is agreed between:",
+    "options": [
+     "the Master and the terminal representative",
+     "the pilot and the tug",
+     "the cook and the agent",
+     "the stevedores only"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "SOLAS chapter VI.",
+     "ru": "Глава VI СОЛАС.",
+     "ua": "Розділ VI СОЛАС.",
+     "pl": "Rozdział VI SOLAS.",
+     "ro": "Capitolul VI SOLAS."
+    }
+   },
+   {
+    "q": "The ship/shore safety checklist for bulk carriers comes from:",
+    "options": [
+     "the LSA Code",
+     "the ISPS Code",
+     "the BLU Code",
+     "MARPOL Annex V"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "The IMO Code for the Safe Loading and Unloading of Bulk Carriers.",
+     "ru": "Кодекс ИМО по безопасной погрузке и выгрузке навалочных судов.",
+     "ua": "Кодекс ІМО з безпечного навантаження й вивантаження навалювальних суден.",
+     "pl": "Kodeks IMO o bezpiecznym załadunku i wyładunku masowców.",
+     "ro": "Codul IMO pentru încărcarea și descărcarea sigură a vrachierelor."
+    }
+   },
+   {
+    "q": "Hull stresses must stay within limits:",
+    "options": [
+     "only at completion",
+     "at every stage of loading",
+     "only at sea",
+     "only in ballast"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A wrong intermediate stage can damage the hull.",
+     "ru": "Неверный промежуточный этап может повредить корпус.",
+     "ua": "Неправильний проміжний етап може пошкодити корпус.",
+     "pl": "Zły etap pośredni może uszkodzić kadłub.",
+     "ro": "O etapă intermediară greșită poate avaria corpul."
+    }
+   },
+   {
+    "q": "If the ballast pumps cannot keep pace with loading, the terminal should:",
+    "options": [
+     "ignore it",
+     "load faster",
+     "move to the next berth",
+     "slow down or stop"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Loading must not run ahead of deballasting.",
+     "ru": "Погрузка не должна обгонять дебалластировку.",
+     "ua": "Навантаження не має випереджати дебаластування.",
+     "pl": "Załadunek nie może wyprzedzać odbalastowania.",
+     "ro": "Încărcarea nu trebuie să depășească debalastarea."
+    }
+   },
+   {
+    "q": "Which bulk carriers must carry a loading instrument (SOLAS XII)?",
+    "options": [
+     "all ships over 50 m",
+     "150 m in length and over",
+     "only ships built before 1990",
+     "only tankers"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "SOLAS chapter XII.",
+     "ru": "Глава XII СОЛАС.",
+     "ua": "Розділ XII СОЛАС.",
+     "pl": "Rozdział XII SOLAS.",
+     "ro": "Capitolul XII SOLAS."
+    }
+   },
+   {
+    "q": "Trim is:",
+    "options": [
+     "the difference between the draft aft and forward",
+     "a lean to one side",
+     "the height above water",
+     "the cargo weight"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A lean to one side is a list.",
+     "ru": "Наклон на борт — это крен.",
+     "ua": "Нахил на борт — це крен.",
+     "pl": "Pochylenie na burtę to przechył.",
+     "ro": "Înclinarea pe un bord e banda."
+    }
+   },
+   {
+    "q": "Air draft is:",
+    "options": [
+     "the draft in fresh water",
+     "the trim",
+     "the height of the ship above the water",
+     "the depth below the keel"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "It matters under loaders and bridges.",
+     "ru": "Важен под погрузчиками и мостами.",
+     "ua": "Важливий під навантажувачами й мостами.",
+     "pl": "Ważna pod ładowarkami i mostami.",
+     "ro": "Contează sub încărcătoare și poduri."
+    }
+   },
+   {
+    "q": "A draft survey gives:",
+    "options": [
+     "the air draft",
+     "the moisture content",
+     "the weight of cargo from the drafts before and after loading",
+     "the hull stresses"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Corrected for water density, ballast, fuel and fresh water.",
+     "ru": "С поправками на плотность воды, балласт, топливо и воду.",
+     "ua": "З поправками на густину води, баласт, паливо й воду.",
+     "pl": "Z poprawkami na gęstość wody, balast, paliwo i wodę.",
+     "ro": "Cu corecții pentru densitatea apei, balast, combustibil și apă."
+    }
+   },
+   {
+    "q": "Under the IMSBC Code, for a cargo that may liquefy, the moisture content must be:",
+    "options": [
+     "above the TML",
+     "not measured",
+     "below the TML",
+     "exactly the TML"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "TML — the transportable moisture limit.",
+     "ru": "TML — предельная влажность для транспортировки.",
+     "ua": "TML — гранична вологість для транспортування.",
+     "pl": "TML — graniczna wilgotność transportowa.",
+     "ro": "TML — limita de umiditate transportabilă."
+    }
+   },
+   {
+    "q": "If the cargo is clearly too wet, the Master:",
+    "options": [
+     "may refuse it",
+     "must sail at once",
+     "must add water",
+     "must load it anyway"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Liquefaction can capsize a ship.",
+     "ru": "Разжижение может опрокинуть судно.",
+     "ua": "Розрідження може перекинути судно.",
+     "pl": "Upłynnienie może wywrócić statek.",
+     "ro": "Lichefierea poate răsturna nava."
+    }
+   },
+   {
+    "q": "Damage caused by stevedores is:",
+    "options": [
+     "repaired by the ship without a record",
+     "reported next voyage",
+     "forgotten",
+     "recorded at once in a damage report with photos, signed by the terminal"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Later nobody remembers — or agrees.",
+     "ru": "Потом никто не вспомнит — и не согласится.",
+     "ua": "Потім ніхто не згадає — і не погодиться.",
+     "pl": "Później nikt nie pamięta — ani się nie zgodzi.",
+     "ro": "Mai târziu nu-și amintește nimeni — și nu acceptă."
+    }
+   },
+   {
+    "q": "As the ship goes down during loading, the crew must:",
+    "options": [
+     "slack all lines fully",
+     "remove the gangway",
+     "tend the mooring lines and adjust the gangway",
+     "stop the ballast pumps"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Lines and gangway change as the draft changes.",
+     "ru": "Швартовы и трап меняются вместе с осадкой.",
+     "ua": "Швартови й трап змінюються разом з осадкою.",
+     "pl": "Cumy i trap zmieniają się wraz z zanurzeniem.",
+     "ro": "Parâmele și pasarela se schimbă odată cu pescajul."
+    }
+   },
+   {
+    "q": "Times of stops and resumptions are written in the log because:",
+    "options": [
+     "they form the statement of facts that decides who pays for waiting time",
+     "they are not important",
+     "the pilot needs them",
+     "the cook asks for them"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Time in port is money for someone.",
+     "ru": "Время в порту — чьи-то деньги.",
+     "ua": "Час у порту — чиїсь гроші.",
+     "pl": "Czas w porcie to czyjeś pieniądze.",
+     "ro": "Timpul în port înseamnă bani pentru cineva."
+    }
+   },
+   {
+    "q": "\"We won't resume ___ the ship is upright.\"",
+    "options": [
+     "if",
+     "unless",
+     "so",
+     "although"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "unless = if not.",
+     "ru": "unless — если не.",
+     "ua": "unless — якщо не.",
+     "pl": "unless — jeśli nie.",
+     "ro": "unless — dacă nu."
+    }
+   },
+   {
+    "q": "\"We have a list ___ one degree ___ port.\"",
+    "options": [
+     "in / at",
+     "by / on",
+     "with / for",
+     "of / to"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "a list of one degree to port.",
+     "ru": "a list of one degree to port.",
+     "ua": "a list of one degree to port.",
+     "pl": "a list of one degree to port.",
+     "ro": "a list of one degree to port."
+    }
+   }
+  ]
+ }
+}
