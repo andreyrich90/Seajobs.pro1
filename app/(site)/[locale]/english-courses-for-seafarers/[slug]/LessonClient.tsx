@@ -13,6 +13,7 @@ import type { Lang } from "@/lib/langs";
 import type { CourseCopy } from "@/lib/courseCopy";
 import type { ChoiceView, DialogueView, ExerciseView, LessonView, RuleView, WordView } from "@/lib/course";
 import { trackLine } from "@/lib/coursePlan";
+import { saveCourseDone, saveCourseLast } from "@/lib/courseProgress";
 
 // One lesson of the maritime English course, in up to seven steps: words,
 // phrases, theory, listening, grammar, practice, test (phrases and theory only
@@ -496,6 +497,7 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
   // Count the run (anonymous or not) once per visit.
   useEffect(() => {
     let gone = false;
+    saveCourseLast(lesson.slug);
     (async () => {
       const headers: Record<string, string> = { "Content-Type": "application/json" };
       try {
@@ -540,7 +542,9 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
     if (lesson.test.some((_, i) => tAns[i] === undefined)) { setWarn(true); return; }
     setWarn(false);
     setChecked(true);
-    beacon("finish", { score: lesson.test.reduce((n, q, i) => n + (tAns[i] === q.correct ? 1 : 0), 0), total: lesson.test.length });
+    const got = lesson.test.reduce((n, q, i) => n + (tAns[i] === q.correct ? 1 : 0), 0);
+    beacon("finish", { score: got, total: lesson.test.length });
+    saveCourseDone(lesson.slug, Math.round((got / Math.max(1, lesson.test.length)) * 100));
   }
 
   function again() {

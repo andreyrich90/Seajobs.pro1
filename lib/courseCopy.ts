@@ -77,6 +77,8 @@ export type CourseCopy = {
   trHide: string;
   lesson: string;
   paid: string;
+  /** "Continue" card for a returning reader ({n} done of {m}). */
+  cont: { title: string; done: string; btn: string };
   loading: string;
   lockTitle: string;
   lockBody: string;
@@ -163,6 +165,7 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     trHide: "Hide translation",
     lesson: 'Lesson',
     paid: 'with the subscription',
+    cont: { title: "Continue the course", done: "Tests done in this browser: {n} of {m}", btn: "Continue" },
     loading: 'Loading the lesson…',
     lockTitle: 'This lesson comes with the subscription',
     lockBody: "Every lesson of the course after the first one opens with the SeaJobs.pro subscription — together with crewing agencies' contacts and the full Marlins and CES tests.",
@@ -247,6 +250,7 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     trHide: "Скрыть перевод",
     lesson: 'Урок',
     paid: 'по подписке',
+    cont: { title: "Продолжить курс", done: "Тестов пройдено в этом браузере: {n} из {m}", btn: "Продолжить" },
     loading: 'Загружаем урок…',
     lockTitle: 'Этот урок входит в подписку',
     lockBody: 'Все уроки курса, кроме первого, открываются с подпиской SeaJobs.pro — вместе с контактами крюингов и полными тестами Marlins и CES.',
@@ -331,6 +335,7 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     trHide: "Сховати переклад",
     lesson: 'Урок',
     paid: 'за підпискою',
+    cont: { title: "Продовжити курс", done: "Тестів пройдено в цьому браузері: {n} з {m}", btn: "Продовжити" },
     loading: 'Завантажуємо урок…',
     lockTitle: 'Цей урок входить у підписку',
     lockBody: 'Усі уроки курсу, крім першого, відкриваються з підпискою SeaJobs.pro — разом із контактами крюїнгів і повними тестами Marlins і CES.',
@@ -415,6 +420,7 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     trHide: "Ukryj tłumaczenie",
     lesson: 'Lekcja',
     paid: 'w subskrypcji',
+    cont: { title: "Kontynuuj kurs", done: "Testy zaliczone w tej przeglądarce: {n} z {m}", btn: "Kontynuuj" },
     loading: 'Wczytujemy lekcję…',
     lockTitle: 'Ta lekcja jest w subskrypcji',
     lockBody: 'Wszystkie lekcje kursu oprócz pierwszej otwiera subskrypcja SeaJobs.pro — razem z kontaktami agencji crewingowych i pełnymi testami Marlins i CES.',
@@ -499,6 +505,7 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     trHide: "Ascunde traducerea",
     lesson: 'Lecția',
     paid: 'cu abonament',
+    cont: { title: "Continuă cursul", done: "Teste făcute în acest browser: {n} din {m}", btn: "Continuă" },
     loading: 'Se încarcă lecția…',
     lockTitle: 'Această lecție face parte din abonament',
     lockBody: 'Toate lecțiile cursului, în afară de prima, se deschid cu abonamentul SeaJobs.pro — împreună cu contactele agențiilor de crewing și testele complete Marlins și CES.',
