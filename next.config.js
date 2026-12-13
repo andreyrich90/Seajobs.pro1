@@ -17,6 +17,11 @@ const nextConfig = {
     return [
       { source: "/uk", destination: "/ua", permanent: true },
       { source: "/uk/:path*", destination: "/ua/:path*", permanent: true },
+      // The English course moved from /english-course (14 December 2026).
+      { source: "/english-course", destination: "/english-courses-for-seafarers", permanent: true },
+      { source: "/english-course/:slug", destination: "/english-courses-for-seafarers/:slug", permanent: true },
+      { source: "/:lang(ru|ua|pl|ro)/english-course", destination: "/:lang/english-courses-for-seafarers", permanent: true },
+      { source: "/:lang(ru|ua|pl|ro)/english-course/:slug", destination: "/:lang/english-courses-for-seafarers/:slug", permanent: true },
     ];
   },
 };

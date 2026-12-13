@@ -1,7 +1,7 @@
 import type { Lang } from "@/lib/langs";
 import type { ClipLine } from "@/lib/elevenlabs";
 
-// The maritime English course (/english-course). A lesson is a course_lessons
+// The maritime English course (/english-courses-for-seafarers). A lesson is a course_lessons
 // row whose `content` is LessonContent: English for everything the seafarer
 // practises, the reader's language for meanings, the rule and explanations.
 // The page picks one language on the server (localizeLesson) so a lesson

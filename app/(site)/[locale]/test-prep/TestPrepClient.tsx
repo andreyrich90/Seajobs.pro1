@@ -74,13 +74,13 @@ function ClipPlayer({ audio, done, c }: { audio: string; done: boolean; c: TestP
     </div>
   );
 }
-/** The card that leads to the maritime English course (/english-course). */
+/** The card that leads to the maritime English course (/english-courses-for-seafarers). */
 const COURSE_CARD: Record<string, { t: string; d: string }> = {
-  en: { t: "Maritime English course — free trial lesson", d: "Words with sound, listening with real accents, the grammar Marlins checks." },
-  ru: { t: "Курс морского английского — бесплатный пробный урок", d: "Слова со звуком, аудирование с реальными акцентами, грамматика из Marlins." },
-  ua: { t: "Курс морської англійської — безкоштовний пробний урок", d: "Слова зі звуком, аудіювання з реальними акцентами, граматика з Marlins." },
-  pl: { t: "Kurs angielskiego morskiego — darmowa lekcja próbna", d: "Słowa z dźwiękiem, słuchanie z prawdziwymi akcentami, gramatyka z Marlins." },
-  ro: { t: "Curs de engleză maritimă — lecție de probă gratuită", d: "Cuvinte cu sunet, ascultare cu accente reale, gramatica din Marlins." },
+  en: { t: "English courses for seafarers — free trial lesson", d: "Words with sound, listening with real accents, the grammar Marlins checks." },
+  ru: { t: "Курсы английского для моряков — бесплатный пробный урок", d: "Слова со звуком, аудирование с реальными акцентами, грамматика из Marlins." },
+  ua: { t: "Курси англійської для моряків — безкоштовний пробний урок", d: "Слова зі звуком, аудіювання з реальними акцентами, граматика з Marlins." },
+  pl: { t: "Kursy angielskiego dla marynarzy — darmowa lekcja próbna", d: "Słowa z dźwiękiem, słuchanie z prawdziwymi akcentami, gramatyka z Marlins." },
+  ro: { t: "Cursuri de engleză pentru marinari — lecție de probă gratuită", d: "Cuvinte cu sunet, ascultare cu accente reale, gramatica din Marlins." },
 };
 
 /** Share a signed practice result (/test-prep/r/<token>): the phone's share sheet, or links. */
@@ -431,7 +431,7 @@ export default function TestPrepClient({
 
             {/* the maritime English course's trial lesson (lib/course.ts) */}
             <Link
-              href="/english-course?from=test-prep"
+              href="/english-courses-for-seafarers?from=test-prep"
               className="mt-8 flex items-center gap-3 rounded-2xl border border-brass/30 bg-brass/5 p-4 hover:border-brass/60"
             >
               <Headphones size={22} className="shrink-0 text-brassInk" />

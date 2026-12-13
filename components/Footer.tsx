@@ -58,12 +58,12 @@ export default function Footer() {
   } as Record<string, string>)[lang] ?? "Marlins & CES practice";
 
   const courseLabel = ({
-    en: "Maritime English course",
-    ru: "Курс морского английского",
-    ua: "Курс морської англійської",
-    pl: "Kurs angielskiego morskiego",
-    ro: "Curs de engleză maritimă",
-  } as Record<string, string>)[lang] ?? "Maritime English course";
+    en: "English courses for seafarers",
+    ru: "Курсы английского для моряков",
+    ua: "Курси англійської для моряків",
+    pl: "Kursy angielskiego dla marynarzy",
+    ro: "Cursuri de engleză pentru marinari",
+  } as Record<string, string>)[lang] ?? "English courses for seafarers";
 
   const PLATFORM = [
     { label: t.footer_vacancies, href: "/jobs" },
@@ -74,7 +74,7 @@ export default function Footer() {
     { label: howToApplyLabel, href: "/how-to-apply" },
     { label: t.nav_cv_builder, href: "/maritime-cv" },
     { label: testPrepLabel, href: "/test-prep" },
-    { label: courseLabel, href: "/english-course" },
+    { label: courseLabel, href: "/english-courses-for-seafarers" },
   ];
 
   const contactLabel = ({ en: "Contact", ru: "Контакты", ua: "Контакти", pl: "Kontakt", ro: "Contact" } as Record<string, string>)[lang] ?? "Contact";

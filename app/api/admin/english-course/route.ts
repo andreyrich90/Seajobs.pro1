@@ -41,7 +41,7 @@ async function adminDb(req: Request): Promise<Db | NextResponse> {
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 function purge(slug: string) {
-  for (const p of [`/english-course/${slug}`, "/english-course"]) {
+  for (const p of [`/english-courses-for-seafarers/${slug}`, "/english-courses-for-seafarers"]) {
     revalidatePath(p);
     for (const l of routing.locales) revalidatePath(`/${l}${p}`);
   }

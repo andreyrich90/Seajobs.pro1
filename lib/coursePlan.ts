@@ -5,7 +5,7 @@ import type { L5 } from "@/lib/course";
 // December 2026): lessons for everyone (joining, the crewing call, numbers,
 // safety), deck and engine — each for ratings, officers or both — and the
 // galley. A lesson row carries track + audience (course_lessons); the plan
-// lists every lesson by slug, live or still to be written, so /english-course
+// lists every lesson by slug, live or still to be written, so /english-courses-for-seafarers
 // shows the whole course with "in preparation" where a slug has no live row.
 
 export type Track = "common" | "deck" | "engine" | "galley";
