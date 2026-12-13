@@ -1,7 +1,7 @@
 import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { BookOpen, Headphones, ListChecks, PlayCircle, Volume2, Lock, Clock, Languages } from "lucide-react";
+import { BookOpen, Headphones, ListChecks, PlayCircle, Volume2, Lock, Clock, Languages, ChevronDown } from "lucide-react";
 import { routing } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
 import Header from "@/components/Header";
@@ -12,6 +12,7 @@ import { COURSE_COPY } from "@/lib/courseCopy";
 import { pick } from "@/lib/course";
 import { COURSE_PLAN, TRACKS, audienceLabel, groupRanks, planTitle, trackLabel } from "@/lib/coursePlan";
 import { liveLessons } from "@/lib/courseData";
+import { courseFaq } from "@/lib/courseFaq";
 
 // /english-courses-for-seafarers — the maritime English course: what a lesson holds, the
 // free trial lesson, and the plan (modules without a live lesson read "in
@@ -60,10 +61,18 @@ export default async function EnglishCoursePage({ params }: { params: Promise<{ 
     url: canonicalUrl("/english-courses-for-seafarers", locale),
     provider: { "@type": "Organization", name: "SeaJobs.pro", sameAs: "https://seajobs.pro" },
   };
+  // The FAQ in the reader's language; the same strings are shown and marked up.
+  const faq = courseFaq(lang, lessons.length);
+  const faqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.items.map((i) => ({ "@type": "Question", name: i.q, acceptedAnswer: { "@type": "Answer", text: i.a } })),
+  };
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <div className="flex min-h-screen flex-col">
         <Header />
         <main className="mx-auto w-full max-w-4xl flex-1 px-4 py-10 sm:px-5">
@@ -169,6 +178,21 @@ export default async function EnglishCoursePage({ params }: { params: Promise<{ 
               );
             })}
           </div>
+
+          <section className="mt-12">
+            <h2 className="font-display text-2xl font-bold text-white">{faq.title}</h2>
+            <div className="mt-4 space-y-2">
+              {faq.items.map((i) => (
+                <details key={i.q} className="group rounded-2xl border border-white/10 bg-card/60 p-4">
+                  <summary className="flex cursor-pointer list-none items-start justify-between gap-3 font-semibold text-white">
+                    <span>{i.q}</span>
+                    <ChevronDown size={18} className="mt-0.5 shrink-0 text-brassInk transition-transform group-open:rotate-180" />
+                  </summary>
+                  <p className="mt-2 text-sm leading-relaxed text-mist">{i.a}</p>
+                </details>
+              ))}
+            </div>
+          </section>
 
           <p className="mt-8 text-xs text-mist">{c.note}</p>
         </main>
