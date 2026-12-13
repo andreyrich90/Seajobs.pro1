@@ -41,13 +41,15 @@ function formatDate(d: string, lang: string) {
   );
 }
 
-export default function ArticleClient({ id, initialArticle }: { id: string; initialArticle?: Article | null }) {
+export default function ArticleClient({ id, uuid: dbId, initialArticle }: { id: string; uuid?: string | null; initialArticle?: Article | null }) {
   const { lang } = useLang();
   const [article, setArticle] = useState<Article | null>(initialArticle ?? null);
   const [others, setOthers] = useState<Article[]>([]);
   const [loading, setLoading] = useState(!initialArticle);
 
-  const uuid = extractId(id); // db article when present; else static slug
+  // The DB article's uuid comes from the server (the URL is the title's slug
+  // alone); an old "<slug>-<uuid>" id still carries it. Static news have none.
+  const uuid = dbId ?? extractId(id);
   // Stable key for comments (independent of the cosmetic slug in the URL).
   const commentKey = uuid ? `db-${uuid}` : id;
 

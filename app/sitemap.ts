@@ -13,6 +13,7 @@ import { COUNTRY_LANDING_SLUGS } from "@/lib/countryLandings";
 import { FLEET_IDS } from "@/lib/cvFleets";
 import { liveCombos } from "@/lib/rankVesselLandings";
 import { guideAlternates, guideLocales, guideUrl } from "@/lib/guideUrls";
+import { newsSlug } from "@/lib/articleSlug";
 
 const BASE = "https://seajobs.pro";
 
@@ -226,7 +227,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const dbNewsRoutes: MetadataRoute.Sitemap = (dbNews ?? [])
       .filter((n) => n.category !== "guide" && n.category !== "handbook")
       .flatMap((n) =>
-        localizedEntries(`/news/${slugId(locTitle(n.title), n.id)}`, {
+        localizedEntries(`/news/${newsSlug(n)}`, {
           lastModified: new Date(n.published_at ?? n.created_at),
           changeFrequency: "monthly",
           priority: 0.6,

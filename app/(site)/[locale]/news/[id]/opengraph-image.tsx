@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { createClient } from "@supabase/supabase-js";
 import { NEWS } from "@/lib/data";
-import { extractId } from "@/lib/slug";
+import { articleIdFromParam } from "@/lib/articleLookup";
 
 export const alt = "Maritime news on SeaJobs.pro";
 export const size = { width: 1200, height: 630 };
@@ -76,8 +76,13 @@ type Resolved = { title: string; tag: string; date: string; coverUrl: string | n
 
 async function resolve(id: string, locale: string): Promise<Resolved> {
   const fallback: Resolved = { title: "Maritime News", tag: "News", date: "", coverUrl: null, gradient: "linear-gradient(135deg,#0c4a6e,#155e75)" };
-  const uuid = extractId(id);
-  const found = uuid ? undefined : NEWS.find((n) => n.slug === id || `static-${n.id}` === id || n.id === parseInt(id));
+  const found = NEWS.find((n) => n.slug === id || `static-${n.id}` === id || String(n.id) === id);
+  let uuid: string | null = null;
+  if (!found) {
+    try {
+      uuid = await articleIdFromParam(createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!), id);
+    } catch { uuid = null; }
+  }
   if (found) {
     return {
       title: loc(found.title, locale).slice(0, 90),
