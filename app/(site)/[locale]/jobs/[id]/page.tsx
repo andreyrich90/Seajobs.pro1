@@ -217,7 +217,7 @@ async function fetchRelatedGuides(
 ): Promise<RelatedGuide[]> {
   const { data } = await getAdminClient()
     .from("news_articles")
-    .select("id, title, tag, cover_url, cover_gradient")
+    .select("id, title, slugs, tag, cover_url, cover_gradient")
     .eq("category", "guide")
     .eq("is_published", true)
     .limit(60);
@@ -234,6 +234,7 @@ async function fetchRelatedGuides(
     .map((g) => ({
       id: g.id,
       title: (g.title ?? {}) as Record<string, string>,
+      slugs: (g.slugs ?? null) as Record<string, string> | null,
       tag: g.tag,
       coverUrl: g.cover_url ?? null,
       coverGradient: g.cover_gradient ?? null,

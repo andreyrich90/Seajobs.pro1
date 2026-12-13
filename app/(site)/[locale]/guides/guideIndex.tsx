@@ -3,12 +3,13 @@ import { getServerSupabase } from "@/lib/supabase/admin";
 import { hreflangAlternates, canonicalUrl } from "@/lib/seo";
 import { GUIDE_SECTIONS, type GuideSection } from "@/lib/guidesUi";
 import type { Lang } from "@/lib/langs";
-import { slugId } from "@/lib/slug";
+import { articleSlug } from "@/lib/guideUrls";
 import GuidesClient, { type GuideCard } from "./GuidesClient";
 
 type Row = {
   id: string;
   title: Record<string, string> | null;
+  slugs: Record<string, string> | null;
   body: Record<string, string> | null;
   tag: string | null;
   cover_gradient: string | null;
@@ -47,7 +48,7 @@ export async function GuideIndexView({ section, locale }: { section: GuideSectio
   const ukKey = lang === "ua" ? "uk" : lang;
   const { data } = await getServerSupabase()
     .from("news_articles")
-    .select("id, title, body, tag, cover_gradient, cover_url, published_at, created_at")
+    .select("id, title, slugs, body, tag, cover_gradient, cover_url, published_at, created_at")
     .eq("is_published", true)
     .eq("category", section)
     .order("published_at", { ascending: false });
@@ -56,7 +57,7 @@ export async function GuideIndexView({ section, locale }: { section: GuideSectio
     const body = g.body?.[lang] || g.body?.[ukKey] || g.body?.en || "";
     const title = g.title?.[lang] || g.title?.[ukKey] || g.title?.en || "";
     return {
-      id: slugId(title, g.id),
+      id: articleSlug({ id: g.id, title: g.title, slugs: g.slugs }, lang),
       title,
       tag: g.tag,
       date: g.published_at ?? g.created_at,
