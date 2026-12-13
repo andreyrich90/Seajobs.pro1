@@ -59,9 +59,25 @@ export const COURSE_SEED: SeedLesson[] = [
   erHandover as unknown as SeedLesson,
 ];
 
+/**
+ * JSON with object keys sorted. Postgres stores jsonb with its keys reordered,
+ * so a row read back never stringifies like the seed file: comparing plain
+ * JSON.stringify output marked every lesson "updated" and dropped both
+ * dialogue recordings on every press of "Загрузить уроки" (fixed 13 December
+ * 2026; the lost URLs were restored from audio_paths).
+ */
+function stable(v: unknown): string {
+  if (Array.isArray(v)) return `[${v.map(stable).join(",")}]`;
+  if (v && typeof v === "object") {
+    const o = v as Record<string, unknown>;
+    return `{${Object.keys(o).filter((k) => o[k] !== undefined).sort().map((k) => `${JSON.stringify(k)}:${stable(o[k])}`).join(",")}}`;
+  }
+  return JSON.stringify(v ?? null);
+}
+
 /** What an audio key reads, so an edited sentence loses its old recording. */
 function audioText(c: LessonContent): Map<string, string> {
-  return new Map(audioItems(c).map((i) => [i.key, i.kind === "text" ? i.text : JSON.stringify(i.lines)]));
+  return new Map(audioItems(c).map((i) => [i.key, i.kind === "text" ? i.text : stable(i.lines)]));
 }
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -79,8 +95,8 @@ export async function syncCourseSeed(db: any): Promise<{ slug: string; result: "
       out.push({ slug: s.slug, result: "created" });
       continue;
     }
-    const same = JSON.stringify({ m: row.module, p: row.position, f: row.free, k: row.track, a: row.audience, t: row.title, s: row.summary, c: row.content })
-      === JSON.stringify({ m: s.module, p: s.position, f: s.free, k: s.track, a: s.audience, t: s.title, s: s.summary, c: s.content });
+    const same = stable({ m: row.module, p: row.position, f: row.free, k: row.track, a: row.audience, t: row.title, s: row.summary, c: row.content })
+      === stable({ m: s.module, p: s.position, f: s.free, k: s.track, a: s.audience, t: s.title, s: s.summary, c: s.content });
     if (same) { out.push({ slug: s.slug, result: "unchanged" }); continue; }
     const before = audioText(row.content as LessonContent);
     const after = audioText(s.content);
