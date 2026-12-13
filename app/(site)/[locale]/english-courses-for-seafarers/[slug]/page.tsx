@@ -11,7 +11,7 @@ import LessonClient from "./LessonClient";
 import LessonGate from "./LessonGate";
 import { liveLessons } from "@/lib/courseData";
 
-// /english-course/<slug> — one lesson, in the reader's language. A free lesson
+// /english-courses-for-seafarers/<slug> — one lesson, in the reader's language. A free lesson
 // (the trial) is rendered whole. A lesson that comes with the subscription is
 // rendered as a teaser only (LessonGate): its content is fetched per reader from
 // api/english-course, which checks the subscription — it is never in this
@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const c = COURSE_COPY[lang] ?? COURSE_COPY.en;
   const title = `${pick(row.title, lang)} — ${c.h1} | SeaJobs.pro`;
   const description = pick(row.summary ?? undefined, lang) || c.metaDesc;
-  const path = `/english-course/${slug}`;
+  const path = `/english-courses-for-seafarers/${slug}`;
   return {
     title,
     description,

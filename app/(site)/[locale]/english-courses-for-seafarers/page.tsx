@@ -1,7 +1,7 @@
 import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { BookOpen, Headphones, ListChecks, PlayCircle, Volume2, Lock, Clock } from "lucide-react";
+import { BookOpen, Headphones, ListChecks, PlayCircle, Volume2, Lock, Clock, Languages } from "lucide-react";
 import { routing } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
 import Header from "@/components/Header";
@@ -13,7 +13,7 @@ import { pick } from "@/lib/course";
 import { COURSE_PLAN, TRACKS, audienceLabel, groupRanks, planTitle, trackLabel } from "@/lib/coursePlan";
 import { liveLessons } from "@/lib/courseData";
 
-// /english-course — the maritime English course: what a lesson holds, the
+// /english-courses-for-seafarers — the maritime English course: what a lesson holds, the
 // free trial lesson, and the plan (modules without a live lesson read "in
 // preparation"). Lessons live in course_lessons (lib/course.ts).
 
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: c.metaTitle,
     description: c.metaDesc,
-    keywords: "maritime english course, marlins preparation, english for seafarers, морской английский курс, подготовка к marlins, морська англійська",
+    keywords: "english courses for seafarers, maritime english course, marlins preparation, english for seafarers, курсы английского для моряков, морской английский курс, подготовка к marlins, морська англійська",
     openGraph: {
       images: [DEFAULT_OG_IMAGE],
       title: c.metaTitle,
@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       alternateLocale: alternateOgLocales(locale),
     },
     twitter: { card: "summary_large_image", title: c.metaTitle, description: c.metaDesc },
-    alternates: { canonical: canonicalUrl("/english-course", locale), languages: hreflangAlternates("/english-course") },
+    alternates: { canonical: canonicalUrl("/english-courses-for-seafarers", locale), languages: hreflangAlternates("/english-courses-for-seafarers") },
   };
 }
 
@@ -57,7 +57,7 @@ export default async function EnglishCoursePage({ params }: { params: Promise<{ 
     name: c.h1,
     description: c.metaDesc,
     inLanguage: "en",
-    url: canonicalUrl("/english-course", locale),
+    url: canonicalUrl("/english-courses-for-seafarers", locale),
     provider: { "@type": "Organization", name: "SeaJobs.pro", sameAs: "https://seajobs.pro" },
   };
 
@@ -72,6 +72,13 @@ export default async function EnglishCoursePage({ params }: { params: Promise<{ 
           </span>
           <h1 className="mt-3 font-display text-3xl font-bold text-white sm:text-4xl">{c.h1}</h1>
           <p className="mt-3 max-w-2xl text-mist">{c.lede}</p>
+          <div className="mt-5 flex gap-3 rounded-2xl border border-coral/40 bg-coral/10 p-4">
+            <Languages size={20} className="mt-0.5 shrink-0 text-coral" />
+            <div>
+              <p className="font-semibold text-white">{c.langNote.t}</p>
+              <p className="mt-0.5 text-sm text-foam">{c.langNote.d}</p>
+            </div>
+          </div>
 
           <div className="mt-6 grid gap-3 sm:grid-cols-2">
             {c.inside.map((it, i) => {
@@ -96,7 +103,7 @@ export default async function EnglishCoursePage({ params }: { params: Promise<{ 
               <h2 className="mt-1 font-display text-2xl font-bold text-white">{pick(trial.title, lang)}</h2>
               <p className="mt-2 text-mist">{pick(trial.summary ?? undefined, lang)}</p>
               <Link
-                href={`/english-course/${trial.slug}`}
+                href={`/english-courses-for-seafarers/${trial.slug}`}
                 className="mt-4 inline-flex items-center gap-2 rounded-xl bg-gradient-to-br from-brass to-brass2 px-6 py-3 text-sm font-bold text-[#061523]"
               >
                 <PlayCircle size={18} /> {c.startTrial}
@@ -141,7 +148,7 @@ export default async function EnglishCoursePage({ params }: { params: Promise<{ 
                             {items.map((it) => (
                               <li key={it.slug} className="flex items-start justify-between gap-3">
                                 {it.live ? (
-                                  <Link href={`/english-course/${it.slug}`} className="inline-flex items-start gap-1.5 text-white hover:text-brassInk">
+                                  <Link href={`/english-courses-for-seafarers/${it.slug}`} className="inline-flex items-start gap-1.5 text-white hover:text-brassInk">
                                     {it.live.free ? <PlayCircle size={16} className="mt-0.5 shrink-0 text-teal" /> : <Lock size={14} className="mt-1 shrink-0 text-brassInk" />}
                                     <span>{pick(it.live.title, lang)}</span>
                                   </Link>

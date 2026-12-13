@@ -1,6 +1,6 @@
 import type { Lang } from "@/lib/langs";
 
-// Copy for /english-course and its lessons, one language picked per page on
+// Copy for /english-courses-for-seafarers and its lessons, one language picked per page on
 // the server. Lesson content itself lives in course_lessons (lib/course.ts).
 
 export type CourseCopy = {
@@ -8,6 +8,8 @@ export type CourseCopy = {
   metaDesc: string;
   h1: string;
   lede: string;
+  /** The course is translated only into the site's languages — said before anyone subscribes. */
+  langNote: { t: string; d: string };
   inside: { t: string; d: string }[];
   trialBadge: string;
   startTrial: string;
@@ -85,10 +87,11 @@ export type CourseCopy = {
 
 export const COURSE_COPY: Record<Lang, CourseCopy> = {
   en: {
-    metaTitle: "Maritime English course with audio — free trial lesson | SeaJobs.pro",
+    metaTitle: "English courses for seafarers — maritime English with audio, free trial lesson | SeaJobs.pro",
     metaDesc: "Maritime English for seafarers: words with pronunciation, listening with real accents, the grammar the Marlins test checks and a short test. Try the first lesson free.",
-    h1: "Maritime English course",
+    h1: "English courses for seafarers",
     lede: "Short lessons built around life on board: words you hear, conversations with real accents, the grammar the Marlins test checks, and a test at the end. 20 minutes a lesson.",
+    langNote: { t: "Available in five languages only", d: "Translations, theory and explanations in the lessons are given only in the languages of this site: English, Russian, Ukrainian, Polish and Romanian. There is no translation into any other language — if yours is not on this list, please keep that in mind before you subscribe." },
     inside: [
       { t: "Words with sound", d: "Tap any word to hear it and see how it is read." },
       { t: "Listening", d: "Scenes on board with Filipino, Indian, British and Eastern European voices." },
@@ -168,10 +171,11 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     lockSignIn: 'Already subscribed? Sign in',
   },
   ru: {
-    metaTitle: "Курс морского английского с аудио — бесплатный пробный урок | SeaJobs.pro",
+    metaTitle: "Курсы английского для моряков — морской английский с аудио, бесплатный пробный урок | SeaJobs.pro",
     metaDesc: "Морской английский для моряков: слова с произношением, аудирование с реальными акцентами, грамматика из теста Marlins и мини-тест. Первый урок бесплатно.",
-    h1: "Курс морского английского",
+    h1: "Курсы английского для моряков",
     lede: "Короткие уроки о жизни на борту: слова, которые вы слышите каждый день, разговоры с реальными акцентами, грамматика, которую проверяет Marlins, и тест в конце. 20 минут на урок.",
+    langNote: { t: "Курс доступен только на пяти языках", d: "Переводы, теория и объяснения в уроках есть только на языках нашего сайта: английском, русском, украинском, польском и румынском. На другие языки перевода нет — если вашего языка в этом списке нет, учтите это, прежде чем оформлять подписку." },
     inside: [
       { t: "Слова со звуком", d: "Нажмите на любое слово — услышите, как оно звучит, и увидите, как читается." },
       { t: "Аудирование", d: "Сцены на борту с филиппинским, индийским, британским и восточноевропейским акцентом." },
@@ -251,10 +255,11 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     lockSignIn: 'Уже есть подписка? Войдите',
   },
   ua: {
-    metaTitle: "Курс морської англійської з аудіо — безкоштовний пробний урок | SeaJobs.pro",
+    metaTitle: "Курси англійської для моряків — морська англійська з аудіо, безкоштовний пробний урок | SeaJobs.pro",
     metaDesc: "Морська англійська для моряків: слова з вимовою, аудіювання з реальними акцентами, граматика з тесту Marlins і міні-тест. Перший урок безкоштовно.",
-    h1: "Курс морської англійської",
+    h1: "Курси англійської для моряків",
     lede: "Короткі уроки про життя на борту: слова, які ви чуєте щодня, розмови з реальними акцентами, граматика, яку перевіряє Marlins, і тест наприкінці. 20 хвилин на урок.",
+    langNote: { t: "Курс доступний лише п'ятьма мовами", d: "Переклади, теорія й пояснення в уроках є лише мовами нашого сайту: англійською, російською, українською, польською та румунською. Іншими мовами перекладу немає — якщо вашої мови в цьому списку немає, врахуйте це, перш ніж оформлювати підписку." },
     inside: [
       { t: "Слова зі звуком", d: "Натисніть на будь-яке слово — почуєте, як воно звучить, і побачите, як читається." },
       { t: "Аудіювання", d: "Сцени на борту з філіппінським, індійським, британським і східноєвропейським акцентом." },
@@ -334,10 +339,11 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     lockSignIn: 'Уже маєте підписку? Увійдіть',
   },
   pl: {
-    metaTitle: "Kurs angielskiego morskiego z audio — darmowa lekcja próbna | SeaJobs.pro",
+    metaTitle: "Kursy angielskiego dla marynarzy — angielski morski z audio, darmowa lekcja próbna | SeaJobs.pro",
     metaDesc: "Angielski morski dla marynarzy: słowa z wymową, słuchanie z prawdziwymi akcentami, gramatyka z testu Marlins i mini-test. Pierwsza lekcja za darmo.",
-    h1: "Kurs angielskiego morskiego",
+    h1: "Kursy angielskiego dla marynarzy",
     lede: "Krótkie lekcje o życiu na statku: słowa, które słyszysz na co dzień, rozmowy z prawdziwymi akcentami, gramatyka, którą sprawdza Marlins, i test na końcu. 20 minut na lekcję.",
+    langNote: { t: "Kurs dostępny tylko w pięciu językach", d: "Tłumaczenia, teoria i wyjaśnienia w lekcjach są tylko w językach naszej strony: angielskim, rosyjskim, ukraińskim, polskim i rumuńskim. Na inne języki nie ma tłumaczenia — jeśli twojego języka nie ma na tej liście, weź to pod uwagę przed wykupieniem subskrypcji." },
     inside: [
       { t: "Słowa z dźwiękiem", d: "Dotknij dowolnego słowa — usłyszysz je i zobaczysz, jak się czyta." },
       { t: "Słuchanie", d: "Sceny na statku z akcentem filipińskim, indyjskim, brytyjskim i wschodnioeuropejskim." },
@@ -417,10 +423,11 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     lockSignIn: 'Masz już subskrypcję? Zaloguj się',
   },
   ro: {
-    metaTitle: "Curs de engleză maritimă cu audio — lecție de probă gratuită | SeaJobs.pro",
+    metaTitle: "Cursuri de engleză pentru marinari — engleză maritimă cu audio, lecție de probă gratuită | SeaJobs.pro",
     metaDesc: "Engleză maritimă pentru marinari: cuvinte cu pronunție, ascultare cu accente reale, gramatica din testul Marlins și un mini-test. Prima lecție gratuit.",
-    h1: "Curs de engleză maritimă",
+    h1: "Cursuri de engleză pentru marinari",
     lede: "Lecții scurte despre viața la bord: cuvintele pe care le auziți zilnic, conversații cu accente reale, gramatica verificată de Marlins și un test la final. 20 de minute pe lecție.",
+    langNote: { t: "Cursul e disponibil doar în cinci limbi", d: "Traducerile, teoria și explicațiile din lecții există doar în limbile site-ului nostru: engleză, rusă, ucraineană, poloneză și română. Nu există traducere în alte limbi — dacă limba ta nu e pe această listă, ține cont de asta înainte să te abonezi." },
     inside: [
       { t: "Cuvinte cu sunet", d: "Atingeți orice cuvânt ca să-l auziți și să vedeți cum se citește." },
       { t: "Ascultare", d: "Scene la bord cu accent filipinez, indian, britanic și est-european." },

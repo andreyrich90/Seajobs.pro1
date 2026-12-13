@@ -22,7 +22,7 @@ export type LessonTeaser = { slug: string; track: string; audience: string; titl
 export default function LessonGate({ teaser, trialSlug, copy: c, locale }: { teaser: LessonTeaser; trialSlug: string | null; copy: CourseCopy; locale: Lang }) {
   const [lesson, setLesson] = useState<LessonView | null>(null);
   const [state, setState] = useState<"loading" | "guest" | "locked" | "error">("loading");
-  const [here, setHere] = useState(`/english-course/${teaser.slug}`);
+  const [here, setHere] = useState(`/english-courses-for-seafarers/${teaser.slug}`);
 
   useEffect(() => {
     setHere(window.location.pathname);
@@ -42,12 +42,12 @@ export default function LessonGate({ teaser, trialSlug, copy: c, locale }: { tea
 
   if (lesson) return <LessonClient lesson={lesson} copy={c} locale={locale} />;
 
-  const back = `/english-course/${teaser.slug}`;
+  const back = `/english-courses-for-seafarers/${teaser.slug}`;
   return (
     <div className="flex min-h-screen flex-col">
       <Header />
       <main className="mx-auto w-full max-w-3xl flex-1 px-4 pb-16 pt-8 sm:px-5">
-        <Link href="/english-course" className="text-sm text-mist hover:text-foam">← {c.back}</Link>
+        <Link href="/english-courses-for-seafarers" className="text-sm text-mist hover:text-foam">← {c.back}</Link>
         <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-brassInk">
           {trackLine(teaser.track, teaser.audience, locale)} · {c.paid}
         </p>
@@ -69,6 +69,7 @@ export default function LessonGate({ teaser, trialSlug, copy: c, locale }: { tea
             <>
               <p className="flex items-center gap-2 font-display text-xl font-bold text-white"><Lock size={18} className="text-brassInk" /> {c.lockTitle}</p>
               <p className="mt-2 text-sm text-foam">{c.lockBody}</p>
+              <p className="mt-3 rounded-xl border border-coral/40 bg-coral/10 px-3 py-2 text-xs text-foam"><span className="font-semibold text-white">{c.langNote.t}.</span> {c.langNote.d}</p>
               <div className="mt-4 flex flex-wrap gap-2">
                 <Link
                   href={state === "locked" ? `/seafarer/subscription?back=${encodeURIComponent(back)}` : "/subscription"}
@@ -77,7 +78,7 @@ export default function LessonGate({ teaser, trialSlug, copy: c, locale }: { tea
                   {c.lockBtn}
                 </Link>
                 {trialSlug && (
-                  <Link href={`/english-course/${trialSlug}`} className="flex items-center gap-1.5 rounded-xl border border-white/15 px-4 py-2.5 text-sm text-foam hover:border-white/30">
+                  <Link href={`/english-courses-for-seafarers/${trialSlug}`} className="flex items-center gap-1.5 rounded-xl border border-white/15 px-4 py-2.5 text-sm text-foam hover:border-white/30">
                     <PlayCircle size={16} /> {c.lockTrial}
                   </Link>
                 )}

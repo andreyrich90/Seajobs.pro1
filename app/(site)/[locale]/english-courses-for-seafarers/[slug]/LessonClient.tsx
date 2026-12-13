@@ -559,7 +559,7 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
         <Header />
         <main className="mx-auto w-full max-w-3xl flex-1 px-4 pb-32 pt-8 sm:px-5">
           <div ref={top} className="scroll-mt-24" />
-          <Link href="/english-course" className="inline-flex items-center gap-1 text-sm text-mist hover:text-foam">
+          <Link href="/english-courses-for-seafarers" className="inline-flex items-center gap-1 text-sm text-mist hover:text-foam">
             <ChevronLeft size={15} /> {c.back}
           </Link>
           <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-brassInk">{trackLine(lesson.track, lesson.audience, locale)} · {lesson.free ? c.free : c.paid}</p>
@@ -770,7 +770,7 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
                       )}
                       {lesson.free && <p className="mt-3 text-sm text-mist">{c.subLine}</p>}
                       <div className="mt-3 flex flex-wrap gap-2">
-                        <Link href="/english-course" className="rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">{c.back}</Link>
+                        <Link href="/english-courses-for-seafarers" className="rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">{c.back}</Link>
                         {lesson.free && <Link href="/subscription" className="rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">{c.subBtn}</Link>}
                         <Link href="/test-prep?test=marlins&from=course" className="rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">{c.marlinsBtn}</Link>
                         <button type="button" onClick={again} className="flex items-center gap-1 rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">
