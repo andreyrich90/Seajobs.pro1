@@ -5,6 +5,7 @@ import { extractId } from "@/lib/slug";
 import { OG_LOCALE, alternateOgLocales, DEFAULT_OG_IMAGE } from "@/lib/seo";
 import { guideAlternates, guideCanonical } from "@/lib/guideUrls";
 import { testLinkFor } from "@/lib/testPrepLinks";
+import { courseLinkFor } from "@/lib/courseLinks";
 import { GUIDE_SECTIONS, type GuideSection } from "@/lib/guidesUi";
 import type { Lang } from "@/lib/langs";
 import GuideArticle, { type ResolvedGuide } from "./GuideArticle";
@@ -139,6 +140,7 @@ export async function GuidePageView({ id, locale, section }: { id: string; local
         shareUrl={gCanonical}
         section={section}
         testLink={testLinkFor(guide.tag, (guide.rawTitle as Record<string, string> | null)?.en ?? guide.title, locale)}
+        courseLink={courseLinkFor(guide.tag, (guide.rawTitle as Record<string, string> | null)?.en ?? guide.title, locale)}
       />
     </>
   );
