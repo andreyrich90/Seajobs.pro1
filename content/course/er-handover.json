@@ -1,0 +1,2161 @@
+{
+ "slug": "er-handover",
+ "module": 20,
+ "position": 1,
+ "free": false,
+ "track": "engine",
+ "audience": "officers",
+ "title": {
+  "en": "Engine room watch handover",
+  "ru": "Сдача и приём вахты в машине",
+  "ua": "Здача й приймання вахти в машині",
+  "pl": "Przekazanie wachty w maszynowni",
+  "ro": "Predarea cartului în compartimentul mașini"
+ },
+ "summary": {
+  "en": "A morning handover and a fuel changeover before an ECA: STCW A-VIII/2, your own round, UMS, when to call the Chief, MARPOL Annex VI sulphur limits and changeover records.",
+  "ru": "Утренняя передача вахты и перевод топлива перед ECA: ПДНВ A-VIII/2, свой обход, UMS, когда звать Chief, пределы серы и записи о переводе по МАРПОЛ VI.",
+  "ua": "Ранкова передача вахти й переведення палива перед ECA: ПДНВ A-VIII/2, свій обхід, UMS, коли кликати Chief, межі сірки й записи про переведення за МАРПОЛ VI.",
+  "pl": "Poranne przekazanie wachty i zmiana paliwa przed ECA: STCW A-VIII/2, własny obchód, UMS, kiedy wzywać Chiefa, limity siarki i zapisy wg MARPOL VI.",
+  "ro": "Predarea de dimineață și schimbarea combustibilului înainte de ECA: STCW A-VIII/2, propriul rond, UMS, când îl chemi pe Chief, limitele de sulf și înregistrările după MARPOL VI."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for the engine-room watch: handover, relieve, revolutions, load, exhaust temperature, isolated, purifier, changeover, ECA, viscosity, UMS…",
+    "know what STCW A-VIII/2 says about taking over, your own round, UMS under SOLAS II-1, when to call the Chief and tell the bridge, and the MARPOL Annex VI fuel changeover",
+    "follow a morning handover and a fuel changeover before an ECA by ear",
+    "describe trends with rise, fall, by and to, and pass on instructions with keep an eye on, make sure and if"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз для вахты в машине: handover, relieve, revolutions, load, exhaust temperature, isolated, purifier, changeover, ECA, viscosity, UMS…",
+    "узнаете, что ПДНВ A-VIII/2 говорит о приёме вахты, зачем свой обход, UMS по СОЛАС II-1, когда звать Chief и сообщать на мостик, и перевод топлива по МАРПОЛ VI",
+    "поймёте на слух утреннюю передачу вахты и перевод топлива перед ECA",
+    "научитесь описывать тенденции с rise, fall, by, to и передавать указания с keep an eye on, make sure, if"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз для вахти в машині: handover, relieve, revolutions, load, exhaust temperature, isolated, purifier, changeover, ECA, viscosity, UMS…",
+    "дізнаєтеся, що ПДНВ A-VIII/2 каже про приймання вахти, навіщо свій обхід, UMS за СОЛАС II-1, коли кликати Chief і повідомляти на місток, і переведення палива за МАРПОЛ VI",
+    "зрозумієте на слух ранкову передачу вахти й переведення палива перед ECA",
+    "навчитеся описувати тенденції з rise, fall, by, to і передавати вказівки з keep an eye on, make sure, if"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów do wachty maszynowej: handover, relieve, revolutions, load, exhaust temperature, isolated, purifier, changeover, ECA, viscosity, UMS…",
+    "dowiesz się, co STCW A-VIII/2 mówi o przejmowaniu wachty, po co własny obchód, czym jest UMS wg SOLAS II-1, kiedy wzywać Chiefa i informować mostek oraz jak zmienia się paliwo wg MARPOL VI",
+    "zrozumiesz ze słuchu poranne przekazanie wachty i zmianę paliwa przed ECA",
+    "nauczysz się opisywać trendy z rise, fall, by, to i przekazywać polecenia z keep an eye on, make sure, if"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii pentru cartul în compartimentul mașini: handover, relieve, revolutions, load, exhaust temperature, isolated, purifier, changeover, ECA, viscosity, UMS…",
+    "aflați ce spune STCW A-VIII/2 despre preluarea cartului, de ce propriul rond, UMS după SOLAS II-1, când îl chemi pe Chief și anunți puntea, și schimbarea combustibilului după MARPOL VI",
+    "înțelegeți după ureche predarea de dimineață și schimbarea combustibilului înainte de ECA",
+    "descrieți tendințe cu rise, fall, by, to și transmiteți instrucțiuni cu keep an eye on, make sure, if"
+   ]
+  },
+  "words": [
+   {
+    "w": "handover",
+    "ipa": "/ˈhændəʊvə/",
+    "cyr": "хэ́ндоувэ",
+    "tr": {
+     "en": "passing the watch to the next officer",
+     "ru": "передача (сдача-приём) вахты",
+     "ua": "передача (здача-приймання) вахти",
+     "pl": "przekazanie wachty",
+     "ro": "predarea cartului"
+    },
+    "ex": "Are you ready for the handover?",
+    "exTr": {
+     "ru": "Готов к передаче вахты?",
+     "ua": "Готовий до передачі вахти?",
+     "pl": "Gotowy do przekazania wachty?",
+     "ro": "Ești gata pentru predarea cartului?"
+    },
+    "forms": [
+     "handover"
+    ]
+   },
+   {
+    "w": "watch",
+    "ipa": "/wɒtʃ/",
+    "cyr": "воч",
+    "tr": {
+     "en": "the period an officer is in charge of the engine room",
+     "ru": "вахта",
+     "ua": "вахта",
+     "pl": "wachta",
+     "ro": "cart"
+    },
+    "ex": "You have the watch.",
+    "exTr": {
+     "ru": "Вахта ваша.",
+     "ua": "Вахта ваша.",
+     "pl": "Masz wachtę.",
+     "ro": "Ai cartul."
+    },
+    "forms": [
+     "watch",
+     "watches"
+    ]
+   },
+   {
+    "w": "relieve",
+    "ipa": "/rɪˈliːv/",
+    "cyr": "рили́:в",
+    "tr": {
+     "en": "to take over the watch from someone",
+     "ru": "сменить (принять вахту)",
+     "ua": "змінити (прийняти вахту)",
+     "pl": "zluzować (przejąć wachtę)",
+     "ro": "a schimba (a prelua cartul)"
+    },
+    "ex": "I relieve you.",
+    "exTr": {
+     "ru": "Я вас сменяю.",
+     "ua": "Я вас змінюю.",
+     "pl": "Przejmuję wachtę.",
+     "ro": "Te schimb."
+    },
+    "forms": [
+     "relieve",
+     "relieved",
+     "relieving"
+    ]
+   },
+   {
+    "w": "engine control room",
+    "ipa": "/ˈendʒɪn kənˈtrəʊl ruːm/",
+    "cyr": "э́нджин кэнтро́ул ру:м",
+    "tr": {
+     "en": "the room with the engine room's controls and alarms; ECR",
+     "ru": "ЦПУ — центральный пост управления",
+     "ua": "ЦПК — центральний пост керування",
+     "pl": "centrala manewrowo-kontrolna (ECR)",
+     "ro": "camera de comandă a mașinilor (ECR)"
+    },
+    "ex": "The handover is in the engine control room.",
+    "exTr": {
+     "ru": "Передача вахты проходит в ЦПУ.",
+     "ua": "Передача вахти відбувається в ЦПК.",
+     "pl": "Przekazanie odbywa się w centrali (ECR).",
+     "ro": "Predarea se face în camera de comandă (ECR)."
+    },
+    "forms": [
+     "control",
+     "ecr"
+    ]
+   },
+   {
+    "w": "revolutions",
+    "ipa": "/ˌrevəˈluːʃnz/",
+    "cyr": "рэвэлю́:шнз",
+    "tr": {
+     "en": "how fast the engine turns, per minute; rpm",
+     "ru": "обороты (об/мин)",
+     "ua": "оберти (об/хв)",
+     "pl": "obroty (obr/min)",
+     "ro": "turații (rot/min)"
+    },
+    "ex": "Main engine at eighty-five revolutions.",
+    "exTr": {
+     "ru": "Главный двигатель — восемьдесят пять оборотов.",
+     "ua": "Головний двигун — вісімдесят п'ять обертів.",
+     "pl": "Silnik główny osiemdziesiąt pięć obrotów.",
+     "ro": "Motorul principal la optzeci și cinci de turații."
+    },
+    "forms": [
+     "revolutions",
+     "rpm"
+    ]
+   },
+   {
+    "w": "load",
+    "ipa": "/ləʊd/",
+    "cyr": "лоуд",
+    "tr": {
+     "en": "how hard the engine or generator is working, in percent",
+     "ru": "нагрузка",
+     "ua": "навантаження",
+     "pl": "obciążenie",
+     "ro": "sarcină"
+    },
+    "ex": "The load is seventy percent.",
+    "exTr": {
+     "ru": "Нагрузка семьдесят процентов.",
+     "ua": "Навантаження сімдесят відсотків.",
+     "pl": "Obciążenie siedemdziesiąt procent.",
+     "ro": "Sarcina e de șaptezeci la sută."
+    },
+    "forms": [
+     "load"
+    ]
+   },
+   {
+    "w": "exhaust temperature",
+    "ipa": "/ɪɡˈzɔːst ˈtemprətʃə/",
+    "cyr": "игзо́:ст тэ́мпрэчэ",
+    "tr": {
+     "en": "the temperature of the gas leaving a cylinder",
+     "ru": "температура выхлопных газов",
+     "ua": "температура вихлопних газів",
+     "pl": "temperatura spalin",
+     "ro": "temperatura gazelor de evacuare"
+    },
+    "ex": "Exhaust temperatures are normal, except unit four.",
+    "exTr": {
+     "ru": "Температуры выхлопа в норме, кроме четвёртого цилиндра.",
+     "ua": "Температури вихлопу в нормі, крім четвертого циліндра.",
+     "pl": "Temperatury spalin w normie, z wyjątkiem cylindra czwartego.",
+     "ro": "Temperaturile de evacuare sunt normale, cu excepția unității patru."
+    },
+    "forms": [
+     "exhaust"
+    ]
+   },
+   {
+    "w": "unit",
+    "ipa": "/ˈjuːnɪt/",
+    "cyr": "ю́:нит",
+    "tr": {
+     "en": "one cylinder of the engine",
+     "ru": "цилиндр (цилиндровая крышка/узел)",
+     "ua": "циліндр (циліндровий вузол)",
+     "pl": "cylinder (jednostka)",
+     "ro": "cilindru (unitate)"
+    },
+    "ex": "Unit four has risen by twenty degrees.",
+    "exTr": {
+     "ru": "Четвёртый цилиндр вырос на двадцать градусов.",
+     "ua": "Четвертий циліндр зріс на двадцять градусів.",
+     "pl": "Cylinder czwarty wzrósł o dwadzieścia stopni.",
+     "ro": "Unitatea patru a crescut cu douăzeci de grade."
+    },
+    "forms": [
+     "unit",
+     "units"
+    ]
+   },
+   {
+    "w": "generator",
+    "ipa": "/ˈdʒenəreɪtə/",
+    "cyr": "дже́нэрэйтэ",
+    "tr": {
+     "en": "the diesel engine and alternator that make electric power",
+     "ru": "генератор (дизель-генератор)",
+     "ua": "генератор (дизель-генератор)",
+     "pl": "generator (zespół prądotwórczy)",
+     "ro": "generator (diesel-generator)"
+    },
+    "ex": "Generators one and two are sharing the load.",
+    "exTr": {
+     "ru": "Первый и второй генераторы делят нагрузку.",
+     "ua": "Перший і другий генератори ділять навантаження.",
+     "pl": "Generatory jeden i dwa dzielą obciążenie.",
+     "ro": "Generatoarele unu și doi împart sarcina."
+    },
+    "forms": [
+     "generator",
+     "generators"
+    ]
+   },
+   {
+    "w": "switchboard",
+    "ipa": "/ˈswɪtʃbɔːd/",
+    "cyr": "свичбо:д",
+    "tr": {
+     "en": "the main electrical panel where generators are connected",
+     "ru": "главный распределительный щит (ГРЩ)",
+     "ua": "головний розподільний щит (ГРЩ)",
+     "pl": "rozdzielnica główna",
+     "ro": "tabloul principal de distribuție"
+    },
+    "ex": "Two generators are on the switchboard.",
+    "exTr": {
+     "ru": "Два генератора на ГРЩ.",
+     "ua": "Два генератори на ГРЩ.",
+     "pl": "Dwa generatory są na rozdzielnicy.",
+     "ro": "Două generatoare sunt pe tablou."
+    },
+    "forms": [
+     "switchboard",
+     "board"
+    ]
+   },
+   {
+    "w": "isolated",
+    "ipa": "/ˈaɪsəleɪtɪd/",
+    "cyr": "а́йсэлэйтид",
+    "tr": {
+     "en": "disconnected and made safe for work",
+     "ru": "выведен из работы (отключён и заблокирован)",
+     "ua": "виведений з роботи (відключений і заблокований)",
+     "pl": "odłączony (wyłączony z pracy)",
+     "ro": "izolat (scos din funcțiune)"
+    },
+    "ex": "Number three is isolated for maintenance.",
+    "exTr": {
+     "ru": "Третий выведен на обслуживание.",
+     "ua": "Третій виведено на обслуговування.",
+     "pl": "Numer trzy jest odłączony do konserwacji.",
+     "ro": "Numărul trei e izolat pentru întreținere."
+    },
+    "forms": [
+     "isolated"
+    ]
+   },
+   {
+    "w": "injector",
+    "ipa": "/ɪnˈdʒektə/",
+    "cyr": "инджэ́ктэ",
+    "tr": {
+     "en": "the valve that sprays fuel into the cylinder",
+     "ru": "форсунка",
+     "ua": "форсунка",
+     "pl": "wtryskiwacz",
+     "ro": "injector"
+    },
+    "ex": "The Fourth Engineer is overhauling a fuel injector.",
+    "exTr": {
+     "ru": "Fourth Engineer перебирает топливную форсунку.",
+     "ua": "Fourth Engineer перебирає паливну форсунку.",
+     "pl": "Fourth Engineer remontuje wtryskiwacz.",
+     "ro": "Fourth Engineer revizuiește un injector."
+    },
+    "forms": [
+     "injector",
+     "injectors"
+    ]
+   },
+   {
+    "w": "overhaul",
+    "ipa": "/ˈəʊvəhɔːl/",
+    "cyr": "о́увэхо:л",
+    "tr": {
+     "en": "to take apart, check and repair",
+     "ru": "переборка, ремонт; перебирать",
+     "ua": "перебирання, ремонт; перебирати",
+     "pl": "remont, przegląd; remontować",
+     "ro": "revizie; a revizui"
+    },
+    "ex": "The overhaul will take about two hours.",
+    "exTr": {
+     "ru": "Переборка займёт около двух часов.",
+     "ua": "Перебирання триватиме близько двох годин.",
+     "pl": "Remont potrwa około dwóch godzin.",
+     "ro": "Revizia va dura cam două ore."
+    },
+    "forms": [
+     "overhaul",
+     "overhauling",
+     "overhauled"
+    ]
+   },
+   {
+    "w": "bilge",
+    "ipa": "/bɪldʒ/",
+    "cyr": "билдж",
+    "tr": {
+     "en": "the lowest part of the engine room where water and oil collect",
+     "ru": "льяла",
+     "ua": "льяла",
+     "pl": "zęza",
+     "ro": "santină"
+    },
+    "ex": "High level alarm in the bilge well at three o'clock.",
+    "exTr": {
+     "ru": "Сигнал высокого уровня в льяльном колодце в три часа.",
+     "ua": "Сигнал високого рівня в льяльному колодязі о третій.",
+     "pl": "Alarm wysokiego poziomu w studzience zęzowej o trzeciej.",
+     "ro": "Alarmă de nivel ridicat în puțul de santină la ora trei."
+    },
+    "forms": [
+     "bilge",
+     "bilges"
+    ]
+   },
+   {
+    "w": "oily water separator",
+    "ipa": "/ˈɔɪli ˈwɔːtə ˈsepəreɪtə/",
+    "cyr": "о́йли во́:тэ сэ́пэрэйтэ",
+    "tr": {
+     "en": "equipment that removes oil from bilge water before discharge",
+     "ru": "сепаратор льяльных вод",
+     "ua": "сепаратор лляльних вод",
+     "pl": "odolejacz (separator wód zęzowych)",
+     "ro": "separator de apă uleioasă"
+    },
+    "ex": "We pumped the bilge through the oily water separator.",
+    "exTr": {
+     "ru": "Льяла откачали через сепаратор.",
+     "ua": "Льяла відкачали через сепаратор.",
+     "pl": "Zęzę wypompowaliśmy przez odolejacz.",
+     "ro": "Am pompat santina prin separator."
+    },
+    "forms": [
+     "separator"
+    ]
+   },
+   {
+    "w": "purifier",
+    "ipa": "/ˈpjʊərɪfaɪə/",
+    "cyr": "пью́эрифайэ",
+    "tr": {
+     "en": "a centrifuge that cleans fuel or lube oil",
+     "ru": "сепаратор топлива/масла",
+     "ua": "сепаратор палива/оливи",
+     "pl": "wirówka (paliwa lub oleju)",
+     "ro": "purificator (separator centrifugal)"
+    },
+    "ex": "The purifiers are running normally.",
+    "exTr": {
+     "ru": "Сепараторы работают нормально.",
+     "ua": "Сепаратори працюють нормально.",
+     "pl": "Wirówki pracują normalnie.",
+     "ro": "Purificatoarele funcționează normal."
+    },
+    "forms": [
+     "purifier",
+     "purifiers"
+    ]
+   },
+   {
+    "w": "settling tank",
+    "ipa": "/ˈsetlɪŋ tæŋk/",
+    "cyr": "сэ́тлин тэнк",
+    "tr": {
+     "en": "a tank where water and dirt settle out of the fuel",
+     "ru": "отстойная цистерна",
+     "ua": "відстійна цистерна",
+     "pl": "zbiornik osadowy",
+     "ro": "tanc de decantare"
+    },
+    "ex": "We're burning from settling tank number two.",
+    "exTr": {
+     "ru": "Работаем из второй отстойной цистерны.",
+     "ua": "Працюємо з другої відстійної цистерни.",
+     "pl": "Pracujemy ze zbiornika osadowego numer dwa.",
+     "ro": "Ardem din tancul de decantare doi."
+    },
+    "forms": [
+     "settling"
+    ]
+   },
+   {
+    "w": "changeover",
+    "ipa": "/ˈtʃeɪndʒəʊvə/",
+    "cyr": "чэ́йнджоувэ",
+    "tr": {
+     "en": "switching the engine from one fuel to another",
+     "ru": "перевод на другое топливо",
+     "ua": "переведення на інше паливо",
+     "pl": "przejście na inne paliwo",
+     "ro": "trecerea pe alt combustibil"
+    },
+    "ex": "Start the changeover at fourteen hundred.",
+    "exTr": {
+     "ru": "Начни перевод в 14:00.",
+     "ua": "Почни переведення о 14:00.",
+     "pl": "Zacznij przejście o 14:00.",
+     "ro": "Începe trecerea la ora 14:00."
+    },
+    "forms": [
+     "changeover"
+    ]
+   },
+   {
+    "w": "emission control area",
+    "ipa": "/ɪˈmɪʃn kənˈtrəʊl ˈeəriə/",
+    "cyr": "ими́шн кэнтро́ул э́эриэ",
+    "tr": {
+     "en": "a sea area with stricter limits on ship emissions; ECA",
+     "ru": "район контроля выбросов (ECA)",
+     "ua": "район контролю викидів (ECA)",
+     "pl": "obszar kontroli emisji (ECA)",
+     "ro": "zonă de control al emisiilor (ECA)"
+    },
+    "ex": "Inside an emission control area the sulphur limit is 0.10%.",
+    "exTr": {
+     "ru": "В районе контроля выбросов предел серы — 0,10%.",
+     "ua": "У районі контролю викидів межа сірки — 0,10%.",
+     "pl": "W obszarze kontroli emisji limit siarki wynosi 0,10%.",
+     "ro": "Într-o zonă de control al emisiilor limita de sulf e 0,10%."
+    },
+    "forms": [
+     "emission",
+     "eca"
+    ]
+   },
+   {
+    "w": "viscosity",
+    "ipa": "/vɪˈskɒsəti/",
+    "cyr": "виско́сэти",
+    "tr": {
+     "en": "how thick a liquid is",
+     "ru": "вязкость",
+     "ua": "в'язкість",
+     "pl": "lepkość",
+     "ro": "vâscozitate"
+    },
+    "ex": "Watch the viscosity during the changeover.",
+    "exTr": {
+     "ru": "Следи за вязкостью во время перевода.",
+     "ua": "Стеж за в'язкістю під час переведення.",
+     "pl": "Pilnuj lepkości podczas przejścia.",
+     "ro": "Urmărește vâscozitatea în timpul trecerii."
+    },
+    "forms": [
+     "viscosity"
+    ]
+   },
+   {
+    "w": "night orders",
+    "ipa": "/ˈnaɪt ˌɔːdəz/",
+    "cyr": "найт о́:дэз",
+    "tr": {
+     "en": "the Chief Engineer's written instructions for the night",
+     "ru": "ночные распоряжения",
+     "ua": "нічні розпорядження",
+     "pl": "polecenia nocne",
+     "ro": "ordinele de noapte"
+    },
+    "ex": "Remember the Chief's night orders.",
+    "exTr": {
+     "ru": "Помни ночные распоряжения Chief.",
+     "ua": "Пам'ятай нічні розпорядження Chief.",
+     "pl": "Pamiętaj o poleceniach nocnych Chiefa.",
+     "ro": "Ține minte ordinele de noapte ale lui Chief."
+    },
+    "forms": [
+     "night"
+    ]
+   },
+   {
+    "w": "UMS",
+    "ipa": "/ˌjuː em ˈes/",
+    "cyr": "ю эм эс",
+    "tr": {
+     "en": "unmanned machinery space — the engine room left without a watch at night",
+     "ru": "безвахтенное обслуживание машинного отделения (UMS)",
+     "ua": "безвахтове обслуговування машинного відділення (UMS)",
+     "pl": "bezwachtowa praca siłowni (UMS)",
+     "ro": "compartiment mașini nesupravegheat (UMS)"
+    },
+    "ex": "Tonight the engine room is on UMS.",
+    "exTr": {
+     "ru": "Сегодня ночью машина на безвахтенном обслуживании.",
+     "ua": "Сьогодні вночі машина на безвахтовому обслуговуванні.",
+     "pl": "Dziś w nocy siłownia pracuje bezwachtowo.",
+     "ro": "La noapte compartimentul mașini e pe UMS."
+    },
+    "forms": [
+     "ums"
+    ]
+   },
+   {
+    "w": "alarm",
+    "ipa": "/əˈlɑːm/",
+    "cyr": "эла́:м",
+    "tr": {
+     "en": "a signal that something is outside its normal range",
+     "ru": "сигнализация, аварийный сигнал",
+     "ua": "сигналізація, аварійний сигнал",
+     "pl": "alarm",
+     "ro": "alarmă"
+    },
+    "ex": "Any alarms during the night?",
+    "exTr": {
+     "ru": "Ночью были сигналы?",
+     "ua": "Уночі були сигнали?",
+     "pl": "Były alarmy w nocy?",
+     "ro": "Au fost alarme noaptea?"
+    },
+    "forms": [
+     "alarm",
+     "alarms"
+    ]
+   },
+   {
+    "w": "logbook",
+    "ipa": "/ˈlɒɡbʊk/",
+    "cyr": "ло́гбук",
+    "tr": {
+     "en": "the official record of the watch",
+     "ru": "машинный журнал",
+     "ua": "машинний журнал",
+     "pl": "dziennik maszynowy",
+     "ro": "jurnalul mașinii"
+    },
+    "ex": "Write the changeover in the engine logbook.",
+    "exTr": {
+     "ru": "Запиши перевод топлива в машинный журнал.",
+     "ua": "Запиши переведення палива в машинний журнал.",
+     "pl": "Wpisz przejście do dziennika maszynowego.",
+     "ro": "Trece schimbarea combustibilului în jurnalul mașinii."
+    },
+    "forms": [
+     "logbook",
+     "log"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Good morning. Ready for the handover?",
+    "tr": {
+     "ru": "Доброе утро. Готов к передаче?",
+     "ua": "Доброго ранку. Готовий до передачі?",
+     "pl": "Dzień dobry. Gotowy do przekazania?",
+     "ro": "Bună dimineața. Gata de predare?"
+    }
+   },
+   {
+    "en": "Main engine at eighty-five revolutions, load seventy percent.",
+    "tr": {
+     "ru": "Главный двигатель — восемьдесят пять оборотов, нагрузка семьдесят процентов.",
+     "ua": "Головний двигун — вісімдесят п'ять обертів, навантаження сімдесят відсотків.",
+     "pl": "Silnik główny osiemdziesiąt pięć obrotów, obciążenie siedemdziesiąt procent.",
+     "ro": "Motorul principal la optzeci și cinci de turații, sarcină șaptezeci la sută."
+    }
+   },
+   {
+    "en": "Unit four has risen by twenty degrees to three hundred and ninety.",
+    "tr": {
+     "ru": "Четвёртый цилиндр вырос на двадцать градусов, до трёхсот девяноста.",
+     "ua": "Четвертий циліндр зріс на двадцять градусів, до трьохсот дев'яноста.",
+     "pl": "Cylinder czwarty wzrósł o dwadzieścia stopni, do trzystu dziewięćdziesięciu.",
+     "ro": "Unitatea patru a crescut cu douăzeci de grade, la trei sute nouăzeci."
+    }
+   },
+   {
+    "en": "Keep an eye on it.",
+    "tr": {
+     "ru": "Присматривай за ним.",
+     "ua": "Наглядай за ним.",
+     "pl": "Miej to na oku.",
+     "ro": "Fii atent la ea."
+    },
+    "note": {
+     "en": "A trend matters more than one reading: tell the next watch what is changing, and since when.",
+     "ru": "Тенденция важнее одного показания: скажите следующей вахте, что меняется и с какого времени.",
+     "ua": "Тенденція важливіша за одне показання: скажіть наступній вахті, що змінюється і з якого часу.",
+     "pl": "Trend jest ważniejszy niż jeden odczyt: powiedz następnej wachcie, co się zmienia i od kiedy.",
+     "ro": "Tendința contează mai mult decât o citire: spune-i cartului următor ce se schimbă și de când."
+    }
+   },
+   {
+    "en": "If it goes above four hundred and ten, call the Chief and inform the bridge.",
+    "tr": {
+     "ru": "Если поднимется выше четырёхсот десяти — звони Chief и сообщи на мостик.",
+     "ua": "Якщо підніметься вище чотирьохсот десяти — дзвони Chief і повідом на місток.",
+     "pl": "Jeśli przekroczy czterysta dziesięć, dzwoń do Chiefa i powiadom mostek.",
+     "ro": "Dacă trece de patru sute zece, sună-l pe Chief și anunță puntea."
+    }
+   },
+   {
+    "en": "Number three is isolated. The permit is in the folder.",
+    "tr": {
+     "ru": "Третий выведен из работы. Допуск в папке.",
+     "ua": "Третій виведено з роботи. Допуск у теці.",
+     "pl": "Numer trzy jest odłączony. Zezwolenie jest w teczce.",
+     "ro": "Numărul trei e izolat. Permisul e în dosar."
+    }
+   },
+   {
+    "en": "Any alarms during the night?",
+    "tr": {
+     "ru": "Ночью были сигналы?",
+     "ua": "Уночі були сигнали?",
+     "pl": "Były alarmy w nocy?",
+     "ro": "Au fost alarme noaptea?"
+    }
+   },
+   {
+    "en": "It's in the Oil Record Book.",
+    "tr": {
+     "ru": "Это записано в журнал нефтяных операций.",
+     "ua": "Це записано в журнал нафтових операцій.",
+     "pl": "Jest wpisane do dziennika olejowego.",
+     "ro": "E trecut în registrul de hidrocarburi."
+    }
+   },
+   {
+    "en": "I've done my round, and everything matches.",
+    "tr": {
+     "ru": "Я сделал обход, всё сходится.",
+     "ua": "Я зробив обхід, усе збігається.",
+     "pl": "Zrobiłem obchód, wszystko się zgadza.",
+     "ro": "Am făcut rondul și totul se potrivește."
+    },
+    "note": {
+     "en": "Take over only after your own round: what you see must match what you were told.",
+     "ru": "Принимайте вахту только после своего обхода: увиденное должно совпасть с услышанным.",
+     "ua": "Приймайте вахту лише після свого обходу: побачене має збігтися з почутим.",
+     "pl": "Przejmij wachtę dopiero po własnym obchodzie: to, co widzisz, musi zgadzać się z tym, co usłyszałeś.",
+     "ro": "Preia cartul doar după propriul rond: ce vezi trebuie să se potrivească cu ce ți s-a spus."
+    }
+   },
+   {
+    "en": "I relieve you. — You have the watch.",
+    "tr": {
+     "ru": "Я вас сменяю. — Вахта ваша.",
+     "ua": "Я вас змінюю. — Вахта ваша.",
+     "pl": "Przejmuję wachtę. — Wachta jest twoja.",
+     "ro": "Te schimb. — Ai cartul."
+    }
+   },
+   {
+    "en": "Write down the tank levels, the time and the position.",
+    "tr": {
+     "ru": "Запиши уровни в танках, время и место судна.",
+     "ua": "Запиши рівні в танках, час і місце судна.",
+     "pl": "Zapisz poziomy w zbiornikach, godzinę i pozycję.",
+     "ro": "Notează nivelurile din tancuri, ora și poziția."
+    }
+   },
+   {
+    "en": "Changeover to low-sulphur fuel completed.",
+    "tr": {
+     "ru": "Перевод на малосернистое топливо завершён.",
+     "ua": "Переведення на малосірчисте паливо завершено.",
+     "pl": "Przejście na paliwo niskosiarkowe zakończone.",
+     "ro": "Trecerea pe combustibil cu sulf redus s-a încheiat."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "The engine-room watch: handover, UMS and fuel changeover",
+    "ru": "Вахта в машине: передача, UMS и перевод топлива",
+    "ua": "Вахта в машині: передача, UMS і переведення палива",
+    "pl": "Wachta maszynowa: przekazanie, UMS i zmiana paliwa",
+    "ro": "Cartul în compartimentul mașini: predare, UMS și schimbarea combustibilului"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "What STCW says about taking over",
+      "ru": "Что ПДНВ говорит о приёме вахты",
+      "ua": "Що ПДНВ каже про приймання вахти",
+      "pl": "Co STCW mówi o przejmowaniu wachty",
+      "ro": "Ce spune STCW despre preluarea cartului"
+     },
+     "body": {
+      "en": "The **STCW Code**, section A-VIII/2, sets the principles for keeping an engineering **watch**. The relieving officer must be **satisfied** about the state of the machinery before taking over, and the officer being relieved must not hand over to someone who is clearly unfit for duty.\n\nBefore taking over, the relieving officer learns about:\n• the Chief Engineer's **standing orders** and **night orders**\n• work in progress, the people doing it and any equipment **isolated**\n• levels in tanks, **bilges** and the sewage system\n• the fuel in use and its condition\n• any special mode of operation, and the condition of emergency equipment\n• the **logbook** entries since the last watch",
+      "ru": "**Кодекс ПДНВ**, раздел A-VIII/2, задаёт принципы несения машинной **вахты**. Сменяющий должен **убедиться** в состоянии механизмов, прежде чем принять вахту, а сменяемый не должен сдавать её тому, кто явно не способен её нести.\n\nПеред приёмом сменяющий узнаёт:\n• **постоянные** и **ночные распоряжения** Chief Engineer\n• ведущиеся работы, кто их делает и что **выведено из работы**\n• уровни в танках, **льялах** и сточной системе\n• используемое топливо и его состояние\n• особые режимы работы и состояние аварийного оборудования\n• записи в **журнале** с прошлой вахты",
+      "ua": "**Кодекс ПДНВ**, розділ A-VIII/2, встановлює принципи несення машинної **вахти**. Той, хто змінює, має **переконатися** в стані механізмів, перш ніж прийняти вахту, а той, кого змінюють, не повинен здавати її тому, хто явно не здатний її нести.\n\nПеред прийманням той, хто змінює, дізнається:\n• **постійні** й **нічні розпорядження** Chief Engineer\n• роботи, що ведуться, хто їх виконує й що **виведено з роботи**\n• рівні в танках, **льялах** і стічній системі\n• паливо, що використовується, і його стан\n• особливі режими роботи й стан аварійного обладнання\n• записи в **журналі** з минулої вахти",
+      "pl": "**Kodeks STCW**, sekcja A-VIII/2, określa zasady pełnienia **wachty** maszynowej. Oficer przejmujący musi być **przekonany** co do stanu urządzeń, zanim przejmie wachtę, a zdający nie może przekazać jej komuś wyraźnie niezdolnemu do służby.\n\nPrzed przejęciem oficer przejmujący dowiaduje się o:\n• **stałych** i **nocnych poleceniach** Chief Engineera\n• trwających pracach, kto je wykonuje i co jest **odłączone**\n• poziomach w zbiornikach, **zęzach** i instalacji ściekowej\n• paliwie w użyciu i jego stanie\n• szczególnych trybach pracy i stanie urządzeń awaryjnych\n• wpisach w **dzienniku** od ostatniej wachty",
+      "ro": "**Codul STCW**, secțiunea A-VIII/2, stabilește principiile cartului în compartimentul mașini. Ofițerul care preia trebuie să fie **convins** de starea mașinilor înainte de preluare, iar cel care predă nu trebuie să predea cuiva vădit inapt.\n\nÎnainte de preluare, ofițerul care preia află despre:\n• **ordinele permanente** și **ordinele de noapte** ale lui Chief Engineer\n• lucrările în curs, cine le face și ce echipament e **izolat**\n• nivelurile din tancuri, **santine** și sistemul de ape uzate\n• combustibilul folosit și starea lui\n• orice regim special de funcționare și starea echipamentului de avarie\n• înregistrările din **jurnal** de la cartul trecut"
+     }
+    },
+    {
+     "h": {
+      "en": "Your own round before you take over",
+      "ru": "Свой обход перед приёмом вахты",
+      "ua": "Свій обхід перед прийманням вахти",
+      "pl": "Własny obchód przed przejęciem",
+      "ro": "Propriul rond înainte de preluare"
+     },
+     "body": {
+      "en": "Listening is not enough. Before you say \"I relieve you\":\n• walk the **engine room**: main engine, **generators**, **purifiers**, pumps, steering gear\n• compare the readings with the log and with what you were told — pressures, **temperatures**, levels\n• look at the **alarm** list and ask about any alarm that was acknowledged but not cleared\n• check the **isolated** equipment, its tags and the **permits**\n• if something does not match, ask before you take over — after the handover it is your watch\n\nThe watch passes only when the relieving officer says so — and the handover is written in the log.",
+      "ru": "Одного рассказа мало. Прежде чем сказать «I relieve you»:\n• обойдите **машину**: главный двигатель, **генераторы**, **сепараторы**, насосы, рулевую машину\n• сравните показания с журналом и с тем, что вам сказали, — давления, **температуры**, уровни\n• посмотрите список **сигналов** и спросите о каждом, который квитирован, но не устранён\n• проверьте **выведенное** оборудование, таблички и **допуски**\n• если что-то не сходится — спросите до приёма: после передачи вахта ваша\n\nВахта переходит, только когда сменяющий это скажет, — и передача записывается в журнал.",
+      "ua": "Самої розповіді мало. Перш ніж сказати «I relieve you»:\n• обійдіть **машину**: головний двигун, **генератори**, **сепаратори**, насоси, стернову машину\n• порівняйте показники з журналом і з тим, що вам сказали, — тиски, **температури**, рівні\n• перегляньте список **сигналів** і спитайте про кожен, що квитований, але не усунутий\n• перевірте **виведене** обладнання, таблички й **допуски**\n• якщо щось не збігається — спитайте до приймання: після передачі вахта ваша\n\nВахта переходить, лише коли той, хто змінює, це скаже, — і передачу записують у журнал.",
+      "pl": "Samo słuchanie nie wystarczy. Zanim powiesz „I relieve you”:\n• obejdź **siłownię**: silnik główny, **generatory**, **wirówki**, pompy, maszynę sterową\n• porównaj odczyty z dziennikiem i z tym, co ci powiedziano — ciśnienia, **temperatury**, poziomy\n• przejrzyj listę **alarmów** i zapytaj o każdy potwierdzony, ale nieusunięty\n• sprawdź **odłączone** urządzenia, ich zawieszki i **zezwolenia**\n• jeśli coś się nie zgadza, zapytaj przed przejęciem — po przekazaniu wachta jest twoja\n\nWachta przechodzi dopiero, gdy przejmujący to powie — a przekazanie wpisuje się do dziennika.",
+      "ro": "Nu ajunge să asculți. Înainte să spui „I relieve you”:\n• fă turul **compartimentului**: motorul principal, **generatoarele**, **purificatoarele**, pompele, mașina de cârmă\n• compară citirile cu jurnalul și cu ce ți s-a spus — presiuni, **temperaturi**, niveluri\n• uită-te pe lista de **alarme** și întreabă de orice alarmă confirmată, dar nerezolvată\n• verifică echipamentul **izolat**, etichetele și **permisele**\n• dacă ceva nu se potrivește, întreabă înainte de preluare — după predare cartul e al tău\n\nCartul trece doar când cel care preia o spune — iar predarea se trece în jurnal."
+     }
+    },
+    {
+     "h": {
+      "en": "UMS — the unmanned engine room",
+      "ru": "UMS — машина без вахты",
+      "ua": "UMS — машина без вахти",
+      "pl": "UMS — siłownia bez wachty",
+      "ro": "UMS — compartimentul mașini fără cart"
+     },
+     "body": {
+      "en": "**SOLAS** chapter II-1, part E, allows the machinery space to be **periodically unattended** — **UMS** — when the ship has the required automation and alarms.\n• Before going UMS, the duty engineer does a final round and a checklist: tanks topped up, bilges dry, no work in progress, alarms tested, doors closed.\n• **Alarms** are relayed to the duty engineer's cabin, the mess rooms and the bridge.\n• The duty engineer answers every alarm at once, tells the bridge, and often uses a **dead-man alarm** when alone in the engine room.\n• The engine room goes back to a manned watch for manoeuvring, in narrow waters, or whenever the Chief Engineer decides.",
+      "ru": "**СОЛАС**, глава II-1, часть E, разрешает **периодически безвахтенное** обслуживание машинного отделения — **UMS**, — если на судне есть требуемая автоматика и сигнализация.\n• Перед переходом на UMS вахтенный механик делает последний обход и проверку по чек-листу: танки пополнены, льяла сухие, работ нет, сигнализация проверена, двери закрыты.\n• **Сигналы** выведены в каюту дежурного механика, кают-компанию, столовую и на мостик.\n• Дежурный механик сразу отвечает на каждый сигнал, сообщает на мостик и, работая в машине один, часто включает **сигнализацию «мёртвого человека»**.\n• Машина возвращается к вахтенному режиму на маневрах, в узкостях или когда так решит Chief Engineer.",
+      "ua": "**СОЛАС**, розділ II-1, частина E, дозволяє **періодично безвахтове** обслуговування машинного відділення — **UMS**, — якщо на судні є потрібна автоматика й сигналізація.\n• Перед переходом на UMS вахтовий механік робить останній обхід і перевірку за чек-листом: танки поповнено, льяла сухі, робіт немає, сигналізацію перевірено, двері зачинено.\n• **Сигнали** виведено в каюту чергового механіка, кают-компанію, їдальню й на місток.\n• Черговий механік одразу відповідає на кожен сигнал, повідомляє на місток і, працюючи в машині сам, часто вмикає **сигналізацію «мертвої людини»**.\n• Машина повертається до вахтового режиму на маневрах, у вузькостях або коли так вирішить Chief Engineer.",
+      "pl": "**SOLAS**, rozdział II-1, część E, pozwala na **okresowo bezwachtową** pracę siłowni — **UMS** — gdy statek ma wymaganą automatykę i alarmy.\n• Przed przejściem na UMS dyżurny mechanik robi ostatni obchód i listę kontrolną: zbiorniki uzupełnione, zęzy suche, brak prac, alarmy sprawdzone, drzwi zamknięte.\n• **Alarmy** są przekazywane do kabiny dyżurnego mechanika, mes i na mostek.\n• Dyżurny mechanik od razu reaguje na każdy alarm, informuje mostek i, będąc sam w siłowni, często używa **alarmu „martwego człowieka”**.\n• Siłownia wraca do wachty przy manewrach, na wodach ograniczonych lub gdy zdecyduje Chief Engineer.",
+      "ro": "**SOLAS**, capitolul II-1, partea E, permite ca, la intervale, compartimentul mașini să fie **nesupravegheat** — **UMS** — când nava are automatizarea și alarmele cerute.\n• Înainte de UMS, mecanicul de serviciu face un ultim rond și o listă de verificare: tancuri completate, santine uscate, fără lucrări în curs, alarme testate, uși închise.\n• **Alarmele** sunt transmise în cabina mecanicului de serviciu, în sălile de mese și pe puntea de comandă.\n• Mecanicul de serviciu răspunde imediat la fiecare alarmă, anunță puntea și, singur în compartiment, folosește des o **alarmă „om mort”**.\n• Compartimentul revine la cart pentru manevre, în ape înguste sau când decide Chief Engineer."
+     }
+    },
+    {
+     "h": {
+      "en": "When to call the Chief and tell the bridge",
+      "ru": "Когда звать Chief и сообщать на мостик",
+      "ua": "Коли кликати Chief і повідомляти на місток",
+      "pl": "Kiedy wzywać Chiefa i informować mostek",
+      "ro": "Când îl chemi pe Chief și anunți puntea"
+     },
+     "body": {
+      "en": "The Chief Engineer's **standing orders** and **night orders** say when to call. They usually include:\n• a reading that goes outside its limits, or a trend that keeps rising\n• an alarm you cannot clear, a fire, a flood or a serious leak\n• anything that may need a reduction of speed or a stop\n\nSTCW also requires the engineer officer of the watch to tell the bridge, without delay, of anything that may affect the ship's **speed**, **steering** or safety — and the bridge tells the engine room when manoeuvring is coming.\n\nWhen in doubt, call. A Chief woken for nothing is better than a breakdown nobody reported.",
+      "ru": "**Постоянные** и **ночные распоряжения** Chief Engineer говорят, когда звонить. Обычно это:\n• показание вышло за пределы или тенденция продолжает расти\n• сигнал, который нельзя устранить, пожар, затопление или серьёзная течь\n• всё, что может потребовать снижения хода или остановки\n\nПДНВ также требует, чтобы вахтенный механик без промедления сообщал на мостик обо всём, что может повлиять на **ход**, **управляемость** или безопасность судна, — а мостик сообщает в машину о предстоящих маневрах.\n\nСомневаетесь — звоните. Лучше разбудить Chief зря, чем поломка, о которой никто не сообщил.",
+      "ua": "**Постійні** й **нічні розпорядження** Chief Engineer кажуть, коли дзвонити. Зазвичай це:\n• показник вийшов за межі або тенденція продовжує зростати\n• сигнал, який не вдається усунути, пожежа, затоплення чи серйозна теча\n• усе, що може потребувати зменшення ходу чи зупинки\n\nПДНВ також вимагає, щоб вахтовий механік без зволікання повідомляв на місток про все, що може вплинути на **хід**, **керованість** чи безпеку судна, — а місток повідомляє в машину про майбутні маневри.\n\nСумніваєтеся — дзвоніть. Краще розбудити Chief даремно, ніж поломка, про яку ніхто не повідомив.",
+      "pl": "**Stałe** i **nocne polecenia** Chief Engineera mówią, kiedy dzwonić. Zwykle to:\n• odczyt poza granicami albo trend, który stale rośnie\n• alarm, którego nie da się usunąć, pożar, zalanie lub poważny przeciek\n• wszystko, co może wymagać zmniejszenia prędkości lub zatrzymania\n\nSTCW wymaga też, by oficer wachtowy maszynowy bez zwłoki informował mostek o wszystkim, co może wpłynąć na **prędkość**, **sterowność** lub bezpieczeństwo statku — a mostek informuje siłownię o nadchodzących manewrach.\n\nW razie wątpliwości dzwoń. Lepiej obudzić Chiefa niepotrzebnie, niż mieć awarię, której nikt nie zgłosił.",
+      "ro": "**Ordinele permanente** și **ordinele de noapte** ale lui Chief Engineer spun când să suni. De obicei:\n• o citire ieșită din limite sau o tendință care tot crește\n• o alarmă pe care nu o poți rezolva, un incendiu, o inundație sau o scurgere serioasă\n• orice ar putea cere reducerea vitezei sau oprirea\n\nSTCW cere și ca ofițerul mecanic de cart să anunțe fără întârziere puntea despre orice poate afecta **viteza**, **guvernarea** sau siguranța navei — iar puntea anunță compartimentul mașini când urmează manevre.\n\nCând ai dubii, sună. Mai bine un Chief trezit degeaba decât o avarie pe care n-a raportat-o nimeni."
+     }
+    },
+    {
+     "h": {
+      "en": "Fuel changeover for emission control areas",
+      "ru": "Перевод топлива для районов контроля выбросов",
+      "ua": "Переведення палива для районів контролю викидів",
+      "pl": "Zmiana paliwa w obszarach kontroli emisji",
+      "ro": "Schimbarea combustibilului pentru zonele de control al emisiilor"
+     },
+     "body": {
+      "en": "**MARPOL Annex VI**, regulation 14, limits the sulphur in fuel to **0.50%** worldwide and **0.10%** inside an **emission control area** (ECA). The SOx ECAs are the Baltic Sea, the North Sea, the North American and US Caribbean areas, and — since 1 May 2025 — the Mediterranean.\n\n• Ships that use different fuels inside and outside an ECA carry a **written changeover procedure** and allow enough time to flush the higher-sulphur fuel out of the system before entering.\n• The volume of low-sulphur fuel in each tank, the date, time and the ship's **position** when the changeover is completed (or begins, when leaving) are recorded in the logbook the flag state requires.\n• Change over **slowly**: a quick drop in fuel temperature changes the **viscosity** and can make fuel pumps stick. Follow the engine maker's guidance.",
+      "ru": "**МАРПОЛ, Приложение VI**, правило 14, ограничивает серу в топливе — **0,50%** по всему миру и **0,10%** в **районе контроля выбросов** (ECA). Районы контроля выбросов SOx: Балтийское и Северное моря, Северная Америка и Карибский район США, а с 1 мая 2025 года — Средиземное море.\n\n• Суда, использующие разное топливо внутри и вне ECA, имеют **письменную процедуру перевода** и заранее начинают её, чтобы вымыть высокосернистое топливо из системы до входа в район.\n• Объём малосернистого топлива в каждом танке, дата, время и **место** судна при завершении перевода (или при его начале на выходе) записывают в журнал, установленный государством флага.\n• Переводите **медленно**: быстрое падение температуры топлива меняет **вязкость** и может привести к заеданию топливных насосов. Следуйте рекомендациям производителя двигателя.",
+      "ua": "**МАРПОЛ, Додаток VI**, правило 14, обмежує сірку в паливі — **0,50%** у всьому світі й **0,10%** у **районі контролю викидів** (ECA). Райони контролю викидів SOx: Балтійське й Північне моря, Північна Америка й Карибський район США, а з 1 травня 2025 року — Середземне море.\n\n• Судна, що використовують різне паливо всередині й поза ECA, мають **письмову процедуру переведення** й завчасно починають її, щоб вимити високосірчисте паливо із системи до входу в район.\n• Об'єм малосірчистого палива в кожному танку, дату, час і **місце** судна на момент завершення переведення (або його початку на виході) записують у журнал, установлений державою прапора.\n• Переводьте **повільно**: швидке падіння температури палива змінює **в'язкість** і може спричинити заїдання паливних насосів. Дотримуйтеся рекомендацій виробника двигуна.",
+      "pl": "**MARPOL, Załącznik VI**, prawidło 14, ogranicza siarkę w paliwie do **0,50%** na świecie i **0,10%** w **obszarze kontroli emisji** (ECA). Obszary SOx ECA to Bałtyk, Morze Północne, obszary Ameryki Północnej i Karaibów USA, a od 1 maja 2025 r. także Morze Śródziemne.\n\n• Statki używające różnych paliw w ECA i poza nim mają **pisemną procedurę zmiany paliwa** i zaczynają ją z wyprzedzeniem, by wypłukać paliwo wysokosiarkowe z instalacji przed wejściem.\n• Ilość paliwa niskosiarkowego w każdym zbiorniku, datę, godzinę i **pozycję** statku w chwili zakończenia zmiany (lub jej rozpoczęcia przy wyjściu) wpisuje się do dziennika wymaganego przez państwo bandery.\n• Zmieniaj paliwo **powoli**: szybki spadek temperatury paliwa zmienia **lepkość** i może powodować zacieranie pomp paliwowych. Stosuj się do zaleceń producenta silnika.",
+      "ro": "**MARPOL, Anexa VI**, regula 14, limitează sulful din combustibil la **0,50%** în lume și **0,10%** într-o **zonă de control al emisiilor** (ECA). Zonele SOx ECA sunt Marea Baltică, Marea Nordului, zonele nord-americană și caraibiană a SUA și — din 1 mai 2025 — Mediterana.\n\n• Navele care folosesc combustibili diferiți în și în afara ECA au o **procedură scrisă de schimbare** și o încep din timp, ca să spele combustibilul cu sulf mai mult din sistem înainte de intrare.\n• Volumul de combustibil cu sulf redus din fiecare tanc, data, ora și **poziția** navei la terminarea schimbării (sau la începerea ei, la ieșire) se trec în jurnalul cerut de statul de pavilion.\n• Schimbă **încet**: o scădere rapidă a temperaturii combustibilului schimbă **vâscozitatea** și poate bloca pompele de combustibil. Urmează recomandările producătorului motorului."
+     },
+     "tip": {
+      "en": "Ask the bridge for the time you will cross into the ECA, and plan the changeover back from that time — not forward from the moment you start.",
+      "ru": "Спросите у мостика время входа в ECA и планируйте перевод назад от этого времени, а не вперёд от начала работы.",
+      "ua": "Спитайте в містка час входу в ECA й плануйте переведення назад від цього часу, а не вперед від початку роботи.",
+      "pl": "Zapytaj mostek o godzinę wejścia do ECA i planuj zmianę wstecz od tej godziny, a nie naprzód od chwili rozpoczęcia.",
+      "ro": "Cere punții ora intrării în ECA și planifică schimbarea înapoi de la acea oră, nu înainte de la momentul începerii."
+     }
+    },
+    {
+     "h": {
+      "en": "Records",
+      "ru": "Записи",
+      "ua": "Записи",
+      "pl": "Zapisy",
+      "ro": "Înregistrări"
+     },
+     "body": {
+      "en": "• The **engine logbook**: readings, running hours, alarms, changes of machinery, the watch handover.\n• The **Oil Record Book** Part I: bilge water pumped through the **oily water separator**, sludge, bunkering.\n• The fuel changeover: in the logbook the flag state requires, as MARPOL Annex VI says.\n• **Hours of rest**: the duty engineer called out at night needs the rest made up, and the records must show what really happened.\n\nA good handover note lets the next officer understand the watch in two minutes: what is normal, what is changing, what is being worked on and what to watch.",
+      "ru": "• **Машинный журнал**: показания, моточасы, сигналы, переключения механизмов, передача вахты.\n• **Журнал нефтяных операций**, часть I: льяльные воды через **сепаратор льяльных вод**, шлам, бункеровка.\n• Перевод топлива — в журнал, установленный государством флага, как требует МАРПОЛ VI.\n• **Часы отдыха**: дежурному механику, поднятому ночью, отдых должен быть компенсирован, и записи должны показывать, что было на самом деле.\n\nХорошая запись о передаче позволяет следующему офицеру понять вахту за две минуты: что в норме, что меняется, что в работе и за чем следить.",
+      "ua": "• **Машинний журнал**: показники, мотогодини, сигнали, перемикання механізмів, передача вахти.\n• **Журнал нафтових операцій**, частина I: лляльні води через **сепаратор лляльних вод**, шлам, бункерування.\n• Переведення палива — у журнал, установлений державою прапора, як вимагає МАРПОЛ VI.\n• **Години відпочинку**: черговому механіку, піднятому вночі, відпочинок має бути компенсовано, і записи мають показувати, що було насправді.\n\nДобрий запис про передачу дає наступному офіцеру зрозуміти вахту за дві хвилини: що в нормі, що змінюється, що в роботі й за чим стежити.",
+      "pl": "• **Dziennik maszynowy**: odczyty, godziny pracy, alarmy, zmiany urządzeń, przekazanie wachty.\n• **Dziennik olejowy**, część I: wody zęzowe przez **odolejacz**, szlam, bunkrowanie.\n• Zmiana paliwa — w dzienniku wymaganym przez państwo bandery, jak mówi MARPOL VI.\n• **Godziny odpoczynku**: dyżurny mechanik wezwany w nocy musi odrobić odpoczynek, a zapisy muszą pokazywać, co naprawdę się działo.\n\nDobra notatka z przekazania pozwala następnemu oficerowi zrozumieć wachtę w dwie minuty: co jest w normie, co się zmienia, nad czym się pracuje i na co uważać.",
+      "ro": "• **Jurnalul mașinii**: citiri, ore de funcționare, alarme, schimbări de mașini, predarea cartului.\n• **Registrul de hidrocarburi**, partea I: apa de santină trecută prin **separator**, nămolul, buncherajul.\n• Schimbarea combustibilului — în jurnalul cerut de statul de pavilion, cum spune MARPOL VI.\n• **Orele de odihnă**: mecanicul de serviciu chemat noaptea trebuie să-și recupereze odihna, iar înregistrările trebuie să arate ce s-a întâmplat de fapt.\n\nO notă bună de predare îl lasă pe ofițerul următor să înțeleagă cartul în două minute: ce e normal, ce se schimbă, ce e în lucru și la ce să fie atent."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "The 0800 handover",
+    "ru": "Передача вахты в 08:00",
+    "ua": "Передача вахти о 08:00",
+    "pl": "Przekazanie wachty o 08:00",
+    "ro": "Predarea cartului la 08:00"
+   },
+   "scene": {
+    "en": "In the engine control room the Second Engineer hands the watch to the Third: the main engine, a rising exhaust temperature, an isolated generator, a night alarm and the plan for the fuel.",
+    "ru": "В ЦПУ Second Engineer передаёт вахту Third: главный двигатель, растущая температура выхлопа, выведенный генератор, ночной сигнал и план по топливу.",
+    "ua": "У ЦПК Second Engineer передає вахту Third: головний двигун, зростання температури вихлопу, виведений генератор, нічний сигнал і план щодо палива.",
+    "pl": "W centrali Second Engineer przekazuje wachtę Third: silnik główny, rosnąca temperatura spalin, odłączony generator, nocny alarm i plan na paliwo.",
+    "ro": "În camera de comandă, Second Engineer îi predă cartul lui Third: motorul principal, o temperatură de evacuare în creștere, un generator izolat, o alarmă de noapte și planul pentru combustibil."
+   },
+   "lines": [
+    {
+     "speaker": "Second Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Good morning. Ready for the handover?"
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Yes, Second. Go ahead."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Main engine at eighty-five revolutions, load seventy percent. Exhaust temperatures are normal, except unit four. It has risen by twenty degrees since midnight, to three hundred and ninety."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Unit four up twenty degrees to three ninety. Any idea why?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Not yet. Keep an eye on it. If it goes above four hundred and ten, call the Chief and inform the bridge."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Above four ten, call the Chief and inform the bridge. What about the generators?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Generators one and two are on the switchboard, sharing the load. Number three is isolated — the Fourth Engineer is overhauling a fuel injector. The permit is in the folder."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Number three isolated, permit in the folder. Any alarms during the night?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "One. High level in the bilge well at zero three hundred. We pumped it through the oily water separator, and it's in the Oil Record Book."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "And the fuel?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "We're burning from settling tank number two, and the purifiers are running normally. Remember the Chief's night orders: we start the changeover to low-sulphur fuel at fourteen hundred."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Changeover at fourteen hundred. I've done my round, and everything matches. I relieve you."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "russian",
+     "gender": "male",
+     "text": "Thank you. You have the watch."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Доброе утро. Готова к передаче?",
+     "ua": "Доброго ранку. Готова до передачі?",
+     "pl": "Dzień dobry. Gotowa do przekazania?",
+     "ro": "Bună dimineața. Gata de predare?"
+    },
+    {
+     "ru": "Да, Second. Слушаю.",
+     "ua": "Так, Second. Слухаю.",
+     "pl": "Tak, Second. Słucham.",
+     "ro": "Da, Second. Te ascult."
+    },
+    {
+     "ru": "Главный двигатель — восемьдесят пять оборотов, нагрузка семьдесят процентов. Температуры выхлопа в норме, кроме четвёртого цилиндра. С полуночи вырос на двадцать градусов, до трёхсот девяноста.",
+     "ua": "Головний двигун — вісімдесят п'ять обертів, навантаження сімдесят відсотків. Температури вихлопу в нормі, крім четвертого циліндра. З опівночі зріс на двадцять градусів, до трьохсот дев'яноста.",
+     "pl": "Silnik główny osiemdziesiąt pięć obrotów, obciążenie siedemdziesiąt procent. Temperatury spalin w normie, poza cylindrem czwartym. Od północy wzrosła o dwadzieścia stopni, do trzystu dziewięćdziesięciu.",
+     "ro": "Motorul principal la optzeci și cinci de turații, sarcină șaptezeci la sută. Temperaturile de evacuare sunt normale, cu excepția unității patru. De la miezul nopții a crescut cu douăzeci de grade, la trei sute nouăzeci."
+    },
+    {
+     "ru": "Четвёртый вырос на двадцать, до трёхсот девяноста. Есть мысли почему?",
+     "ua": "Четвертий зріс на двадцять, до трьохсот дев'яноста. Є думки чому?",
+     "pl": "Czwarty wzrósł o dwadzieścia, do trzystu dziewięćdziesięciu. Wiadomo dlaczego?",
+     "ro": "Patru a crescut cu douăzeci, la trei nouăzeci. Vreo idee de ce?"
+    },
+    {
+     "ru": "Пока нет. Присматривай. Если поднимется выше четырёхсот десяти — звони Chief и сообщи на мостик.",
+     "ua": "Поки ні. Наглядай. Якщо підніметься вище чотирьохсот десяти — дзвони Chief і повідом на місток.",
+     "pl": "Jeszcze nie. Miej to na oku. Jeśli przekroczy czterysta dziesięć, dzwoń do Chiefa i powiadom mostek.",
+     "ro": "Încă nu. Fii atentă. Dacă trece de patru sute zece, sună-l pe Chief și anunță puntea."
+    },
+    {
+     "ru": "Выше четырёхсот десяти — звонить Chief и сообщить на мостик. А генераторы?",
+     "ua": "Вище чотирьохсот десяти — дзвонити Chief і повідомити на місток. А генератори?",
+     "pl": "Powyżej czterystu dziesięciu dzwonię do Chiefa i powiadamiam mostek. A generatory?",
+     "ro": "Peste patru sute zece îl sun pe Chief și anunț puntea. Și generatoarele?"
+    },
+    {
+     "ru": "Первый и второй на ГРЩ, делят нагрузку. Третий выведен — Fourth Engineer перебирает топливную форсунку. Допуск в папке.",
+     "ua": "Перший і другий на ГРЩ, ділять навантаження. Третій виведено — Fourth Engineer перебирає паливну форсунку. Допуск у теці.",
+     "pl": "Jeden i dwa na rozdzielnicy, dzielą obciążenie. Trójka odłączona — Fourth Engineer remontuje wtryskiwacz. Zezwolenie jest w teczce.",
+     "ro": "Unu și doi sunt pe tablou și împart sarcina. Trei e izolat — Fourth Engineer revizuiește un injector. Permisul e în dosar."
+    },
+    {
+     "ru": "Третий выведен, допуск в папке. Ночью были сигналы?",
+     "ua": "Третій виведено, допуск у теці. Уночі були сигнали?",
+     "pl": "Trójka odłączona, zezwolenie w teczce. Były alarmy w nocy?",
+     "ro": "Trei izolat, permisul în dosar. Au fost alarme noaptea?"
+    },
+    {
+     "ru": "Один. Высокий уровень в льяльном колодце в три ноль-ноль. Откачали через сепаратор льяльных вод, записано в журнал нефтяных операций.",
+     "ua": "Один. Високий рівень у льяльному колодязі о третій нуль-нуль. Відкачали через сепаратор лляльних вод, записано в журнал нафтових операцій.",
+     "pl": "Jeden. Wysoki poziom w studzience zęzowej o trzeciej. Wypompowaliśmy przez odolejacz i jest wpisane do dziennika olejowego.",
+     "ro": "Una. Nivel ridicat în puțul de santină la ora trei. Am pompat prin separator și e trecut în registrul de hidrocarburi."
+    },
+    {
+     "ru": "А топливо?",
+     "ua": "А паливо?",
+     "pl": "A paliwo?",
+     "ro": "Și combustibilul?"
+    },
+    {
+     "ru": "Работаем из второй отстойной цистерны, сепараторы работают нормально. Помни ночные распоряжения Chief: в 14:00 начинаем перевод на малосернистое топливо.",
+     "ua": "Працюємо з другої відстійної цистерни, сепаратори працюють нормально. Пам'ятай нічні розпорядження Chief: о 14:00 починаємо переведення на малосірчисте паливо.",
+     "pl": "Pracujemy ze zbiornika osadowego numer dwa, wirówki pracują normalnie. Pamiętaj o poleceniach nocnych Chiefa: o 14:00 zaczynamy przejście na paliwo niskosiarkowe.",
+     "ro": "Ardem din tancul de decantare doi, purificatoarele merg normal. Ține minte ordinele de noapte ale lui Chief: la 14:00 începem trecerea pe combustibil cu sulf redus."
+    },
+    {
+     "ru": "Перевод в 14:00. Я сделала обход, всё сходится. Я вас сменяю.",
+     "ua": "Переведення о 14:00. Я зробила обхід, усе збігається. Я вас змінюю.",
+     "pl": "Przejście o 14:00. Zrobiłam obchód, wszystko się zgadza. Przejmuję wachtę.",
+     "ro": "Trecerea la 14:00. Am făcut rondul și totul se potrivește. Te schimb."
+    },
+    {
+     "ru": "Спасибо. Вахта ваша.",
+     "ua": "Дякую. Вахта ваша.",
+     "pl": "Dziękuję. Wachta jest twoja.",
+     "ro": "Mulțumesc. Ai cartul."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What are the main engine revolutions and load?",
+     "options": [
+      "70 rpm, 85%",
+      "85 rpm, 70%",
+      "85 rpm, 17%",
+      "58 rpm, 70%"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Eighty-five revolutions, load seventy percent.\"",
+      "ru": "«Eighty-five revolutions, seventy percent» — 85 оборотов, 70%.",
+      "ua": "«Eighty-five revolutions, seventy percent» — 85 обертів, 70%.",
+      "pl": "„Eighty-five revolutions, seventy percent” — 85 obr., 70%.",
+      "ro": "„Eighty-five revolutions, seventy percent” — 85 rot., 70%."
+     }
+    },
+    {
+     "q": "What has happened to unit four?",
+     "options": [
+      "It is isolated",
+      "It has fallen by 20°",
+      "It has stopped",
+      "Its exhaust temperature has risen by 20° to 390°"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Risen by twenty degrees since midnight, to three hundred and ninety.\"",
+      "ru": "«Risen by twenty degrees… to three hundred and ninety» — плюс 20°, до 390°.",
+      "ua": "«Risen by twenty degrees… to three hundred and ninety» — плюс 20°, до 390°.",
+      "pl": "„Risen by twenty degrees… to three hundred and ninety” — o 20°, do 390°.",
+      "ro": "„Risen by twenty degrees… to three hundred and ninety” — cu 20°, la 390°."
+     }
+    },
+    {
+     "q": "When must the Third Engineer call the Chief?",
+     "options": [
+      "If unit four goes above 410°",
+      "At 14:00",
+      "Never",
+      "At once"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"If it goes above four hundred and ten.\"",
+      "ru": "«Above four hundred and ten» — выше 410°.",
+      "ua": "«Above four hundred and ten» — вище 410°.",
+      "pl": "„Above four hundred and ten” — powyżej 410°.",
+      "ro": "„Above four hundred and ten” — peste 410°."
+     }
+    },
+    {
+     "q": "Why is generator three isolated?",
+     "options": [
+      "To save fuel",
+      "A fuel injector is being overhauled",
+      "The bridge asked",
+      "It is broken beyond repair"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Work in progress — with a permit.",
+      "ru": "Ведутся работы — по допуску.",
+      "ua": "Ведуться роботи — за допуском.",
+      "pl": "Trwa praca — na zezwolenie.",
+      "ro": "Lucrare în curs — cu permis."
+     }
+    },
+    {
+     "q": "What alarm was there during the night?",
+     "options": [
+      "High bilge level at 03:00",
+      "None",
+      "Low lube oil pressure",
+      "Fire at 03:00"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"High level in the bilge well at zero three hundred.\"",
+      "ru": "«High level in the bilge well at zero three hundred» — высокий уровень в льялах в 03:00.",
+      "ua": "«High level in the bilge well at zero three hundred» — високий рівень у льялах о 03:00.",
+      "pl": "„High level in the bilge well at zero three hundred” — wysoki poziom zęzy o 03:00.",
+      "ro": "„High level in the bilge well at zero three hundred” — nivel ridicat în santină la 03:00."
+     }
+    },
+    {
+     "q": "When does the Third Engineer say \"I relieve you\"?",
+     "options": [
+      "At 14:00",
+      "After her own round, when everything matches",
+      "Without checking",
+      "Before the Second has finished"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"I've done my round, and everything matches.\"",
+      "ru": "«I've done my round» — после своего обхода.",
+      "ua": "«I've done my round» — після свого обходу.",
+      "pl": "„I've done my round” — po własnym obchodzie.",
+      "ro": "„I've done my round” — după propriul rond."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "Changeover before the ECA",
+    "ru": "Перевод топлива перед ECA",
+    "ua": "Переведення палива перед ECA",
+    "pl": "Zmiana paliwa przed ECA",
+    "ro": "Schimbarea combustibilului înainte de ECA"
+   },
+   "scene": {
+    "en": "The Chief Engineer and the Third Engineer switch to low-sulphur fuel: the records MARPOL asks for, a temperature that falls too fast, and the report to the bridge.",
+    "ru": "Chief Engineer и Third Engineer переходят на малосернистое топливо: записи, которых требует МАРПОЛ, слишком быстро падающая температура и доклад на мостик.",
+    "ua": "Chief Engineer і Third Engineer переходять на малосірчисте паливо: записи, яких вимагає МАРПОЛ, надто швидке падіння температури й доповідь на місток.",
+    "pl": "Chief Engineer i Third Engineer przechodzą na paliwo niskosiarkowe: zapisy wymagane przez MARPOL, za szybko spadająca temperatura i meldunek na mostek.",
+    "ro": "Chief Engineer și Third Engineer trec pe combustibil cu sulf redus: înregistrările cerute de MARPOL, o temperatură care scade prea repede și raportul către punte."
+   },
+   "lines": [
+    {
+     "speaker": "Chief Engineer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Third, the bridge says we cross into the emission control area at eighteen hundred. Let's start the changeover now."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Yes, Chief. The procedure for this ship takes about three hours, so we'll finish in good time."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Good. First, write down the tank levels, the time and the ship's position. Then open the low-sulphur service tank and change the three-way valve slowly."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Tank levels, time and position first, then the valve slowly."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Make sure the fuel temperature doesn't drop too fast. Watch the viscosity and the fuel pump pressure."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Chief, the fuel temperature is falling quickly — eight degrees in five minutes."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Then slow down. Keep the valve where it is until the temperature is steady."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Valve held. The temperature is steady now, and the viscosity is within limits."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Chief, the changeover is complete at seventeen ten. Levels, time and position are recorded."
+    },
+    {
+     "speaker": "Chief Engineer",
+     "accent": "british",
+     "gender": "male",
+     "text": "Fifty minutes before the boundary. Well done. Inform the bridge, and write it in the logbook."
+    },
+    {
+     "speaker": "Third Engineer",
+     "accent": "indian",
+     "gender": "female",
+     "text": "Bridge, engine control room. Changeover to low-sulphur fuel completed at seventeen ten. The engine is running normally."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Third, мостик говорит, что мы входим в район контроля выбросов в 18:00. Начинаем перевод сейчас.",
+     "ua": "Third, місток каже, що ми входимо в район контролю викидів о 18:00. Починаємо переведення зараз.",
+     "pl": "Third, mostek mówi, że wchodzimy do obszaru kontroli emisji o 18:00. Zaczynamy przejście teraz.",
+     "ro": "Third, puntea spune că intrăm în zona de control al emisiilor la 18:00. Începem trecerea acum."
+    },
+    {
+     "ru": "Есть, Chief. По процедуре на этом судне это около трёх часов, так что успеем.",
+     "ua": "Є, Chief. За процедурою на цьому судні це близько трьох годин, тож устигнемо.",
+     "pl": "Tak, Chief. Procedura na tym statku trwa około trzech godzin, więc zdążymy.",
+     "ro": "Da, Chief. Procedura pe nava asta durează cam trei ore, deci terminăm la timp."
+    },
+    {
+     "ru": "Хорошо. Сначала запиши уровни в танках, время и место судна. Потом открой расходную цистерну малосернистого топлива и медленно переключи трёхходовой клапан.",
+     "ua": "Добре. Спочатку запиши рівні в танках, час і місце судна. Потім відкрий видаткову цистерну малосірчистого палива й повільно перемкни триходовий клапан.",
+     "pl": "Dobrze. Najpierw zapisz poziomy w zbiornikach, godzinę i pozycję statku. Potem otwórz zbiornik rozchodowy paliwa niskosiarkowego i powoli przełącz zawór trójdrogowy.",
+     "ro": "Bine. Întâi notează nivelurile din tancuri, ora și poziția navei. Apoi deschide tancul de serviciu cu sulf redus și schimbă încet valva cu trei căi."
+    },
+    {
+     "ru": "Сначала уровни, время и место, потом медленно клапан.",
+     "ua": "Спочатку рівні, час і місце, потім повільно клапан.",
+     "pl": "Najpierw poziomy, godzina i pozycja, potem powoli zawór.",
+     "ro": "Întâi nivelurile, ora și poziția, apoi încet valva."
+    },
+    {
+     "ru": "Следи, чтобы температура топлива не падала слишком быстро. Смотри за вязкостью и давлением топливных насосов.",
+     "ua": "Стеж, щоб температура палива не падала надто швидко. Дивись за в'язкістю й тиском паливних насосів.",
+     "pl": "Pilnuj, żeby temperatura paliwa nie spadała za szybko. Obserwuj lepkość i ciśnienie pomp paliwowych.",
+     "ro": "Ai grijă ca temperatura combustibilului să nu scadă prea repede. Urmărește vâscozitatea și presiunea pompelor de combustibil."
+    },
+    {
+     "ru": "Chief, температура топлива быстро падает — восемь градусов за пять минут.",
+     "ua": "Chief, температура палива швидко падає — вісім градусів за п'ять хвилин.",
+     "pl": "Chief, temperatura paliwa szybko spada — osiem stopni w pięć minut.",
+     "ro": "Chief, temperatura combustibilului scade repede — opt grade în cinci minute."
+    },
+    {
+     "ru": "Тогда притормози. Держи клапан, пока температура не стабилизируется.",
+     "ua": "Тоді пригальмуй. Тримай клапан, доки температура не стабілізується.",
+     "pl": "To zwolnij. Zostaw zawór, aż temperatura się ustabilizuje.",
+     "ro": "Atunci încetinește. Ține valva așa până se stabilizează temperatura."
+    },
+    {
+     "ru": "Клапан держу. Температура стабильна, вязкость в пределах.",
+     "ua": "Клапан тримаю. Температура стабільна, в'язкість у межах.",
+     "pl": "Zawór zatrzymany. Temperatura stabilna, lepkość w granicach.",
+     "ro": "Valva ținută. Temperatura e stabilă, vâscozitatea în limite."
+    },
+    {
+     "ru": "Chief, перевод завершён в 17:10. Уровни, время и место записаны.",
+     "ua": "Chief, переведення завершено о 17:10. Рівні, час і місце записано.",
+     "pl": "Chief, przejście zakończone o 17:10. Poziomy, godzina i pozycja zapisane.",
+     "ro": "Chief, trecerea s-a încheiat la 17:10. Nivelurile, ora și poziția sunt notate."
+    },
+    {
+     "ru": "За пятьдесят минут до границы. Молодец. Сообщи на мостик и запиши в журнал.",
+     "ua": "За п'ятдесят хвилин до межі. Молодець. Повідом на місток і запиши в журнал.",
+     "pl": "Pięćdziesiąt minut przed granicą. Dobra robota. Powiadom mostek i wpisz do dziennika.",
+     "ro": "Cu cincizeci de minute înainte de limită. Bravo. Anunță puntea și trece în jurnal."
+    },
+    {
+     "ru": "Мостик, ЦПУ. Перевод на малосернистое топливо завершён в 17:10. Двигатель работает нормально.",
+     "ua": "Місток, ЦПК. Переведення на малосірчисте паливо завершено о 17:10. Двигун працює нормально.",
+     "pl": "Mostek, centrala. Przejście na paliwo niskosiarkowe zakończone o 17:10. Silnik pracuje normalnie.",
+     "ro": "Puntea, camera de comandă. Trecerea pe combustibil cu sulf redus s-a încheiat la 17:10. Motorul funcționează normal."
+    }
+   ],
+   "questions": [
+    {
+     "q": "When does the ship enter the emission control area?",
+     "options": [
+      "At 18:00",
+      "At 08:00",
+      "At 14:00",
+      "At 17:10"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"We cross into the emission control area at eighteen hundred.\"",
+      "ru": "«At eighteen hundred» — в 18:00.",
+      "ua": "«At eighteen hundred» — о 18:00.",
+      "pl": "„At eighteen hundred” — o 18:00.",
+      "ro": "„At eighteen hundred” — la 18:00."
+     }
+    },
+    {
+     "q": "What must be written down first?",
+     "options": [
+      "The cook's menu",
+      "Only the time",
+      "Tank levels, time and position",
+      "Nothing until the end"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "MARPOL Annex VI wants tank volumes, time and position recorded.",
+      "ru": "МАРПОЛ VI требует записать объёмы, время и место.",
+      "ua": "МАРПОЛ VI вимагає записати об'єми, час і місце.",
+      "pl": "MARPOL VI wymaga zapisu ilości, godziny i pozycji.",
+      "ro": "MARPOL VI cere notarea volumelor, orei și poziției."
+     }
+    },
+    {
+     "q": "Why must the changeover be slow?",
+     "options": [
+      "Because the bridge asked",
+      "It is not important",
+      "To save fuel",
+      "A fast temperature drop changes viscosity and can make fuel pumps stick"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "Thermal shock and viscosity.",
+      "ru": "Тепловой удар и вязкость.",
+      "ua": "Тепловий удар і в'язкість.",
+      "pl": "Szok termiczny i lepkość.",
+      "ro": "Șoc termic și vâscozitate."
+     }
+    },
+    {
+     "q": "How fast did the fuel temperature fall?",
+     "options": [
+      "8 degrees in 15 minutes",
+      "18 degrees in 5 minutes",
+      "8 degrees in 5 minutes",
+      "5 degrees in 8 minutes"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Eight degrees in five minutes.\"",
+      "ru": "«Eight degrees in five minutes» — восемь градусов за пять минут.",
+      "ua": "«Eight degrees in five minutes» — вісім градусів за п'ять хвилин.",
+      "pl": "„Eight degrees in five minutes” — osiem stopni w pięć minut.",
+      "ro": "„Eight degrees in five minutes” — opt grade în cinci minute."
+     }
+    },
+    {
+     "q": "When was the changeover completed?",
+     "options": [
+      "18:00",
+      "17:10",
+      "17:50",
+      "14:00"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Complete at seventeen ten\" — fifty minutes before the boundary.",
+      "ru": "«Seventeen ten» — 17:10, за 50 минут до границы.",
+      "ua": "«Seventeen ten» — 17:10, за 50 хвилин до межі.",
+      "pl": "„Seventeen ten” — 17:10, pięćdziesiąt minut przed granicą.",
+      "ro": "„Seventeen ten” — 17:10, cu cincizeci de minute înainte."
+     }
+    },
+    {
+     "q": "Whom does the Third Engineer inform at the end?",
+     "options": [
+      "Nobody",
+      "The bridge",
+      "The barge",
+      "The agent"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "The bridge must know the ship is on compliant fuel.",
+      "ru": "Мостик должен знать, что судно на допустимом топливе.",
+      "ua": "Місток має знати, що судно на допустимому паливі.",
+      "pl": "Mostek musi wiedzieć, że statek pracuje na właściwym paliwie.",
+      "ro": "Puntea trebuie să știe că nava e pe combustibil conform."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Describing trends: rise, fall, by, to, steady",
+    "ru": "Описание тенденций: rise, fall, by, to, steady",
+    "ua": "Опис тенденцій: rise, fall, by, to, steady",
+    "pl": "Opisywanie trendów: rise, fall, by, to, steady",
+    "ro": "Descrierea tendințelor: rise, fall, by, to, steady"
+   },
+   "body": {
+    "en": "A handover is about **what is changing**. The verbs: **rise**, **increase**, **go up** / **fall**, **drop**, **decrease**, **go down** / **stay steady**.\n\n• **by** = the size of the change; **to** = the new value: Unit four **has risen by** twenty degrees **to** three hundred and ninety.\n• **from** … **to**: The pressure **has dropped from** four **to** three point five bar.\n• **Present Perfect** for a change up to now: It **has risen** since midnight.\n• **Present Continuous** for a change still happening: The temperature **is falling** quickly.\n• **steady**: The temperature **is steady** now.",
+    "ru": "При передаче вахты главное — **что меняется**. Глаголы: **rise**, **increase**, **go up** — расти / **fall**, **drop**, **decrease**, **go down** — падать / **stay steady** — оставаться стабильным.\n\n• **by** — на сколько; **to** — до какого значения: Unit four **has risen by** twenty degrees **to** three hundred and ninety. — Четвёртый вырос на 20 градусов, до 390.\n• **from** … **to** — с … до: The pressure **has dropped from** four **to** three point five bar. — Давление упало с 4 до 3,5 бар.\n• **Present Perfect** — изменение к этому моменту: It **has risen** since midnight. — Выросла с полуночи.\n• **Present Continuous** — изменение продолжается: The temperature **is falling** quickly. — Температура быстро падает.\n• **steady**: The temperature **is steady** now. — Температура теперь стабильна.",
+    "ua": "Під час передачі вахти головне — **що змінюється**. Дієслова: **rise**, **increase**, **go up** — зростати / **fall**, **drop**, **decrease**, **go down** — падати / **stay steady** — лишатися стабільним.\n\n• **by** — на скільки; **to** — до якого значення: Unit four **has risen by** twenty degrees **to** three hundred and ninety. — Четвертий зріс на 20 градусів, до 390.\n• **from** … **to** — з … до: The pressure **has dropped from** four **to** three point five bar. — Тиск упав із 4 до 3,5 бар.\n• **Present Perfect** — зміна до цього моменту: It **has risen** since midnight. — Зросла з опівночі.\n• **Present Continuous** — зміна триває: The temperature **is falling** quickly. — Температура швидко падає.\n• **steady**: The temperature **is steady** now. — Температура тепер стабільна.",
+    "pl": "Przy przekazaniu wachty najważniejsze jest, **co się zmienia**. Czasowniki: **rise**, **increase**, **go up** — rosnąć / **fall**, **drop**, **decrease**, **go down** — spadać / **stay steady** — pozostawać stabilnym.\n\n• **by** — o ile; **to** — do jakiej wartości: Unit four **has risen by** twenty degrees **to** three hundred and ninety. — Czwarty wzrósł o 20 stopni, do 390.\n• **from** … **to** — z … do: The pressure **has dropped from** four **to** three point five bar. — Ciśnienie spadło z 4 do 3,5 bara.\n• **Present Perfect** — zmiana do teraz: It **has risen** since midnight. — Wzrosła od północy.\n• **Present Continuous** — zmiana trwa: The temperature **is falling** quickly. — Temperatura szybko spada.\n• **steady**: The temperature **is steady** now. — Temperatura jest teraz stabilna.",
+    "ro": "La predarea cartului contează **ce se schimbă**. Verbele: **rise**, **increase**, **go up** — a crește / **fall**, **drop**, **decrease**, **go down** — a scădea / **stay steady** — a rămâne stabil.\n\n• **by** — cu cât; **to** — la ce valoare: Unit four **has risen by** twenty degrees **to** three hundred and ninety. — Unitatea patru a crescut cu 20 de grade, la 390.\n• **from** … **to** — de la … la: The pressure **has dropped from** four **to** three point five bar. — Presiunea a scăzut de la 4 la 3,5 bari.\n• **Present Perfect** — schimbare până acum: It **has risen** since midnight. — A crescut de la miezul nopții.\n• **Present Continuous** — schimbare în desfășurare: The temperature **is falling** quickly. — Temperatura scade repede.\n• **steady**: The temperature **is steady** now. — Temperatura e acum stabilă."
+   },
+   "examples": [
+    "Unit four has risen by twenty degrees to three hundred and ninety.",
+    "The pressure has dropped from four to three point five bar.",
+    "It has risen since midnight.",
+    "The fuel temperature is falling quickly.",
+    "The temperature is steady now."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Четвёртый цилиндр вырос на двадцать градусов, до трёхсот девяноста.",
+     "ua": "Четвертий циліндр зріс на двадцять градусів, до трьохсот дев'яноста.",
+     "pl": "Cylinder czwarty wzrósł o dwadzieścia stopni, do trzystu dziewięćdziesięciu.",
+     "ro": "Unitatea patru a crescut cu douăzeci de grade, la trei sute nouăzeci."
+    },
+    {
+     "ru": "Давление упало с четырёх до трёх и пяти десятых бар.",
+     "ua": "Тиск упав із чотирьох до трьох і п'яти десятих бар.",
+     "pl": "Ciśnienie spadło z czterech do trzech i pół bara.",
+     "ro": "Presiunea a scăzut de la patru la trei virgulă cinci bari."
+    },
+    {
+     "ru": "Она выросла с полуночи.",
+     "ua": "Вона зросла з опівночі.",
+     "pl": "Wzrosła od północy.",
+     "ro": "A crescut de la miezul nopții."
+    },
+    {
+     "ru": "Температура топлива быстро падает.",
+     "ua": "Температура палива швидко падає.",
+     "pl": "Temperatura paliwa szybko spada.",
+     "ro": "Temperatura combustibilului scade repede."
+    },
+    {
+     "ru": "Температура теперь стабильна.",
+     "ua": "Температура тепер стабільна.",
+     "pl": "Temperatura jest teraz stabilna.",
+     "ro": "Temperatura e acum stabilă."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Passing on instructions: keep an eye on, make sure, if… call",
+     "ru": "Передача указаний: keep an eye on, make sure, if… call",
+     "ua": "Передача вказівок: keep an eye on, make sure, if… call",
+     "pl": "Przekazywanie poleceń: keep an eye on, make sure, if… call",
+     "ro": "Transmiterea instrucțiunilor: keep an eye on, make sure, if… call"
+    },
+    "body": {
+     "en": "At a handover you pass on what to watch and when to act:\n• **Keep an eye on** unit four. — watch it\n• **Make sure** (that) the temperature doesn't drop too fast.\n• **Remember to** start the changeover at fourteen hundred. / **Don't forget to** sign the log.\n• **If** it goes above four hundred and ten, **call** the Chief.\n• **The Chief wants you to** inform the bridge.\n\nAfter **if** and **make sure**, use the **present**, even for the future: If it **goes** above… — not \"will go\". ",
+     "ru": "При передаче вахты вы передаёте, за чем следить и когда действовать:\n• **Keep an eye on** unit four. — присматривай за четвёртым\n• **Make sure** (that) the temperature doesn't drop too fast. — Следи, чтобы температура не падала слишком быстро.\n• **Remember to** start the changeover at fourteen hundred. — Не забудь начать перевод в 14:00. / **Don't forget to** sign the log. — Не забудь расписаться в журнале.\n• **If** it goes above four hundred and ten, **call** the Chief. — Если выше 410 — звони Chief.\n• **The Chief wants you to** inform the bridge. — Chief просит тебя сообщить на мостик.\n\nПосле **if** и **make sure** — **настоящее** время, даже о будущем: If it **goes** above… — не «will go».",
+     "ua": "Під час передачі вахти ви передаєте, за чим стежити й коли діяти:\n• **Keep an eye on** unit four. — наглядай за четвертим\n• **Make sure** (that) the temperature doesn't drop too fast. — Стеж, щоб температура не падала надто швидко.\n• **Remember to** start the changeover at fourteen hundred. — Не забудь почати переведення о 14:00. / **Don't forget to** sign the log. — Не забудь розписатися в журналі.\n• **If** it goes above four hundred and ten, **call** the Chief. — Якщо вище 410 — дзвони Chief.\n• **The Chief wants you to** inform the bridge. — Chief просить тебе повідомити на місток.\n\nПісля **if** і **make sure** — **теперішній** час, навіть про майбутнє: If it **goes** above… — не «will go».",
+     "pl": "Przy przekazaniu przekazujesz, na co uważać i kiedy działać:\n• **Keep an eye on** unit four. — miej oko na czwarty\n• **Make sure** (that) the temperature doesn't drop too fast. — Pilnuj, żeby temperatura nie spadała za szybko.\n• **Remember to** start the changeover at fourteen hundred. — Pamiętaj, żeby zacząć zmianę o 14:00. / **Don't forget to** sign the log. — Nie zapomnij podpisać dziennika.\n• **If** it goes above four hundred and ten, **call** the Chief. — Jeśli przekroczy 410, dzwoń do Chiefa.\n• **The Chief wants you to** inform the bridge. — Chief chce, żebyś powiadomił mostek.\n\nPo **if** i **make sure** — czas **teraźniejszy**, nawet o przyszłości: If it **goes** above… — nie „will go”.",
+     "ro": "La predare transmiți la ce să fie atent și când să acționeze:\n• **Keep an eye on** unit four. — fii atent la unitatea patru\n• **Make sure** (that) the temperature doesn't drop too fast. — Ai grijă ca temperatura să nu scadă prea repede.\n• **Remember to** start the changeover at fourteen hundred. — Nu uita să începi schimbarea la 14:00. / **Don't forget to** sign the log. — Nu uita să semnezi jurnalul.\n• **If** it goes above four hundred and ten, **call** the Chief. — Dacă trece de 410, sună-l pe Chief.\n• **The Chief wants you to** inform the bridge. — Chief vrea să anunți puntea.\n\nDupă **if** și **make sure** — **prezentul**, chiar despre viitor: If it **goes** above… — nu „will go”."
+    },
+    "examples": [
+     "Keep an eye on unit four.",
+     "Make sure the temperature doesn't drop too fast.",
+     "Remember to start the changeover at fourteen hundred.",
+     "If it goes above four hundred and ten, call the Chief.",
+     "The Chief wants you to inform the bridge."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Присматривай за четвёртым цилиндром.",
+      "ua": "Наглядай за четвертим циліндром.",
+      "pl": "Miej oko na cylinder czwarty.",
+      "ro": "Fii atent la unitatea patru."
+     },
+     {
+      "ru": "Следи, чтобы температура не падала слишком быстро.",
+      "ua": "Стеж, щоб температура не падала надто швидко.",
+      "pl": "Pilnuj, żeby temperatura nie spadała za szybko.",
+      "ro": "Ai grijă ca temperatura să nu scadă prea repede."
+     },
+     {
+      "ru": "Не забудь начать перевод в 14:00.",
+      "ua": "Не забудь почати переведення о 14:00.",
+      "pl": "Pamiętaj, żeby zacząć zmianę o 14:00.",
+      "ro": "Nu uita să începi schimbarea la 14:00."
+     },
+     {
+      "ru": "Если поднимется выше четырёхсот десяти — звони Chief.",
+      "ua": "Якщо підніметься вище чотирьохсот десяти — дзвони Chief.",
+      "pl": "Jeśli przekroczy czterysta dziesięć, dzwoń do Chiefa.",
+      "ro": "Dacă trece de patru sute zece, sună-l pe Chief."
+     },
+     {
+      "ru": "Chief просит тебя сообщить на мостик.",
+      "ua": "Chief просить тебе повідомити на місток.",
+      "pl": "Chief chce, żebyś powiadomił mostek.",
+      "ro": "Chief vrea să anunți puntea."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "purifier",
+    "options": [
+     "pacifier",
+     "purifier",
+     "purser",
+     "perimeter"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "viscosity",
+    "options": [
+     "visibility",
+     "vicinity",
+     "velocity",
+     "viscosity"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Viscosity — how thick a liquid is; velocity — speed; visibility — how far you can see.",
+     "ru": "Viscosity — вязкость; velocity — скорость; visibility — видимость.",
+     "ua": "Viscosity — в'язкість; velocity — швидкість; visibility — видимість.",
+     "pl": "Viscosity — lepkość; velocity — prędkość; visibility — widoczność.",
+     "ro": "Viscosity — vâscozitate; velocity — viteză; visibility — vizibilitate."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Risen by twenty degrees to three hundred and ninety.",
+    "options": [
+     "+20° → 309°",
+     "−20° → 390°",
+     "+20° → 390°",
+     "+30° → 290°"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Changeover completed at seventeen ten.",
+    "options": [
+     "17:10",
+     "19:10",
+     "17:01",
+     "07:10"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "handover",
+      "tr": {
+       "en": "passing the watch to the next officer",
+       "ru": "передача (сдача-приём) вахты",
+       "ua": "передача (здача-приймання) вахти",
+       "pl": "przekazanie wachty",
+       "ro": "predarea cartului"
+      }
+     },
+     {
+      "en": "relieve",
+      "tr": {
+       "en": "to take over the watch from someone",
+       "ru": "сменить (принять вахту)",
+       "ua": "змінити (прийняти вахту)",
+       "pl": "zluzować (przejąć wachtę)",
+       "ro": "a schimba (a prelua cartul)"
+      }
+     },
+     {
+      "en": "engine control room",
+      "tr": {
+       "en": "the room with the engine room's controls and alarms; ECR",
+       "ru": "ЦПУ — центральный пост управления",
+       "ua": "ЦПК — центральний пост керування",
+       "pl": "centrala manewrowo-kontrolna (ECR)",
+       "ro": "camera de comandă a mașinilor (ECR)"
+      }
+     },
+     {
+      "en": "switchboard",
+      "tr": {
+       "en": "the main electrical panel where generators are connected",
+       "ru": "главный распределительный щит (ГРЩ)",
+       "ua": "головний розподільний щит (ГРЩ)",
+       "pl": "rozdzielnica główna",
+       "ro": "tabloul principal de distribuție"
+      }
+     },
+     {
+      "en": "night orders",
+      "tr": {
+       "en": "the Chief Engineer's written instructions for the night",
+       "ru": "ночные распоряжения",
+       "ua": "нічні розпорядження",
+       "pl": "polecenia nocne",
+       "ro": "ordinele de noapte"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "injector",
+      "tr": {
+       "en": "the valve that sprays fuel into the cylinder",
+       "ru": "форсунка",
+       "ua": "форсунка",
+       "pl": "wtryskiwacz",
+       "ro": "injector"
+      }
+     },
+     {
+      "en": "purifier",
+      "tr": {
+       "en": "a centrifuge that cleans fuel or lube oil",
+       "ru": "сепаратор топлива/масла",
+       "ua": "сепаратор палива/оливи",
+       "pl": "wirówka (paliwa lub oleju)",
+       "ro": "purificator (separator centrifugal)"
+      }
+     },
+     {
+      "en": "settling tank",
+      "tr": {
+       "en": "a tank where water and dirt settle out of the fuel",
+       "ru": "отстойная цистерна",
+       "ua": "відстійна цистерна",
+       "pl": "zbiornik osadowy",
+       "ro": "tanc de decantare"
+      }
+     },
+     {
+      "en": "bilge",
+      "tr": {
+       "en": "the lowest part of the engine room where water and oil collect",
+       "ru": "льяла",
+       "ua": "льяла",
+       "pl": "zęza",
+       "ro": "santină"
+      }
+     },
+     {
+      "en": "viscosity",
+      "tr": {
+       "en": "how thick a liquid is",
+       "ru": "вязкость",
+       "ua": "в'язкість",
+       "pl": "lepkość",
+       "ro": "vâscozitate"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "generator",
+    "answer": "generator"
+   },
+   {
+    "type": "type",
+    "say": "I relieve you.",
+    "answer": "i relieve you"
+   },
+   {
+    "type": "type",
+    "say": "Keep an eye on it.",
+    "answer": "keep an eye on it"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report a rising temperature",
+     "ru": "Доложите о росте температуры",
+     "ua": "Доповідайте про зростання температури",
+     "pl": "Zamelduj rosnącą temperaturę",
+     "ro": "Raportează o temperatură în creștere"
+    },
+    "options": [
+     "Unit four up, problem.",
+     "Unit four rises to twenty by three ninety.",
+     "Unit four has risen by twenty degrees to three hundred and ninety.",
+     "Unit four is more hot, maybe twenty."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "by = how much, to = the new value.",
+     "ru": "by — на сколько, to — до какого значения.",
+     "ua": "by — на скільки, to — до якого значення.",
+     "pl": "by — o ile, to — do jakiej wartości.",
+     "ro": "by — cu cât, to — la ce valoare."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Take over the watch",
+     "ru": "Примите вахту",
+     "ua": "Прийміть вахту",
+     "pl": "Przejmij wachtę",
+     "ro": "Preia cartul"
+    },
+    "options": [
+     "Bye, Second.",
+     "I've done my round, and everything matches. I relieve you.",
+     "OK, go sleep.",
+     "I take watch maybe."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Your own round first, then \"I relieve you\".",
+     "ru": "Сначала свой обход, потом «I relieve you».",
+     "ua": "Спершу свій обхід, потім «I relieve you».",
+     "pl": "Najpierw własny obchód, potem „I relieve you”.",
+     "ro": "Întâi propriul rond, apoi „I relieve you”."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell the next watch when to call the Chief",
+     "ru": "Скажите следующей вахте, когда звонить Chief",
+     "ua": "Скажіть наступній вахті, коли дзвонити Chief",
+     "pl": "Powiedz następnej wachcie, kiedy dzwonić do Chiefa",
+     "ro": "Spune-i cartului următor când să-l sune pe Chief"
+    },
+    "options": [
+     "If it will go above four hundred and ten, you will call.",
+     "Call Chief if you want.",
+     "If it goes above four hundred and ten, call the Chief.",
+     "When above, Chief."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "If + present, then the order.",
+     "ru": "If + настоящее, потом команда.",
+     "ua": "If + теперішній, потім команда.",
+     "pl": "If + teraźniejszy, potem polecenie.",
+     "ro": "If + prezent, apoi ordinul."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Unit four has risen ___ twenty degrees.",
+    "options": [
+     "at",
+     "with",
+     "to",
+     "by"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "by = the size of the change.",
+     "ru": "by — величина изменения.",
+     "ua": "by — величина зміни.",
+     "pl": "by — wielkość zmiany.",
+     "ro": "by — mărimea schimbării."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "It has risen by twenty degrees ___ three hundred and ninety.",
+    "options": [
+     "until",
+     "at",
+     "by",
+     "to"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "to = the new value.",
+     "ru": "to — новое значение.",
+     "ua": "to — нове значення.",
+     "pl": "to — nowa wartość.",
+     "ro": "to — valoarea nouă."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The fuel temperature ___ falling quickly.",
+    "options": [
+     "is",
+     "was being",
+     "has",
+     "does"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Happening now: Present Continuous.",
+     "ru": "Происходит сейчас — Present Continuous.",
+     "ua": "Відбувається зараз — Present Continuous.",
+     "pl": "Dzieje się teraz — Present Continuous.",
+     "ro": "Se întâmplă acum — Present Continuous."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "If it ___ above four hundred and ten, call the Chief.",
+    "options": [
+     "will go",
+     "went",
+     "goes",
+     "going"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "After if: present.",
+     "ru": "После if — настоящее.",
+     "ua": "Після if — теперішній.",
+     "pl": "Po if — teraźniejszy.",
+     "ro": "După if — prezentul."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Inside an ECA, the sulphur limit is ___.",
+    "options": [
+     "0.50%",
+     "0.10%",
+     "1.00%",
+     "3.50%"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "MARPOL Annex VI reg. 14.",
+     "ru": "МАРПОЛ VI, правило 14.",
+     "ua": "МАРПОЛ VI, правило 14.",
+     "pl": "MARPOL VI, prawidło 14.",
+     "ro": "MARPOL VI, regula 14."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "an eye",
+     "keep",
+     "on unit four"
+    ],
+    "answer": "keep an eye on unit four",
+    "hint": {
+     "en": "Keep an eye on unit four.",
+     "ru": "Присматривай за четвёртым.",
+     "ua": "Наглядай за четвертим.",
+     "pl": "Miej oko na czwarty.",
+     "ro": "Fii atent la unitatea patru."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "number three",
+     "isolated"
+    ],
+    "answer": "number three is isolated",
+    "hint": {
+     "en": "Number three is isolated.",
+     "ru": "Третий выведен.",
+     "ua": "Третій виведено.",
+     "pl": "Numer trzy jest odłączony.",
+     "ro": "Numărul trei e izolat."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the watch",
+     "you",
+     "have"
+    ],
+    "answer": "you have the watch",
+    "hint": {
+     "en": "You have the watch.",
+     "ru": "Вахта ваша.",
+     "ua": "Вахта ваша.",
+     "pl": "Wachta jest twoja.",
+     "ro": "Ai cartul."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Which STCW section sets the principles for an engineering watch?",
+    "options": [
+     "MARPOL Annex I",
+     "STCW Code A-VIII/2",
+     "SOLAS III/19",
+     "STCW Code A-VI/1"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A-VIII/2: watchkeeping.",
+     "ru": "A-VIII/2 — несение вахты.",
+     "ua": "A-VIII/2 — несення вахти.",
+     "pl": "A-VIII/2 — pełnienie wachty.",
+     "ro": "A-VIII/2 — serviciul de cart."
+    }
+   },
+   {
+    "q": "The relieving officer takes over:",
+    "options": [
+     "as soon as the clock says so",
+     "only if the Chief is present",
+     "only when satisfied about the state of the machinery",
+     "without a round"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Satisfied first, then take over.",
+     "ru": "Сначала убедиться, потом принять.",
+     "ua": "Спершу переконатися, потім прийняти.",
+     "pl": "Najpierw upewnić się, potem przejąć.",
+     "ro": "Întâi convins, apoi preia."
+    }
+   },
+   {
+    "q": "May an officer hand over to someone clearly unfit for duty?",
+    "options": [
+     "No",
+     "Yes, if the shift is over",
+     "Yes, in port",
+     "Only at night"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "STCW: not to someone clearly unfit.",
+     "ru": "ПДНВ: не тому, кто явно не способен.",
+     "ua": "ПДНВ: не тому, хто явно не здатний.",
+     "pl": "STCW: nie komuś wyraźnie niezdolnemu.",
+     "ro": "STCW: nu cuiva vădit inapt."
+    }
+   },
+   {
+    "q": "UMS means:",
+    "options": [
+     "the engine room is periodically unattended",
+     "the ship is in dry dock",
+     "the main engine is stopped",
+     "the Chief is on leave"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Unmanned machinery space.",
+     "ru": "Безвахтенное машинное отделение.",
+     "ua": "Безвахтове машинне відділення.",
+     "pl": "Bezwachtowa siłownia.",
+     "ro": "Compartiment mașini nesupravegheat."
+    }
+   },
+   {
+    "q": "Which SOLAS chapter covers periodically unattended machinery spaces?",
+    "options": [
+     "II-1, part E",
+     "XI-2",
+     "V",
+     "III"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "SOLAS II-1, part E.",
+     "ru": "СОЛАС II-1, часть E.",
+     "ua": "СОЛАС II-1, частина E.",
+     "pl": "SOLAS II-1, część E.",
+     "ro": "SOLAS II-1, partea E."
+    }
+   },
+   {
+    "q": "The sulphur limit inside an emission control area is:",
+    "options": [
+     "3.50%",
+     "0.10%",
+     "0.50%",
+     "0.05%"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "MARPOL Annex VI reg. 14.",
+     "ru": "МАРПОЛ VI, правило 14.",
+     "ua": "МАРПОЛ VI, правило 14.",
+     "pl": "MARPOL VI, prawidło 14.",
+     "ro": "MARPOL VI, regula 14."
+    }
+   },
+   {
+    "q": "Since 1 May 2025 a SOx ECA also covers:",
+    "options": [
+     "the Red Sea",
+     "the Black Sea",
+     "the Mediterranean Sea",
+     "the Indian Ocean"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "The Mediterranean SOx ECA took effect on 1 May 2025.",
+     "ru": "Средиземноморский район действует с 1 мая 2025 года.",
+     "ua": "Середземноморський район діє з 1 травня 2025 року.",
+     "pl": "Śródziemnomorski ECA obowiązuje od 1 maja 2025 r.",
+     "ro": "ECA mediteraneeană e în vigoare din 1 mai 2025."
+    }
+   },
+   {
+    "q": "At a fuel changeover, MARPOL requires a record of:",
+    "options": [
+     "only the time",
+     "fuel volumes in each tank, date, time and position",
+     "nothing",
+     "the crew list"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Regulation 14: volumes, date, time, position.",
+     "ru": "Правило 14: объёмы, дата, время, место.",
+     "ua": "Правило 14: об'єми, дата, час, місце.",
+     "pl": "Prawidło 14: ilości, data, godzina, pozycja.",
+     "ro": "Regula 14: volume, dată, oră, poziție."
+    }
+   },
+   {
+    "q": "Why is a changeover done slowly?",
+    "options": [
+     "A fast temperature drop changes viscosity and can make fuel pumps stick",
+     "To burn more fuel",
+     "To keep the bridge happy",
+     "It isn't"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Thermal shock and viscosity.",
+     "ru": "Тепловой удар и вязкость.",
+     "ua": "Тепловий удар і в'язкість.",
+     "pl": "Szok termiczny i lepkość.",
+     "ro": "Șoc termic și vâscozitate."
+    }
+   },
+   {
+    "q": "Bilge water pumped through the oily water separator is recorded in:",
+    "options": [
+     "nowhere",
+     "the deck log only",
+     "the Garbage Record Book",
+     "the Oil Record Book Part I"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "ORB Part I: machinery space operations.",
+     "ru": "Журнал нефтяных операций, часть I.",
+     "ua": "Журнал нафтових операцій, частина I.",
+     "pl": "Dziennik olejowy, część I.",
+     "ro": "Registrul de hidrocarburi, partea I."
+    }
+   },
+   {
+    "q": "The pressure ___ from four to three point five bar.",
+    "options": [
+     "dropped by to",
+     "has dropped",
+     "has dropped by",
+     "is drop"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "from … to: has dropped.",
+     "ru": "from … to: has dropped.",
+     "ua": "from … to: has dropped.",
+     "pl": "from … to: has dropped.",
+     "ro": "from … to: has dropped."
+    }
+   },
+   {
+    "q": "Make sure the temperature ___ too fast.",
+    "options": [
+     "not drop",
+     "doesn't drop",
+     "won't drop",
+     "didn't dropped"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "After make sure: present.",
+     "ru": "После make sure — настоящее.",
+     "ua": "Після make sure — теперішній.",
+     "pl": "Po make sure — teraźniejszy.",
+     "ro": "După make sure — prezentul."
+    }
+   },
+   {
+    "q": "When should the engineer of the watch inform the bridge?",
+    "options": [
+     "Of anything that may affect speed, steering or safety",
+     "Only when the Chief agrees",
+     "Never",
+     "Only at the end of the contract"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "STCW: without delay.",
+     "ru": "ПДНВ: без промедления.",
+     "ua": "ПДНВ: без зволікання.",
+     "pl": "STCW: bez zwłoki.",
+     "ro": "STCW: fără întârziere."
+    }
+   },
+   {
+    "q": "A reading is rising slowly but is still inside its limits. At the handover you:",
+    "options": [
+     "say nothing — it's inside limits",
+     "tell the next officer the trend and when to call",
+     "stop the engine",
+     "switch off the alarm"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A trend matters more than one reading.",
+     "ru": "Тенденция важнее одного показания.",
+     "ua": "Тенденція важливіша за одне показання.",
+     "pl": "Trend jest ważniejszy niż jeden odczyt.",
+     "ro": "Tendința contează mai mult decât o citire."
+    }
+   },
+   {
+    "q": "Who decides when the engine room goes back from UMS to a manned watch?",
+    "options": [
+     "The pilot only",
+     "The agent",
+     "The Chief Engineer (and it is required for manoeuvring)",
+     "The cook"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Manoeuvring, narrow waters, or the Chief's decision.",
+     "ru": "Маневры, узкости или решение Chief.",
+     "ua": "Маневри, вузькості чи рішення Chief.",
+     "pl": "Manewry, wody ograniczone lub decyzja Chiefa.",
+     "ro": "Manevre, ape înguste sau decizia lui Chief."
+    }
+   }
+  ]
+ }
+}

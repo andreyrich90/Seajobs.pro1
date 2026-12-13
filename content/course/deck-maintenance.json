@@ -1,0 +1,2172 @@
+{
+ "slug": "deck-maintenance",
+ "module": 17,
+ "position": 1,
+ "free": false,
+ "track": "deck",
+ "audience": "ratings",
+ "title": {
+  "en": "Deck maintenance: tools, chipping and painting",
+  "ru": "Палубные работы: инструмент, обивка ржавчины, покраска",
+  "ua": "Палубні роботи: інструмент, обивання іржі, фарбування",
+  "pl": "Prace pokładowe: narzędzia, skuwanie i malowanie",
+  "ro": "Întreținerea punții: scule, ciocănire și vopsire"
+ },
+ "summary": {
+  "en": "The Bosun's briefing and an afternoon check: chipping tools and PPE, surface preparation, primer and topcoat, two-component paint, the paint locker, oily rags and MARPOL Annex V.",
+  "ru": "Инструктаж Bosun и проверка после обеда: инструмент и СИЗ, подготовка поверхности, грунт и финишный слой, двухкомпонентная краска, малярка, промасленная ветошь и МАРПОЛ, Приложение V.",
+  "ua": "Інструктаж Bosun і перевірка після обіду: інструмент і ЗІЗ, підготовка поверхні, ґрунт і фінішний шар, двокомпонентна фарба, малярка, промаслене ганчір'я й МАРПОЛ, Додаток V.",
+  "pl": "Odprawa Bosuna i popołudniowa kontrola: narzędzia i ŚOI, przygotowanie powierzchni, podkład i farba nawierzchniowa, farba dwuskładnikowa, magazyn farb, zaolejone szmaty i MARPOL Załącznik V.",
+  "ro": "Instructajul Bosun-ului și verificarea de după-amiază: scule și EIP, pregătirea suprafeței, grund și strat final, vopsea bicomponentă, magazia de vopsea, cârpe unsuroase și MARPOL Anexa V."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for deck maintenance: chipping hammer, needle gun, wire brush, primer, topcoat, hardener, thinner, dew point, paint locker…",
+    "know how a surface is prepared, how a paint system works, the paint locker rules, MARPOL Annex V for paint waste and how the day ends",
+    "follow the Bosun's morning briefing and an afternoon check by ear",
+    "give instructions in order with first, then, before and after, and talk about ratios, coats and areas"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз для палубных работ: chipping hammer, needle gun, wire brush, primer, topcoat, hardener, thinner, dew point, paint locker…",
+    "узнаете, как готовят поверхность, как работает система окраски, правила малярки, МАРПОЛ V об отходах краски и как заканчивается день",
+    "поймёте на слух утренний инструктаж Bosun и проверку после обеда",
+    "научитесь давать инструкции по порядку с first, then, before, after и говорить о пропорциях, слоях и площади"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз для палубних робіт: chipping hammer, needle gun, wire brush, primer, topcoat, hardener, thinner, dew point, paint locker…",
+    "дізнаєтеся, як готують поверхню, як працює система фарбування, правила малярки, МАРПОЛ V про відходи фарби й як закінчується день",
+    "зрозумієте на слух ранковий інструктаж Bosun і перевірку після обіду",
+    "навчитеся давати інструкції по порядку з first, then, before, after і говорити про пропорції, шари й площу"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów do prac pokładowych: chipping hammer, needle gun, wire brush, primer, topcoat, hardener, thinner, dew point, paint locker…",
+    "dowiesz się, jak przygotowuje się powierzchnię, jak działa system malarski, poznasz zasady magazynu farb, MARPOL V o odpadach farb i jak kończy się dzień",
+    "zrozumiesz ze słuchu poranną odprawę Bosuna i popołudniową kontrolę",
+    "nauczysz się dawać instrukcje po kolei z first, then, before, after i mówić o proporcjach, warstwach i powierzchni"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii pentru întreținerea punții: chipping hammer, needle gun, wire brush, primer, topcoat, hardener, thinner, dew point, paint locker…",
+    "aflați cum se pregătește suprafața, cum funcționează sistemul de vopsire, regulile magaziei de vopsea, MARPOL V pentru deșeurile de vopsea și cum se termină ziua",
+    "înțelegeți după ureche instructajul de dimineață al Bosun-ului și verificarea de după-amiază",
+    "dați instrucțiuni în ordine cu first, then, before, after și vorbiți despre proporții, straturi și suprafețe"
+   ]
+  },
+  "words": [
+   {
+    "w": "chipping hammer",
+    "ipa": "/ˈtʃɪpɪŋ ˌhæmə/",
+    "cyr": "чи́пин хэ́мэ",
+    "tr": {
+     "en": "a small hammer for knocking off rust",
+     "ru": "молоток-киркомолот для обивки ржавчины",
+     "ua": "молоток для обивання іржі",
+     "pl": "młotek do skuwania rdzy",
+     "ro": "ciocan de ciocănit rugina"
+    },
+    "ex": "Use the chipping hammer on the corners.",
+    "exTr": {
+     "ru": "В углах работай молотком для обивки.",
+     "ua": "У кутах працюй молотком для обивання.",
+     "pl": "W narożnikach używaj młotka do skuwania.",
+     "ro": "La colțuri folosește ciocanul de ciocănit."
+    },
+    "forms": [
+     "chipping",
+     "hammer",
+     "hammers"
+    ]
+   },
+   {
+    "w": "needle gun",
+    "ipa": "/ˈniːdl ɡʌn/",
+    "cyr": "ни́:дл ган",
+    "tr": {
+     "en": "an air tool with steel needles that removes rust",
+     "ru": "игольчатый пневмоскалыватель (игольчатый пистолет)",
+     "ua": "голчастий пневмоскалювач",
+     "pl": "młotek igłowy (igłowiec)",
+     "ro": "pistol cu ace (pneumatic)"
+    },
+    "ex": "The needle gun is noisy — wear ear defenders.",
+    "exTr": {
+     "ru": "Игольчатый пистолет шумный — надень наушники.",
+     "ua": "Голчастий пістолет гучний — вдягни навушники.",
+     "pl": "Igłowiec jest głośny — załóż ochronniki słuchu.",
+     "ro": "Pistolul cu ace e zgomotos — pune antifoanele."
+    },
+    "forms": [
+     "needle",
+     "needles",
+     "gun",
+     "guns"
+    ]
+   },
+   {
+    "w": "scraper",
+    "ipa": "/ˈskreɪpə/",
+    "cyr": "скрэ́йпэ",
+    "tr": {
+     "en": "a flat tool for scraping off loose paint",
+     "ru": "скребок",
+     "ua": "шкребок",
+     "pl": "skrobak",
+     "ro": "răzuitor"
+    },
+    "ex": "Remove the loose paint with a scraper.",
+    "exTr": {
+     "ru": "Сними отслоившуюся краску скребком.",
+     "ua": "Зніми відшаровану фарбу шкребком.",
+     "pl": "Zdejmij łuszczącą się farbę skrobakiem.",
+     "ro": "Îndepărtează vopseaua desprinsă cu răzuitorul."
+    },
+    "forms": [
+     "scraper",
+     "scrapers",
+     "scrape"
+    ]
+   },
+   {
+    "w": "wire brush",
+    "ipa": "/ˈwaɪə brʌʃ/",
+    "cyr": "ва́йэ браш",
+    "tr": {
+     "en": "a brush with steel wires for cleaning steel",
+     "ru": "металлическая щётка",
+     "ua": "металева щітка",
+     "pl": "szczotka druciana",
+     "ro": "perie de sârmă"
+    },
+    "ex": "Wire-brush the area after chipping.",
+    "exTr": {
+     "ru": "После обивки пройди место металлической щёткой.",
+     "ua": "Після обивання пройди місце металевою щіткою.",
+     "pl": "Po skuwaniu przeczyść miejsce szczotką drucianą.",
+     "ro": "După ciocănire curăță zona cu peria de sârmă."
+    },
+    "forms": [
+     "wire",
+     "wire-brush"
+    ]
+   },
+   {
+    "w": "grinder",
+    "ipa": "/ˈɡraɪndə/",
+    "cyr": "гра́йндэ",
+    "tr": {
+     "en": "a power tool with a spinning disc",
+     "ru": "шлифмашинка (болгарка)",
+     "ua": "шліфмашинка (болгарка)",
+     "pl": "szlifierka",
+     "ro": "polizor (flex)"
+    },
+    "ex": "Check the guard on the grinder before you start.",
+    "exTr": {
+     "ru": "Перед началом проверь защитный кожух болгарки.",
+     "ua": "Перед початком перевір захисний кожух болгарки.",
+     "pl": "Przed pracą sprawdź osłonę szlifierki.",
+     "ro": "Verifică apărătoarea polizorului înainte să începi."
+    },
+    "forms": [
+     "grinder",
+     "grinding"
+    ]
+   },
+   {
+    "w": "rust",
+    "ipa": "/rʌst/",
+    "cyr": "раст",
+    "tr": {
+     "en": "the brown corrosion on steel",
+     "ru": "ржавчина",
+     "ua": "іржа",
+     "pl": "rdza",
+     "ro": "rugină"
+    },
+    "ex": "Chip off all the loose rust.",
+    "exTr": {
+     "ru": "Обей всю отслоившуюся ржавчину.",
+     "ua": "Обий усю відшаровану іржу.",
+     "pl": "Skuj całą luźną rdzę.",
+     "ro": "Ciocănește toată rugina desprinsă."
+    },
+    "forms": [
+     "rust",
+     "rusty"
+    ]
+   },
+   {
+    "w": "corrosion",
+    "ipa": "/kəˈrəʊʒn/",
+    "cyr": "кэро́ужн",
+    "tr": {
+     "en": "steel being slowly eaten by rust and salt",
+     "ru": "коррозия",
+     "ua": "корозія",
+     "pl": "korozja",
+     "ro": "coroziune"
+    },
+    "ex": "Salt water speeds up corrosion.",
+    "exTr": {
+     "ru": "Морская вода ускоряет коррозию.",
+     "ua": "Морська вода прискорює корозію.",
+     "pl": "Słona woda przyspiesza korozję.",
+     "ro": "Apa sărată accelerează coroziunea."
+    },
+    "forms": [
+     "corrosion",
+     "corroded"
+    ]
+   },
+   {
+    "w": "rinse",
+    "ipa": "/rɪns/",
+    "cyr": "ринс",
+    "tr": {
+     "en": "to wash with clean water",
+     "ru": "смыть, промыть",
+     "ua": "змити, промити",
+     "pl": "spłukać",
+     "ro": "a clăti"
+    },
+    "ex": "Rinse the salt off with fresh water.",
+    "exTr": {
+     "ru": "Смой соль пресной водой.",
+     "ua": "Змий сіль прісною водою.",
+     "pl": "Spłucz sól słodką wodą.",
+     "ro": "Clătește sarea cu apă dulce."
+    },
+    "forms": [
+     "rinse",
+     "rinsed"
+    ]
+   },
+   {
+    "w": "primer",
+    "ipa": "/ˈpraɪmə/",
+    "cyr": "пра́ймэ",
+    "tr": {
+     "en": "the first coat of paint that protects bare steel",
+     "ru": "грунтовка",
+     "ua": "ґрунтовка",
+     "pl": "farba podkładowa (podkład)",
+     "ro": "grund"
+    },
+    "ex": "One coat of primer today.",
+    "exTr": {
+     "ru": "Сегодня один слой грунтовки.",
+     "ua": "Сьогодні один шар ґрунтовки.",
+     "pl": "Dziś jedna warstwa podkładu.",
+     "ro": "Azi un strat de grund."
+    },
+    "forms": [
+     "primer"
+    ]
+   },
+   {
+    "w": "coat",
+    "ipa": "/kəʊt/",
+    "cyr": "коут",
+    "tr": {
+     "en": "one layer of paint",
+     "ru": "слой (краски)",
+     "ua": "шар (фарби)",
+     "pl": "warstwa (farby)",
+     "ro": "strat (de vopsea)"
+    },
+    "ex": "Two coats of topcoat tomorrow.",
+    "exTr": {
+     "ru": "Завтра два слоя финишной краски.",
+     "ua": "Завтра два шари фінішної фарби.",
+     "pl": "Jutro dwie warstwy farby nawierzchniowej.",
+     "ro": "Mâine două straturi de vopsea finală."
+    },
+    "forms": [
+     "coat",
+     "coats"
+    ]
+   },
+   {
+    "w": "topcoat",
+    "ipa": "/ˈtɒpkəʊt/",
+    "cyr": "то́пкоут",
+    "tr": {
+     "en": "the last coat, the one you see",
+     "ru": "финишный (покрывной) слой",
+     "ua": "фінішний (покривний) шар",
+     "pl": "farba nawierzchniowa",
+     "ro": "stratul final"
+    },
+    "ex": "The topcoat goes on after the primer is dry.",
+    "exTr": {
+     "ru": "Финишный слой наносят, когда грунт высохнет.",
+     "ua": "Фінішний шар наносять, коли ґрунт висохне.",
+     "pl": "Farbę nawierzchniową kładzie się po wyschnięciu podkładu.",
+     "ro": "Stratul final se aplică după ce grundul s-a uscat."
+    },
+    "forms": [
+     "topcoat"
+    ]
+   },
+   {
+    "w": "hardener",
+    "ipa": "/ˈhɑːdnə/",
+    "cyr": "ха́:днэ",
+    "tr": {
+     "en": "the second part of a two-component paint",
+     "ru": "отвердитель",
+     "ua": "затверджувач",
+     "pl": "utwardzacz",
+     "ro": "întăritor"
+    },
+    "ex": "Four parts base to one part hardener.",
+    "exTr": {
+     "ru": "Четыре части основы на одну часть отвердителя.",
+     "ua": "Чотири частини основи на одну частину затверджувача.",
+     "pl": "Cztery części bazy na jedną część utwardzacza.",
+     "ro": "Patru părți bază la o parte întăritor."
+    },
+    "forms": [
+     "hardener"
+    ]
+   },
+   {
+    "w": "thinner",
+    "ipa": "/ˈθɪnə/",
+    "cyr": "си́нэ",
+    "tr": {
+     "en": "liquid that makes paint thinner",
+     "ru": "растворитель (разбавитель)",
+     "ua": "розчинник",
+     "pl": "rozcieńczalnik",
+     "ro": "diluant"
+    },
+    "ex": "Never add more thinner than the data sheet says.",
+    "exTr": {
+     "ru": "Никогда не добавляй растворителя больше, чем сказано в паспорте краски.",
+     "ua": "Ніколи не додавай розчинника більше, ніж сказано в паспорті фарби.",
+     "pl": "Nigdy nie dodawaj więcej rozcieńczalnika, niż mówi karta techniczna.",
+     "ro": "Nu adăuga niciodată mai mult diluant decât spune fișa tehnică."
+    },
+    "forms": [
+     "thinner",
+     "thinners"
+    ]
+   },
+   {
+    "w": "roller",
+    "ipa": "/ˈrəʊlə/",
+    "cyr": "ро́улэ",
+    "tr": {
+     "en": "a paint tool that rolls over flat surfaces",
+     "ru": "валик",
+     "ua": "валик",
+     "pl": "wałek",
+     "ro": "rolă (trafalet)"
+    },
+    "ex": "Use a roller on the flat deck and a brush on the edges.",
+    "exTr": {
+     "ru": "На ровной палубе работай валиком, по краям — кистью.",
+     "ua": "На рівній палубі працюй валиком, по краях — пензлем.",
+     "pl": "Na płaskim pokładzie używaj wałka, na krawędziach pędzla.",
+     "ro": "Pe puntea plană folosește rola, la margini pensula."
+    },
+    "forms": [
+     "roller",
+     "rollers"
+    ]
+   },
+   {
+    "w": "dry",
+    "ipa": "/draɪ/",
+    "cyr": "драй",
+    "tr": {
+     "en": "without water; to become dry",
+     "ru": "сухой; сохнуть",
+     "ua": "сухий; сохнути",
+     "pl": "suchy; schnąć",
+     "ro": "uscat; a se usca"
+    },
+    "ex": "Paint only when the steel is completely dry.",
+    "exTr": {
+     "ru": "Крась только когда сталь полностью сухая.",
+     "ua": "Фарбуй лише коли сталь повністю суха.",
+     "pl": "Maluj tylko, gdy stal jest całkowicie sucha.",
+     "ro": "Vopsește doar când oțelul e complet uscat."
+    },
+    "forms": [
+     "dry",
+     "dries",
+     "drying",
+     "dried"
+    ]
+   },
+   {
+    "w": "dew point",
+    "ipa": "/ˈdjuː pɔɪnt/",
+    "cyr": "дью: пойнт",
+    "tr": {
+     "en": "the temperature at which water forms on a surface",
+     "ru": "точка росы",
+     "ua": "точка роси",
+     "pl": "punkt rosy",
+     "ro": "punctul de rouă"
+    },
+    "ex": "The steel must be warmer than the dew point.",
+    "exTr": {
+     "ru": "Сталь должна быть теплее точки росы.",
+     "ua": "Сталь має бути теплішою за точку роси.",
+     "pl": "Stal musi być cieplejsza niż punkt rosy.",
+     "ro": "Oțelul trebuie să fie mai cald decât punctul de rouă."
+    },
+    "forms": [
+     "dew"
+    ]
+   },
+   {
+    "w": "paint locker",
+    "ipa": "/ˈpeɪnt ˌlɒkə/",
+    "cyr": "пэйнт ло́кэ",
+    "tr": {
+     "en": "the store room for paint and thinners",
+     "ru": "малярная кладовая (малярка)",
+     "ua": "малярна комора (малярка)",
+     "pl": "magazyn farb",
+     "ro": "magazia de vopsea"
+    },
+    "ex": "Lock the paint locker by five.",
+    "exTr": {
+     "ru": "Закрой малярку к пяти.",
+     "ua": "Замкни малярку до п'ятої.",
+     "pl": "Zamknij magazyn farb do piątej.",
+     "ro": "Încuie magazia de vopsea până la cinci."
+    },
+    "forms": [
+     "locker",
+     "lockers"
+    ]
+   },
+   {
+    "w": "dust mask",
+    "ipa": "/ˈdʌst mɑːsk/",
+    "cyr": "даст ма:ск",
+    "tr": {
+     "en": "a mask that stops you breathing dust",
+     "ru": "респиратор (противопылевая маска)",
+     "ua": "респіратор (протипилова маска)",
+     "pl": "maska przeciwpyłowa",
+     "ro": "mască de praf"
+    },
+    "ex": "Wear a dust mask when you use the grinder.",
+    "exTr": {
+     "ru": "С болгаркой работай в респираторе.",
+     "ua": "З болгаркою працюй у респіраторі.",
+     "pl": "Przy szlifierce noś maskę przeciwpyłową.",
+     "ro": "Poartă mască de praf când folosești polizorul."
+    },
+    "forms": [
+     "dust",
+     "mask",
+     "masks"
+    ]
+   },
+   {
+    "w": "air hose",
+    "ipa": "/ˈeə həʊz/",
+    "cyr": "э́э хоуз",
+    "tr": {
+     "en": "the hose that brings compressed air to a tool",
+     "ru": "воздушный шланг",
+     "ua": "повітряний шланг",
+     "pl": "wąż pneumatyczny",
+     "ro": "furtun de aer"
+    },
+    "ex": "Check the air hoses and the clips before you connect them.",
+    "exTr": {
+     "ru": "Проверь воздушные шланги и хомуты перед подключением.",
+     "ua": "Перевір повітряні шланги й хомути перед підключенням.",
+     "pl": "Sprawdź węże pneumatyczne i opaski przed podłączeniem.",
+     "ro": "Verifică furtunurile de aer și clemele înainte să le conectezi."
+    },
+    "forms": [
+     "hose",
+     "hoses"
+    ]
+   },
+   {
+    "w": "rags",
+    "ipa": "/ræɡz/",
+    "cyr": "рэгз",
+    "tr": {
+     "en": "old pieces of cloth for cleaning",
+     "ru": "ветошь",
+     "ua": "ганчір'я (ветошь)",
+     "pl": "szmaty (czyściwo)",
+     "ro": "cârpe"
+    },
+    "ex": "Put oily rags in the metal bin with a lid.",
+    "exTr": {
+     "ru": "Промасленную ветошь — в металлический бак с крышкой.",
+     "ua": "Промаслене ганчір'я — у металевий бак із кришкою.",
+     "pl": "Zaolejone szmaty wkładaj do metalowego pojemnika z pokrywą.",
+     "ro": "Pune cârpele unsuroase în coșul metalic cu capac."
+    },
+    "forms": [
+     "rags",
+     "rag"
+    ]
+   },
+   {
+    "w": "spill",
+    "ipa": "/spɪl/",
+    "cyr": "спил",
+    "tr": {
+     "en": "to let liquid fall out by accident; the liquid itself",
+     "ru": "пролить; разлив",
+     "ua": "пролити; розлив",
+     "pl": "rozlać; rozlanie",
+     "ro": "a vărsa; scurgere"
+    },
+    "ex": "I've spilled some thinner next to the locker.",
+    "exTr": {
+     "ru": "Я пролил немного растворителя возле кладовой.",
+     "ua": "Я пролив трохи розчинника біля комори.",
+     "pl": "Rozlałem trochę rozcieńczalnika przy magazynie.",
+     "ro": "Am vărsat puțin diluant lângă magazie."
+    },
+    "forms": [
+     "spill",
+     "spilled",
+     "spilt"
+    ]
+   },
+   {
+    "w": "wet paint",
+    "ipa": "/ˌwet ˈpeɪnt/",
+    "cyr": "вэт пэйнт",
+    "tr": {
+     "en": "paint that is not dry yet; a warning sign",
+     "ru": "свежая краска (осторожно, окрашено)",
+     "ua": "свіжа фарба (обережно, пофарбовано)",
+     "pl": "świeżo malowane",
+     "ro": "vopsea proaspătă"
+    },
+    "ex": "Put wet paint signs at both ends.",
+    "exTr": {
+     "ru": "Поставь таблички «окрашено» с обеих сторон.",
+     "ua": "Постав таблички «пофарбовано» з обох боків.",
+     "pl": "Postaw tabliczki „świeżo malowane” z obu stron.",
+     "ro": "Pune semne de vopsea proaspătă la ambele capete."
+    },
+    "forms": [
+     "wet"
+    ]
+   },
+   {
+    "w": "tin",
+    "ipa": "/tɪn/",
+    "cyr": "тин",
+    "tr": {
+     "en": "a metal container for paint",
+     "ru": "банка (жестяная)",
+     "ua": "банка (бляшана)",
+     "pl": "puszka",
+     "ro": "cutie (de tablă)"
+    },
+    "ex": "Close all the tins at the end of the day.",
+    "exTr": {
+     "ru": "В конце дня закрой все банки.",
+     "ua": "Наприкінці дня закрий усі банки.",
+     "pl": "Na koniec dnia zamknij wszystkie puszki.",
+     "ro": "La sfârșitul zilei închide toate cutiile."
+    },
+    "forms": [
+     "tin",
+     "tins"
+    ]
+   },
+   {
+    "w": "maintenance",
+    "ipa": "/ˈmeɪntənəns/",
+    "cyr": "мэ́йнтэнэнс",
+    "tr": {
+     "en": "work that keeps the ship and equipment in good condition",
+     "ru": "техническое обслуживание",
+     "ua": "технічне обслуговування",
+     "pl": "konserwacja",
+     "ro": "întreținere"
+    },
+    "ex": "I'll write the job in the maintenance record.",
+    "exTr": {
+     "ru": "Запишу работу в журнал обслуживания.",
+     "ua": "Запишу роботу в журнал обслуговування.",
+     "pl": "Wpiszę pracę do rejestru konserwacji.",
+     "ro": "Trec lucrarea în registrul de întreținere."
+    },
+    "forms": [
+     "maintenance",
+     "maintain"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Today we're chipping and painting around hatch number four.",
+    "tr": {
+     "ru": "Сегодня обиваем ржавчину и красим вокруг четвёртого трюма.",
+     "ua": "Сьогодні обиваємо іржу й фарбуємо навколо четвертого трюму.",
+     "pl": "Dziś skuwamy i malujemy wokół ładowni numer cztery.",
+     "ro": "Azi ciocănim și vopsim în jurul magaziei patru."
+    },
+    "note": {
+     "en": "The Bosun's morning briefing starts with the job and the place.",
+     "ru": "Утренний инструктаж Bosun начинается с работы и места.",
+     "ua": "Ранковий інструктаж Bosun починається з роботи й місця.",
+     "pl": "Poranna odprawa Bosuna zaczyna się od pracy i miejsca.",
+     "ro": "Instructajul de dimineață al Bosun-ului începe cu lucrarea și locul."
+    }
+   },
+   {
+    "en": "Check the air hoses and the clips before you connect them.",
+    "tr": {
+     "ru": "Проверь шланги и хомуты перед подключением.",
+     "ua": "Перевір шланги й хомути перед підключенням.",
+     "pl": "Sprawdź węże i opaski przed podłączeniem.",
+     "ro": "Verifică furtunurile și clemele înainte de conectare."
+    }
+   },
+   {
+    "en": "First, chip off the loose rust. Then wire-brush the area.",
+    "tr": {
+     "ru": "Сначала обей отслоившуюся ржавчину. Потом пройди щёткой.",
+     "ua": "Спочатку обий відшаровану іржу. Потім пройди щіткою.",
+     "pl": "Najpierw skuj luźną rdzę. Potem przeczyść szczotką.",
+     "ro": "Întâi ciocănește rugina desprinsă. Apoi curăță cu peria."
+    }
+   },
+   {
+    "en": "Rinse the salt off with fresh water.",
+    "tr": {
+     "ru": "Смой соль пресной водой.",
+     "ua": "Змий сіль прісною водою.",
+     "pl": "Spłucz sól słodką wodą.",
+     "ro": "Clătește sarea cu apă dulce."
+    },
+    "note": {
+     "en": "Paint on salt does not hold: the salt pulls water through it and rust starts again underneath.",
+     "ru": "Краска на соли не держится: соль тянет воду, и под краской снова начинается ржавчина.",
+     "ua": "Фарба на солі не тримається: сіль тягне воду, і під фарбою знову починається іржа.",
+     "pl": "Farba na soli nie trzyma: sól przyciąga wodę i rdza zaczyna się od nowa pod spodem.",
+     "ro": "Vopseaua pe sare nu ține: sarea trage apa și rugina reîncepe dedesubt."
+    }
+   },
+   {
+    "en": "Mix four parts base to one part hardener.",
+    "tr": {
+     "ru": "Смешай четыре части основы с одной частью отвердителя.",
+     "ua": "Змішай чотири частини основи з однією частиною затверджувача.",
+     "pl": "Wymieszaj cztery części bazy z jedną częścią utwardzacza.",
+     "ro": "Amestecă patru părți bază cu o parte întăritor."
+    }
+   },
+   {
+    "en": "Use it within four hours.",
+    "tr": {
+     "ru": "Используй в течение четырёх часов.",
+     "ua": "Використай протягом чотирьох годин.",
+     "pl": "Zużyj w ciągu czterech godzin.",
+     "ro": "Folosește-o în patru ore."
+    }
+   },
+   {
+    "en": "Stop the air first, then disconnect the hose.",
+    "tr": {
+     "ru": "Сначала перекрой воздух, потом отсоедини шланг.",
+     "ua": "Спочатку перекрий повітря, потім від'єднай шланг.",
+     "pl": "Najpierw zamknij powietrze, potem odłącz wąż.",
+     "ro": "Întâi oprește aerul, apoi deconectează furtunul."
+    }
+   },
+   {
+    "en": "Wipe it up at once.",
+    "tr": {
+     "ru": "Сразу вытри.",
+     "ua": "Одразу витри.",
+     "pl": "Wytrzyj to od razu.",
+     "ro": "Șterge imediat."
+    }
+   },
+   {
+    "en": "Oily rags can catch fire by themselves.",
+    "tr": {
+     "ru": "Промасленная ветошь может загореться сама.",
+     "ua": "Промаслене ганчір'я може загорітися саме.",
+     "pl": "Zaolejone szmaty mogą zapalić się same.",
+     "ro": "Cârpele unsuroase pot lua foc singure."
+    }
+   },
+   {
+    "en": "The area is roped off.",
+    "tr": {
+     "ru": "Место огорожено верёвкой.",
+     "ua": "Місце огороджено мотузкою.",
+     "pl": "Miejsce jest odgrodzone liną.",
+     "ro": "Zona e îngrădită cu frânghie."
+    }
+   },
+   {
+    "en": "Nothing goes over the side.",
+    "tr": {
+     "ru": "За борт ничего не выбрасываем.",
+     "ua": "За борт нічого не викидаємо.",
+     "pl": "Nic nie idzie za burtę.",
+     "ro": "Nimic nu se aruncă peste bord."
+    }
+   },
+   {
+    "en": "Brushes clean, tins closed, locker locked.",
+    "tr": {
+     "ru": "Кисти чистые, банки закрыты, малярка заперта.",
+     "ua": "Пензлі чисті, банки закриті, малярка замкнена.",
+     "pl": "Pędzle czyste, puszki zamknięte, magazyn zamknięty.",
+     "ro": "Pensule curate, cutii închise, magazia încuiată."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Deck maintenance: rust, paint and safe work",
+    "ru": "Палубные работы: ржавчина, краска и безопасность",
+    "ua": "Палубні роботи: іржа, фарба й безпека",
+    "pl": "Prace pokładowe: rdza, farba i bezpieczna praca",
+    "ro": "Întreținerea punții: rugină, vopsea și lucru sigur"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Why the deck is painted again and again",
+      "ru": "Зачем палубу красят снова и снова",
+      "ua": "Навіщо палубу фарбують знову й знову",
+      "pl": "Dlaczego pokład maluje się w kółko",
+      "ro": "De ce puntea se vopsește iar și iar"
+     },
+     "body": {
+      "en": "Salt water, sun and cargo work attack steel every day. Where the paint is damaged, **corrosion** starts, and rust spreads under the paint around it.\n\n• The **Chief Officer** plans the deck **maintenance**, usually in the company's planned maintenance system.\n• The **Bosun** turns the plan into the day's jobs and gives them out at the morning briefing.\n• Good preparation matters more than good paint: paint on rust, salt or wet steel falls off within months.",
+      "ru": "Морская вода, солнце и грузовые работы каждый день разрушают сталь. Там, где краска повреждена, начинается **коррозия**, и ржавчина расползается под краской вокруг.\n\n• **Chief Officer** планирует палубное **обслуживание**, обычно в системе планового обслуживания компании.\n• **Bosun** превращает план в работы на день и раздаёт их на утреннем инструктаже.\n• Хорошая подготовка важнее хорошей краски: краска на ржавчине, соли или мокрой стали отваливается через несколько месяцев.",
+      "ua": "Морська вода, сонце й вантажні роботи щодня руйнують сталь. Там, де фарбу пошкоджено, починається **корозія**, і іржа розповзається під фарбою навколо.\n\n• **Chief Officer** планує палубне **обслуговування**, зазвичай у системі планового обслуговування компанії.\n• **Bosun** перетворює план на роботи на день і роздає їх на ранковому інструктажі.\n• Добра підготовка важливіша за добру фарбу: фарба на іржі, солі чи мокрій сталі відпадає за кілька місяців.",
+      "pl": "Słona woda, słońce i prace ładunkowe codziennie niszczą stal. Tam, gdzie farba jest uszkodzona, zaczyna się **korozja**, a rdza rozchodzi się pod farbą dookoła.\n\n• **Chief Officer** planuje **konserwację** pokładu, zwykle w systemie planowej konserwacji armatora.\n• **Bosun** zamienia plan na prace na dany dzień i rozdziela je na porannej odprawie.\n• Dobre przygotowanie jest ważniejsze niż dobra farba: farba na rdzy, soli lub mokrej stali odpada po kilku miesiącach.",
+      "ro": "Apa sărată, soarele și operațiunile cu marfă atacă oțelul zilnic. Unde vopseaua e deteriorată începe **coroziunea**, iar rugina se întinde pe sub vopseaua din jur.\n\n• **Chief Officer** planifică **întreținerea** punții, de obicei în sistemul de întreținere planificată al companiei.\n• **Bosun**-ul transformă planul în lucrările zilei și le împarte la instructajul de dimineață.\n• Pregătirea bună contează mai mult decât vopseaua bună: vopseaua pe rugină, sare sau oțel ud cade în câteva luni."
+     }
+    },
+    {
+     "h": {
+      "en": "Preparing the surface",
+      "ru": "Подготовка поверхности",
+      "ua": "Підготовка поверхні",
+      "pl": "Przygotowanie powierzchni",
+      "ro": "Pregătirea suprafeței"
+     },
+     "body": {
+      "en": "• Remove loose rust and paint: **chipping hammer**, **needle gun**, **scraper**, **wire brush** or a **grinder** with a wire or flap disc.\n• Feather the edges of the old paint so the new coat lies flat.\n• **Rinse** the salt off with **fresh water**.\n• Let the steel **dry** completely, and clean off the dust.\n\nPPE for this work: **goggles**, **ear defenders** for the needle gun and grinder, a **dust mask** and gloves. Check power tools before use — the guard on a grinder, the clips on an **air hose** — and report anything damaged.",
+      "ru": "• Снять отслоившуюся ржавчину и краску: **молоток**, **игольчатый пистолет**, **скребок**, **металлическая щётка** или **болгарка** с щёточным или лепестковым кругом.\n• Сгладить края старой краски, чтобы новый слой лёг ровно.\n• **Смыть** соль **пресной водой**.\n• Дать стали полностью **высохнуть** и убрать пыль.\n\nСИЗ для этой работы: **очки**, **наушники** для игольчатого пистолета и болгарки, **респиратор** и перчатки. Проверяйте инструмент перед работой — кожух болгарки, хомуты **воздушного шланга** — и сообщайте о повреждениях.",
+      "ua": "• Зняти відшаровану іржу й фарбу: **молоток**, **голчастий пістолет**, **шкребок**, **металева щітка** чи **болгарка** зі щітковим або пелюстковим кругом.\n• Згладити краї старої фарби, щоб новий шар ліг рівно.\n• **Змити** сіль **прісною водою**.\n• Дати сталі повністю **висохнути** й прибрати пил.\n\nЗІЗ для цієї роботи: **окуляри**, **навушники** для голчастого пістолета й болгарки, **респіратор** і рукавиці. Перевіряйте інструмент перед роботою — кожух болгарки, хомути **повітряного шланга** — і повідомляйте про пошкодження.",
+      "pl": "• Usuń luźną rdzę i farbę: **młotek**, **igłowiec**, **skrobak**, **szczotka druciana** albo **szlifierka** z tarczą drucianą lub listkową.\n• Wygładź krawędzie starej farby, żeby nowa warstwa leżała równo.\n• **Spłucz** sól **słodką wodą**.\n• Pozwól stali całkowicie **wyschnąć** i usuń pył.\n\nŚOI do tej pracy: **gogle**, **ochronniki słuchu** przy igłowcu i szlifierce, **maska przeciwpyłowa** i rękawice. Sprawdzaj narzędzia przed użyciem — osłonę szlifierki, opaski **węża pneumatycznego** — i zgłaszaj uszkodzenia.",
+      "ro": "• Îndepărtează rugina și vopseaua desprinsă: **ciocan**, **pistol cu ace**, **răzuitor**, **perie de sârmă** sau **polizor** cu disc de sârmă ori lamelar.\n• Netezește marginile vopselei vechi ca stratul nou să stea plat.\n• **Clătește** sarea cu **apă dulce**.\n• Lasă oțelul să se **usuce** complet și curăță praful.\n\nEIP pentru această lucrare: **ochelari**, **antifoane** la pistolul cu ace și la polizor, **mască de praf** și mănuși. Verifică sculele înainte de folosire — apărătoarea polizorului, clemele **furtunului de aer** — și raportează orice defect."
+     }
+    },
+    {
+     "h": {
+      "en": "The paint system",
+      "ru": "Система окраски",
+      "ua": "Система фарбування",
+      "pl": "System malarski",
+      "ro": "Sistemul de vopsire"
+     },
+     "body": {
+      "en": "• **Primer** first, on bare steel; then the **topcoat** — sometimes an undercoat between them. The number of **coats** is set by the paint system.\n• Many ship paints are **two-component**: a base and a **hardener**, mixed in the ratio on the tin. Once mixed, the paint must be used within its **pot life**.\n• Use only the **thinner** the data sheet names, and never more than it allows.\n• **Weather**: no painting on wet steel, in rain or in fog. Many data sheets require the steel to be at least **3 °C above the dew point**, or water forms under the paint.\n• **Brush** for edges, welds and corners; **roller** for flat areas.",
+      "ru": "• Сначала **грунтовка** по голой стали, потом **финишный слой** — иногда между ними промежуточный. Число **слоёв** определяет система окраски.\n• Многие судовые краски **двухкомпонентные**: основа и **отвердитель** в пропорции, указанной на банке. После смешивания краску нужно использовать за **время жизни смеси**.\n• Используйте только **растворитель**, указанный в паспорте краски, и не больше разрешённого.\n• **Погода**: не красить по мокрой стали, в дождь и туман. Во многих паспортах требуется, чтобы сталь была минимум на **3 °C теплее точки росы**, иначе под краской собирается вода.\n• **Кисть** — для кромок, сварных швов и углов; **валик** — для ровных мест.",
+      "ua": "• Спочатку **ґрунтовка** по голій сталі, потім **фінішний шар** — іноді між ними проміжний. Кількість **шарів** визначає система фарбування.\n• Багато суднових фарб **двокомпонентні**: основа й **затверджувач** у пропорції, зазначеній на банці. Після змішування фарбу треба використати за **час життя суміші**.\n• Використовуйте лише **розчинник**, зазначений у паспорті фарби, і не більше дозволеного.\n• **Погода**: не фарбувати по мокрій сталі, у дощ і туман. У багатьох паспортах вимагається, щоб сталь була щонайменше на **3 °C тепліша за точку роси**, інакше під фарбою збирається вода.\n• **Пензель** — для крайок, зварних швів і кутів; **валик** — для рівних місць.",
+      "pl": "• Najpierw **podkład** na gołą stal, potem **farba nawierzchniowa** — czasem między nimi warstwa pośrednia. Liczbę **warstw** określa system malarski.\n• Wiele farb okrętowych jest **dwuskładnikowych**: baza i **utwardzacz** w proporcji podanej na puszce. Po wymieszaniu farbę trzeba zużyć w jej **czasie przydatności**.\n• Używaj tylko **rozcieńczalnika** podanego w karcie technicznej i nie więcej, niż pozwala.\n• **Pogoda**: nie maluje się mokrej stali, w deszczu ani we mgle. Wiele kart wymaga, by stal była co najmniej **3 °C powyżej punktu rosy**, bo inaczej pod farbą zbiera się woda.\n• **Pędzel** do krawędzi, spoin i narożników; **wałek** do płaskich powierzchni.",
+      "ro": "• Întâi **grundul** pe oțelul curat, apoi **stratul final** — uneori un strat intermediar între ele. Numărul de **straturi** îl stabilește sistemul de vopsire.\n• Multe vopsele navale sunt **bicomponente**: o bază și un **întăritor**, amestecate în proporția de pe cutie. Odată amestecată, vopseaua trebuie folosită în **durata de viață a amestecului**.\n• Folosește doar **diluantul** indicat în fișa tehnică și niciodată mai mult decât permite.\n• **Vremea**: nu se vopsește pe oțel ud, pe ploaie sau pe ceață. Multe fișe cer ca oțelul să fie cu cel puțin **3 °C peste punctul de rouă**, altfel se formează apă sub vopsea.\n• **Pensula** pentru margini, suduri și colțuri; **rola** pentru suprafețe plane."
+     },
+     "tip": {
+      "en": "Read the product data sheet before you open a tin: mixing ratio, pot life, thinner, drying time between coats.",
+      "ru": "Прочитайте паспорт краски, прежде чем открыть банку: пропорция, время жизни смеси, растворитель, время сушки между слоями.",
+      "ua": "Прочитайте паспорт фарби, перш ніж відкрити банку: пропорція, час життя суміші, розчинник, час сушіння між шарами.",
+      "pl": "Przeczytaj kartę techniczną przed otwarciem puszki: proporcja, czas przydatności, rozcieńczalnik, czas schnięcia między warstwami.",
+      "ro": "Citește fișa tehnică înainte să deschizi cutia: proporția, durata amestecului, diluantul, timpul de uscare între straturi."
+     }
+    },
+    {
+     "h": {
+      "en": "The paint locker",
+      "ru": "Малярная кладовая",
+      "ua": "Малярна комора",
+      "pl": "Magazyn farb",
+      "ro": "Magazia de vopsea"
+     },
+     "body": {
+      "en": "Paint and **thinner** are **flammable**, and their vapour is heavy and toxic. SOLAS (chapter II-2) requires paint lockers to have their own fire protection — usually a fixed fire-extinguishing system.\n• Keep the **paint locker** closed and locked when nobody is working in it, and ventilated.\n• No smoking, no naked flames, no hot work nearby.\n• Close every **tin** after use; store tins with their lids on.\n• Wipe up a **spill** at once.\n• **Oily rags** can heat up and catch fire by themselves: put them in a **metal bin with a lid**, never in a corner or a plastic bag.",
+      "ru": "Краска и **растворитель** **горючи**, а их пары тяжёлые и токсичные. СОЛАС (глава II-2) требует отдельной противопожарной защиты малярных кладовых — обычно стационарной системы пожаротушения.\n• Держите **малярку** закрытой и запертой, когда в ней никто не работает, и проветриваемой.\n• Не курить, без открытого огня, без огневых работ рядом.\n• Закрывайте каждую **банку** после использования; храните банки с крышками.\n• **Разлив** вытирайте сразу.\n• **Промасленная ветошь** может нагреться и загореться сама: кладите её в **металлический бак с крышкой**, никогда не в угол и не в пластиковый пакет.",
+      "ua": "Фарба й **розчинник** **горючі**, а їхні пари важкі й токсичні. СОЛАС (розділ II-2) вимагає окремого протипожежного захисту малярних комор — зазвичай стаціонарної системи пожежогасіння.\n• Тримайте **малярку** зачиненою й замкненою, коли в ній ніхто не працює, і провітрюваною.\n• Не курити, без відкритого вогню, без вогневих робіт поруч.\n• Закривайте кожну **банку** після використання; зберігайте банки з кришками.\n• **Розлив** витирайте одразу.\n• **Промаслене ганчір'я** може нагрітися й загорітися саме: кладіть його в **металевий бак із кришкою**, ніколи не в куток і не в пластиковий пакет.",
+      "pl": "Farba i **rozcieńczalnik** są **łatwopalne**, a ich opary ciężkie i toksyczne. SOLAS (rozdział II-2) wymaga osobnej ochrony przeciwpożarowej magazynów farb — zwykle stałej instalacji gaśniczej.\n• Trzymaj **magazyn farb** zamknięty na klucz, gdy nikt w nim nie pracuje, i przewietrzony.\n• Zakaz palenia, otwartego ognia i prac gorących w pobliżu.\n• Zamykaj każdą **puszkę** po użyciu; przechowuj puszki z pokrywkami.\n• **Rozlanie** wycieraj od razu.\n• **Zaolejone szmaty** mogą się nagrzać i zapalić same: wkładaj je do **metalowego pojemnika z pokrywą**, nigdy w kąt ani do plastikowej torby.",
+      "ro": "Vopseaua și **diluantul** sunt **inflamabile**, iar vaporii lor sunt grei și toxici. SOLAS (capitolul II-2) cere ca magaziile de vopsea să aibă protecție proprie la incendiu — de obicei o instalație fixă de stingere.\n• Ține **magazia de vopsea** închisă și încuiată când nu lucrează nimeni în ea, și ventilată.\n• Fumatul interzis, fără flacără deschisă, fără lucru la cald în apropiere.\n• Închide fiecare **cutie** după folosire; păstrează cutiile cu capac.\n• Șterge imediat orice **scurgere**.\n• **Cârpele unsuroase** se pot încălzi și pot lua foc singure: pune-le într-un **coș metalic cu capac**, niciodată într-un colț sau într-o pungă de plastic."
+     }
+    },
+    {
+     "h": {
+      "en": "Waste and the environment",
+      "ru": "Отходы и окружающая среда",
+      "ua": "Відходи й довкілля",
+      "pl": "Odpady i środowisko",
+      "ro": "Deșeurile și mediul"
+     },
+     "body": {
+      "en": "Under **MARPOL Annex V**, paint, empty **tins**, thinner, used brushes and **rags** must **not go over the side**. They go to the ship's garbage store, sorted as the garbage management plan says, and are landed ashore.\n• Don't wash brushes or tins over the side or into the scuppers.\n• Rust and paint chips swept off the deck are garbage too.\n• Every disposal ashore is recorded in the **Garbage Record Book**.",
+      "ru": "По **МАРПОЛ, Приложение V**, краску, пустые **банки**, растворитель, использованные кисти и **ветошь** **нельзя выбрасывать за борт**. Они идут в мусорную кладовую, рассортированные по плану управления мусором, и сдаются на берег.\n• Не мойте кисти и банки за бортом или в шпигаты.\n• Сметённые с палубы ржавчина и краска — тоже мусор.\n• Каждая сдача на берег записывается в **Журнал операций с мусором**.",
+      "ua": "За **МАРПОЛ, Додаток V**, фарбу, порожні **банки**, розчинник, використані пензлі й **ганчір'я** **не можна викидати за борт**. Вони йдуть у сміттєву комору, розсортовані за планом поводження зі сміттям, і здаються на берег.\n• Не мийте пензлі й банки за бортом чи в шпігати.\n• Зметені з палуби іржа й фарба — теж сміття.\n• Кожна здача на берег записується в **Журнал операцій зі сміттям**.",
+      "pl": "Według **MARPOL, Załącznik V**, farby, pustych **puszek**, rozcieńczalnika, zużytych pędzli i **szmat** **nie wolno wyrzucać za burtę**. Trafiają do magazynu śmieci, posortowane wg planu postępowania ze śmieciami, i są zdawane na ląd.\n• Nie myj pędzli ani puszek za burtą ani w szpigatach.\n• Zmieciona z pokładu rdza i farba to też śmieci.\n• Każde zdanie na ląd wpisuje się do **Dziennika śmieci**.",
+      "ro": "După **MARPOL, Anexa V**, vopseaua, **cutiile** goale, diluantul, pensulele folosite și **cârpele** **nu se aruncă peste bord**. Merg în magazia de gunoi, sortate după planul de gestionare a gunoiului, și se predau la țărm.\n• Nu spăla pensulele sau cutiile peste bord ori în spigaturi.\n• Rugina și vopseaua măturate de pe punte sunt tot gunoi.\n• Fiecare predare la țărm se trece în **Registrul de evidență a gunoiului**."
+     }
+    },
+    {
+     "h": {
+      "en": "Working safely and finishing the day",
+      "ru": "Безопасная работа и конец дня",
+      "ua": "Безпечна робота й кінець дня",
+      "pl": "Bezpieczna praca i koniec dnia",
+      "ro": "Lucrul sigur și sfârșitul zilei"
+     },
+     "body": {
+      "en": "• **Air tools**: stop the air before you connect or disconnect a hose; never point a hose at a person.\n• Fresh paint makes a deck **slippery**: put **wet paint** signs at both ends and rope the area off.\n• Working aloft or over the side needs a **permit**, a harness and a second person.\n• At the end of the day: clean brushes and **rollers**, close the tins, return the tools, lock the **paint locker**, and report broken tools.\n• The Bosun records the work done, so the Chief Officer knows what is finished and what is next.",
+      "ru": "• **Пневмоинструмент**: перекрывайте воздух, прежде чем подключать или отсоединять шланг; никогда не направляйте шланг на человека.\n• Свежая краска делает палубу **скользкой**: поставьте таблички **«окрашено»** с обеих сторон и огородите место.\n• Для работы на высоте или за бортом нужны **допуск**, привязь и второй человек.\n• В конце дня: почистить кисти и **валики**, закрыть банки, сдать инструмент, запереть **малярку** и сообщить о сломанном инструменте.\n• Bosun записывает сделанную работу, чтобы Chief Officer знал, что закончено и что дальше.",
+      "ua": "• **Пневмоінструмент**: перекривайте повітря, перш ніж підключати чи від'єднувати шланг; ніколи не спрямовуйте шланг на людину.\n• Свіжа фарба робить палубу **слизькою**: поставте таблички **«пофарбовано»** з обох боків і огородіть місце.\n• Для роботи на висоті чи за бортом потрібні **допуск**, прив'язь і друга людина.\n• Наприкінці дня: почистити пензлі й **валики**, закрити банки, здати інструмент, замкнути **малярку** й повідомити про зламаний інструмент.\n• Bosun записує зроблену роботу, щоб Chief Officer знав, що закінчено і що далі.",
+      "pl": "• **Narzędzia pneumatyczne**: zamknij powietrze przed podłączeniem lub odłączeniem węża; nigdy nie kieruj węża na człowieka.\n• Świeża farba robi pokład **śliskim**: postaw tabliczki **„świeżo malowane”** z obu stron i odgrodź miejsce.\n• Praca na wysokości lub za burtą wymaga **zezwolenia**, szelek i drugiej osoby.\n• Na koniec dnia: wyczyść pędzle i **wałki**, zamknij puszki, oddaj narzędzia, zamknij **magazyn farb** i zgłoś zepsute narzędzia.\n• Bosun zapisuje wykonaną pracę, żeby Chief Officer wiedział, co skończone, a co dalej.",
+      "ro": "• **Sculele pneumatice**: oprește aerul înainte să conectezi sau să deconectezi un furtun; nu îndrepta niciodată furtunul spre cineva.\n• Vopseaua proaspătă face puntea **alunecoasă**: pune semne de **vopsea proaspătă** la ambele capete și îngrădește zona.\n• Lucrul la înălțime sau peste bord cere **permis**, ham și o a doua persoană.\n• La sfârșitul zilei: curăță pensulele și **rolele**, închide cutiile, predă sculele, încuie **magazia de vopsea** și raportează sculele stricate.\n• Bosun-ul notează lucrul făcut, ca Chief Officer să știe ce e gata și ce urmează."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "The morning briefing",
+    "ru": "Утренний инструктаж",
+    "ua": "Ранковий інструктаж",
+    "pl": "Poranna odprawa",
+    "ro": "Instructajul de dimineață"
+   },
+   "scene": {
+    "en": "The Bosun gives out the day's job: chipping and painting around hatch four — tools, PPE, the order of work and the primer.",
+    "ru": "Bosun раздаёт работу на день: обивка и покраска у четвёртого трюма — инструмент, СИЗ, порядок работы и грунт.",
+    "ua": "Bosun роздає роботу на день: обивання й фарбування біля четвертого трюму — інструмент, ЗІЗ, порядок роботи й ґрунт.",
+    "pl": "Bosun rozdziela pracę na dzień: skuwanie i malowanie przy ładowni cztery — narzędzia, ŚOI, kolejność pracy i podkład.",
+    "ro": "Bosun-ul împarte lucrarea zilei: ciocănit și vopsit în jurul magaziei patru — scule, EIP, ordinea lucrului și grundul."
+   },
+   "lines": [
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Good morning. Today we're chipping and painting the main deck around hatch number four, starboard side."
+    },
+    {
+     "speaker": "Oleksandr",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "What tools do we need, Bosun?"
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Two needle guns, chipping hammers, scrapers and wire brushes. Check the air hoses and the clips before you connect them."
+    },
+    {
+     "speaker": "Marius",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Do we need ear defenders for the needle guns?"
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Yes. Goggles, ear defenders, dust masks and gloves. First, chip off all the loose rust. Then wire-brush the area and rinse the salt off with fresh water."
+    },
+    {
+     "speaker": "Oleksandr",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "And when do we paint?"
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Only when the steel is completely dry. After that, one coat of primer. Tomorrow, two coats of topcoat."
+    },
+    {
+     "speaker": "Marius",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "The primer is two-component, isn't it?"
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "That's right. Four parts base to one part hardener. Mix it for three minutes and use it within four hours. Never add more thinner than the data sheet says."
+    },
+    {
+     "speaker": "Oleksandr",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "The forecast says rain this afternoon."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Then we chip and clean this morning, and we paint only if the deck stays dry. I'll check with the Chief Officer at lunch."
+    },
+    {
+     "speaker": "Marius",
+     "accent": "romanian",
+     "gender": "male",
+     "text": "Understood. Chip, brush, rinse, dry, and then the primer."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Доброе утро. Сегодня обиваем ржавчину и красим главную палубу у четвёртого трюма, правый борт.",
+     "ua": "Доброго ранку. Сьогодні обиваємо іржу й фарбуємо головну палубу біля четвертого трюму, правий борт.",
+     "pl": "Dzień dobry. Dziś skuwamy i malujemy pokład główny przy ładowni numer cztery, prawa burta.",
+     "ro": "Bună dimineața. Azi ciocănim și vopsim puntea principală în jurul magaziei patru, tribord."
+    },
+    {
+     "ru": "Какой инструмент нужен, Bosun?",
+     "ua": "Який інструмент потрібен, Bosun?",
+     "pl": "Jakie narzędzia są potrzebne, Bosun?",
+     "ro": "Ce scule ne trebuie, Bosun?"
+    },
+    {
+     "ru": "Два игольчатых пистолета, молотки, скребки и металлические щётки. Проверьте шланги и хомуты перед подключением.",
+     "ua": "Два голчасті пістолети, молотки, шкребки й металеві щітки. Перевірте шланги й хомути перед підключенням.",
+     "pl": "Dwa igłowce, młotki, skrobaki i szczotki druciane. Sprawdźcie węże i opaski przed podłączeniem.",
+     "ro": "Două pistoale cu ace, ciocane, răzuitoare și perii de sârmă. Verificați furtunurile și clemele înainte de conectare."
+    },
+    {
+     "ru": "Для игольчатых пистолетов нужны наушники?",
+     "ua": "Для голчастих пістолетів потрібні навушники?",
+     "pl": "Do igłowców potrzebne są ochronniki słuchu?",
+     "ro": "Ne trebuie antifoane pentru pistoalele cu ace?"
+    },
+    {
+     "ru": "Да. Очки, наушники, респираторы и перчатки. Сначала обейте всю отслоившуюся ржавчину. Потом пройдите щёткой и смойте соль пресной водой.",
+     "ua": "Так. Окуляри, навушники, респіратори й рукавиці. Спочатку обийте всю відшаровану іржу. Потім пройдіть щіткою й змийте сіль прісною водою.",
+     "pl": "Tak. Gogle, ochronniki słuchu, maski i rękawice. Najpierw skujcie całą luźną rdzę. Potem przeczyśćcie szczotką i spłuczcie sól słodką wodą.",
+     "ro": "Da. Ochelari, antifoane, măști de praf și mănuși. Întâi ciocăniți toată rugina desprinsă. Apoi curățați cu peria și clătiți sarea cu apă dulce."
+    },
+    {
+     "ru": "А красить когда?",
+     "ua": "А фарбувати коли?",
+     "pl": "A kiedy malujemy?",
+     "ro": "Și când vopsim?"
+    },
+    {
+     "ru": "Только когда сталь полностью высохнет. Потом один слой грунта. Завтра — два слоя финишной краски.",
+     "ua": "Лише коли сталь повністю висохне. Потім один шар ґрунту. Завтра — два шари фінішної фарби.",
+     "pl": "Dopiero gdy stal całkowicie wyschnie. Potem jedna warstwa podkładu. Jutro dwie warstwy farby nawierzchniowej.",
+     "ro": "Doar când oțelul e complet uscat. Apoi un strat de grund. Mâine, două straturi de vopsea finală."
+    },
+    {
+     "ru": "Грунт двухкомпонентный, да?",
+     "ua": "Ґрунт двокомпонентний, так?",
+     "pl": "Podkład jest dwuskładnikowy, prawda?",
+     "ro": "Grundul e bicomponent, nu?"
+    },
+    {
+     "ru": "Верно. Четыре части основы на одну часть отвердителя. Мешать три минуты и использовать в течение четырёх часов. Растворителя — не больше, чем сказано в паспорте.",
+     "ua": "Правильно. Чотири частини основи на одну частину затверджувача. Мішати три хвилини й використати протягом чотирьох годин. Розчинника — не більше, ніж сказано в паспорті.",
+     "pl": "Zgadza się. Cztery części bazy na jedną część utwardzacza. Mieszać trzy minuty i zużyć w ciągu czterech godzin. Rozcieńczalnika nie więcej, niż mówi karta techniczna.",
+     "ro": "Corect. Patru părți bază la o parte întăritor. Se amestecă trei minute și se folosește în patru ore. Diluant nu mai mult decât spune fișa tehnică."
+    },
+    {
+     "ru": "По прогнозу после обеда дождь.",
+     "ua": "За прогнозом після обіду дощ.",
+     "pl": "Prognoza mówi, że po południu będzie padać.",
+     "ro": "Prognoza spune ploaie după-amiază."
+    },
+    {
+     "ru": "Тогда утром обиваем и чистим, а красим, только если палуба останется сухой. В обед уточню у Chief Officer.",
+     "ua": "Тоді вранці обиваємо й чистимо, а фарбуємо, лише якщо палуба лишиться сухою. В обід уточню в Chief Officer.",
+     "pl": "To rano skuwamy i czyścimy, a malujemy tylko, jeśli pokład będzie suchy. W porze obiadu ustalę z Chief Officerem.",
+     "ro": "Atunci dimineață ciocănim și curățăm și vopsim doar dacă puntea rămâne uscată. La prânz vorbesc cu Chief Officer-ul."
+    },
+    {
+     "ru": "Понял. Обить, пройти щёткой, смыть, высушить, потом грунт.",
+     "ua": "Зрозумів. Обити, пройти щіткою, змити, висушити, потім ґрунт.",
+     "pl": "Zrozumiałem. Skuć, szczotka, spłukać, wysuszyć, potem podkład.",
+     "ro": "Am înțeles. Ciocănit, periat, clătit, uscat, apoi grund."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where are they working today?",
+     "options": [
+      "The poop deck",
+      "Hatch two, port side",
+      "The engine room",
+      "Main deck, around hatch four, starboard side"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Around hatch number four, starboard side.\"",
+      "ru": "«Hatch number four, starboard side» — четвёртый трюм, правый борт.",
+      "ua": "«Hatch number four, starboard side» — четвертий трюм, правий борт.",
+      "pl": "„Hatch number four, starboard side” — ładownia cztery, prawa burta.",
+      "ro": "„Hatch number four, starboard side” — magazia patru, tribord."
+     }
+    },
+    {
+     "q": "What must they check before connecting the tools?",
+     "options": [
+      "The lifeboat",
+      "The weather only",
+      "The air hoses and the clips",
+      "The paint tins"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "A loose hose under pressure can whip and injure someone.",
+      "ru": "Сорвавшийся шланг под давлением может хлестнуть и травмировать.",
+      "ua": "Шланг під тиском, що зірвався, може хльоснути й травмувати.",
+      "pl": "Wąż pod ciśnieniem może się zerwać i zranić.",
+      "ro": "Un furtun sub presiune desprins poate lovi și răni."
+     }
+    },
+    {
+     "q": "What do they do after wire-brushing?",
+     "options": [
+      "Go for lunch",
+      "Paint at once",
+      "Rinse the salt off with fresh water",
+      "Grind the deck"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "Salt under paint brings rust back.",
+      "ru": "Соль под краской возвращает ржавчину.",
+      "ua": "Сіль під фарбою повертає іржу.",
+      "pl": "Sól pod farbą przywraca rdzę.",
+      "ro": "Sarea sub vopsea aduce rugina înapoi."
+     }
+    },
+    {
+     "q": "What is the mixing ratio?",
+     "options": [
+      "1 to 4",
+      "4 parts base to 1 part hardener",
+      "2 to 1",
+      "1 to 1"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Four parts base to one part hardener.\"",
+      "ru": "«Four parts base to one part hardener» — четыре к одному.",
+      "ua": "«Four parts base to one part hardener» — чотири до одного.",
+      "pl": "„Four parts base to one part hardener” — cztery do jednego.",
+      "ro": "„Four parts base to one part hardener” — patru la unu."
+     }
+    },
+    {
+     "q": "Within how long must the mixed primer be used?",
+     "options": [
+      "Four minutes",
+      "Fourteen hours",
+      "One day",
+      "Four hours"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Use it within four hours\" — the pot life.",
+      "ru": "«Within four hours» — время жизни смеси.",
+      "ua": "«Within four hours» — час життя суміші.",
+      "pl": "„Within four hours” — czas przydatności.",
+      "ro": "„Within four hours” — durata amestecului."
+     }
+    },
+    {
+     "q": "Why might they not paint this afternoon?",
+     "options": [
+      "The needle guns are broken",
+      "The Bosun is busy",
+      "No primer on board",
+      "Rain is forecast"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "No painting on wet steel.",
+      "ru": "По мокрой стали не красят.",
+      "ua": "По мокрій сталі не фарбують.",
+      "pl": "Mokrej stali się nie maluje.",
+      "ro": "Nu se vopsește pe oțel ud."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "The afternoon check",
+    "ru": "Проверка после обеда",
+    "ua": "Перевірка після обіду",
+    "pl": "Popołudniowa kontrola",
+    "ro": "Verificarea de după-amiază"
+   },
+   "scene": {
+    "en": "A leaking air hose, a thinner spill, and the Chief Officer checks the job, the signs and the waste.",
+    "ru": "Течь шланга, пролитый растворитель — и Chief Officer проверяет работу, таблички и отходы.",
+    "ua": "Теча шланга, пролитий розчинник — і Chief Officer перевіряє роботу, таблички й відходи.",
+    "pl": "Cieknący wąż, rozlany rozcieńczalnik, a Chief Officer sprawdza pracę, tabliczki i odpady.",
+    "ro": "Un furtun care pierde, diluant vărsat, iar Chief Officer verifică lucrarea, semnele și deșeurile."
+   },
+   "lines": [
+    {
+     "speaker": "Oleksandr",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Bosun, the air hose on my needle gun is leaking at the connection."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Stop the air first, then disconnect it. Don't use it until it's repaired. Take the spare hose from the paint locker."
+    },
+    {
+     "speaker": "Oleksandr",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "OK. Air off, hose disconnected. And I've spilled some thinner next to the locker."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Wipe it up at once, and put the rags in the metal bin with the lid. Oily rags can catch fire by themselves."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "irish",
+     "gender": "female",
+     "text": "Bosun, how is the job going?"
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "We've chipped and cleaned about twenty square metres. The primer is on half of it. The other half got wet in the rain, so we'll prime it tomorrow."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "irish",
+     "gender": "female",
+     "text": "Good decision. Have you put up wet paint signs?"
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Yes, Chief, at both ends, and the area is roped off."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "irish",
+     "gender": "female",
+     "text": "And the empty tins and the rags?"
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Empty tins go to the garbage store and are landed ashore. Nothing goes over the side."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "irish",
+     "gender": "female",
+     "text": "Exactly. Clean the brushes and rollers, close all the tins, and lock the paint locker by five."
+    },
+    {
+     "speaker": "Bosun",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Brushes clean, tins closed, locker locked by five. I'll write the job in the maintenance record."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Bosun, шланг на моём игольчатом пистолете течёт на соединении.",
+     "ua": "Bosun, шланг на моєму голчастому пістолеті тече на з'єднанні.",
+     "pl": "Bosun, wąż przy moim igłowcu cieknie na złączu.",
+     "ro": "Bosun, furtunul de aer de la pistolul meu cu ace pierde la racord."
+    },
+    {
+     "ru": "Сначала перекрой воздух, потом отсоедини. Не пользуйся, пока не починят. Возьми запасной шланг в малярке.",
+     "ua": "Спочатку перекрий повітря, потім від'єднай. Не користуйся, доки не полагодять. Візьми запасний шланг у малярці.",
+     "pl": "Najpierw zamknij powietrze, potem odłącz. Nie używaj, dopóki nie naprawią. Weź zapasowy wąż z magazynu farb.",
+     "ro": "Întâi oprește aerul, apoi deconectează-l. Nu-l folosi până nu e reparat. Ia furtunul de rezervă din magazia de vopsea."
+    },
+    {
+     "ru": "Понял. Воздух перекрыт, шланг отсоединён. И я пролил немного растворителя у малярки.",
+     "ua": "Зрозумів. Повітря перекрито, шланг від'єднано. І я пролив трохи розчинника біля малярки.",
+     "pl": "Dobrze. Powietrze zamknięte, wąż odłączony. I rozlałem trochę rozcieńczalnika przy magazynie.",
+     "ro": "Bine. Aerul oprit, furtunul deconectat. Și am vărsat puțin diluant lângă magazie."
+    },
+    {
+     "ru": "Сразу вытри и положи ветошь в металлический бак с крышкой. Промасленная ветошь может загореться сама.",
+     "ua": "Одразу витри й поклади ганчір'я в металевий бак із кришкою. Промаслене ганчір'я може загорітися саме.",
+     "pl": "Wytrzyj to od razu, a szmaty włóż do metalowego pojemnika z pokrywą. Zaolejone szmaty mogą się same zapalić.",
+     "ro": "Șterge imediat și pune cârpele în coșul metalic cu capac. Cârpele unsuroase pot lua foc singure."
+    },
+    {
+     "ru": "Bosun, как идёт работа?",
+     "ua": "Bosun, як іде робота?",
+     "pl": "Bosun, jak idzie praca?",
+     "ro": "Bosun, cum merge lucrarea?"
+    },
+    {
+     "ru": "Обили и почистили около двадцати квадратных метров. Грунт на половине. Вторая половина намокла под дождём, загрунтуем завтра.",
+     "ua": "Обили й почистили близько двадцяти квадратних метрів. Ґрунт на половині. Друга половина намокла під дощем, заґрунтуємо завтра.",
+     "pl": "Skuliśmy i oczyściliśmy około dwudziestu metrów kwadratowych. Podkład jest na połowie. Druga połowa zmokła w deszczu, zagruntujemy ją jutro.",
+     "ro": "Am ciocănit și curățat cam douăzeci de metri pătrați. Grundul e pe jumătate. Cealaltă jumătate s-a udat de la ploaie, o grunduim mâine."
+    },
+    {
+     "ru": "Правильное решение. Таблички «окрашено» поставили?",
+     "ua": "Правильне рішення. Таблички «пофарбовано» поставили?",
+     "pl": "Dobra decyzja. Postawiliście tabliczki „świeżo malowane”?",
+     "ro": "Bună decizie. Ați pus semnele de vopsea proaspătă?"
+    },
+    {
+     "ru": "Да, чиф, с обеих сторон, и место огорожено.",
+     "ua": "Так, чіф, з обох боків, і місце огороджено.",
+     "pl": "Tak, chief, z obu stron, a miejsce jest odgrodzone.",
+     "ro": "Da, chief, la ambele capete, iar zona e îngrădită."
+    },
+    {
+     "ru": "А пустые банки и ветошь?",
+     "ua": "А порожні банки й ганчір'я?",
+     "pl": "A puste puszki i szmaty?",
+     "ro": "Și cutiile goale și cârpele?"
+    },
+    {
+     "ru": "Пустые банки — в мусорную кладовую и на берег. За борт ничего.",
+     "ua": "Порожні банки — у сміттєву комору й на берег. За борт нічого.",
+     "pl": "Puste puszki idą do magazynu śmieci i na ląd. Nic za burtę.",
+     "ro": "Cutiile goale merg în magazia de gunoi și se predau la țărm. Nimic peste bord."
+    },
+    {
+     "ru": "Именно. Почистите кисти и валики, закройте все банки и заприте малярку к пяти.",
+     "ua": "Саме так. Почистіть пензлі й валики, закрийте всі банки й замкніть малярку до п'ятої.",
+     "pl": "Właśnie. Wyczyśćcie pędzle i wałki, zamknijcie puszki i zamknijcie magazyn farb do piątej.",
+     "ro": "Exact. Curățați pensulele și rolele, închideți toate cutiile și încuiați magazia până la cinci."
+    },
+    {
+     "ru": "Кисти чистые, банки закрыты, малярка заперта к пяти. Запишу работу в журнал обслуживания.",
+     "ua": "Пензлі чисті, банки закриті, малярка замкнена до п'ятої. Запишу роботу в журнал обслуговування.",
+     "pl": "Pędzle czyste, puszki zamknięte, magazyn zamknięty do piątej. Wpiszę pracę do rejestru konserwacji.",
+     "ro": "Pensule curate, cutii închise, magazia încuiată până la cinci. Trec lucrarea în registrul de întreținere."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is wrong with the needle gun?",
+     "options": [
+      "It has no needles",
+      "Nothing",
+      "The air hose leaks at the connection",
+      "The motor is burnt"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Leaking at the connection.\"",
+      "ru": "«Leaking at the connection» — течь на соединении.",
+      "ua": "«Leaking at the connection» — теча на з'єднанні.",
+      "pl": "„Leaking at the connection” — wyciek na złączu.",
+      "ro": "„Leaking at the connection” — pierde la racord."
+     }
+    },
+    {
+     "q": "What must he do first?",
+     "options": [
+      "Stop the air",
+      "Keep working",
+      "Disconnect the hose",
+      "Tape the leak"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Stop the air, then disconnect.",
+      "ru": "Сначала перекрыть воздух, потом отсоединить.",
+      "ua": "Спочатку перекрити повітря, потім від'єднати.",
+      "pl": "Najpierw zamknąć powietrze, potem odłączyć.",
+      "ro": "Întâi oprești aerul, apoi deconectezi."
+     }
+    },
+    {
+     "q": "Where do the rags go?",
+     "options": [
+      "Over the side",
+      "The metal bin with the lid",
+      "The paint locker floor",
+      "A plastic bag"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Oily rags can catch fire by themselves.",
+      "ru": "Промасленная ветошь может самовозгореться.",
+      "ua": "Промаслене ганчір'я може самозайматися.",
+      "pl": "Zaolejone szmaty mogą samozapłonąć.",
+      "ro": "Cârpele unsuroase se pot autoaprinde."
+     }
+    },
+    {
+     "q": "How much area have they chipped and cleaned?",
+     "options": [
+      "About 20 m²",
+      "About 2 m²",
+      "About 200 m²",
+      "About 12 m²"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"About twenty square metres.\"",
+      "ru": "«Twenty square metres» — двадцать квадратных метров.",
+      "ua": "«Twenty square metres» — двадцять квадратних метрів.",
+      "pl": "„Twenty square metres” — dwadzieścia metrów kwadratowych.",
+      "ro": "„Twenty square metres” — douăzeci de metri pătrați."
+     }
+    },
+    {
+     "q": "Why will they prime the other half tomorrow?",
+     "options": [
+      "It was already painted",
+      "They ran out of primer",
+      "It got wet in the rain",
+      "The Chief Officer said stop"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "Wet steel is not painted.",
+      "ru": "Мокрую сталь не красят.",
+      "ua": "Мокру сталь не фарбують.",
+      "pl": "Mokrej stali się nie maluje.",
+      "ro": "Oțelul ud nu se vopsește."
+     }
+    },
+    {
+     "q": "What happens to the empty tins?",
+     "options": [
+      "Left on deck",
+      "Burned on board",
+      "Garbage store, then ashore",
+      "Over the side"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "MARPOL Annex V: nothing over the side.",
+      "ru": "МАРПОЛ, Приложение V: за борт ничего.",
+      "ua": "МАРПОЛ, Додаток V: за борт нічого.",
+      "pl": "MARPOL Załącznik V: nic za burtę.",
+      "ro": "MARPOL Anexa V: nimic peste bord."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "First, then, after that, finally — steps in order",
+    "ru": "First, then, after that, finally — шаги по порядку",
+    "ua": "First, then, after that, finally — кроки по порядку",
+    "pl": "First, then, after that, finally — kroki po kolei",
+    "ro": "First, then, after that, finally — pașii în ordine"
+   },
+   "body": {
+    "en": "A job is a list of steps. English shows the order with **sequence words**:\n• **First**, chip off the loose rust.\n• **Then** wire-brush the area.\n• **After that**, rinse the salt off with fresh water.\n• **Finally**, put on one coat of primer.\n\nInside one sentence, **before** and **after** link two steps:\n• **Before** you connect the hose, check the clips.\n• **After** the primer is dry, put on the topcoat.\n\nEach step is an order: the verb comes first — chip, brush, rinse, mix.",
+    "ru": "Работа — это список шагов. В английском порядок показывают **словами последовательности**:\n• **First**, chip off the loose rust. — Сначала обей ржавчину.\n• **Then** wire-brush the area. — Потом пройди щёткой.\n• **After that**, rinse the salt off with fresh water. — После этого смой соль пресной водой.\n• **Finally**, put on one coat of primer. — Наконец, нанеси слой грунта.\n\nВнутри одного предложения шаги связывают **before** и **after**:\n• **Before** you connect the hose, check the clips. — Прежде чем подключить шланг, проверь хомуты.\n• **After** the primer is dry, put on the topcoat. — Когда грунт высохнет, нанеси финишный слой.\n\nКаждый шаг — команда: глагол первым — chip, brush, rinse, mix.",
+    "ua": "Робота — це список кроків. В англійській порядок показують **словами послідовності**:\n• **First**, chip off the loose rust. — Спочатку обий іржу.\n• **Then** wire-brush the area. — Потім пройди щіткою.\n• **After that**, rinse the salt off with fresh water. — Після цього змий сіль прісною водою.\n• **Finally**, put on one coat of primer. — Нарешті нанеси шар ґрунту.\n\nУсередині одного речення кроки пов'язують **before** і **after**:\n• **Before** you connect the hose, check the clips. — Перш ніж підключити шланг, перевір хомути.\n• **After** the primer is dry, put on the topcoat. — Коли ґрунт висохне, нанеси фінішний шар.\n\nКожен крок — команда: дієслово першим — chip, brush, rinse, mix.",
+    "pl": "Praca to lista kroków. Angielski pokazuje kolejność **słowami następstwa**:\n• **First**, chip off the loose rust. — Najpierw skuj rdzę.\n• **Then** wire-brush the area. — Potem przeczyść szczotką.\n• **After that**, rinse the salt off with fresh water. — Następnie spłucz sól słodką wodą.\n• **Finally**, put on one coat of primer. — Na koniec połóż warstwę podkładu.\n\nW jednym zdaniu kroki łączą **before** i **after**:\n• **Before** you connect the hose, check the clips. — Zanim podłączysz wąż, sprawdź opaski.\n• **After** the primer is dry, put on the topcoat. — Gdy podkład wyschnie, połóż farbę nawierzchniową.\n\nKażdy krok to polecenie: czasownik na początku — chip, brush, rinse, mix.",
+    "ro": "O lucrare e o listă de pași. Engleza arată ordinea prin **cuvinte de succesiune**:\n• **First**, chip off the loose rust. — Întâi ciocănește rugina.\n• **Then** wire-brush the area. — Apoi curăță cu peria.\n• **After that**, rinse the salt off with fresh water. — După aceea clătește sarea cu apă dulce.\n• **Finally**, put on one coat of primer. — La final aplică un strat de grund.\n\nÎntr-o propoziție, **before** și **after** leagă doi pași:\n• **Before** you connect the hose, check the clips. — Înainte să conectezi furtunul, verifică clemele.\n• **After** the primer is dry, put on the topcoat. — După ce grundul s-a uscat, aplică stratul final.\n\nFiecare pas e un ordin: verbul primul — chip, brush, rinse, mix."
+   },
+   "examples": [
+    "First, chip off the loose rust.",
+    "Then wire-brush the area.",
+    "After that, rinse the salt off with fresh water.",
+    "Before you connect the hose, check the clips.",
+    "After the primer is dry, put on the topcoat."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Сначала обей отслоившуюся ржавчину.",
+     "ua": "Спочатку обий відшаровану іржу.",
+     "pl": "Najpierw skuj luźną rdzę.",
+     "ro": "Întâi ciocănește rugina desprinsă."
+    },
+    {
+     "ru": "Потом пройди место щёткой.",
+     "ua": "Потім пройди місце щіткою.",
+     "pl": "Potem przeczyść miejsce szczotką.",
+     "ro": "Apoi curăță zona cu peria."
+    },
+    {
+     "ru": "После этого смой соль пресной водой.",
+     "ua": "Після цього змий сіль прісною водою.",
+     "pl": "Następnie spłucz sól słodką wodą.",
+     "ro": "După aceea clătește sarea cu apă dulce."
+    },
+    {
+     "ru": "Прежде чем подключить шланг, проверь хомуты.",
+     "ua": "Перш ніж підключити шланг, перевір хомути.",
+     "pl": "Zanim podłączysz wąż, sprawdź opaski.",
+     "ro": "Înainte să conectezi furtunul, verifică clemele."
+    },
+    {
+     "ru": "Когда грунт высохнет, нанеси финишный слой.",
+     "ua": "Коли ґрунт висохне, нанеси фінішний шар.",
+     "pl": "Gdy podkład wyschnie, połóż farbę nawierzchniową.",
+     "ro": "După ce grundul s-a uscat, aplică stratul final."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Amounts and ratios: parts, coats, square metres",
+     "ru": "Количества и пропорции: части, слои, квадратные метры",
+     "ua": "Кількості й пропорції: частини, шари, квадратні метри",
+     "pl": "Ilości i proporcje: części, warstwy, metry kwadratowe",
+     "ro": "Cantități și proporții: părți, straturi, metri pătrați"
+    },
+    "body": {
+     "en": "Paint work is full of numbers. The patterns:\n• a **ratio**: four **parts** base **to** one **part** hardener — \"four to one\", written 4:1\n• **coats**: **one coat of** primer, **two coats of** topcoat\n• **area**: twenty **square metres** (20 m²)\n• **time**: mix **for** three minutes; use it **within** four hours; wait **at least** sixteen hours between coats\n• **thickness**: about one hundred **microns** per coat\n\n\"Within\" means \"not later than\"; \"at least\" means \"not less than\". ",
+     "ru": "В малярных работах много чисел. Схемы:\n• **пропорция**: four **parts** base **to** one **part** hardener — «четыре к одному», пишется 4:1\n• **слои**: **one coat of** primer — один слой грунта, **two coats of** topcoat — два слоя финишной\n• **площадь**: twenty **square metres** — двадцать квадратных метров (20 м²)\n• **время**: mix **for** three minutes — мешать три минуты; use it **within** four hours — использовать в течение четырёх часов; wait **at least** sixteen hours — ждать не меньше шестнадцати часов\n• **толщина**: about one hundred **microns** per coat — около ста микрон на слой\n\n«Within» значит «не позже чем»; «at least» — «не меньше чем».",
+     "ua": "У малярних роботах багато чисел. Схеми:\n• **пропорція**: four **parts** base **to** one **part** hardener — «чотири до одного», пишеться 4:1\n• **шари**: **one coat of** primer — один шар ґрунту, **two coats of** topcoat — два шари фінішної\n• **площа**: twenty **square metres** — двадцять квадратних метрів (20 м²)\n• **час**: mix **for** three minutes — мішати три хвилини; use it **within** four hours — використати протягом чотирьох годин; wait **at least** sixteen hours — чекати щонайменше шістнадцять годин\n• **товщина**: about one hundred **microns** per coat — близько ста мікрон на шар\n\n«Within» означає «не пізніше ніж»; «at least» — «не менше ніж».",
+     "pl": "Prace malarskie są pełne liczb. Schematy:\n• **proporcja**: four **parts** base **to** one **part** hardener — „cztery do jednego”, zapis 4:1\n• **warstwy**: **one coat of** primer — jedna warstwa podkładu, **two coats of** topcoat — dwie warstwy nawierzchniowej\n• **powierzchnia**: twenty **square metres** — dwadzieścia metrów kwadratowych (20 m²)\n• **czas**: mix **for** three minutes — mieszać trzy minuty; use it **within** four hours — zużyć w ciągu czterech godzin; wait **at least** sixteen hours — czekać co najmniej szesnaście godzin\n• **grubość**: about one hundred **microns** per coat — około stu mikronów na warstwę\n\n„Within” znaczy „nie później niż”; „at least” — „nie mniej niż”.",
+     "ro": "Lucrul cu vopsea e plin de cifre. Tiparele:\n• o **proporție**: four **parts** base **to** one **part** hardener — „patru la unu”, scris 4:1\n• **straturi**: **one coat of** primer — un strat de grund, **two coats of** topcoat — două straturi finale\n• **suprafață**: twenty **square metres** — douăzeci de metri pătrați (20 m²)\n• **timp**: mix **for** three minutes — se amestecă trei minute; use it **within** four hours — se folosește în patru ore; wait **at least** sixteen hours — se așteaptă cel puțin șaisprezece ore\n• **grosime**: about one hundred **microns** per coat — cam o sută de microni pe strat\n\n„Within” înseamnă „nu mai târziu de”; „at least” — „nu mai puțin de”."
+    },
+    "examples": [
+     "Four parts base to one part hardener.",
+     "One coat of primer and two coats of topcoat.",
+     "We've cleaned about twenty square metres.",
+     "Mix it for three minutes and use it within four hours.",
+     "Wait at least sixteen hours between coats."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Четыре части основы на одну часть отвердителя.",
+      "ua": "Чотири частини основи на одну частину затверджувача.",
+      "pl": "Cztery części bazy na jedną część utwardzacza.",
+      "ro": "Patru părți bază la o parte întăritor."
+     },
+     {
+      "ru": "Один слой грунта и два слоя финишной краски.",
+      "ua": "Один шар ґрунту й два шари фінішної фарби.",
+      "pl": "Jedna warstwa podkładu i dwie warstwy nawierzchniowej.",
+      "ro": "Un strat de grund și două straturi finale."
+     },
+     {
+      "ru": "Мы почистили около двадцати квадратных метров.",
+      "ua": "Ми почистили близько двадцяти квадратних метрів.",
+      "pl": "Oczyściliśmy około dwudziestu metrów kwadratowych.",
+      "ro": "Am curățat cam douăzeci de metri pătrați."
+     },
+     {
+      "ru": "Мешай три минуты и используй в течение четырёх часов.",
+      "ua": "Мішай три хвилини й використай протягом чотирьох годин.",
+      "pl": "Mieszaj trzy minuty i zużyj w ciągu czterech godzin.",
+      "ro": "Amestecă trei minute și folosește în patru ore."
+     },
+     {
+      "ru": "Между слоями жди не меньше шестнадцати часов.",
+      "ua": "Між шарами чекай щонайменше шістнадцять годин.",
+      "pl": "Między warstwami czekaj co najmniej szesnaście godzin.",
+      "ro": "Așteaptă cel puțin șaisprezece ore între straturi."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "primer",
+    "options": [
+     "printer",
+     "primer",
+     "prime",
+     "premier"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "thinner",
+    "options": [
+     "thinner",
+     "thinker",
+     "tinner",
+     "dinner"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Thinner [ˈθɪnə] starts with \"th\" — not dinner.",
+     "ru": "Thinner [ˈθɪnə] начинается с «th» — не dinner.",
+     "ua": "Thinner [ˈθɪnə] починається з «th» — не dinner.",
+     "pl": "Thinner [ˈθɪnə] zaczyna się od „th” — to nie dinner.",
+     "ro": "Thinner [ˈθɪnə] începe cu „th” — nu dinner."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Four parts base to one part hardener.",
+    "options": [
+     "2 : 1",
+     "1 : 4",
+     "4 : 1",
+     "4 : 4"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "About twenty square metres.",
+    "options": [
+     "≈ 2 m²",
+     "≈ 12 m²",
+     "≈ 200 m²",
+     "≈ 20 m²"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "chipping hammer",
+      "tr": {
+       "en": "a small hammer for knocking off rust",
+       "ru": "молоток-киркомолот для обивки ржавчины",
+       "ua": "молоток для обивання іржі",
+       "pl": "młotek do skuwania rdzy",
+       "ro": "ciocan de ciocănit rugina"
+      }
+     },
+     {
+      "en": "needle gun",
+      "tr": {
+       "en": "an air tool with steel needles that removes rust",
+       "ru": "игольчатый пневмоскалыватель (игольчатый пистолет)",
+       "ua": "голчастий пневмоскалювач",
+       "pl": "młotek igłowy (igłowiec)",
+       "ro": "pistol cu ace (pneumatic)"
+      }
+     },
+     {
+      "en": "scraper",
+      "tr": {
+       "en": "a flat tool for scraping off loose paint",
+       "ru": "скребок",
+       "ua": "шкребок",
+       "pl": "skrobak",
+       "ro": "răzuitor"
+      }
+     },
+     {
+      "en": "wire brush",
+      "tr": {
+       "en": "a brush with steel wires for cleaning steel",
+       "ru": "металлическая щётка",
+       "ua": "металева щітка",
+       "pl": "szczotka druciana",
+       "ro": "perie de sârmă"
+      }
+     },
+     {
+      "en": "grinder",
+      "tr": {
+       "en": "a power tool with a spinning disc",
+       "ru": "шлифмашинка (болгарка)",
+       "ua": "шліфмашинка (болгарка)",
+       "pl": "szlifierka",
+       "ro": "polizor (flex)"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "primer",
+      "tr": {
+       "en": "the first coat of paint that protects bare steel",
+       "ru": "грунтовка",
+       "ua": "ґрунтовка",
+       "pl": "farba podkładowa (podkład)",
+       "ro": "grund"
+      }
+     },
+     {
+      "en": "topcoat",
+      "tr": {
+       "en": "the last coat, the one you see",
+       "ru": "финишный (покрывной) слой",
+       "ua": "фінішний (покривний) шар",
+       "pl": "farba nawierzchniowa",
+       "ro": "stratul final"
+      }
+     },
+     {
+      "en": "hardener",
+      "tr": {
+       "en": "the second part of a two-component paint",
+       "ru": "отвердитель",
+       "ua": "затверджувач",
+       "pl": "utwardzacz",
+       "ro": "întăritor"
+      }
+     },
+     {
+      "en": "thinner",
+      "tr": {
+       "en": "liquid that makes paint thinner",
+       "ru": "растворитель (разбавитель)",
+       "ua": "розчинник",
+       "pl": "rozcieńczalnik",
+       "ro": "diluant"
+      }
+     },
+     {
+      "en": "roller",
+      "tr": {
+       "en": "a paint tool that rolls over flat surfaces",
+       "ru": "валик",
+       "ua": "валик",
+       "pl": "wałek",
+       "ro": "rolă (trafalet)"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "rust",
+    "answer": "rust"
+   },
+   {
+    "type": "type",
+    "say": "Rinse the salt off.",
+    "answer": "rinse the salt off"
+   },
+   {
+    "type": "type",
+    "say": "Close all the tins.",
+    "answer": "close all the tins"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report a leaking air hose",
+     "ru": "Доложите о течи воздушного шланга",
+     "ua": "Доповідайте про течу повітряного шланга",
+     "pl": "Zgłoś cieknący wąż pneumatyczny",
+     "ro": "Raportează un furtun de aer care pierde"
+    },
+    "options": [
+     "Air is going, maybe broken.",
+     "Needle gun problem, I go home.",
+     "The air hose on my needle gun is leaking at the connection.",
+     "My hose is crying."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "What, where, and what is wrong.",
+     "ru": "Что, где и что не так.",
+     "ua": "Що, де і що не так.",
+     "pl": "Co, gdzie i co jest nie tak.",
+     "ro": "Ce, unde și ce nu e în regulă."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Explain why the oily rags go in the metal bin",
+     "ru": "Объясните, почему ветошь — в металлический бак",
+     "ua": "Поясніть, чому ганчір'я — у металевий бак",
+     "pl": "Wyjaśnij, dlaczego szmaty idą do metalowego pojemnika",
+     "ro": "Explică de ce cârpele merg în coșul metalic"
+    },
+    "options": [
+     "The bin is nicer.",
+     "Oily rags can catch fire by themselves.",
+     "The Bosun likes it.",
+     "Rags are expensive."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Spontaneous combustion.",
+     "ru": "Самовозгорание.",
+     "ua": "Самозаймання.",
+     "pl": "Samozapłon.",
+     "ro": "Autoaprindere."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Say what happens to empty tins",
+     "ru": "Скажите, что делают с пустыми банками",
+     "ua": "Скажіть, що роблять із порожніми банками",
+     "pl": "Powiedz, co dzieje się z pustymi puszkami",
+     "ro": "Spune ce se face cu cutiile goale"
+    },
+    "options": [
+     "We throw them over the side at night.",
+     "We keep them in the cabin.",
+     "We burn them on deck.",
+     "They go to the garbage store and are landed ashore."
+    ],
+    "correct": 3,
+    "why": {
+     "en": "MARPOL Annex V.",
+     "ru": "МАРПОЛ, Приложение V.",
+     "ua": "МАРПОЛ, Додаток V.",
+     "pl": "MARPOL Załącznik V.",
+     "ro": "MARPOL Anexa V."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "___, chip off the loose rust. Then wire-brush the area.",
+    "options": [
+     "Until",
+     "First",
+     "After",
+     "Finally"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "The first step: First.",
+     "ru": "Первый шаг — First.",
+     "ua": "Перший крок — First.",
+     "pl": "Pierwszy krok — First.",
+     "ro": "Primul pas — First."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "___ you connect the hose, check the clips.",
+    "options": [
+     "Before",
+     "Then",
+     "Finally",
+     "After that"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Before + a step that comes later.",
+     "ru": "Before + шаг, который будет потом.",
+     "ua": "Before + крок, що буде потім.",
+     "pl": "Before + krok, który nastąpi później.",
+     "ro": "Before + pasul care urmează."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "One coat ___ primer.",
+    "options": [
+     "of",
+     "for",
+     "in",
+     "with"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A coat of paint.",
+     "ru": "A coat of paint.",
+     "ua": "A coat of paint.",
+     "pl": "A coat of paint.",
+     "ro": "A coat of paint."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Use the mixed paint ___ four hours.",
+    "options": [
+     "within",
+     "ago",
+     "until",
+     "since"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Within = not later than.",
+     "ru": "Within — не позже чем.",
+     "ua": "Within — не пізніше ніж.",
+     "pl": "Within — nie później niż.",
+     "ro": "Within — nu mai târziu de."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Paint only when the steel is completely ___.",
+    "options": [
+     "wet",
+     "hot",
+     "dry",
+     "rusty"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Wet steel: the paint falls off.",
+     "ru": "По мокрой стали краска отвалится.",
+     "ua": "По мокрій сталі фарба відпаде.",
+     "pl": "Na mokrej stali farba odpadnie.",
+     "ro": "Pe oțel ud vopseaua cade."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "with fresh water",
+     "rinse",
+     "the salt off"
+    ],
+    "answer": "rinse the salt off with fresh water",
+    "hint": {
+     "en": "Rinse the salt off with fresh water.",
+     "ru": "Смой соль пресной водой.",
+     "ua": "Змий сіль прісною водою.",
+     "pl": "Spłucz sól słodką wodą.",
+     "ro": "Clătește sarea cu apă dulce."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the air",
+     "stop",
+     "first"
+    ],
+    "answer": "stop the air first",
+    "hint": {
+     "en": "Stop the air first.",
+     "ru": "Сначала перекрой воздух.",
+     "ua": "Спочатку перекрий повітря.",
+     "pl": "Najpierw zamknij powietrze.",
+     "ro": "Întâi oprește aerul."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "over the side",
+     "goes",
+     "nothing"
+    ],
+    "answer": "nothing goes over the side",
+    "hint": {
+     "en": "Nothing goes over the side.",
+     "ru": "За борт ничего.",
+     "ua": "За борт нічого.",
+     "pl": "Nic nie idzie za burtę.",
+     "ro": "Nimic peste bord."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Why is the deck rinsed with fresh water before painting?",
+    "options": [
+     "To cool the steel",
+     "To make it shine",
+     "Because the Master likes it",
+     "Salt under paint brings rust back"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Salt pulls in water and rust starts again.",
+     "ru": "Соль тянет воду, и ржавчина начинается снова.",
+     "ua": "Сіль тягне воду, і іржа починається знову.",
+     "pl": "Sól przyciąga wodę i rdza wraca.",
+     "ro": "Sarea trage apă și rugina reîncepe."
+    }
+   },
+   {
+    "q": "Which coat goes on bare steel first?",
+    "options": [
+     "Thinner",
+     "Primer",
+     "Topcoat",
+     "Varnish"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Primer protects bare steel.",
+     "ru": "Грунт защищает голую сталь.",
+     "ua": "Ґрунт захищає голу сталь.",
+     "pl": "Podkład chroni gołą stal.",
+     "ro": "Grundul protejează oțelul curat."
+    }
+   },
+   {
+    "q": "A two-component paint is made of:",
+    "options": [
+     "paint and water",
+     "primer and topcoat",
+     "two colours",
+     "a base and a hardener"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Base + hardener, in the ratio on the tin.",
+     "ru": "Основа + отвердитель в пропорции с банки.",
+     "ua": "Основа + затверджувач у пропорції з банки.",
+     "pl": "Baza + utwardzacz w proporcji z puszki.",
+     "ro": "Bază + întăritor, în proporția de pe cutie."
+    }
+   },
+   {
+    "q": "Pot life means:",
+    "options": [
+     "the time the tin stays closed",
+     "the drying time",
+     "how long the paint lasts on deck",
+     "the time you have to use the paint after mixing"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "After mixing, the paint starts to harden.",
+     "ru": "После смешивания краска начинает твердеть.",
+     "ua": "Після змішування фарба починає тверднути.",
+     "pl": "Po wymieszaniu farba zaczyna twardnieć.",
+     "ro": "După amestecare vopseaua începe să se întărească."
+    }
+   },
+   {
+    "q": "Many paint data sheets require the steel to be at least ___ above the dew point.",
+    "options": [
+     "0.3 °C",
+     "10 °C",
+     "30 °C",
+     "3 °C"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Or water forms under the paint.",
+     "ru": "Иначе под краской собирается вода.",
+     "ua": "Інакше під фарбою збирається вода.",
+     "pl": "Inaczej pod farbą zbiera się woda.",
+     "ro": "Altfel se formează apă sub vopsea."
+    }
+   },
+   {
+    "q": "Oily rags must be kept:",
+    "options": [
+     "in a corner of the locker",
+     "in the cabin",
+     "in a plastic bag",
+     "in a metal bin with a lid"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "They can catch fire by themselves.",
+     "ru": "Могут самовозгореться.",
+     "ua": "Можуть самозайматися.",
+     "pl": "Mogą samozapłonąć.",
+     "ro": "Se pot autoaprinde."
+    }
+   },
+   {
+    "q": "Under MARPOL Annex V, empty paint tins:",
+    "options": [
+     "are kept for ever",
+     "may go overboard far from land",
+     "are burned in the galley",
+     "are landed ashore, never thrown over the side"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Paint and tins go to the garbage store and ashore.",
+     "ru": "Краска и банки — в мусорную кладовую и на берег.",
+     "ua": "Фарба й банки — у сміттєву комору й на берег.",
+     "pl": "Farba i puszki do magazynu śmieci i na ląd.",
+     "ro": "Vopseaua și cutiile în magazia de gunoi și la țărm."
+    }
+   },
+   {
+    "q": "Before connecting or disconnecting an air hose you:",
+    "options": [
+     "open the air fully",
+     "point it at the deck",
+     "stop the air",
+     "tape it"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "A hose under pressure can whip.",
+     "ru": "Шланг под давлением может хлестнуть.",
+     "ua": "Шланг під тиском може хльоснути.",
+     "pl": "Wąż pod ciśnieniem może uderzyć.",
+     "ro": "Un furtun sub presiune poate lovi."
+    }
+   },
+   {
+    "q": "Which PPE protects you from needle gun noise?",
+    "options": [
+     "Goggles",
+     "A dust mask",
+     "Gloves",
+     "Ear defenders"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Ear defenders.",
+     "ru": "Противошумные наушники.",
+     "ua": "Протишумові навушники.",
+     "pl": "Ochronniki słuchu.",
+     "ro": "Antifoane."
+    }
+   },
+   {
+    "q": "Paint lockers have their own fire protection under:",
+    "options": [
+     "SOLAS chapter II-2",
+     "the MLC",
+     "MARPOL Annex V",
+     "COLREG"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "SOLAS II-2: fire protection.",
+     "ru": "СОЛАС II-2: пожарная защита.",
+     "ua": "СОЛАС II-2: пожежний захист.",
+     "pl": "SOLAS II-2: ochrona przeciwpożarowa.",
+     "ro": "SOLAS II-2: protecția la incendiu."
+    }
+   },
+   {
+    "q": "___, chip the rust. ___, brush the area.",
+    "options": [
+     "First / Then",
+     "Then / First",
+     "After / Before",
+     "Finally / First"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "First, then.",
+     "ru": "First, then.",
+     "ua": "First, then.",
+     "pl": "First, then.",
+     "ro": "First, then."
+    }
+   },
+   {
+    "q": "Four parts base ___ one part hardener.",
+    "options": [
+     "for",
+     "and of",
+     "with",
+     "to"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "A ratio: four to one.",
+     "ru": "Пропорция: four to one.",
+     "ua": "Пропорція: four to one.",
+     "pl": "Proporcja: four to one.",
+     "ro": "Proporție: four to one."
+    }
+   },
+   {
+    "q": "Wait ___ sixteen hours between coats.",
+    "options": [
+     "since",
+     "ago",
+     "within",
+     "at least"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "At least = not less than.",
+     "ru": "At least — не меньше.",
+     "ua": "At least — не менше.",
+     "pl": "At least — co najmniej.",
+     "ro": "At least — cel puțin."
+    }
+   },
+   {
+    "q": "Who usually plans the deck maintenance?",
+    "options": [
+     "The pilot",
+     "The cook",
+     "The agent",
+     "The Chief Officer"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "The Chief Officer plans; the Bosun runs the daily jobs.",
+     "ru": "Chief Officer планирует, Bosun ведёт работы на день.",
+     "ua": "Chief Officer планує, Bosun веде роботи на день.",
+     "pl": "Chief Officer planuje, Bosun prowadzi prace dnia.",
+     "ro": "Chief Officer planifică, Bosun-ul conduce lucrările zilei."
+    }
+   },
+   {
+    "q": "Why put up wet paint signs?",
+    "options": [
+     "A freshly painted deck is slippery and the paint gets damaged",
+     "To mark the Bosun's area",
+     "PSC asks for them only",
+     "For decoration"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Safety and the paint itself.",
+     "ru": "Безопасность и сохранность краски.",
+     "ua": "Безпека й збереження фарби.",
+     "pl": "Bezpieczeństwo i sama farba.",
+     "ro": "Siguranța și vopseaua însăși."
+    }
+   }
+  ]
+ }
+}

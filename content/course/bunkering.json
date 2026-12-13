@@ -1,0 +1,2174 @@
+{
+ "slug": "bunkering",
+ "module": 19,
+ "position": 1,
+ "free": false,
+ "track": "engine",
+ "audience": "ratings",
+ "title": {
+  "en": "Bunkering: soundings and talking to the barge",
+  "ru": "Бункеровка: замеры и связь с баржей",
+  "ua": "Бункерування: заміри та зв'язок з баржею",
+  "pl": "Bunkrowanie: sondowania i łączność z barką",
+  "ro": "Bunkerare: sondaje și comunicarea cu barja"
+ },
+ "summary": {
+  "en": "A bunker meeting and a leak at the manifold: preparing to bunker, scuppers and SOPEP, soundings and ullage, stop pumping, topping off, MARPOL Annex VI samples and the BDN.",
+  "ru": "Совещание перед бункеровкой и течь на манифольде: подготовка, шпигаты и SOPEP, замеры и пустота, стоп перекачка, доливка, пробы и BDN по МАРПОЛ VI.",
+  "ua": "Нарада перед бункеруванням і теча на маніфольді: підготовка, шпігати й SOPEP, заміри й незаповнена висота, стоп перекачування, доливання, проби й BDN за МАРПОЛ VI.",
+  "pl": "Odprawa przed bunkrowaniem i przeciek na manifoldzie: przygotowanie, szpigaty i SOPEP, sonda i ulaż, stop pompowanie, dopełnianie, próbki i BDN wg MARPOL VI.",
+  "ro": "Ședința de buncheraj și o scurgere la manifold: pregătirea, spigaturile și SOPEP, sondajul și ulajul, oprirea pompării, completarea, probele și BDN după MARPOL VI."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for bunkering: barge, manifold, flange, gasket, sounding, ullage, scupper, drip tray, SOPEP, topping off, BDN…",
+    "know how bunkering is prepared, soundings and ullage, talking to the barge, MARPOL Annex VI samples and the BDN, and what is done afterwards",
+    "follow a bunker meeting and a leak during bunkering by ear",
+    "compare rates with -er, than, too and enough, and report levels and rates"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз для бункеровки: barge, manifold, flange, gasket, sounding, ullage, scupper, drip tray, SOPEP, topping off, BDN…",
+    "узнаете, как готовят бункеровку, что такое замер и пустота, как говорить с баржей, пробы и BDN по МАРПОЛ VI и что делают после",
+    "поймёте на слух совещание перед бункеровкой и течь во время приёмки",
+    "научитесь сравнивать с -er, than, too, enough и докладывать уровни и скорость"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз для бункерування: barge, manifold, flange, gasket, sounding, ullage, scupper, drip tray, SOPEP, topping off, BDN…",
+    "дізнаєтеся, як готують бункерування, що таке замір і незаповнена висота, як говорити з баржею, проби й BDN за МАРПОЛ VI і що роблять після",
+    "зрозумієте на слух нараду перед бункеруванням і течу під час приймання",
+    "навчитеся порівнювати з -er, than, too, enough і доповідати рівні й швидкість"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów do bunkrowania: barge, manifold, flange, gasket, sounding, ullage, scupper, drip tray, SOPEP, topping off, BDN…",
+    "dowiesz się, jak przygotowuje się bunkrowanie, czym jest sonda i ulaż, jak rozmawiać z barką, poznasz próbki i BDN wg MARPOL VI i czynności po bunkrowaniu",
+    "zrozumiesz ze słuchu odprawę przed bunkrowaniem i przeciek w trakcie",
+    "nauczysz się porównywać z -er, than, too, enough i meldować poziomy i wydajność"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii pentru buncheraj: barge, manifold, flange, gasket, sounding, ullage, scupper, drip tray, SOPEP, topping off, BDN…",
+    "aflați cum se pregătește buncherajul, ce sunt sondajul și ulajul, cum vorbești cu barja, probele și BDN-ul după MARPOL VI și ce se face după",
+    "înțelegeți după ureche ședința de buncheraj și o scurgere în timpul alimentării",
+    "comparați cu -er, than, too, enough și raportați niveluri și debite"
+   ]
+  },
+  "words": [
+   {
+    "w": "bunkering",
+    "ipa": "/ˈbʌŋkərɪŋ/",
+    "cyr": "ба́нкэрин",
+    "tr": {
+     "en": "taking fuel on board",
+     "ru": "бункеровка",
+     "ua": "бункерування",
+     "pl": "bunkrowanie",
+     "ro": "buncheraj"
+    },
+    "ex": "Bunkering starts at fourteen hundred.",
+    "exTr": {
+     "ru": "Бункеровка начинается в 14:00.",
+     "ua": "Бункерування починається о 14:00.",
+     "pl": "Bunkrowanie zaczyna się o 14:00.",
+     "ro": "Buncherajul începe la ora 14:00."
+    },
+    "forms": [
+     "bunkering",
+     "bunker",
+     "bunkers"
+    ]
+   },
+   {
+    "w": "barge",
+    "ipa": "/bɑːdʒ/",
+    "cyr": "ба:дж",
+    "tr": {
+     "en": "the small tanker that brings the fuel alongside",
+     "ru": "бункеровочная баржа",
+     "ua": "бункерувальна баржа",
+     "pl": "barka bunkrowa",
+     "ro": "barjă de buncheraj"
+    },
+    "ex": "The barge is alongside on the port side.",
+    "exTr": {
+     "ru": "Баржа стоит у левого борта.",
+     "ua": "Баржа стоїть біля лівого борту.",
+     "pl": "Barka stoi przy lewej burcie.",
+     "ro": "Barja e la babord."
+    },
+    "forms": [
+     "barge",
+     "barges"
+    ]
+   },
+   {
+    "w": "manifold",
+    "ipa": "/ˈmænɪfəʊld/",
+    "cyr": "мэ́нифоулд",
+    "tr": {
+     "en": "the connection on deck where the hose is connected",
+     "ru": "манифольд (приёмный трубопровод)",
+     "ua": "маніфольд (приймальний трубопровід)",
+     "pl": "manifold (kolektor)",
+     "ro": "manifold (colector)"
+    },
+    "ex": "Check the drip tray under the manifold.",
+    "exTr": {
+     "ru": "Проверь поддон под манифольдом.",
+     "ua": "Перевір піддон під маніфольдом.",
+     "pl": "Sprawdź tackę pod manifoldem.",
+     "ro": "Verifică tava de scurgere de sub manifold."
+    },
+    "forms": [
+     "manifold"
+    ]
+   },
+   {
+    "w": "hose",
+    "ipa": "/həʊz/",
+    "cyr": "хоуз",
+    "tr": {
+     "en": "the flexible pipe from the barge to the ship",
+     "ru": "шланг",
+     "ua": "шланг",
+     "pl": "wąż",
+     "ro": "furtun"
+    },
+    "ex": "The bunker hose is connected and secured.",
+    "exTr": {
+     "ru": "Бункерный шланг подключён и закреплён.",
+     "ua": "Бункерний шланг підключено й закріплено.",
+     "pl": "Wąż bunkrowy podłączony i zabezpieczony.",
+     "ro": "Furtunul de buncheraj e conectat și asigurat."
+    },
+    "forms": [
+     "hose",
+     "hoses"
+    ]
+   },
+   {
+    "w": "flange",
+    "ipa": "/flændʒ/",
+    "cyr": "флэндж",
+    "tr": {
+     "en": "the flat ring where two pipes are bolted together",
+     "ru": "фланец",
+     "ua": "фланець",
+     "pl": "kołnierz",
+     "ro": "flanșă"
+    },
+    "ex": "There's a drip at the manifold flange.",
+    "exTr": {
+     "ru": "На фланце манифольда капает.",
+     "ua": "На фланці маніфольда капає.",
+     "pl": "Na kołnierzu manifoldu kapie.",
+     "ro": "Picură la flanșa manifoldului."
+    },
+    "forms": [
+     "flange",
+     "flanges"
+    ]
+   },
+   {
+    "w": "gasket",
+    "ipa": "/ˈɡæskɪt/",
+    "cyr": "гэ́скит",
+    "tr": {
+     "en": "the ring between two flanges that stops leaks",
+     "ru": "прокладка",
+     "ua": "прокладка",
+     "pl": "uszczelka",
+     "ro": "garnitură"
+    },
+    "ex": "Fit a new gasket and tighten the bolts.",
+    "exTr": {
+     "ru": "Поставь новую прокладку и затяни болты.",
+     "ua": "Постав нову прокладку й затягни болти.",
+     "pl": "Załóż nową uszczelkę i dokręć śruby.",
+     "ro": "Montează o garnitură nouă și strânge buloanele."
+    },
+    "forms": [
+     "gasket",
+     "gaskets"
+    ]
+   },
+   {
+    "w": "valve",
+    "ipa": "/vælv/",
+    "cyr": "вэлв",
+    "tr": {
+     "en": "it opens and closes a pipe",
+     "ru": "клапан",
+     "ua": "клапан",
+     "pl": "zawór",
+     "ro": "valvă"
+    },
+    "ex": "Open the starboard valve a little more.",
+    "exTr": {
+     "ru": "Приоткрой правый клапан ещё немного.",
+     "ua": "Прочини правий клапан ще трохи.",
+     "pl": "Otwórz prawy zawór trochę bardziej.",
+     "ro": "Deschide puțin mai mult valva de la tribord."
+    },
+    "forms": [
+     "valve",
+     "valves"
+    ]
+   },
+   {
+    "w": "sounding",
+    "ipa": "/ˈsaʊndɪŋ/",
+    "cyr": "са́ундин",
+    "tr": {
+     "en": "measuring the depth of liquid in a tank",
+     "ru": "замер (зондирование) танка",
+     "ua": "замір (зондування) танка",
+     "pl": "sondowanie",
+     "ro": "sondaj"
+    },
+    "ex": "Take soundings every fifteen minutes.",
+    "exTr": {
+     "ru": "Делай замеры каждые пятнадцать минут.",
+     "ua": "Роби заміри кожні п'ятнадцять хвилин.",
+     "pl": "Sonduj co piętnaście minut.",
+     "ro": "Fă sondaje la fiecare cincisprezece minute."
+    },
+    "forms": [
+     "sounding",
+     "soundings",
+     "sound"
+    ]
+   },
+   {
+    "w": "ullage",
+    "ipa": "/ˈʌlɪdʒ/",
+    "cyr": "а́лидж",
+    "tr": {
+     "en": "the empty space from the top of the tank to the liquid",
+     "ru": "пустота (незаполненная высота танка)",
+     "ua": "незаповнена висота танка",
+     "pl": "ulaż (pusta przestrzeń w zbiorniku)",
+     "ro": "ulaj (spațiul gol din tanc)"
+    },
+    "ex": "The ullage is forty centimetres.",
+    "exTr": {
+     "ru": "Пустота — сорок сантиметров.",
+     "ua": "Незаповнена висота — сорок сантиметрів.",
+     "pl": "Ulaż wynosi czterdzieści centymetrów.",
+     "ro": "Ulajul e de patruzeci de centimetri."
+    },
+    "forms": [
+     "ullage"
+    ]
+   },
+   {
+    "w": "tank",
+    "ipa": "/tæŋk/",
+    "cyr": "тэнк",
+    "tr": {
+     "en": "a space in the ship for fuel, water or ballast",
+     "ru": "танк, цистерна",
+     "ua": "танк, цистерна",
+     "pl": "zbiornik",
+     "ro": "tanc"
+    },
+    "ex": "Number two port bunker tank is at seventy-five percent.",
+    "exTr": {
+     "ru": "Второй левый бункерный танк заполнен на семьдесят пять процентов.",
+     "ua": "Другий лівий бункерний танк заповнено на сімдесят п'ять відсотків.",
+     "pl": "Zbiornik numer dwa lewy jest w siedemdziesięciu pięciu procentach pełny.",
+     "ro": "Tancul de combustibil doi babord e la șaptezeci și cinci la sută."
+    },
+    "forms": [
+     "tank",
+     "tanks"
+    ]
+   },
+   {
+    "w": "overflow",
+    "ipa": "/ˈəʊvəfləʊ/",
+    "cyr": "о́увэфлоу",
+    "tr": {
+     "en": "liquid coming out of a full tank",
+     "ru": "перелив",
+     "ua": "перелив",
+     "pl": "przelanie",
+     "ro": "preaplin (revărsare)"
+    },
+    "ex": "An overflow is a common cause of bunker spills.",
+    "exTr": {
+     "ru": "Перелив — частая причина разливов при бункеровке.",
+     "ua": "Перелив — часта причина розливів під час бункерування.",
+     "pl": "Przelanie to częsta przyczyna rozlewów przy bunkrowaniu.",
+     "ro": "Revărsarea e o cauză frecventă a scurgerilor la buncheraj."
+    },
+    "forms": [
+     "overflow",
+     "overflowing"
+    ]
+   },
+   {
+    "w": "scupper",
+    "ipa": "/ˈskʌpə/",
+    "cyr": "ска́пэ",
+    "tr": {
+     "en": "a drain hole on deck that goes over the side",
+     "ru": "шпигат",
+     "ua": "шпігат",
+     "pl": "szpigat",
+     "ro": "spigat"
+    },
+    "ex": "All scuppers must be plugged before bunkering.",
+    "exTr": {
+     "ru": "До бункеровки все шпигаты должны быть заглушены.",
+     "ua": "До бункерування всі шпігати мають бути заглушені.",
+     "pl": "Przed bunkrowaniem wszystkie szpigaty muszą być zaślepione.",
+     "ro": "Toate spigaturile trebuie astupate înainte de buncheraj."
+    },
+    "forms": [
+     "scupper",
+     "scuppers"
+    ]
+   },
+   {
+    "w": "drip tray",
+    "ipa": "/ˈdrɪp treɪ/",
+    "cyr": "дрип трэй",
+    "tr": {
+     "en": "a tray under the connection that catches drops of oil",
+     "ru": "поддон для сбора протечек",
+     "ua": "піддон для збирання протікань",
+     "pl": "tacka ociekowa",
+     "ro": "tavă de scurgere"
+    },
+    "ex": "Make sure the drip trays are empty.",
+    "exTr": {
+     "ru": "Убедись, что поддоны пустые.",
+     "ua": "Переконайся, що піддони порожні.",
+     "pl": "Upewnij się, że tacki są puste.",
+     "ro": "Asigură-te că tăvile de scurgere sunt goale."
+    },
+    "forms": [
+     "drip",
+     "tray",
+     "trays"
+    ]
+   },
+   {
+    "w": "SOPEP",
+    "ipa": "/ˈsəʊpep/",
+    "cyr": "со́упэп",
+    "tr": {
+     "en": "the Shipboard Oil Pollution Emergency Plan and its spill kit",
+     "ru": "SOPEP — судовой план чрезвычайных мер по борьбе с загрязнением нефтью",
+     "ua": "SOPEP — судновий план надзвичайних заходів у разі забруднення нафтою",
+     "pl": "SOPEP — okrętowy plan zwalczania rozlewów olejowych",
+     "ro": "SOPEP — planul de urgență la bord pentru poluarea cu hidrocarburi"
+    },
+    "ex": "The SOPEP locker is open and ready.",
+    "exTr": {
+     "ru": "Ящик SOPEP открыт и готов.",
+     "ua": "Скриня SOPEP відкрита й готова.",
+     "pl": "Skrzynia SOPEP otwarta i gotowa.",
+     "ro": "Lada SOPEP e deschisă și pregătită."
+    },
+    "forms": [
+     "sopep"
+    ]
+   },
+   {
+    "w": "pumping rate",
+    "ipa": "/ˈpʌmpɪŋ reɪt/",
+    "cyr": "па́мпин рэйт",
+    "tr": {
+     "en": "how much fuel the barge pumps per hour",
+     "ru": "производительность (скорость) перекачки",
+     "ua": "продуктивність (швидкість) перекачування",
+     "pl": "wydajność pompowania",
+     "ro": "debitul de pompare"
+    },
+    "ex": "Reduce the pumping rate — we are topping off.",
+    "exTr": {
+     "ru": "Уменьшите скорость перекачки — доливаем.",
+     "ua": "Зменшіть швидкість перекачування — доливаємо.",
+     "pl": "Zmniejsz wydajność — dopełniamy.",
+     "ro": "Reduceți debitul — completăm tancurile."
+    },
+    "forms": [
+     "rate",
+     "rates"
+    ]
+   },
+   {
+    "w": "cubic metre",
+    "ipa": "/ˈkjuːbɪk ˈmiːtə/",
+    "cyr": "кью́:бик ми́:тэ",
+    "tr": {
+     "en": "a unit of volume, m³",
+     "ru": "кубический метр",
+     "ua": "кубічний метр",
+     "pl": "metr sześcienny",
+     "ro": "metru cub"
+    },
+    "ex": "We start at one hundred cubic metres an hour.",
+    "exTr": {
+     "ru": "Начинаем со ста кубометров в час.",
+     "ua": "Починаємо зі ста кубометрів на годину.",
+     "pl": "Zaczynamy od stu metrów sześciennych na godzinę.",
+     "ro": "Începem cu o sută de metri cubi pe oră."
+    },
+    "forms": [
+     "cubic"
+    ]
+   },
+   {
+    "w": "tonne",
+    "ipa": "/tʌn/",
+    "cyr": "тан",
+    "tr": {
+     "en": "a metric ton, 1,000 kg",
+     "ru": "метрическая тонна",
+     "ua": "метрична тонна",
+     "pl": "tona metryczna",
+     "ro": "tonă metrică"
+    },
+    "ex": "We are taking six hundred tonnes of fuel.",
+    "exTr": {
+     "ru": "Берём шестьсот тонн топлива.",
+     "ua": "Беремо шістсот тонн палива.",
+     "pl": "Bierzemy sześćset ton paliwa.",
+     "ro": "Luăm șase sute de tone de combustibil."
+    },
+    "forms": [
+     "tonne",
+     "tonnes"
+    ]
+   },
+   {
+    "w": "topping off",
+    "ipa": "/ˌtɒpɪŋ ˈɒf/",
+    "cyr": "то́пин оф",
+    "tr": {
+     "en": "filling the last part of a tank, slowly",
+     "ru": "доливка (дозаполнение танка)",
+     "ua": "доливання (дозаповнення танка)",
+     "pl": "dopełnianie zbiornika",
+     "ro": "completarea tancului"
+    },
+    "ex": "Topping off is the most dangerous part.",
+    "exTr": {
+     "ru": "Доливка — самая опасная часть.",
+     "ua": "Доливання — найнебезпечніша частина.",
+     "pl": "Dopełnianie to najniebezpieczniejsza część.",
+     "ro": "Completarea e partea cea mai periculoasă."
+    },
+    "forms": [
+     "topping"
+    ]
+   },
+   {
+    "w": "leak",
+    "ipa": "/liːk/",
+    "cyr": "ли:к",
+    "tr": {
+     "en": "liquid escaping through a hole or joint",
+     "ru": "течь, утечка",
+     "ua": "теча, витік",
+     "pl": "przeciek",
+     "ro": "scurgere"
+    },
+    "ex": "Stop pumping — we have a leak at the manifold.",
+    "exTr": {
+     "ru": "Прекратите перекачку — течь на манифольде.",
+     "ua": "Припиніть перекачування — теча на маніфольді.",
+     "pl": "Przestańcie pompować — mamy przeciek na manifoldzie.",
+     "ro": "Opriți pomparea — avem o scurgere la manifold."
+    },
+    "forms": [
+     "leak",
+     "leaks",
+     "leaking"
+    ]
+   },
+   {
+    "w": "spill",
+    "ipa": "/spɪl/",
+    "cyr": "спил",
+    "tr": {
+     "en": "oil that escapes onto the deck or into the sea",
+     "ru": "разлив",
+     "ua": "розлив",
+     "pl": "rozlew",
+     "ro": "scurgere (deversare)"
+    },
+    "ex": "Report any spill at once.",
+    "exTr": {
+     "ru": "О любом разливе сообщай сразу.",
+     "ua": "Про будь-який розлив повідомляй одразу.",
+     "pl": "Każdy rozlew zgłaszaj natychmiast.",
+     "ro": "Raportează imediat orice scurgere."
+    },
+    "forms": [
+     "spill",
+     "spills"
+    ]
+   },
+   {
+    "w": "sample",
+    "ipa": "/ˈsɑːmpl/",
+    "cyr": "са:мпл",
+    "tr": {
+     "en": "a small amount of fuel kept for testing",
+     "ru": "проба",
+     "ua": "проба",
+     "pl": "próbka",
+     "ro": "probă"
+    },
+    "ex": "The MARPOL sample is sealed and signed.",
+    "exTr": {
+     "ru": "Проба по МАРПОЛ опечатана и подписана.",
+     "ua": "Проба за МАРПОЛ опломбована й підписана.",
+     "pl": "Próbka MARPOL jest zaplombowana i podpisana.",
+     "ro": "Proba MARPOL e sigilată și semnată."
+    },
+    "forms": [
+     "sample",
+     "samples"
+    ]
+   },
+   {
+    "w": "BDN",
+    "ipa": "/ˌbiː diː ˈen/",
+    "cyr": "би ди эн",
+    "tr": {
+     "en": "Bunker Delivery Note — the supplier's paper for the fuel",
+     "ru": "накладная на бункер (BDN)",
+     "ua": "накладна на бункер (BDN)",
+     "pl": "kwit dostawy paliwa (BDN)",
+     "ro": "nota de livrare a combustibilului (BDN)"
+    },
+    "ex": "The BDN is kept on board for three years.",
+    "exTr": {
+     "ru": "Накладную на бункер хранят на борту три года.",
+     "ua": "Накладну на бункер зберігають на борту три роки.",
+     "pl": "BDN przechowuje się na statku trzy lata.",
+     "ro": "BDN-ul se păstrează la bord trei ani."
+    },
+    "forms": [
+     "bdn"
+    ]
+   },
+   {
+    "w": "sulphur",
+    "ipa": "/ˈsʌlfə/",
+    "cyr": "са́лфэ",
+    "tr": {
+     "en": "the element in fuel limited by MARPOL Annex VI",
+     "ru": "сера",
+     "ua": "сірка",
+     "pl": "siarka",
+     "ro": "sulf"
+    },
+    "ex": "The sulphur limit is 0.50% outside emission control areas.",
+    "exTr": {
+     "ru": "Предел серы вне районов контроля выбросов — 0,50%.",
+     "ua": "Межа сірки поза районами контролю викидів — 0,50%.",
+     "pl": "Limit siarki poza obszarami kontroli emisji wynosi 0,50%.",
+     "ro": "Limita de sulf în afara zonelor de control al emisiilor e 0,50%."
+    },
+    "forms": [
+     "sulphur",
+     "sulfur"
+    ]
+   },
+   {
+    "w": "Oil Record Book",
+    "ipa": "/ɔɪl ˈrekɔːd bʊk/",
+    "cyr": "ойл рэ́ко:д бук",
+    "tr": {
+     "en": "the book where every oil operation is written",
+     "ru": "журнал нефтяных операций",
+     "ua": "журнал нафтових операцій",
+     "pl": "dziennik olejowy",
+     "ro": "registrul de evidență a hidrocarburilor"
+    },
+    "ex": "The bunkering is written in the Oil Record Book.",
+    "exTr": {
+     "ru": "Бункеровку записывают в журнал нефтяных операций.",
+     "ua": "Бункерування записують у журнал нафтових операцій.",
+     "pl": "Bunkrowanie wpisuje się do dziennika olejowego.",
+     "ro": "Buncherajul se trece în registrul de hidrocarburi."
+    },
+    "forms": [
+     "record"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "OK, bunker meeting.",
+    "tr": {
+     "ru": "Итак, совещание перед бункеровкой.",
+     "ua": "Отже, нарада перед бункеруванням.",
+     "pl": "Dobra, odprawa przed bunkrowaniem.",
+     "ro": "Bine, ședința de buncheraj."
+    },
+    "note": {
+     "en": "Everyone who takes part hears the plan before the hose is connected.",
+     "ru": "Все участники слышат план до подключения шланга.",
+     "ua": "Усі учасники чують план до підключення шланга.",
+     "pl": "Wszyscy uczestnicy słyszą plan przed podłączeniem węża.",
+     "ro": "Toți participanții aud planul înainte de conectarea furtunului."
+    }
+   },
+   {
+    "en": "Which tanks are we filling?",
+    "tr": {
+     "ru": "Какие танки заполняем?",
+     "ua": "Які танки заповнюємо?",
+     "pl": "Które zbiorniki napełniamy?",
+     "ro": "Ce tancuri umplem?"
+    }
+   },
+   {
+    "en": "Maximum ninety percent each.",
+    "tr": {
+     "ru": "Максимум девяносто процентов в каждом.",
+     "ua": "Максимум дев'яносто відсотків у кожному.",
+     "pl": "Maksymalnie dziewięćdziesiąt procent każdy.",
+     "ro": "Maximum nouăzeci la sută fiecare."
+    }
+   },
+   {
+    "en": "Are the scuppers plugged?",
+    "tr": {
+     "ru": "Шпигаты заглушены?",
+     "ua": "Шпігати заглушені?",
+     "pl": "Szpigaty są zaślepione?",
+     "ro": "Spigaturile sunt astupate?"
+    }
+   },
+   {
+    "en": "We start slowly and check for leaks.",
+    "tr": {
+     "ru": "Начинаем медленно и проверяем протечки.",
+     "ua": "Починаємо повільно й перевіряємо протікання.",
+     "pl": "Zaczynamy powoli i sprawdzamy przecieki.",
+     "ro": "Începem încet și verificăm scurgerile."
+    }
+   },
+   {
+    "en": "Stop pumping, stop pumping!",
+    "tr": {
+     "ru": "Стоп перекачка, стоп перекачка!",
+     "ua": "Стоп перекачування, стоп перекачування!",
+     "pl": "Stop pompowanie, stop pompowanie!",
+     "ro": "Opriți pomparea, opriți pomparea!"
+    },
+    "note": {
+     "en": "Anyone who sees a problem may call this — don't wait for an officer.",
+     "ru": "Любой, кто видит проблему, может это крикнуть — не ждите офицера.",
+     "ua": "Будь-хто, хто бачить проблему, може це крикнути — не чекайте офіцера.",
+     "pl": "Każdy, kto widzi problem, może to krzyknąć — nie czekaj na oficera.",
+     "ro": "Oricine vede o problemă poate striga asta — nu aștepta un ofițer."
+    }
+   },
+   {
+    "en": "Number two port is at seventy-five percent.",
+    "tr": {
+     "ru": "Второй левый — семьдесят пять процентов.",
+     "ua": "Другий лівий — сімдесят п'ять відсотків.",
+     "pl": "Numer dwa lewy — siedemdziesiąt pięć procent.",
+     "ro": "Doi babord e la șaptezeci și cinci la sută."
+    }
+   },
+   {
+    "en": "The port tank is filling faster than the starboard.",
+    "tr": {
+     "ru": "Левый танк заполняется быстрее правого.",
+     "ua": "Лівий танк заповнюється швидше за правий.",
+     "pl": "Lewy zbiornik napełnia się szybciej niż prawy.",
+     "ro": "Tancul babord se umple mai repede decât cel tribord."
+    }
+   },
+   {
+    "en": "Only a few litres, all in the drip tray.",
+    "tr": {
+     "ru": "Всего несколько литров, всё в поддоне.",
+     "ua": "Лише кілька літрів, усе в піддоні.",
+     "pl": "Tylko kilka litrów, wszystko w tacce.",
+     "ro": "Doar câțiva litri, toți în tava de scurgere."
+    }
+   },
+   {
+    "en": "Nothing went into the sea.",
+    "tr": {
+     "ru": "В море ничего не попало.",
+     "ua": "У море нічого не потрапило.",
+     "pl": "Nic nie dostało się do morza.",
+     "ro": "Nimic n-a ajuns în mare."
+    }
+   },
+   {
+    "en": "Resume pumping slowly, please.",
+    "tr": {
+     "ru": "Возобновите перекачку медленно, пожалуйста.",
+     "ua": "Відновіть перекачування повільно, будь ласка.",
+     "pl": "Wznówcie pompowanie powoli, proszę.",
+     "ro": "Reluați pomparea încet, vă rog."
+    }
+   },
+   {
+    "en": "Reduce the rate — we are topping off.",
+    "tr": {
+     "ru": "Уменьшите скорость — доливаем.",
+     "ua": "Зменшіть швидкість — доливаємо.",
+     "pl": "Zmniejszcie wydajność — dopełniamy.",
+     "ro": "Reduceți debitul — completăm."
+    },
+    "note": {
+     "en": "The last part of each tank is filled slowly: a tank that fills fast overflows before anyone can react.",
+     "ru": "Последнюю часть каждого танка заполняют медленно: быстро заполняемый танк переливается раньше, чем кто-то успеет среагировать.",
+     "ua": "Останню частину кожного танка заповнюють повільно: швидко заповнюваний танк переливається раніше, ніж хтось устигне зреагувати.",
+     "pl": "Końcówkę każdego zbiornika napełnia się powoli: zbiornik napełniany szybko przelewa się, zanim ktoś zdąży zareagować.",
+     "ro": "Ultima parte a fiecărui tanc se umple încet: un tanc umplut repede se revarsă înainte ca cineva să reacționeze."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Bunkering: safe fuelling, soundings and paperwork",
+    "ru": "Бункеровка: безопасная приёмка топлива, замеры и документы",
+    "ua": "Бункерування: безпечне приймання палива, заміри й документи",
+    "pl": "Bunkrowanie: bezpieczne tankowanie, sondowania i dokumenty",
+    "ro": "Buncherajul: alimentare sigură, sondaje și documente"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Why bunkering needs care",
+      "ru": "Почему бункеровка требует внимания",
+      "ua": "Чому бункерування потребує уваги",
+      "pl": "Dlaczego bunkrowanie wymaga uwagi",
+      "ro": "De ce buncherajul cere atenție"
+     },
+     "body": {
+      "en": "Bunkering moves hundreds of tonnes of oil through a hose in a few hours. Many oil spills in port happen during bunkering — usually an **overflow** from a tank, or a **leak** at a hose or **flange**.\n\n• **MARPOL Annex I** forbids oil pollution and requires every ship to have a **SOPEP** — the Shipboard Oil Pollution Emergency Plan — with the equipment to deal with a spill on deck.\n• Fuel vapour can burn: no smoking, no hot work and no naked flames near the manifold.\n• The **Chief Engineer** is in charge of bunkering; the plan, the checks and the people are set before the hose is connected.",
+      "ru": "Бункеровка за несколько часов прокачивает через шланг сотни тонн топлива. Многие разливы в порту случаются именно при бункеровке — обычно это **перелив** из танка или **течь** на шланге или **фланце**.\n\n• **МАРПОЛ, Приложение I**, запрещает загрязнение нефтью и требует, чтобы на каждом судне был **SOPEP** — план чрезвычайных мер по борьбе с загрязнением — и оборудование для ликвидации разлива на палубе.\n• Пары топлива могут гореть: не курить, никаких огневых работ и открытого огня у манифольда.\n• За бункеровку отвечает **Chief Engineer**; план, проверки и люди определены до подключения шланга.",
+      "ua": "Бункерування за кілька годин прокачує через шланг сотні тонн палива. Багато розливів у порту стається саме під час бункерування — зазвичай це **перелив** із танка або **теча** на шлангу чи **фланці**.\n\n• **МАРПОЛ, Додаток I**, забороняє забруднення нафтою й вимагає, щоб на кожному судні був **SOPEP** — план надзвичайних заходів у разі забруднення — та обладнання для ліквідації розливу на палубі.\n• Пари палива можуть горіти: не курити, жодних вогневих робіт і відкритого вогню біля маніфольда.\n• За бункерування відповідає **Chief Engineer**; план, перевірки й люди визначені до підключення шланга.",
+      "pl": "Bunkrowanie przepompowuje przez wąż setki ton paliwa w kilka godzin. Wiele rozlewów w portach zdarza się właśnie przy bunkrowaniu — zwykle to **przelanie** zbiornika albo **przeciek** na wężu lub **kołnierzu**.\n\n• **MARPOL, Załącznik I**, zakazuje zanieczyszczania olejami i wymaga, by każdy statek miał **SOPEP** — okrętowy plan zwalczania rozlewów — oraz sprzęt do usuwania rozlewu na pokładzie.\n• Opary paliwa mogą się palić: zakaz palenia, prac gorących i otwartego ognia przy manifoldzie.\n• Za bunkrowanie odpowiada **Chief Engineer**; plan, kontrole i ludzie są ustaleni przed podłączeniem węża.",
+      "ro": "Buncherajul trece prin furtun sute de tone de combustibil în câteva ore. Multe scurgeri în port se petrec la buncheraj — de obicei o **revărsare** dintr-un tanc sau o **scurgere** la furtun ori la **flanșă**.\n\n• **MARPOL, Anexa I**, interzice poluarea cu hidrocarburi și cere ca fiecare navă să aibă un **SOPEP** — planul de urgență la bord pentru poluarea cu hidrocarburi — și echipamentul pentru o scurgere pe punte.\n• Vaporii de combustibil pot arde: fumatul interzis, fără lucru la cald și fără flacără deschisă lângă manifold.\n• **Chief Engineer** răspunde de buncheraj; planul, verificările și oamenii sunt stabiliți înainte de conectarea furtunului."
+     }
+    },
+    {
+     "h": {
+      "en": "Before the hose is connected",
+      "ru": "До подключения шланга",
+      "ua": "До підключення шланга",
+      "pl": "Przed podłączeniem węża",
+      "ro": "Înainte de conectarea furtunului"
+     },
+     "body": {
+      "en": "• A **bunker plan**: which **tanks**, how much in each, and the maximum filling — set by the company, often around 85–90%.\n• A **checklist** agreed with the **barge**: quantities, **pumping rate**, communication, stop signal, who is in charge on each side.\n• **Scuppers plugged**, **drip trays** empty and in place, **SOPEP** equipment and fire extinguishers ready at the **manifold**.\n• Sounding equipment ready, tank vents clear, valves set and checked.\n• Many ports require flag **B** by day and a red light at night during bunkering.",
+      "ru": "• **План бункеровки**: какие **танки**, сколько в каждый и максимальное заполнение — его устанавливает компания, часто около 85–90%.\n• **Чек-лист**, согласованный с **баржей**: количество, **скорость перекачки**, связь, стоп-сигнал, кто отвечает с каждой стороны.\n• **Шпигаты заглушены**, **поддоны** пустые и на месте, оборудование **SOPEP** и огнетушители готовы у **манифольда**.\n• Средства замера готовы, воздушники танков свободны, клапаны выставлены и проверены.\n• Во многих портах во время бункеровки требуют флаг **B** днём и красный огонь ночью.",
+      "ua": "• **План бункерування**: які **танки**, скільки в кожен і максимальне заповнення — його встановлює компанія, часто близько 85–90%.\n• **Чек-лист**, погоджений із **баржею**: кількість, **швидкість перекачування**, зв'язок, стоп-сигнал, хто відповідає з кожного боку.\n• **Шпігати заглушені**, **піддони** порожні й на місці, обладнання **SOPEP** і вогнегасники готові біля **маніфольда**.\n• Засоби заміру готові, повітряні труби танків вільні, клапани виставлені й перевірені.\n• У багатьох портах під час бункерування вимагають прапор **B** вдень і червоний вогонь уночі.",
+      "pl": "• **Plan bunkrowania**: które **zbiorniki**, ile do każdego i maksymalne napełnienie — ustala je armator, często około 85–90%.\n• **Lista kontrolna** uzgodniona z **barką**: ilości, **wydajność pompowania**, łączność, sygnał stopu, kto odpowiada po każdej stronie.\n• **Szpigaty zaślepione**, **tacki** puste i na miejscu, sprzęt **SOPEP** i gaśnice gotowe przy **manifoldzie**.\n• Sprzęt do sondowania gotowy, odpowietrzenia zbiorników drożne, zawory ustawione i sprawdzone.\n• Wiele portów wymaga podczas bunkrowania flagi **B** w dzień i czerwonego światła w nocy.",
+      "ro": "• Un **plan de buncheraj**: ce **tancuri**, cât în fiecare și umplerea maximă — stabilită de companie, des în jur de 85–90%.\n• O **listă de verificare** convenită cu **barja**: cantitățile, **debitul de pompare**, comunicarea, semnalul de oprire, cine răspunde de fiecare parte.\n• **Spigaturile astupate**, **tăvile de scurgere** goale și la locul lor, echipamentul **SOPEP** și stingătoarele pregătite la **manifold**.\n• Echipamentul de sondaj pregătit, aerisirile tancurilor libere, valvele poziționate și verificate.\n• Multe porturi cer pavilionul **B** ziua și o lumină roșie noaptea în timpul buncherajului."
+     }
+    },
+    {
+     "h": {
+      "en": "Soundings and ullage",
+      "ru": "Замеры и пустота",
+      "ua": "Заміри й незаповнена висота",
+      "pl": "Sondowania i ulaż",
+      "ro": "Sondaje și ulaj"
+     },
+     "body": {
+      "en": "• A **sounding** measures the depth of liquid from the bottom of the tank up; an **ullage** measures the empty space from the top down.\n• Tank tables turn the figure into a volume, corrected for the ship's trim and heel.\n• Fuel expands when it is warm, so the quantity is corrected to a standard temperature of **15 °C** before it is compared with the delivery note.\n• **Topping off** — the last part of each tank — is done at a reduced rate, and the next tank is opened before the full one is closed.\n• Never close all the open valves while the barge is still pumping: the pressure rises at once and a hose or flange can burst.",
+      "ru": "• **Замер** (зондирование) измеряет высоту жидкости от днища танка вверх; **пустота** (улаж) — незаполненное пространство сверху вниз.\n• По калибровочным таблицам цифру переводят в объём с поправками на дифферент и крен.\n• Топливо при нагреве расширяется, поэтому количество приводят к стандартной температуре **15 °C**, прежде чем сравнить с накладной.\n• **Доливку** — последнюю часть каждого танка — делают на уменьшенной скорости, а следующий танк открывают раньше, чем закрывают полный.\n• Никогда не закрывайте все открытые клапаны, пока баржа качает: давление мгновенно растёт, и шланг или фланец может разорвать.",
+      "ua": "• **Замір** (зондування) вимірює висоту рідини від днища танка вгору; **незаповнена висота** (улаж) — порожній простір згори вниз.\n• За калібрувальними таблицями цифру переводять в об'єм із поправками на диферент і крен.\n• Паливо під час нагрівання розширюється, тому кількість приводять до стандартної температури **15 °C**, перш ніж порівняти з накладною.\n• **Доливання** — останню частину кожного танка — роблять на зменшеній швидкості, а наступний танк відкривають раніше, ніж закривають повний.\n• Ніколи не закривайте всі відкриті клапани, поки баржа качає: тиск миттєво зростає, і шланг чи фланець може розірвати.",
+      "pl": "• **Sondowanie** mierzy wysokość cieczy od dna zbiornika w górę; **ulaż** — pustą przestrzeń od góry w dół.\n• Tabele zbiorników zamieniają wynik na objętość, z poprawkami na przegłębienie i przechył.\n• Paliwo rozszerza się w cieple, więc ilość przelicza się na temperaturę standardową **15 °C**, zanim porówna się ją z kwitem dostawy.\n• **Dopełnianie** — końcówkę każdego zbiornika — robi się przy zmniejszonej wydajności, a następny zbiornik otwiera się, zanim zamknie się pełny.\n• Nigdy nie zamykaj wszystkich otwartych zaworów, gdy barka jeszcze pompuje: ciśnienie natychmiast rośnie i wąż albo kołnierz może pęknąć.",
+      "ro": "• **Sondajul** măsoară înălțimea lichidului de la fundul tancului în sus; **ulajul** — spațiul gol de sus în jos.\n• Tabelele tancurilor transformă cifra în volum, corectat pentru asietă și înclinare.\n• Combustibilul se dilată la cald, așa că se calculează cantitatea la temperatura standard de **15 °C** înainte de a o compara cu nota de livrare.\n• **Completarea** — ultima parte a fiecărui tanc — se face la debit redus, iar tancul următor se deschide înainte de a-l închide pe cel plin.\n• Nu închide niciodată toate valvele deschise cât timp barja pompează: presiunea crește imediat și un furtun sau o flanșă se poate rupe."
+     }
+    },
+    {
+     "h": {
+      "en": "Talking to the barge",
+      "ru": "Связь с баржей",
+      "ua": "Зв'язок із баржею",
+      "pl": "Łączność z barką",
+      "ro": "Comunicarea cu barja"
+     },
+     "body": {
+      "en": "• Test the radios before you start, and agree a **stop signal** that works even if a radio fails.\n• Start at a **slow rate**; check the hose, the **flanges** and the **manifold** for leaks; only then increase the rate.\n• Report **soundings** regularly — the rate of filling tells you when each tank will be full.\n• **Stop pumping** at once if anything looks wrong: a leak, a strange smell, a tank filling faster than expected, lost communication. Either side may stop the transfer.\n• Ask the barge to **reduce the rate** before topping off.",
+      "ru": "• Проверьте рации до начала и согласуйте **стоп-сигнал**, который сработает, даже если рация откажет.\n• Начинайте на **малой скорости**; проверьте шланг, **фланцы** и **манифольд** на протечки; только потом увеличивайте скорость.\n• Регулярно докладывайте **замеры** — по скорости заполнения видно, когда каждый танк будет полон.\n• **Прекращайте перекачку** сразу, если что-то не так: течь, странный запах, танк заполняется быстрее ожидаемого, пропала связь. Остановить перекачку может любая сторона.\n• Перед доливкой попросите баржу **уменьшить скорость**.",
+      "ua": "• Перевірте рації до початку й погодьте **стоп-сигнал**, що спрацює, навіть якщо рація відмовить.\n• Починайте на **малій швидкості**; перевірте шланг, **фланці** й **маніфольд** на протікання; лише потім збільшуйте швидкість.\n• Регулярно доповідайте **заміри** — за швидкістю заповнення видно, коли кожен танк буде повний.\n• **Припиняйте перекачування** одразу, якщо щось не так: теча, дивний запах, танк заповнюється швидше, ніж очікувалося, зник зв'язок. Зупинити перекачування може будь-яка сторона.\n• Перед доливанням попросіть баржу **зменшити швидкість**.",
+      "pl": "• Sprawdź radiotelefony przed rozpoczęciem i uzgodnij **sygnał stopu**, który zadziała nawet przy awarii radia.\n• Zaczynaj przy **małej wydajności**; sprawdź wąż, **kołnierze** i **manifold** pod kątem przecieków; dopiero potem zwiększ wydajność.\n• Regularnie podawaj wyniki **sondowań** — tempo napełniania pokazuje, kiedy każdy zbiornik będzie pełny.\n• **Przerwij pompowanie** natychmiast, jeśli coś jest nie tak: przeciek, dziwny zapach, zbiornik napełnia się szybciej niż oczekiwano, utrata łączności. Każda strona może zatrzymać przeładunek.\n• Przed dopełnianiem poproś barkę o **zmniejszenie wydajności**.",
+      "ro": "• Testează stațiile înainte de start și convine un **semnal de oprire** care merge și dacă o stație se defectează.\n• Începe la **debit mic**; verifică furtunul, **flanșele** și **manifoldul** de scurgeri; abia apoi crește debitul.\n• Raportează regulat **sondajele** — ritmul de umplere arată când va fi plin fiecare tanc.\n• **Oprește pomparea** imediat dacă ceva nu e în regulă: o scurgere, un miros ciudat, un tanc care se umple mai repede decât te aștepți, pierderea comunicării. Oricare parte poate opri transferul.\n• Cere barjei să **reducă debitul** înainte de completare."
+     }
+    },
+    {
+     "h": {
+      "en": "Fuel quality and the papers",
+      "ru": "Качество топлива и документы",
+      "ua": "Якість палива й документи",
+      "pl": "Jakość paliwa i dokumenty",
+      "ro": "Calitatea combustibilului și actele"
+     },
+     "body": {
+      "en": "**MARPOL Annex VI**, regulation 18:\n• The supplier gives a **Bunker Delivery Note** (BDN) — quantity, density, **sulphur** content and more. It is kept on board for **three years**.\n• A sealed, signed **sample** of the delivered fuel — the MARPOL sample — is kept on board until the fuel is substantially used up, and for **at least 12 months**.\n\n**Sulphur limits** (regulation 14): **0.50%** worldwide since 2020, **0.10%** inside **emission control areas**. Ships also take their own samples for laboratory testing before they burn new fuel.",
+      "ru": "**МАРПОЛ, Приложение VI**, правило 18:\n• Поставщик выдаёт **накладную на бункер** (BDN) — количество, плотность, содержание **серы** и другое. Её хранят на борту **три года**.\n• Опечатанную и подписанную **пробу** поставленного топлива — пробу по МАРПОЛ — хранят на борту, пока топливо в основном не израсходовано, и **не менее 12 месяцев**.\n\n**Пределы серы** (правило 14): **0,50%** по всему миру с 2020 года, **0,10%** в **районах контроля выбросов**. Суда берут и свои пробы на лабораторный анализ, прежде чем жечь новое топливо.",
+      "ua": "**МАРПОЛ, Додаток VI**, правило 18:\n• Постачальник видає **накладну на бункер** (BDN) — кількість, густину, вміст **сірки** та інше. Її зберігають на борту **три роки**.\n• Опломбовану й підписану **пробу** поставленого палива — пробу за МАРПОЛ — зберігають на борту, доки паливо здебільшого не витрачено, і **не менше 12 місяців**.\n\n**Межі сірки** (правило 14): **0,50%** у всьому світі з 2020 року, **0,10%** у **районах контролю викидів**. Судна беруть і свої проби на лабораторний аналіз, перш ніж палити нове паливо.",
+      "pl": "**MARPOL, Załącznik VI**, prawidło 18:\n• Dostawca wydaje **kwit dostawy paliwa** (BDN) — ilość, gęstość, zawartość **siarki** i inne. Przechowuje się go na statku **trzy lata**.\n• Zaplombowaną i podpisaną **próbkę** dostarczonego paliwa — próbkę MARPOL — trzyma się na statku, dopóki paliwo nie zostanie w większości zużyte, i **co najmniej 12 miesięcy**.\n\n**Limity siarki** (prawidło 14): **0,50%** na całym świecie od 2020 r., **0,10%** w **obszarach kontroli emisji**. Statki pobierają też własne próbki do badań laboratoryjnych, zanim zaczną spalać nowe paliwo.",
+      "ro": "**MARPOL, Anexa VI**, regula 18:\n• Furnizorul dă o **notă de livrare a combustibilului** (BDN) — cantitate, densitate, conținut de **sulf** și altele. Se păstrează la bord **trei ani**.\n• O **probă** sigilată și semnată din combustibilul livrat — proba MARPOL — se păstrează la bord până când combustibilul e consumat în mare parte, și **cel puțin 12 luni**.\n\n**Limitele de sulf** (regula 14): **0,50%** în toată lumea din 2020, **0,10%** în **zonele de control al emisiilor**. Navele iau și probe proprii pentru laborator înainte să ardă combustibilul nou."
+     }
+    },
+    {
+     "h": {
+      "en": "After bunkering",
+      "ru": "После бункеровки",
+      "ua": "Після бункерування",
+      "pl": "Po bunkrowaniu",
+      "ro": "După buncheraj"
+     },
+     "body": {
+      "en": "• Close the manifold valves, drain the **hose** into the barge or a drip tray, disconnect and fit the blank flange.\n• Take final **soundings**, calculate the quantity received at 15 °C and compare it with the **BDN**. A difference is reported to the Chief Engineer, who may protest in writing.\n• Write the bunkering in the **Oil Record Book** Part I.\n• Clean the **drip trays**, unplug the **scuppers** only when the deck is clean, return the SOPEP gear.",
+      "ru": "• Закрыть клапаны манифольда, слить **шланг** в баржу или поддон, отсоединить и поставить заглушку.\n• Сделать финальные **замеры**, рассчитать принятое количество при 15 °C и сравнить с **BDN**. О расхождении докладывают Chief Engineer, который может выставить письменный протест.\n• Записать бункеровку в **журнал нефтяных операций**, часть I.\n• Почистить **поддоны**, открыть **шпигаты** только когда палуба чистая, вернуть оборудование SOPEP.",
+      "ua": "• Закрити клапани маніфольда, злити **шланг** у баржу чи піддон, від'єднати й поставити заглушку.\n• Зробити фінальні **заміри**, розрахувати прийняту кількість при 15 °C і порівняти з **BDN**. Про розбіжність доповідають Chief Engineer, який може виставити письмовий протест.\n• Записати бункерування в **журнал нафтових операцій**, частина I.\n• Почистити **піддони**, відкрити **шпігати** лише коли палуба чиста, повернути обладнання SOPEP.",
+      "pl": "• Zamknij zawory manifoldu, spuść **wąż** do barki lub tacki, odłącz go i załóż zaślepkę.\n• Wykonaj końcowe **sondowania**, przelicz ilość przyjętą na 15 °C i porównaj z **BDN**. Różnicę zgłasza się Chief Engineerowi, który może złożyć pisemny protest.\n• Wpisz bunkrowanie do **dziennika olejowego**, część I.\n• Wyczyść **tacki**, odetkaj **szpigaty** dopiero, gdy pokład jest czysty, odłóż sprzęt SOPEP.",
+      "ro": "• Închide valvele manifoldului, golește **furtunul** în barjă sau în tavă, deconectează-l și montează flanșa oarbă.\n• Fă **sondajele** finale, calculează cantitatea primită la 15 °C și compar-o cu **BDN**-ul. O diferență se raportează lui Chief Engineer, care poate face protest scris.\n• Trece buncherajul în **registrul de hidrocarburi**, partea I.\n• Curăță **tăvile de scurgere**, desfundă **spigaturile** doar când puntea e curată, pune la loc echipamentul SOPEP."
+     },
+     "tip": {
+      "en": "Write every sounding down with the time. If there is a dispute about the quantity, those notes are the evidence.",
+      "ru": "Записывайте каждый замер со временем. Если будет спор о количестве, эти записи — доказательство.",
+      "ua": "Записуйте кожен замір із часом. Якщо буде суперечка про кількість, ці записи — доказ.",
+      "pl": "Zapisuj każde sondowanie z godziną. W razie sporu o ilość te notatki są dowodem.",
+      "ro": "Notează fiecare sondaj cu ora. Dacă apare o dispută despre cantitate, notițele sunt dovada."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "The bunker meeting",
+    "ru": "Совещание перед бункеровкой",
+    "ua": "Нарада перед бункеруванням",
+    "pl": "Odprawa przed bunkrowaniem",
+    "ro": "Ședința de buncheraj"
+   },
+   "scene": {
+    "en": "The Second Engineer briefs the Motorman: quantity, tanks and maximum filling, scuppers, drip trays and SOPEP, radio, rate and soundings.",
+    "ru": "Second Engineer инструктирует Motorman: количество, танки и предел заполнения, шпигаты, поддоны и SOPEP, связь, скорость и замеры.",
+    "ua": "Second Engineer інструктує Motorman: кількість, танки й межа заповнення, шпігати, піддони й SOPEP, зв'язок, швидкість і заміри.",
+    "pl": "Second Engineer instruuje Motormana: ilość, zbiorniki i maksymalne napełnienie, szpigaty, tacki i SOPEP, łączność, wydajność i sondowania.",
+    "ro": "Second Engineer îl instruiește pe Motorman: cantitate, tancuri și umplere maximă, spigaturi, tăvi și SOPEP, stație, debit și sondaje."
+   },
+   "lines": [
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "OK, bunker meeting. We are taking six hundred tonnes of very low sulphur fuel oil from the barge at fourteen hundred."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Which tanks, Second?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Number two port and starboard bunker tanks, maximum ninety percent each. Number three stays closed."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Ninety percent maximum. Are the scuppers plugged?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "The deck crew has plugged them. You check that the drip trays at the manifold are empty and that the SOPEP locker is open and ready."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "And the fire extinguishers?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Two at the manifold, and no smoking on deck. We talk to the barge on UHF channel four."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "What's the plan for the rate?"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "We start slowly, at one hundred cubic metres an hour, and check for leaks. If anything looks wrong, you call stop pumping — don't wait for me."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Start slowly, check for leaks, and call stop pumping if anything is wrong."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Take soundings every fifteen minutes and report to me. When a tank reaches eighty percent, we reduce the rate."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Soundings every fifteen minutes, reduce the rate at eighty percent. Understood."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Итак, совещание перед бункеровкой. В 14:00 принимаем с баржи шестьсот тонн топлива со сверхнизким содержанием серы.",
+     "ua": "Отже, нарада перед бункеруванням. О 14:00 приймаємо з баржі шістсот тонн палива з наднизьким вмістом сірки.",
+     "pl": "Dobra, odprawa przed bunkrowaniem. O 14:00 bierzemy z barki sześćset ton paliwa o bardzo niskiej zawartości siarki.",
+     "ro": "Bine, ședința de buncheraj. La ora 14:00 luăm de la barjă șase sute de tone de combustibil cu conținut foarte scăzut de sulf."
+    },
+    {
+     "ru": "Какие танки, Second?",
+     "ua": "Які танки, Second?",
+     "pl": "Które zbiorniki, Second?",
+     "ro": "Ce tancuri, Second?"
+    },
+    {
+     "ru": "Второй левый и правый бункерные танки, максимум девяносто процентов каждый. Третий остаётся закрытым.",
+     "ua": "Другий лівий і правий бункерні танки, максимум дев'яносто відсотків кожен. Третій лишається закритим.",
+     "pl": "Zbiorniki numer dwa lewy i prawy, maksymalnie dziewięćdziesiąt procent każdy. Trójka zostaje zamknięta.",
+     "ro": "Tancurile doi babord și tribord, maximum nouăzeci la sută fiecare. Trei rămâne închis."
+    },
+    {
+     "ru": "Максимум девяносто процентов. Шпигаты заглушены?",
+     "ua": "Максимум дев'яносто відсотків. Шпігати заглушені?",
+     "pl": "Maksymalnie dziewięćdziesiąt procent. Szpigaty są zaślepione?",
+     "ro": "Maximum nouăzeci la sută. Spigaturile sunt astupate?"
+    },
+    {
+     "ru": "Палубная команда заглушила. Ты проверь, что поддоны у манифольда пустые и ящик SOPEP открыт и готов.",
+     "ua": "Палубна команда заглушила. Ти перевір, що піддони біля маніфольда порожні й скриня SOPEP відкрита й готова.",
+     "pl": "Załoga pokładowa je zaślepiła. Ty sprawdź, czy tacki przy manifoldzie są puste i czy skrzynia SOPEP jest otwarta i gotowa.",
+     "ro": "Echipajul de punte le-a astupat. Tu verifici că tăvile de la manifold sunt goale și că lada SOPEP e deschisă și pregătită."
+    },
+    {
+     "ru": "А огнетушители?",
+     "ua": "А вогнегасники?",
+     "pl": "A gaśnice?",
+     "ro": "Și stingătoarele?"
+    },
+    {
+     "ru": "Два у манифольда, и на палубе не курить. С баржей говорим по UHF на четвёртом канале.",
+     "ua": "Два біля маніфольда, і на палубі не курити. З баржею говоримо по UHF на четвертому каналі.",
+     "pl": "Dwie przy manifoldzie i zakaz palenia na pokładzie. Z barką rozmawiamy przez UHF na kanale czwartym.",
+     "ro": "Două la manifold și fumatul interzis pe punte. Cu barja vorbim pe UHF, canalul patru."
+    },
+    {
+     "ru": "А какой план по скорости?",
+     "ua": "А який план щодо швидкості?",
+     "pl": "A jaki plan co do wydajności?",
+     "ro": "Și ce plan avem pentru debit?"
+    },
+    {
+     "ru": "Начинаем медленно, сто кубометров в час, и проверяем протечки. Если что-то не так — кричи «стоп перекачка», меня не жди.",
+     "ua": "Починаємо повільно, сто кубометрів на годину, і перевіряємо протікання. Якщо щось не так — кричи «стоп перекачування», мене не чекай.",
+     "pl": "Zaczynamy powoli, sto metrów sześciennych na godzinę, i sprawdzamy przecieki. Jeśli coś jest nie tak, wołasz „stop pompowanie” — nie czekaj na mnie.",
+     "ro": "Începem încet, o sută de metri cubi pe oră, și verificăm scurgerile. Dacă ceva nu e în regulă, strigi „opriți pomparea” — nu mă aștepta."
+    },
+    {
+     "ru": "Начинаем медленно, проверяем протечки и кричу «стоп», если что-то не так.",
+     "ua": "Починаємо повільно, перевіряємо протікання й кричу «стоп», якщо щось не так.",
+     "pl": "Zaczynamy powoli, sprawdzamy przecieki i wołam stop, jeśli coś jest nie tak.",
+     "ro": "Începem încet, verificăm scurgerile și strig „opriți” dacă ceva nu e în regulă."
+    },
+    {
+     "ru": "Замеры каждые пятнадцать минут, докладывай мне. Когда танк дойдёт до восьмидесяти процентов, снижаем скорость.",
+     "ua": "Заміри кожні п'ятнадцять хвилин, доповідай мені. Коли танк дійде до вісімдесяти відсотків, знижуємо швидкість.",
+     "pl": "Sondowania co piętnaście minut i melduj mi. Gdy zbiornik dojdzie do osiemdziesięciu procent, zmniejszamy wydajność.",
+     "ro": "Sondaje la fiecare cincisprezece minute și raportezi. Când un tanc ajunge la optzeci la sută, reducem debitul."
+    },
+    {
+     "ru": "Замеры каждые пятнадцать минут, на восьмидесяти процентах снижаем скорость. Понял.",
+     "ua": "Заміри кожні п'ятнадцять хвилин, на вісімдесяти відсотках знижуємо швидкість. Зрозумів.",
+     "pl": "Sondowania co piętnaście minut, przy osiemdziesięciu procentach zmniejszamy wydajność. Zrozumiałem.",
+     "ro": "Sondaje la cincisprezece minute, reducem debitul la optzeci la sută. Am înțeles."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How much fuel are they taking?",
+     "options": [
+      "6,000 tonnes",
+      "60 tonnes",
+      "1,600 tonnes",
+      "600 tonnes"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Six hundred tonnes.\"",
+      "ru": "«Six hundred tonnes» — шестьсот тонн.",
+      "ua": "«Six hundred tonnes» — шістсот тонн.",
+      "pl": "„Six hundred tonnes” — sześćset ton.",
+      "ro": "„Six hundred tonnes” — șase sute de tone."
+     }
+    },
+    {
+     "q": "What is the maximum filling of each tank?",
+     "options": [
+      "100%",
+      "80%",
+      "90%",
+      "95%"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Maximum ninety percent each.\"",
+      "ru": "«Maximum ninety percent» — максимум 90%.",
+      "ua": "«Maximum ninety percent» — максимум 90%.",
+      "pl": "„Maximum ninety percent” — maksymalnie 90%.",
+      "ro": "„Maximum ninety percent” — maximum 90%."
+     }
+    },
+    {
+     "q": "What must the Motorman check at the manifold?",
+     "options": [
+      "Drip trays empty and the SOPEP locker ready",
+      "The barge's papers",
+      "The lifeboat",
+      "The weather"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Drip trays and SOPEP gear catch and clean a spill.",
+      "ru": "Поддоны и SOPEP собирают и убирают разлив.",
+      "ua": "Піддони й SOPEP збирають і прибирають розлив.",
+      "pl": "Tacki i SOPEP łapią i usuwają rozlew.",
+      "ro": "Tăvile și SOPEP-ul prind și curăță o scurgere."
+     }
+    },
+    {
+     "q": "What is the starting rate?",
+     "options": [
+      "100 m³ an hour",
+      "As fast as possible",
+      "1,000 m³ an hour",
+      "10 m³ an hour"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Slow first, to check for leaks.",
+      "ru": "Сначала медленно — проверить протечки.",
+      "ua": "Спочатку повільно — перевірити протікання.",
+      "pl": "Najpierw powoli, by sprawdzić przecieki.",
+      "ro": "Întâi încet, ca să verifici scurgerile."
+     }
+    },
+    {
+     "q": "Who may call \"stop pumping\"?",
+     "options": [
+      "Only the barge",
+      "Only the Chief Engineer",
+      "The Motorman, without waiting",
+      "Only the Master"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Don't wait for me.\"",
+      "ru": "«Don't wait for me» — не ждать.",
+      "ua": "«Don't wait for me» — не чекати.",
+      "pl": "„Don't wait for me” — nie czekać.",
+      "ro": "„Don't wait for me” — fără să aștepte."
+     }
+    },
+    {
+     "q": "When do they reduce the rate?",
+     "options": [
+      "At 90%",
+      "Never",
+      "At 50%",
+      "When a tank reaches 80%"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"When a tank reaches eighty percent.\"",
+      "ru": "«At eighty percent» — на 80%.",
+      "ua": "«At eighty percent» — на 80%.",
+      "pl": "„At eighty percent” — przy 80%.",
+      "ro": "„At eighty percent” — la 80%."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "A leak at the manifold",
+    "ru": "Течь на манифольде",
+    "ua": "Теча на маніфольді",
+    "pl": "Przeciek na manifoldzie",
+    "ro": "O scurgere la manifold"
+   },
+   "scene": {
+    "en": "Soundings, an uneven filling, a growing drip at the flange — stop pumping, a new gasket, and topping off.",
+    "ru": "Замеры, неравномерное заполнение, растущая течь на фланце — стоп перекачка, новая прокладка и доливка.",
+    "ua": "Заміри, нерівномірне заповнення, наростаюча теча на фланці — стоп перекачування, нова прокладка й доливання.",
+    "pl": "Sondowania, nierówne napełnianie, rosnący przeciek na kołnierzu — stop pompowanie, nowa uszczelka i dopełnianie.",
+    "ro": "Sondaje, umplere inegală, o scurgere tot mai mare la flanșă — oprirea pompării, o garnitură nouă și completarea."
+   },
+   "lines": [
+    {
+     "speaker": "Motorman",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Second, Motorman. Soundings: number two port is at seventy-five percent, starboard at sixty percent."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "The port tank is filling faster than the starboard. Open the starboard valve a little more."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Starboard valve opened more. Second, there's a drip at the manifold flange. It's getting bigger!"
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Barge, ship. Stop pumping, stop pumping! We have a leak at the manifold."
+    },
+    {
+     "speaker": "Barge",
+     "accent": "british",
+     "gender": "male",
+     "text": "Ship, barge. Pumping stopped."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Motorman, how much oil is on deck?"
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Only a few litres, all in the drip tray. Nothing went into the sea."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Good. Close the manifold valve. I'm coming with a new gasket."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Barge, ship. New gasket fitted, no leaks. Resume pumping slowly, please."
+    },
+    {
+     "speaker": "Barge",
+     "accent": "british",
+     "gender": "male",
+     "text": "Resuming at fifty cubic metres an hour."
+    },
+    {
+     "speaker": "Motorman",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Second, number two port is at eighty-eight percent."
+    },
+    {
+     "speaker": "Second Engineer",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Close the port valve, starboard only. Barge, reduce the rate — we are topping off."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Second, Motorman. Замеры: второй левый — семьдесят пять процентов, правый — шестьдесят.",
+     "ua": "Second, Motorman. Заміри: другий лівий — сімдесят п'ять відсотків, правий — шістдесят.",
+     "pl": "Second, Motorman. Sondowania: numer dwa lewy siedemdziesiąt pięć procent, prawy sześćdziesiąt.",
+     "ro": "Second, Motorman. Sondaje: doi babord la șaptezeci și cinci la sută, tribord la șaizeci."
+    },
+    {
+     "ru": "Левый заполняется быстрее правого. Приоткрой правый клапан ещё немного.",
+     "ua": "Лівий заповнюється швидше за правий. Прочини правий клапан ще трохи.",
+     "pl": "Lewy napełnia się szybciej niż prawy. Otwórz prawy zawór trochę bardziej.",
+     "ro": "Tancul babord se umple mai repede decât tribordul. Deschide puțin mai mult valva tribord."
+    },
+    {
+     "ru": "Правый клапан приоткрыт. Second, на фланце манифольда капает. Течь усиливается!",
+     "ua": "Правий клапан прочинено. Second, на фланці маніфольда капає. Теча посилюється!",
+     "pl": "Prawy zawór otwarty bardziej. Second, kapie na kołnierzu manifoldu. Coraz mocniej!",
+     "ro": "Valva tribord mai deschisă. Second, picură la flanșa manifoldului. Se mărește!"
+    },
+    {
+     "ru": "Баржа, судно. Стоп перекачка, стоп перекачка! Течь на манифольде.",
+     "ua": "Баржа, судно. Стоп перекачування, стоп перекачування! Теча на маніфольді.",
+     "pl": "Barka, statek. Stop pompowanie, stop pompowanie! Mamy przeciek na manifoldzie.",
+     "ro": "Barja, nava. Opriți pomparea, opriți pomparea! Avem o scurgere la manifold."
+    },
+    {
+     "ru": "Судно, баржа. Перекачка остановлена.",
+     "ua": "Судно, баржа. Перекачування зупинено.",
+     "pl": "Statek, barka. Pompowanie zatrzymane.",
+     "ro": "Nava, barja. Pomparea oprită."
+    },
+    {
+     "ru": "Motorman, сколько топлива на палубе?",
+     "ua": "Motorman, скільки палива на палубі?",
+     "pl": "Motorman, ile oleju jest na pokładzie?",
+     "ro": "Motorman, cât combustibil e pe punte?"
+    },
+    {
+     "ru": "Всего несколько литров, всё в поддоне. В море ничего не попало.",
+     "ua": "Лише кілька літрів, усе в піддоні. У море нічого не потрапило.",
+     "pl": "Tylko kilka litrów, wszystko w tacce. Nic nie dostało się do morza.",
+     "ro": "Doar câțiva litri, toți în tava de scurgere. Nimic n-a ajuns în mare."
+    },
+    {
+     "ru": "Хорошо. Закрой клапан манифольда. Иду с новой прокладкой.",
+     "ua": "Добре. Закрий клапан маніфольда. Іду з новою прокладкою.",
+     "pl": "Dobrze. Zamknij zawór manifoldu. Idę z nową uszczelką.",
+     "ro": "Bine. Închide valva manifoldului. Vin cu o garnitură nouă."
+    },
+    {
+     "ru": "Баржа, судно. Новая прокладка стоит, протечек нет. Возобновите перекачку медленно, пожалуйста.",
+     "ua": "Баржа, судно. Нова прокладка стоїть, протікань немає. Відновіть перекачування повільно, будь ласка.",
+     "pl": "Barka, statek. Nowa uszczelka założona, brak przecieków. Wznówcie pompowanie powoli, proszę.",
+     "ro": "Barja, nava. Garnitura nouă montată, fără scurgeri. Reluați pomparea încet, vă rog."
+    },
+    {
+     "ru": "Возобновляем, пятьдесят кубометров в час.",
+     "ua": "Відновлюємо, п'ятдесят кубометрів на годину.",
+     "pl": "Wznawiamy, pięćdziesiąt metrów sześciennych na godzinę.",
+     "ro": "Reluăm cu cincizeci de metri cubi pe oră."
+    },
+    {
+     "ru": "Second, второй левый — восемьдесят восемь процентов.",
+     "ua": "Second, другий лівий — вісімдесят вісім відсотків.",
+     "pl": "Second, numer dwa lewy osiemdziesiąt osiem procent.",
+     "ro": "Second, doi babord e la optzeci și opt la sută."
+    },
+    {
+     "ru": "Закрой левый клапан, только правый. Баржа, уменьшите скорость — доливаем.",
+     "ua": "Закрий лівий клапан, лише правий. Баржо, зменште швидкість — доливаємо.",
+     "pl": "Zamknij lewy zawór, tylko prawy. Barka, zmniejszcie wydajność — dopełniamy.",
+     "ro": "Închide valva babord, doar tribord. Barja, reduceți debitul — completăm."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What are the first soundings?",
+     "options": [
+      "Port 60%, starboard 75%",
+      "Both 75%",
+      "Port 75%, starboard 60%",
+      "Port 57%, starboard 16%"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Port is at seventy-five percent, starboard at sixty.\"",
+      "ru": "«Port seventy-five, starboard sixty» — 75% и 60%.",
+      "ua": "«Port seventy-five, starboard sixty» — 75% і 60%.",
+      "pl": "„Port seventy-five, starboard sixty” — 75% i 60%.",
+      "ro": "„Port seventy-five, starboard sixty” — 75% și 60%."
+     }
+    },
+    {
+     "q": "Why does the Second Engineer open the starboard valve more?",
+     "options": [
+      "The port tank is filling faster",
+      "The barge asked",
+      "To stop the leak",
+      "The starboard tank is full"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "To balance the filling.",
+      "ru": "Чтобы выровнять заполнение.",
+      "ua": "Щоб вирівняти заповнення.",
+      "pl": "Aby wyrównać napełnianie.",
+      "ro": "Ca să egalizeze umplerea."
+     }
+    },
+    {
+     "q": "Where is the leak?",
+     "options": [
+      "In the tank",
+      "In the engine room",
+      "At the manifold flange",
+      "On the barge"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"A drip at the manifold flange.\"",
+      "ru": "«At the manifold flange» — фланец манифольда.",
+      "ua": "«At the manifold flange» — фланець маніфольда.",
+      "pl": "„At the manifold flange” — kołnierz manifoldu.",
+      "ro": "„At the manifold flange” — flanșa manifoldului."
+     }
+    },
+    {
+     "q": "Did any oil go into the sea?",
+     "options": [
+      "They don't know",
+      "No — only a few litres, all in the drip tray",
+      "Yes, a lot",
+      "Yes, a few litres"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"Nothing went into the sea.\"",
+      "ru": "«Nothing went into the sea» — в море ничего.",
+      "ua": "«Nothing went into the sea» — у море нічого.",
+      "pl": "„Nothing went into the sea” — nic do morza.",
+      "ro": "„Nothing went into the sea” — nimic în mare."
+     }
+    },
+    {
+     "q": "How was the leak repaired?",
+     "options": [
+      "The hose was changed",
+      "With tape",
+      "A new gasket was fitted",
+      "It wasn't"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"New gasket fitted.\"",
+      "ru": "«New gasket fitted» — новая прокладка.",
+      "ua": "«New gasket fitted» — нова прокладка.",
+      "pl": "„New gasket fitted” — nowa uszczelka.",
+      "ro": "„New gasket fitted” — garnitură nouă."
+     }
+    },
+    {
+     "q": "What does the Second Engineer ask for at 88%?",
+     "options": [
+      "Increase the rate",
+      "Open tank three",
+      "Close the port valve and reduce the rate",
+      "Stop for the day"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "Topping off is done slowly, one tank at a time.",
+      "ru": "Доливка — медленно, по одному танку.",
+      "ua": "Доливання — повільно, по одному танку.",
+      "pl": "Dopełnianie powoli, zbiornik po zbiorniku.",
+      "ro": "Completarea se face încet, câte un tanc."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Comparing: faster than, too high, not big enough",
+    "ru": "Сравнение: faster than, too high, not big enough",
+    "ua": "Порівняння: faster than, too high, not big enough",
+    "pl": "Porównania: faster than, too high, not big enough",
+    "ro": "Comparații: faster than, too high, not big enough"
+   },
+   "body": {
+    "en": "Bunkering talk compares rates and levels all the time.\n\n**Comparatives**:\n• short words add **-er**: fast → **faster**, slow → **slower**, high → **higher**\n• **than** links the two things: The port tank is filling **faster than** the starboard.\n• for how something is done, use **more slowly**, **more quickly**: Pump **more slowly**.\n\n**Too** and **enough**:\n• **too** + adjective = more than is good: The rate is **too high**. It's filling **too fast**.\n• adjective + **enough** = as much as needed: Is the hose secured **well enough**?\n• **not** … **enough**: The drip tray is **not big enough**.",
+    "ru": "В разговоре о бункеровке всё время сравнивают скорости и уровни.\n\n**Сравнительная степень**:\n• к коротким словам добавляют **-er**: fast → **faster**, slow → **slower**, high → **higher**\n• **than** связывает две вещи: The port tank is filling **faster than** the starboard. — Левый заполняется быстрее правого.\n• о том, как делается действие: **more slowly**, **more quickly**: Pump **more slowly**. — Качайте медленнее.\n\n**Too** и **enough**:\n• **too** + прилагательное = больше, чем нужно: The rate is **too high**. — Скорость слишком высокая. It's filling **too fast**. — Заполняется слишком быстро.\n• прилагательное + **enough** = достаточно: Is the hose secured **well enough**? — Шланг закреплён достаточно хорошо?\n• **not** … **enough**: The drip tray is **not big enough**. — Поддон недостаточно большой.",
+    "ua": "У розмові про бункерування весь час порівнюють швидкості й рівні.\n\n**Вищий ступінь**:\n• до коротких слів додають **-er**: fast → **faster**, slow → **slower**, high → **higher**\n• **than** пов'язує дві речі: The port tank is filling **faster than** the starboard. — Лівий заповнюється швидше за правий.\n• про те, як робиться дія: **more slowly**, **more quickly**: Pump **more slowly**. — Качайте повільніше.\n\n**Too** і **enough**:\n• **too** + прикметник = більше, ніж треба: The rate is **too high**. — Швидкість зависока. It's filling **too fast**. — Заповнюється надто швидко.\n• прикметник + **enough** = достатньо: Is the hose secured **well enough**? — Шланг закріплено досить добре?\n• **not** … **enough**: The drip tray is **not big enough**. — Піддон замалий.",
+    "pl": "Przy bunkrowaniu ciągle porównuje się tempo i poziomy.\n\n**Stopień wyższy**:\n• do krótkich słów dodaje się **-er**: fast → **faster**, slow → **slower**, high → **higher**\n• **than** łączy dwie rzeczy: The port tank is filling **faster than** the starboard. — Lewy napełnia się szybciej niż prawy.\n• o sposobie wykonania: **more slowly**, **more quickly**: Pump **more slowly**. — Pompujcie wolniej.\n\n**Too** i **enough**:\n• **too** + przymiotnik = za dużo: The rate is **too high**. — Wydajność za wysoka. It's filling **too fast**. — Napełnia się za szybko.\n• przymiotnik + **enough** = wystarczająco: Is the hose secured **well enough**? — Czy wąż jest dość dobrze zabezpieczony?\n• **not** … **enough**: The drip tray is **not big enough**. — Tacka nie jest wystarczająco duża.",
+    "ro": "La buncheraj se compară mereu debite și niveluri.\n\n**Comparativul**:\n• cuvintele scurte primesc **-er**: fast → **faster**, slow → **slower**, high → **higher**\n• **than** leagă cele două lucruri: The port tank is filling **faster than** the starboard. — Tancul babord se umple mai repede decât tribordul.\n• pentru felul în care se face ceva: **more slowly**, **more quickly**: Pump **more slowly**. — Pompați mai încet.\n\n**Too** și **enough**:\n• **too** + adjectiv = mai mult decât trebuie: The rate is **too high**. — Debitul e prea mare. It's filling **too fast**. — Se umple prea repede.\n• adjectiv + **enough** = suficient: Is the hose secured **well enough**? — Furtunul e asigurat destul de bine?\n• **not** … **enough**: The drip tray is **not big enough**. — Tava nu e destul de mare."
+   },
+   "examples": [
+    "The port tank is filling faster than the starboard.",
+    "Pump more slowly, please.",
+    "The rate is too high.",
+    "It's filling too fast.",
+    "The drip tray is not big enough."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Левый танк заполняется быстрее правого.",
+     "ua": "Лівий танк заповнюється швидше за правий.",
+     "pl": "Lewy zbiornik napełnia się szybciej niż prawy.",
+     "ro": "Tancul babord se umple mai repede decât tribordul."
+    },
+    {
+     "ru": "Качайте медленнее, пожалуйста.",
+     "ua": "Качайте повільніше, будь ласка.",
+     "pl": "Pompujcie wolniej, proszę.",
+     "ro": "Pompați mai încet, vă rog."
+    },
+    {
+     "ru": "Скорость слишком высокая.",
+     "ua": "Швидкість зависока.",
+     "pl": "Wydajność jest za wysoka.",
+     "ro": "Debitul e prea mare."
+    },
+    {
+     "ru": "Заполняется слишком быстро.",
+     "ua": "Заповнюється надто швидко.",
+     "pl": "Napełnia się za szybko.",
+     "ro": "Se umple prea repede."
+    },
+    {
+     "ru": "Поддон недостаточно большой.",
+     "ua": "Піддон замалий.",
+     "pl": "Tacka nie jest wystarczająco duża.",
+     "ro": "Tava nu e destul de mare."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Reporting levels and rates",
+     "ru": "Как докладывать уровни и скорости",
+     "ua": "Як доповідати рівні й швидкості",
+     "pl": "Meldowanie poziomów i wydajności",
+     "ro": "Raportarea nivelurilor și debitelor"
+    },
+    "body": {
+     "en": "Say the tank, then the figure, then the unit:\n• **at** + percent: Number two port **is at** seventy-five **percent**.\n• a sounding or ullage in metres or centimetres: The sounding **is** one **point** two **metres**. The ullage **is** forty **centimetres**.\n• a rate: one hundred **cubic metres an hour** (or **per hour**).\n• a quantity: six hundred **tonnes**.\n\nReport what is changing with the Present Continuous: Number two port **is filling** fast. The level **is rising**.",
+     "ru": "Называйте танк, потом цифру, потом единицу:\n• **at** + проценты: Number two port **is at** seventy-five **percent**. — Второй левый — 75%.\n• замер или пустота в метрах или сантиметрах: The sounding **is** one **point** two **metres**. — Замер 1,2 м. The ullage **is** forty **centimetres**. — Пустота 40 см.\n• скорость: one hundred **cubic metres an hour** (или **per hour**) — сто кубометров в час.\n• количество: six hundred **tonnes** — шестьсот тонн.\n\nТо, что меняется, — в Present Continuous: Number two port **is filling** fast. — Второй левый быстро заполняется. The level **is rising**. — Уровень растёт.",
+     "ua": "Називайте танк, потім цифру, потім одиницю:\n• **at** + відсотки: Number two port **is at** seventy-five **percent**. — Другий лівий — 75%.\n• замір чи незаповнена висота в метрах або сантиметрах: The sounding **is** one **point** two **metres**. — Замір 1,2 м. The ullage **is** forty **centimetres**. — Незаповнена висота 40 см.\n• швидкість: one hundred **cubic metres an hour** (або **per hour**) — сто кубометрів на годину.\n• кількість: six hundred **tonnes** — шістсот тонн.\n\nТе, що змінюється, — у Present Continuous: Number two port **is filling** fast. — Другий лівий швидко заповнюється. The level **is rising**. — Рівень зростає.",
+     "pl": "Podaj zbiornik, potem liczbę, potem jednostkę:\n• **at** + procent: Number two port **is at** seventy-five **percent**. — Numer dwa lewy: 75%.\n• sondowanie lub ulaż w metrach lub centymetrach: The sounding **is** one **point** two **metres**. — Sonda 1,2 m. The ullage **is** forty **centimetres**. — Ulaż 40 cm.\n• wydajność: one hundred **cubic metres an hour** (albo **per hour**) — sto metrów sześciennych na godzinę.\n• ilość: six hundred **tonnes** — sześćset ton.\n\nTo, co się zmienia, w Present Continuous: Number two port **is filling** fast. — Numer dwa lewy szybko się napełnia. The level **is rising**. — Poziom rośnie.",
+     "ro": "Spune tancul, apoi cifra, apoi unitatea:\n• **at** + procent: Number two port **is at** seventy-five **percent**. — Doi babord: 75%.\n• sondaj sau ulaj în metri sau centimetri: The sounding **is** one **point** two **metres**. — Sondajul e 1,2 m. The ullage **is** forty **centimetres**. — Ulajul e 40 cm.\n• debit: one hundred **cubic metres an hour** (sau **per hour**) — o sută de metri cubi pe oră.\n• cantitate: six hundred **tonnes** — șase sute de tone.\n\nCe se schimbă, la Present Continuous: Number two port **is filling** fast. — Doi babord se umple repede. The level **is rising**. — Nivelul crește."
+    },
+    "examples": [
+     "Number two port is at seventy-five percent.",
+     "The sounding is one point two metres.",
+     "The ullage is forty centimetres.",
+     "We start at one hundred cubic metres an hour.",
+     "The level is rising fast."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Второй левый — семьдесят пять процентов.",
+      "ua": "Другий лівий — сімдесят п'ять відсотків.",
+      "pl": "Numer dwa lewy — siedemdziesiąt pięć procent.",
+      "ro": "Doi babord e la șaptezeci și cinci la sută."
+     },
+     {
+      "ru": "Замер — один и две десятых метра.",
+      "ua": "Замір — один і дві десятих метра.",
+      "pl": "Sonda wynosi jeden przecinek dwa metra.",
+      "ro": "Sondajul e unu virgulă doi metri."
+     },
+     {
+      "ru": "Пустота — сорок сантиметров.",
+      "ua": "Незаповнена висота — сорок сантиметрів.",
+      "pl": "Ulaż wynosi czterdzieści centymetrów.",
+      "ro": "Ulajul e patruzeci de centimetri."
+     },
+     {
+      "ru": "Начинаем со ста кубометров в час.",
+      "ua": "Починаємо зі ста кубометрів на годину.",
+      "pl": "Zaczynamy od stu metrów sześciennych na godzinę.",
+      "ro": "Începem cu o sută de metri cubi pe oră."
+     },
+     {
+      "ru": "Уровень быстро растёт.",
+      "ua": "Рівень швидко зростає.",
+      "pl": "Poziom szybko rośnie.",
+      "ro": "Nivelul crește repede."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "ullage",
+    "options": [
+     "ullage",
+     "village",
+     "voltage",
+     "usage"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Ullage [ˈʌlɪdʒ] — the empty space at the top of a tank.",
+     "ru": "Ullage [ˈʌlɪdʒ] — пустота в верхней части танка.",
+     "ua": "Ullage [ˈʌlɪdʒ] — порожнеча у верхній частині танка.",
+     "pl": "Ullage [ˈʌlɪdʒ] — pusta przestrzeń na górze zbiornika.",
+     "ro": "Ullage [ˈʌlɪdʒ] — spațiul gol din partea de sus a tancului."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "flange",
+    "options": [
+     "flank",
+     "flame",
+     "flange",
+     "fringe"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Number two port is at seventy-five percent.",
+    "options": [
+     "No. 2 port 25%",
+     "No. 2 port 57%",
+     "No. 2 port 75%",
+     "No. 7 port 25%"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Fifty cubic metres an hour.",
+    "options": [
+     "500 m³/h",
+     "50 m³/h",
+     "15 m³/h",
+     "5 m³/h"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "barge",
+      "tr": {
+       "en": "the small tanker that brings the fuel alongside",
+       "ru": "бункеровочная баржа",
+       "ua": "бункерувальна баржа",
+       "pl": "barka bunkrowa",
+       "ro": "barjă de buncheraj"
+      }
+     },
+     {
+      "en": "manifold",
+      "tr": {
+       "en": "the connection on deck where the hose is connected",
+       "ru": "манифольд (приёмный трубопровод)",
+       "ua": "маніфольд (приймальний трубопровід)",
+       "pl": "manifold (kolektor)",
+       "ro": "manifold (colector)"
+      }
+     },
+     {
+      "en": "flange",
+      "tr": {
+       "en": "the flat ring where two pipes are bolted together",
+       "ru": "фланец",
+       "ua": "фланець",
+       "pl": "kołnierz",
+       "ro": "flanșă"
+      }
+     },
+     {
+      "en": "gasket",
+      "tr": {
+       "en": "the ring between two flanges that stops leaks",
+       "ru": "прокладка",
+       "ua": "прокладка",
+       "pl": "uszczelka",
+       "ro": "garnitură"
+      }
+     },
+     {
+      "en": "valve",
+      "tr": {
+       "en": "it opens and closes a pipe",
+       "ru": "клапан",
+       "ua": "клапан",
+       "pl": "zawór",
+       "ro": "valvă"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "sounding",
+      "tr": {
+       "en": "measuring the depth of liquid in a tank",
+       "ru": "замер (зондирование) танка",
+       "ua": "замір (зондування) танка",
+       "pl": "sondowanie",
+       "ro": "sondaj"
+      }
+     },
+     {
+      "en": "ullage",
+      "tr": {
+       "en": "the empty space from the top of the tank to the liquid",
+       "ru": "пустота (незаполненная высота танка)",
+       "ua": "незаповнена висота танка",
+       "pl": "ulaż (pusta przestrzeń w zbiorniku)",
+       "ro": "ulaj (spațiul gol din tanc)"
+      }
+     },
+     {
+      "en": "overflow",
+      "tr": {
+       "en": "liquid coming out of a full tank",
+       "ru": "перелив",
+       "ua": "перелив",
+       "pl": "przelanie",
+       "ro": "preaplin (revărsare)"
+      }
+     },
+     {
+      "en": "scupper",
+      "tr": {
+       "en": "a drain hole on deck that goes over the side",
+       "ru": "шпигат",
+       "ua": "шпігат",
+       "pl": "szpigat",
+       "ro": "spigat"
+      }
+     },
+     {
+      "en": "drip tray",
+      "tr": {
+       "en": "a tray under the connection that catches drops of oil",
+       "ru": "поддон для сбора протечек",
+       "ua": "піддон для збирання протікань",
+       "pl": "tacka ociekowa",
+       "ro": "tavă de scurgere"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "sounding",
+    "answer": "sounding"
+   },
+   {
+    "type": "type",
+    "say": "Stop pumping.",
+    "answer": "stop pumping"
+   },
+   {
+    "type": "type",
+    "say": "Reduce the rate.",
+    "answer": "reduce the rate"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell the barge to stop at once",
+     "ru": "Скажите барже немедленно остановиться",
+     "ua": "Скажіть баржі негайно зупинитися",
+     "pl": "Każ barce natychmiast przestać",
+     "ro": "Spune-i barjei să oprească imediat"
+    },
+    "options": [
+     "Please maybe slower soon.",
+     "Wait a minute please.",
+     "Stop pumping, stop pumping! We have a leak at the manifold.",
+     "Problem here, OK?"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Clear, twice, with the reason.",
+     "ru": "Чётко, дважды, с причиной.",
+     "ua": "Чітко, двічі, із причиною.",
+     "pl": "Jasno, dwa razy, z powodem.",
+     "ro": "Clar, de două ori, cu motivul."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report a sounding",
+     "ru": "Доложите замер",
+     "ua": "Доповідайте замір",
+     "pl": "Zamelduj sondowanie",
+     "ro": "Raportează un sondaj"
+    },
+    "options": [
+     "Port tank many full.",
+     "Number two port is at seventy-five percent.",
+     "Seventy-five, maybe.",
+     "It is filling yes."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Tank, then figure, then unit.",
+     "ru": "Танк, цифра, единица.",
+     "ua": "Танк, цифра, одиниця.",
+     "pl": "Zbiornik, liczba, jednostka.",
+     "ro": "Tancul, cifra, unitatea."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Say the port tank fills faster",
+     "ru": "Скажите, что левый танк заполняется быстрее",
+     "ua": "Скажіть, що лівий танк заповнюється швидше",
+     "pl": "Powiedz, że lewy zbiornik napełnia się szybciej",
+     "ro": "Spune că tancul babord se umple mai repede"
+    },
+    "options": [
+     "The port tank is filling faster than the starboard.",
+     "Port is fastly than starboard.",
+     "The port tank is more fast that starboard.",
+     "The port tank fill more fast."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "faster + than.",
+     "ru": "faster + than.",
+     "ua": "faster + than.",
+     "pl": "faster + than.",
+     "ro": "faster + than."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The port tank is filling faster ___ the starboard.",
+    "options": [
+     "than",
+     "then",
+     "as",
+     "that"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Comparative + than.",
+     "ru": "Сравнительная степень + than.",
+     "ua": "Вищий ступінь + than.",
+     "pl": "Stopień wyższy + than.",
+     "ro": "Comparativ + than."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The rate is ___ high. Reduce it.",
+    "options": [
+     "enough",
+     "very much",
+     "more",
+     "too"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Too = more than is good.",
+     "ru": "Too — больше, чем нужно.",
+     "ua": "Too — більше, ніж треба.",
+     "pl": "Too — za dużo.",
+     "ro": "Too — mai mult decât trebuie."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Number two port is ___ eighty percent.",
+    "options": [
+     "at",
+     "by",
+     "on",
+     "in"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A level: at + percent.",
+     "ru": "Уровень: at + проценты.",
+     "ua": "Рівень: at + відсотки.",
+     "pl": "Poziom: at + procent.",
+     "ro": "Nivel: at + procent."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Before bunkering, all ___ must be plugged.",
+    "options": [
+     "valves",
+     "scuppers",
+     "tanks",
+     "samples"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Plugged scuppers keep oil on deck, out of the sea.",
+     "ru": "Заглушенные шпигаты не дают нефти уйти за борт.",
+     "ua": "Заглушені шпігати не дають нафті піти за борт.",
+     "pl": "Zaślepione szpigaty zatrzymują olej na pokładzie.",
+     "ro": "Spigaturile astupate țin uleiul pe punte, nu în mare."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The BDN is kept on board for ___ years.",
+    "options": [
+     "ten",
+     "three",
+     "five",
+     "one"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "MARPOL Annex VI reg. 18: three years.",
+     "ru": "МАРПОЛ VI, правило 18: три года.",
+     "ua": "МАРПОЛ VI, правило 18: три роки.",
+     "pl": "MARPOL VI, prawidło 18: trzy lata.",
+     "ro": "MARPOL VI, regula 18: trei ani."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "is filling",
+     "the port tank",
+     "faster than",
+     "the starboard"
+    ],
+    "answer": "the port tank is filling faster than the starboard",
+    "hint": {
+     "en": "The port tank is filling faster than the starboard.",
+     "ru": "Левый заполняется быстрее правого.",
+     "ua": "Лівий заповнюється швидше за правий.",
+     "pl": "Lewy napełnia się szybciej niż prawy.",
+     "ro": "Tancul babord se umple mai repede decât tribordul."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the rate",
+     "we are topping off",
+     "reduce"
+    ],
+    "answer": "reduce the rate we are topping off",
+    "hint": {
+     "en": "Reduce the rate — we are topping off.",
+     "ru": "Уменьшите скорость — доливаем.",
+     "ua": "Зменшіть швидкість — доливаємо.",
+     "pl": "Zmniejszcie wydajność — dopełniamy.",
+     "ro": "Reduceți debitul — completăm."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "went",
+     "nothing",
+     "into the sea"
+    ],
+    "answer": "nothing went into the sea",
+    "hint": {
+     "en": "Nothing went into the sea.",
+     "ru": "В море ничего не попало.",
+     "ua": "У море нічого не потрапило.",
+     "pl": "Nic nie dostało się do morza.",
+     "ro": "Nimic n-a ajuns în mare."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "A bunker spill is usually caused by:",
+    "options": [
+     "the cook",
+     "bad weather",
+     "a broken radio only",
+     "a tank overflow or a leak at a hose or flange"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Overflow and leaks.",
+     "ru": "Перелив и течи.",
+     "ua": "Перелив і течі.",
+     "pl": "Przelanie i przecieki.",
+     "ro": "Revărsarea și scurgerile."
+    }
+   },
+   {
+    "q": "SOPEP stands for:",
+    "options": [
+     "Standard Oil Pumping Emergency Procedure",
+     "Safety Officer's Plan",
+     "Shipboard Oil Pollution Emergency Plan",
+     "Ship Operations Plan for Engine Parts"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Required by MARPOL Annex I.",
+     "ru": "Требуется МАРПОЛ, Приложение I.",
+     "ua": "Вимагається МАРПОЛ, Додаток I.",
+     "pl": "Wymagany przez MARPOL Załącznik I.",
+     "ro": "Cerut de MARPOL Anexa I."
+    }
+   },
+   {
+    "q": "A sounding measures:",
+    "options": [
+     "the pressure",
+     "the depth of liquid from the bottom of the tank",
+     "the temperature",
+     "the empty space from the top"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Sounding from the bottom; ullage from the top.",
+     "ru": "Замер — от днища; пустота — сверху.",
+     "ua": "Замір — від днища; незаповнена висота — згори.",
+     "pl": "Sonda od dna; ulaż od góry.",
+     "ro": "Sondajul de jos; ulajul de sus."
+    }
+   },
+   {
+    "q": "Fuel quantity is corrected to a standard temperature of:",
+    "options": [
+     "25 °C",
+     "15 °C",
+     "100 °C",
+     "0 °C"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Fuel expands when warm; 15 °C is the standard.",
+     "ru": "Топливо расширяется при нагреве; стандарт — 15 °C.",
+     "ua": "Паливо розширюється під час нагрівання; стандарт — 15 °C.",
+     "pl": "Paliwo rozszerza się w cieple; standard to 15 °C.",
+     "ro": "Combustibilul se dilată la cald; standardul e 15 °C."
+    }
+   },
+   {
+    "q": "Why must you never close all open valves while the barge is pumping?",
+    "options": [
+     "It is a port rule only",
+     "The barge can't hear you",
+     "The pressure rises and a hose or flange can burst",
+     "It wastes fuel"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Pumping against closed valves builds pressure at once.",
+     "ru": "Перекачка на закрытые клапаны мгновенно поднимает давление.",
+     "ua": "Перекачування на закриті клапани миттєво піднімає тиск.",
+     "pl": "Pompowanie na zamknięte zawory natychmiast podnosi ciśnienie.",
+     "ro": "Pomparea în valve închise crește imediat presiunea."
+    }
+   },
+   {
+    "q": "Under MARPOL Annex VI, the BDN is kept on board for:",
+    "options": [
+     "three years",
+     "one month",
+     "ten years",
+     "one year"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Regulation 18: three years.",
+     "ru": "Правило 18: три года.",
+     "ua": "Правило 18: три роки.",
+     "pl": "Prawidło 18: trzy lata.",
+     "ro": "Regula 18: trei ani."
+    }
+   },
+   {
+    "q": "The MARPOL fuel sample is kept on board:",
+    "options": [
+     "until the next port",
+     "until the fuel is substantially used, and at least 12 months",
+     "for one week",
+     "it is not kept"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Regulation 18: not less than 12 months.",
+     "ru": "Правило 18: не менее 12 месяцев.",
+     "ua": "Правило 18: не менше 12 місяців.",
+     "pl": "Prawidło 18: co najmniej 12 miesięcy.",
+     "ro": "Regula 18: cel puțin 12 luni."
+    }
+   },
+   {
+    "q": "The global sulphur limit for fuel since 2020 is:",
+    "options": [
+     "3.50%",
+     "0.50%",
+     "0.10%",
+     "1.00%"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "0.50% worldwide; 0.10% in ECAs.",
+     "ru": "0,50% в мире; 0,10% в районах контроля.",
+     "ua": "0,50% у світі; 0,10% у районах контролю.",
+     "pl": "0,50% na świecie; 0,10% w ECA.",
+     "ro": "0,50% în lume; 0,10% în ECA."
+    }
+   },
+   {
+    "q": "Where is the bunkering recorded?",
+    "options": [
+     "Nowhere",
+     "In the Garbage Record Book",
+     "In the Oil Record Book Part I",
+     "In the crew list"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "ORB Part I — machinery space operations.",
+     "ru": "Журнал нефтяных операций, часть I.",
+     "ua": "Журнал нафтових операцій, частина I.",
+     "pl": "Dziennik olejowy, część I.",
+     "ro": "Registrul de hidrocarburi, partea I."
+    }
+   },
+   {
+    "q": "Topping off is done:",
+    "options": [
+     "without soundings",
+     "at a reduced rate",
+     "at full rate",
+     "with all valves closed"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Slowly, so the tank doesn't overflow.",
+     "ru": "Медленно, чтобы танк не перелился.",
+     "ua": "Повільно, щоб танк не перелився.",
+     "pl": "Powoli, żeby zbiornik się nie przelał.",
+     "ro": "Încet, ca tancul să nu se reverse."
+    }
+   },
+   {
+    "q": "You see a growing drip at the manifold. You:",
+    "options": [
+     "tighten it while pumping",
+     "wait for the Second Engineer",
+     "ignore it",
+     "call \"stop pumping\" at once"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Stop first, then repair.",
+     "ru": "Сначала стоп, потом ремонт.",
+     "ua": "Спочатку стоп, потім ремонт.",
+     "pl": "Najpierw stop, potem naprawa.",
+     "ro": "Întâi oprești, apoi repari."
+    }
+   },
+   {
+    "q": "The port tank is filling ___ the starboard.",
+    "options": [
+     "faster than",
+     "fastly than",
+     "most fast",
+     "more fast that"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Comparative: faster than.",
+     "ru": "Сравнительная: faster than.",
+     "ua": "Вищий ступінь: faster than.",
+     "pl": "Stopień wyższy: faster than.",
+     "ro": "Comparativ: faster than."
+    }
+   },
+   {
+    "q": "The drip tray is ___.",
+    "options": [
+     "too much big",
+     "enough not big",
+     "not enough big",
+     "not big enough"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Adjective + enough.",
+     "ru": "Прилагательное + enough.",
+     "ua": "Прикметник + enough.",
+     "pl": "Przymiotnik + enough.",
+     "ro": "Adjectiv + enough."
+    }
+   },
+   {
+    "q": "Why are scuppers plugged before bunkering?",
+    "options": [
+     "So spilled oil stays on deck, not in the sea",
+     "To keep rain out",
+     "To stop noise",
+     "For the paint"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Oil on deck can be cleaned; oil in the sea is pollution.",
+     "ru": "Нефть на палубе можно убрать; в море — загрязнение.",
+     "ua": "Нафту на палубі можна прибрати; у морі — забруднення.",
+     "pl": "Olej na pokładzie da się sprzątnąć; w morzu to zanieczyszczenie.",
+     "ro": "Uleiul de pe punte se curăță; cel din mare e poluare."
+    }
+   },
+   {
+    "q": "Who is in charge of bunkering on board?",
+    "options": [
+     "The Chief Engineer",
+     "The cook",
+     "The agent",
+     "The Bosun"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "The Chief Engineer plans and leads it.",
+     "ru": "Chief Engineer планирует и руководит.",
+     "ua": "Chief Engineer планує й керує.",
+     "pl": "Chief Engineer planuje i kieruje.",
+     "ro": "Chief Engineer planifică și conduce."
+    }
+   }
+  ]
+ }
+}
