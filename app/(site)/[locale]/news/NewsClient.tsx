@@ -9,7 +9,7 @@ import { useT } from "@/components/DictProvider";
 import Footer from "@/components/Footer";
 import { NEWS } from "@/lib/data";
 import { useLang } from "@/components/LangProvider";
-import { slugId } from "@/lib/slug";
+import { newsSlug } from "@/lib/articleSlug";
 
 const TAG_COLORS: Record<string, string> = {
   Regulation: "bg-teal/10 border-teal/20 text-teal",
@@ -22,6 +22,7 @@ const TAG_COLORS: Record<string, string> = {
 export type DbArticle = {
   id: string;
   title: Record<string, string>;
+  slugs?: Record<string, string> | null;
   body: Record<string, string> | null;
   tag: string | null;
   cover_gradient: string | null;
@@ -86,7 +87,7 @@ export default function NewsClient({ initialDbArticles }: { initialDbArticles: D
     const body = a.body?.[lang] || a.body?.[ukKey] || a.body?.en || "";
     const title = a.title?.[lang] || a.title?.[ukKey] || a.title?.en || "";
     return {
-      id: slugId(title, a.id),
+      id: newsSlug(a),
       title,
       tag: a.tag ?? "News",
       date: a.published_at ?? a.created_at,

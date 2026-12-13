@@ -29,3 +29,15 @@ export function articleSlug(row: ArticleRef, locale: string): string {
   return slugId(pickTitle(row.title, locale), row.id);
 }
 
+
+/** A news article has one URL segment in every language — the slug of its
+ *  English title, as its canonical always was (the hreflang map points every
+ *  language at the same path). */
+export function newsSlug(row: ArticleRef): string {
+  const s = row.slugs;
+  if (s && typeof s === "object") {
+    const v = s.en || s.ru || s.ua || s.uk || Object.values(s)[0];
+    if (v) return v;
+  }
+  return slugId(pickTitle(row.title, "en"), row.id);
+}

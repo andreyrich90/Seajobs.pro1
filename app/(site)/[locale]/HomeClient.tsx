@@ -25,7 +25,6 @@ import HomeSalaries from "@/components/HomeSalaries";
 import { FAQ_SEAFARERS } from "@/lib/faq";
 import { NEWS } from "@/lib/data";
 import { useLang } from "@/components/LangProvider";
-import { slugId } from "@/lib/slug";
 import { newsExcerpt, newsReadMins } from "@/lib/newsText";
 import { FLEETS, fleetLabel } from "@/lib/fleets";
 import { HOME_SERVICE_TILES } from "@/lib/cvMaker";
@@ -55,6 +54,8 @@ export type DbVacancy = {
  */
 export type DbNews = {
   id: string;
+  /** The article's URL segment (newsSlug), worked out on the server. */
+  slug: string;
   title: string;
   excerpt: string;
   readMins: number;
@@ -161,7 +162,7 @@ export default function HomeClient({
   const minLabel = lang === "ua" ? "хв читання" : lang === "pl" ? "min czytania" : lang === "ru" ? "мин чтения" : "min read";
   const latestNews = [
     ...initialNews.map((a) => ({
-      id: slugId(a.title, a.id),
+      id: a.slug,
       title: a.title,
       tag: a.tag ?? "News",
       date: a.published_at ?? a.created_at,

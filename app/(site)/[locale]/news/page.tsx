@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function NewsPage() {
   const { data } = await getServerSupabase()
     .from("news_articles")
-    .select("id, title, body, tag, cover_gradient, cover_url, published_at, created_at")
+    .select("id, title, slugs, body, tag, cover_gradient, cover_url, published_at, created_at")
     .eq("is_published", true)
     // Guides and the handbook have sections of their own.
     .not("category", "in", "(guide,handbook)")

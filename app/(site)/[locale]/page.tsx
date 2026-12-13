@@ -1,4 +1,5 @@
 import { getServerSupabase } from "@/lib/supabase/admin";
+import { newsSlug } from "@/lib/articleSlug";
 import { getSalaryStats } from "@/lib/salaryStatsCached";
 import { getSignupPulse } from "@/lib/signupPulse";
 import { getHomeReach } from "@/lib/homeReach";
@@ -48,7 +49,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       .order("created_at", { ascending: false })
       .limit(HOME_VACANCIES),
     sb.from("news_articles")
-      .select("id, title, body, tag, cover_gradient, cover_url, published_at, created_at")
+      .select("id, title, slugs, body, tag, cover_gradient, cover_url, published_at, created_at")
       .eq("is_published", true)
       // Guides and the handbook have sections of their own.
       .not("category", "in", "(guide,handbook)")
@@ -97,6 +98,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     const body = pick(a.body);
     return {
       id: a.id,
+      slug: newsSlug(a),
       title: pick(a.title),
       excerpt: newsExcerpt(body),
       readMins: newsReadMins(body),

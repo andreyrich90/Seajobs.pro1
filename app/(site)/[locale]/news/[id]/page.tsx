@@ -1,9 +1,10 @@
 import { createClient } from "@supabase/supabase-js";
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { NEWS } from "@/lib/data";
 import { OG_LOCALE, alternateOgLocales, hreflangAlternates, canonicalUrl } from "@/lib/seo";
-import { extractId, slugId } from "@/lib/slug";
+import { articleIdFromParam } from "@/lib/articleLookup";
+import { newsSlug } from "@/lib/articleSlug";
 import ArticleClient from "./ArticleClient";
 
 // An hour (it was ten minutes), and the same fix as the vacancy page: without
@@ -41,10 +42,14 @@ export async function generateMetadata(
   { params }: { params: Promise<{ id: string; locale: string }> }
 ): Promise<Metadata> {
   const { id, locale } = await params;
-  const uuid = extractId(id); // db articles → "<slug>-<uuid>" or legacy "db-<uuid>"
-
-  // Static news (lib/data) are addressed by slug (no trailing UUID)
-  const staticItem = uuid ? undefined : NEWS.find((n) => n.slug === id);
+  // Static news (lib/data) are addressed by their own slug; DB articles by the
+  // slug of their English title (article_slugs), or an old "<slug>-<uuid>".
+  const staticItem = NEWS.find((n) => n.slug === id);
+  let uuid: string | null = null;
+  let slug = "";
+  if (!staticItem) {
+    try { uuid = await articleIdFromParam(anonDb(), id); } catch { uuid = null; }
+  }
 
   let titleLoc = "";
   let titleEn = "";
@@ -63,16 +68,13 @@ export async function generateMetadata(
   } else if (uuid) {
     // DB articles are addressed by UUID
     try {
-      const supabase = createClient(
-        process.env.NEXT_PUBLIC_SUPABASE_URL!,
-        process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
-      );
-      const { data } = await supabase
+      const { data } = await anonDb()
         .from("news_articles")
-        .select("title, body, published_at, created_at, cover_url")
+        .select("id, title, slugs, body, published_at, created_at, cover_url")
         .eq("id", uuid)
         .single();
       if (data) {
+        slug = newsSlug(data);
         titleLoc = loc(data.title, locale);
         titleEn = loc(data.title, "en");
         bodyLoc = loc(data.body, locale);
@@ -95,11 +97,8 @@ export async function generateMetadata(
 
   const title = `${titleLoc || titleEn} | SeaJobs.pro`;
   const description = excerpt(bodyLoc || bodyEn, 160);
-  // Normalise the canonical to a stable slug built from the English title, so
-  // every slug-variant of the same article (routing is slug-agnostic, matched
-  // by the trailing UUID) points to one canonical URL — otherwise Google sees
-  // duplicates with no user-selected canonical.
-  const path = uuid ? `/news/${slugId(titleEn || titleLoc, uuid)}` : `/news/${id}`;
+  // One canonical per article in every language: the English title's slug.
+  const path = slug ? `/news/${slug}` : `/news/${id}`;
   const languages = hreflangAlternates(path);
 
   return {
@@ -131,10 +130,17 @@ export async function generateMetadata(
   };
 }
 
+function anonDb() {
+  return createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!);
+}
+
 type InitialArticle = {
   id: string;
   title: string;
-  slugTitle: string; // English title used for the stable canonical slug
+  /** The current URL segment: the static slug, or the DB article's newsSlug(). */
+  slug: string;
+  /** The DB article's uuid (comments are keyed by it); null for static news. */
+  uuid: string | null;
   body: string;
   tag: string;
   gradient: string;
@@ -143,13 +149,13 @@ type InitialArticle = {
 } | null;
 
 async function resolveArticle(id: string, locale: string): Promise<InitialArticle> {
-  const uuid = extractId(id); // "<slug>-<uuid>" or legacy "db-<uuid>" → db article
-  const found = uuid ? undefined : NEWS.find((n) => n.slug === id || `static-${n.id}` === id || n.id === parseInt(id));
+  const found = NEWS.find((n) => n.slug === id || `static-${n.id}` === id || String(n.id) === id);
   if (found) {
     return {
       id,
       title: loc(found.title, locale),
-      slugTitle: loc(found.title, "en") || loc(found.title, locale),
+      slug: found.slug,
+      uuid: null,
       body: loc(found.body, locale),
       tag: found.tag,
       gradient: found.gradient,
@@ -157,22 +163,21 @@ async function resolveArticle(id: string, locale: string): Promise<InitialArticl
       date: found.date,
     };
   }
+  const uuid = await articleIdFromParam(anonDb(), id);
   if (uuid) {
-    const supabase = createClient(
-      process.env.NEXT_PUBLIC_SUPABASE_URL!,
-      process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-    );
-    const { data, error } = await supabase.from("news_articles").select("*").eq("id", uuid).single();
+    const { data, error } = await anonDb().from("news_articles").select("*").eq("id", uuid).single();
     // PGRST116 is "no rows" — the article is gone and the page must 404.
     // Any other error is ours; it must not be reported as a missing article.
     if (error && error.code !== "PGRST116") {
       throw new Error(`news lookup failed: ${error.message}`);
     }
     if (data) {
+      const slug = newsSlug(data);
       return {
-        id,
+        id: slug,
         title: loc(data.title, locale),
-        slugTitle: loc(data.title, "en") || loc(data.title, locale),
+        slug,
+        uuid: data.id,
         body: loc(data.body, locale),
         tag: data.tag ?? "News",
         gradient: data.cover_gradient ?? "linear-gradient(135deg,#0c4a6e,#155e75)",
@@ -194,8 +199,11 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ id
   // recrawling the URL, and may treat the empty page as a duplicate of another.
   if (!initialArticle) notFound();
 
-  const nUuid = extractId(id);
-  const canonicalPath = nUuid ? `/news/${slugId(initialArticle.slugTitle, nUuid)}` : `/news/${id}`;
+  const prefix = locale === "en" ? "" : `/${locale}`;
+  // An old URL (with the uuid, or a slug from before a title edit) has moved
+  // for good: 308 to the current one, so Google carries it over.
+  if (initialArticle.slug !== id) permanentRedirect(`${prefix}/news/${initialArticle.slug}`);
+  const canonicalPath = `/news/${initialArticle.slug}`;
 
   const publishedDate = initialArticle.date ? new Date(initialArticle.date) : null;
   const jsonLd = {
@@ -222,7 +230,6 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ id
     ro: { home: "Acasă", news: "Știri" },
   };
   const nc = NEWS_CRUMB[locale] ?? NEWS_CRUMB.en;
-  const prefix = locale === "en" ? "" : `/${locale}`;
   const breadcrumbLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -243,7 +250,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ id
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
       />
-      <ArticleClient id={id} initialArticle={initialArticle} />
+      <ArticleClient id={initialArticle.slug} uuid={initialArticle.uuid} initialArticle={initialArticle} />
     </>
   );
 }
