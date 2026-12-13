@@ -115,6 +115,20 @@ export default async function Image({ params }: { params: Promise<{ id: string; 
   const a = await resolve(id, locale);
   const cover = await inlineCover(a.coverUrl);
 
+  // A cover that is already a finished card (a missing-seafarer appeal, with
+  // the name, the ship and the contact drawn on it) is marked with ?og=raw:
+  // the link preview then shows it as it is, since the title laid over it
+  // would sit on top of its own text.
+  if (cover && a.coverUrl && /[?&]og=raw\b/.test(a.coverUrl)) {
+    return new ImageResponse(
+      (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={cover} alt="" style={{ width: 1200, height: 630, objectFit: "cover" }} />
+      ),
+      size,
+    );
+  }
+
   // Facebook (and most chat apps) crop link-preview images toward a near-square
   // frame instead of showing the full 1200x630 canvas, so anything close to the
   // left/right edges gets cut off. Keep all text/badges inside a centered
