@@ -121,6 +121,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...localizedEntries("/how-to-apply", { lastModified: now, changeFrequency: "monthly", priority: 0.6 }),
     ...localizedEntries("/subscription", { lastModified: now, changeFrequency: "monthly", priority: 0.5 }),
     ...localizedEntries("/test-prep", { lastModified: now, changeFrequency: "weekly", priority: 0.6 }),
+    ...localizedEntries("/test-prep/full", { lastModified: now, changeFrequency: "monthly", priority: 0.4 }),
     ...localizedEntries("/english-courses-for-seafarers", { lastModified: now, changeFrequency: "weekly", priority: 0.6 }),
     ...localizedEntries("/english-courses-for-seafarers/joining-the-ship", { lastModified: now, changeFrequency: "monthly", priority: 0.5 }),
     ...TEST_LANDINGS.flatMap((l) => localizedEntries(`/test-prep/${l.slug}`, { lastModified: now, changeFrequency: "weekly", priority: 0.5 })),

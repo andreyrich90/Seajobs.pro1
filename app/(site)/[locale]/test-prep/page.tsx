@@ -9,6 +9,8 @@ import { TEST_PREP_COPY } from "@/lib/testPrepCopy";
 import type { Lang } from "@/lib/langs";
 import { LANDING_COPY, TEST_LANDINGS, rankLocal } from "@/lib/testPrepLandings";
 import TestPrepClient from "./TestPrepClient";
+import { testPrepSales } from "@/lib/testPrepSales";
+import { SUB_FROM, subPrice } from "@/lib/subscription";
 
 // /test-prep — practice for the Marlins English test and CES-style knowledge
 // tests (lib/testPrep.ts). The page itself is static: questions, answers and
@@ -72,6 +74,8 @@ export default async function TestPrepPage({ params }: { params: Promise<{ local
       sampleSize={SAMPLE_SIZE}
       fullSize={FULL_SIZE}
       locale={lang}
+      sales={testPrepSales(lang)}
+      price={subPrice(SUB_FROM, lang)}
       landings={{
         title: (LANDING_COPY[lang] ?? LANDING_COPY.en).otherRanks,
         items: TEST_LANDINGS.map((l) => ({

@@ -9,6 +9,8 @@ import Footer from "@/components/Footer";
 import { supabase } from "@/lib/supabase/client";
 import type { TestPrepCopy } from "@/lib/testPrepCopy";
 import { PASS_PERCENT } from "@/lib/testPrepTopics";
+import type { SalesCopy } from "@/lib/testPrepSales";
+import TestPrepPitch from "@/components/TestPrepPitch";
 
 // The test itself. Questions arrive without their answers (api/test-prep);
 // the choices stay in this page until "Check", and the server grades them.
@@ -169,9 +171,11 @@ async function authHeaders(): Promise<Record<string, string>> {
 }
 
 export default function TestPrepClient({
-  copy: c, topics, ranks, sampleSize, fullSize, locale, landings = null,
+  copy: c, topics, ranks, sampleSize, fullSize, locale, sales, price, landings = null,
 }: {
   copy: TestPrepCopy; topics: TopicItem[]; ranks: RankItem[]; sampleSize: number; fullSize: number; locale: string;
+  /** The subscription pitch under a free result (lib/testPrepSales.ts), and the cheapest plan's price. */
+  sales: SalesCopy; price: string;
   /** Links to the pages per test and rank (/test-prep/<slug>), shown under the picker. */
   landings?: { title: string; items: { href: string; label: string }[] } | null;
 }) {
@@ -409,9 +413,12 @@ export default function TestPrepClient({
                   {fill(c.full, { n: fullSize })}
                 </button>
               ) : (
-                <span className="inline-flex items-center gap-1.5 text-sm text-mist">
-                  <Lock size={14} className="text-brassInk" /> {fill(c.full, { n: fullSize })}
-                </span>
+                <Link
+                  href={`/test-prep/full?test=${test}${test === "ces" && rank ? `&rank=${rank}` : ""}`}
+                  className="inline-flex items-center gap-2 rounded-xl border border-brass/40 px-5 py-2.5 text-sm font-bold text-brassInk transition hover:bg-brass/10"
+                >
+                  <Lock size={14} /> {fill(c.full, { n: fullSize })}
+                </Link>
               )}
             </div>
             <label className="mt-3 flex cursor-pointer items-center gap-2 text-sm text-mist">
@@ -593,16 +600,8 @@ export default function TestPrepClient({
             )}
             <p className="mt-3 text-xs text-mist">{c.markNote}</p>
             {!result.reveal && (
-              <div className="mt-4 rounded-xl border border-white/10 bg-card p-4">
-                <p className="flex items-center gap-2 text-sm font-semibold text-foam"><Lock size={15} className="text-brassInk" /> {c.teaserTitle}</p>
-                <p className="mt-1 text-sm text-mist">{c.teaserBody}</p>
-                <Link
-                  href={signedIn ? "/seafarer/subscription?back=/test-prep" : "/subscription"}
-                  onClick={subClick}
-                  className="mt-3 inline-flex items-center gap-2 rounded-xl bg-gradient-to-br from-brass to-brass2 px-4 py-2 text-sm font-bold text-[#061523]"
-                >
-                  {c.subscribe} <ArrowRight size={15} />
-                </Link>
+              <div className="mt-5">
+                <TestPrepPitch s={sales} price={price} n={fullSize} pct={pct} onCta={subClick} compact />
               </div>
             )}
             {result.share && <ShareResult token={result.share} pct={pct} locale={locale} c={c} />}
