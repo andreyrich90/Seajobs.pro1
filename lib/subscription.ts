@@ -232,7 +232,7 @@ export type SubLock = {
   freeUsed: string;
   /** A free open needs a profile that names a person (lib/profileGate.ts). */
   freeNeedProfile: string;
-  /** A free open refused: another account used one this week from this device or network. */
+  /** A free open refused: another account used one this week on this device. */
   freeShared: string;
   freeProfileBtn: string;
   /** The same for a crewing company's contacts on its page. */
@@ -259,7 +259,7 @@ const SUB_LOCK: Record<string, SubLock> = {
     freeLeftNone: "This vacancy stays open for you. Your next free vacancy comes on {date}.",
     freeUsed: "This week's free vacancy is used. The next one comes on {date}.",
     freeNeedProfile: "Before the free vacancy, tell us who you are: first name, last name, phone and rank. It takes a minute — the agency should know who is writing.",
-    freeShared: "This week's free view has already been used by another account on this device or network. The free view is one per person; beyond it — the subscription.",
+    freeShared: "This week's free view has already been used by another account on this device. The free view is one per person; beyond it — the subscription.",
     freeProfileBtn: "Fill in the profile",
     compTitle: "One company's contacts a week — free",
     compBody: "Open this company's phones, e-mails and contact people. This week's free company is still yours.",
@@ -281,7 +281,7 @@ const SUB_LOCK: Record<string, SubLock> = {
     freeLeftNone: "Эта вакансия остаётся открытой для вас. Следующая бесплатная — {date}.",
     freeUsed: "Бесплатная вакансия этой недели использована. Следующая — {date}.",
     freeNeedProfile: "Перед бесплатной вакансией расскажите, кто вы: имя, фамилия, телефон и должность. Это минута — крюинг должен знать, кто ему пишет.",
-    freeShared: "Бесплатный просмотр этой недели уже использован другим аккаунтом с этого устройства или из этой сети. Бесплатный просмотр — один на человека; дальше — по подписке.",
+    freeShared: "Бесплатный просмотр этой недели уже использован другим аккаунтом на этом устройстве. Бесплатный просмотр — один на человека; дальше — по подписке.",
     freeProfileBtn: "Заполнить профиль",
     compTitle: "Контакты одной компании в неделю — бесплатно",
     compBody: "Откройте телефоны, e-mail и контактных лиц этой компании. Бесплатная компания этой недели ещё ваша.",
@@ -303,7 +303,7 @@ const SUB_LOCK: Record<string, SubLock> = {
     freeLeftNone: "Ця вакансія лишається відкритою для вас. Наступна безкоштовна — {date}.",
     freeUsed: "Безкоштовну вакансію цього тижня використано. Наступна — {date}.",
     freeNeedProfile: "Перед безкоштовною вакансією розкажіть, хто ви: ім'я, прізвище, телефон і посада. Це хвилина — крюїнг має знати, хто йому пише.",
-    freeShared: "Безкоштовний перегляд цього тижня вже використав інший акаунт із цього пристрою або з цієї мережі. Безкоштовний перегляд — один на людину; далі — за підпискою.",
+    freeShared: "Безкоштовний перегляд цього тижня вже використав інший акаунт на цьому пристрої. Безкоштовний перегляд — один на людину; далі — за підпискою.",
     freeProfileBtn: "Заповнити профіль",
     compTitle: "Контакти однієї компанії на тиждень — безкоштовно",
     compBody: "Відкрийте телефони, e-mail і контактних осіб цієї компанії. Безкоштовна компанія цього тижня ще ваша.",
@@ -325,7 +325,7 @@ const SUB_LOCK: Record<string, SubLock> = {
     freeLeftNone: "Ta oferta pozostaje dla ciebie otwarta. Kolejna darmowa — {date}.",
     freeUsed: "Darmowa oferta tego tygodnia została wykorzystana. Kolejna — {date}.",
     freeNeedProfile: "Przed darmową ofertą powiedz, kim jesteś: imię, nazwisko, telefon i stanowisko. To minuta — agencja powinna wiedzieć, kto pisze.",
-    freeShared: "Darmowy podgląd w tym tygodniu został już wykorzystany przez inne konto z tego urządzenia lub tej sieci. Darmowy podgląd przysługuje jednej osobie; dalej — w subskrypcji.",
+    freeShared: "Darmowy podgląd w tym tygodniu został już wykorzystany przez inne konto na tym urządzeniu. Darmowy podgląd przysługuje jednej osobie; dalej — w subskrypcji.",
     freeProfileBtn: "Uzupełnij profil",
     compTitle: "Kontakty jednej firmy tygodniowo — za darmo",
     compBody: "Odkryj telefony, e-maile i osoby kontaktowe tej firmy. Darmowa firma tego tygodnia wciąż na ciebie czeka.",
@@ -347,7 +347,7 @@ const SUB_LOCK: Record<string, SubLock> = {
     freeLeftNone: "Acest post rămâne deschis pentru tine. Următorul gratuit — {date}.",
     freeUsed: "Postul gratuit al acestei săptămâni a fost folosit. Următorul — {date}.",
     freeNeedProfile: "Înainte de postul gratuit, spune-ne cine ești: prenume, nume, telefon și funcție. Durează un minut — agenția trebuie să știe cine îi scrie.",
-    freeShared: "Vizualizarea gratuită a acestei săptămâni a fost deja folosită de alt cont de pe acest dispozitiv sau din această rețea. Vizualizarea gratuită este una de persoană; mai departe — cu abonament.",
+    freeShared: "Vizualizarea gratuită a acestei săptămâni a fost deja folosită de alt cont de pe acest dispozitiv. Vizualizarea gratuită este una de persoană; mai departe — cu abonament.",
     freeProfileBtn: "Completează profilul",
     compTitle: "Contactele unei companii pe săptămână — gratuit",
     compBody: "Deschide telefoanele, e-mailurile și persoanele de contact ale acestei companii. Compania gratuită a acestei săptămâni este încă a ta.",

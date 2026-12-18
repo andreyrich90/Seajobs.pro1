@@ -94,7 +94,7 @@ async function answer(req: Request, id: string, unlock: boolean) {
         const r = await unlockVacancy(admin, caller.id, id, freeGuard(req));
         if (!r.ok) {
           // FREE_SHARED: another account already used a free open this week
-          // from this device or network (lib/freeUnlocks.ts).
+          // on this device (lib/freeUnlocks.ts).
           return NextResponse.json(
             { ok: false, error: r.shared ? "FREE_SHARED" : "FREE_LIMIT", reason: r.shared ?? null, free: r.state },
             { status: 403, headers: NO_STORE },

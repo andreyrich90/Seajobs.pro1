@@ -767,8 +767,8 @@ export default function VacancyDetailClient({
   // subscription: how many vacancies are left to open, and when more arrive.
   const [free, setFree] = useState<FreeState | null>(null);
   const [unlocking, setUnlocking] = useState(false);
-  // The free open was refused: another account used one this week from this
-  // device or network (lib/freeUnlocks.ts).
+  // The free open was refused: another account used one this week on this
+  // device (lib/freeUnlocks.ts).
   const freeShared = contactsError === "FREE_SHARED";
   const [views, setViews] = useState(vacancy.views_count ?? 0);
   // One-shot CV import inside the apply modal: parse a PDF/DOCX with

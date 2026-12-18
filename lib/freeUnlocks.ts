@@ -29,10 +29,10 @@ import type { FreeGuard } from "@/lib/freeGuard";
 // Every free open stores a salted hash of the network address and the
 // browser's random device id (lib/freeGuard.ts, lib/deviceId.ts). A free open
 // is refused (`shared`) when another account already used a free open of
-// either kind this week from the same device, or from the same network — the
-// network rule allows FREE_ACCOUNTS_PER_NETWORK accounts, so two seafarers on
-// one ship's Wi-Fi are told to subscribe rather than silently counted as one.
-// Refusals land in `free_unlock_refusals` for /admin/subscriptions.
+// either kind this week from the same device. The network is NOT a reason to
+// refuse (the owner's decision, 18 December 2026): a whole crew shares one
+// ship's Wi-Fi. The hash is kept only so /admin/subscriptions can show
+// accounts sharing a network. Refusals land in `free_unlock_refusals` for /admin/subscriptions.
 //
 // Both kinds of free open need a profile that names a person — first name,
 // last name, phone and rank (lib/profileGate.ts). The routes check it before
@@ -81,40 +81,29 @@ export async function freeState(db: Db, seafarerId: string, now = new Date()): P
   };
 }
 
-/** Accounts that may use free opens from one network in one week. */
-export const FREE_ACCOUNTS_PER_NETWORK = 1;
-
-export type SharedUse = { reason: "device" | "network"; other: string };
+export type SharedUse = { reason: "device"; other: string };
 
 /**
- * Has another account used a free open this week from this device or this
- * network? Reads both tables, so the company half cannot be used to dodge the
+ * Has another account used a free open this week from this device? Reads both tables, so the company half cannot be used to dodge the
  * vacancy one. A read that fails lets the open through — the profile and the
  * weekly count still hold.
  */
 export async function sharedFreeUse(db: Db, seafarerId: string, guard: FreeGuard, now = new Date()): Promise<SharedUse | null> {
-  if (!guard.ipHash && !guard.deviceId) return null;
+  if (!guard.deviceId) return null;
   const since = kyivWeek(now).start.toISOString();
-  const or = [guard.deviceId && `device_id.eq.${guard.deviceId}`, guard.ipHash && `ip_hash.eq.${guard.ipHash}`].filter(Boolean).join(",");
-  const rows: { seafarer_id: string; device_id: string | null; ip_hash: string | null }[] = [];
+  const rows: { seafarer_id: string; device_id: string | null }[] = [];
   for (const table of ["contact_unlocks", "company_contact_unlocks"]) {
     const { data, error } = await db
       .from(table)
-      .select("seafarer_id, device_id, ip_hash")
+      .select("seafarer_id, device_id")
       .neq("seafarer_id", seafarerId)
       .gte("created_at", since)
-      .or(or)
+      .eq("device_id", guard.deviceId)
       .limit(50);
     if (error) { console.error("[free-unlocks] shared", table, error.message); continue; }
     rows.push(...(data ?? []));
   }
-  const byDevice = guard.deviceId ? rows.find((r) => r.device_id === guard.deviceId) : undefined;
-  if (byDevice) return { reason: "device", other: byDevice.seafarer_id };
-  if (guard.ipHash) {
-    const others = [...new Set(rows.filter((r) => r.ip_hash === guard.ipHash).map((r) => r.seafarer_id))];
-    if (others.length >= FREE_ACCOUNTS_PER_NETWORK) return { reason: "network", other: others[0] };
-  }
-  return null;
+  return rows[0] ? { reason: "device", other: rows[0].seafarer_id } : null;
 }
 
 async function logRefusal(db: Db, seafarerId: string, kind: "vacancy" | "company", targetId: string, guard: FreeGuard, shared: SharedUse) {
