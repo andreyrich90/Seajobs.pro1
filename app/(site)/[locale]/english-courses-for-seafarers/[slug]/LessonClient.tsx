@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import {
   Volume2, Play, Pause, ChevronLeft, ChevronRight, CheckCircle2, XCircle, RotateCcw,
-  Eye, EyeOff, Gauge, X, Trophy, Headphones, RotateCw, Languages, Lightbulb, BookOpen,
+  Eye, EyeOff, Gauge, X, Trophy, Headphones, RotateCw, Languages, Lightbulb, BookOpen, Flag,
 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -443,6 +443,57 @@ function TypeTask({ x, c }: { x: Extract<ExerciseView, { type: "type" }>; c: Cou
   );
 }
 
+// ---------- "report a mistake" in a step ----------
+
+function ReportMistake({ slug, step, locale, c }: { slug: string; step: string; locale: Lang; c: CourseCopy }) {
+  const [open, setOpen] = useState(false);
+  const [text, setText] = useState("");
+  const [state, setState] = useState<"idle" | "sending" | "sent" | "error" | "rate">("idle");
+  useEffect(() => { setOpen(false); setText(""); setState("idle"); }, [step]);
+  async function send() {
+    if (text.trim().length < 3) return;
+    setState("sending");
+    try {
+      const headers: Record<string, string> = { "Content-Type": "application/json" };
+      try {
+        const { data } = await supabase.auth.getSession();
+        if (data.session) headers.Authorization = `Bearer ${data.session.access_token}`;
+      } catch { /* signed out */ }
+      const res = await fetch("/api/english-course", {
+        method: "POST", headers,
+        body: JSON.stringify({ action: "report", lesson: slug, step, lang: locale, message: text }),
+      });
+      setState(res.ok ? "sent" : res.status === 429 ? "rate" : "error");
+    } catch { setState("error"); }
+  }
+  if (state === "sent") return <p className="mt-4 text-xs text-teal">{c.reportThanks}</p>;
+  if (!open) {
+    return (
+      <button type="button" onClick={() => setOpen(true)} className="mt-4 inline-flex items-center gap-1 text-xs text-mist hover:text-foam">
+        <Flag size={12} /> {c.report}
+      </button>
+    );
+  }
+  return (
+    <div className="mt-4 space-y-2">
+      <textarea
+        value={text} onChange={(e) => setText(e.target.value)} maxLength={1000} rows={2}
+        placeholder={c.reportPlaceholder}
+        className="w-full rounded-xl border border-white/10 bg-navy2 px-3 py-2 text-sm text-white placeholder:text-mist/70"
+      />
+      <div className="flex items-center gap-3">
+        <button type="button" onClick={() => void send()} disabled={state === "sending" || text.trim().length < 3}
+          className="rounded-lg bg-white/10 px-3 py-1.5 text-xs font-semibold text-foam disabled:opacity-40">
+          {c.reportSend}
+        </button>
+        <button type="button" onClick={() => setOpen(false)} className="text-xs text-mist">✕</button>
+        {state === "error" && <span className="text-xs text-coral">{c.reportFailed}</span>}
+        {state === "rate" && <span className="text-xs text-coral">{c.reportRate}</span>}
+      </div>
+    </div>
+  );
+}
+
 // ---------- the lesson ----------
 
 type Picked = { tok: string; w?: WordView } | null;
@@ -787,6 +838,8 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
               </>
             )}
           </div>
+
+          <ReportMistake slug={lesson.slug} step={sid} locale={locale} c={c} />
 
           {/* step navigation */}
           <div className="mt-6 flex items-center justify-between gap-3">

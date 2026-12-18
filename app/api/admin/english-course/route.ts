@@ -88,9 +88,14 @@ export async function GET(req: Request) {
       .select("lesson_id, lang, signed_in, source, started_at, finished_at, score, total, more_click_at")
       .gte("started_at", new Date(month).toISOString())
       .order("started_at").order("id").range(f, t));
+  // "Report a mistake" from the lessons, open first.
+  const { data: reports } = await db.from("course_reports")
+    .select("id, lesson_slug, step, lang, message, status, created_at")
+    .order("created_at", { ascending: false }).limit(100);
   return NextResponse.json({
     ok: true,
     lessons,
+    reports: (reports ?? []).sort((a, b) => Number(a.status !== "open") - Number(b.status !== "open")),
     hasKey: !!elevenKey(),
     week: summarise(runs, Date.now() - 7 * 86400_000),
     month: summarise(runs, month),
@@ -111,6 +116,11 @@ export async function POST(req: Request) {
     }
   }
   if (!b || typeof b.id !== "string" || !UUID_RE.test(b.id)) return NextResponse.json({ ok: false, error: "Bad request" }, { status: 400 });
+  if (b.action === "report") {
+    if (b.status !== "open" && b.status !== "closed") return NextResponse.json({ ok: false, error: "Bad status" }, { status: 400 });
+    await db.from("course_reports").update({ status: b.status }).eq("id", b.id);
+    return NextResponse.json({ ok: true });
+  }
   const { data: row } = await db.from("course_lessons").select("slug").eq("id", b.id).maybeSingle();
   if (!row) return NextResponse.json({ ok: false, error: "Not found" }, { status: 404 });
 
