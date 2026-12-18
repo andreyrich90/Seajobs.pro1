@@ -1,0 +1,2210 @@
+{
+ "slug": "galley-menu-diets",
+ "module": 31,
+ "position": 1,
+ "free": false,
+ "track": "galley",
+ "audience": "all",
+ "title": {
+  "en": "Menu for a mixed crew: diets, religion and allergies",
+  "ru": "Меню для смешанного экипажа: диеты, вера и аллергии",
+  "ua": "Меню для змішаного екіпажу: дієти, віра й алергії",
+  "pl": "Jadłospis dla mieszanej załogi: diety, religia i alergie",
+  "ro": "Meniul pentru un echipaj mixt: regimuri, religie și alergii"
+ },
+ "summary": {
+  "en": "The Master and the Chief Cook plan a week's menu for a crew from four countries, then a new AB with a peanut allergy joins: halal and vegetarian food, allergens and labels, the food budget and taking a complaint.",
+  "ru": "Master и Chief Cook планируют меню на неделю для экипажа из четырёх стран, а потом приходит новый AB с аллергией на арахис: халяль и вегетарианская еда, аллергены и этикетки, бюджет на питание и как принять жалобу.",
+  "ua": "Master і Chief Cook планують меню на тиждень для екіпажу з чотирьох країн, а потім приходить новий AB з алергією на арахіс: халяль і вегетаріанська їжа, алергени й етикетки, бюджет на харчування і як прийняти скаргу.",
+  "pl": "Master i Chief Cook planują tygodniowy jadłospis dla załogi z czterech krajów, a potem przychodzi nowy AB z alergią na orzeszki ziemne: jedzenie halal i wegetariańskie, alergeny i etykiety, budżet na jedzenie i przyjmowanie skargi.",
+  "ro": "Master-ul și Chief Cook planifică meniul săptămânii pentru un echipaj din patru țări, apoi vine un AB nou cu alergie la arahide: mâncare halal și vegetariană, alergeni și etichete, bugetul de hrană și cum primești o plângere."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for menus and diets: halal, vegetarian, vegan, allergic, peanut, gluten, dairy, leftovers, side dish, budget…",
+    "know what the MLC asks of food, how to plan a week for a mixed crew, the common religious and personal diets, and how to keep a person with an allergy safe",
+    "follow a menu meeting with the Master and an allergy talk in the galley by ear",
+    "ask about food and diets politely, and talk about routines with always, usually and every Friday"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз о меню и диетах: halal, vegetarian, vegan, allergic, peanut, gluten, dairy, leftovers, side dish, budget…",
+    "узнаете, что MLC требует от питания, как планировать неделю для смешанного экипажа, распространённые религиозные и личные диеты и как обезопасить человека с аллергией",
+    "поймёте на слух планирование меню с Master и разговор об аллергии на камбузе",
+    "научитесь вежливо спрашивать о еде и диетах и говорить о распорядке с always, usually и every Friday"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз про меню та дієти: halal, vegetarian, vegan, allergic, peanut, gluten, dairy, leftovers, side dish, budget…",
+    "дізнаєтеся, чого MLC вимагає від харчування, як планувати тиждень для змішаного екіпажу, поширені релігійні й особисті дієти і як убезпечити людину з алергією",
+    "зрозумієте на слух планування меню з Master і розмову про алергію на камбузі",
+    "навчитеся чемно питати про їжу й дієти та говорити про розпорядок з always, usually і every Friday"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów o jadłospisach i dietach: halal, vegetarian, vegan, allergic, peanut, gluten, dairy, leftovers, side dish, budget…",
+    "dowiesz się, czego MLC wymaga od wyżywienia, jak planować tydzień dla mieszanej załogi, jakie są częste diety religijne i osobiste i jak chronić osobę z alergią",
+    "zrozumiesz ze słuchu planowanie jadłospisu z Masterem i rozmowę o alergii w kuchni",
+    "nauczysz się grzecznie pytać o jedzenie i diety oraz mówić o rutynach z always, usually i every Friday"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii despre meniuri și regimuri: halal, vegetarian, vegan, allergic, peanut, gluten, dairy, leftovers, side dish, budget…",
+    "aflați ce cere MLC de la hrană, cum planificați o săptămână pentru un echipaj mixt, regimurile religioase și personale obișnuite și cum protejați o persoană cu alergie",
+    "înțelegeți după ureche planificarea meniului cu Master-ul și o discuție despre alergie în bucătărie",
+    "întrebați politicos despre mâncare și regimuri și vorbiți despre obiceiuri cu always, usually și every Friday"
+   ]
+  },
+  "words": [
+   {
+    "w": "menu",
+    "ipa": "/ˈmenjuː/",
+    "cyr": "мэ́нью:",
+    "tr": {
+     "en": "the list of dishes for a meal or a week",
+     "ru": "меню",
+     "ua": "меню",
+     "pl": "jadłospis (menu)",
+     "ro": "meniu"
+    },
+    "ex": "The menu for next week is on the board.",
+    "exTr": {
+     "ru": "Меню на следующую неделю — на доске.",
+     "ua": "Меню на наступний тиждень — на дошці.",
+     "pl": "Jadłospis na przyszły tydzień jest na tablicy.",
+     "ro": "Meniul pentru săptămâna viitoare e pe panou."
+    },
+    "forms": [
+     "menu",
+     "menus"
+    ]
+   },
+   {
+    "w": "recipe",
+    "ipa": "/ˈresəpi/",
+    "cyr": "рэ́сэпи",
+    "tr": {
+     "en": "the instructions for making a dish",
+     "ru": "рецепт",
+     "ua": "рецепт",
+     "pl": "przepis",
+     "ro": "rețetă"
+    },
+    "ex": "This is my mother's recipe for borscht.",
+    "exTr": {
+     "ru": "Это мамин рецепт борща.",
+     "ua": "Це мамин рецепт борщу.",
+     "pl": "To przepis mojej mamy na barszcz.",
+     "ro": "Asta e rețeta mamei mele de borș."
+    },
+    "forms": [
+     "recipe",
+     "recipes"
+    ]
+   },
+   {
+    "w": "ingredient",
+    "ipa": "/ɪnˈɡriːdiənt/",
+    "cyr": "инг ри́:диэнт",
+    "tr": {
+     "en": "one of the foods a dish is made from",
+     "ru": "ингредиент, продукт в составе",
+     "ua": "інгредієнт, продукт у складі",
+     "pl": "składnik",
+     "ro": "ingredient"
+    },
+    "ex": "Read the ingredients on the label.",
+    "exTr": {
+     "ru": "Прочитайте состав на этикетке.",
+     "ua": "Прочитайте склад на етикетці.",
+     "pl": "Przeczytaj składniki na etykiecie.",
+     "ro": "Citește ingredientele de pe etichetă."
+    },
+    "forms": [
+     "ingredient",
+     "ingredients"
+    ]
+   },
+   {
+    "w": "portion",
+    "ipa": "/ˈpɔːʃn/",
+    "cyr": "по́:шн",
+    "tr": {
+     "en": "the amount of food for one person",
+     "ru": "порция",
+     "ua": "порція",
+     "pl": "porcja",
+     "ro": "porție"
+    },
+    "ex": "Make the portions a little bigger for the deck crew.",
+    "exTr": {
+     "ru": "Сделайте порции для палубной команды чуть больше.",
+     "ua": "Зробіть порції для палубної команди трохи більшими.",
+     "pl": "Zrób trochę większe porcje dla załogi pokładowej.",
+     "ro": "Fă porțiile puțin mai mari pentru echipajul de punte."
+    },
+    "forms": [
+     "portion",
+     "portions"
+    ]
+   },
+   {
+    "w": "diet",
+    "ipa": "/ˈdaɪət/",
+    "cyr": "да́йэт",
+    "tr": {
+     "en": "the food a person usually eats, or must eat for health or belief",
+     "ru": "рацион, диета",
+     "ua": "раціон, дієта",
+     "pl": "dieta",
+     "ro": "dietă, regim alimentar"
+    },
+    "ex": "Please tell the cook about any special diet.",
+    "exTr": {
+     "ru": "Пожалуйста, сообщите повару об особой диете.",
+     "ua": "Будь ласка, повідомте кухаря про особливу дієту.",
+     "pl": "Proszę powiedzieć kucharzowi o specjalnej diecie.",
+     "ro": "Vă rog să-i spuneți bucătarului despre orice regim special."
+    },
+    "forms": [
+     "diet",
+     "diets",
+     "dietary"
+    ]
+   },
+   {
+    "w": "vegetarian",
+    "ipa": "/ˌvedʒəˈteəriən/",
+    "cyr": "вэджэтэ́эриэн",
+    "tr": {
+     "en": "a person who eats no meat or fish; food without them",
+     "ru": "вегетарианец; вегетарианский",
+     "ua": "вегетаріанець; вегетаріанський",
+     "pl": "wegetarianin; wegetariański",
+     "ro": "vegetarian"
+    },
+    "ex": "The Third Engineer is vegetarian.",
+    "exTr": {
+     "ru": "Третий механик — вегетарианец.",
+     "ua": "Третій механік — вегетаріанець.",
+     "pl": "Trzeci mechanik jest wegetarianinem.",
+     "ro": "Ofițerul mecanic trei e vegetarian."
+    },
+    "forms": [
+     "vegetarian",
+     "vegetarians"
+    ]
+   },
+   {
+    "w": "vegan",
+    "ipa": "/ˈviːɡən/",
+    "cyr": "ви́:гэн",
+    "tr": {
+     "en": "eating no food from animals at all: no meat, fish, eggs, milk or honey",
+     "ru": "веган; веганский",
+     "ua": "веган; веганський",
+     "pl": "weganin; wegański",
+     "ro": "vegan"
+    },
+    "ex": "A vegan does not eat eggs or cheese.",
+    "exTr": {
+     "ru": "Веган не ест ни яиц, ни сыра.",
+     "ua": "Веган не їсть ні яєць, ні сиру.",
+     "pl": "Weganin nie je jajek ani sera.",
+     "ro": "Un vegan nu mănâncă ouă sau brânză."
+    },
+    "forms": [
+     "vegan",
+     "vegans"
+    ]
+   },
+   {
+    "w": "halal",
+    "ipa": "/həˈlɑːl/",
+    "cyr": "хэла́:л",
+    "tr": {
+     "en": "allowed by Islamic law; halal meat comes from animals killed in the Islamic way",
+     "ru": "халяль",
+     "ua": "халяль",
+     "pl": "halal",
+     "ro": "halal"
+    },
+    "ex": "Keep the halal meat in a separate box.",
+    "exTr": {
+     "ru": "Храните халяльное мясо в отдельном ящике.",
+     "ua": "Зберігайте халяльне м'ясо в окремому ящику.",
+     "pl": "Trzymaj mięso halal w osobnym pojemniku.",
+     "ro": "Ține carnea halal într-o cutie separată."
+    },
+    "forms": [
+     "halal"
+    ]
+   },
+   {
+    "w": "pork",
+    "ipa": "/pɔːk/",
+    "cyr": "по:к",
+    "tr": {
+     "en": "meat from a pig",
+     "ru": "свинина",
+     "ua": "свинина",
+     "pl": "wieprzowina",
+     "ro": "carne de porc"
+    },
+    "ex": "This soup has no pork in it.",
+    "exTr": {
+     "ru": "В этом супе нет свинины.",
+     "ua": "У цьому супі немає свинини.",
+     "pl": "W tej zupie nie ma wieprzowiny.",
+     "ro": "Supa aceasta nu are carne de porc."
+    },
+    "forms": [
+     "pork",
+     "bacon",
+     "ham",
+     "lard"
+    ]
+   },
+   {
+    "w": "allergy",
+    "ipa": "/ˈælədʒi/",
+    "cyr": "э́лэджи",
+    "tr": {
+     "en": "when the body reacts badly, sometimes dangerously, to a food or other thing",
+     "ru": "аллергия",
+     "ua": "алергія",
+     "pl": "alergia",
+     "ro": "alergie"
+    },
+    "ex": "A food allergy can be a medical emergency.",
+    "exTr": {
+     "ru": "Пищевая аллергия может стать неотложным медицинским случаем.",
+     "ua": "Харчова алергія може стати невідкладним медичним випадком.",
+     "pl": "Alergia pokarmowa może być nagłym przypadkiem medycznym.",
+     "ro": "O alergie alimentară poate fi o urgență medicală."
+    },
+    "forms": [
+     "allergy",
+     "allergies"
+    ]
+   },
+   {
+    "w": "allergic",
+    "ipa": "/əˈlɜːdʒɪk/",
+    "cyr": "элё́:джик",
+    "tr": {
+     "en": "having an allergy: allergic to something",
+     "ru": "аллергичный; с аллергией на…",
+     "ua": "алергічний; з алергією на…",
+     "pl": "uczulony (na coś)",
+     "ro": "alergic (la ceva)"
+    },
+    "ex": "I'm allergic to peanuts.",
+    "exTr": {
+     "ru": "У меня аллергия на арахис.",
+     "ua": "У мене алергія на арахіс.",
+     "pl": "Mam alergię na orzeszki ziemne.",
+     "ro": "Sunt alergic la arahide."
+    },
+    "forms": [
+     "allergic"
+    ]
+   },
+   {
+    "w": "peanut",
+    "ipa": "/ˈpiːnʌt/",
+    "cyr": "пи́:нат",
+    "tr": {
+     "en": "a small nut that grows in the ground (groundnut)",
+     "ru": "арахис",
+     "ua": "арахіс",
+     "pl": "orzeszek ziemny",
+     "ro": "arahidă"
+    },
+    "ex": "The sauce is made with peanuts.",
+    "exTr": {
+     "ru": "Соус сделан с арахисом.",
+     "ua": "Соус зроблено з арахісом.",
+     "pl": "Sos jest zrobiony z orzeszków ziemnych.",
+     "ro": "Sosul e făcut cu arahide."
+    },
+    "forms": [
+     "peanut",
+     "peanuts",
+     "groundnut"
+    ]
+   },
+   {
+    "w": "nut",
+    "ipa": "/nʌt/",
+    "cyr": "нат",
+    "tr": {
+     "en": "a hard fruit such as an almond, walnut or cashew",
+     "ru": "орех",
+     "ua": "горіх",
+     "pl": "orzech",
+     "ro": "nucă (alună, migdală)"
+    },
+    "ex": "The cake has almonds and other nuts.",
+    "exTr": {
+     "ru": "В торте миндаль и другие орехи.",
+     "ua": "У торті мигдаль та інші горіхи.",
+     "pl": "W cieście są migdały i inne orzechy.",
+     "ro": "Prăjitura are migdale și alte nuci."
+    },
+    "forms": [
+     "nut",
+     "nuts"
+    ]
+   },
+   {
+    "w": "gluten",
+    "ipa": "/ˈɡluːtn/",
+    "cyr": "глю:тн",
+    "tr": {
+     "en": "a protein in wheat, barley and rye; some people cannot eat it",
+     "ru": "глютен",
+     "ua": "глютен",
+     "pl": "gluten",
+     "ro": "gluten"
+    },
+    "ex": "Bread and pasta contain gluten.",
+    "exTr": {
+     "ru": "В хлебе и макаронах есть глютен.",
+     "ua": "У хлібі й макаронах є глютен.",
+     "pl": "Chleb i makaron zawierają gluten.",
+     "ro": "Pâinea și pastele conțin gluten."
+    },
+    "forms": [
+     "gluten",
+     "gluten-free"
+    ]
+   },
+   {
+    "w": "dairy",
+    "ipa": "/ˈdeəri/",
+    "cyr": "дэ́эри",
+    "tr": {
+     "en": "milk and food made from milk: cheese, butter, yoghurt",
+     "ru": "молочные продукты",
+     "ua": "молочні продукти",
+     "pl": "nabiał",
+     "ro": "lactate"
+    },
+    "ex": "He eats eggs and dairy, but no meat.",
+    "exTr": {
+     "ru": "Он ест яйца и молочное, но не мясо.",
+     "ua": "Він їсть яйця й молочне, але не м'ясо.",
+     "pl": "Je jajka i nabiał, ale nie mięso.",
+     "ro": "Mănâncă ouă și lactate, dar nu carne."
+    },
+    "forms": [
+     "dairy"
+    ]
+   },
+   {
+    "w": "shellfish",
+    "ipa": "/ˈʃelfɪʃ/",
+    "cyr": "шэ́лфиш",
+    "tr": {
+     "en": "sea animals with a shell: shrimps, crabs, mussels",
+     "ru": "моллюски и ракообразные (морепродукты)",
+     "ua": "молюски й ракоподібні (морепродукти)",
+     "pl": "skorupiaki i mięczaki (owoce morza)",
+     "ro": "fructe de mare (crustacee, scoici)"
+    },
+    "ex": "Shellfish is a common allergy.",
+    "exTr": {
+     "ru": "Морепродукты — частая причина аллергии.",
+     "ua": "Морепродукти — часта причина алергії.",
+     "pl": "Owoce morza to częsta przyczyna alergii.",
+     "ro": "Fructele de mare sunt o alergie frecventă."
+    },
+    "forms": [
+     "shellfish",
+     "prawns",
+     "shrimps"
+    ]
+   },
+   {
+    "w": "spicy",
+    "ipa": "/ˈspaɪsi/",
+    "cyr": "спа́йси",
+    "tr": {
+     "en": "hot in the mouth because of chilli or strong spices",
+     "ru": "острый (о еде)",
+     "ua": "гострий (про їжу)",
+     "pl": "ostry (pikantny)",
+     "ro": "picant, iute"
+    },
+    "ex": "The curry is a bit too spicy for me.",
+    "exTr": {
+     "ru": "Карри для меня немного островатое.",
+     "ua": "Карі для мене трохи загостре.",
+     "pl": "Curry jest dla mnie trochę za ostre.",
+     "ro": "Curry-ul e puțin prea iute pentru mine."
+    },
+    "forms": [
+     "spicy",
+     "hot",
+     "chilli"
+    ]
+   },
+   {
+    "w": "bland",
+    "ipa": "/blænd/",
+    "cyr": "блэнд",
+    "tr": {
+     "en": "with very little taste",
+     "ru": "пресный, безвкусный",
+     "ua": "прісний, несмачний",
+     "pl": "mdły, bez smaku",
+     "ro": "fad, fără gust"
+    },
+    "ex": "Some crew say the soup is bland — add more herbs.",
+    "exTr": {
+     "ru": "Кто-то говорит, что суп пресный, — добавьте зелени.",
+     "ua": "Дехто каже, що суп прісний, — додайте зелені.",
+     "pl": "Niektórzy mówią, że zupa jest mdła — dodaj więcej ziół.",
+     "ro": "Unii spun că supa e fadă — mai pune ierburi."
+    },
+    "forms": [
+     "bland"
+    ]
+   },
+   {
+    "w": "leftovers",
+    "ipa": "/ˈleftəʊvəz/",
+    "cyr": "лэ́фтоувэз",
+    "tr": {
+     "en": "cooked food that was not eaten",
+     "ru": "остатки еды",
+     "ua": "залишки їжі",
+     "pl": "resztki jedzenia",
+     "ro": "resturi de mâncare"
+    },
+    "ex": "Cool the leftovers quickly and label them.",
+    "exTr": {
+     "ru": "Быстро охладите остатки и подпишите их.",
+     "ua": "Швидко охолодіть залишки й підпишіть їх.",
+     "pl": "Szybko schłodź resztki i oznacz je.",
+     "ro": "Răcește repede resturile și etichetează-le."
+    },
+    "forms": [
+     "leftovers",
+     "leftover"
+    ]
+   },
+   {
+    "w": "dessert",
+    "ipa": "/dɪˈzɜːt/",
+    "cyr": "дизё́:т",
+    "tr": {
+     "en": "the sweet dish at the end of a meal",
+     "ru": "десерт",
+     "ua": "десерт",
+     "pl": "deser",
+     "ro": "desert"
+    },
+    "ex": "What is for dessert tonight?",
+    "exTr": {
+     "ru": "Что сегодня на десерт?",
+     "ua": "Що сьогодні на десерт?",
+     "pl": "Co jest dziś na deser?",
+     "ro": "Ce e de desert diseară?"
+    },
+    "forms": [
+     "dessert",
+     "desserts"
+    ]
+   },
+   {
+    "w": "side dish",
+    "ipa": "/ˈsaɪd dɪʃ/",
+    "cyr": "сайд диш",
+    "tr": {
+     "en": "rice, potatoes or vegetables served with the main dish",
+     "ru": "гарнир",
+     "ua": "гарнір",
+     "pl": "dodatek (do dania)",
+     "ro": "garnitură"
+    },
+    "ex": "Rice is the side dish at every meal.",
+    "exTr": {
+     "ru": "Рис — гарнир к каждой еде.",
+     "ua": "Рис — гарнір до кожного прийому їжі.",
+     "pl": "Ryż jest dodatkiem do każdego posiłku.",
+     "ro": "Orezul e garnitura la fiecare masă."
+    },
+    "forms": [
+     "side dish",
+     "side dishes",
+     "main dish"
+    ]
+   },
+   {
+    "w": "fasting",
+    "ipa": "/ˈfɑːstɪŋ/",
+    "cyr": "фа́:стин",
+    "tr": {
+     "en": "not eating for a time, for example in Ramadan from dawn to sunset",
+     "ru": "пост (воздержание от еды)",
+     "ua": "піст (утримання від їжі)",
+     "pl": "post",
+     "ro": "post"
+    },
+    "ex": "During Ramadan, the Muslim crew are fasting.",
+    "exTr": {
+     "ru": "Во время Рамадана члены экипажа-мусульмане постятся.",
+     "ua": "Під час Рамадану члени екіпажу-мусульмани постять.",
+     "pl": "W czasie ramadanu muzułmańscy członkowie załogi poszczą.",
+     "ro": "În timpul Ramadanului, membrii musulmani ai echipajului țin post."
+    },
+    "forms": [
+     "fasting",
+     "fast",
+     "fasts"
+    ]
+   },
+   {
+    "w": "budget",
+    "ipa": "/ˈbʌdʒɪt/",
+    "cyr": "ба́джит",
+    "tr": {
+     "en": "the money you may spend; on ships often a sum per person per day",
+     "ru": "бюджет",
+     "ua": "бюджет",
+     "pl": "budżet",
+     "ro": "buget"
+    },
+    "ex": "The food budget is twelve dollars per person per day.",
+    "exTr": {
+     "ru": "Бюджет на питание — двенадцать долларов на человека в день.",
+     "ua": "Бюджет на харчування — дванадцять доларів на людину на день.",
+     "pl": "Budżet na jedzenie to dwanaście dolarów na osobę dziennie.",
+     "ro": "Bugetul de hrană e de doisprezece dolari pe persoană pe zi."
+    },
+    "forms": [
+     "budget",
+     "budgets",
+     "victualling"
+    ]
+   },
+   {
+    "w": "feedback",
+    "ipa": "/ˈfiːdbæk/",
+    "cyr": "фи́:дбэк",
+    "tr": {
+     "en": "what people tell you about your work, good or bad",
+     "ru": "отзыв, обратная связь",
+     "ua": "відгук, зворотний зв'язок",
+     "pl": "opinia, informacja zwrotna",
+     "ro": "părere, feedback"
+    },
+    "ex": "Ask the crew for feedback on the new menu.",
+    "exTr": {
+     "ru": "Спросите у экипажа отзыв о новом меню.",
+     "ua": "Запитайте в екіпажу відгук про нове меню.",
+     "pl": "Zapytaj załogę o opinię o nowym jadłospisie.",
+     "ro": "Cere-le membrilor echipajului părerea despre noul meniu."
+    },
+    "forms": [
+     "feedback"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Let's plan the menu for next week.",
+    "tr": {
+     "ru": "Давайте спланируем меню на следующую неделю.",
+     "ua": "Давайте сплануємо меню на наступний тиждень.",
+     "pl": "Zaplanujmy jadłospis na przyszły tydzień.",
+     "ro": "Hai să planificăm meniul pentru săptămâna viitoare."
+    }
+   },
+   {
+    "en": "Do you have any special diet?",
+    "tr": {
+     "ru": "У вас есть особая диета?",
+     "ua": "У вас є особлива дієта?",
+     "pl": "Czy ma pan specjalną dietę?",
+     "ro": "Aveți vreun regim special?"
+    },
+    "note": {
+     "en": "Ask every new crew member on the first day — do not guess from where they come from.",
+     "ru": "Спрашивайте каждого нового члена экипажа в первый день — не угадывайте по тому, откуда он.",
+     "ua": "Питайте кожного нового члена екіпажу першого дня — не вгадуйте за тим, звідки він.",
+     "pl": "Pytaj każdego nowego członka załogi pierwszego dnia — nie zgaduj po tym, skąd pochodzi.",
+     "ro": "Întreabă fiecare membru nou al echipajului din prima zi — nu ghici după țara de unde vine."
+    }
+   },
+   {
+    "en": "Are you allergic to anything?",
+    "tr": {
+     "ru": "У вас есть на что-нибудь аллергия?",
+     "ua": "У вас є на щось алергія?",
+     "pl": "Czy jest pan na coś uczulony?",
+     "ro": "Sunteți alergic la ceva?"
+    }
+   },
+   {
+    "en": "Is there any pork in this?",
+    "tr": {
+     "ru": "Здесь есть свинина?",
+     "ua": "Тут є свинина?",
+     "pl": "Czy jest w tym wieprzowina?",
+     "ro": "Are carne de porc?"
+    }
+   },
+   {
+    "en": "This dish has no meat or fish.",
+    "tr": {
+     "ru": "В этом блюде нет ни мяса, ни рыбы.",
+     "ua": "У цій страві немає ні м'яса, ні риби.",
+     "pl": "To danie nie ma mięsa ani ryby.",
+     "ro": "Felul acesta nu are carne sau pește."
+    }
+   },
+   {
+    "en": "I'll cook yours separately, with a clean board and a clean pan.",
+    "tr": {
+     "ru": "Я приготовлю ваше отдельно, на чистой доске и в чистой сковороде.",
+     "ua": "Я приготую ваше окремо, на чистій дошці й у чистій пательні.",
+     "pl": "Przygotuję pana porcję osobno, na czystej desce i czystej patelni.",
+     "ro": "Îl gătesc pe al dumneavoastră separat, pe un tocător curat și într-o tigaie curată."
+    }
+   },
+   {
+    "en": "The label says \"may contain peanuts\".",
+    "tr": {
+     "ru": "На этикетке написано «может содержать арахис».",
+     "ua": "На етикетці написано «може містити арахіс».",
+     "pl": "Na etykiecie jest napisane „może zawierać orzeszki ziemne”.",
+     "ro": "Pe etichetă scrie „poate conține arahide”."
+    },
+    "note": {
+     "en": "For a person with that allergy, \"may contain\" means \"no\".",
+     "ru": "Для человека с такой аллергией «может содержать» означает «нельзя».",
+     "ua": "Для людини з такою алергією «може містити» означає «не можна».",
+     "pl": "Dla osoby z tą alergią „może zawierać” znaczy „nie”.",
+     "ro": "Pentru cineva cu această alergie, „poate conține” înseamnă „nu”."
+    }
+   },
+   {
+    "en": "Fish on Fridays and a barbecue on Sunday.",
+    "tr": {
+     "ru": "Рыба по пятницам и барбекю в воскресенье.",
+     "ua": "Риба по п'ятницях і барбекю в неділю.",
+     "pl": "Ryba w piątki i grill w niedzielę.",
+     "ro": "Pește vinerea și grătar duminica."
+    }
+   },
+   {
+    "en": "Could I have a little less chilli next time?",
+    "tr": {
+     "ru": "Можно в следующий раз чуть меньше перца чили?",
+     "ua": "Можна наступного разу трохи менше перцю чилі?",
+     "pl": "Czy następnym razem mógłbym dostać trochę mniej chili?",
+     "ro": "Aș putea avea puțin mai puțin chili data viitoare?"
+    }
+   },
+   {
+    "en": "I'll tell the cook.",
+    "tr": {
+     "ru": "Я передам повару.",
+     "ua": "Я передам кухарю.",
+     "pl": "Przekażę kucharzowi.",
+     "ro": "Îi spun bucătarului."
+    },
+    "note": {
+     "en": "What a messman says to a request or a complaint — and then really tells the cook.",
+     "ru": "Так мессмен отвечает на просьбу или жалобу — и правда передаёт повару.",
+     "ua": "Так месмен відповідає на прохання чи скаргу — і справді передає кухарю.",
+     "pl": "Tak messman odpowiada na prośbę lub skargę — i naprawdę przekazuje kucharzowi.",
+     "ro": "Așa răspunde messman-ul la o cerere sau o plângere — și chiar îi spune bucătarului."
+    }
+   },
+   {
+    "en": "The menu is on the board in the mess room.",
+    "tr": {
+     "ru": "Меню на доске в столовой.",
+     "ua": "Меню на дошці в їдальні.",
+     "pl": "Jadłospis jest na tablicy w mesie.",
+     "ro": "Meniul e pe panoul din sala de mese."
+    }
+   },
+   {
+    "en": "We have twelve dollars per person per day.",
+    "tr": {
+     "ru": "У нас двенадцать долларов на человека в день.",
+     "ua": "У нас дванадцять доларів на людину на день.",
+     "pl": "Mamy dwanaście dolarów na osobę dziennie.",
+     "ro": "Avem doisprezece dolari pe persoană pe zi."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Feeding a mixed crew: diets, beliefs and allergies",
+    "ru": "Как кормить смешанный экипаж: диеты, вера и аллергии",
+    "ua": "Як годувати змішаний екіпаж: дієти, віра й алергії",
+    "pl": "Jak żywić mieszaną załogę: diety, wiara i alergie",
+    "ro": "Hrănirea unui echipaj mixt: regimuri, credințe și alergii"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "What the MLC asks",
+      "ru": "Чего требует MLC",
+      "ua": "Чого вимагає MLC",
+      "pl": "Czego wymaga MLC",
+      "ro": "Ce cere MLC"
+     },
+     "body": {
+      "en": "**MLC 2006, Regulation 3.2** is about food and catering:\n\n• Food and drinking water on board are **free of charge** for seafarers.\n• Food must be of the right **quantity, nutritional value, quality and variety**, taking into account the number of seafarers and their **religious requirements and cultural practices** as they relate to food (Standard A3.2).\n• The ship's cook must be **trained and qualified**, and at least **18 years old**. Ships with a prescribed manning of fewer than ten may not need a fully qualified cook, but whoever cooks must be trained.\n• The Master, or someone for him, makes **frequent documented inspections** of the stores, the galley and the food.\n\nSo a menu that ignores a crew member's religion is not only unkind — it is not what the convention asks.",
+      "ru": "**MLC 2006, Правило 3.2** — о питании и камбузе:\n\n• Еда и питьевая вода на борту для моряков **бесплатны**.\n• Питание должно быть надлежащего **количества, питательной ценности, качества и разнообразия** с учётом числа моряков и их **религиозных требований и культурных обычаев** в питании (Стандарт A3.2).\n• Судовой повар должен быть **обучен и квалифицирован** и не моложе **18 лет**. На судах с предписанной численностью меньше десяти полностью квалифицированный повар может не требоваться, но тот, кто готовит, должен быть обучен.\n• Master или его представитель проводит **частые проверки с записью** кладовых, камбуза и еды.\n\nТак что меню, которое не учитывает веру члена экипажа, не только невежливо — оно не соответствует конвенции.",
+      "ua": "**MLC 2006, Правило 3.2** — про харчування й камбуз:\n\n• Їжа й питна вода на борту для моряків **безкоштовні**.\n• Харчування має бути належної **кількості, поживної цінності, якості й різноманітності** з урахуванням кількості моряків та їхніх **релігійних вимог і культурних звичаїв** у харчуванні (Стандарт A3.2).\n• Судновий кухар має бути **навченим і кваліфікованим** і не молодшим за **18 років**. На суднах із приписаною чисельністю менше десяти повністю кваліфікований кухар може не вимагатися, але той, хто готує, має бути навчений.\n• Master або його представник проводить **часті перевірки із записом** комор, камбуза та їжі.\n\nТож меню, яке не враховує віри члена екіпажу, не лише нечемне — воно не відповідає конвенції.",
+      "pl": "**MLC 2006, Prawidło 3.2** dotyczy wyżywienia i kuchni:\n\n• Jedzenie i woda pitna na statku są dla marynarzy **bezpłatne**.\n• Wyżywienie musi mieć odpowiednią **ilość, wartość odżywczą, jakość i różnorodność**, z uwzględnieniem liczby marynarzy oraz ich **wymogów religijnych i zwyczajów kulturowych** dotyczących jedzenia (Norma A3.2).\n• Kucharz okrętowy musi być **przeszkolony i wykwalifikowany** i mieć co najmniej **18 lat**. Na statkach z obsadą mniejszą niż dziesięć osób w pełni wykwalifikowany kucharz może nie być wymagany, ale ten, kto gotuje, musi być przeszkolony.\n• Master lub osoba przez niego wyznaczona przeprowadza **częste, udokumentowane kontrole** magazynów, kuchni i jedzenia.\n\nJadłospis, który pomija wiarę członka załogi, jest więc nie tylko nieuprzejmy — jest niezgodny z konwencją.",
+      "ro": "**MLC 2006, Regula 3.2** e despre hrană și bucătărie:\n\n• Hrana și apa potabilă la bord sunt **gratuite** pentru navigatori.\n• Hrana trebuie să fie de **cantitate, valoare nutritivă, calitate și varietate** potrivite, ținând seama de numărul navigatorilor și de **cerințele lor religioase și practicile culturale** legate de hrană (Standardul A3.2).\n• Bucătarul navei trebuie să fie **instruit și calificat** și să aibă cel puțin **18 ani**. Pe navele cu un echipaj minim prescris sub zece persoane poate să nu fie nevoie de un bucătar complet calificat, dar cine gătește trebuie să fie instruit.\n• Master-ul, sau cineva desemnat de el, face **inspecții frecvente, consemnate** ale magaziilor, bucătăriei și hranei.\n\nAșadar un meniu care ignoră religia unui membru al echipajului nu e doar nepoliticos — nu e ce cere convenția."
+     }
+    },
+    {
+     "h": {
+      "en": "Planning a menu for a mixed crew",
+      "ru": "Меню для смешанного экипажа",
+      "ua": "Меню для змішаного екіпажу",
+      "pl": "Jadłospis dla mieszanej załogi",
+      "ro": "Meniul pentru un echipaj mixt"
+     },
+     "body": {
+      "en": "• Plan the **whole week**, not one meal at a time: it is easier to balance and to order stores.\n• Give a **choice** at main meals: two main dishes, one of them without pork; a vegetarian dish when someone needs it.\n• Keep the **side dishes** people expect: rice at every meal for many Asian crews, bread and potatoes for many Europeans.\n• Fruit and vegetables every day; fresh while they last, then frozen or tinned.\n• Put the menu on the board in the **mess room** and mark what is in each dish — pork, nuts, shellfish.\n• Ask for **feedback** and change what does not work. A good menu is one of the best things for morale on a long contract.",
+      "ru": "• Планируйте **всю неделю**, а не каждый приём пищи отдельно: так проще сбалансировать и заказать продукты.\n• Давайте **выбор** в основные приёмы пищи: два основных блюда, одно — без свинины; вегетарианское блюдо, если кому-то нужно.\n• Сохраняйте привычные **гарниры**: рис к каждой еде для многих азиатских экипажей, хлеб и картофель для многих европейцев.\n• Фрукты и овощи каждый день; свежие, пока есть, затем замороженные или консервированные.\n• Вывешивайте меню на доске в **столовой** и отмечайте, что в каждом блюде: свинина, орехи, морепродукты.\n• Просите **отзывы** и меняйте то, что не работает. Хорошее меню — одна из лучших вещей для настроения в долгом контракте.",
+      "ua": "• Плануйте **весь тиждень**, а не кожен прийом їжі окремо: так легше збалансувати й замовити продукти.\n• Давайте **вибір** в основні прийоми їжі: дві основні страви, одна — без свинини; вегетаріанську страву, якщо комусь треба.\n• Зберігайте звичні **гарніри**: рис до кожного прийому їжі для багатьох азійських екіпажів, хліб і картоплю для багатьох європейців.\n• Фрукти й овочі щодня; свіжі, поки є, потім заморожені чи консервовані.\n• Вивішуйте меню на дошці в **їдальні** й позначайте, що в кожній страві: свинина, горіхи, морепродукти.\n• Просіть **відгуки** й змінюйте те, що не працює. Добре меню — одна з найкращих речей для настрою в довгому контракті.",
+      "pl": "• Planuj **cały tydzień**, a nie każdy posiłek osobno: łatwiej zbilansować i zamówić prowiant.\n• Dawaj **wybór** przy głównych posiłkach: dwa dania główne, jedno bez wieprzowiny; danie wegetariańskie, gdy ktoś go potrzebuje.\n• Zachowaj oczekiwane **dodatki**: ryż do każdego posiłku dla wielu azjatyckich załóg, chleb i ziemniaki dla wielu Europejczyków.\n• Owoce i warzywa codziennie; świeże, póki są, potem mrożone lub z puszki.\n• Wywieś jadłospis na tablicy w **mesie** i zaznacz, co jest w każdym daniu — wieprzowina, orzechy, owoce morza.\n• Pytaj o **opinie** i zmieniaj to, co nie działa. Dobry jadłospis to jedna z najlepszych rzeczy dla nastroju na długim kontrakcie.",
+      "ro": "• Planifică **toată săptămâna**, nu fiecare masă separat: e mai ușor de echilibrat și de comandat provizii.\n• Oferă **variante** la mesele principale: două feluri principale, unul fără carne de porc; un fel vegetarian când cineva are nevoie.\n• Păstrează **garniturile** cu care oamenii sunt obișnuiți: orez la fiecare masă pentru multe echipaje asiatice, pâine și cartofi pentru mulți europeni.\n• Fructe și legume în fiecare zi; proaspete cât țin, apoi congelate sau conservate.\n• Pune meniul pe panoul din **sala de mese** și marchează ce conține fiecare fel — porc, nuci, fructe de mare.\n• Cere **păreri** și schimbă ce nu merge. Un meniu bun e unul dintre cele mai bune lucruri pentru moral într-un contract lung."
+     }
+    },
+    {
+     "h": {
+      "en": "Religion and personal diets",
+      "ru": "Вера и личные диеты",
+      "ua": "Віра й особисті дієти",
+      "pl": "Religia i diety osobiste",
+      "ro": "Religia și regimurile personale"
+     },
+     "body": {
+      "en": "• Many **Muslim** seafarers eat only **halal** meat and no **pork** — and that includes lard, bacon, ham and gelatine from pork. During **Ramadan** many fast from dawn to sunset: a meal before dawn and one after sunset helps.\n• Many **Hindu** seafarers do not eat beef, and some are **vegetarian**.\n• A **vegetarian** eats no meat or fish; many eat eggs and **dairy**. A **vegan** eats nothing from animals.\n• Some Christians, for example Orthodox crew, keep fasting days without meat.\n\nThese are only general patterns. **Ask each person** what they eat — never decide from a passport or a name. And never hide pork or lard in a dish that is served as pork-free.",
+      "ru": "• Многие моряки-**мусульмане** едят только **халяльное** мясо и не едят **свинину** — включая смалец, бекон, ветчину и свиной желатин. Во время **Рамадана** многие постятся от рассвета до заката: помогает еда до рассвета и после заката.\n• Многие моряки-**индуисты** не едят говядину, некоторые — **вегетарианцы**.\n• **Вегетарианец** не ест мясо и рыбу; многие едят яйца и **молочное**. **Веган** не ест ничего животного.\n• Некоторые христиане, например православные, соблюдают постные дни без мяса.\n\nЭто лишь общие закономерности. **Спросите каждого**, что он ест, — никогда не решайте по паспорту или имени. И никогда не прячьте свинину или смалец в блюде, которое подают как блюдо без свинины.",
+      "ua": "• Багато моряків-**мусульман** їдять лише **халяльне** м'ясо й не їдять **свинини** — зокрема смальцю, бекону, шинки й свинячого желатину. Під час **Рамадану** багато хто постить від світанку до заходу сонця: допомагає їжа до світанку й після заходу.\n• Багато моряків-**індуїстів** не їдять яловичини, деякі — **вегетаріанці**.\n• **Вегетаріанець** не їсть м'яса й риби; багато хто їсть яйця й **молочне**. **Веган** не їсть нічого тваринного.\n• Деякі християни, наприклад православні, дотримуються пісних днів без м'яса.\n\nЦе лише загальні закономірності. **Запитайте кожного**, що він їсть, — ніколи не вирішуйте за паспортом чи ім'ям. І ніколи не ховайте свинину чи смалець у страві, яку подають як страву без свинини.",
+      "pl": "• Wielu marynarzy **muzułmanów** je tylko mięso **halal** i nie je **wieprzowiny** — także smalcu, boczku, szynki i żelatyny wieprzowej. W czasie **ramadanu** wielu pości od świtu do zachodu słońca: pomaga posiłek przed świtem i po zachodzie.\n• Wielu marynarzy **hinduistów** nie je wołowiny, niektórzy są **wegetarianami**.\n• **Wegetarianin** nie je mięsa ani ryb; wielu je jajka i **nabiał**. **Weganin** nie je niczego od zwierząt.\n• Niektórzy chrześcijanie, np. prawosławni, zachowują dni postne bez mięsa.\n\nTo tylko ogólne wzorce. **Zapytaj każdego**, co je — nigdy nie decyduj po paszporcie czy nazwisku. I nigdy nie chowaj wieprzowiny ani smalcu w daniu podawanym jako bez wieprzowiny.",
+      "ro": "• Mulți navigatori **musulmani** mănâncă doar carne **halal** și nu mănâncă **porc** — inclusiv untură, bacon, șuncă și gelatină din porc. În **Ramadan** mulți țin post de la răsărit la apus: ajută o masă înainte de zori și una după apus.\n• Mulți navigatori **hinduși** nu mănâncă carne de vită, iar unii sunt **vegetarieni**.\n• Un **vegetarian** nu mănâncă carne sau pește; mulți mănâncă ouă și **lactate**. Un **vegan** nu mănâncă nimic de la animale.\n• Unii creștini, de exemplu ortodocșii, țin zile de post fără carne.\n\nAcestea sunt doar tendințe generale. **Întreabă fiecare om** ce mănâncă — nu decide niciodată după pașaport sau nume. Și nu ascunde niciodată porc sau untură într-un fel servit ca fiind fără porc."
+     },
+     "tip": {
+      "en": "Keep a list in the galley: name, cabin, diet, allergy. Update it at every crew change.",
+      "ru": "Держите в камбузе список: имя, каюта, диета, аллергия. Обновляйте при каждой смене экипажа.",
+      "ua": "Тримайте в камбузі список: ім'я, каюта, дієта, алергія. Оновлюйте при кожній зміні екіпажу.",
+      "pl": "Trzymaj w kuchni listę: nazwisko, kabina, dieta, alergia. Aktualizuj przy każdej zmianie załogi.",
+      "ro": "Ține în bucătărie o listă: nume, cabină, regim, alergie. Actualizeaz-o la fiecare schimb de echipaj."
+     }
+    },
+    {
+     "h": {
+      "en": "Allergies: a medical matter",
+      "ru": "Аллергия — вопрос медицины",
+      "ua": "Алергія — питання медицини",
+      "pl": "Alergie to sprawa medyczna",
+      "ro": "Alergiile: o problemă medicală"
+     },
+     "body": {
+      "en": "• A food **allergy** is not a taste. For some people a tiny amount can cause a severe reaction — swelling of the lips and throat, difficulty breathing, collapse (anaphylaxis).\n• Common allergens include **peanuts**, other **nuts**, milk, eggs, fish, **shellfish**, soya, wheat (**gluten**) and sesame. The EU, for example, lists 14 allergens that must be shown on food labels.\n• Ask at joining, write it down, and tell the officer responsible for medical care.\n• Read the **ingredients** on every label. \"**May contain**\" means \"no\" for that person.\n• Prepare their food **first**, with a clean board, pan and utensils, and keep it apart with a **label**.\n• If someone has a reaction: it is a **medical emergency**. Call the officer on watch at once; many people with a severe allergy carry their own adrenaline pen.",
+      "ru": "• Пищевая **аллергия** — это не вкус. Некоторым крошечное количество может вызвать тяжёлую реакцию — отёк губ и горла, затруднённое дыхание, потерю сознания (анафилаксию).\n• Частые аллергены: **арахис**, другие **орехи**, молоко, яйца, рыба, **морепродукты**, соя, пшеница (**глютен**) и кунжут. В ЕС, например, есть список из 14 аллергенов, которые обязательно указывают на этикетках.\n• Спросите при посадке, запишите и сообщите помощнику, ответственному за медицинскую помощь.\n• Читайте **состав** на каждой этикетке. «**Может содержать**» для этого человека значит «нельзя».\n• Готовьте ему **первым**, на чистой доске, в чистой посуде и чистым инструментом, и держите отдельно, с **этикеткой**.\n• Если у человека реакция — это **неотложный медицинский случай**. Сразу зовите вахтенного помощника; многие с тяжёлой аллергией носят собственный шприц-ручку с адреналином.",
+      "ua": "• Харчова **алергія** — це не смак. Декому крихітна кількість може спричинити тяжку реакцію — набряк губ і горла, утруднене дихання, втрату свідомості (анафілаксію).\n• Часті алергени: **арахіс**, інші **горіхи**, молоко, яйця, риба, **морепродукти**, соя, пшениця (**глютен**) і кунжут. У ЄС, наприклад, є список із 14 алергенів, які обов'язково вказують на етикетках.\n• Запитайте при посадці, запишіть і повідомте помічника, відповідального за медичну допомогу.\n• Читайте **склад** на кожній етикетці. «**Може містити**» для цієї людини означає «не можна».\n• Готуйте їй **першою**, на чистій дошці, у чистому посуді й чистим інструментом, і тримайте окремо, з **етикеткою**.\n• Якщо в людини реакція — це **невідкладний медичний випадок**. Одразу кличте вахтового помічника; багато людей із тяжкою алергією мають власну шприц-ручку з адреналіном.",
+      "pl": "• **Alergia** pokarmowa to nie kwestia smaku. U niektórych odrobina może wywołać ciężką reakcję — obrzęk warg i gardła, duszność, utratę przytomności (anafilaksję).\n• Częste alergeny to **orzeszki ziemne**, inne **orzechy**, mleko, jajka, ryby, **owoce morza**, soja, pszenica (**gluten**) i sezam. UE na przykład wymienia 14 alergenów, które muszą być podane na etykietach.\n• Zapytaj przy zaokrętowaniu, zapisz i powiedz oficerowi odpowiedzialnemu za opiekę medyczną.\n• Czytaj **skład** na każdej etykiecie. „**Może zawierać**” znaczy dla tej osoby „nie”.\n• Przygotuj jej jedzenie **najpierw**, na czystej desce, w czystym naczyniu i czystymi przyborami, i trzymaj osobno, z **etykietą**.\n• Jeśli ktoś ma reakcję — to **nagły przypadek medyczny**. Natychmiast wołaj oficera wachtowego; wiele osób z ciężką alergią nosi własny autowstrzykiwacz z adrenaliną.",
+      "ro": "• O **alergie** alimentară nu e o chestiune de gust. Pentru unii, o cantitate mică poate provoca o reacție gravă — umflarea buzelor și a gâtului, greutate în respirație, leșin (anafilaxie).\n• Alergenii frecvenți includ **arahidele**, alte **nuci**, laptele, ouăle, peștele, **fructele de mare**, soia, grâul (**gluten**) și susanul. UE, de exemplu, are o listă de 14 alergeni care trebuie arătați pe etichete.\n• Întreabă la îmbarcare, notează și anunță ofițerul responsabil de îngrijirea medicală.\n• Citește **ingredientele** de pe fiecare etichetă. „**Poate conține**” înseamnă „nu” pentru acea persoană.\n• Pregătește-i mâncarea **prima**, pe un tocător curat, cu vase și ustensile curate, și păstreaz-o separat, cu **etichetă**.\n• Dacă cineva face o reacție, e o **urgență medicală**. Cheamă imediat ofițerul de cart; mulți oameni cu alergie severă au propriul stilou cu adrenalină."
+     }
+    },
+    {
+     "h": {
+      "en": "Budget, quantities and leftovers",
+      "ru": "Бюджет, количество и остатки",
+      "ua": "Бюджет, кількість і залишки",
+      "pl": "Budżet, ilości i resztki",
+      "ro": "Buget, cantități și resturi"
+     },
+     "body": {
+      "en": "• Most companies give the cook a **food budget per person per day**. Multiply by the crew and the days: 21 crew × 7 days × 12 dollars = 1,764 dollars a week.\n• Plan **portions** by the work: deck and engine crew doing heavy work in the cold eat more.\n• Order with the voyage in mind: fresh food lasts days, frozen and dry food lasts weeks — and the next port may be far.\n• **Leftovers**: cool quickly, cover, label with the date and use soon — the ship's food safety plan says how long. Never put warm food straight into a full cold room.\n• Food waste goes into the garbage system under **MARPOL Annex V**, never just over the side.",
+      "ru": "• В большинстве компаний у повара есть **бюджет на питание на человека в день**. Умножьте на экипаж и дни: 21 человек × 7 дней × 12 долларов = 1764 доллара в неделю.\n• Планируйте **порции** по работе: палубе и машине на тяжёлой работе в холод нужно больше.\n• Заказывайте с учётом рейса: свежие продукты хранятся дни, замороженные и сухие — недели, а следующий порт может быть далеко.\n• **Остатки**: быстро охладить, накрыть, подписать датой и использовать скоро — сколько можно, сказано в судовом плане пищевой безопасности. Никогда не ставьте тёплую еду прямо в полную холодильную камеру.\n• Пищевые отходы — в систему мусора по **MARPOL, Приложение V**, никогда просто за борт.",
+      "ua": "• У більшості компаній кухар має **бюджет на харчування на людину на день**. Помножте на екіпаж і дні: 21 людина × 7 днів × 12 доларів = 1764 долари на тиждень.\n• Плануйте **порції** за роботою: палубі й машині на важкій роботі в холод треба більше.\n• Замовляйте з урахуванням рейсу: свіжі продукти зберігаються дні, заморожені й сухі — тижні, а наступний порт може бути далеко.\n• **Залишки**: швидко охолодити, накрити, підписати датою й використати незабаром — скільки можна, сказано в судновому плані харчової безпеки. Ніколи не ставте теплу їжу просто в повну холодильну камеру.\n• Харчові відходи — у систему сміття за **MARPOL, Додаток V**, ніколи просто за борт.",
+      "pl": "• W większości firm kucharz ma **budżet na jedzenie na osobę dziennie**. Pomnóż przez załogę i dni: 21 osób × 7 dni × 12 dolarów = 1764 dolary tygodniowo.\n• Planuj **porcje** według pracy: pokład i maszynownia przy ciężkiej pracy w zimnie jedzą więcej.\n• Zamawiaj z myślą o rejsie: świeże jedzenie wytrzymuje dni, mrożone i suche tygodnie — a następny port może być daleko.\n• **Resztki**: szybko schłodzić, przykryć, oznaczyć datą i zużyć wkrótce — jak długo, mówi okrętowy plan bezpieczeństwa żywności. Nigdy nie wstawiaj ciepłego jedzenia prosto do pełnej chłodni.\n• Odpady żywnościowe idą do systemu śmieci zgodnie z **MARPOL, Załącznik V**, nigdy po prostu za burtę.",
+      "ro": "• Majoritatea companiilor îi dau bucătarului un **buget de hrană pe persoană pe zi**. Înmulțește cu echipajul și zilele: 21 de oameni × 7 zile × 12 dolari = 1.764 de dolari pe săptămână.\n• Planifică **porțiile** după muncă: echipajul de punte și de mașini, la muncă grea în frig, mănâncă mai mult.\n• Comandă gândindu-te la voiaj: mâncarea proaspătă ține zile, cea congelată și uscată săptămâni — iar următorul port poate fi departe.\n• **Resturile**: răcește-le repede, acoperă-le, etichetează-le cu data și folosește-le curând — cât timp, spune planul de siguranță alimentară al navei. Nu pune niciodată mâncare caldă direct într-o cameră frigorifică plină.\n• Resturile alimentare intră în sistemul de gunoi după **MARPOL Anexa V**, niciodată pur și simplu peste bord."
+     }
+    },
+    {
+     "h": {
+      "en": "Talking with the crew about food",
+      "ru": "Как говорить с экипажем о еде",
+      "ua": "Як говорити з екіпажем про їжу",
+      "pl": "Jak rozmawiać z załogą o jedzeniu",
+      "ro": "Cum vorbești cu echipajul despre mâncare"
+     },
+     "body": {
+      "en": "• Food is personal: a complaint about the soup is often about being far from home. Listen, thank the person, and say what you will do: \"Thank you, I'll make it less spicy.\"\n• The **messman** is often the one who hears requests first. The answer is \"I'll tell the cook\" — and then really tell them.\n• Be exact about what is in a dish when someone asks: \"It's chicken, no pork. The sauce has peanuts.\" If you are not sure, say so and check the label.\n• Celebrate: a national day, Christmas, Eid or Diwali, a birthday — a special dish costs little and means a lot on board.",
+      "ru": "• Еда — дело личное: жалоба на суп часто о том, что человек далеко от дома. Выслушайте, поблагодарите и скажите, что сделаете: «Thank you, I'll make it less spicy».\n• Просьбы первым часто слышит **мессмен**. Ответ — «I'll tell the cook», и потом правда передать.\n• Отвечайте точно, что в блюде, когда спрашивают: «It's chicken, no pork. The sauce has peanuts». Если не уверены — так и скажите и проверьте этикетку.\n• Празднуйте: национальный день, Рождество, Ураза-байрам или Дивали, день рождения — особое блюдо стоит недорого, а на борту значит много.",
+      "ua": "• Їжа — справа особиста: скарга на суп часто про те, що людина далеко від дому. Вислухайте, подякуйте й скажіть, що зробите: «Thank you, I'll make it less spicy».\n• Прохання першим часто чує **месмен**. Відповідь — «I'll tell the cook», а потім справді передати.\n• Відповідайте точно, що в страві, коли питають: «It's chicken, no pork. The sauce has peanuts». Якщо не впевнені — так і скажіть і перевірте етикетку.\n• Святкуйте: національний день, Різдво, Ураза-байрам чи Дівалі, день народження — особлива страва коштує недорого, а на борту означає багато.",
+      "pl": "• Jedzenie to sprawa osobista: skarga na zupę często dotyczy tęsknoty za domem. Wysłuchaj, podziękuj i powiedz, co zrobisz: „Thank you, I'll make it less spicy”.\n• Prośby jako pierwszy często słyszy **messman**. Odpowiedź to „I'll tell the cook” — i naprawdę przekazać.\n• Mów dokładnie, co jest w daniu, gdy ktoś pyta: „It's chicken, no pork. The sauce has peanuts”. Jeśli nie wiesz, powiedz to i sprawdź etykietę.\n• Świętuj: dzień narodowy, Boże Narodzenie, Id al-Fitr czy Diwali, urodziny — specjalne danie kosztuje niewiele, a na statku znaczy dużo.",
+      "ro": "• Mâncarea e ceva personal: o plângere despre supă e adesea despre dorul de casă. Ascultă, mulțumește și spune ce vei face: „Thank you, I'll make it less spicy”.\n• Cererile le aude adesea primul **messman-ul**. Răspunsul e „I'll tell the cook” — și apoi chiar îi spui.\n• Spune exact ce e într-un fel când cineva întreabă: „It's chicken, no pork. The sauce has peanuts”. Dacă nu ești sigur, spune asta și verifică eticheta.\n• Sărbătorește: o zi națională, Crăciunul, Eid sau Diwali, o zi de naștere — un fel special costă puțin și la bord înseamnă mult."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "Planning the week's menu",
+    "ru": "Планируем меню на неделю",
+    "ua": "Плануємо меню на тиждень",
+    "pl": "Planujemy jadłospis na tydzień",
+    "ro": "Planificăm meniul săptămânii"
+   },
+   "scene": {
+    "en": "The Master and the Chief Cook plan the menu for a crew of 21 from four countries: halal food, a vegetarian, rice, fish on Friday and the budget.",
+    "ru": "Master и Chief Cook планируют меню для экипажа из 21 человека из четырёх стран: халяль, вегетарианец, рис, рыба в пятницу и бюджет.",
+    "ua": "Master і Chief Cook планують меню для екіпажу з 21 людини з чотирьох країн: халяль, вегетаріанець, рис, риба в п'ятницю й бюджет.",
+    "pl": "Master i Chief Cook planują jadłospis dla 21-osobowej załogi z czterech krajów: halal, wegetarianin, ryż, ryba w piątek i budżet.",
+    "ro": "Master-ul și Chief Cook planifică meniul pentru un echipaj de 21 de oameni din patru țări: halal, un vegetarian, orez, pește vinerea și bugetul."
+   },
+   "lines": [
+    {
+     "speaker": "Master",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Good morning, Maria. Let's plan the menu for next week. We have twenty-one crew now."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "Good morning, Captain. Yes — eight Filipinos, six Ukrainians, four Indians and three Romanians."
+    },
+    {
+     "speaker": "Master",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Two of the crew told me they eat only halal meat and no pork."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "I know. At every meal I cook one main dish without pork, and I keep the halal meat in a separate box in the freezer."
+    },
+    {
+     "speaker": "Master",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Good. And the Third Engineer is vegetarian. He doesn't eat meat or fish, but he eats eggs and dairy."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "Yes, he told me on his first day. I make him a vegetarian main dish every day — dal, paneer or vegetables."
+    },
+    {
+     "speaker": "Master",
+     "accent": "indian",
+     "gender": "male",
+     "text": "The Filipino crew asked for rice at breakfast too."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "No problem. Rice at every meal, and bread and potatoes as well. Fish on Fridays, and a barbecue on Sunday if the weather is good."
+    },
+    {
+     "speaker": "Master",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Sounds good. What about the budget?"
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "We have twelve dollars per person per day. For next week that is about one thousand seven hundred and sixty dollars."
+    },
+    {
+     "speaker": "Master",
+     "accent": "indian",
+     "gender": "male",
+     "text": "Fine. Please put the menu on the board in the mess room on Saturday."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "I will. And I'll mark which dishes have pork and which have nuts."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Доброе утро, Мария. Давайте спланируем меню на следующую неделю. У нас сейчас двадцать один человек.",
+     "ua": "Доброго ранку, Маріє. Давайте сплануємо меню на наступний тиждень. У нас зараз двадцять одна людина.",
+     "pl": "Dzień dobry, Mario. Zaplanujmy jadłospis na przyszły tydzień. Mamy teraz dwadzieścia jeden osób załogi.",
+     "ro": "Bună dimineața, Maria. Hai să planificăm meniul pentru săptămâna viitoare. Avem acum douăzeci și unu de oameni."
+    },
+    {
+     "ru": "Доброе утро, капитан. Да — восемь филиппинцев, шесть украинцев, четыре индийца и три румына.",
+     "ua": "Доброго ранку, капітане. Так — вісім філіппінців, шість українців, четверо індійців і троє румунів.",
+     "pl": "Dzień dobry, kapitanie. Tak — ośmiu Filipińczyków, sześciu Ukraińców, czterech Hindusów i trzech Rumunów.",
+     "ro": "Bună dimineața, căpitane. Da — opt filipinezi, șase ucraineni, patru indieni și trei români."
+    },
+    {
+     "ru": "Двое из экипажа сказали мне, что едят только халяльное мясо и не едят свинину.",
+     "ua": "Двоє з екіпажу сказали мені, що їдять лише халяльне м'ясо й не їдять свинини.",
+     "pl": "Dwóch członków załogi powiedziało mi, że jedzą tylko mięso halal i nie jedzą wieprzowiny.",
+     "ro": "Doi membri ai echipajului mi-au spus că mănâncă doar carne halal și nu mănâncă porc."
+    },
+    {
+     "ru": "Знаю. К каждому приёму пищи я готовлю одно основное блюдо без свинины, а халяльное мясо держу в отдельном ящике в морозилке.",
+     "ua": "Знаю. До кожного прийому їжі я готую одну основну страву без свинини, а халяльне м'ясо тримаю в окремому ящику в морозилці.",
+     "pl": "Wiem. Do każdego posiłku gotuję jedno danie główne bez wieprzowiny, a mięso halal trzymam w osobnym pojemniku w zamrażarce.",
+     "ro": "Știu. La fiecare masă gătesc un fel principal fără porc, iar carnea halal o țin într-o cutie separată în congelator."
+    },
+    {
+     "ru": "Хорошо. А третий механик — вегетарианец. Он не ест мясо и рыбу, но ест яйца и молочное.",
+     "ua": "Добре. А третій механік — вегетаріанець. Він не їсть м'яса й риби, але їсть яйця й молочне.",
+     "pl": "Dobrze. A trzeci mechanik jest wegetarianinem. Nie je mięsa ani ryb, ale je jajka i nabiał.",
+     "ro": "Bine. Iar ofițerul mecanic trei e vegetarian. Nu mănâncă carne sau pește, dar mănâncă ouă și lactate."
+    },
+    {
+     "ru": "Да, он сказал мне в первый день. Я готовлю ему вегетарианское основное блюдо каждый день — дал, панир или овощи.",
+     "ua": "Так, він сказав мені першого дня. Я готую йому вегетаріанську основну страву щодня — дал, панір чи овочі.",
+     "pl": "Tak, powiedział mi pierwszego dnia. Codziennie robię mu wegetariańskie danie główne — dal, paneer albo warzywa.",
+     "ro": "Da, mi-a spus din prima zi. Îi fac în fiecare zi un fel principal vegetarian — dal, paneer sau legume."
+    },
+    {
+     "ru": "Филиппинцы попросили рис и на завтрак.",
+     "ua": "Філіппінці попросили рис і на сніданок.",
+     "pl": "Filipińczycy poprosili o ryż także na śniadanie.",
+     "ro": "Filipinezii au cerut orez și la micul dejun."
+    },
+    {
+     "ru": "Не проблема. Рис к каждой еде, и хлеб с картофелем тоже. Рыба по пятницам и барбекю в воскресенье, если будет хорошая погода.",
+     "ua": "Не проблема. Рис до кожного прийому їжі, і хліб з картоплею теж. Риба по п'ятницях і барбекю в неділю, якщо буде гарна погода.",
+     "pl": "Nie ma problemu. Ryż do każdego posiłku, a do tego chleb i ziemniaki. Ryba w piątki i grill w niedzielę, jeśli będzie ładna pogoda.",
+     "ro": "Nicio problemă. Orez la fiecare masă, și pâine și cartofi de asemenea. Pește vinerea și grătar duminica, dacă e vreme bună."
+    },
+    {
+     "ru": "Звучит хорошо. А что с бюджетом?",
+     "ua": "Звучить добре. А що з бюджетом?",
+     "pl": "Brzmi dobrze. A co z budżetem?",
+     "ro": "Sună bine. Și bugetul?"
+    },
+    {
+     "ru": "У нас двенадцать долларов на человека в день. На следующую неделю это около тысячи семисот шестидесяти долларов.",
+     "ua": "У нас дванадцять доларів на людину на день. На наступний тиждень це близько тисячі семисот шістдесяти доларів.",
+     "pl": "Mamy dwanaście dolarów na osobę dziennie. Na przyszły tydzień to około tysiąca siedmiuset sześćdziesięciu dolarów.",
+     "ro": "Avem doisprezece dolari pe persoană pe zi. Pentru săptămâna viitoare asta înseamnă cam o mie șapte sute șaizeci de dolari."
+    },
+    {
+     "ru": "Хорошо. Пожалуйста, повесьте меню на доску в столовой в субботу.",
+     "ua": "Добре. Будь ласка, повісьте меню на дошку в їдальні в суботу.",
+     "pl": "Dobrze. Proszę wywiesić jadłospis na tablicy w mesie w sobotę.",
+     "ro": "Bine. Te rog să pui meniul pe panoul din sala de mese sâmbătă."
+    },
+    {
+     "ru": "Повешу. И отмечу, в каких блюдах свинина, а в каких орехи.",
+     "ua": "Повішу. І позначу, в яких стравах свинина, а в яких горіхи.",
+     "pl": "Wywieszę. I zaznaczę, które dania mają wieprzowinę, a które orzechy.",
+     "ro": "Îl pun. Și marchez ce feluri au porc și care au nuci."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many crew are on board?",
+     "options": [
+      "Twelve",
+      "Twenty-eight",
+      "Twenty-one",
+      "Seventeen"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "Twenty-one: eight + six + four + three.",
+      "ru": "Двадцать один: восемь + шесть + четыре + три.",
+      "ua": "Двадцять один: вісім + шість + чотири + три.",
+      "pl": "Dwadzieścia jeden: osiem + sześć + cztery + trzy.",
+      "ro": "Douăzeci și unu: opt + șase + patru + trei."
+     }
+    },
+    {
+     "q": "What do two crew members not eat?",
+     "options": [
+      "Eggs",
+      "Pork",
+      "Rice",
+      "Fish"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "They eat only halal meat and no pork.",
+      "ru": "Они едят только халяльное мясо и не едят свинину.",
+      "ua": "Вони їдять лише халяльне м'ясо й не їдять свинини.",
+      "pl": "Jedzą tylko mięso halal i nie jedzą wieprzowiny.",
+      "ro": "Mănâncă doar carne halal și nu mănâncă porc."
+     }
+    },
+    {
+     "q": "What does the Third Engineer eat?",
+     "options": [
+      "Eggs and dairy, but no meat or fish",
+      "Only vegetables",
+      "Fish but not meat",
+      "Everything"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "A vegetarian who eats eggs and dairy.",
+      "ru": "Вегетарианец, который ест яйца и молочное.",
+      "ua": "Вегетаріанець, який їсть яйця й молочне.",
+      "pl": "Wegetarianin, który je jajka i nabiał.",
+      "ro": "Un vegetarian care mănâncă ouă și lactate."
+     }
+    },
+    {
+     "q": "When is fish on the menu?",
+     "options": [
+      "On Fridays",
+      "Every day",
+      "Never",
+      "On Sundays"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "Fish on Fridays; a barbecue on Sunday if the weather is good.",
+      "ru": "Рыба по пятницам; барбекю в воскресенье, если погода хорошая.",
+      "ua": "Риба по п'ятницях; барбекю в неділю, якщо погода гарна.",
+      "pl": "Ryba w piątki; grill w niedzielę przy ładnej pogodzie.",
+      "ro": "Pește vinerea; grătar duminica dacă e vreme bună."
+     }
+    },
+    {
+     "q": "What is the food budget?",
+     "options": [
+      "Seventeen dollars per person",
+      "Twenty dollars a day for everyone",
+      "Seven hundred dollars a week",
+      "Twelve dollars per person per day"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "Twelve dollars per person per day — about 1,760 dollars for the week.",
+      "ru": "Двенадцать долларов на человека в день — около 1760 долларов в неделю.",
+      "ua": "Дванадцять доларів на людину на день — близько 1760 доларів на тиждень.",
+      "pl": "Dwanaście dolarów na osobę dziennie — około 1760 dolarów tygodniowo.",
+      "ro": "Doisprezece dolari pe persoană pe zi — cam 1.760 de dolari pe săptămână."
+     }
+    },
+    {
+     "q": "What will the cook mark on the menu?",
+     "options": [
+      "Who cooked each dish",
+      "Which dishes have pork and which have nuts",
+      "The calories",
+      "The price of each dish"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"I'll mark which dishes have pork and which have nuts.\"",
+      "ru": "«I'll mark which dishes have pork and which have nuts».",
+      "ua": "«I'll mark which dishes have pork and which have nuts».",
+      "pl": "„I'll mark which dishes have pork and which have nuts”.",
+      "ro": "„I'll mark which dishes have pork and which have nuts”."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "A peanut allergy",
+    "ru": "Аллергия на арахис",
+    "ua": "Алергія на арахіс",
+    "pl": "Alergia na orzeszki ziemne",
+    "ro": "O alergie la arahide"
+   },
+   "scene": {
+    "en": "A new AB tells the cook about his peanut allergy. The dinner has peanut sauce, and the dessert label needs checking. Later the messman serves him.",
+    "ru": "Новый AB рассказывает повару об аллергии на арахис. На ужин соус с арахисом, а этикетку десерта нужно проверить. Потом мессмен подаёт ему ужин.",
+    "ua": "Новий AB розповідає кухарю про алергію на арахіс. На вечерю соус з арахісом, а етикетку десерту треба перевірити. Потім месмен подає йому вечерю.",
+    "pl": "Nowy AB mówi kucharzowi o alergii na orzeszki ziemne. Na kolację jest sos orzechowy, a etykietę deseru trzeba sprawdzić. Potem messman podaje mu posiłek.",
+    "ro": "Un AB nou îi spune bucătarului despre alergia lui la arahide. La cină e sos de arahide, iar eticheta desertului trebuie verificată. Mai târziu messman-ul îl servește."
+   },
+   "lines": [
+    {
+     "speaker": "AB",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Excuse me, Chef. I'm Oleksandr, the new AB. Can I tell you something about my food?"
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "Of course. What is it?"
+    },
+    {
+     "speaker": "AB",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "I'm allergic to peanuts. Even a little can be very dangerous for me."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "Thank you for telling me. Is it only peanuts, or other nuts too?"
+    },
+    {
+     "speaker": "AB",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Only peanuts. Other nuts are fine. And I always carry my adrenaline pen."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "Good. Please tell the Second Officer too — he's the medical officer on this ship."
+    },
+    {
+     "speaker": "AB",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "I already did. He wrote it in the medical list."
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "Tonight we have chicken satay. The sauce is made with peanuts, so I'll cook your chicken first, separately, with a clean board and a clean pan."
+    },
+    {
+     "speaker": "AB",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Thank you very much. And what is for dessert?"
+    },
+    {
+     "speaker": "Chief Cook",
+     "accent": "romanian",
+     "gender": "female",
+     "text": "Chocolate cake. Let me check the label… It says \"may contain peanuts\". Sorry — no cake for you tonight. I'll give you fresh fruit instead."
+    },
+    {
+     "speaker": "AB",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Fruit is fine. Thanks."
+    },
+    {
+     "speaker": "Messman",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Here is your plate, Oleksandr. It has a label with your name — no peanuts."
+    },
+    {
+     "speaker": "AB",
+     "accent": "ukrainian",
+     "gender": "male",
+     "text": "Thanks. Could I have a little less chilli next time? It's a bit too spicy for me."
+    },
+    {
+     "speaker": "Messman",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Sure, I'll tell the cook."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Извините, шеф. Я Олександр, новый AB. Можно рассказать кое-что о моём питании?",
+     "ua": "Перепрошую, шефе. Я Олександр, новий AB. Можна розповісти дещо про моє харчування?",
+     "pl": "Przepraszam, szefie. Jestem Oleksandr, nowy AB. Czy mogę coś powiedzieć o moim jedzeniu?",
+     "ro": "Scuzați, Chef. Sunt Oleksandr, noul AB. Pot să vă spun ceva despre mâncarea mea?"
+    },
+    {
+     "ru": "Конечно. Что такое?",
+     "ua": "Звісно. Що таке?",
+     "pl": "Oczywiście. O co chodzi?",
+     "ro": "Desigur. Ce anume?"
+    },
+    {
+     "ru": "У меня аллергия на арахис. Даже немного может быть для меня очень опасно.",
+     "ua": "У мене алергія на арахіс. Навіть трохи може бути для мене дуже небезпечно.",
+     "pl": "Mam alergię na orzeszki ziemne. Nawet odrobina może być dla mnie bardzo niebezpieczna.",
+     "ro": "Sunt alergic la arahide. Chiar și puțin poate fi foarte periculos pentru mine."
+    },
+    {
+     "ru": "Спасибо, что сказали. Только арахис или другие орехи тоже?",
+     "ua": "Дякую, що сказали. Лише арахіс чи інші горіхи теж?",
+     "pl": "Dziękuję, że pan powiedział. Tylko orzeszki ziemne czy inne orzechy też?",
+     "ro": "Mulțumesc că mi-ați spus. Doar arahide sau și alte nuci?"
+    },
+    {
+     "ru": "Только арахис. Другие орехи можно. И я всегда ношу шприц-ручку с адреналином.",
+     "ua": "Лише арахіс. Інші горіхи можна. І я завжди маю шприц-ручку з адреналіном.",
+     "pl": "Tylko orzeszki ziemne. Inne orzechy są w porządku. I zawsze noszę autowstrzykiwacz z adrenaliną.",
+     "ro": "Doar arahide. Alte nuci sunt în regulă. Și port mereu stiloul cu adrenalină."
+    },
+    {
+     "ru": "Хорошо. Пожалуйста, скажите и второму помощнику — он на этом судне отвечает за медицину.",
+     "ua": "Добре. Будь ласка, скажіть і другому помічнику — він на цьому судні відповідає за медицину.",
+     "pl": "Dobrze. Proszę powiedzieć też drugiemu oficerowi — on na tym statku odpowiada za sprawy medyczne.",
+     "ro": "Bine. Vă rog să-i spuneți și ofițerului doi — el e responsabil cu partea medicală pe nava asta."
+    },
+    {
+     "ru": "Уже сказал. Он записал это в медицинский список.",
+     "ua": "Уже сказав. Він записав це до медичного списку.",
+     "pl": "Już powiedziałem. Wpisał to na listę medyczną.",
+     "ro": "I-am spus deja. A trecut asta în lista medicală."
+    },
+    {
+     "ru": "Сегодня на ужин курица сатай. Соус сделан с арахисом, поэтому вашу курицу я приготовлю первой, отдельно, на чистой доске и в чистой сковороде.",
+     "ua": "Сьогодні на вечерю курка сатай. Соус зроблено з арахісом, тому вашу курку я приготую першою, окремо, на чистій дошці й у чистій пательні.",
+     "pl": "Dziś na kolację jest kurczak satay. Sos jest zrobiony z orzeszków, więc pana kurczaka przygotuję najpierw, osobno, na czystej desce i czystej patelni.",
+     "ro": "Diseară avem pui satay. Sosul e făcut cu arahide, așa că puiul dumneavoastră îl gătesc primul, separat, pe un tocător curat și într-o tigaie curată."
+    },
+    {
+     "ru": "Большое спасибо. А что на десерт?",
+     "ua": "Дуже дякую. А що на десерт?",
+     "pl": "Bardzo dziękuję. A co jest na deser?",
+     "ro": "Mulțumesc foarte mult. Și ce e de desert?"
+    },
+    {
+     "ru": "Шоколадный торт. Сейчас проверю этикетку… Написано «может содержать арахис». Извините, сегодня без торта. Дам вам вместо него свежие фрукты.",
+     "ua": "Шоколадний торт. Зараз перевірю етикетку… Написано «може містити арахіс». Вибачте, сьогодні без торта. Дам вам натомість свіжі фрукти.",
+     "pl": "Ciasto czekoladowe. Sprawdzę etykietę… Jest napisane „może zawierać orzeszki ziemne”. Przykro mi, dziś bez ciasta. Dam panu zamiast tego świeże owoce.",
+     "ro": "Tort de ciocolată. Stați să verific eticheta… Scrie „poate conține arahide”. Îmi pare rău, diseară fără tort. Vă dau în schimb fructe proaspete."
+    },
+    {
+     "ru": "Фрукты подойдут. Спасибо.",
+     "ua": "Фрукти підійдуть. Дякую.",
+     "pl": "Owoce mogą być. Dzięki.",
+     "ro": "Fructele sunt în regulă. Mulțumesc."
+    },
+    {
+     "ru": "Вот ваша тарелка, Олександр. На ней этикетка с вашим именем — без арахиса.",
+     "ua": "Ось ваша тарілка, Олександре. На ній етикетка з вашим ім'ям — без арахісу.",
+     "pl": "Oto pana talerz, Oleksandr. Ma etykietę z pana imieniem — bez orzeszków.",
+     "ro": "Iată farfuria dumneavoastră, Oleksandr. Are o etichetă cu numele dumneavoastră — fără arahide."
+    },
+    {
+     "ru": "Спасибо. Можно в следующий раз чуть меньше чили? Для меня немного остро.",
+     "ua": "Дякую. Можна наступного разу трохи менше чилі? Для мене трохи гостро.",
+     "pl": "Dzięki. Czy następnym razem może być trochę mniej chili? Dla mnie jest trochę za ostre.",
+     "ro": "Mulțumesc. Aș putea avea puțin mai puțin chili data viitoare? E puțin prea iute pentru mine."
+    },
+    {
+     "ru": "Конечно, я передам повару.",
+     "ua": "Звісно, я передам кухарю.",
+     "pl": "Jasne, przekażę kucharzowi.",
+     "ro": "Sigur, îi spun bucătarului."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the AB allergic to?",
+     "options": [
+      "Shellfish",
+      "All nuts",
+      "Peanuts only",
+      "Chocolate"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Only peanuts. Other nuts are fine.\"",
+      "ru": "«Only peanuts. Other nuts are fine» — только арахис.",
+      "ua": "«Only peanuts. Other nuts are fine» — лише арахіс.",
+      "pl": "„Only peanuts. Other nuts are fine” — tylko orzeszki ziemne.",
+      "ro": "„Only peanuts. Other nuts are fine” — doar arahide."
+     }
+    },
+    {
+     "q": "What does he always carry?",
+     "options": [
+      "Antibiotics",
+      "His adrenaline pen",
+      "A medical certificate",
+      "A list of foods"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Many people with a severe allergy carry their own adrenaline pen.",
+      "ru": "Многие с тяжёлой аллергией носят собственную шприц-ручку с адреналином.",
+      "ua": "Багато людей із тяжкою алергією мають власну шприц-ручку з адреналіном.",
+      "pl": "Wiele osób z ciężką alergią nosi własny autowstrzykiwacz.",
+      "ro": "Mulți oameni cu alergie severă au propriul stilou cu adrenalină."
+     }
+    },
+    {
+     "q": "Who else knows about the allergy?",
+     "options": [
+      "Nobody",
+      "The Bosun",
+      "The agent",
+      "The Second Officer, the medical officer"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "He told the Second Officer, who wrote it in the medical list.",
+      "ru": "Он сказал второму помощнику, и тот записал это в медицинский список.",
+      "ua": "Він сказав другому помічнику, і той записав це до медичного списку.",
+      "pl": "Powiedział drugiemu oficerowi, który wpisał to na listę medyczną.",
+      "ro": "I-a spus ofițerului doi, care a trecut-o în lista medicală."
+     }
+    },
+    {
+     "q": "How will the cook prepare his chicken?",
+     "options": [
+      "After the others",
+      "First, separately, with a clean board and pan",
+      "She won't cook chicken for him",
+      "With less sauce"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "First and separately, so nothing from the peanut sauce reaches it.",
+      "ru": "Первой и отдельно, чтобы ничего из арахисового соуса не попало.",
+      "ua": "Першою й окремо, щоб нічого з арахісового соусу не потрапило.",
+      "pl": "Najpierw i osobno, żeby nic z sosu orzechowego się nie dostało.",
+      "ro": "Primul și separat, ca nimic din sosul de arahide să nu ajungă la el."
+     }
+    },
+    {
+     "q": "Why can't he eat the cake?",
+     "options": [
+      "The label says \"may contain peanuts\"",
+      "It's too sweet",
+      "It has no label",
+      "There is not enough"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "For an allergic person, \"may contain\" means no.",
+      "ru": "Для аллергика «may contain» значит «нельзя».",
+      "ua": "Для алергіка «may contain» означає «не можна».",
+      "pl": "Dla alergika „may contain” znaczy „nie”.",
+      "ro": "Pentru un alergic, „may contain” înseamnă „nu”."
+     }
+    },
+    {
+     "q": "What does the AB ask the messman?",
+     "options": [
+      "A little less chilli next time",
+      "A second plate",
+      "More rice",
+      "A different seat"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"Could I have a little less chilli next time? It's a bit too spicy.\"",
+      "ru": "«Could I have a little less chilli next time? It's a bit too spicy».",
+      "ua": "«Could I have a little less chilli next time? It's a bit too spicy».",
+      "pl": "„Could I have a little less chilli next time? It's a bit too spicy”.",
+      "ro": "„Could I have a little less chilli next time? It's a bit too spicy”."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Asking about food: Do you eat…? Is there any…? Are you allergic to…?",
+    "ru": "Вопросы о еде: Do you eat…? Is there any…? Are you allergic to…?",
+    "ua": "Питання про їжу: Do you eat…? Is there any…? Are you allergic to…?",
+    "pl": "Pytania o jedzenie: Do you eat…? Is there any…? Are you allergic to…?",
+    "ro": "Întrebări despre mâncare: Do you eat…? Is there any…? Are you allergic to…?"
+   },
+   "body": {
+    "en": "Three patterns cover most questions in the galley and the mess:\n\n• About a person's habits — **Do you eat** pork? **Do you eat** eggs? Answer: Yes, I do. / No, I don't.\n• About what is in a dish — **Is there any** pork **in** this? **Does it have** nuts? Answer: Yes, there is. / No, there isn't.\n• About allergies — **Are you allergic to** anything? I'm **allergic to** peanuts. (Allergic **to**, never \"allergic on\".)\n\nTo ask for a change politely: **Could I have** it **without** onion? **Could I have** a little **less** chilli? To offer: **Would you like** rice or potatoes?",
+    "ru": "Три схемы покрывают большинство вопросов на камбузе и в столовой:\n\n• О привычках человека — **Do you eat** pork? Вы едите свинину? Ответ: Yes, I do. / No, I don't.\n• О составе блюда — **Is there any** pork **in** this? Здесь есть свинина? **Does it have** nuts? В нём есть орехи? Ответ: Yes, there is. / No, there isn't.\n• Об аллергии — **Are you allergic to** anything? У вас есть аллергия? I'm **allergic to** peanuts. (Allergic **to**, никогда не «allergic on».)\n\nВежливо попросить изменить: **Could I have** it **without** onion? — Можно без лука? **Could I have** a little **less** chilli? — Можно чуть меньше чили? Предложить: **Would you like** rice or potatoes? — Хотите рис или картофель?",
+    "ua": "Три схеми охоплюють більшість питань на камбузі та в їдальні:\n\n• Про звички людини — **Do you eat** pork? Ви їсте свинину? Відповідь: Yes, I do. / No, I don't.\n• Про склад страви — **Is there any** pork **in** this? Тут є свинина? **Does it have** nuts? У ній є горіхи? Відповідь: Yes, there is. / No, there isn't.\n• Про алергію — **Are you allergic to** anything? У вас є алергія? I'm **allergic to** peanuts. (Allergic **to**, ніколи не «allergic on».)\n\nЧемно попросити змінити: **Could I have** it **without** onion? — Можна без цибулі? **Could I have** a little **less** chilli? — Можна трохи менше чилі? Запропонувати: **Would you like** rice or potatoes? — Хочете рис чи картоплю?",
+    "pl": "Trzy schematy obejmują większość pytań w kuchni i mesie:\n\n• O nawyki — **Do you eat** pork? Czy je pan wieprzowinę? Odpowiedź: Yes, I do. / No, I don't.\n• O skład dania — **Is there any** pork **in** this? Czy jest w tym wieprzowina? **Does it have** nuts? Czy ma orzechy? Odpowiedź: Yes, there is. / No, there isn't.\n• O alergie — **Are you allergic to** anything? Czy jest pan na coś uczulony? I'm **allergic to** peanuts. (Allergic **to**, nigdy „allergic on”.)\n\nGrzecznie poprosić o zmianę: **Could I have** it **without** onion? **Could I have** a little **less** chilli? Zaproponować: **Would you like** rice or potatoes?",
+    "ro": "Trei tipare acoperă majoritatea întrebărilor din bucătărie și sala de mese:\n\n• Despre obiceiurile cuiva — **Do you eat** pork? Mâncați porc? Răspuns: Yes, I do. / No, I don't.\n• Despre ce conține un fel — **Is there any** pork **in** this? Are porc? **Does it have** nuts? Are nuci? Răspuns: Yes, there is. / No, there isn't.\n• Despre alergii — **Are you allergic to** anything? Sunteți alergic la ceva? I'm **allergic to** peanuts. (Allergic **to**, niciodată „allergic on”.)\n\nCa să ceri politicos o schimbare: **Could I have** it **without** onion? **Could I have** a little **less** chilli? Ca să oferi: **Would you like** rice or potatoes?"
+   },
+   "examples": [
+    "Do you eat pork?",
+    "Is there any pork in this soup?",
+    "Are you allergic to anything?",
+    "Could I have it without onion?",
+    "Would you like rice or potatoes?"
+   ],
+   "exampleTr": [
+    {
+     "ru": "Вы едите свинину?",
+     "ua": "Ви їсте свинину?",
+     "pl": "Czy je pan wieprzowinę?",
+     "ro": "Mâncați carne de porc?"
+    },
+    {
+     "ru": "В этом супе есть свинина?",
+     "ua": "У цьому супі є свинина?",
+     "pl": "Czy w tej zupie jest wieprzowina?",
+     "ro": "E carne de porc în supa asta?"
+    },
+    {
+     "ru": "У вас есть на что-нибудь аллергия?",
+     "ua": "У вас є на щось алергія?",
+     "pl": "Czy jest pan na coś uczulony?",
+     "ro": "Sunteți alergic la ceva?"
+    },
+    {
+     "ru": "Можно мне без лука?",
+     "ua": "Можна мені без цибулі?",
+     "pl": "Czy mogę to dostać bez cebuli?",
+     "ro": "Pot să-l am fără ceapă?"
+    },
+    {
+     "ru": "Хотите рис или картофель?",
+     "ua": "Хочете рис чи картоплю?",
+     "pl": "Woli pan ryż czy ziemniaki?",
+     "ro": "Doriți orez sau cartofi?"
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "How often: always, usually, every Friday",
+     "ru": "Как часто: always, usually, every Friday",
+     "ua": "Як часто: always, usually, every Friday",
+     "pl": "Jak często: always, usually, every Friday",
+     "ro": "Cât de des: always, usually, every Friday"
+    },
+    "body": {
+     "en": "A menu is a list of habits, so it uses the **Present Simple** with words of frequency.\n\n• **One word** goes **before** the main verb (but after am/is/are): I **always** cook one dish without pork. We **usually** have soup at lunch. Fish is **never** fried twice in the same oil. The cake is **often** homemade.\n• From most to least: always → usually → often → sometimes → rarely → never.\n• **Time phrases** go at the **end**: Fish **on Fridays**. Rice **at every meal**. Barbecue **once a week**. Fresh bread **every morning**. Pizza **twice a month**.",
+     "ru": "Меню — это список привычек, поэтому в нём **Present Simple** со словами частоты.\n\n• **Одно слово** ставят **перед** основным глаголом (но после am/is/are): I **always** cook one dish without pork — я всегда готовлю одно блюдо без свинины. We **usually** have soup at lunch — обычно на обед суп. The cake is **often** homemade — торт часто домашний.\n• От большего к меньшему: always → usually → often → sometimes → rarely → never.\n• **Выражения времени** — в **конце**: Fish **on Fridays** — рыба по пятницам. Rice **at every meal** — рис к каждой еде. Barbecue **once a week** — барбекю раз в неделю. Fresh bread **every morning** — свежий хлеб каждое утро. Pizza **twice a month** — пицца дважды в месяц.",
+     "ua": "Меню — це список звичок, тому в ньому **Present Simple** зі словами частоти.\n\n• **Одне слово** ставлять **перед** основним дієсловом (але після am/is/are): I **always** cook one dish without pork — я завжди готую одну страву без свинини. We **usually** have soup at lunch — зазвичай на обід суп. The cake is **often** homemade — торт часто домашній.\n• Від більшого до меншого: always → usually → often → sometimes → rarely → never.\n• **Вирази часу** — у **кінці**: Fish **on Fridays** — риба по п'ятницях. Rice **at every meal** — рис до кожного прийому їжі. Barbecue **once a week** — барбекю раз на тиждень. Fresh bread **every morning** — свіжий хліб щоранку. Pizza **twice a month** — піца двічі на місяць.",
+     "pl": "Jadłospis to lista nawyków, więc używa **Present Simple** ze słowami częstotliwości.\n\n• **Jedno słowo** stawiamy **przed** głównym czasownikiem (ale po am/is/are): I **always** cook one dish without pork. We **usually** have soup at lunch. The cake is **often** homemade.\n• Od najczęściej do najrzadziej: always → usually → often → sometimes → rarely → never.\n• **Określenia czasu** idą na **koniec**: Fish **on Fridays**. Rice **at every meal**. Barbecue **once a week**. Fresh bread **every morning**. Pizza **twice a month**.",
+     "ro": "Un meniu e o listă de obiceiuri, așa că folosește **Present Simple** cu cuvinte de frecvență.\n\n• **Un singur cuvânt** stă **înaintea** verbului principal (dar după am/is/are): I **always** cook one dish without pork. We **usually** have soup at lunch. The cake is **often** homemade.\n• De la cel mai des la cel mai rar: always → usually → often → sometimes → rarely → never.\n• **Expresiile de timp** stau la **sfârșit**: Fish **on Fridays**. Rice **at every meal**. Barbecue **once a week**. Fresh bread **every morning**. Pizza **twice a month**."
+    },
+    "examples": [
+     "I always cook one dish without pork.",
+     "We usually have soup at lunch.",
+     "Fish on Fridays, rice at every meal.",
+     "We have a barbecue once a week."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Я всегда готовлю одно блюдо без свинины.",
+      "ua": "Я завжди готую одну страву без свинини.",
+      "pl": "Zawsze gotuję jedno danie bez wieprzowiny.",
+      "ro": "Gătesc mereu un fel fără porc."
+     },
+     {
+      "ru": "Обычно у нас на обед суп.",
+      "ua": "Зазвичай у нас на обід суп.",
+      "pl": "Zwykle na obiad mamy zupę.",
+      "ro": "De obicei avem supă la prânz."
+     },
+     {
+      "ru": "Рыба по пятницам, рис к каждой еде.",
+      "ua": "Риба по п'ятницях, рис до кожного прийому їжі.",
+      "pl": "Ryba w piątki, ryż do każdego posiłku.",
+      "ro": "Pește vinerea, orez la fiecare masă."
+     },
+     {
+      "ru": "Раз в неделю у нас барбекю.",
+      "ua": "Раз на тиждень у нас барбекю.",
+      "pl": "Raz w tygodniu mamy grilla.",
+      "ro": "O dată pe săptămână facem grătar."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "allergic",
+    "options": [
+     "allergic",
+     "allergy",
+     "energetic",
+     "electric"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Allergic [əˈlɜːdʒɪk] — the stress is on the second syllable; allergy [ˈælədʒi] on the first.",
+     "ru": "Allergic [əˈlɜːdʒɪk] — ударение на второй слог; allergy [ˈælədʒi] — на первый.",
+     "ua": "Allergic [əˈlɜːdʒɪk] — наголос на другий склад; allergy [ˈælədʒi] — на перший.",
+     "pl": "Allergic [əˈlɜːdʒɪk] — akcent na drugiej sylabie; allergy [ˈælədʒi] — na pierwszej.",
+     "ro": "Allergic [əˈlɜːdʒɪk] — accent pe a doua silabă; allergy [ˈælədʒi] — pe prima."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "dessert",
+    "options": [
+     "desert",
+     "dissent",
+     "deserve",
+     "dessert"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Dessert [dɪˈzɜːt] is sweet food; desert [ˈdezət] is sand. Dessert has two s.",
+     "ru": "Dessert [dɪˈzɜːt] — сладкое; desert [ˈdezət] — пустыня. В dessert два s.",
+     "ua": "Dessert [dɪˈzɜːt] — солодке; desert [ˈdezət] — пустеля. У dessert два s.",
+     "pl": "Dessert [dɪˈzɜːt] to deser; desert [ˈdezət] to pustynia. Dessert ma dwa s.",
+     "ro": "Dessert [dɪˈzɜːt] e desertul; desert [ˈdezət] e deșertul. Dessert are doi s."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "twelve dollars per person per day",
+    "options": [
+     "twenty dollars per person per day",
+     "twelve dollars per person per week",
+     "two dollars per person per day",
+     "twelve dollars per person per day"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Is there any pork in this?",
+    "options": [
+     "Is there any pork in it?",
+     "Is there any fork in this?",
+     "Is there any pork in this?",
+     "Is there any port in this?"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "halal",
+      "tr": {
+       "en": "allowed by Islamic law",
+       "ru": "халяль",
+       "ua": "халяль",
+       "pl": "halal",
+       "ro": "halal"
+      }
+     },
+     {
+      "en": "vegetarian",
+      "tr": {
+       "en": "no meat or fish",
+       "ru": "вегетарианский",
+       "ua": "вегетаріанський",
+       "pl": "wegetariański",
+       "ro": "vegetarian"
+      }
+     },
+     {
+      "en": "vegan",
+      "tr": {
+       "en": "nothing from animals",
+       "ru": "веганский",
+       "ua": "веганський",
+       "pl": "wegański",
+       "ro": "vegan"
+      }
+     },
+     {
+      "en": "dairy",
+      "tr": {
+       "en": "milk, cheese, butter",
+       "ru": "молочное",
+       "ua": "молочне",
+       "pl": "nabiał",
+       "ro": "lactate"
+      }
+     },
+     {
+      "en": "gluten",
+      "tr": {
+       "en": "a protein in wheat",
+       "ru": "глютен",
+       "ua": "глютен",
+       "pl": "gluten",
+       "ro": "gluten"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "spicy",
+      "tr": {
+       "en": "hot with chilli",
+       "ru": "острый",
+       "ua": "гострий",
+       "pl": "ostry",
+       "ro": "iute"
+      }
+     },
+     {
+      "en": "bland",
+      "tr": {
+       "en": "with little taste",
+       "ru": "пресный",
+       "ua": "прісний",
+       "pl": "mdły",
+       "ro": "fad"
+      }
+     },
+     {
+      "en": "leftovers",
+      "tr": {
+       "en": "cooked food not eaten",
+       "ru": "остатки",
+       "ua": "залишки",
+       "pl": "resztki",
+       "ro": "resturi"
+      }
+     },
+     {
+      "en": "side dish",
+      "tr": {
+       "en": "rice or potatoes with the main dish",
+       "ru": "гарнир",
+       "ua": "гарнір",
+       "pl": "dodatek",
+       "ro": "garnitură"
+      }
+     },
+     {
+      "en": "portion",
+      "tr": {
+       "en": "food for one person",
+       "ru": "порция",
+       "ua": "порція",
+       "pl": "porcja",
+       "ro": "porție"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "menu",
+    "answer": "menu"
+   },
+   {
+    "type": "type",
+    "say": "peanut",
+    "answer": "peanut",
+    "alts": [
+     "peanuts"
+    ]
+   },
+   {
+    "type": "type",
+    "say": "recipe",
+    "answer": "recipe"
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask a new crew member if they have an allergy",
+     "ru": "Спросите нового члена экипажа, есть ли у него аллергия",
+     "ua": "Запитайте нового члена екіпажу, чи є в нього алергія",
+     "pl": "Zapytaj nowego członka załogi, czy ma alergię",
+     "ro": "Întreabă un membru nou al echipajului dacă are vreo alergie"
+    },
+    "options": [
+     "Have you allergic something?",
+     "Are you allergic to anything?",
+     "Do you allergy?",
+     "Are you allergic on anything?"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Allergic to — never \"allergic on\".",
+     "ru": "Allergic to — никогда не «allergic on».",
+     "ua": "Allergic to — ніколи не «allergic on».",
+     "pl": "Allergic to — nigdy „allergic on”.",
+     "ro": "Allergic to — niciodată „allergic on”."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask politely for your food without onion",
+     "ru": "Вежливо попросите еду без лука",
+     "ua": "Чемно попросіть їжу без цибулі",
+     "pl": "Grzecznie poproś o jedzenie bez cebuli",
+     "ro": "Cere politicos mâncarea fără ceapă"
+    },
+    "options": [
+     "Give me no onion.",
+     "I want onion no.",
+     "Without onion you make.",
+     "Could I have it without onion?"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Could I have… without…? is polite and clear.",
+     "ru": "Could I have… without…? — вежливо и ясно.",
+     "ua": "Could I have… without…? — чемно й зрозуміло.",
+     "pl": "Could I have… without…? jest grzeczne i jasne.",
+     "ro": "Could I have… without…? e politicos și clar."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell the crew that fish is served every Friday",
+     "ru": "Скажите экипажу, что рыба бывает каждую пятницу",
+     "ua": "Скажіть екіпажу, що риба буває щоп'ятниці",
+     "pl": "Powiedz załodze, że ryba jest w każdy piątek",
+     "ro": "Spune-le oamenilor că se servește pește în fiecare vineri"
+    },
+    "options": [
+     "We had fish on Fridays.",
+     "We fish Friday have.",
+     "Friday we are having fish always every.",
+     "We have fish on Fridays."
+    ],
+    "correct": 3,
+    "why": {
+     "en": "A habit: Present Simple, time phrase at the end.",
+     "ru": "Привычка — Present Simple, выражение времени в конце.",
+     "ua": "Звичка — Present Simple, вираз часу в кінці.",
+     "pl": "Nawyk: Present Simple, określenie czasu na końcu.",
+     "ro": "Un obicei: Present Simple, expresia de timp la sfârșit."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "I ___ cook one main dish without pork.",
+    "options": [
+     "once",
+     "ever",
+     "always",
+     "every"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "A one-word frequency adverb before the verb: always.",
+     "ru": "Наречие частоты из одного слова — перед глаголом: always.",
+     "ua": "Прислівник частоти з одного слова — перед дієсловом: always.",
+     "pl": "Jednowyrazowy przysłówek częstotliwości przed czasownikiem: always.",
+     "ro": "Adverbul de frecvență dintr-un cuvânt stă înaintea verbului: always."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Is there ___ pork in this soup?",
+    "options": [
+     "any",
+     "many",
+     "a",
+     "few"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Questions with uncountable food: any.",
+     "ru": "В вопросах с неисчисляемыми — any.",
+     "ua": "У питаннях із незлічуваними — any.",
+     "pl": "W pytaniach z niepoliczalnymi — any.",
+     "ro": "În întrebări cu nenumărabile — any."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "A ___ does not eat eggs, milk or honey.",
+    "options": [
+     "halal",
+     "vegan",
+     "vegetarian",
+     "fasting"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A vegan eats nothing from animals; many vegetarians eat eggs and dairy.",
+     "ru": "Веган не ест ничего животного; многие вегетарианцы едят яйца и молочное.",
+     "ua": "Веган не їсть нічого тваринного; багато вегетаріанців їдять яйця й молочне.",
+     "pl": "Weganin nie je nic od zwierząt; wielu wegetarian je jajka i nabiał.",
+     "ro": "Veganul nu mănâncă nimic de la animale; mulți vegetarieni mănâncă ouă și lactate."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The label says \"may ___ peanuts\".",
+    "options": [
+     "contain",
+     "content",
+     "have got",
+     "include in"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "\"May contain\" — for an allergic person, treat it as \"contains\".",
+     "ru": "«May contain» — для аллергика считайте это «содержит».",
+     "ua": "«May contain» — для алергіка вважайте це «містить».",
+     "pl": "„May contain” — dla alergika traktuj to jak „zawiera”.",
+     "ro": "„May contain” — pentru un alergic, consideră că „conține”."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Cool the ___ quickly and label them with the date.",
+    "options": [
+     "leftovers",
+     "desserts",
+     "menus",
+     "recipes"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Leftovers: cooked food not eaten.",
+     "ru": "Leftovers — несъеденная готовая еда.",
+     "ua": "Leftovers — нез'їдена готова їжа.",
+     "pl": "Leftovers — niezjedzone gotowe jedzenie.",
+     "ro": "Leftovers — mâncare gătită nemâncată."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "to",
+     "I'm",
+     "allergic",
+     "peanuts"
+    ],
+    "answer": "i'm allergic to peanuts",
+    "hint": {
+     "en": "I'm allergic to peanuts.",
+     "ru": "У меня аллергия на арахис.",
+     "ua": "У мене алергія на арахіс.",
+     "pl": "Mam alergię na orzeszki ziemne.",
+     "ro": "Sunt alergic la arahide."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the",
+     "is",
+     "menu",
+     "on the board"
+    ],
+    "answer": "the menu is on the board",
+    "hint": {
+     "en": "The menu is on the board.",
+     "ru": "Меню на доске.",
+     "ua": "Меню на дошці.",
+     "pl": "Jadłospis jest na tablicy.",
+     "ro": "Meniul e pe panou."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "I'll",
+     "the",
+     "tell",
+     "cook"
+    ],
+    "answer": "i'll tell the cook",
+    "hint": {
+     "en": "I'll tell the cook.",
+     "ru": "Я передам повару.",
+     "ua": "Я передам кухарю.",
+     "pl": "Przekażę kucharzowi.",
+     "ro": "Îi spun bucătarului."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "Under the MLC, food and drinking water on board are…",
+    "options": [
+     "paid by each seafarer",
+     "half price",
+     "free of charge",
+     "paid by the agent"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "MLC Regulation 3.2: free of charge for seafarers.",
+     "ru": "MLC, Правило 3.2: для моряков бесплатно.",
+     "ua": "MLC, Правило 3.2: для моряків безкоштовно.",
+     "pl": "MLC, Prawidło 3.2: bezpłatnie dla marynarzy.",
+     "ro": "MLC, Regula 3.2: gratuit pentru navigatori."
+    }
+   },
+   {
+    "q": "What must food on board take into account, under the MLC?",
+    "options": [
+     "The crew's religious requirements and cultural practices",
+     "Only the budget",
+     "The cook's favourite dishes",
+     "Only the Master's taste"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Standard A3.2: number of seafarers, religious requirements and cultural practices as they pertain to food.",
+     "ru": "Стандарт A3.2: число моряков, их религиозные требования и культурные обычаи в питании.",
+     "ua": "Стандарт A3.2: кількість моряків, їхні релігійні вимоги й культурні звичаї в харчуванні.",
+     "pl": "Norma A3.2: liczba marynarzy, wymogi religijne i zwyczaje kulturowe dotyczące jedzenia.",
+     "ro": "Standardul A3.2: numărul navigatorilor, cerințele religioase și practicile culturale legate de hrană."
+    }
+   },
+   {
+    "q": "What is the minimum age for a ship's cook under the MLC?",
+    "options": [
+     "21",
+     "16",
+     "18",
+     "17"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Eighteen.",
+     "ru": "Восемнадцать.",
+     "ua": "Вісімнадцять.",
+     "pl": "Osiemnaście.",
+     "ro": "Optsprezece."
+    }
+   },
+   {
+    "q": "How do you find out a crew member's diet?",
+    "options": [
+     "From their nationality",
+     "From the crew list photo",
+     "Ask them",
+     "From their name"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Ask each person — never guess from a passport or a name.",
+     "ru": "Спросите каждого — никогда не угадывайте по паспорту или имени.",
+     "ua": "Запитайте кожного — ніколи не вгадуйте за паспортом чи ім'ям.",
+     "pl": "Zapytaj każdego — nigdy nie zgaduj po paszporcie czy nazwisku.",
+     "ro": "Întreabă fiecare om — nu ghici niciodată după pașaport sau nume."
+    }
+   },
+   {
+    "q": "Which of these is pork?",
+    "options": [
+     "Turkey",
+     "Lamb",
+     "Bacon",
+     "Beef"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Bacon, ham and lard all come from pork.",
+     "ru": "Бекон, ветчина и смалец — всё это из свинины.",
+     "ua": "Бекон, шинка й смалець — усе це зі свинини.",
+     "pl": "Boczek, szynka i smalec pochodzą z wieprzowiny.",
+     "ro": "Baconul, șunca și untura vin toate din porc."
+    }
+   },
+   {
+    "q": "A vegetarian…",
+    "options": [
+     "eats only fruit",
+     "eats no meat or fish",
+     "eats nothing from animals",
+     "eats fish but not meat"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "No meat or fish; many eat eggs and dairy. A vegan eats nothing from animals.",
+     "ru": "Ни мяса, ни рыбы; многие едят яйца и молочное. Веган не ест ничего животного.",
+     "ua": "Ні м'яса, ні риби; багато хто їсть яйця й молочне. Веган не їсть нічого тваринного.",
+     "pl": "Bez mięsa i ryb; wielu je jajka i nabiał. Weganin nie je nic od zwierząt.",
+     "ro": "Fără carne și pește; mulți mănâncă ouă și lactate. Veganul nu mănâncă nimic de la animale."
+    }
+   },
+   {
+    "q": "A label says \"may contain nuts\". A crew member has a nut allergy. You…",
+    "options": [
+     "ask the Master",
+     "do not give it to them",
+     "remove the nuts you can see",
+     "give a small portion"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "\"May contain\" means no for an allergic person.",
+     "ru": "«May contain» для аллергика значит «нельзя».",
+     "ua": "«May contain» для алергіка означає «не можна».",
+     "pl": "„May contain” dla alergika znaczy „nie”.",
+     "ro": "„May contain” înseamnă „nu” pentru un alergic."
+    }
+   },
+   {
+    "q": "Swelling of the lips and difficulty breathing after a meal is…",
+    "options": [
+     "a medical emergency",
+     "a sign of hunger",
+     "nothing to worry about",
+     "normal after spicy food"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "It can be anaphylaxis: call the officer on watch at once.",
+     "ru": "Это может быть анафилаксия: сразу зовите вахтенного помощника.",
+     "ua": "Це може бути анафілаксія: одразу кличте вахтового помічника.",
+     "pl": "To może być anafilaksja: natychmiast wołaj oficera wachtowego.",
+     "ro": "Poate fi anafilaxie: cheamă imediat ofițerul de cart."
+    }
+   },
+   {
+    "q": "How do you prepare food for a person with an allergy?",
+    "options": [
+     "First, with a clean board, pan and utensils",
+     "Last, with the same tools",
+     "Only on Fridays",
+     "Any time, it doesn't matter"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "First and separately, then label it.",
+     "ru": "Первым и отдельно, потом с этикеткой.",
+     "ua": "Першою й окремо, потім з етикеткою.",
+     "pl": "Najpierw i osobno, potem z etykietą.",
+     "ro": "Primul și separat, apoi cu etichetă."
+    }
+   },
+   {
+    "q": "Many Muslim seafarers…",
+    "options": [
+     "do not drink water",
+     "do not eat rice",
+     "eat only halal meat and no pork",
+     "eat only fish"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Halal meat, no pork — but always ask each person.",
+     "ru": "Халяльное мясо, без свинины — но всегда спрашивайте каждого.",
+     "ua": "Халяльне м'ясо, без свинини — але завжди питайте кожного.",
+     "pl": "Mięso halal, bez wieprzowiny — ale zawsze pytaj każdego.",
+     "ro": "Carne halal, fără porc — dar întreabă mereu fiecare om."
+    }
+   },
+   {
+    "q": "I'm allergic ___ peanuts.",
+    "options": [
+     "on",
+     "with",
+     "to",
+     "from"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Allergic to.",
+     "ru": "Allergic to.",
+     "ua": "Allergic to.",
+     "pl": "Allergic to.",
+     "ro": "Allergic to."
+    }
+   },
+   {
+    "q": "We ___ have soup at lunch.",
+    "options": [
+     "usually",
+     "once a week",
+     "on Fridays",
+     "every"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "One-word adverbs go before the verb; time phrases go at the end.",
+     "ru": "Наречия из одного слова — перед глаголом, выражения времени — в конце.",
+     "ua": "Прислівники з одного слова — перед дієсловом, вирази часу — в кінці.",
+     "pl": "Jednowyrazowe przysłówki przed czasownikiem, określenia czasu na końcu.",
+     "ro": "Adverbele dintr-un cuvânt înaintea verbului, expresiile de timp la sfârșit."
+    }
+   },
+   {
+    "q": "21 crew, 7 days, 12 dollars per person per day. What is the week's budget?",
+    "options": [
+     "840 dollars",
+     "2,100 dollars",
+     "252 dollars",
+     "1,764 dollars"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "21 × 7 × 12 = 1,764.",
+     "ru": "21 × 7 × 12 = 1764.",
+     "ua": "21 × 7 × 12 = 1764.",
+     "pl": "21 × 7 × 12 = 1764.",
+     "ro": "21 × 7 × 12 = 1.764."
+    }
+   },
+   {
+    "q": "What do you do with warm leftovers?",
+    "options": [
+     "Cool them quickly, cover, label with the date",
+     "Put them straight into a full cold room",
+     "Throw them over the side at once",
+     "Leave them on the stove overnight"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Cool quickly, cover, label, use soon; food waste goes under MARPOL Annex V.",
+     "ru": "Быстро охладить, накрыть, подписать, использовать скоро; отходы — по MARPOL, Приложение V.",
+     "ua": "Швидко охолодити, накрити, підписати, використати незабаром; відходи — за MARPOL, Додаток V.",
+     "pl": "Szybko schłodzić, przykryć, oznaczyć, zużyć wkrótce; odpady według MARPOL, Załącznik V.",
+     "ro": "Răcești repede, acoperi, etichetezi, folosești curând; resturile după MARPOL Anexa V."
+    }
+   },
+   {
+    "q": "A crew member says the curry is too spicy. The messman says…",
+    "options": [
+     "\"I'll tell the cook.\"",
+     "\"Eat it anyway.\"",
+     "\"That's your problem.\"",
+     "\"No more curry.\""
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Thank them, pass it on — and really tell the cook.",
+     "ru": "Поблагодарить, передать — и правда сказать повару.",
+     "ua": "Подякувати, передати — і справді сказати кухарю.",
+     "pl": "Podziękować, przekazać — i naprawdę powiedzieć kucharzowi.",
+     "ro": "Mulțumești, transmiți — și chiar îi spui bucătarului."
+    }
+   }
+  ]
+ }
+}

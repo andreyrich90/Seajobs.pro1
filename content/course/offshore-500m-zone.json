@@ -1,0 +1,2202 @@
+{
+ "slug": "offshore-500m-zone",
+ "module": 30,
+ "position": 1,
+ "free": false,
+ "track": "offshore",
+ "audience": "all",
+ "title": {
+  "en": "Offshore: the 500-metre zone, DP and crane work",
+  "ru": "Офшор: зона 500 метров, DP и работа с краном",
+  "ua": "Офшор: зона 500 метрів, DP і робота з краном",
+  "pl": "Offshore: strefa 500 metrów, DP i praca z dźwigiem",
+  "ro": "Offshore: zona de 500 de metri, DP și lucrul cu macaraua"
+ },
+ "summary": {
+  "en": "A supply vessel calls a platform to enter the 500-metre zone, then the first crane lift is stopped twice — by a caught tag line and a DP yellow alert: positions, weather, alert levels and crane commands.",
+  "ru": "Судно снабжения вызывает платформу, чтобы войти в зону 500 метров, а первый подъём краном дважды останавливают — из-за оттяжки и жёлтого статуса DP: позиции, погода, уровни тревоги и команды крану.",
+  "ua": "Судно постачання викликає платформу, щоб увійти в зону 500 метрів, а перший підйом краном двічі зупиняють — через відтяжку й жовтий статус DP: позиції, погода, рівні тривоги й команди крану.",
+  "pl": "Statek zaopatrzeniowy wywołuje platformę, by wejść w strefę 500 metrów, a pierwsze podniesienie dźwigiem jest dwa razy zatrzymane — przez linę kierunkową i żółty alarm DP: pozycje, pogoda, poziomy alarmowe i komendy dla dźwigu.",
+  "ro": "O navă de aprovizionare cheamă platforma ca să intre în zona de 500 de metri, apoi prima ridicare cu macaraua e oprită de două ori — de o parâmă agățată și de o alertă DP galbenă: poziții, vreme, niveluri de alertă și comenzi pentru macara."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases for offshore work: installation, safety zone, dynamic positioning, thruster, banksman, tag line, suspended load, backload…",
+    "know the 500-metre safety zone, how DP and its classes work, what green, yellow and red mean, the rules of crane work and why weather limits stop the job",
+    "follow a call to a platform and a crane lift with a DP alert by ear",
+    "give short radio commands to a crane, and report status with -ing and the Present Perfect"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз для работы в офшоре: installation, safety zone, dynamic positioning, thruster, banksman, tag line, suspended load, backload…",
+    "узнаете про пятисотметровую зону, как работает DP и его классы, что значат зелёный, жёлтый и красный, правила работы с краном и почему погода останавливает работу",
+    "поймёте на слух вызов платформы и подъём краном с тревогой DP",
+    "научитесь давать крану короткие команды по рации и докладывать о состоянии с -ing и Present Perfect"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз для роботи в офшорі: installation, safety zone, dynamic positioning, thruster, banksman, tag line, suspended load, backload…",
+    "дізнаєтеся про п'ятисотметрову зону, як працює DP і його класи, що означають зелений, жовтий і червоний, правила роботи з краном і чому погода зупиняє роботу",
+    "зрозумієте на слух виклик платформи й підйом краном із тривогою DP",
+    "навчитеся давати крану короткі команди по рації й доповідати про стан з -ing і Present Perfect"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów do pracy w offshore: installation, safety zone, dynamic positioning, thruster, banksman, tag line, suspended load, backload…",
+    "dowiesz się o strefie 500 metrów, jak działa DP i jego klasy, co znaczy zielony, żółty i czerwony, zasady pracy z dźwigiem i dlaczego pogoda przerywa pracę",
+    "zrozumiesz ze słuchu wywołanie platformy i podnoszenie dźwigiem z alarmem DP",
+    "nauczysz się dawać dźwigowi krótkie komendy przez radio i meldować stan z -ing i Present Perfect"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii pentru lucrul offshore: installation, safety zone, dynamic positioning, thruster, banksman, tag line, suspended load, backload…",
+    "aflați despre zona de siguranță de 500 de metri, cum funcționează DP și clasele lui, ce înseamnă verde, galben și roșu, regulile lucrului cu macaraua și de ce vremea oprește lucrul",
+    "înțelegeți după ureche apelul către o platformă și o ridicare cu macaraua cu alertă DP",
+    "dați comenzi scurte la radio macaralei și raportați starea cu -ing și Present Perfect"
+   ]
+  },
+  "words": [
+   {
+    "w": "offshore",
+    "ipa": "/ˌɒfˈʃɔː/",
+    "cyr": "офшо́:",
+    "tr": {
+     "en": "at sea, away from the coast — the oil, gas and wind industry at sea",
+     "ru": "офшор, морской (нефтегаз и ветроэнергетика в море)",
+     "ua": "офшор, морський (нафтогаз і вітроенергетика в морі)",
+     "pl": "offshore, na morzu (ropa, gaz i wiatr na morzu)",
+     "ro": "offshore, în larg (petrol, gaze și eoliene pe mare)"
+    },
+    "ex": "I want to move from deep sea to offshore.",
+    "exTr": {
+     "ru": "Хочу перейти из дальнего плавания в офшор.",
+     "ua": "Хочу перейти з далекого плавання в офшор.",
+     "pl": "Chcę przejść z żeglugi oceanicznej do offshore.",
+     "ro": "Vreau să trec de la navigația de lung curs la offshore."
+    },
+    "forms": [
+     "offshore"
+    ]
+   },
+   {
+    "w": "installation",
+    "ipa": "/ˌɪnstəˈleɪʃn/",
+    "cyr": "инстэле́йшн",
+    "tr": {
+     "en": "a fixed or floating structure at sea: a platform, a rig, a wind turbine",
+     "ru": "морская установка (платформа, буровая, ветряк)",
+     "ua": "морська установка (платформа, бурова, вітряк)",
+     "pl": "instalacja morska (platforma, wiertnia, turbina)",
+     "ro": "instalație marină (platformă, sondă, turbină)"
+    },
+    "ex": "Call the installation before you enter the zone.",
+    "exTr": {
+     "ru": "Вызовите установку, прежде чем входить в зону.",
+     "ua": "Викличте установку, перш ніж входити в зону.",
+     "pl": "Wywołaj instalację, zanim wejdziesz w strefę.",
+     "ro": "Cheamă instalația înainte să intri în zonă."
+    },
+    "forms": [
+     "installation",
+     "installations"
+    ]
+   },
+   {
+    "w": "platform",
+    "ipa": "/ˈplætfɔːm/",
+    "cyr": "плэ́тфо:м",
+    "tr": {
+     "en": "a large structure at sea for producing oil or gas",
+     "ru": "платформа",
+     "ua": "платформа",
+     "pl": "platforma",
+     "ro": "platformă"
+    },
+    "ex": "The platform crane will lift the containers.",
+    "exTr": {
+     "ru": "Контейнеры поднимет кран платформы.",
+     "ua": "Контейнери підніме кран платформи.",
+     "pl": "Kontenery podniesie dźwig platformy.",
+     "ro": "Macaraua platformei va ridica containerele."
+    },
+    "forms": [
+     "platform",
+     "platforms",
+     "rig",
+     "rigs"
+    ]
+   },
+   {
+    "w": "supply vessel",
+    "ipa": "/səˈplaɪ ˌvesl/",
+    "cyr": "сэпла́й вэсл",
+    "tr": {
+     "en": "a ship that brings cargo, fuel and water to installations (a PSV)",
+     "ru": "судно снабжения (PSV)",
+     "ua": "судно постачання (PSV)",
+     "pl": "statek zaopatrzeniowy (PSV)",
+     "ro": "navă de aprovizionare (PSV)"
+    },
+    "ex": "Our supply vessel carries deck cargo, fuel and water.",
+    "exTr": {
+     "ru": "Наше судно снабжения везёт палубный груз, топливо и воду.",
+     "ua": "Наше судно постачання везе палубний вантаж, пальне й воду.",
+     "pl": "Nasz statek zaopatrzeniowy wiezie ładunek pokładowy, paliwo i wodę.",
+     "ro": "Nava noastră de aprovizionare duce marfă pe punte, combustibil și apă."
+    },
+    "forms": [
+     "supply vessel",
+     "PSV",
+     "vessel"
+    ]
+   },
+   {
+    "w": "safety zone",
+    "ipa": "/ˈseɪfti zəʊn/",
+    "cyr": "сэ́йфти зоун",
+    "tr": {
+     "en": "the area around an installation, up to 500 metres, that ships may enter only with permission",
+     "ru": "зона безопасности (до 500 м вокруг установки)",
+     "ua": "зона безпеки (до 500 м навколо установки)",
+     "pl": "strefa bezpieczeństwa (do 500 m wokół instalacji)",
+     "ro": "zonă de siguranță (până la 500 m în jurul instalației)"
+    },
+    "ex": "We are now inside the five hundred metre safety zone.",
+    "exTr": {
+     "ru": "Мы внутри пятисотметровой зоны безопасности.",
+     "ua": "Ми всередині п'ятисотметрової зони безпеки.",
+     "pl": "Jesteśmy w strefie bezpieczeństwa pięciuset metrów.",
+     "ro": "Suntem acum în zona de siguranță de cinci sute de metri."
+    },
+    "forms": [
+     "safety zone",
+     "zone",
+     "500 metre zone"
+    ]
+   },
+   {
+    "w": "dynamic positioning",
+    "ipa": "/daɪˌnæmɪk pəˈzɪʃənɪŋ/",
+    "cyr": "дайнэ́мик пэзи́шэнин",
+    "tr": {
+     "en": "a computer system that keeps the ship in one position with its thrusters (DP)",
+     "ru": "динамическое позиционирование (DP)",
+     "ua": "динамічне позиціонування (DP)",
+     "pl": "pozycjonowanie dynamiczne (DP)",
+     "ro": "poziționare dinamică (DP)"
+    },
+    "ex": "The vessel is on dynamic positioning next to the platform.",
+    "exTr": {
+     "ru": "Судно на динамическом позиционировании рядом с платформой.",
+     "ua": "Судно на динамічному позиціонуванні поруч із платформою.",
+     "pl": "Statek jest na pozycjonowaniu dynamicznym obok platformy.",
+     "ro": "Nava este pe poziționare dinamică lângă platformă."
+    },
+    "forms": [
+     "dynamic positioning",
+     "DP"
+    ]
+   },
+   {
+    "w": "thruster",
+    "ipa": "/ˈθrʌstə/",
+    "cyr": "сра́стэ",
+    "tr": {
+     "en": "a propeller that pushes the ship sideways or in any direction",
+     "ru": "подруливающее устройство, движитель",
+     "ua": "підрулювальний пристрій, рушій",
+     "pl": "pędnik (ster strumieniowy)",
+     "ro": "propulsor (thruster)"
+    },
+    "ex": "We have an alarm on the bow thruster.",
+    "exTr": {
+     "ru": "У нас тревога на носовом подруливающем устройстве.",
+     "ua": "У нас тривога на носовому підрулювальному пристрої.",
+     "pl": "Mamy alarm na pędniku dziobowym.",
+     "ro": "Avem o alarmă la propulsorul de prova."
+    },
+    "forms": [
+     "thruster",
+     "thrusters"
+    ]
+   },
+   {
+    "w": "position reference",
+    "ipa": "/pəˈzɪʃn ˌrefrəns/",
+    "cyr": "пэзи́шн рэ́фрэнс",
+    "tr": {
+     "en": "a system that tells DP where the ship is: satellite, laser or radar",
+     "ru": "система определения позиции (для DP)",
+     "ua": "система визначення позиції (для DP)",
+     "pl": "system odniesienia pozycji (dla DP)",
+     "ro": "sistem de referință a poziției (pentru DP)"
+    },
+    "ex": "We have two position references online: satellite and laser.",
+    "exTr": {
+     "ru": "У нас работают две системы позиции: спутник и лазер.",
+     "ua": "У нас працюють дві системи позиції: супутник і лазер.",
+     "pl": "Mamy dwa systemy odniesienia pozycji: satelita i laser.",
+     "ro": "Avem două sisteme de referință active: satelit și laser."
+    },
+    "forms": [
+     "position reference",
+     "position references",
+     "reference"
+    ]
+   },
+   {
+    "w": "DP operator",
+    "ipa": "/ˌdiː ˈpiː ˌɒpəreɪtə/",
+    "cyr": "ди: пи: о́пэрэйтэ",
+    "tr": {
+     "en": "the officer trained to run the DP system (a DPO)",
+     "ru": "оператор DP (DPO)",
+     "ua": "оператор DP (DPO)",
+     "pl": "operator DP (DPO)",
+     "ro": "operator DP (DPO)"
+    },
+    "ex": "The DP operator watches the screens all the time.",
+    "exTr": {
+     "ru": "Оператор DP постоянно следит за экранами.",
+     "ua": "Оператор DP постійно стежить за екранами.",
+     "pl": "Operator DP cały czas obserwuje ekrany.",
+     "ro": "Operatorul DP urmărește ecranele tot timpul."
+    },
+    "forms": [
+     "DP operator",
+     "DPO",
+     "operator"
+    ]
+   },
+   {
+    "w": "alert",
+    "ipa": "/əˈlɜːt/",
+    "cyr": "элё́:т",
+    "tr": {
+     "en": "a warning level: green, advisory, yellow, red",
+     "ru": "уровень тревоги (зелёный, жёлтый, красный)",
+     "ua": "рівень тривоги (зелений, жовтий, червоний)",
+     "pl": "poziom alarmowy (zielony, żółty, czerwony)",
+     "ro": "nivel de alertă (verde, galben, roșu)"
+    },
+    "ex": "DP alert status is yellow — stop the crane.",
+    "exTr": {
+     "ru": "Статус DP — жёлтый: остановите кран.",
+     "ua": "Статус DP — жовтий: зупиніть кран.",
+     "pl": "Status DP jest żółty — zatrzymaj dźwig.",
+     "ro": "Statusul DP e galben — opriți macaraua."
+    },
+    "forms": [
+     "alert",
+     "alerts",
+     "status"
+    ]
+   },
+   {
+    "w": "standby vessel",
+    "ipa": "/ˈstændbaɪ ˌvesl/",
+    "cyr": "стэ́ндбай вэсл",
+    "tr": {
+     "en": "a vessel that stays near an installation for rescue",
+     "ru": "дежурное спасательное судно",
+     "ua": "чергове рятувальне судно",
+     "pl": "statek dyżurny (ratowniczy)",
+     "ro": "navă de gardă (de salvare)"
+    },
+    "ex": "The standby vessel is on the west side.",
+    "exTr": {
+     "ru": "Дежурное судно с западной стороны.",
+     "ua": "Чергове судно із західного боку.",
+     "pl": "Statek dyżurny jest po zachodniej stronie.",
+     "ro": "Nava de gardă e pe partea de vest."
+    },
+    "forms": [
+     "standby vessel",
+     "standby",
+     "ERRV"
+    ]
+   },
+   {
+    "w": "crane operator",
+    "ipa": "/ˈkreɪn ˌɒpəreɪtə/",
+    "cyr": "крэйн о́пэрэйтэ",
+    "tr": {
+     "en": "the person who drives the crane",
+     "ru": "крановщик",
+     "ua": "кранівник",
+     "pl": "operator dźwigu",
+     "ro": "macaragiu"
+    },
+    "ex": "The crane operator cannot see the deck well.",
+    "exTr": {
+     "ru": "Крановщику плохо видно палубу.",
+     "ua": "Кранівникові погано видно палубу.",
+     "pl": "Operator dźwigu słabo widzi pokład.",
+     "ro": "Macaragiul nu vede bine puntea."
+    },
+    "forms": [
+     "crane operator",
+     "crane",
+     "cranes"
+    ]
+   },
+   {
+    "w": "banksman",
+    "ipa": "/ˈbæŋksmən/",
+    "cyr": "бэ́нксмэн",
+    "tr": {
+     "en": "the one person on deck who gives signals to the crane",
+     "ru": "сигнальщик (стропальщик, подающий сигналы крану)",
+     "ua": "сигнальник (стропальник, що подає сигнали крану)",
+     "pl": "sygnalista (hakowy dający sygnały dźwigowi)",
+     "ro": "semnalizator (cel care dă semnale macaralei)"
+    },
+    "ex": "Only the banksman talks to the crane.",
+    "exTr": {
+     "ru": "С краном говорит только сигнальщик.",
+     "ua": "З краном говорить лише сигнальник.",
+     "pl": "Z dźwigiem rozmawia tylko sygnalista.",
+     "ro": "Doar semnalizatorul vorbește cu macaraua."
+    },
+    "forms": [
+     "banksman",
+     "banksmen",
+     "signaller"
+    ]
+   },
+   {
+    "w": "hook",
+    "ipa": "/hʊk/",
+    "cyr": "хук",
+    "tr": {
+     "en": "the curved metal piece at the end of the crane wire",
+     "ru": "гак (крюк)",
+     "ua": "гак (крюк)",
+     "pl": "hak",
+     "ro": "cârlig"
+    },
+    "ex": "Hook down slowly.",
+    "exTr": {
+     "ru": "Гак вниз, медленно.",
+     "ua": "Гак униз, повільно.",
+     "pl": "Hak w dół, powoli.",
+     "ro": "Cârligul jos, încet."
+    },
+    "forms": [
+     "hook",
+     "hooks"
+    ]
+   },
+   {
+    "w": "sling",
+    "ipa": "/slɪŋ/",
+    "cyr": "слин",
+    "tr": {
+     "en": "a wire or strap that holds the load on the hook",
+     "ru": "строп",
+     "ua": "строп",
+     "pl": "zawiesie",
+     "ro": "chingă (sling)"
+    },
+    "ex": "Check the certificate of the slings.",
+    "exTr": {
+     "ru": "Проверьте сертификат стропов.",
+     "ua": "Перевірте сертифікат стропів.",
+     "pl": "Sprawdź certyfikat zawiesi.",
+     "ro": "Verifică certificatul chingilor."
+    },
+    "forms": [
+     "sling",
+     "slings"
+    ]
+   },
+   {
+    "w": "tag line",
+    "ipa": "/ˈtæɡ laɪn/",
+    "cyr": "тэг лайн",
+    "tr": {
+     "en": "a rope tied to a load to guide it without touching it",
+     "ru": "оттяжка (верёвка для направления груза)",
+     "ua": "відтяжка (мотузка для спрямування вантажу)",
+     "pl": "lina kierunkowa (do prowadzenia ładunku)",
+     "ro": "parâmă de ghidare (tag line)"
+    },
+    "ex": "Use the tag line — never push the load by hand.",
+    "exTr": {
+     "ru": "Используйте оттяжку — никогда не толкайте груз руками.",
+     "ua": "Використовуйте відтяжку — ніколи не штовхайте вантаж руками.",
+     "pl": "Używaj liny kierunkowej — nigdy nie pchaj ładunku ręką.",
+     "ro": "Folosește parâma de ghidare — nu împinge niciodată sarcina cu mâna."
+    },
+    "forms": [
+     "tag line",
+     "tag lines"
+    ]
+   },
+   {
+    "w": "suspended load",
+    "ipa": "/səˈspendɪd ˈləʊd/",
+    "cyr": "сэспэ́ндид лоуд",
+    "tr": {
+     "en": "a load hanging from a crane",
+     "ru": "груз на весу",
+     "ua": "вантаж на вазі",
+     "pl": "ładunek zawieszony",
+     "ro": "sarcină suspendată"
+    },
+    "ex": "Never stand under a suspended load.",
+    "exTr": {
+     "ru": "Никогда не стойте под грузом.",
+     "ua": "Ніколи не стійте під вантажем.",
+     "pl": "Nigdy nie stój pod zawieszonym ładunkiem.",
+     "ro": "Nu sta niciodată sub o sarcină suspendată."
+    },
+    "forms": [
+     "suspended load",
+     "load",
+     "loads"
+    ]
+   },
+   {
+    "w": "backload",
+    "ipa": "/ˈbækləʊd/",
+    "cyr": "бэ́клоуд",
+    "tr": {
+     "en": "cargo going from the installation back to the ship and to shore",
+     "ru": "обратный груз (с установки на берег)",
+     "ua": "зворотний вантаж (з установки на берег)",
+     "pl": "ładunek powrotny (z instalacji na ląd)",
+     "ro": "marfă de retur (de la instalație la țărm)"
+    },
+    "ex": "We have six lifts of backload.",
+    "exTr": {
+     "ru": "У нас шесть подъёмов обратного груза.",
+     "ua": "У нас шість підйомів зворотного вантажу.",
+     "pl": "Mamy sześć podnoszeń ładunku powrotnego.",
+     "ro": "Avem șase ridicări de marfă de retur."
+    },
+    "forms": [
+     "backload",
+     "backloads",
+     "backloading"
+    ]
+   },
+   {
+    "w": "deck cargo",
+    "ipa": "/ˈdek ˌkɑːɡəʊ/",
+    "cyr": "дэк ка́:гоу",
+    "tr": {
+     "en": "containers, pipes and baskets carried on the open deck",
+     "ru": "палубный груз",
+     "ua": "палубний вантаж",
+     "pl": "ładunek pokładowy",
+     "ro": "marfă pe punte"
+    },
+    "ex": "The deck cargo is lashed for the passage.",
+    "exTr": {
+     "ru": "Палубный груз раскреплён на переход.",
+     "ua": "Палубний вантаж закріплено на перехід.",
+     "pl": "Ładunek pokładowy jest zamocowany na rejs.",
+     "ro": "Marfa de pe punte e amarată pentru marș."
+    },
+    "forms": [
+     "deck cargo"
+    ]
+   },
+   {
+    "w": "lift",
+    "ipa": "/lɪft/",
+    "cyr": "лифт",
+    "tr": {
+     "en": "one load moved by the crane; also: to raise",
+     "ru": "подъём (одна операция крана); поднимать",
+     "ua": "підйом (одна операція крана); піднімати",
+     "pl": "podniesienie (jeden ruch dźwigu); podnosić",
+     "ro": "o ridicare (o manevră a macaralei); a ridica"
+    },
+    "ex": "We have twelve lifts for the platform.",
+    "exTr": {
+     "ru": "У нас двенадцать подъёмов для платформы.",
+     "ua": "У нас дванадцять підйомів для платформи.",
+     "pl": "Mamy dwanaście podniesień dla platformy.",
+     "ro": "Avem douăsprezece ridicări pentru platformă."
+    },
+    "forms": [
+     "lift",
+     "lifts",
+     "lifted",
+     "lifting"
+    ]
+   },
+   {
+    "w": "swell",
+    "ipa": "/swel/",
+    "cyr": "суэл",
+    "tr": {
+     "en": "long waves made by wind far away",
+     "ru": "зыбь",
+     "ua": "брижі (мертва хвиля)",
+     "pl": "martwa fala",
+     "ro": "hulă"
+    },
+    "ex": "The swell is one and a half metres.",
+    "exTr": {
+     "ru": "Зыбь — полтора метра.",
+     "ua": "Мертва хвиля — півтора метра.",
+     "pl": "Martwa fala ma półtora metra.",
+     "ro": "Hula este de un metru și jumătate."
+    },
+    "forms": [
+     "swell",
+     "swells"
+    ]
+   },
+   {
+    "w": "gust",
+    "ipa": "/ɡʌst/",
+    "cyr": "гаст",
+    "tr": {
+     "en": "a short, strong increase of the wind",
+     "ru": "порыв ветра",
+     "ua": "порив вітру",
+     "pl": "poryw wiatru",
+     "ro": "rafală"
+    },
+    "ex": "The wind is twenty knots, gusting thirty.",
+    "exTr": {
+     "ru": "Ветер двадцать узлов, порывы до тридцати.",
+     "ua": "Вітер двадцять вузлів, пориви до тридцяти.",
+     "pl": "Wiatr dwadzieścia węzłów, w porywach trzydzieści.",
+     "ro": "Vântul are douăzeci de noduri, cu rafale de treizeci."
+    },
+    "forms": [
+     "gust",
+     "gusts",
+     "gusting"
+    ]
+   },
+   {
+    "w": "field",
+    "ipa": "/fiːld/",
+    "cyr": "фи:лд",
+    "tr": {
+     "en": "an area at sea where oil or gas is produced, with its installations",
+     "ru": "месторождение",
+     "ua": "родовище",
+     "pl": "złoże",
+     "ro": "zăcământ"
+    },
+    "ex": "Each field has its own rules for vessels.",
+    "exTr": {
+     "ru": "У каждого месторождения свои правила для судов.",
+     "ua": "У кожного родовища свої правила для суден.",
+     "pl": "Każde złoże ma własne zasady dla statków.",
+     "ro": "Fiecare zăcământ are propriile reguli pentru nave."
+    },
+    "forms": [
+     "field",
+     "fields"
+    ]
+   },
+   {
+    "w": "in position",
+    "ipa": "/ɪn pəˈzɪʃn/",
+    "cyr": "ин пэзи́шн",
+    "tr": {
+     "en": "at the agreed place, ready to work",
+     "ru": "на позиции",
+     "ua": "на позиції",
+     "pl": "na pozycji",
+     "ro": "în poziție"
+    },
+    "ex": "Report when you are in position.",
+    "exTr": {
+     "ru": "Доложите, когда будете на позиции.",
+     "ua": "Доповідайте, коли будете на позиції.",
+     "pl": "Zamelduj, gdy będziesz na pozycji.",
+     "ro": "Raportează când ești în poziție."
+    },
+    "forms": [
+     "in position",
+     "position"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Request permission to enter the five hundred metre zone.",
+    "tr": {
+     "ru": "Прошу разрешения войти в пятисотметровую зону.",
+     "ua": "Прошу дозволу увійти в п'ятисотметрову зону.",
+     "pl": "Proszę o zgodę na wejście w strefę pięciuset metrów.",
+     "ro": "Cer permisiunea de a intra în zona de cinci sute de metri."
+    },
+    "note": {
+     "en": "Every vessel asks first. Without permission, you stay outside.",
+     "ru": "Каждое судно сначала спрашивает. Без разрешения остаётесь снаружи.",
+     "ua": "Кожне судно спершу питає. Без дозволу залишаєтеся ззовні.",
+     "pl": "Każdy statek najpierw pyta. Bez zgody zostajesz na zewnątrz.",
+     "ro": "Fiecare navă întreabă întâi. Fără permisiune rămâi afară."
+    }
+   },
+   {
+    "en": "Our five hundred metre checklist is completed.",
+    "tr": {
+     "ru": "Наш чек-лист для пятисотметровой зоны выполнен.",
+     "ua": "Наш чек-лист для п'ятисотметрової зони виконано.",
+     "pl": "Nasza lista kontrolna strefy pięciuset metrów jest wykonana.",
+     "ro": "Lista noastră pentru zona de cinci sute de metri e completă."
+    }
+   },
+   {
+    "en": "DP status is green.",
+    "tr": {
+     "ru": "Статус DP — зелёный.",
+     "ua": "Статус DP — зелений.",
+     "pl": "Status DP jest zielony.",
+     "ro": "Statusul DP e verde."
+    }
+   },
+   {
+    "en": "Set up on the east side, under the starboard crane.",
+    "tr": {
+     "ru": "Становитесь с восточной стороны, под правым краном.",
+     "ua": "Ставайте зі східного боку, під правим краном.",
+     "pl": "Ustawcie się po wschodniej stronie, pod prawym dźwigiem.",
+     "ro": "Poziționați-vă pe partea de est, sub macaraua din dreapta."
+    }
+   },
+   {
+    "en": "Report when you are in position.",
+    "tr": {
+     "ru": "Доложите, когда будете на позиции.",
+     "ua": "Доповідайте, коли будете на позиції.",
+     "pl": "Zameldujcie, gdy będziecie na pozycji.",
+     "ro": "Raportați când sunteți în poziție."
+    }
+   },
+   {
+    "en": "Hook down slowly.",
+    "tr": {
+     "ru": "Гак вниз, медленно.",
+     "ua": "Гак униз, повільно.",
+     "pl": "Hak w dół, powoli.",
+     "ro": "Cârligul jos, încet."
+    }
+   },
+   {
+    "en": "The crew are clear. Take the weight.",
+    "tr": {
+     "ru": "Экипаж отошёл. Выбирайте слабину (берите вес).",
+     "ua": "Екіпаж відійшов. Вибирайте слабину (беріть вагу).",
+     "pl": "Załoga odsunięta. Napnij (weź ciężar).",
+     "ro": "Echipajul s-a retras. Luați greutatea."
+    },
+    "note": {
+     "en": "\"Take the weight\": lift until the slings are tight, but the load is still on deck.",
+     "ru": "«Take the weight» — выбрать, пока стропы не натянутся, но груз ещё на палубе.",
+     "ua": "«Take the weight» — вибрати, доки стропи не натягнуться, але вантаж ще на палубі.",
+     "pl": "„Take the weight” — podnosić, aż zawiesia się napną, ale ładunek jest jeszcze na pokładzie.",
+     "ro": "„Take the weight” — ridici până se întind chingile, dar sarcina e încă pe punte."
+    }
+   },
+   {
+    "en": "Stop, stop! The tag line is caught.",
+    "tr": {
+     "ru": "Стоп, стоп! Оттяжка зацепилась.",
+     "ua": "Стоп, стоп! Відтяжка зачепилася.",
+     "pl": "Stop, stop! Lina kierunkowa się zaczepiła.",
+     "ro": "Stop, stop! Parâma de ghidare s-a agățat."
+    }
+   },
+   {
+    "en": "Never stand under a suspended load.",
+    "tr": {
+     "ru": "Никогда не стойте под грузом на весу.",
+     "ua": "Ніколи не стійте під вантажем на вазі.",
+     "pl": "Nigdy nie stój pod zawieszonym ładunkiem.",
+     "ro": "Nu sta niciodată sub o sarcină suspendată."
+    },
+    "note": {
+     "en": "The first rule of every lift. Also: never stand between the load and anything solid.",
+     "ru": "Первое правило любого подъёма. И ещё: никогда не стойте между грузом и чем-то твёрдым.",
+     "ua": "Перше правило будь-якого підйому. І ще: ніколи не стійте між вантажем і чимось твердим.",
+     "pl": "Pierwsza zasada każdego podnoszenia. I jeszcze: nigdy nie stój między ładunkiem a czymś twardym.",
+     "ro": "Prima regulă a oricărei ridicări. Și: nu sta niciodată între sarcină și ceva solid."
+    }
+   },
+   {
+    "en": "All stop. Crew clear of the cargo deck.",
+    "tr": {
+     "ru": "Всё стоп. Экипажу покинуть грузовую палубу.",
+     "ua": "Усе стоп. Екіпажу залишити вантажну палубу.",
+     "pl": "Wszystko stop. Załoga z dala od pokładu ładunkowego.",
+     "ro": "Totul stop. Echipajul să părăsească puntea de marfă."
+    }
+   },
+   {
+    "en": "The wind is twenty knots, gusting thirty.",
+    "tr": {
+     "ru": "Ветер двадцать узлов, порывы тридцать.",
+     "ua": "Вітер двадцять вузлів, пориви тридцять.",
+     "pl": "Wiatr dwadzieścia węzłów, w porywach trzydzieści.",
+     "ro": "Vântul are douăzeci de noduri, cu rafale de treizeci."
+    }
+   },
+   {
+    "en": "We are leaving the zone.",
+    "tr": {
+     "ru": "Мы выходим из зоны.",
+     "ua": "Ми виходимо із зони.",
+     "pl": "Opuszczamy strefę.",
+     "ro": "Părăsim zona."
+    },
+    "note": {
+     "en": "Say it to the installation when you go out, so they know where you are.",
+     "ru": "Скажите это установке при выходе, чтобы там знали, где вы.",
+     "ua": "Скажіть це установці при виході, щоб там знали, де ви.",
+     "pl": "Powiedz to instalacji przy wyjściu, żeby wiedzieli, gdzie jesteś.",
+     "ro": "Spune-i asta instalației când ieși, ca să știe unde ești."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Working offshore: the zone, DP and the crane",
+    "ru": "Работа в офшоре: зона, DP и кран",
+    "ua": "Робота в офшорі: зона, DP і кран",
+    "pl": "Praca w offshore: strefa, DP i dźwig",
+    "ro": "Lucrul offshore: zona, DP și macaraua"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "The 500-metre safety zone",
+      "ru": "Пятисотметровая зона безопасности",
+      "ua": "П'ятисотметрова зона безпеки",
+      "pl": "Strefa bezpieczeństwa 500 metrów",
+      "ro": "Zona de siguranță de 500 de metri"
+     },
+     "body": {
+      "en": "• A coastal state may set a **safety zone** of up to **500 metres** around an offshore installation (UN Convention on the Law of the Sea, articles 60 and 80). Many countries do.\n• A vessel enters **only with permission** from the installation. Before calling, it completes its own **500-metre checklist**: equipment tested, DP checked, crew briefed, weather within limits.\n• Inside the zone the installation sets the rules: where to set up, which crane, what other work is going on.\n• A **standby vessel** often stays nearby for rescue. Keep clear of it and of any area the installation names.\n\nEach **field** has its own rules for vessels, and they come with the job: read them before you arrive.",
+      "ru": "• Прибрежное государство может установить **зону безопасности** до **500 метров** вокруг морской установки (Конвенция ООН по морскому праву, статьи 60 и 80). Многие так и делают.\n• Судно входит **только с разрешения** установки. Перед вызовом оно проходит свой **чек-лист 500 метров**: оборудование проверено, DP проверено, экипаж проинструктирован, погода в пределах.\n• Внутри зоны правила задаёт установка: где встать, какой кран, какие ещё работы идут.\n• Рядом часто стоит **дежурное спасательное судно**. Держитесь от него и от всех районов, которые называет установка, подальше.\n\nУ каждого **месторождения** свои правила для судов, их выдают вместе с работой: прочитайте до прихода.",
+      "ua": "• Прибережна держава може встановити **зону безпеки** до **500 метрів** навколо морської установки (Конвенція ООН з морського права, статті 60 і 80). Багато хто так і робить.\n• Судно входить **лише з дозволу** установки. Перед викликом воно проходить свій **чек-лист 500 метрів**: обладнання перевірено, DP перевірено, екіпаж проінструктовано, погода в межах.\n• Усередині зони правила задає установка: де стати, який кран, які ще роботи тривають.\n• Поруч часто стоїть **чергове рятувальне судно**. Тримайтеся подалі від нього й від усіх районів, які називає установка.\n\nУ кожного **родовища** свої правила для суден, їх видають разом із роботою: прочитайте до приходу.",
+      "pl": "• Państwo nadbrzeżne może ustanowić **strefę bezpieczeństwa** do **500 metrów** wokół instalacji morskiej (Konwencja ONZ o prawie morza, art. 60 i 80). Wiele krajów to robi.\n• Statek wchodzi **tylko za zgodą** instalacji. Przed wywołaniem wykonuje własną **listę kontrolną 500 metrów**: sprzęt sprawdzony, DP sprawdzone, załoga poinstruowana, pogoda w limitach.\n• W strefie zasady ustala instalacja: gdzie się ustawić, który dźwig, jakie inne prace trwają.\n• W pobliżu często stoi **statek dyżurny**. Trzymaj się z dala od niego i od obszarów wskazanych przez instalację.\n\nKażde **złoże** ma własne zasady dla statków, dostajesz je razem z pracą: przeczytaj przed przybyciem.",
+      "ro": "• Un stat costier poate stabili o **zonă de siguranță** de până la **500 de metri** în jurul unei instalații marine (Convenția ONU asupra dreptului mării, articolele 60 și 80). Multe state o fac.\n• O navă intră **doar cu permisiunea** instalației. Înainte de apel își face propria **listă de 500 de metri**: echipament testat, DP verificat, echipaj instruit, vremea în limite.\n• În zonă regulile le stabilește instalația: unde te poziționezi, ce macara, ce alte lucrări au loc.\n• Aproape stă adesea o **navă de gardă** pentru salvare. Ține-te departe de ea și de orice zonă numită de instalație.\n\nFiecare **zăcământ** are propriile reguli pentru nave și le primești odată cu jobul: citește-le înainte să ajungi."
+     }
+    },
+    {
+     "h": {
+      "en": "Dynamic positioning",
+      "ru": "Динамическое позиционирование",
+      "ua": "Динамічне позиціонування",
+      "pl": "Pozycjonowanie dynamiczne",
+      "ro": "Poziționarea dinamică"
+     },
+     "body": {
+      "en": "• **DP** keeps the vessel in one place, or on a set track, using its **thrusters** and propellers. A computer compares where the ship is with where it should be and corrects it all the time.\n• It knows where the ship is from **position references** — satellite (DGNSS), laser, radar and others — and it measures the wind and the ship's heading.\n• IMO guidelines describe **equipment classes 1, 2 and 3**. In class 2 a single failure of an active part must not make the vessel lose position; class 3 adds a fire or flood in one compartment.\n• The **DP operator** (DPO) is trained and certified — usually under the Nautical Institute's scheme — and watches the system on the bridge the whole time the vessel works close to an installation.",
+      "ru": "• **DP** удерживает судно на месте или на заданной линии с помощью **подруливающих устройств** и винтов. Компьютер всё время сравнивает, где судно находится и где должно быть, и поправляет.\n• Место судна он знает от **систем определения позиции** — спутник (DGNSS), лазер, радар и другие — и измеряет ветер и курс.\n• Руководства IMO описывают **классы оборудования 1, 2 и 3**. В классе 2 единичный отказ активного элемента не должен приводить к потере позиции; класс 3 добавляет пожар или затопление в одном отсеке.\n• **Оператор DP** (DPO) обучен и сертифицирован — обычно по схеме Nautical Institute — и следит за системой на мостике всё время, пока судно работает рядом с установкой.",
+      "ua": "• **DP** утримує судно на місці або на заданій лінії за допомогою **підрулювальних пристроїв** і гвинтів. Комп'ютер весь час порівнює, де судно перебуває і де має бути, і виправляє.\n• Місце судна він знає від **систем визначення позиції** — супутник (DGNSS), лазер, радар та інші — і вимірює вітер і курс.\n• Настанови IMO описують **класи обладнання 1, 2 і 3**. У класі 2 одинична відмова активного елемента не повинна призводити до втрати позиції; клас 3 додає пожежу чи затоплення в одному відсіку.\n• **Оператор DP** (DPO) навчений і сертифікований — зазвичай за схемою Nautical Institute — і стежить за системою на містку весь час, поки судно працює біля установки.",
+      "pl": "• **DP** utrzymuje statek w jednym miejscu lub na zadanej linii za pomocą **pędników** i śrub. Komputer cały czas porównuje, gdzie statek jest, a gdzie powinien być, i koryguje.\n• Pozycję zna z **systemów odniesienia pozycji** — satelita (DGNSS), laser, radar i inne — i mierzy wiatr oraz kurs.\n• Wytyczne IMO opisują **klasy wyposażenia 1, 2 i 3**. W klasie 2 pojedyncza awaria aktywnego elementu nie może spowodować utraty pozycji; klasa 3 dodaje pożar lub zalanie jednego przedziału.\n• **Operator DP** (DPO) jest przeszkolony i certyfikowany — zwykle w systemie Nautical Institute — i obserwuje system na mostku przez cały czas pracy przy instalacji.",
+      "ro": "• **DP** ține nava într-un singur loc sau pe o traiectorie dată cu ajutorul **propulsoarelor** și elicelor. Un calculator compară tot timpul unde este nava cu unde ar trebui să fie și corectează.\n• Poziția o află de la **sistemele de referință a poziției** — satelit (DGNSS), laser, radar și altele — și măsoară vântul și drumul navei.\n• Ghidurile IMO descriu **clasele de echipament 1, 2 și 3**. În clasa 2, o singură defecțiune a unui element activ nu trebuie să ducă la pierderea poziției; clasa 3 adaugă un incendiu sau o inundație într-un compartiment.\n• **Operatorul DP** (DPO) este instruit și certificat — de obicei prin schema Nautical Institute — și urmărește sistemul pe punte tot timpul cât nava lucrează lângă instalație."
+     }
+    },
+    {
+     "h": {
+      "en": "Green, advisory, yellow, red",
+      "ru": "Зелёный, advisory, жёлтый, красный",
+      "ua": "Зелений, advisory, жовтий, червоний",
+      "pl": "Zielony, advisory, żółty, czerwony",
+      "ro": "Verde, advisory, galben, roșu"
+     },
+     "body": {
+      "en": "Before work starts, the vessel and the installation agree what each **alert level** means for this job. The details are written in the vessel's operating guidelines for the field (often called the **ASOG** or **WSOG**). In general:\n\n• **Green** — everything is normal; work goes on.\n• **Advisory** (often blue) — something has changed; be ready, tell the installation.\n• **Yellow** — the DP system is degraded: **stop** the work in a safe way and prepare to move away.\n• **Red** — an emergency: stop at once, the crane lands or releases the load as agreed, and the vessel moves away from the installation.\n\nWhen the bridge calls yellow or red, the deck crew **clear the cargo deck** without arguing.",
+      "ru": "До начала работ судно и установка согласуют, что значит каждый **уровень тревоги** для этой работы. Подробности записаны в руководстве судна по работе на месторождении (часто его называют **ASOG** или **WSOG**). В общем виде:\n\n• **Зелёный** — всё нормально, работа идёт.\n• **Advisory** (часто синий) — что-то изменилось: будьте готовы, сообщите установке.\n• **Жёлтый** — система DP ослаблена: **остановите** работу безопасно и готовьтесь отойти.\n• **Красный** — авария: стоп немедленно, кран опускает или освобождает груз, как договорились, и судно отходит от установки.\n\nКогда мостик объявляет жёлтый или красный, палубная команда **уходит с грузовой палубы** без споров.",
+      "ua": "До початку робіт судно й установка погоджують, що означає кожен **рівень тривоги** для цієї роботи. Подробиці записано в настанові судна для роботи на родовищі (часто її називають **ASOG** або **WSOG**). Загалом:\n\n• **Зелений** — усе нормально, робота триває.\n• **Advisory** (часто синій) — щось змінилося: будьте готові, повідомте установку.\n• **Жовтий** — система DP послаблена: **зупиніть** роботу безпечно й готуйтеся відійти.\n• **Червоний** — аварія: стоп негайно, кран опускає або звільняє вантаж, як домовилися, і судно відходить від установки.\n\nКоли місток оголошує жовтий чи червоний, палубна команда **йде з вантажної палуби** без суперечок.",
+      "pl": "Przed rozpoczęciem pracy statek i instalacja uzgadniają, co oznacza każdy **poziom alarmowy** w tej pracy. Szczegóły są w wytycznych statku dla złoża (często nazywanych **ASOG** lub **WSOG**). Ogólnie:\n\n• **Zielony** — wszystko w normie, praca trwa.\n• **Advisory** (często niebieski) — coś się zmieniło: bądź gotów, poinformuj instalację.\n• **Żółty** — system DP osłabiony: **zatrzymaj** pracę bezpiecznie i przygotuj się do odejścia.\n• **Czerwony** — awaria: natychmiast stop, dźwig odstawia lub zwalnia ładunek zgodnie z ustaleniami, statek odchodzi od instalacji.\n\nGdy mostek ogłasza żółty lub czerwony, załoga **schodzi z pokładu ładunkowego** bez dyskusji.",
+      "ro": "Înainte să înceapă lucrul, nava și instalația convin ce înseamnă fiecare **nivel de alertă** pentru acest job. Detaliile sunt scrise în ghidurile navei pentru zăcământ (numite adesea **ASOG** sau **WSOG**). În general:\n\n• **Verde** — totul e normal, lucrul continuă.\n• **Advisory** (adesea albastru) — ceva s-a schimbat: fii pregătit, anunță instalația.\n• **Galben** — sistemul DP e degradat: **oprește** lucrul în siguranță și pregătește-te să te îndepărtezi.\n• **Roșu** — urgență: stop imediat, macaraua lasă sau eliberează sarcina cum s-a convenit, iar nava se îndepărtează de instalație.\n\nCând puntea de comandă anunță galben sau roșu, echipajul **părăsește puntea de marfă** fără discuții."
+     }
+    },
+    {
+     "h": {
+      "en": "Crane work with the installation",
+      "ru": "Работа с краном установки",
+      "ua": "Робота з краном установки",
+      "pl": "Praca z dźwigiem instalacji",
+      "ro": "Lucrul cu macaraua instalației"
+     },
+     "body": {
+      "en": "The installation's crane lifts cargo from the low, moving deck of the supply vessel — one of the most dangerous jobs at sea.\n\n• **One person** on deck — the **banksman** — talks to the crane; everyone else keeps quiet on that channel.\n• **Never** stand under a **suspended load**, and never between a load and anything solid: a swell can swing it.\n• Guide loads with **tag lines** or a pole, never with your hands on the load.\n• Hook on, step back to a safe place, **then** say \"take the weight\".\n• Slings and containers have certificates; damaged ones are not lifted.\n• Each lift is planned: which load, which order, the **backload** to take back.",
+      "ru": "Кран установки поднимает груз с низкой, качающейся палубы судна снабжения — одна из самых опасных работ в море.\n\n• С краном говорит **один человек** на палубе — **сигнальщик**; остальные молчат на этом канале.\n• **Никогда** не стойте под **грузом на весу** и никогда между грузом и чем-то твёрдым: зыбь может его раскачать.\n• Направляйте груз **оттяжками** или шестом, никогда не руками за сам груз.\n• Зацепили гак — отойдите в безопасное место, **потом** говорите «take the weight».\n• У стропов и контейнеров есть сертификаты; повреждённые не поднимают.\n• Каждый подъём спланирован: какой груз, в каком порядке, какой **обратный груз** забрать.",
+      "ua": "Кран установки піднімає вантаж із низької палуби судна постачання, що гойдається, — одна з найнебезпечніших робіт у морі.\n\n• З краном говорить **одна людина** на палубі — **сигнальник**; інші мовчать на цьому каналі.\n• **Ніколи** не стійте під **вантажем на вазі** і ніколи між вантажем і чимось твердим: брижі можуть його розгойдати.\n• Спрямовуйте вантаж **відтяжками** або жердиною, ніколи не руками за сам вантаж.\n• Зачепили гак — відійдіть у безпечне місце, **потім** кажіть «take the weight».\n• Стропи й контейнери мають сертифікати; пошкоджені не піднімають.\n• Кожен підйом сплановано: який вантаж, у якому порядку, який **зворотний вантаж** забрати.",
+      "pl": "Dźwig instalacji podnosi ładunek z niskiego, kołyszącego się pokładu statku zaopatrzeniowego — to jedna z najniebezpieczniejszych prac na morzu.\n\n• Z dźwigiem rozmawia **jedna osoba** na pokładzie — **sygnalista**; reszta milczy na tym kanale.\n• **Nigdy** nie stój pod **zawieszonym ładunkiem** ani między ładunkiem a czymś twardym: fala może go rozkołysać.\n• Prowadź ładunek **liną kierunkową** lub tyczką, nigdy rękami na ładunku.\n• Zahacz, odejdź w bezpieczne miejsce, **potem** powiedz „take the weight”.\n• Zawiesia i kontenery mają certyfikaty; uszkodzonych się nie podnosi.\n• Każde podniesienie jest zaplanowane: jaki ładunek, w jakiej kolejności, jaki **ładunek powrotny** zabrać.",
+      "ro": "Macaraua instalației ridică marfa de pe puntea joasă și mișcătoare a navei de aprovizionare — una dintre cele mai periculoase munci pe mare.\n\n• Cu macaraua vorbește **o singură persoană** de pe punte — **semnalizatorul**; ceilalți tac pe acel canal.\n• **Niciodată** nu sta sub o **sarcină suspendată** și nici între sarcină și ceva solid: hula o poate balansa.\n• Ghidează sarcina cu **parâme de ghidare** sau cu o prăjină, niciodată cu mâinile pe sarcină.\n• Agăți cârligul, te retragi într-un loc sigur, **apoi** spui „take the weight”.\n• Chingile și containerele au certificate; cele deteriorate nu se ridică.\n• Fiecare ridicare e planificată: ce sarcină, în ce ordine, ce **marfă de retur** iei înapoi."
+     },
+     "tip": {
+      "en": "If you are not sure the crane operator understood you — stop the lift. Saying \"stop\" is always allowed.",
+      "ru": "Если не уверены, что крановщик вас понял, — остановите подъём. Сказать «стоп» можно всегда.",
+      "ua": "Якщо не впевнені, що кранівник вас зрозумів, — зупиніть підйом. Сказати «стоп» можна завжди.",
+      "pl": "Jeśli nie masz pewności, że operator cię zrozumiał — zatrzymaj podnoszenie. „Stop” wolno powiedzieć zawsze.",
+      "ro": "Dacă nu ești sigur că macaragiul te-a înțeles — oprește ridicarea. „Stop” ai voie să spui oricând."
+     }
+    },
+    {
+     "h": {
+      "en": "Weather limits",
+      "ru": "Погодные ограничения",
+      "ua": "Погодні обмеження",
+      "pl": "Limity pogodowe",
+      "ro": "Limitele meteo"
+     },
+     "body": {
+      "en": "• Each operation has **weather limits**: wind, **gusts**, **swell** and the vessel's motion. They are set in the field rules and the vessel's own procedures.\n• A supply vessel has a low freeboard: in bad weather the sea comes over the cargo deck. Deck work stops long before that.\n• Weather is given as wind direction and speed, gusts and the height of the sea and swell: \"Wind north-west twenty knots, gusting thirty, swell one point five metres.\"\n• If the weather is getting worse, the Master or the installation may stop the work at any time — and either may say no to it from the start.",
+      "ru": "• У каждой операции есть **погодные ограничения**: ветер, **порывы**, **зыбь** и качка судна. Их задают правила месторождения и процедуры самого судна.\n• У судна снабжения низкий надводный борт: в плохую погоду вода заходит на грузовую палубу. Палубные работы прекращают задолго до этого.\n• Погоду дают так: направление и скорость ветра, порывы, высота волны и зыби: «Wind north-west twenty knots, gusting thirty, swell one point five metres».\n• Если погода ухудшается, Master или установка могут остановить работу в любой момент — и любой из них может отказаться от неё с самого начала.",
+      "ua": "• Кожна операція має **погодні обмеження**: вітер, **пориви**, **мертва хвиля** й хитавиця судна. Їх задають правила родовища та процедури самого судна.\n• Судно постачання має низький надводний борт: у погану погоду вода заходить на вантажну палубу. Палубні роботи припиняють задовго до цього.\n• Погоду дають так: напрямок і швидкість вітру, пориви, висота хвилі й брижів: «Wind north-west twenty knots, gusting thirty, swell one point five metres».\n• Якщо погода погіршується, Master або установка можуть зупинити роботу будь-коли — і будь-хто з них може відмовитися від неї від самого початку.",
+      "pl": "• Każda operacja ma **limity pogodowe**: wiatr, **porywy**, **martwa fala** i ruchy statku. Ustalają je zasady złoża i procedury samego statku.\n• Statek zaopatrzeniowy ma niską wolną burtę: przy złej pogodzie woda wchodzi na pokład ładunkowy. Prace pokładowe przerywa się dużo wcześniej.\n• Pogodę podaje się tak: kierunek i prędkość wiatru, porywy, wysokość fali i martwej fali: „Wind north-west twenty knots, gusting thirty, swell one point five metres”.\n• Gdy pogoda się pogarsza, Master lub instalacja mogą przerwać pracę w każdej chwili — i każdy z nich może od początku jej odmówić.",
+      "ro": "• Fiecare operațiune are **limite meteo**: vântul, **rafalele**, **hula** și mișcarea navei. Le stabilesc regulile zăcământului și procedurile navei.\n• O navă de aprovizionare are bord liber mic: pe vreme rea apa trece peste puntea de marfă. Lucrul pe punte se oprește mult înainte de asta.\n• Vremea se spune așa: direcția și viteza vântului, rafalele, înălțimea valurilor și a hulei: „Wind north-west twenty knots, gusting thirty, swell one point five metres”.\n• Dacă vremea se înrăutățește, Master-ul sau instalația pot opri lucrul oricând — și oricare dintre ei îl poate refuza de la început."
+     }
+    },
+    {
+     "h": {
+      "en": "Moving into offshore",
+      "ru": "Как перейти в офшор",
+      "ua": "Як перейти в офшор",
+      "pl": "Jak przejść do offshore",
+      "ro": "Cum treci în offshore"
+     },
+     "body": {
+      "en": "• Your **STCW** certificates are the base, as on any ship.\n• For DP vessels, officers need **DP training and sea time** to become DP operators.\n• To go onto oil and gas installations (by helicopter, for example), many operators ask for industry safety training such as OPITO's **BOSIET**, in addition to STCW.\n• Offshore English is short and exact: positions, alert levels, crane signals, weather. The words in this lesson are the ones you will hear on the first day.",
+      "ru": "• Ваши сертификаты **STCW** — основа, как на любом судне.\n• На судах с DP помощникам нужны **обучение DP и стаж**, чтобы стать операторами DP.\n• Чтобы попадать на нефтегазовые установки (например, вертолётом), многие операторы требуют отраслевое обучение по безопасности, например **BOSIET** по стандарту OPITO, вдобавок к STCW.\n• Английский в офшоре короткий и точный: позиции, уровни тревоги, сигналы крану, погода. Слова этого урока вы услышите в первый же день.",
+      "ua": "• Ваші сертифікати **STCW** — основа, як на будь-якому судні.\n• На суднах із DP помічникам потрібні **навчання DP і стаж**, щоб стати операторами DP.\n• Щоб потрапляти на нафтогазові установки (наприклад, гелікоптером), багато операторів вимагають галузеве навчання з безпеки, наприклад **BOSIET** за стандартом OPITO, на додачу до STCW.\n• Англійська в офшорі коротка й точна: позиції, рівні тривоги, сигнали крану, погода. Слова цього уроку ви почуєте вже першого дня.",
+      "pl": "• Twoje certyfikaty **STCW** są podstawą, jak na każdym statku.\n• Na statkach z DP oficerowie potrzebują **szkolenia DP i stażu**, żeby zostać operatorami DP.\n• Aby wchodzić na instalacje naftowe i gazowe (np. śmigłowcem), wielu operatorów wymaga branżowego szkolenia bezpieczeństwa, np. **BOSIET** według standardu OPITO, oprócz STCW.\n• Angielski w offshore jest krótki i dokładny: pozycje, poziomy alarmowe, sygnały dla dźwigu, pogoda. Słowa z tej lekcji usłyszysz pierwszego dnia.",
+      "ro": "• Certificatele tale **STCW** sunt baza, ca pe orice navă.\n• Pe navele cu DP, ofițerii au nevoie de **pregătire DP și stagiu** ca să devină operatori DP.\n• Ca să mergi pe instalații de petrol și gaze (cu elicopterul, de exemplu), mulți operatori cer instruire de siguranță a industriei, precum **BOSIET** după standardul OPITO, pe lângă STCW.\n• Engleza din offshore e scurtă și exactă: poziții, niveluri de alertă, semnale pentru macara, vremea. Cuvintele din această lecție le vei auzi din prima zi."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "Calling the platform",
+    "ru": "Вызов платформы",
+    "ua": "Виклик платформи",
+    "pl": "Wywołanie platformy",
+    "ro": "Apelul către platformă"
+   },
+   "scene": {
+    "en": "A supply vessel arrives at a platform in the North Sea. The Master asks to enter the 500-metre zone; the platform's radio operator gives the instructions.",
+    "ru": "Судно снабжения подходит к платформе в Северном море. Master просит разрешения войти в пятисотметровую зону, радиооператор платформы даёт указания.",
+    "ua": "Судно постачання підходить до платформи в Північному морі. Master просить дозволу увійти в п'ятисотметрову зону, радіооператор платформи дає вказівки.",
+    "pl": "Statek zaopatrzeniowy podchodzi do platformy na Morzu Północnym. Master prosi o wejście w strefę 500 metrów, radiooperator platformy podaje instrukcje.",
+    "ro": "O navă de aprovizionare ajunge la o platformă în Marea Nordului. Master-ul cere să intre în zona de 500 de metri; operatorul radio al platformei dă instrucțiunile."
+   },
+   "lines": [
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Alpha Platform, Alpha Platform, this is supply vessel North Sea Falcon. Over."
+    },
+    {
+     "speaker": "Radio Operator",
+     "accent": "british",
+     "gender": "female",
+     "text": "North Sea Falcon, Alpha Platform. Go ahead. Over."
+    },
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "We are two miles north of you. Our ETA at the five hundred metre zone is fourteen thirty. We have twelve lifts of deck cargo and four hundred cubic metres of fuel for you. Over."
+    },
+    {
+     "speaker": "Radio Operator",
+     "accent": "british",
+     "gender": "female",
+     "text": "Copied, twelve lifts and four hundred cubes of fuel. Have you completed your five hundred metre checklist? Over."
+    },
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Checklist completed. DP trials done, two position references online, DP status green. Over."
+    },
+    {
+     "speaker": "Radio Operator",
+     "accent": "british",
+     "gender": "female",
+     "text": "Thank you. What is your weather on scene? Over."
+    },
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Wind north-west twenty knots, gusting twenty-five. Swell one point five metres. Over."
+    },
+    {
+     "speaker": "Radio Operator",
+     "accent": "british",
+     "gender": "female",
+     "text": "Copied. You may enter the zone. Set up on the east side, under the starboard crane. Over."
+    },
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Enter the zone, set up on the east side under the starboard crane. Over."
+    },
+    {
+     "speaker": "Radio Operator",
+     "accent": "british",
+     "gender": "female",
+     "text": "Correct. Keep clear of the west side — the standby vessel is there. Report when you are in position. Over."
+    },
+    {
+     "speaker": "Master",
+     "accent": "irish",
+     "gender": "male",
+     "text": "Keep clear of the west side. We will report in position. North Sea Falcon out."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "«Альфа Платформ», «Альфа Платформ», я судно снабжения «Норт Си Фалкон». Приём.",
+     "ua": "«Альфа Платформ», «Альфа Платформ», я судно постачання «Норт Сі Фалкон». Прийом.",
+     "pl": "Alpha Platform, Alpha Platform, tu statek zaopatrzeniowy North Sea Falcon. Odbiór.",
+     "ro": "Alpha Platform, Alpha Platform, aici nava de aprovizionare North Sea Falcon. Recepție."
+    },
+    {
+     "ru": "«Норт Си Фалкон», «Альфа Платформ». Слушаю. Приём.",
+     "ua": "«Норт Сі Фалкон», «Альфа Платформ». Слухаю. Прийом.",
+     "pl": "North Sea Falcon, tu Alpha Platform. Mów. Odbiór.",
+     "ro": "North Sea Falcon, aici Alpha Platform. Spuneți. Recepție."
+    },
+    {
+     "ru": "Мы в двух милях к северу от вас. Прибытие к пятисотметровой зоне — в четырнадцать тридцать. Для вас двенадцать подъёмов палубного груза и четыреста кубометров топлива. Приём.",
+     "ua": "Ми за дві милі на північ від вас. Прибуття до п'ятисотметрової зони — о чотирнадцятій тридцять. Для вас дванадцять підйомів палубного вантажу й чотириста кубометрів пального. Прийом.",
+     "pl": "Jesteśmy dwie mile na północ od was. Przybycie do strefy pięciuset metrów o czternastej trzydzieści. Mamy dla was dwanaście podniesień ładunku pokładowego i czterysta metrów sześciennych paliwa. Odbiór.",
+     "ro": "Suntem la două mile nord de voi. Sosirea la zona de cinci sute de metri la ora paisprezece și jumătate. Avem pentru voi douăsprezece ridicări de marfă pe punte și patru sute de metri cubi de combustibil. Recepție."
+    },
+    {
+     "ru": "Принято: двенадцать подъёмов и четыреста кубов топлива. Вы прошли чек-лист пятисот метров? Приём.",
+     "ua": "Прийнято: дванадцять підйомів і чотириста кубів пального. Ви пройшли чек-лист п'ятисот метрів? Прийом.",
+     "pl": "Przyjęłam: dwanaście podniesień i czterysta metrów sześciennych paliwa. Czy wykonaliście listę kontrolną pięciuset metrów? Odbiór.",
+     "ro": "Recepționat: douăsprezece ridicări și patru sute de metri cubi de combustibil. Ați completat lista pentru cinci sute de metri? Recepție."
+    },
+    {
+     "ru": "Чек-лист выполнен. Пробы DP сделаны, две системы позиции работают, статус DP — зелёный. Приём.",
+     "ua": "Чек-лист виконано. Проби DP зроблено, дві системи позиції працюють, статус DP — зелений. Прийом.",
+     "pl": "Lista wykonana. Próby DP zrobione, dwa systemy odniesienia pozycji działają, status DP zielony. Odbiór.",
+     "ro": "Lista e completă. Probele DP făcute, două sisteme de referință active, statusul DP verde. Recepție."
+    },
+    {
+     "ru": "Спасибо. Какая у вас погода на месте? Приём.",
+     "ua": "Дякую. Яка у вас погода на місці? Прийом.",
+     "pl": "Dziękuję. Jaka jest u was pogoda na miejscu? Odbiór.",
+     "ro": "Mulțumesc. Ce vreme aveți la fața locului? Recepție."
+    },
+    {
+     "ru": "Ветер северо-западный двадцать узлов, порывы до двадцати пяти. Зыбь полтора метра. Приём.",
+     "ua": "Вітер північно-західний двадцять вузлів, пориви до двадцяти п'яти. Мертва хвиля півтора метра. Прийом.",
+     "pl": "Wiatr północno-zachodni dwadzieścia węzłów, w porywach dwadzieścia pięć. Martwa fala półtora metra. Odbiór.",
+     "ro": "Vânt nord-vest douăzeci de noduri, rafale de douăzeci și cinci. Hulă un metru și jumătate. Recepție."
+    },
+    {
+     "ru": "Принято. Можете входить в зону. Становитесь с восточной стороны, под правым краном. Приём.",
+     "ua": "Прийнято. Можете входити в зону. Ставайте зі східного боку, під правим краном. Прийом.",
+     "pl": "Przyjęłam. Możecie wejść w strefę. Ustawcie się po wschodniej stronie, pod prawym dźwigiem. Odbiór.",
+     "ro": "Recepționat. Puteți intra în zonă. Poziționați-vă pe partea de est, sub macaraua din dreapta. Recepție."
+    },
+    {
+     "ru": "Входим в зону, становимся с восточной стороны под правым краном. Приём.",
+     "ua": "Входимо в зону, стаємо зі східного боку під правим краном. Прийом.",
+     "pl": "Wchodzimy w strefę, ustawiamy się po wschodniej stronie pod prawym dźwigiem. Odbiór.",
+     "ro": "Intrăm în zonă, ne poziționăm pe partea de est sub macaraua din dreapta. Recepție."
+    },
+    {
+     "ru": "Верно. Держитесь подальше от западной стороны — там дежурное судно. Доложите, когда будете на позиции. Приём.",
+     "ua": "Правильно. Тримайтеся подалі від західного боку — там чергове судно. Доповідайте, коли будете на позиції. Прийом.",
+     "pl": "Zgadza się. Trzymajcie się z dala od zachodniej strony — tam jest statek dyżurny. Zameldujcie, gdy będziecie na pozycji. Odbiór.",
+     "ro": "Corect. Țineți-vă departe de partea de vest — acolo e nava de gardă. Raportați când sunteți în poziție. Recepție."
+    },
+    {
+     "ru": "Держимся подальше от западной стороны. Доложим на позиции. «Норт Си Фалкон», конец связи.",
+     "ua": "Тримаємося подалі від західного боку. Доповімо на позиції. «Норт Сі Фалкон», кінець зв'язку.",
+     "pl": "Trzymamy się z dala od zachodniej strony. Zameldujemy na pozycji. North Sea Falcon, koniec.",
+     "ro": "Ne ținem departe de partea de vest. Raportăm în poziție. North Sea Falcon, terminat."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the vessel's ETA at the zone?",
+     "options": [
+      "14:13",
+      "13:40",
+      "14:30",
+      "04:30"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Fourteen thirty\" = 14:30.",
+      "ru": "«Fourteen thirty» = 14:30.",
+      "ua": "«Fourteen thirty» = 14:30.",
+      "pl": "„Fourteen thirty” = 14:30.",
+      "ro": "„Fourteen thirty” = 14:30."
+     }
+    },
+    {
+     "q": "How many lifts of deck cargo do they have?",
+     "options": [
+      "Two",
+      "Twelve",
+      "Four hundred",
+      "Twenty"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Twelve lifts; four hundred is the fuel in cubic metres.",
+      "ru": "Двенадцать подъёмов; четыреста — это топливо в кубометрах.",
+      "ua": "Дванадцять підйомів; чотириста — це пальне в кубометрах.",
+      "pl": "Dwanaście podniesień; czterysta to paliwo w metrach sześciennych.",
+      "ro": "Douăsprezece ridicări; patru sute e combustibilul în metri cubi."
+     }
+    },
+    {
+     "q": "What is the DP status?",
+     "options": [
+      "Red",
+      "Green",
+      "Yellow",
+      "Advisory"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"DP status green\" — everything normal.",
+      "ru": "«DP status green» — всё в норме.",
+      "ua": "«DP status green» — усе в нормі.",
+      "pl": "„DP status green” — wszystko w normie.",
+      "ro": "„DP status green” — totul normal."
+     }
+    },
+    {
+     "q": "What is the wind?",
+     "options": [
+      "West 25 knots",
+      "North-west 20 knots, gusting 25",
+      "North-east 20 knots",
+      "North-west 15 knots"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "Wind north-west twenty knots, gusting twenty-five.",
+      "ru": "Ветер северо-западный двадцать узлов, порывы двадцать пять.",
+      "ua": "Вітер північно-західний двадцять вузлів, пориви двадцять п'ять.",
+      "pl": "Wiatr północno-zachodni dwadzieścia węzłów, w porywach dwadzieścia pięć.",
+      "ro": "Vânt nord-vest douăzeci de noduri, rafale de douăzeci și cinci."
+     }
+    },
+    {
+     "q": "Where must the vessel set up?",
+     "options": [
+      "West side, port crane",
+      "North side",
+      "East side, under the starboard crane",
+      "Anywhere outside the zone"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Set up on the east side, under the starboard crane.\"",
+      "ru": "«Set up on the east side, under the starboard crane».",
+      "ua": "«Set up on the east side, under the starboard crane».",
+      "pl": "„Set up on the east side, under the starboard crane”.",
+      "ro": "„Set up on the east side, under the starboard crane”."
+     }
+    },
+    {
+     "q": "Why must they keep clear of the west side?",
+     "options": [
+      "The crane is broken",
+      "Shallow water",
+      "A diving operation",
+      "The standby vessel is there"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"The standby vessel is there.\"",
+      "ru": "«The standby vessel is there» — там дежурное судно.",
+      "ua": "«The standby vessel is there» — там чергове судно.",
+      "pl": "„The standby vessel is there” — tam jest statek dyżurny.",
+      "ro": "„The standby vessel is there” — acolo e nava de gardă."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "The first lift — and a yellow alert",
+    "ru": "Первый подъём — и жёлтый статус",
+    "ua": "Перший підйом — і жовтий статус",
+    "pl": "Pierwsze podniesienie — i żółty alarm",
+    "ro": "Prima ridicare — și o alertă galbenă"
+   },
+   "scene": {
+    "en": "The vessel is in position. The AB is banksman on deck and talks to the platform crane. Then the bridge calls a DP alert.",
+    "ru": "Судно на позиции. AB — сигнальщик на палубе, говорит с краном платформы. Потом мостик объявляет тревогу DP.",
+    "ua": "Судно на позиції. AB — сигнальник на палубі, говорить із краном платформи. Потім місток оголошує тривогу DP.",
+    "pl": "Statek jest na pozycji. AB jest sygnalistą na pokładzie i rozmawia z dźwigiem platformy. Potem mostek ogłasza alarm DP.",
+    "ro": "Nava e în poziție. AB-ul e semnalizator pe punte și vorbește cu macaraua platformei. Apoi puntea de comandă anunță o alertă DP."
+   },
+   "lines": [
+    {
+     "speaker": "Crane Operator",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Falcon deck, this is the crane. First lift is the blue container, number four. Are you ready? Over."
+    },
+    {
+     "speaker": "AB",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Crane, Falcon deck. Ready. Hook down slowly."
+    },
+    {
+     "speaker": "Crane Operator",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Hook coming down."
+    },
+    {
+     "speaker": "AB",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Down, down… stop. Hook is on. The crew are clear. Take the weight."
+    },
+    {
+     "speaker": "Crane Operator",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Taking the weight… hoisting now."
+    },
+    {
+     "speaker": "AB",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Stop, stop! The tag line is caught on the rail."
+    },
+    {
+     "speaker": "Crane Operator",
+     "accent": "australian",
+     "gender": "male",
+     "text": "Stopped. Holding."
+    },
+    {
+     "speaker": "AB",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Tag line is free. Continue hoisting, slowly."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "ukrainian",
+     "gender": "female",
+     "text": "Deck, bridge. We have a thruster alarm. DP status yellow. Stop the crane and clear the cargo deck."
+    },
+    {
+     "speaker": "AB",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Crane, all stop. DP yellow. Land the load on the platform. The crew are leaving the cargo deck."
+    },
+    {
+     "speaker": "Crane Operator",
+     "accent": "australian",
+     "gender": "male",
+     "text": "All stop. The container is landed on the platform deck. Standing by."
+    },
+    {
+     "speaker": "Second Officer",
+     "accent": "ukrainian",
+     "gender": "female",
+     "text": "Deck, bridge. Thruster back online, DP status green again. You may continue with the next lift."
+    },
+    {
+     "speaker": "AB",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Status green, understood. Crane, Falcon deck, ready for the next lift."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Палуба «Фалкона», это кран. Первый подъём — синий контейнер, номер четыре. Готовы? Приём.",
+     "ua": "Палуба «Фалкона», це кран. Перший підйом — синій контейнер, номер чотири. Готові? Прийом.",
+     "pl": "Pokład Falcon, tu dźwig. Pierwsze podniesienie — niebieski kontener numer cztery. Gotowi? Odbiór.",
+     "ro": "Puntea Falcon, aici macaraua. Prima ridicare e containerul albastru, numărul patru. Sunteți gata? Recepție."
+    },
+    {
+     "ru": "Кран, палуба «Фалкона». Готовы. Гак вниз, медленно.",
+     "ua": "Кран, палуба «Фалкона». Готові. Гак униз, повільно.",
+     "pl": "Dźwig, tu pokład Falcon. Gotowi. Hak w dół, powoli.",
+     "ro": "Macara, puntea Falcon. Gata. Cârligul jos, încet."
+    },
+    {
+     "ru": "Гак идёт вниз.",
+     "ua": "Гак іде вниз.",
+     "pl": "Hak idzie w dół.",
+     "ro": "Cârligul coboară."
+    },
+    {
+     "ru": "Вниз, вниз… стоп. Гак зацеплен. Экипаж отошёл. Выбирайте.",
+     "ua": "Униз, униз… стоп. Гак зачеплено. Екіпаж відійшов. Вибирайте.",
+     "pl": "W dół, w dół… stop. Hak zaczepiony. Załoga odsunięta. Napinaj.",
+     "ro": "Jos, jos… stop. Cârligul e prins. Echipajul s-a retras. Luați greutatea."
+    },
+    {
+     "ru": "Выбираю… поднимаю.",
+     "ua": "Вибираю… піднімаю.",
+     "pl": "Napinam… podnoszę.",
+     "ro": "Iau greutatea… ridic acum."
+    },
+    {
+     "ru": "Стоп, стоп! Оттяжка зацепилась за леер.",
+     "ua": "Стоп, стоп! Відтяжка зачепилася за леєр.",
+     "pl": "Stop, stop! Lina kierunkowa zaczepiła się o reling.",
+     "ro": "Stop, stop! Parâma de ghidare s-a agățat de balustradă."
+    },
+    {
+     "ru": "Стоп. Держу.",
+     "ua": "Стоп. Тримаю.",
+     "pl": "Zatrzymane. Trzymam.",
+     "ro": "Oprit. Țin."
+    },
+    {
+     "ru": "Оттяжка свободна. Продолжайте подъём, медленно.",
+     "ua": "Відтяжка вільна. Продовжуйте підйом, повільно.",
+     "pl": "Lina wolna. Kontynuuj podnoszenie, powoli.",
+     "ro": "Parâma e liberă. Continuați ridicarea, încet."
+    },
+    {
+     "ru": "Палуба, мостик. Тревога по подруливающему. Статус DP — жёлтый. Остановите кран и уходите с грузовой палубы.",
+     "ua": "Палуба, місток. Тривога по підрулювальному. Статус DP — жовтий. Зупиніть кран і йдіть із вантажної палуби.",
+     "pl": "Pokład, tu mostek. Alarm pędnika. Status DP żółty. Zatrzymać dźwig i zejść z pokładu ładunkowego.",
+     "ro": "Punte, aici comanda. Avem o alarmă la propulsor. Status DP galben. Opriți macaraua și eliberați puntea de marfă."
+    },
+    {
+     "ru": "Кран, всё стоп. DP жёлтый. Опускайте груз на платформу. Экипаж уходит с грузовой палубы.",
+     "ua": "Кран, усе стоп. DP жовтий. Опускайте вантаж на платформу. Екіпаж іде з вантажної палуби.",
+     "pl": "Dźwig, wszystko stop. DP żółty. Odstaw ładunek na platformę. Załoga schodzi z pokładu ładunkowego.",
+     "ro": "Macara, totul stop. DP galben. Lăsați sarcina pe platformă. Echipajul părăsește puntea de marfă."
+    },
+    {
+     "ru": "Всё стоп. Контейнер на палубе платформы. Жду.",
+     "ua": "Усе стоп. Контейнер на палубі платформи. Чекаю.",
+     "pl": "Wszystko stop. Kontener odstawiony na pokład platformy. Czekam.",
+     "ro": "Totul stop. Containerul e pe puntea platformei. Aștept."
+    },
+    {
+     "ru": "Палуба, мостик. Подруливающее снова в работе, статус DP снова зелёный. Можете продолжать со следующим подъёмом.",
+     "ua": "Палуба, місток. Підрулювальний знову в роботі, статус DP знову зелений. Можете продовжувати з наступним підйомом.",
+     "pl": "Pokład, tu mostek. Pędnik znów działa, status DP znów zielony. Możecie kontynuować z następnym podniesieniem.",
+     "ro": "Punte, aici comanda. Propulsorul funcționează din nou, statusul DP e iar verde. Puteți continua cu următoarea ridicare."
+    },
+    {
+     "ru": "Статус зелёный, понял. Кран, палуба «Фалкона», готовы к следующему подъёму.",
+     "ua": "Статус зелений, зрозумів. Кран, палуба «Фалкона», готові до наступного підйому.",
+     "pl": "Status zielony, zrozumiałem. Dźwig, tu pokład Falcon, gotowi do następnego podniesienia.",
+     "ro": "Status verde, am înțeles. Macara, puntea Falcon, gata pentru următoarea ridicare."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the first lift?",
+     "options": [
+      "A red basket",
+      "A pipe bundle",
+      "Fuel hose",
+      "The blue container, number four"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"The blue container, number four.\"",
+      "ru": "«The blue container, number four» — синий контейнер номер четыре.",
+      "ua": "«The blue container, number four» — синій контейнер номер чотири.",
+      "pl": "„The blue container, number four”.",
+      "ro": "„The blue container, number four”."
+     }
+    },
+    {
+     "q": "Who on deck talks to the crane?",
+     "options": [
+      "The Second Officer",
+      "The AB, as banksman",
+      "Everyone who sees the load",
+      "The Master"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "One person — the banksman — talks to the crane.",
+      "ru": "С краном говорит один человек — сигнальщик.",
+      "ua": "З краном говорить одна людина — сигнальник.",
+      "pl": "Z dźwigiem rozmawia jedna osoba — sygnalista.",
+      "ro": "Cu macaraua vorbește o singură persoană — semnalizatorul."
+     }
+    },
+    {
+     "q": "Why does the AB stop the first hoist?",
+     "options": [
+      "The tag line is caught on the rail",
+      "The hook is not on",
+      "The container is damaged",
+      "The wind is too strong"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"The tag line is caught on the rail.\"",
+      "ru": "«The tag line is caught on the rail» — оттяжка зацепилась за леер.",
+      "ua": "«The tag line is caught on the rail» — відтяжка зачепилася за леєр.",
+      "pl": "„The tag line is caught on the rail”.",
+      "ro": "„The tag line is caught on the rail”."
+     }
+    },
+    {
+     "q": "Why does DP go yellow?",
+     "options": [
+      "A position reference failed",
+      "A thruster alarm",
+      "The crane stopped",
+      "Wind gusts"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "\"We have a thruster alarm. DP status yellow.\"",
+      "ru": "«We have a thruster alarm. DP status yellow».",
+      "ua": "«We have a thruster alarm. DP status yellow».",
+      "pl": "„We have a thruster alarm. DP status yellow”.",
+      "ro": "„We have a thruster alarm. DP status yellow”."
+     }
+    },
+    {
+     "q": "Where does the container go when they stop?",
+     "options": [
+      "Back on the vessel's deck",
+      "It stays in the air",
+      "On the platform deck",
+      "Into the sea"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"The container is landed on the platform deck.\" A load never stays hanging over people.",
+      "ru": "«The container is landed on the platform deck». Груз не оставляют висеть над людьми.",
+      "ua": "«The container is landed on the platform deck». Вантаж не залишають висіти над людьми.",
+      "pl": "„The container is landed on the platform deck”. Ładunek nie wisi nad ludźmi.",
+      "ro": "„The container is landed on the platform deck”. Sarcina nu rămâne atârnată deasupra oamenilor."
+     }
+    },
+    {
+     "q": "When can they continue?",
+     "options": [
+      "When the bridge says DP is green again",
+      "After one hour",
+      "Tomorrow",
+      "When the crane operator decides"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "The bridge reports the thruster back and DP green; only then the next lift.",
+      "ru": "Мостик докладывает, что подруливающее в работе и DP зелёный; только тогда следующий подъём.",
+      "ua": "Місток доповідає, що підрулювальний у роботі й DP зелений; лише тоді наступний підйом.",
+      "pl": "Mostek melduje, że pędnik działa i DP jest zielony; dopiero wtedy kolejne podniesienie.",
+      "ro": "Comanda raportează propulsorul funcțional și DP verde; abia apoi următoarea ridicare."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Short commands on the radio",
+    "ru": "Короткие команды по рации",
+    "ua": "Короткі команди по рації",
+    "pl": "Krótkie komendy przez radio",
+    "ro": "Comenzi scurte la radio"
+   },
+   "body": {
+    "en": "Crane and deck talk uses the **imperative** — the verb alone, no \"you\", no \"please\" needed:\n\n• **Hook down** slowly. **Stop.** **Hold.**\n• **Take the weight.** **Hoist** slowly. **Lower.**\n• **Land** the load. **Clear** the deck.\n\nAdd **slowly** or a direction after the verb. Say **stop** twice when it is urgent: \"Stop, stop!\"\n\nThe person who receives the order answers with a short **-ing** form or a past participle to say what is happening: \"Hook **coming** down.\" \"**Hoisting** now.\" \"**Stopped.**\" \"Load **landed**.\"",
+    "ru": "Переговоры крана и палубы — это **повелительное наклонение**: один глагол, без «you» и без «please»:\n\n• **Hook down** slowly. **Stop.** **Hold.**\n• **Take the weight.** **Hoist** slowly. **Lower.**\n• **Land** the load. **Clear** the deck.\n\nПосле глагола добавьте **slowly** или направление. Когда срочно — «stop» дважды: «Stop, stop!»\n\nПринимающий отвечает короткой формой на **-ing** или третьей формой — что происходит: «Hook **coming** down» — гак идёт вниз; «**Hoisting** now» — поднимаю; «**Stopped**» — остановлено; «Load **landed**» — груз опущен.",
+    "ua": "Переговори крана й палуби — це **наказовий спосіб**: одне дієслово, без «you» і без «please»:\n\n• **Hook down** slowly. **Stop.** **Hold.**\n• **Take the weight.** **Hoist** slowly. **Lower.**\n• **Land** the load. **Clear** the deck.\n\nПісля дієслова додайте **slowly** або напрямок. Коли терміново — «stop» двічі: «Stop, stop!»\n\nТой, хто приймає, відповідає короткою формою на **-ing** або третьою формою — що відбувається: «Hook **coming** down» — гак іде вниз; «**Hoisting** now» — піднімаю; «**Stopped**» — зупинено; «Load **landed**» — вантаж опущено.",
+    "pl": "Rozmowa dźwigu z pokładem to **tryb rozkazujący**: sam czasownik, bez „you” i bez „please”:\n\n• **Hook down** slowly. **Stop.** **Hold.**\n• **Take the weight.** **Hoist** slowly. **Lower.**\n• **Land** the load. **Clear** the deck.\n\nPo czasowniku dodaj **slowly** lub kierunek. Gdy pilne — „stop” dwa razy: „Stop, stop!”\n\nOdbierający odpowiada krótką formą na **-ing** lub imiesłowem — co się dzieje: „Hook **coming** down”, „**Hoisting** now”, „**Stopped**”, „Load **landed**”.",
+    "ro": "Discuția macara–punte folosește **imperativul**: doar verbul, fără „you” și fără „please”:\n\n• **Hook down** slowly. **Stop.** **Hold.**\n• **Take the weight.** **Hoist** slowly. **Lower.**\n• **Land** the load. **Clear** the deck.\n\nDupă verb adaugă **slowly** sau o direcție. Când e urgent, „stop” de două ori: „Stop, stop!”\n\nCel care primește răspunde cu o formă scurtă în **-ing** sau cu participiul — ce se întâmplă: „Hook **coming** down”, „**Hoisting** now”, „**Stopped**”, „Load **landed**”."
+   },
+   "examples": [
+    "Hook down slowly.",
+    "Take the weight.",
+    "Stop, stop! Hold it there.",
+    "Hook coming down.",
+    "Load landed."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Гак вниз, медленно.",
+     "ua": "Гак униз, повільно.",
+     "pl": "Hak w dół, powoli.",
+     "ro": "Cârligul jos, încet."
+    },
+    {
+     "ru": "Выбирайте (берите вес).",
+     "ua": "Вибирайте (беріть вагу).",
+     "pl": "Napnij (weź ciężar).",
+     "ro": "Luați greutatea."
+    },
+    {
+     "ru": "Стоп, стоп! Держите так.",
+     "ua": "Стоп, стоп! Тримайте так.",
+     "pl": "Stop, stop! Trzymaj tak.",
+     "ro": "Stop, stop! Țineți-o acolo."
+    },
+    {
+     "ru": "Гак идёт вниз.",
+     "ua": "Гак іде вниз.",
+     "pl": "Hak idzie w dół.",
+     "ro": "Cârligul coboară."
+    },
+    {
+     "ru": "Груз опущен.",
+     "ua": "Вантаж опущено.",
+     "pl": "Ładunek odstawiony.",
+     "ro": "Sarcina e lăsată jos."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Status reports: am/is/are + -ing and have + done",
+     "ru": "Доклады о состоянии: am/is/are + -ing и have + done",
+     "ua": "Доповіді про стан: am/is/are + -ing і have + done",
+     "pl": "Meldunki o stanie: am/is/are + -ing i have + done",
+     "ro": "Rapoarte de stare: am/is/are + -ing și have + done"
+    },
+    "body": {
+     "en": "An installation wants to know two things: what you **are doing now** and what you **have done**.\n\n• **Now** — Present Continuous: We **are entering** the zone. The crew **are leaving** the cargo deck.\n• **Done, with the result now** — Present Perfect: We **have completed** the checklist. The thruster **has come** back online.\n\nWith a time in the past (\"at fourteen thirty\", \"ten minutes ago\") use the Past Simple: \"We **arrived** at fourteen thirty.\"",
+     "ru": "Установка хочет знать две вещи: что вы **делаете сейчас** и что вы **уже сделали**.\n\n• **Сейчас** — Present Continuous: We **are entering** the zone — мы входим в зону. The crew **are leaving** the cargo deck — экипаж уходит с палубы.\n• **Сделано, результат сейчас** — Present Perfect: We **have completed** the checklist — мы выполнили чек-лист. The thruster **has come** back online — подруливающее снова работает.\n\nС временем в прошлом («at fourteen thirty», «ten minutes ago») — Past Simple: «We **arrived** at fourteen thirty».",
+     "ua": "Установка хоче знати дві речі: що ви **робите зараз** і що ви **вже зробили**.\n\n• **Зараз** — Present Continuous: We **are entering** the zone — ми входимо в зону. The crew **are leaving** the cargo deck — екіпаж іде з палуби.\n• **Зроблено, результат зараз** — Present Perfect: We **have completed** the checklist — ми виконали чек-лист. The thruster **has come** back online — підрулювальний знову працює.\n\nІз часом у минулому («at fourteen thirty», «ten minutes ago») — Past Simple: «We **arrived** at fourteen thirty».",
+     "pl": "Instalacja chce wiedzieć dwie rzeczy: co **robicie teraz** i co **już zrobiliście**.\n\n• **Teraz** — Present Continuous: We **are entering** the zone. The crew **are leaving** the cargo deck.\n• **Zrobione, z wynikiem teraz** — Present Perfect: We **have completed** the checklist. The thruster **has come** back online.\n\nZ czasem w przeszłości („at fourteen thirty”, „ten minutes ago”) — Past Simple: „We **arrived** at fourteen thirty”.",
+     "ro": "O instalație vrea să știe două lucruri: ce **faceți acum** și ce **ați făcut**.\n\n• **Acum** — Present Continuous: We **are entering** the zone. The crew **are leaving** the cargo deck.\n• **Făcut, cu rezultat acum** — Present Perfect: We **have completed** the checklist. The thruster **has come** back online.\n\nCu un timp din trecut („at fourteen thirty”, „ten minutes ago”) — Past Simple: „We **arrived** at fourteen thirty”."
+    },
+    "examples": [
+     "We are entering the five hundred metre zone.",
+     "We have completed the checklist.",
+     "The thruster has come back online.",
+     "We arrived at fourteen thirty."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Мы входим в пятисотметровую зону.",
+      "ua": "Ми входимо в п'ятисотметрову зону.",
+      "pl": "Wchodzimy w strefę pięciuset metrów.",
+      "ro": "Intrăm în zona de cinci sute de metri."
+     },
+     {
+      "ru": "Мы выполнили чек-лист.",
+      "ua": "Ми виконали чек-лист.",
+      "pl": "Wykonaliśmy listę kontrolną.",
+      "ro": "Am completat lista."
+     },
+     {
+      "ru": "Подруливающее снова работает.",
+      "ua": "Підрулювальний знову працює.",
+      "pl": "Pędnik znów działa.",
+      "ro": "Propulsorul funcționează din nou."
+     },
+     {
+      "ru": "Мы прибыли в четырнадцать тридцать.",
+      "ua": "Ми прибули о чотирнадцятій тридцять.",
+      "pl": "Przybyliśmy o czternastej trzydzieści.",
+      "ro": "Am sosit la ora paisprezece și jumătate."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "thruster",
+    "options": [
+     "cluster",
+     "thirsty",
+     "thruster",
+     "trustee"
+    ],
+    "correct": 2,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Thruster [ˈθrʌstə] — th as in \"three\".",
+     "ru": "Thruster [ˈθrʌstə] — th как в «three».",
+     "ua": "Thruster [ˈθrʌstə] — th як у «three».",
+     "pl": "Thruster [ˈθrʌstə] — th jak w „three”.",
+     "ro": "Thruster [ˈθrʌstə] — th ca în „three”."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Hook down slowly",
+    "options": [
+     "Look down slowly",
+     "Hold down slowly",
+     "Hook down quickly",
+     "Hook down slowly"
+    ],
+    "correct": 3,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "gusting twenty-five",
+    "options": [
+     "gusting thirty-five",
+     "gusting twenty-five",
+     "gusting twenty-nine",
+     "just in twenty-five"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Fourteen thirty",
+    "options": [
+     "Fourteen thirty",
+     "Four thirteen",
+     "Fourteen thirteen",
+     "Forty thirty"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Times are said as two numbers: fourteen thirty = 14:30.",
+     "ru": "Время говорят двумя числами: fourteen thirty = 14:30.",
+     "ua": "Час кажуть двома числами: fourteen thirty = 14:30.",
+     "pl": "Godzinę mówi się dwiema liczbami: fourteen thirty = 14:30.",
+     "ro": "Ora se spune prin două numere: fourteen thirty = 14:30."
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "banksman",
+      "tr": {
+       "en": "the one person who signals to the crane",
+       "ru": "сигнальщик",
+       "ua": "сигнальник",
+       "pl": "sygnalista",
+       "ro": "semnalizator"
+      }
+     },
+     {
+      "en": "tag line",
+      "tr": {
+       "en": "a rope to guide a load",
+       "ru": "оттяжка",
+       "ua": "відтяжка",
+       "pl": "lina kierunkowa",
+       "ro": "parâmă de ghidare"
+      }
+     },
+     {
+      "en": "sling",
+      "tr": {
+       "en": "a wire or strap that holds the load",
+       "ru": "строп",
+       "ua": "строп",
+       "pl": "zawiesie",
+       "ro": "chingă"
+      }
+     },
+     {
+      "en": "hook",
+      "tr": {
+       "en": "the end of the crane wire",
+       "ru": "гак",
+       "ua": "гак",
+       "pl": "hak",
+       "ro": "cârlig"
+      }
+     },
+     {
+      "en": "backload",
+      "tr": {
+       "en": "cargo going back to shore",
+       "ru": "обратный груз",
+       "ua": "зворотний вантаж",
+       "pl": "ładunek powrotny",
+       "ro": "marfă de retur"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "thruster",
+      "tr": {
+       "en": "a propeller that pushes the ship sideways",
+       "ru": "подруливающее устройство",
+       "ua": "підрулювальний пристрій",
+       "pl": "pędnik",
+       "ro": "propulsor"
+      }
+     },
+     {
+      "en": "safety zone",
+      "tr": {
+       "en": "the 500 m area around an installation",
+       "ru": "зона безопасности",
+       "ua": "зона безпеки",
+       "pl": "strefa bezpieczeństwa",
+       "ro": "zonă de siguranță"
+      }
+     },
+     {
+      "en": "standby vessel",
+      "tr": {
+       "en": "a vessel that waits nearby for rescue",
+       "ru": "дежурное судно",
+       "ua": "чергове судно",
+       "pl": "statek dyżurny",
+       "ro": "navă de gardă"
+      }
+     },
+     {
+      "en": "swell",
+      "tr": {
+       "en": "long waves from far away",
+       "ru": "зыбь",
+       "ua": "мертва хвиля",
+       "pl": "martwa fala",
+       "ro": "hulă"
+      }
+     },
+     {
+      "en": "gust",
+      "tr": {
+       "en": "a short, strong wind",
+       "ru": "порыв",
+       "ua": "порив",
+       "pl": "poryw",
+       "ro": "rafală"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "hook",
+    "answer": "hook"
+   },
+   {
+    "type": "type",
+    "say": "swell",
+    "answer": "swell"
+   },
+   {
+    "type": "type",
+    "say": "platform",
+    "answer": "platform",
+    "alts": [
+     "rig"
+    ]
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask the platform for permission to come in",
+     "ru": "Попросите у платформы разрешения войти",
+     "ua": "Попросіть у платформи дозволу ввійти",
+     "pl": "Poproś platformę o zgodę na wejście",
+     "ro": "Cere platformei permisiunea de a intra"
+    },
+    "options": [
+     "We want zone.",
+     "We come in the zone now.",
+     "Request permission to enter the five hundred metre zone.",
+     "Open the zone for us."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Request permission to… is the standard radio phrase.",
+     "ru": "Request permission to… — стандартная фраза для рации.",
+     "ua": "Request permission to… — стандартна фраза для рації.",
+     "pl": "Request permission to… to standardowy zwrot radiowy.",
+     "ro": "Request permission to… e formula radio obișnuită."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell the crane the people on deck have moved away",
+     "ru": "Скажите крану, что люди на палубе отошли",
+     "ua": "Скажіть крану, що люди на палубі відійшли",
+     "pl": "Powiedz dźwigowi, że ludzie na pokładzie się odsunęli",
+     "ro": "Spune-i macaralei că oamenii de pe punte s-au retras"
+    },
+    "options": [
+     "People go away.",
+     "The crew is clean.",
+     "The crew are clear.",
+     "Nobody deck."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "\"Clear\" = out of the danger area.",
+     "ru": "«Clear» — вне опасной зоны.",
+     "ua": "«Clear» — поза небезпечною зоною.",
+     "pl": "„Clear” = poza strefą zagrożenia.",
+     "ro": "„Clear” = în afara zonei periculoase."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Report that the checklist is done",
+     "ru": "Доложите, что чек-лист выполнен",
+     "ua": "Доповідайте, що чек-лист виконано",
+     "pl": "Zamelduj, że lista jest wykonana",
+     "ro": "Raportează că lista e completă"
+    },
+    "options": [
+     "We have completed the checklist.",
+     "We completing the checklist.",
+     "We complete the checklist yesterday.",
+     "The checklist completes."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Done, with the result now: Present Perfect.",
+     "ru": "Сделано, результат сейчас — Present Perfect.",
+     "ua": "Зроблено, результат зараз — Present Perfect.",
+     "pl": "Zrobione, wynik teraz — Present Perfect.",
+     "ro": "Făcut, cu rezultat acum — Present Perfect."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Never stand under a ___ load.",
+    "options": [
+     "lashed",
+     "landed",
+     "suspended",
+     "backload"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "A suspended load hangs from the crane.",
+     "ru": "Suspended load — груз на весу.",
+     "ua": "Suspended load — вантаж на вазі.",
+     "pl": "Suspended load — ładunek zawieszony.",
+     "ro": "Suspended load — sarcina suspendată."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "DP status is ___ — stop the crane and clear the deck.",
+    "options": [
+     "blue",
+     "online",
+     "yellow",
+     "green"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Yellow: the system is degraded, stop the work safely.",
+     "ru": "Жёлтый: система ослаблена, работу безопасно останавливают.",
+     "ua": "Жовтий: систему послаблено, роботу безпечно зупиняють.",
+     "pl": "Żółty: system osłabiony, pracę bezpiecznie się przerywa.",
+     "ro": "Galben: sistemul e degradat, lucrul se oprește în siguranță."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "We ___ the zone now.",
+    "options": [
+     "are entering",
+     "enters",
+     "entering",
+     "have entered yesterday"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Happening now: are entering.",
+     "ru": "Происходит сейчас: are entering.",
+     "ua": "Відбувається зараз: are entering.",
+     "pl": "Dzieje się teraz: are entering.",
+     "ro": "Se întâmplă acum: are entering."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The thruster ___ back online.",
+    "options": [
+     "come",
+     "coming",
+     "have came",
+     "has come"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "The thruster is a single thing: has come.",
+     "ru": "Thruster — одно устройство: has come.",
+     "ua": "Thruster — один пристрій: has come.",
+     "pl": "Pędnik to jedno urządzenie: has come.",
+     "ro": "Propulsorul e unul singur: has come."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Guide the load with a ___, never with your hands.",
+    "options": [
+     "gust",
+     "tag line",
+     "flange",
+     "hook"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A tag line keeps your hands away from the load.",
+     "ru": "Оттяжка держит руки подальше от груза.",
+     "ua": "Відтяжка тримає руки подалі від вантажу.",
+     "pl": "Lina kierunkowa trzyma ręce z dala od ładunku.",
+     "ro": "Parâma de ghidare îți ține mâinile departe de sarcină."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "when",
+     "report",
+     "you are",
+     "in position"
+    ],
+    "answer": "report when you are in position",
+    "hint": {
+     "en": "Report when you are in position.",
+     "ru": "Доложите, когда будете на позиции.",
+     "ua": "Доповідайте, коли будете на позиції.",
+     "pl": "Zamelduj, gdy będziesz na pozycji.",
+     "ro": "Raportează când ești în poziție."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the",
+     "is",
+     "caught",
+     "tag line"
+    ],
+    "answer": "the tag line is caught",
+    "hint": {
+     "en": "The tag line is caught.",
+     "ru": "Оттяжка зацепилась.",
+     "ua": "Відтяжка зачепилася.",
+     "pl": "Lina kierunkowa się zaczepiła.",
+     "ro": "Parâma de ghidare s-a agățat."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the",
+     "clear",
+     "cargo deck",
+     "crew"
+    ],
+    "answer": "crew clear the cargo deck",
+    "hint": {
+     "en": "Crew, clear the cargo deck.",
+     "ru": "Экипаж, уходите с грузовой палубы.",
+     "ua": "Екіпаж, ідіть із вантажної палуби.",
+     "pl": "Załoga, zejść z pokładu ładunkowego.",
+     "ro": "Echipajul, eliberați puntea de marfă."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "How far around an installation can a safety zone reach?",
+    "options": [
+     "5 nautical miles",
+     "12 nautical miles",
+     "500 metres",
+     "50 metres"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Up to 500 metres, under the UN Convention on the Law of the Sea.",
+     "ru": "До 500 метров, по Конвенции ООН по морскому праву.",
+     "ua": "До 500 метрів, за Конвенцією ООН з морського права.",
+     "pl": "Do 500 metrów, według Konwencji ONZ o prawie morza.",
+     "ro": "Până la 500 de metri, după Convenția ONU asupra dreptului mării."
+    }
+   },
+   {
+    "q": "When may a vessel enter the zone?",
+    "options": [
+     "Whenever it is ready",
+     "Only at night",
+     "Only with permission from the installation",
+     "Only with a pilot"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "It asks first, after its own 500-metre checklist.",
+     "ru": "Сначала спрашивает, после своего чек-листа 500 метров.",
+     "ua": "Спочатку питає, після свого чек-листа 500 метрів.",
+     "pl": "Najpierw pyta, po własnej liście 500 metrów.",
+     "ro": "Întâi cere, după propria listă de 500 de metri."
+    }
+   },
+   {
+    "q": "What does DP do?",
+    "options": [
+     "Keeps the ship in position with thrusters",
+     "Pumps fuel to the platform",
+     "Lifts containers",
+     "Measures the swell only"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Dynamic positioning holds position or a track using thrusters and propellers.",
+     "ru": "DP удерживает позицию или линию подруливающими и винтами.",
+     "ua": "DP утримує позицію або лінію підрулювальними й гвинтами.",
+     "pl": "DP utrzymuje pozycję lub linię pędnikami i śrubami.",
+     "ro": "DP menține poziția sau traiectoria cu propulsoare și elice."
+    }
+   },
+   {
+    "q": "In DP equipment class 2…",
+    "options": [
+     "the vessel must be anchored",
+     "one failure of an active part must not lose position",
+     "there is no redundancy",
+     "only the Master may operate DP"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Class 2 is built so a single failure does not make the vessel lose position.",
+     "ru": "Класс 2 построен так, чтобы единичный отказ не приводил к потере позиции.",
+     "ua": "Клас 2 побудовано так, щоб одинична відмова не призводила до втрати позиції.",
+     "pl": "Klasa 2 jest tak zbudowana, by pojedyncza awaria nie powodowała utraty pozycji.",
+     "ro": "Clasa 2 e construită astfel încât o singură defecțiune să nu ducă la pierderea poziției."
+    }
+   },
+   {
+    "q": "DP status yellow means…",
+    "options": [
+     "increase speed",
+     "everything is normal",
+     "leave the vessel",
+     "stop the work safely and prepare to move away"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Yellow = degraded. Red = emergency: stop at once and move away.",
+     "ru": "Жёлтый — ослаблено. Красный — авария: стоп сразу и отход.",
+     "ua": "Жовтий — послаблено. Червоний — аварія: стоп одразу й відхід.",
+     "pl": "Żółty — osłabienie. Czerwony — awaria: stop natychmiast i odejście.",
+     "ro": "Galben = degradat. Roșu = urgență: stop imediat și îndepărtare."
+    }
+   },
+   {
+    "q": "Who on deck gives signals to the crane?",
+    "options": [
+     "The cook",
+     "The banksman only",
+     "Everyone",
+     "The crane operator's assistant"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "One person — the banksman. Many voices on one channel cause accidents.",
+     "ru": "Один человек — сигнальщик. Много голосов на одном канале — путь к аварии.",
+     "ua": "Одна людина — сигнальник. Багато голосів на одному каналі — шлях до аварії.",
+     "pl": "Jedna osoba — sygnalista. Wiele głosów na jednym kanale to droga do wypadku.",
+     "ro": "O singură persoană — semnalizatorul. Multe voci pe un canal duc la accidente."
+    }
+   },
+   {
+    "q": "How do you guide a hanging load?",
+    "options": [
+     "Stand under it",
+     "Push it by hand",
+     "Hold the sling",
+     "With a tag line or a pole"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "A tag line keeps your hands and body away from the load.",
+     "ru": "Оттяжка держит руки и тело подальше от груза.",
+     "ua": "Відтяжка тримає руки й тіло подалі від вантажу.",
+     "pl": "Lina kierunkowa trzyma ręce i ciało z dala od ładunku.",
+     "ro": "Parâma de ghidare îți ține mâinile și corpul departe de sarcină."
+    }
+   },
+   {
+    "q": "\"Take the weight\" means…",
+    "options": [
+     "drop the load",
+     "lift until the slings are tight",
+     "stop the crane",
+     "weigh the container"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Lift until the slings are tight; the load is still on deck.",
+     "ru": "Выбрать, пока стропы не натянутся; груз ещё на палубе.",
+     "ua": "Вибрати, доки стропи не натягнуться; вантаж ще на палубі.",
+     "pl": "Podnosić, aż zawiesia się napną; ładunek jest jeszcze na pokładzie.",
+     "ro": "Ridici până se întind chingile; sarcina e încă pe punte."
+    }
+   },
+   {
+    "q": "What is backload?",
+    "options": [
+     "Cargo going back from the installation to shore",
+     "Ballast water",
+     "A spare hook",
+     "Fuel for the vessel"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Backload — empty containers, waste and equipment going back.",
+     "ru": "Обратный груз — пустые контейнеры, отходы и оборудование обратно.",
+     "ua": "Зворотний вантаж — порожні контейнери, відходи й обладнання назад.",
+     "pl": "Ładunek powrotny — puste kontenery, odpady i sprzęt wracające na ląd.",
+     "ro": "Marfa de retur — containere goale, deșeuri și echipament care se întorc."
+    }
+   },
+   {
+    "q": "\"Wind twenty knots, gusting thirty\" — what is thirty?",
+    "options": [
+     "The swell in metres",
+     "The wind direction",
+     "The strongest short wind",
+     "The average wind"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Gusts are short, strong increases above the average wind.",
+     "ru": "Порывы — короткие сильные усиления сверх среднего ветра.",
+     "ua": "Пориви — короткі сильні посилення понад середній вітер.",
+     "pl": "Porywy to krótkie, silne wzrosty ponad średni wiatr.",
+     "ro": "Rafalele sunt creșteri scurte și puternice peste vântul mediu."
+    }
+   },
+   {
+    "q": "We ___ the checklist. (It is done.)",
+    "options": [
+     "complete",
+     "are completing",
+     "completing",
+     "have completed"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Done, result now: Present Perfect.",
+     "ru": "Сделано, результат сейчас: Present Perfect.",
+     "ua": "Зроблено, результат зараз: Present Perfect.",
+     "pl": "Zrobione, wynik teraz: Present Perfect.",
+     "ro": "Făcut, rezultat acum: Present Perfect."
+    }
+   },
+   {
+    "q": "We ___ the zone right now.",
+    "options": [
+     "are entering",
+     "entered",
+     "enter tomorrow",
+     "have entered yesterday"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Now: Present Continuous.",
+     "ru": "Сейчас: Present Continuous.",
+     "ua": "Зараз: Present Continuous.",
+     "pl": "Teraz: Present Continuous.",
+     "ro": "Acum: Present Continuous."
+    }
+   },
+   {
+    "q": "Who may stop a lift?",
+    "options": [
+     "Only the crane operator",
+     "Only the installation manager",
+     "Anyone who sees danger",
+     "Only the Master"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Saying \"stop\" is always allowed.",
+     "ru": "Сказать «стоп» можно всегда.",
+     "ua": "Сказати «стоп» можна завжди.",
+     "pl": "„Stop” wolno powiedzieć zawsze.",
+     "ro": "„Stop” poți spune oricând."
+    }
+   },
+   {
+    "q": "What do many oil and gas operators ask for, in addition to STCW, to go onto installations?",
+    "options": [
+     "Nothing else",
+     "A COLREG certificate",
+     "Industry safety training such as OPITO BOSIET",
+     "A cook's certificate"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "BOSIET (OPITO) is a common requirement for offshore oil and gas.",
+     "ru": "BOSIET (OPITO) — частое требование в нефтегазовом офшоре.",
+     "ua": "BOSIET (OPITO) — часта вимога в нафтогазовому офшорі.",
+     "pl": "BOSIET (OPITO) to częste wymaganie w offshore naftowo-gazowym.",
+     "ro": "BOSIET (OPITO) e o cerință frecventă în offshore-ul de petrol și gaze."
+    }
+   },
+   {
+    "q": "Where are the exact alert triggers for a job written?",
+    "options": [
+     "In COLREG",
+     "Nowhere, the DPO decides",
+     "In the vessel's operating guidelines for the field (ASOG/WSOG)",
+     "In the crew list"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "They are agreed for each field and job and written down before work starts.",
+     "ru": "Их согласуют для каждого месторождения и работы и записывают до начала.",
+     "ua": "Їх погоджують для кожного родовища й роботи та записують до початку.",
+     "pl": "Uzgadnia się je dla każdego złoża i pracy i zapisuje przed startem.",
+     "ro": "Se convin pentru fiecare zăcământ și job și se scriu înainte de lucru."
+    }
+   }
+  ]
+ }
+}
