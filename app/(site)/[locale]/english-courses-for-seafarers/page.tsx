@@ -131,7 +131,7 @@ export default async function EnglishCoursePage({ params }: { params: Promise<{ 
           )}
 
           <h2 className="mt-10 font-display text-2xl font-bold text-white">{c.planTitle}</h2>
-          {/* tracks: for everyone, deck, engine, galley */}
+          {/* tracks: for everyone, deck, engine, tankers, offshore, galley */}
           <nav className="mt-4 flex flex-wrap gap-2">
             {TRACKS.map((t) => (
               <a key={t.key} href={`#${t.key}`} className="rounded-full border border-white/15 px-3 py-1.5 text-sm font-semibold text-foam hover:border-brass/50">

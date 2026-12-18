@@ -1,0 +1,2212 @@
+{
+ "slug": "tanker-cargo-watch",
+ "module": 29,
+ "position": 1,
+ "free": false,
+ "track": "tanker",
+ "audience": "all",
+ "title": {
+  "en": "Tanker cargo watch: the checklist, ullages and the emergency stop",
+  "ru": "Грузовая вахта на танкере: чек-лист, улляжи и аварийная остановка",
+  "ua": "Вантажна вахта на танкері: чек-лист, улляжі й аварійна зупинка",
+  "pl": "Wachta ładunkowa na tankowcu: lista kontrolna, ullage i zatrzymanie awaryjne",
+  "ro": "Cartul de marfă pe tanc: lista de verificare, ulajele și oprirea de urgență"
+ },
+ "summary": {
+  "en": "The pre-transfer meeting with the loading master and a leak at the manifold at night: rates, pressures and ullages by ear, inert gas, the deck watch, the emergency stop and the SOPEP.",
+  "ru": "Встреча с лоудинг-мастером перед погрузкой и ночная течь на манифолде: скорости, давление и улляжи на слух, инертный газ, палубная вахта, аварийная остановка и SOPEP.",
+  "ua": "Зустріч із лоудинг-майстром перед навантаженням і нічна течія на маніфолді: швидкості, тиск і улляжі на слух, інертний газ, палубна вахта, аварійна зупинка та SOPEP.",
+  "pl": "Spotkanie z loading masterem przed załadunkiem i nocny wyciek na manifoldzie: wydajności, ciśnienia i ullage ze słuchu, gaz obojętny, wachta pokładowa, zatrzymanie awaryjne i SOPEP.",
+  "ro": "Întâlnirea cu loading master-ul dinaintea încărcării și o scurgere noaptea la manifold: rate, presiuni și ulaje după ureche, gazul inert, cartul pe punte, oprirea de urgență și SOPEP."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 24 words and 12 phrases of the tanker cargo watch: manifold, flange, ullage, topping off, inert gas, drip tray, scupper, emergency stop…",
+    "know what the ship/shore safety checklist agrees, why tanks are inerted (8 % oxygen), how loading starts, what the deck watch checks and what to do about a leak",
+    "follow a pre-transfer meeting and a night-time leak report by ear",
+    "say rates, pressures and ullages with their units, and talk about limits with if, unless and as soon as"
+   ],
+   "ru": [
+    "выучите 24 слова и 12 фраз грузовой вахты на танкере: manifold, flange, ullage, topping off, inert gas, drip tray, scupper, emergency stop…",
+    "узнаете, что согласуют в чек-листе судно/берег, зачем танки инертизируют (8 % кислорода), как начинают погрузку, что проверяет палубная вахта и что делать при течи",
+    "поймёте на слух встречу перед погрузкой и ночной доклад о течи",
+    "научитесь называть скорость, давление и улляжи с единицами и говорить о пределах с if, unless и as soon as"
+   ],
+   "ua": [
+    "вивчите 24 слова й 12 фраз вантажної вахти на танкері: manifold, flange, ullage, topping off, inert gas, drip tray, scupper, emergency stop…",
+    "дізнаєтеся, що погоджують у чек-листі судно/берег, навіщо танки інертизують (8 % кисню), як починають навантаження, що перевіряє палубна вахта і що робити при течії",
+    "зрозумієте на слух зустріч перед навантаженням і нічну доповідь про течію",
+    "навчитеся називати швидкість, тиск і улляжі з одиницями та говорити про межі з if, unless і as soon as"
+   ],
+   "pl": [
+    "poznasz 24 słowa i 12 zwrotów wachty ładunkowej na tankowcu: manifold, flange, ullage, topping off, inert gas, drip tray, scupper, emergency stop…",
+    "dowiesz się, co uzgadnia lista kontrolna statek/ląd, po co zbiorniki się inertyzuje (8 % tlenu), jak zaczyna się załadunek, co sprawdza wachta i co robić przy wycieku",
+    "zrozumiesz ze słuchu spotkanie przed załadunkiem i nocny meldunek o wycieku",
+    "nauczysz się podawać wydajność, ciśnienie i ullage z jednostkami oraz mówić o limitach z if, unless i as soon as"
+   ],
+   "ro": [
+    "învățați 24 de cuvinte și 12 expresii ale cartului de marfă pe tanc: manifold, flange, ullage, topping off, inert gas, drip tray, scupper, emergency stop…",
+    "aflați ce se convine în lista de verificare navă/țărm, de ce tancurile se inertizează (8 % oxigen), cum începe încărcarea, ce verifică cartul pe punte și ce faceți la o scurgere",
+    "înțelegeți după ureche întâlnirea dinaintea încărcării și raportul de noapte despre o scurgere",
+    "spuneți ratele, presiunile și ulajele cu unitățile lor și vorbiți despre limite cu if, unless și as soon as"
+   ]
+  },
+  "words": [
+   {
+    "w": "tanker",
+    "ipa": "/ˈtæŋkə/",
+    "cyr": "тэ́нкэ",
+    "tr": {
+     "en": "a ship that carries liquid in bulk: crude oil, products, chemicals or gas",
+     "ru": "танкер",
+     "ua": "танкер",
+     "pl": "tankowiec",
+     "ro": "navă-cisternă (tanc petrolier)"
+    },
+    "ex": "I have five contracts on product tankers.",
+    "exTr": {
+     "ru": "У меня пять контрактов на продуктовых танкерах.",
+     "ua": "У мене п'ять контрактів на продуктових танкерах.",
+     "pl": "Mam pięć kontraktów na zbiornikowcach produktowych.",
+     "ro": "Am cinci contracte pe tancuri de produse petroliere."
+    },
+    "forms": [
+     "tanker",
+     "tankers"
+    ]
+   },
+   {
+    "w": "cargo tank",
+    "ipa": "/ˈkɑːɡəʊ tæŋk/",
+    "cyr": "ка́:гоу тэнк",
+    "tr": {
+     "en": "one of the big tanks that holds the cargo",
+     "ru": "грузовой танк",
+     "ua": "вантажний танк",
+     "pl": "zbiornik ładunkowy",
+     "ro": "tanc de marfă"
+    },
+    "ex": "Number three cargo tank port is full.",
+    "exTr": {
+     "ru": "Грузовой танк номер три левый заполнен.",
+     "ua": "Вантажний танк номер три лівий заповнений.",
+     "pl": "Zbiornik ładunkowy numer trzy lewy jest pełny.",
+     "ro": "Tancul de marfă numărul trei babord e plin."
+    },
+    "forms": [
+     "cargo tank",
+     "cargo tanks",
+     "tank",
+     "tanks"
+    ]
+   },
+   {
+    "w": "manifold",
+    "ipa": "/ˈmænɪfəʊld/",
+    "cyr": "мэ́нифоулд",
+    "tr": {
+     "en": "the place at the ship's side where the cargo lines meet the shore hoses or arms",
+     "ru": "манифолд (грузовой коллектор)",
+     "ua": "маніфолд (вантажний колектор)",
+     "pl": "manifold (kolektor ładunkowy)",
+     "ro": "manifold (colectorul de marfă)"
+    },
+    "ex": "Stand by at the manifold during the start of loading.",
+    "exTr": {
+     "ru": "Будьте у манифолда в начале погрузки.",
+     "ua": "Будьте біля маніфолда на початку навантаження.",
+     "pl": "Bądź przy manifoldzie na początku załadunku.",
+     "ro": "Stai la manifold la începutul încărcării."
+    },
+    "forms": [
+     "manifold",
+     "manifolds"
+    ]
+   },
+   {
+    "w": "flange",
+    "ipa": "/flændʒ/",
+    "cyr": "флэндж",
+    "tr": {
+     "en": "the flat ring at the end of a pipe that is bolted to another",
+     "ru": "фланец",
+     "ua": "фланець",
+     "pl": "kołnierz (flansza)",
+     "ro": "flanșă"
+    },
+    "ex": "There is a small leak at the flange.",
+    "exTr": {
+     "ru": "На фланце небольшая течь.",
+     "ua": "На фланці невелика течія.",
+     "pl": "Na kołnierzu jest mały wyciek.",
+     "ro": "E o scurgere mică la flanșă."
+    },
+    "forms": [
+     "flange",
+     "flanges"
+    ]
+   },
+   {
+    "w": "ullage",
+    "ipa": "/ˈʌlɪdʒ/",
+    "cyr": "а́лидж",
+    "tr": {
+     "en": "the empty space from the top of the tank down to the liquid",
+     "ru": "улляж (расстояние от верха танка до поверхности груза)",
+     "ua": "улляж (відстань від верху танка до поверхні вантажу)",
+     "pl": "ullage (odległość od góry zbiornika do lustra ładunku)",
+     "ro": "ulaj (spațiul gol de la partea de sus a tancului până la lichid)"
+    },
+    "ex": "The ullage in number two centre is one metre twenty.",
+    "exTr": {
+     "ru": "Улляж во втором центральном — метр двадцать.",
+     "ua": "Улляж у другому центральному — метр двадцять.",
+     "pl": "Ullage w zbiorniku numer dwa środkowym wynosi metr dwadzieścia.",
+     "ro": "Ulajul în tancul doi central este un metru douăzeci."
+    },
+    "forms": [
+     "ullage",
+     "ullages"
+    ]
+   },
+   {
+    "w": "sounding",
+    "ipa": "/ˈsaʊndɪŋ/",
+    "cyr": "са́ундин",
+    "tr": {
+     "en": "the depth of liquid in a tank, measured from the bottom",
+     "ru": "замер (высота жидкости от дна)",
+     "ua": "замір (висота рідини від дна)",
+     "pl": "sondowanie (wysokość cieczy od dna)",
+     "ro": "sondaj (înălțimea lichidului de la fund)"
+    },
+    "ex": "Take a sounding of the ballast tanks every two hours.",
+    "exTr": {
+     "ru": "Замеряйте балластные танки каждые два часа.",
+     "ua": "Заміряйте баластні танки кожні дві години.",
+     "pl": "Sonduj zbiorniki balastowe co dwie godziny.",
+     "ro": "Fă sondajul tancurilor de balast la fiecare două ore."
+    },
+    "forms": [
+     "sounding",
+     "soundings"
+    ]
+   },
+   {
+    "w": "loading rate",
+    "ipa": "/ˈləʊdɪŋ reɪt/",
+    "cyr": "ло́удин рэйт",
+    "tr": {
+     "en": "how fast the cargo comes on board, for example in cubic metres an hour",
+     "ru": "скорость погрузки",
+     "ua": "швидкість навантаження",
+     "pl": "wydajność załadunku",
+     "ro": "rata de încărcare"
+    },
+    "ex": "The maximum loading rate is two thousand five hundred cubic metres an hour.",
+    "exTr": {
+     "ru": "Максимальная скорость погрузки — две тысячи пятьсот кубометров в час.",
+     "ua": "Максимальна швидкість навантаження — дві тисячі п'ятсот кубометрів на годину.",
+     "pl": "Maksymalna wydajność załadunku to dwa tysiące pięćset metrów sześciennych na godzinę.",
+     "ro": "Rata maximă de încărcare este de două mii cinci sute de metri cubi pe oră."
+    },
+    "forms": [
+     "loading rate",
+     "rate",
+     "rates"
+    ]
+   },
+   {
+    "w": "topping off",
+    "ipa": "/ˌtɒpɪŋ ˈɒf/",
+    "cyr": "то́пин оф",
+    "tr": {
+     "en": "filling the last tanks slowly up to their final level",
+     "ru": "доливка (дозаполнение танков до конечного уровня)",
+     "ua": "доливання (дозаповнення танків до кінцевого рівня)",
+     "pl": "dopełnianie zbiorników (do poziomu końcowego)",
+     "ro": "completarea finală a tancurilor (topping off)"
+    },
+    "ex": "Give the terminal thirty minutes' notice before topping off.",
+    "exTr": {
+     "ru": "Предупредите терминал за тридцать минут до доливки.",
+     "ua": "Попередьте термінал за тридцять хвилин до доливання.",
+     "pl": "Uprzedź terminal trzydzieści minut przed dopełnianiem.",
+     "ro": "Anunță terminalul cu treizeci de minute înainte de topping off."
+    },
+    "forms": [
+     "topping off",
+     "top off",
+     "topping"
+    ]
+   },
+   {
+    "w": "pressure",
+    "ipa": "/ˈpreʃə/",
+    "cyr": "прэ́шэ",
+    "tr": {
+     "en": "how hard a liquid or gas pushes; on deck it is read in bar",
+     "ru": "давление",
+     "ua": "тиск",
+     "pl": "ciśnienie",
+     "ro": "presiune"
+    },
+    "ex": "The pressure at the manifold is five bar.",
+    "exTr": {
+     "ru": "Давление на манифолде — пять бар.",
+     "ua": "Тиск на маніфолді — п'ять бар.",
+     "pl": "Ciśnienie na manifoldzie wynosi pięć barów.",
+     "ro": "Presiunea la manifold este de cinci bari."
+    },
+    "forms": [
+     "pressure",
+     "pressures"
+    ]
+   },
+   {
+    "w": "inert gas",
+    "ipa": "/ɪˈnɜːt ɡæs/",
+    "cyr": "инё́:т гэс",
+    "tr": {
+     "en": "gas with too little oxygen to burn, kept in the cargo tanks",
+     "ru": "инертный газ",
+     "ua": "інертний газ",
+     "pl": "gaz obojętny",
+     "ro": "gaz inert"
+    },
+    "ex": "The tanks are kept full of inert gas.",
+    "exTr": {
+     "ru": "Танки держат заполненными инертным газом.",
+     "ua": "Танки тримають заповненими інертним газом.",
+     "pl": "Zbiorniki są wypełnione gazem obojętnym.",
+     "ro": "Tancurile sunt ținute pline cu gaz inert."
+    },
+    "forms": [
+     "inert gas",
+     "inert",
+     "inerted",
+     "IG"
+    ]
+   },
+   {
+    "w": "oxygen",
+    "ipa": "/ˈɒksɪdʒən/",
+    "cyr": "о́ксиджэн",
+    "tr": {
+     "en": "the gas in the air that a fire and a person need",
+     "ru": "кислород",
+     "ua": "кисень",
+     "pl": "tlen",
+     "ro": "oxigen"
+    },
+    "ex": "Oxygen in the tanks must stay at eight per cent or less.",
+    "exTr": {
+     "ru": "Кислорода в танках должно быть не больше восьми процентов.",
+     "ua": "Кисню в танках має бути не більше восьми відсотків.",
+     "pl": "Tlenu w zbiornikach nie może być więcej niż osiem procent.",
+     "ro": "Oxigenul din tancuri trebuie să rămână la opt la sută sau mai puțin."
+    },
+    "forms": [
+     "oxygen",
+     "o2"
+    ]
+   },
+   {
+    "w": "vapour",
+    "ipa": "/ˈveɪpə/",
+    "cyr": "вэ́йпэ",
+    "tr": {
+     "en": "the gas that comes off a liquid such as oil",
+     "ru": "пары (газ над жидкостью)",
+     "ua": "пари (газ над рідиною)",
+     "pl": "opary",
+     "ro": "vapori"
+    },
+    "ex": "Close the doors — cargo vapour must not get into the accommodation.",
+    "exTr": {
+     "ru": "Закройте двери — пары груза не должны попасть в надстройку.",
+     "ua": "Зачиніть двері — пари вантажу не мають потрапити в надбудову.",
+     "pl": "Zamknij drzwi — opary ładunku nie mogą dostać się do nadbudówki.",
+     "ro": "Închide ușile — vaporii mărfii nu trebuie să intre în suprastructură."
+    },
+    "forms": [
+     "vapour",
+     "vapours",
+     "vapor"
+    ]
+   },
+   {
+    "w": "flammable",
+    "ipa": "/ˈflæməbl/",
+    "cyr": "флэ́мэбл",
+    "tr": {
+     "en": "that burns easily",
+     "ru": "легковоспламеняющийся",
+     "ua": "легкозаймистий",
+     "pl": "łatwopalny",
+     "ro": "inflamabil"
+    },
+    "ex": "Hydrocarbon vapour is flammable.",
+    "exTr": {
+     "ru": "Пары углеводородов легко воспламеняются.",
+     "ua": "Пари вуглеводнів легко займаються.",
+     "pl": "Opary węglowodorów są łatwopalne.",
+     "ro": "Vaporii de hidrocarburi sunt inflamabili."
+    },
+    "forms": [
+     "flammable",
+     "inflammable"
+    ]
+   },
+   {
+    "w": "static electricity",
+    "ipa": "/ˌstætɪk ɪˌlekˈtrɪsəti/",
+    "cyr": "стэ́тик илектри́сити",
+    "tr": {
+     "en": "an electric charge that builds up and can make a spark",
+     "ru": "статическое электричество",
+     "ua": "статична електрика",
+     "pl": "elektryczność statyczna",
+     "ro": "electricitate statică"
+    },
+    "ex": "We load slowly at first because of static electricity.",
+    "exTr": {
+     "ru": "Сначала грузим медленно из-за статического электричества.",
+     "ua": "Спочатку вантажимо повільно через статичну електрику.",
+     "pl": "Na początku ładujemy wolno z powodu elektryczności statycznej.",
+     "ro": "La început încărcăm încet din cauza electricității statice."
+    },
+    "forms": [
+     "static electricity",
+     "static"
+    ]
+   },
+   {
+    "w": "gas detector",
+    "ipa": "/ˈɡæs dɪˌtektə/",
+    "cyr": "гэс дитэ́ктэ",
+    "tr": {
+     "en": "a small meter that warns you about dangerous gas",
+     "ru": "газоанализатор",
+     "ua": "газоаналізатор",
+     "pl": "detektor gazu",
+     "ro": "detector de gaze"
+    },
+    "ex": "Wear your personal gas detector on deck.",
+    "exTr": {
+     "ru": "Носите на палубе личный газоанализатор.",
+     "ua": "Носіть на палубі особистий газоаналізатор.",
+     "pl": "Noś na pokładzie osobisty detektor gazu.",
+     "ro": "Poartă pe punte detectorul personal de gaze."
+    },
+    "forms": [
+     "gas detector",
+     "detector",
+     "gas meter"
+    ]
+   },
+   {
+    "w": "drip tray",
+    "ipa": "/ˈdrɪp treɪ/",
+    "cyr": "дрип трэй",
+    "tr": {
+     "en": "a metal tray under the manifold that catches oil",
+     "ru": "поддон",
+     "ua": "піддон",
+     "pl": "taca ociekowa",
+     "ro": "tavă de scurgere"
+    },
+    "ex": "The drip tray under the manifold is empty.",
+    "exTr": {
+     "ru": "Поддон под манифолдом пустой.",
+     "ua": "Піддон під маніфолдом порожній.",
+     "pl": "Taca pod manifoldem jest pusta.",
+     "ro": "Tava de sub manifold e goală."
+    },
+    "forms": [
+     "drip tray",
+     "drip trays",
+     "tray"
+    ]
+   },
+   {
+    "w": "scupper",
+    "ipa": "/ˈskʌpə/",
+    "cyr": "ска́пэ",
+    "tr": {
+     "en": "a hole at the edge of the deck that lets water go over the side",
+     "ru": "шпигат",
+     "ua": "шпігат",
+     "pl": "szpigat",
+     "ro": "nară de scurgere (scupper)"
+    },
+    "ex": "All scuppers are plugged before loading.",
+    "exTr": {
+     "ru": "Все шпигаты закрыты пробками перед погрузкой.",
+     "ua": "Усі шпігати закриті пробками перед навантаженням.",
+     "pl": "Wszystkie szpigaty są zaślepione przed załadunkiem.",
+     "ro": "Toate nările de scurgere sunt astupate înainte de încărcare."
+    },
+    "forms": [
+     "scupper",
+     "scuppers",
+     "scupper plug"
+    ]
+   },
+   {
+    "w": "spill",
+    "ipa": "/spɪl/",
+    "cyr": "спил",
+    "tr": {
+     "en": "oil that has escaped; also: to let liquid escape",
+     "ru": "разлив; пролить",
+     "ua": "розлив; пролити",
+     "pl": "rozlew; rozlać",
+     "ro": "deversare; a vărsa"
+    },
+    "ex": "Report any spill at once.",
+    "exTr": {
+     "ru": "Сразу докладывайте о любом разливе.",
+     "ua": "Одразу доповідайте про будь-який розлив.",
+     "pl": "Natychmiast zgłaszaj każdy rozlew.",
+     "ro": "Raportează imediat orice deversare."
+    },
+    "forms": [
+     "spill",
+     "spills",
+     "spilled",
+     "spilt"
+    ]
+   },
+   {
+    "w": "leak",
+    "ipa": "/liːk/",
+    "cyr": "ли:к",
+    "tr": {
+     "en": "a small hole or gap where liquid comes out; also: to come out like this",
+     "ru": "течь, утечка; течь",
+     "ua": "течія, витік; текти",
+     "pl": "wyciek, przeciek; przeciekać",
+     "ro": "scurgere; a curge"
+    },
+    "ex": "The valve is leaking.",
+    "exTr": {
+     "ru": "Клапан течёт.",
+     "ua": "Клапан тече.",
+     "pl": "Zawór przecieka.",
+     "ro": "Valva curge."
+    },
+    "forms": [
+     "leak",
+     "leaks",
+     "leaking",
+     "leaked"
+    ]
+   },
+   {
+    "w": "absorbent",
+    "ipa": "/əbˈzɔːbənt/",
+    "cyr": "эбзо́:бэнт",
+    "tr": {
+     "en": "material that soaks up oil, such as pads or sawdust",
+     "ru": "сорбент, впитывающий материал",
+     "ua": "сорбент, вбирний матеріал",
+     "pl": "sorbent",
+     "ro": "material absorbant"
+    },
+    "ex": "Take absorbent pads from the SOPEP locker.",
+    "exTr": {
+     "ru": "Возьмите сорбирующие салфетки из кладовой SOPEP.",
+     "ua": "Візьміть сорбувальні серветки з комори SOPEP.",
+     "pl": "Weź maty sorpcyjne z szafki SOPEP.",
+     "ro": "Ia pernuțe absorbante din magazia SOPEP."
+    },
+    "forms": [
+     "absorbent",
+     "absorbents",
+     "absorb"
+    ]
+   },
+   {
+    "w": "emergency stop",
+    "ipa": "/ɪˈmɜːdʒənsi stɒp/",
+    "cyr": "имё́:джэнси стоп",
+    "tr": {
+     "en": "stopping the cargo at once because something is wrong",
+     "ru": "аварийная остановка",
+     "ua": "аварійна зупинка",
+     "pl": "zatrzymanie awaryjne",
+     "ro": "oprire de urgență"
+    },
+    "ex": "We agreed the emergency stop signal with the terminal.",
+    "exTr": {
+     "ru": "Мы согласовали с терминалом сигнал аварийной остановки.",
+     "ua": "Ми погодили з терміналом сигнал аварійної зупинки.",
+     "pl": "Uzgodniliśmy z terminalem sygnał zatrzymania awaryjnego.",
+     "ro": "Am convenit cu terminalul semnalul de oprire de urgență."
+    },
+    "forms": [
+     "emergency stop",
+     "emergency",
+     "stop"
+    ]
+   },
+   {
+    "w": "checklist",
+    "ipa": "/ˈtʃeklɪst/",
+    "cyr": "чэ́клист",
+    "tr": {
+     "en": "a list of things to check and tick",
+     "ru": "контрольный лист, чек-лист",
+     "ua": "контрольний лист, чек-лист",
+     "pl": "lista kontrolna",
+     "ro": "listă de verificare"
+    },
+    "ex": "The ship and the terminal sign the safety checklist together.",
+    "exTr": {
+     "ru": "Судно и терминал вместе подписывают чек-лист безопасности.",
+     "ua": "Судно й термінал разом підписують чек-лист безпеки.",
+     "pl": "Statek i terminal razem podpisują listę kontrolną bezpieczeństwa.",
+     "ro": "Nava și terminalul semnează împreună lista de verificare a siguranței."
+    },
+    "forms": [
+     "checklist",
+     "checklists"
+    ]
+   },
+   {
+    "w": "upwind",
+    "ipa": "/ˌʌpˈwɪnd/",
+    "cyr": "апуи́нд",
+    "tr": {
+     "en": "on the side the wind is coming from, so gas blows away from you",
+     "ru": "с наветренной стороны",
+     "ua": "з навітряного боку",
+     "pl": "od strony nawietrznej",
+     "ro": "în vânt (din partea de unde bate vântul)"
+    },
+    "ex": "Stay upwind of the leak.",
+    "exTr": {
+     "ru": "Оставайтесь с наветренной стороны от течи.",
+     "ua": "Залишайтеся з навітряного боку від течії.",
+     "pl": "Stój od strony nawietrznej wycieku.",
+     "ro": "Rămâi în partea de unde bate vântul față de scurgere."
+    },
+    "forms": [
+     "upwind",
+     "downwind"
+    ]
+   },
+   {
+    "w": "loading master",
+    "ipa": "/ˈləʊdɪŋ ˌmɑːstə/",
+    "cyr": "ло́удин ма́:стэ",
+    "tr": {
+     "en": "the terminal's person in charge of the cargo transfer",
+     "ru": "лоудинг-мастер (ответственный от терминала)",
+     "ua": "лоудинг-майстер (відповідальний від терміналу)",
+     "pl": "loading master (przedstawiciel terminalu)",
+     "ro": "loading master (responsabilul terminalului)"
+    },
+    "ex": "The loading master came on board at eight.",
+    "exTr": {
+     "ru": "Лоудинг-мастер поднялся на борт в восемь.",
+     "ua": "Лоудинг-майстер піднявся на борт о восьмій.",
+     "pl": "Loading master wszedł na pokład o ósmej.",
+     "ro": "Loading master-ul a urcat la bord la ora opt."
+    },
+    "forms": [
+     "loading master",
+     "terminal representative"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Shall we go through the ship/shore safety checklist?",
+    "tr": {
+     "ru": "Пройдёмся по чек-листу безопасности судно/берег?",
+     "ua": "Пройдемося чек-листом безпеки судно/берег?",
+     "pl": "Przejdziemy przez listę kontrolną statek/ląd?",
+     "ro": "Parcurgem lista de verificare navă/țărm?"
+    },
+    "note": {
+     "en": "The usual start of the pre-transfer meeting with the terminal.",
+     "ru": "Обычное начало встречи с терминалом перед грузовыми операциями.",
+     "ua": "Звичайний початок зустрічі з терміналом перед вантажними операціями.",
+     "pl": "Typowy początek spotkania z terminalem przed przeładunkiem.",
+     "ro": "Începutul obișnuit al întâlnirii cu terminalul înainte de transfer."
+    }
+   },
+   {
+    "en": "We will start at five hundred cubic metres an hour.",
+    "tr": {
+     "ru": "Начнём с пятисот кубометров в час.",
+     "ua": "Почнемо з п'ятисот кубометрів на годину.",
+     "pl": "Zaczniemy od pięciuset metrów sześciennych na godzinę.",
+     "ro": "Începem cu cinci sute de metri cubi pe oră."
+    }
+   },
+   {
+    "en": "When the first tank is checked, you can increase the rate.",
+    "tr": {
+     "ru": "Когда первый танк проверен, можете увеличить скорость.",
+     "ua": "Коли перший танк перевірено, можете збільшити швидкість.",
+     "pl": "Gdy pierwszy zbiornik zostanie sprawdzony, możecie zwiększyć wydajność.",
+     "ro": "După ce primul tanc e verificat, puteți crește rata."
+    }
+   },
+   {
+    "en": "Please give us thirty minutes' notice before topping off.",
+    "tr": {
+     "ru": "Пожалуйста, предупредите нас за тридцать минут до доливки.",
+     "ua": "Будь ласка, попередьте нас за тридцять хвилин до доливання.",
+     "pl": "Prosimy uprzedzić nas trzydzieści minut przed dopełnianiem.",
+     "ro": "Vă rugăm să ne anunțați cu treizeci de minute înainte de topping off."
+    }
+   },
+   {
+    "en": "What is your maximum pressure at the manifold?",
+    "tr": {
+     "ru": "Какое у вас максимальное давление на манифолде?",
+     "ua": "Який у вас максимальний тиск на маніфолді?",
+     "pl": "Jakie jest wasze maksymalne ciśnienie na manifoldzie?",
+     "ro": "Care este presiunea maximă la manifold?"
+    }
+   },
+   {
+    "en": "The tanks are inerted; oxygen is below eight per cent.",
+    "tr": {
+     "ru": "Танки инертизированы, кислород ниже восьми процентов.",
+     "ua": "Танки інертизовані, кисень нижче восьми відсотків.",
+     "pl": "Zbiorniki są zinertyzowane, tlen poniżej ośmiu procent.",
+     "ro": "Tancurile sunt inertizate; oxigenul este sub opt la sută."
+    }
+   },
+   {
+    "en": "Scuppers are plugged and the drip trays are empty.",
+    "tr": {
+     "ru": "Шпигаты закрыты, поддоны пустые.",
+     "ua": "Шпігати закриті, піддони порожні.",
+     "pl": "Szpigaty zaślepione, taca jest pusta.",
+     "ro": "Nările sunt astupate și tăvile de scurgere sunt goale."
+    }
+   },
+   {
+    "en": "Stop, stop, stop. Stop loading.",
+    "tr": {
+     "ru": "Стоп, стоп, стоп. Остановить погрузку.",
+     "ua": "Стоп, стоп, стоп. Зупинити навантаження.",
+     "pl": "Stop, stop, stop. Zatrzymać załadunek.",
+     "ro": "Stop, stop, stop. Opriți încărcarea."
+    },
+    "note": {
+     "en": "Said three times on the agreed channel. The terminal stops the pumps; nobody asks why first.",
+     "ru": "Говорят трижды на согласованном канале. Терминал останавливает насосы, вопросы — потом.",
+     "ua": "Кажуть тричі на погодженому каналі. Термінал зупиняє насоси, питання — потім.",
+     "pl": "Mówi się trzy razy na uzgodnionym kanale. Terminal zatrzymuje pompy, pytania potem.",
+     "ro": "Se spune de trei ori pe canalul convenit. Terminalul oprește pompele, întrebările vin după."
+    }
+   },
+   {
+    "en": "There is a leak at the port manifold.",
+    "tr": {
+     "ru": "Течь на левом манифолде.",
+     "ua": "Течія на лівому маніфолді.",
+     "pl": "Wyciek na lewym manifoldzie.",
+     "ro": "E o scurgere la manifoldul babord."
+    }
+   },
+   {
+    "en": "Nothing is going over the side.",
+    "tr": {
+     "ru": "За борт ничего не попадает.",
+     "ua": "За борт нічого не потрапляє.",
+     "pl": "Nic nie wycieka za burtę.",
+     "ro": "Nu curge nimic peste bord."
+    },
+    "note": {
+     "en": "The first thing the Chief Officer wants to know about a leak: is the sea polluted or not.",
+     "ru": "Первое, что Chief Officer хочет знать о течи: попало ли в море.",
+     "ua": "Перше, що Chief Officer хоче знати про течію: чи потрапило в море.",
+     "pl": "Pierwsze, co Chief Officer chce wiedzieć o wycieku: czy coś trafiło do morza.",
+     "ro": "Primul lucru pe care Chief Officer vrea să-l știe: a ajuns ceva în mare sau nu."
+    }
+   },
+   {
+    "en": "Ullage in number three starboard is two metres ten.",
+    "tr": {
+     "ru": "Улляж в третьем правом — два метра десять.",
+     "ua": "Улляж у третьому правому — два метри десять.",
+     "pl": "Ullage w trójce prawej wynosi dwa metry dziesięć.",
+     "ro": "Ulajul în tancul trei tribord este doi metri zece."
+    }
+   },
+   {
+    "en": "Keep upwind and wear your gas detector.",
+    "tr": {
+     "ru": "Держитесь с наветренной стороны и носите газоанализатор.",
+     "ua": "Тримайтеся з навітряного боку й носіть газоаналізатор.",
+     "pl": "Trzymaj się od nawietrznej i noś detektor gazu.",
+     "ro": "Stai în vânt și poartă detectorul de gaze."
+    },
+    "note": {
+     "en": "Vapour and H2S blow downwind: on a tanker deck you work with the wind behind you.",
+     "ru": "Пары и H2S несёт по ветру: на палубе танкера работают так, чтобы ветер был в спину.",
+     "ua": "Пари й H2S несе за вітром: на палубі танкера працюють так, щоб вітер був у спину.",
+     "pl": "Opary i H2S niesie z wiatrem: na pokładzie tankowca pracuje się z wiatrem w plecy.",
+     "ro": "Vaporii și H2S sunt duși de vânt: pe puntea tancului lucrezi cu vântul din spate."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "The tanker cargo watch: rules and reasons",
+    "ru": "Грузовая вахта на танкере: правила и причины",
+    "ua": "Вантажна вахта на танкері: правила й причини",
+    "pl": "Wachta ładunkowa na tankowcu: zasady i powody",
+    "ro": "Cartul de marfă pe tanc: reguli și motive"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Why a tanker is different",
+      "ru": "Чем танкер отличается",
+      "ua": "Чим танкер відрізняється",
+      "pl": "Czym różni się tankowiec",
+      "ro": "De ce un tanc e diferit"
+     },
+     "body": {
+      "en": "• The cargo gives off **hydrocarbon vapour**. Mixed with air in the right proportion it is **flammable**, and one spark is enough.\n• Some crude oils and products contain **H2S** (hydrogen sulphide). It is toxic; at low levels it smells of rotten eggs, but at high levels it stops your sense of smell — so you trust the **gas detector**, never your nose.\n• Oil moving fast through pipes builds up **static electricity**.\n\nThe industry's guide for all of this is **ISGOTT** (the International Safety Guide for Oil Tankers and Terminals). Your company's procedures are built on it.",
+      "ru": "• Груз выделяет **пары углеводородов**. В смеси с воздухом в определённой пропорции они **воспламеняются**, и хватит одной искры.\n• Некоторые нефти и продукты содержат **H2S** (сероводород). Он токсичен; в малой концентрации пахнет тухлыми яйцами, но в большой отключает обоняние — поэтому доверяют **газоанализатору**, а не носу.\n• Нефть, быстро идущая по трубам, накапливает **статическое электричество**.\n\nОтраслевое руководство по всему этому — **ISGOTT** (International Safety Guide for Oil Tankers and Terminals). Процедуры вашей компании построены на нём.",
+      "ua": "• Вантаж виділяє **пари вуглеводнів**. У суміші з повітрям у певній пропорції вони **займаються**, і досить однієї іскри.\n• Деякі нафти й продукти містять **H2S** (сірководень). Він токсичний; у малій концентрації пахне тухлими яйцями, але у великій вимикає нюх — тому довіряють **газоаналізатору**, а не носу.\n• Нафта, що швидко йде трубами, накопичує **статичну електрику**.\n\nГалузевий посібник з усього цього — **ISGOTT** (International Safety Guide for Oil Tankers and Terminals). Процедури вашої компанії побудовані на ньому.",
+      "pl": "• Ładunek wydziela **opary węglowodorów**. Zmieszane z powietrzem w odpowiedniej proporcji są **łatwopalne** i wystarczy jedna iskra.\n• Niektóre ropy i produkty zawierają **H2S** (siarkowodór). Jest toksyczny; w małym stężeniu pachnie zgniłymi jajami, ale w dużym wyłącza węch — dlatego ufasz **detektorowi gazu**, nie nosowi.\n• Ropa płynąca szybko rurami gromadzi **elektryczność statyczną**.\n\nBranżowym przewodnikiem jest **ISGOTT** (International Safety Guide for Oil Tankers and Terminals). Procedury twojej firmy są na nim oparte.",
+      "ro": "• Marfa degajă **vapori de hidrocarburi**. Amestecați cu aerul în proporția potrivită sunt **inflamabili**, iar o singură scânteie e de ajuns.\n• Unele țițeiuri și produse conțin **H2S** (hidrogen sulfurat). E toxic; în concentrație mică miroase a ouă stricate, dar în concentrație mare îți blochează mirosul — de aceea te încrezi în **detectorul de gaze**, nu în nas.\n• Petrolul care curge repede prin conducte acumulează **electricitate statică**.\n\nGhidul industriei pentru toate acestea este **ISGOTT** (International Safety Guide for Oil Tankers and Terminals). Procedurile companiei tale se bazează pe el."
+     }
+    },
+    {
+     "h": {
+      "en": "The pre-transfer meeting and the checklist",
+      "ru": "Встреча перед грузовыми операциями и чек-лист",
+      "ua": "Зустріч перед вантажними операціями й чек-лист",
+      "pl": "Spotkanie przed przeładunkiem i lista kontrolna",
+      "ro": "Întâlnirea dinaintea transferului și lista de verificare"
+     },
+     "body": {
+      "en": "Before any cargo moves, the ship and the terminal meet and go through the **ship/shore safety checklist** from ISGOTT. They agree, in writing:\n\n• the cargo, the quantity and the order of the tanks;\n• the **initial rate**, the **maximum rate** and the rate for **topping off**;\n• the **maximum pressure** at the manifold;\n• how much **notice** each side gives before changing rate or stopping;\n• how they talk (channel, radio checks) and the **emergency stop** signal.\n\nBoth sides sign. Some items are checked again at agreed intervals during the cargo.",
+      "ru": "До того как груз пойдёт, судно и терминал встречаются и проходят **чек-лист безопасности судно/берег** из ISGOTT. Письменно согласуют:\n\n• груз, количество и порядок танков;\n• **начальную скорость**, **максимальную** и скорость **доливки**;\n• **максимальное давление** на манифолде;\n• за сколько каждая сторона **предупреждает** об изменении скорости или остановке;\n• как держат связь (канал, проверки связи) и сигнал **аварийной остановки**.\n\nОбе стороны подписывают. Часть пунктов проверяют повторно через согласованные промежутки во время операций.",
+      "ua": "До того як вантаж піде, судно й термінал зустрічаються та проходять **чек-лист безпеки судно/берег** з ISGOTT. Письмово погоджують:\n\n• вантаж, кількість і порядок танків;\n• **початкову швидкість**, **максимальну** і швидкість **доливання**;\n• **максимальний тиск** на маніфолді;\n• за скільки кожна сторона **попереджає** про зміну швидкості чи зупинку;\n• як тримають зв'язок (канал, перевірки зв'язку) і сигнал **аварійної зупинки**.\n\nОбидві сторони підписують. Частину пунктів перевіряють повторно через погоджені проміжки під час операцій.",
+      "pl": "Zanim ładunek ruszy, statek i terminal spotykają się i przechodzą **listę kontrolną statek/ląd** z ISGOTT. Uzgadniają na piśmie:\n\n• ładunek, ilość i kolejność zbiorników;\n• **wydajność początkową**, **maksymalną** i przy **dopełnianiu**;\n• **maksymalne ciśnienie** na manifoldzie;\n• z jakim **wyprzedzeniem** każda strona uprzedza o zmianie wydajności lub zatrzymaniu;\n• jak się komunikują (kanał, kontrole łączności) i sygnał **zatrzymania awaryjnego**.\n\nObie strony podpisują. Część punktów sprawdza się ponownie w uzgodnionych odstępach.",
+      "ro": "Înainte să se miște marfa, nava și terminalul se întâlnesc și parcurg **lista de verificare navă/țărm** din ISGOTT. Convin în scris:\n\n• marfa, cantitatea și ordinea tancurilor;\n• **rata inițială**, **rata maximă** și rata de **topping off**;\n• **presiunea maximă** la manifold;\n• cu cât timp **anunță** fiecare parte înainte să schimbe rata sau să oprească;\n• cum comunică (canal, verificări radio) și semnalul de **oprire de urgență**.\n\nAmbele părți semnează. Unele puncte se verifică din nou la intervale convenite."
+     }
+    },
+    {
+     "h": {
+      "en": "Inert gas",
+      "ru": "Инертный газ",
+      "ua": "Інертний газ",
+      "pl": "Gaz obojętny",
+      "ro": "Gazul inert"
+     },
+     "body": {
+      "en": "A fire needs fuel, heat and **oxygen**. In a cargo tank there is always fuel, so the ship takes away the oxygen.\n\n• Oil tankers above a certain size must have an **inert gas system** (SOLAS chapter II-2).\n• The FSS Code asks the system to deliver gas with **5 %** oxygen or less and to keep every cargo tank at **8 %** oxygen or less, with a **positive pressure** — so air cannot get in.\n• Oxygen and pressure are recorded during the cargo. If the oxygen rises above the limit, operations stop until it is corrected.\n\nAn inerted tank is **not safe to enter**: there is not enough oxygen to breathe.",
+      "ru": "Огню нужны топливо, тепло и **кислород**. В грузовом танке топливо есть всегда, поэтому судно убирает кислород.\n\n• Нефтяные танкеры от определённого размера обязаны иметь **систему инертного газа** (SOLAS, глава II-2).\n• Кодекс FSS требует, чтобы система давала газ с кислородом не более **5 %** и держала каждый грузовой танк при кислороде не более **8 %** и **избыточном давлении** — чтобы воздух не проник внутрь.\n• Кислород и давление записывают во время операций. Если кислород выше предела, операции останавливают, пока не исправят.\n\nВ инертизированный танк **входить нельзя**: дышать там нечем.",
+      "ua": "Вогню потрібні пальне, тепло й **кисень**. У вантажному танку пальне є завжди, тому судно прибирає кисень.\n\n• Нафтові танкери від певного розміру мусять мати **систему інертного газу** (SOLAS, розділ II-2).\n• Кодекс FSS вимагає, щоб система давала газ із киснем не більше **5 %** і тримала кожен вантажний танк при кисні не більше **8 %** та **надлишковому тиску** — щоб повітря не потрапило всередину.\n• Кисень і тиск записують під час операцій. Якщо кисень вищий за межу, операції зупиняють, доки не виправлять.\n\nВ інертизований танк **входити не можна**: дихати там нічим.",
+      "pl": "Ogień potrzebuje paliwa, ciepła i **tlenu**. W zbiorniku ładunkowym paliwo jest zawsze, więc statek usuwa tlen.\n\n• Tankowce powyżej określonej wielkości muszą mieć **instalację gazu obojętnego** (SOLAS, rozdział II-2).\n• Kodeks FSS wymaga, by instalacja dawała gaz o zawartości tlenu nie większej niż **5 %** i utrzymywała każdy zbiornik ładunkowy przy tlenie nie wyższym niż **8 %** i **nadciśnieniu** — żeby powietrze nie dostało się do środka.\n• Tlen i ciśnienie zapisuje się w trakcie operacji. Jeśli tlen przekroczy limit, operacje się wstrzymuje.\n\nDo zinertyzowanego zbiornika **nie wolno wchodzić**: nie ma tam czym oddychać.",
+      "ro": "Focul are nevoie de combustibil, căldură și **oxigen**. Într-un tanc de marfă combustibil există mereu, așa că nava îndepărtează oxigenul.\n\n• Tancurile petroliere peste o anumită mărime trebuie să aibă un **sistem de gaz inert** (SOLAS, capitolul II-2).\n• Codul FSS cere ca sistemul să livreze gaz cu cel mult **5 %** oxigen și să țină fiecare tanc de marfă la cel mult **8 %** oxigen, cu **presiune pozitivă** — ca aerul să nu poată intra.\n• Oxigenul și presiunea se înregistrează în timpul operațiunilor. Dacă oxigenul depășește limita, operațiunile se opresc până se corectează.\n\nÎntr-un tanc inertizat **nu se intră**: nu ai ce respira."
+     }
+    },
+    {
+     "h": {
+      "en": "Loading: start slowly, watch the ullages",
+      "ru": "Погрузка: начинаем медленно, следим за улляжами",
+      "ua": "Навантаження: починаємо повільно, стежимо за улляжами",
+      "pl": "Załadunek: zaczynamy wolno, pilnujemy ullage",
+      "ro": "Încărcarea: începem încet, urmărim ulajele"
+     },
+     "body": {
+      "en": "• Loading **starts at a low rate** into one tank. The deck watch checks that cargo is going into **that** tank and nowhere else, and that nothing leaks at the manifold. Low speed at the start also limits **static** until the inlet is covered.\n• Then the rate goes up to the agreed maximum.\n• **Ullage** is the empty space from the top of the tank to the liquid; a **sounding** is the depth from the bottom. On most tankers the closed gauging system shows ullages in the cargo control room.\n• Tanks are never filled to the top: oil **expands** when it warms. The final level for each tank is in the loading plan, and the high-level alarms must be tested.\n• **Topping off** is done at a reduced rate, one tank at a time, with notice to the terminal.",
+      "ru": "• Погрузку **начинают на малой скорости** в один танк. Вахта проверяет, что груз идёт **именно в этот** танк и больше никуда и что на манифолде нет течи. Малая скорость в начале также ограничивает **статику**, пока не покрыт приёмный патрубок.\n• Затем скорость поднимают до согласованного максимума.\n• **Улляж** — пустое пространство от верха танка до груза; **замер** (sounding) — высота жидкости от дна. На большинстве танкеров закрытая система замеров показывает улляжи в грузовой рубке.\n• Танки никогда не заполняют доверху: нефть **расширяется** при нагреве. Конечный уровень для каждого танка — в грузовом плане, а сигнализацию высокого уровня обязательно проверяют.\n• **Доливку** ведут на сниженной скорости, по одному танку, предупредив терминал.",
+      "ua": "• Навантаження **починають на малій швидкості** в один танк. Вахта перевіряє, що вантаж іде **саме в цей** танк і більше нікуди, і що на маніфолді немає течії. Мала швидкість на початку також обмежує **статику**, доки не покрито приймальний патрубок.\n• Потім швидкість піднімають до погодженого максимуму.\n• **Улляж** — порожній простір від верху танка до вантажу; **замір** (sounding) — висота рідини від дна. На більшості танкерів закрита система замірів показує улляжі в вантажній рубці.\n• Танки ніколи не заповнюють доверху: нафта **розширюється** при нагріванні. Кінцевий рівень для кожного танка — у вантажному плані, а сигналізацію високого рівня обов'язково перевіряють.\n• **Доливання** ведуть на зниженій швидкості, по одному танку, попередивши термінал.",
+      "pl": "• Załadunek **zaczyna się od małej wydajności** do jednego zbiornika. Wachta sprawdza, czy ładunek idzie **właśnie do tego** zbiornika i nigdzie indziej oraz czy manifold nie przecieka. Mała prędkość na początku ogranicza też **elektryczność statyczną**, dopóki wlot nie jest zakryty.\n• Potem wydajność rośnie do uzgodnionego maksimum.\n• **Ullage** to pusta przestrzeń od góry zbiornika do cieczy; **sondowanie** to wysokość cieczy od dna. Na większości tankowców zamknięty system pomiarowy pokazuje ullage w centrali ładunkowej.\n• Zbiorników nigdy nie napełnia się do pełna: ropa **rozszerza się** przy ogrzaniu. Poziom końcowy każdego zbiornika jest w planie ładunkowym, a alarmy wysokiego poziomu muszą być sprawdzone.\n• **Dopełnianie** prowadzi się przy zmniejszonej wydajności, po jednym zbiorniku, po uprzedzeniu terminalu.",
+      "ro": "• Încărcarea **începe cu o rată mică** într-un singur tanc. Cartul verifică dacă marfa intră **chiar în acel** tanc și nicăieri altundeva și dacă nu curge nimic la manifold. Viteza mică la început limitează și **electricitatea statică** până când gura de intrare e acoperită.\n• Apoi rata crește până la maximul convenit.\n• **Ulajul** este spațiul gol de la partea de sus a tancului până la lichid; **sondajul** este înălțimea lichidului de la fund. Pe majoritatea tancurilor, sistemul închis de măsurare arată ulajele în camera de control al mărfii.\n• Tancurile nu se umplu niciodată până sus: petrolul **se dilată** când se încălzește. Nivelul final al fiecărui tanc e în planul de încărcare, iar alarmele de nivel înalt trebuie testate.\n• **Topping off** se face cu rată redusă, câte un tanc, cu anunțarea terminalului."
+     },
+     "tip": {
+      "en": "When you read an ullage aloud, give the tank, the side and the figure: \"Three starboard, two metres ten.\"",
+      "ru": "Называя улляж вслух, говорите танк, борт и цифру: «Three starboard, two metres ten».",
+      "ua": "Називаючи улляж уголос, кажіть танк, борт і цифру: «Three starboard, two metres ten».",
+      "pl": "Podając ullage na głos, mów zbiornik, burtę i liczbę: „Three starboard, two metres ten”.",
+      "ro": "Când citești un ulaj cu voce tare, spune tancul, bordul și cifra: „Three starboard, two metres ten”."
+     }
+    },
+    {
+     "h": {
+      "en": "The deck watch during cargo",
+      "ru": "Палубная вахта во время грузовых операций",
+      "ua": "Палубна вахта під час вантажних операцій",
+      "pl": "Wachta pokładowa w czasie przeładunku",
+      "ro": "Cartul pe punte în timpul operațiunilor"
+     },
+     "body": {
+      "en": "• **Rounds**: the manifold and its pressure gauges, the drip trays, the hoses or arms, the deck lines and valves, the moorings and the gangway.\n• **Look over the side** for any sheen on the water — on both sides.\n• **Scuppers** stay plugged; rainwater is drained from the deck under control.\n• Accommodation **doors and ports stay closed** so vapour cannot get in; no smoking or naked lights outside the agreed places.\n• Carry a **radio** and a personal **gas detector**; tend the **moorings** as the ship rises or sinks.\n• **Report** anything unusual to the officer on cargo watch at once — a smell, a drip, a change of pressure.",
+      "ru": "• **Обходы**: манифолд и его манометры, поддоны, шланги или стендеры, палубные трубопроводы и клапаны, швартовы и трап.\n• **Смотрите за борт**, нет ли плёнки на воде — с обоих бортов.\n• **Шпигаты** остаются закрытыми; дождевую воду с палубы спускают под контролем.\n• **Двери и иллюминаторы** надстройки закрыты, чтобы не попали пары; не курить и без открытого огня вне согласованных мест.\n• Носите **рацию** и личный **газоанализатор**; **подтягивайте швартовы**, когда судно садится или всплывает.\n• Сразу **докладывайте** вахтенному помощнику обо всём необычном — запах, капли, изменение давления.",
+      "ua": "• **Обходи**: маніфолд і його манометри, піддони, шланги чи стендери, палубні трубопроводи й клапани, швартови й трап.\n• **Дивіться за борт**, чи немає плівки на воді — з обох бортів.\n• **Шпігати** залишаються закритими; дощову воду з палуби спускають під контролем.\n• **Двері й ілюмінатори** надбудови зачинені, щоб не потрапили пари; не палити й без відкритого вогню поза погодженими місцями.\n• Носіть **рацію** та особистий **газоаналізатор**; **підтягуйте швартови**, коли судно сідає чи спливає.\n• Одразу **доповідайте** вахтовому помічнику про все незвичне — запах, краплі, зміну тиску.",
+      "pl": "• **Obchody**: manifold i jego manometry, tace, węże lub ramiona, rurociągi i zawory na pokładzie, cumy i trap.\n• **Patrz za burtę**, czy na wodzie nie ma filmu — z obu burt.\n• **Szpigaty** pozostają zaślepione; deszczówkę spuszcza się z pokładu pod kontrolą.\n• **Drzwi i iluminatory** nadbudówki są zamknięte, żeby nie weszły opary; zakaz palenia i otwartego ognia poza uzgodnionymi miejscami.\n• Noś **radio** i osobisty **detektor gazu**; **dociągaj cumy**, gdy statek się zanurza lub wynurza.\n• Natychmiast **meldunek** oficerowi wachty ładunkowej o wszystkim nietypowym — zapach, kapanie, zmiana ciśnienia.",
+      "ro": "• **Ronduri**: manifoldul și manometrele lui, tăvile de scurgere, furtunurile sau brațele, conductele și valvele de pe punte, parâmele și pasarela.\n• **Privește peste bord** dacă e peliculă pe apă — pe ambele borduri.\n• **Nările** rămân astupate; apa de ploaie se scurge de pe punte sub control.\n• **Ușile și hublourile** suprastructurii rămân închise ca să nu intre vaporii; fumatul și flacăra deschisă doar în locurile convenite.\n• Poartă o **stație radio** și un **detector de gaze** personal; **întinde parâmele** pe măsură ce nava se afundă sau se ridică.\n• **Raportează** imediat ofițerului de cart orice lucru neobișnuit — un miros, o picătură, o schimbare de presiune."
+     }
+    },
+    {
+     "h": {
+      "en": "Emergency stop and a spill",
+      "ru": "Аварийная остановка и разлив",
+      "ua": "Аварійна зупинка й розлив",
+      "pl": "Zatrzymanie awaryjne i rozlew",
+      "ro": "Oprirea de urgență și deversarea"
+     },
+     "body": {
+      "en": "• Anyone who sees oil escaping, a hose failing or a fire can call the **emergency stop**. The terminal stops the pumps first and asks questions after.\n• Close the valves as the Chief Officer orders, **contain** the oil on deck (drip trays, plugged scuppers, **absorbents** from the **SOPEP** locker) and keep **upwind**.\n• The **SOPEP** (Shipboard Oil Pollution Emergency Plan) is required by **MARPOL Annex I, regulation 37**. It says who does what on board and whom the Master must inform ashore.\n• Cargo starts again only when the Chief Officer and the terminal agree — usually at a low rate, as at the beginning.",
+      "ru": "• Любой, кто видит выход нефти, повреждённый шланг или огонь, может дать **аварийную остановку**. Терминал сначала останавливает насосы, а потом спрашивает.\n• Закрывайте клапаны по команде Chief Officer, **локализуйте** нефть на палубе (поддоны, закрытые шпигаты, **сорбенты** из кладовой **SOPEP**) и держитесь **с наветренной стороны**.\n• **SOPEP** (Судовой план чрезвычайных мер по борьбе с загрязнением нефтью) требует **MARPOL, Приложение I, правило 37**. В нём сказано, кто что делает на борту и кому на берегу сообщает Master.\n• Операции возобновляют только с согласия Chief Officer и терминала — обычно на малой скорости, как в начале.",
+      "ua": "• Будь-хто, хто бачить вихід нафти, пошкоджений шланг чи вогонь, може дати **аварійну зупинку**. Термінал спочатку зупиняє насоси, а потім питає.\n• Закривайте клапани за командою Chief Officer, **локалізуйте** нафту на палубі (піддони, закриті шпігати, **сорбенти** з комори **SOPEP**) і тримайтеся **з навітряного боку**.\n• **SOPEP** (Судновий план надзвичайних заходів щодо боротьби із забрудненням нафтою) вимагає **MARPOL, Додаток I, правило 37**. У ньому сказано, хто що робить на борту й кому на березі повідомляє Master.\n• Операції відновлюють лише за згодою Chief Officer і терміналу — зазвичай на малій швидкості, як на початку.",
+      "pl": "• Każdy, kto widzi wyciek ropy, uszkodzony wąż lub ogień, może wezwać **zatrzymanie awaryjne**. Terminal najpierw zatrzymuje pompy, a pyta potem.\n• Zamykaj zawory na polecenie Chief Officera, **zatrzymaj** ropę na pokładzie (tace, zaślepione szpigaty, **sorbenty** z szafki **SOPEP**) i trzymaj się **od nawietrznej**.\n• **SOPEP** (okrętowy plan awaryjny na wypadek zanieczyszczenia olejami) wymaga **MARPOL, Załącznik I, prawidło 37**. Mówi, kto co robi na statku i kogo na lądzie Master musi powiadomić.\n• Przeładunek wznawia się dopiero za zgodą Chief Officera i terminalu — zwykle przy małej wydajności, jak na początku.",
+      "ro": "• Oricine vede petrol scăpat, un furtun cedând sau un incendiu poate cere **oprirea de urgență**. Terminalul oprește întâi pompele și întreabă după.\n• Închide valvele la ordinul Chief Officer-ului, **izolează** petrolul pe punte (tăvi, nări astupate, **materiale absorbante** din magazia **SOPEP**) și stai **în vânt**.\n• **SOPEP** (Planul de urgență de la bord împotriva poluării cu hidrocarburi) este cerut de **MARPOL Anexa I, regula 37**. Spune cine ce face la bord și pe cine trebuie să anunțe Master-ul la țărm.\n• Operațiunile reîncep doar când Chief Officer și terminalul sunt de acord — de obicei cu rată mică, ca la început."
+     },
+     "tip": {
+      "en": "Never wait to be sure. A false emergency stop costs minutes; a late one can cost the sea.",
+      "ru": "Не ждите полной уверенности. Ложная аварийная остановка стоит минут, запоздалая — моря.",
+      "ua": "Не чекайте повної впевненості. Хибна аварійна зупинка коштує хвилин, запізніла — моря.",
+      "pl": "Nie czekaj na pewność. Fałszywe zatrzymanie kosztuje minuty, spóźnione — morze.",
+      "ro": "Nu aștepta să fii sigur. O oprire falsă costă minute; una întârziată poate costa marea."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "The pre-transfer meeting",
+    "ru": "Встреча перед погрузкой",
+    "ua": "Зустріч перед навантаженням",
+    "pl": "Spotkanie przed załadunkiem",
+    "ro": "Întâlnirea dinaintea încărcării"
+   },
+   "scene": {
+    "en": "A product tanker at a terminal. The loading master and the Chief Officer agree the rates, the pressure, the notice times and the emergency stop.",
+    "ru": "Продуктовый танкер у терминала. Лоудинг-мастер и Chief Officer согласуют скорости, давление, время предупреждения и аварийную остановку.",
+    "ua": "Продуктовий танкер біля терміналу. Лоудинг-майстер і Chief Officer погоджують швидкості, тиск, час попередження та аварійну зупинку.",
+    "pl": "Zbiornikowiec produktowy przy terminalu. Loading master i Chief Officer uzgadniają wydajności, ciśnienie, czasy uprzedzenia i zatrzymanie awaryjne.",
+    "ro": "Un tanc de produse la terminal. Loading master-ul și Chief Officer convin ratele, presiunea, timpii de anunțare și oprirea de urgență."
+   },
+   "lines": [
+    {
+     "speaker": "Loading Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Good morning, Chief. Shall we go through the ship/shore safety checklist?"
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Good morning. Yes, please. Our part is filled in. The cargo is gasoil, about thirty-two thousand tonnes."
+    },
+    {
+     "speaker": "Loading Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Correct. We'll start at five hundred cubic metres an hour. When you have checked the first tank, we can go up to two thousand five hundred."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Agreed. Initial rate five hundred, maximum two thousand five hundred cubic metres an hour. What is your maximum pressure at the manifold?"
+    },
+    {
+     "speaker": "Loading Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Seven bar. Please give us thirty minutes' notice before topping off, and ten minutes before you stop."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Thirty minutes before topping off, ten minutes before stopping. Understood. Our tanks are inerted, oxygen below eight per cent, and we load closed."
+    },
+    {
+     "speaker": "Loading Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Good. How do we communicate?"
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "On UHF channel two. A radio check every hour. If there is a problem, we say stop, stop, stop."
+    },
+    {
+     "speaker": "Loading Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "And if the radio fails, we sound the terminal siren, and you stop your side too."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Understood. Scuppers are plugged, the drip trays are empty, and the SOPEP locker is open next to the manifold."
+    },
+    {
+     "speaker": "Loading Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Fine. I'll sign the checklist now. We'll repeat the checks every four hours."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Thank you. My AB will be at the manifold when we start."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Доброе утро, чиф. Пройдёмся по чек-листу безопасности судно/берег?",
+     "ua": "Доброго ранку, чіфе. Пройдемося чек-листом безпеки судно/берег?",
+     "pl": "Dzień dobry, Chief. Przejdziemy przez listę kontrolną statek/ląd?",
+     "ro": "Bună dimineața, Chief. Parcurgem lista de verificare navă/țărm?"
+    },
+    {
+     "ru": "Доброе утро. Да, пожалуйста. Наша часть заполнена. Груз — газойль, около тридцати двух тысяч тонн.",
+     "ua": "Доброго ранку. Так, будь ласка. Нашу частину заповнено. Вантаж — газойль, близько тридцяти двох тисяч тонн.",
+     "pl": "Dzień dobry. Tak, proszę. Nasza część jest wypełniona. Ładunek to olej napędowy, około trzydziestu dwóch tysięcy ton.",
+     "ro": "Bună dimineața. Da, vă rog. Partea noastră e completată. Marfa e motorină, circa treizeci și două de mii de tone."
+    },
+    {
+     "ru": "Верно. Начнём с пятисот кубометров в час. Когда проверите первый танк, можем подняться до двух тысяч пятисот.",
+     "ua": "Правильно. Почнемо з п'ятисот кубометрів на годину. Коли перевірите перший танк, можемо піднятися до двох тисяч п'ятисот.",
+     "pl": "Zgadza się. Zaczniemy od pięciuset metrów sześciennych na godzinę. Gdy sprawdzicie pierwszy zbiornik, możemy dojść do dwóch tysięcy pięciuset.",
+     "ro": "Corect. Începem cu cinci sute de metri cubi pe oră. După ce verificați primul tanc, putem urca la două mii cinci sute."
+    },
+    {
+     "ru": "Согласен. Начальная скорость пятьсот, максимальная две тысячи пятьсот кубометров в час. Какое у вас максимальное давление на манифолде?",
+     "ua": "Згоден. Початкова швидкість п'ятсот, максимальна дві тисячі п'ятсот кубометрів на годину. Який у вас максимальний тиск на маніфолді?",
+     "pl": "Zgoda. Wydajność początkowa pięćset, maksymalna dwa tysiące pięćset metrów sześciennych na godzinę. Jakie jest wasze maksymalne ciśnienie na manifoldzie?",
+     "ro": "De acord. Rata inițială cinci sute, maxima două mii cinci sute de metri cubi pe oră. Care e presiunea maximă la manifold?"
+    },
+    {
+     "ru": "Семь бар. Пожалуйста, предупредите нас за тридцать минут до доливки и за десять минут до остановки.",
+     "ua": "Сім бар. Будь ласка, попередьте нас за тридцять хвилин до доливання й за десять хвилин до зупинки.",
+     "pl": "Siedem barów. Prosimy uprzedzić nas trzydzieści minut przed dopełnianiem i dziesięć minut przed zatrzymaniem.",
+     "ro": "Șapte bari. Vă rugăm să ne anunțați cu treizeci de minute înainte de topping off și cu zece minute înainte de oprire."
+    },
+    {
+     "ru": "За тридцать минут до доливки, за десять до остановки. Понял. Наши танки инертизированы, кислород ниже восьми процентов, грузим закрытым способом.",
+     "ua": "За тридцять хвилин до доливання, за десять до зупинки. Зрозумів. Наші танки інертизовані, кисень нижче восьми відсотків, вантажимо закритим способом.",
+     "pl": "Trzydzieści minut przed dopełnianiem, dziesięć przed zatrzymaniem. Zrozumiałem. Nasze zbiorniki są zinertyzowane, tlen poniżej ośmiu procent, ładujemy w systemie zamkniętym.",
+     "ro": "Treizeci de minute înainte de topping off, zece înainte de oprire. Am înțeles. Tancurile noastre sunt inertizate, oxigenul sub opt la sută și încărcăm închis."
+    },
+    {
+     "ru": "Хорошо. Как держим связь?",
+     "ua": "Добре. Як тримаємо зв'язок?",
+     "pl": "Dobrze. Jak się komunikujemy?",
+     "ro": "Bine. Cum comunicăm?"
+    },
+    {
+     "ru": "На UHF, канал два. Проверка связи каждый час. Если проблема — говорим «стоп, стоп, стоп».",
+     "ua": "На UHF, канал два. Перевірка зв'язку щогодини. Якщо проблема — кажемо «стоп, стоп, стоп».",
+     "pl": "Na UHF, kanał dwa. Kontrola łączności co godzinę. Jeśli jest problem, mówimy stop, stop, stop.",
+     "ro": "Pe UHF, canalul doi. Verificare radio în fiecare oră. Dacă e o problemă, spunem stop, stop, stop."
+    },
+    {
+     "ru": "А если откажет рация — включаем сирену терминала, и вы тоже останавливаете свою сторону.",
+     "ua": "А якщо відмовить рація — вмикаємо сирену терміналу, і ви теж зупиняєте свій бік.",
+     "pl": "A jeśli radio zawiedzie, włączamy syrenę terminalu, a wy też zatrzymujecie swoją stronę.",
+     "ro": "Iar dacă radioul cedează, pornim sirena terminalului, și opriți și voi partea voastră."
+    },
+    {
+     "ru": "Понял. Шпигаты закрыты, поддоны пустые, кладовая SOPEP открыта рядом с манифолдом.",
+     "ua": "Зрозумів. Шпігати закриті, піддони порожні, комора SOPEP відчинена поруч із маніфолдом.",
+     "pl": "Zrozumiałem. Szpigaty zaślepione, tace puste, szafka SOPEP otwarta obok manifoldu.",
+     "ro": "Am înțeles. Nările sunt astupate, tăvile goale, iar magazia SOPEP e deschisă lângă manifold."
+    },
+    {
+     "ru": "Хорошо. Сейчас подпишу чек-лист. Проверки повторяем каждые четыре часа.",
+     "ua": "Добре. Зараз підпишу чек-лист. Перевірки повторюємо кожні чотири години.",
+     "pl": "Dobrze. Teraz podpiszę listę. Kontrole powtarzamy co cztery godziny.",
+     "ro": "Bine. Semnez acum lista. Repetăm verificările la fiecare patru ore."
+    },
+    {
+     "ru": "Спасибо. Мой AB будет у манифолда, когда начнём.",
+     "ua": "Дякую. Мій AB буде біля маніфолда, коли почнемо.",
+     "pl": "Dziękuję. Mój AB będzie przy manifoldzie, gdy zaczniemy.",
+     "ro": "Mulțumesc. AB-ul meu va fi la manifold când începem."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the initial loading rate?",
+     "options": [
+      "2,500 m³ an hour",
+      "5,000 m³ an hour",
+      "250 m³ an hour",
+      "500 m³ an hour"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "They start at five hundred and go up to two thousand five hundred after the first tank is checked.",
+      "ru": "Начинают с пятисот и поднимаются до двух тысяч пятисот после проверки первого танка.",
+      "ua": "Починають із п'ятисот і піднімаються до двох тисяч п'ятисот після перевірки першого танка.",
+      "pl": "Zaczynają od pięciuset i dochodzą do dwóch tysięcy pięciuset po sprawdzeniu pierwszego zbiornika.",
+      "ro": "Încep cu cinci sute și urcă la două mii cinci sute după verificarea primului tanc."
+     }
+    },
+    {
+     "q": "What is the maximum pressure at the manifold?",
+     "options": [
+      "Two bar",
+      "Eight bar",
+      "Seven bar",
+      "Ten bar"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"Seven bar.\" Eight is the oxygen limit in per cent; two is the radio channel.",
+      "ru": "«Seven bar». Восемь — предел кислорода в процентах, два — канал рации.",
+      "ua": "«Seven bar». Вісім — межа кисню у відсотках, два — канал рації.",
+      "pl": "„Seven bar”. Osiem to limit tlenu w procentach, dwa to kanał radia.",
+      "ro": "„Seven bar”. Opt e limita de oxigen în procente, doi e canalul radio."
+     }
+    },
+    {
+     "q": "How much notice does the terminal want before topping off?",
+     "options": [
+      "Four hours",
+      "One hour",
+      "Ten minutes",
+      "Thirty minutes"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "Thirty minutes before topping off; ten minutes before stopping.",
+      "ru": "За тридцать минут до доливки, за десять — до остановки.",
+      "ua": "За тридцять хвилин до доливання, за десять — до зупинки.",
+      "pl": "Trzydzieści minut przed dopełnianiem, dziesięć przed zatrzymaniem.",
+      "ro": "Treizeci de minute înainte de topping off, zece înainte de oprire."
+     }
+    },
+    {
+     "q": "What does the ship say on the radio if there is a problem?",
+     "options": [
+      "Hold on, hold on",
+      "Emergency, over",
+      "Stop, stop, stop",
+      "Mayday, mayday, mayday"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "The agreed emergency stop words are \"stop, stop, stop\".",
+      "ru": "Согласованные слова аварийной остановки — «stop, stop, stop».",
+      "ua": "Погоджені слова аварійної зупинки — «stop, stop, stop».",
+      "pl": "Uzgodnione słowa zatrzymania to „stop, stop, stop”.",
+      "ro": "Cuvintele convenite pentru oprirea de urgență sunt „stop, stop, stop”."
+     }
+    },
+    {
+     "q": "What happens if the radio fails?",
+     "options": [
+      "The AB runs to the jetty",
+      "The ship sounds its whistle",
+      "Nothing, they continue",
+      "The terminal sounds its siren"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "The terminal sounds its siren and the ship stops its side too.",
+      "ru": "Терминал включает сирену, и судно тоже останавливает свою сторону.",
+      "ua": "Термінал вмикає сирену, і судно теж зупиняє свій бік.",
+      "pl": "Terminal włącza syrenę, a statek też zatrzymuje swoją stronę.",
+      "ro": "Terminalul pornește sirena și nava își oprește și ea partea."
+     }
+    },
+    {
+     "q": "How often are the checks repeated?",
+     "options": [
+      "Every twelve hours",
+      "Every hour",
+      "Every four hours",
+      "Only at the end"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "The checklist is repeated every four hours; the radio check is every hour.",
+      "ru": "Чек-лист повторяют каждые четыре часа, проверку связи — каждый час.",
+      "ua": "Чек-лист повторюють кожні чотири години, перевірку зв'язку — щогодини.",
+      "pl": "Listę powtarza się co cztery godziny, kontrolę łączności co godzinę.",
+      "ro": "Lista se repetă la fiecare patru ore; verificarea radio în fiecare oră."
+     }
+    }
+   ]
+  },
+  "dialogue2": {
+   "title": {
+    "en": "A leak at the manifold",
+    "ru": "Течь на манифолде",
+    "ua": "Течія на маніфолді",
+    "pl": "Wyciek na manifoldzie",
+    "ro": "O scurgere la manifold"
+   },
+   "scene": {
+    "en": "Night, cargo watch. The AB at the manifold sees oil dripping from a flange. The Chief Officer stops the cargo and calls the terminal.",
+    "ru": "Ночь, грузовая вахта. AB у манифолда видит, что с фланца капает нефть. Chief Officer останавливает погрузку и вызывает терминал.",
+    "ua": "Ніч, вантажна вахта. AB біля маніфолда бачить, що з фланця капає нафта. Chief Officer зупиняє навантаження й викликає термінал.",
+    "pl": "Noc, wachta ładunkowa. AB przy manifoldzie widzi, że z kołnierza kapie ropa. Chief Officer zatrzymuje załadunek i wywołuje terminal.",
+    "ro": "Noapte, cart de marfă. AB-ul de la manifold vede petrol picurând dintr-o flanșă. Chief Officer oprește încărcarea și cheamă terminalul."
+   },
+   "lines": [
+    {
+     "speaker": "AB",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Chief Officer, this is Jun at the manifold. Over."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Go ahead, Jun."
+    },
+    {
+     "speaker": "AB",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "There is a leak at the port manifold, on the flange of number two line. Oil is dripping into the drip tray."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "How much? Is anything going over the side?"
+    },
+    {
+     "speaker": "AB",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "About one drop every second. Nothing is going over the side. The tray is about a quarter full."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Understood. I am stopping the cargo now. Terminal, terminal, this is Atlantic Star. Stop, stop, stop. Stop loading. Over."
+    },
+    {
+     "speaker": "Loading Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Atlantic Star, terminal. Stopping now. What is the problem? Over."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "A small leak at the manifold flange, number two line. It is contained in the drip tray. Over."
+    },
+    {
+     "speaker": "Loading Master",
+     "accent": "british",
+     "gender": "male",
+     "text": "Understood. Pumps stopped, jetty valve closed. Tell us when you are ready again. Over."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "Jun, put on gloves and goggles, keep upwind, and use the absorbent pads from the SOPEP locker. The Bosun is coming with the tools."
+    },
+    {
+     "speaker": "AB",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Gloves and goggles, upwind, absorbent pads from the SOPEP locker. Understood."
+    },
+    {
+     "speaker": "Chief Officer",
+     "accent": "polish",
+     "gender": "male",
+     "text": "When the flange is tight, report to me. We'll restart at a low rate and watch it for ten minutes."
+    },
+    {
+     "speaker": "AB",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Roger. I'll report when the flange is tight."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Chief Officer, это Джун у манифолда. Приём.",
+     "ua": "Chief Officer, це Джун біля маніфолда. Прийом.",
+     "pl": "Chief Officer, tu Jun przy manifoldzie. Odbiór.",
+     "ro": "Chief Officer, aici Jun la manifold. Recepție."
+    },
+    {
+     "ru": "Слушаю, Джун.",
+     "ua": "Слухаю, Джуне.",
+     "pl": "Słucham, Jun.",
+     "ro": "Spune, Jun."
+    },
+    {
+     "ru": "Течь на левом манифолде, на фланце второй линии. Нефть капает в поддон.",
+     "ua": "Течія на лівому маніфолді, на фланці другої лінії. Нафта капає в піддон.",
+     "pl": "Wyciek na lewym manifoldzie, na kołnierzu linii numer dwa. Ropa kapie do tacy.",
+     "ro": "E o scurgere la manifoldul babord, pe flanșa liniei doi. Petrolul picură în tavă."
+    },
+    {
+     "ru": "Сколько? За борт что-нибудь попадает?",
+     "ua": "Скільки? За борт щось потрапляє?",
+     "pl": "Ile? Czy coś idzie za burtę?",
+     "ro": "Cât? Ajunge ceva peste bord?"
+    },
+    {
+     "ru": "Примерно капля в секунду. За борт ничего не попадает. Поддон заполнен примерно на четверть.",
+     "ua": "Приблизно крапля на секунду. За борт нічого не потрапляє. Піддон заповнений приблизно на чверть.",
+     "pl": "Mniej więcej kropla na sekundę. Nic nie idzie za burtę. Taca jest pełna w jednej czwartej.",
+     "ro": "Cam o picătură pe secundă. Nu ajunge nimic peste bord. Tava e plină cam un sfert."
+    },
+    {
+     "ru": "Понял. Останавливаю погрузку. Терминал, терминал, это «Атлантик Стар». Стоп, стоп, стоп. Остановить погрузку. Приём.",
+     "ua": "Зрозумів. Зупиняю навантаження. Термінал, термінал, це «Атлантік Стар». Стоп, стоп, стоп. Зупинити навантаження. Прийом.",
+     "pl": "Zrozumiałem. Zatrzymuję załadunek. Terminal, terminal, tu Atlantic Star. Stop, stop, stop. Zatrzymać załadunek. Odbiór.",
+     "ro": "Am înțeles. Opresc încărcarea acum. Terminal, terminal, aici Atlantic Star. Stop, stop, stop. Opriți încărcarea. Recepție."
+    },
+    {
+     "ru": "«Атлантик Стар», терминал. Останавливаем. В чём проблема? Приём.",
+     "ua": "«Атлантік Стар», термінал. Зупиняємо. У чому проблема? Прийом.",
+     "pl": "Atlantic Star, tu terminal. Zatrzymujemy. Jaki jest problem? Odbiór.",
+     "ro": "Atlantic Star, terminalul. Oprim acum. Care e problema? Recepție."
+    },
+    {
+     "ru": "Небольшая течь на фланце манифолда, вторая линия. Локализована в поддоне. Приём.",
+     "ua": "Невелика течія на фланці маніфолда, друга лінія. Локалізована в піддоні. Прийом.",
+     "pl": "Mały wyciek na kołnierzu manifoldu, linia numer dwa. Zatrzymany w tacy. Odbiór.",
+     "ro": "O scurgere mică la flanșa manifoldului, linia doi. E izolată în tavă. Recepție."
+    },
+    {
+     "ru": "Понял. Насосы остановлены, клапан на причале закрыт. Сообщите, когда будете готовы. Приём.",
+     "ua": "Зрозумів. Насоси зупинено, клапан на причалі закрито. Повідомте, коли будете готові. Прийом.",
+     "pl": "Zrozumiałem. Pompy zatrzymane, zawór na nabrzeżu zamknięty. Dajcie znać, gdy będziecie gotowi. Odbiór.",
+     "ro": "Am înțeles. Pompele oprite, valva de pe dană închisă. Anunțați-ne când sunteți gata. Recepție."
+    },
+    {
+     "ru": "Джун, надень перчатки и очки, держись с наветренной стороны и используй сорбирующие салфетки из кладовой SOPEP. Боцман идёт с инструментом.",
+     "ua": "Джуне, вдягни рукавиці й окуляри, тримайся з навітряного боку й використай сорбувальні серветки з комори SOPEP. Боцман іде з інструментом.",
+     "pl": "Jun, załóż rękawice i gogle, trzymaj się od nawietrznej i użyj mat sorpcyjnych z szafki SOPEP. Bosman idzie z narzędziami.",
+     "ro": "Jun, pune-ți mănușile și ochelarii, stai în vânt și folosește pernuțele absorbante din magazia SOPEP. Bosunul vine cu sculele."
+    },
+    {
+     "ru": "Перчатки и очки, с наветренной стороны, сорбирующие салфетки из кладовой SOPEP. Понял.",
+     "ua": "Рукавиці й окуляри, з навітряного боку, сорбувальні серветки з комори SOPEP. Зрозумів.",
+     "pl": "Rękawice i gogle, od nawietrznej, maty sorpcyjne z szafki SOPEP. Zrozumiałem.",
+     "ro": "Mănuși și ochelari, în vânt, pernuțe absorbante din magazia SOPEP. Am înțeles."
+    },
+    {
+     "ru": "Когда фланец подтянут, доложи мне. Возобновим на малой скорости и десять минут будем следить.",
+     "ua": "Коли фланець підтягнуто, доповідай мені. Відновимо на малій швидкості й десять хвилин стежитимемо.",
+     "pl": "Gdy kołnierz będzie dokręcony, zamelduj mi. Wznowimy przy małej wydajności i będziemy obserwować przez dziesięć minut.",
+     "ro": "Când flanșa e strânsă, raportează-mi. Reluăm cu rată mică și urmărim zece minute."
+    },
+    {
+     "ru": "Принял. Доложу, когда фланец будет подтянут.",
+     "ua": "Прийняв. Доповім, коли фланець буде підтягнуто.",
+     "pl": "Przyjąłem. Zamelduję, gdy kołnierz będzie dokręcony.",
+     "ro": "Recepționat. Raportez când flanșa e strânsă."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the leak?",
+     "options": [
+      "On the flange of number two line, port manifold",
+      "In number two cargo tank",
+      "At the starboard hose",
+      "At a valve in the pump room"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"At the port manifold, on the flange of number two line.\"",
+      "ru": "«На левом манифолде, на фланце второй линии».",
+      "ua": "«На лівому маніфолді, на фланці другої лінії».",
+      "pl": "„Na lewym manifoldzie, na kołnierzu linii numer dwa”.",
+      "ro": "„La manifoldul babord, pe flanșa liniei doi”."
+     }
+    },
+    {
+     "q": "Is any oil going into the sea?",
+     "options": [
+      "Yes, a little",
+      "The AB does not know",
+      "Yes, from the scupper",
+      "No, it stays in the drip tray"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Nothing is going over the side\" — the oil is contained in the drip tray.",
+      "ru": "«Nothing is going over the side» — нефть остаётся в поддоне.",
+      "ua": "«Nothing is going over the side» — нафта залишається в піддоні.",
+      "pl": "„Nothing is going over the side” — ropa zostaje w tacy.",
+      "ro": "„Nothing is going over the side” — petrolul rămâne în tavă."
+     }
+    },
+    {
+     "q": "Who stops the cargo?",
+     "options": [
+      "The Bosun",
+      "The AB closes the valve himself",
+      "The Chief Officer calls the terminal",
+      "The Master"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "The Chief Officer calls \"stop, stop, stop\" on the radio and the terminal stops the pumps.",
+      "ru": "Chief Officer говорит по рации «stop, stop, stop», и терминал останавливает насосы.",
+      "ua": "Chief Officer каже по рації «stop, stop, stop», і термінал зупиняє насоси.",
+      "pl": "Chief Officer mówi przez radio „stop, stop, stop” i terminal zatrzymuje pompy.",
+      "ro": "Chief Officer spune la radio „stop, stop, stop”, iar terminalul oprește pompele."
+     }
+    },
+    {
+     "q": "How full is the drip tray?",
+     "options": [
+      "Empty",
+      "Full",
+      "About a quarter full",
+      "Half full"
+     ],
+     "correct": 2,
+     "why": {
+      "en": "\"About a quarter full.\" A quarter = one of four parts.",
+      "ru": "«About a quarter full» — примерно на четверть.",
+      "ua": "«About a quarter full» — приблизно на чверть.",
+      "pl": "„About a quarter full” — mniej więcej w jednej czwartej.",
+      "ro": "„About a quarter full” — cam un sfert."
+     }
+    },
+    {
+     "q": "What must the AB use for the oil?",
+     "options": [
+      "Sawdust from the galley",
+      "Absorbent pads from the SOPEP locker",
+      "A bucket and rags",
+      "Water from the fire hose"
+     ],
+     "correct": 1,
+     "why": {
+      "en": "The SOPEP locker holds absorbents for exactly this. Water would spread the oil.",
+      "ru": "В кладовой SOPEP сорбенты как раз для этого. Вода только растечёт нефть.",
+      "ua": "У коморі SOPEP сорбенти саме для цього. Вода лише розтече нафту.",
+      "pl": "W szafce SOPEP są sorbenty właśnie do tego. Woda tylko rozleje ropę.",
+      "ro": "Magazia SOPEP are absorbanți exact pentru asta. Apa ar împrăștia petrolul."
+     }
+    },
+    {
+     "q": "How will they restart?",
+     "options": [
+      "At full rate at once",
+      "Only tomorrow",
+      "After a new checklist",
+      "At a low rate, watching for ten minutes"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"We'll restart at a low rate and watch it for ten minutes.\"",
+      "ru": "«Возобновим на малой скорости и десять минут будем следить».",
+      "ua": "«Відновимо на малій швидкості й десять хвилин стежитимемо».",
+      "pl": "„Wznowimy przy małej wydajności i będziemy obserwować przez dziesięć minut”.",
+      "ro": "„Reluăm cu rată mică și urmărim zece minute”."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Saying figures on a tanker: rates, pressures, ullages",
+    "ru": "Цифры на танкере: скорость, давление, улляжи",
+    "ua": "Цифри на танкері: швидкість, тиск, улляжі",
+    "pl": "Liczby na tankowcu: wydajność, ciśnienie, ullage",
+    "ro": "Cifrele pe tanc: rate, presiuni, ulaje"
+   },
+   "body": {
+    "en": "Cargo reports are mostly figures. Say each one with its **unit** — a figure without a unit is a guess.\n\n• Rate: five hundred **cubic metres an hour** (or **per hour**).\n• Pressure: seven **bar** — bar has no plural \"s\" in speech.\n• Ullage or sounding: two **metres** ten = 2.10 m; nought point eight **metres** = 0.80 m.\n• Oxygen: eight **per cent**. Temperature: thirty-five **degrees**.\n• Quantity: thirty-two thousand **tonnes**.\n\nGive the **tank and side first**, then the figure: \"Three starboard, ullage two metres ten.\" Repeat a figure back when you receive it: \"Maximum two thousand five hundred, understood.\"",
+    "ru": "Грузовые доклады — это в основном цифры. Говорите каждую с **единицей** — цифра без единицы — это догадка.\n\n• Скорость: five hundred **cubic metres an hour** (или **per hour**) — пятьсот кубометров в час.\n• Давление: seven **bar** — семь бар; в речи bar без «s».\n• Улляж или замер: two **metres** ten = 2,10 м; nought point eight **metres** = 0,80 м.\n• Кислород: eight **per cent** — восемь процентов. Температура: thirty-five **degrees**.\n• Количество: thirty-two thousand **tonnes** — тридцать две тысячи тонн.\n\nСначала **танк и борт**, потом цифра: «Three starboard, ullage two metres ten». Принимая цифру, повторяйте её: «Maximum two thousand five hundred, understood».",
+    "ua": "Вантажні доповіді — це здебільшого цифри. Кажіть кожну з **одиницею** — цифра без одиниці — це здогадка.\n\n• Швидкість: five hundred **cubic metres an hour** (або **per hour**) — п'ятсот кубометрів на годину.\n• Тиск: seven **bar** — сім бар; у мовленні bar без «s».\n• Улляж або замір: two **metres** ten = 2,10 м; nought point eight **metres** = 0,80 м.\n• Кисень: eight **per cent** — вісім відсотків. Температура: thirty-five **degrees**.\n• Кількість: thirty-two thousand **tonnes** — тридцять дві тисячі тонн.\n\nСпочатку **танк і борт**, потім цифра: «Three starboard, ullage two metres ten». Приймаючи цифру, повторюйте її: «Maximum two thousand five hundred, understood».",
+    "pl": "Meldunki ładunkowe to głównie liczby. Mów każdą z **jednostką** — liczba bez jednostki to zgadywanie.\n\n• Wydajność: five hundred **cubic metres an hour** (lub **per hour**) — pięćset metrów sześciennych na godzinę.\n• Ciśnienie: seven **bar** — w mowie bar bez „s”.\n• Ullage lub sondowanie: two **metres** ten = 2,10 m; nought point eight **metres** = 0,80 m.\n• Tlen: eight **per cent**. Temperatura: thirty-five **degrees**.\n• Ilość: thirty-two thousand **tonnes**.\n\nNajpierw **zbiornik i burta**, potem liczba: „Three starboard, ullage two metres ten”. Przyjmując liczbę, powtórz ją: „Maximum two thousand five hundred, understood”.",
+    "ro": "Rapoartele de marfă sunt mai ales cifre. Spune fiecare cu **unitatea** ei — o cifră fără unitate e o ghicitoare.\n\n• Rata: five hundred **cubic metres an hour** (sau **per hour**) — cinci sute de metri cubi pe oră.\n• Presiunea: seven **bar** — în vorbire bar fără „s”.\n• Ulaj sau sondaj: two **metres** ten = 2,10 m; nought point eight **metres** = 0,80 m.\n• Oxigen: eight **per cent**. Temperatură: thirty-five **degrees**.\n• Cantitate: thirty-two thousand **tonnes**.\n\nÎntâi **tancul și bordul**, apoi cifra: „Three starboard, ullage two metres ten”. Când primești o cifră, repet-o: „Maximum two thousand five hundred, understood”."
+   },
+   "examples": [
+    "Initial rate five hundred cubic metres an hour.",
+    "Manifold pressure six point five bar.",
+    "Three starboard, ullage two metres ten.",
+    "Oxygen in the tanks is four per cent."
+   ],
+   "exampleTr": [
+    {
+     "ru": "Начальная скорость пятьсот кубометров в час.",
+     "ua": "Початкова швидкість п'ятсот кубометрів на годину.",
+     "pl": "Wydajność początkowa pięćset metrów sześciennych na godzinę.",
+     "ro": "Rata inițială cinci sute de metri cubi pe oră."
+    },
+    {
+     "ru": "Давление на манифолде шесть и пять десятых бара.",
+     "ua": "Тиск на маніфолді шість і п'ять десятих бара.",
+     "pl": "Ciśnienie na manifoldzie sześć i pół bara.",
+     "ro": "Presiunea la manifold șase virgulă cinci bari."
+    },
+    {
+     "ru": "Третий правый, улляж два метра десять.",
+     "ua": "Третій правий, улляж два метри десять.",
+     "pl": "Trójka prawa, ullage dwa metry dziesięć.",
+     "ro": "Trei tribord, ulaj doi metri zece."
+    },
+    {
+     "ru": "Кислород в танках — четыре процента.",
+     "ua": "Кисень у танках — чотири відсотки.",
+     "pl": "Tlen w zbiornikach wynosi cztery procent.",
+     "ro": "Oxigenul din tancuri este patru la sută."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": {
+     "en": "Limits and conditions: if, unless, as soon as",
+     "ru": "Пределы и условия: if, unless, as soon as",
+     "ua": "Межі й умови: if, unless, as soon as",
+     "pl": "Limity i warunki: if, unless, as soon as",
+     "ro": "Limite și condiții: if, unless, as soon as"
+    },
+    "body": {
+     "en": "Tanker work is full of agreed limits. To say what happens at a limit, use **if + Present Simple, will + verb**:\n\n• **If** the pressure **goes** above seven bar, we **will stop**.\n• **If** you **see** a sheen on the water, call me at once.\n\n**Unless** means \"if not\": \"Don't increase the rate **unless** the first tank **is** checked.\"\n\n**As soon as** means \"immediately when\": \"Report **as soon as** the flange **is** tight.\"\n\nAfter if, unless and as soon as use the **present**, not will — even though you mean the future.",
+     "ru": "В работе танкера полно согласованных пределов. Чтобы сказать, что будет на пределе, используйте **if + Present Simple, will + глагол**:\n\n• **If** the pressure **goes** above seven bar, we **will stop**. — Если давление превысит семь бар, мы остановимся.\n• **If** you **see** a sheen on the water, call me at once. — Если увидишь плёнку на воде, сразу зови меня.\n\n**Unless** — «если не»: «Don't increase the rate **unless** the first tank **is** checked» — не увеличивай скорость, пока не проверен первый танк.\n\n**As soon as** — «как только»: «Report **as soon as** the flange **is** tight» — доложи, как только фланец подтянут.\n\nПосле if, unless и as soon as ставят **настоящее время**, а не will — хотя речь о будущем.",
+     "ua": "У роботі танкера повно погоджених меж. Щоб сказати, що буде на межі, використовуйте **if + Present Simple, will + дієслово**:\n\n• **If** the pressure **goes** above seven bar, we **will stop**. — Якщо тиск перевищить сім бар, ми зупинимося.\n• **If** you **see** a sheen on the water, call me at once. — Якщо побачиш плівку на воді, одразу клич мене.\n\n**Unless** — «якщо не»: «Don't increase the rate **unless** the first tank **is** checked» — не збільшуй швидкість, доки не перевірено перший танк.\n\n**As soon as** — «щойно»: «Report **as soon as** the flange **is** tight» — доповідай, щойно фланець підтягнуто.\n\nПісля if, unless і as soon as ставлять **теперішній час**, а не will — хоча мова про майбутнє.",
+     "pl": "Praca na tankowcu to mnóstwo uzgodnionych limitów. Aby powiedzieć, co się stanie przy limicie, użyj **if + Present Simple, will + czasownik**:\n\n• **If** the pressure **goes** above seven bar, we **will stop**. — Jeśli ciśnienie przekroczy siedem barów, zatrzymamy.\n• **If** you **see** a sheen on the water, call me at once. — Jeśli zobaczysz film na wodzie, od razu mnie wołaj.\n\n**Unless** znaczy „jeśli nie”: „Don't increase the rate **unless** the first tank **is** checked” — nie zwiększaj wydajności, dopóki pierwszy zbiornik nie jest sprawdzony.\n\n**As soon as** znaczy „jak tylko”: „Report **as soon as** the flange **is** tight”.\n\nPo if, unless i as soon as używaj **czasu teraźniejszego**, nie will — choć chodzi o przyszłość.",
+     "ro": "Munca pe tanc e plină de limite convenite. Ca să spui ce se întâmplă la o limită, folosește **if + Present Simple, will + verb**:\n\n• **If** the pressure **goes** above seven bar, we **will stop**. — Dacă presiunea trece de șapte bari, oprim.\n• **If** you **see** a sheen on the water, call me at once. — Dacă vezi o peliculă pe apă, cheamă-mă imediat.\n\n**Unless** înseamnă „dacă nu”: „Don't increase the rate **unless** the first tank **is** checked” — nu crește rata decât după ce primul tanc e verificat.\n\n**As soon as** înseamnă „imediat ce”: „Report **as soon as** the flange **is** tight”.\n\nDupă if, unless și as soon as folosește **prezentul**, nu will — chiar dacă vorbești despre viitor."
+    },
+    "examples": [
+     "If the pressure goes above seven bar, we will stop.",
+     "Don't increase the rate unless the first tank is checked.",
+     "Report as soon as the flange is tight."
+    ],
+    "exampleTr": [
+     {
+      "ru": "Если давление превысит семь бар, мы остановимся.",
+      "ua": "Якщо тиск перевищить сім бар, ми зупинимося.",
+      "pl": "Jeśli ciśnienie przekroczy siedem barów, zatrzymamy.",
+      "ro": "Dacă presiunea trece de șapte bari, oprim."
+     },
+     {
+      "ru": "Не увеличивай скорость, пока не проверен первый танк.",
+      "ua": "Не збільшуй швидкість, доки не перевірено перший танк.",
+      "pl": "Nie zwiększaj wydajności, dopóki pierwszy zbiornik nie jest sprawdzony.",
+      "ro": "Nu crește rata până nu e verificat primul tanc."
+     },
+     {
+      "ru": "Доложи, как только фланец подтянут.",
+      "ua": "Доповідай, щойно фланець підтягнуто.",
+      "pl": "Zamelduj, jak tylko kołnierz będzie dokręcony.",
+      "ro": "Raportează imediat ce flanșa e strânsă."
+     }
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "listen",
+    "say": "ullage",
+    "options": [
+     "ullage",
+     "village",
+     "voltage",
+     "luggage"
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Ullage [ˈʌlɪdʒ] — the empty space at the top of a tank.",
+     "ru": "Ullage [ˈʌlɪdʒ] — пустота в верхней части танка.",
+     "ua": "Ullage [ˈʌlɪdʒ] — порожнеча у верхній частині танка.",
+     "pl": "Ullage [ˈʌlɪdʒ] — pusta przestrzeń u góry zbiornika.",
+     "ro": "Ullage [ˈʌlɪdʒ] — spațiul gol din partea de sus a tancului."
+    }
+   },
+   {
+    "type": "listen",
+    "say": "seven bar",
+    "options": [
+     "eleven bar",
+     "seven bar",
+     "several bars",
+     "seventy bar"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Stop, stop, stop. Stop loading.",
+    "options": [
+     "Start, start, start. Start loading.",
+     "Stop, stop, stop. Stop loading.",
+     "Stand by, stand by. Stand by loading.",
+     "Slow, slow, slow. Slow loading."
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "listen",
+    "say": "Thirty minutes before topping off",
+    "options": [
+     "Three minutes before stopping",
+     "Thirty minutes before topping off",
+     "Thirty minutes after topping off",
+     "Thirteen minutes before topping off"
+    ],
+    "correct": 1,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    },
+    "why": {
+     "en": "Thirty [ˈθɜːti] has the stress at the start; thirteen [ˌθɜːˈtiːn] at the end.",
+     "ru": "В thirty [ˈθɜːti] ударение в начале, в thirteen [ˌθɜːˈtiːn] — в конце.",
+     "ua": "У thirty [ˈθɜːti] наголос на початку, у thirteen [ˌθɜːˈtiːn] — у кінці.",
+     "pl": "W thirty [ˈθɜːti] akcent na początku, w thirteen [ˌθɜːˈtiːn] na końcu.",
+     "ro": "La thirty [ˈθɜːti] accentul e la început, la thirteen [ˌθɜːˈtiːn] la sfârșit."
+    }
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "manifold",
+      "tr": {
+       "en": "where the ship's lines meet the shore hoses",
+       "ru": "манифолд",
+       "ua": "маніфолд",
+       "pl": "manifold",
+       "ro": "manifold"
+      }
+     },
+     {
+      "en": "flange",
+      "tr": {
+       "en": "a flat ring bolted to another pipe",
+       "ru": "фланец",
+       "ua": "фланець",
+       "pl": "kołnierz",
+       "ro": "flanșă"
+      }
+     },
+     {
+      "en": "drip tray",
+      "tr": {
+       "en": "a tray that catches oil",
+       "ru": "поддон",
+       "ua": "піддон",
+       "pl": "taca ociekowa",
+       "ro": "tavă de scurgere"
+      }
+     },
+     {
+      "en": "scupper",
+      "tr": {
+       "en": "a hole that drains the deck over the side",
+       "ru": "шпигат",
+       "ua": "шпігат",
+       "pl": "szpigat",
+       "ro": "nară de scurgere"
+      }
+     },
+     {
+      "en": "absorbent",
+      "tr": {
+       "en": "material that soaks up oil",
+       "ru": "сорбент",
+       "ua": "сорбент",
+       "pl": "sorbent",
+       "ro": "material absorbant"
+      }
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "ullage",
+      "tr": {
+       "en": "empty space from the top to the liquid",
+       "ru": "улляж",
+       "ua": "улляж",
+       "pl": "ullage",
+       "ro": "ulaj"
+      }
+     },
+     {
+      "en": "sounding",
+      "tr": {
+       "en": "depth of liquid from the bottom",
+       "ru": "замер",
+       "ua": "замір",
+       "pl": "sondowanie",
+       "ro": "sondaj"
+      }
+     },
+     {
+      "en": "inert gas",
+      "tr": {
+       "en": "gas with too little oxygen to burn",
+       "ru": "инертный газ",
+       "ua": "інертний газ",
+       "pl": "gaz obojętny",
+       "ro": "gaz inert"
+      }
+     },
+     {
+      "en": "topping off",
+      "tr": {
+       "en": "filling the last tanks slowly",
+       "ru": "доливка",
+       "ua": "доливання",
+       "pl": "dopełnianie",
+       "ro": "topping off"
+      }
+     },
+     {
+      "en": "upwind",
+      "tr": {
+       "en": "on the side the wind comes from",
+       "ru": "с наветренной стороны",
+       "ua": "з навітряного боку",
+       "pl": "od nawietrznej",
+       "ro": "în vânt"
+      }
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "say": "leak",
+    "answer": "leak"
+   },
+   {
+    "type": "type",
+    "say": "manifold",
+    "answer": "manifold"
+   },
+   {
+    "type": "type",
+    "say": "flammable",
+    "answer": "flammable",
+    "alts": [
+     "inflammable"
+    ]
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell the terminal the maximum rate you agreed",
+     "ru": "Сообщите терминалу согласованную максимальную скорость",
+     "ua": "Повідомте терміналу погоджену максимальну швидкість",
+     "pl": "Podaj terminalowi uzgodnioną maksymalną wydajność",
+     "ro": "Spune-i terminalului rata maximă convenită"
+    },
+    "options": [
+     "Maximum two thousand five hundred cubic metres an hour.",
+     "Two thousand five hundred maximum bar.",
+     "Maximum two thousand five hundred.",
+     "Maximum rate is fast."
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A figure always goes with its unit: cubic metres an hour.",
+     "ru": "Цифра всегда с единицей: cubic metres an hour.",
+     "ua": "Цифра завжди з одиницею: cubic metres an hour.",
+     "pl": "Liczba zawsze z jednostką: cubic metres an hour.",
+     "ro": "Cifra merge mereu cu unitatea: cubic metres an hour."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Tell the Chief Officer that no oil reaches the sea",
+     "ru": "Скажите Chief Officer, что в море нефть не попадает",
+     "ua": "Скажіть Chief Officer, що в море нафта не потрапляє",
+     "pl": "Powiedz Chief Officerowi, że ropa nie trafia do morza",
+     "ro": "Spune-i Chief Officer-ului că petrolul nu ajunge în mare"
+    },
+    "options": [
+     "No side, no oil.",
+     "Nothing is going over the side.",
+     "Over the side is nothing going.",
+     "The sea is no oil."
+    ],
+    "correct": 1,
+    "why": {
+     "en": "\"Nothing is going over the side\" is the standard way to say it.",
+     "ru": "«Nothing is going over the side» — стандартная фраза.",
+     "ua": "«Nothing is going over the side» — стандартна фраза.",
+     "pl": "„Nothing is going over the side” to standardowe zdanie.",
+     "ro": "„Nothing is going over the side” e formula obișnuită."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask the AB to tell you when the flange is tight",
+     "ru": "Попросите AB доложить, когда фланец подтянут",
+     "ua": "Попросіть AB доповісти, коли фланець підтягнуто",
+     "pl": "Poproś AB, by zameldował, gdy kołnierz będzie dokręcony",
+     "ro": "Cere-i AB-ului să raporteze când flanșa e strânsă"
+    },
+    "options": [
+     "Report as soon as the flange will be tight.",
+     "As soon as report flange tight.",
+     "Report as soon as the flange is tight.",
+     "Report when the flange tightened will."
+    ],
+    "correct": 2,
+    "why": {
+     "en": "After as soon as: present (is), not will.",
+     "ru": "После as soon as — настоящее (is), а не will.",
+     "ua": "Після as soon as — теперішній (is), а не will.",
+     "pl": "Po as soon as — czas teraźniejszy (is), nie will.",
+     "ro": "După as soon as — prezent (is), nu will."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "If the pressure ___ above seven bar, we will stop.",
+    "options": [
+     "going",
+     "goes",
+     "will go",
+     "go"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "If + Present Simple: goes.",
+     "ru": "If + Present Simple: goes.",
+     "ua": "If + Present Simple: goes.",
+     "pl": "If + Present Simple: goes.",
+     "ro": "If + Present Simple: goes."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Don't increase the rate ___ the first tank is checked.",
+    "options": [
+     "if",
+     "so",
+     "unless",
+     "because"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Unless = if not: only when the tank is checked.",
+     "ru": "Unless = «если не»: только когда танк проверен.",
+     "ua": "Unless = «якщо не»: лише коли танк перевірено.",
+     "pl": "Unless = „jeśli nie”: dopiero gdy zbiornik jest sprawdzony.",
+     "ro": "Unless = „dacă nu”: doar după ce tancul e verificat."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "The tanks are full of inert gas, so ___ is below eight per cent.",
+    "options": [
+     "nitrogen",
+     "vapour",
+     "oxygen",
+     "pressure"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Inert gas keeps oxygen at 8 % or less.",
+     "ru": "Инертный газ держит кислород на уровне 8 % или ниже.",
+     "ua": "Інертний газ тримає кисень на рівні 8 % або нижче.",
+     "pl": "Gaz obojętny utrzymuje tlen na poziomie 8 % lub niżej.",
+     "ro": "Gazul inert ține oxigenul la 8 % sau mai puțin."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Stay ___ of the leak — the vapour blows with the wind.",
+    "options": [
+     "downwind",
+     "under",
+     "behind",
+     "upwind"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Upwind: the wind blows the vapour away from you.",
+     "ru": "Upwind — ветер уносит пары от вас.",
+     "ua": "Upwind — вітер відносить пари від вас.",
+     "pl": "Upwind — wiatr odnosi opary od ciebie.",
+     "ro": "Upwind — vântul duce vaporii departe de tine."
+    }
+   },
+   {
+    "type": "gap",
+    "q": "Before loading, all ___ are plugged.",
+    "options": [
+     "scuppers",
+     "flanges",
+     "manifolds",
+     "ullages"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Scuppers are plugged so oil on deck cannot go over the side.",
+     "ru": "Шпигаты закрывают, чтобы нефть с палубы не ушла за борт.",
+     "ua": "Шпігати закривають, щоб нафта з палуби не пішла за борт.",
+     "pl": "Szpigaty się zaślepia, żeby ropa z pokładu nie poszła za burtę.",
+     "ro": "Nările se astupă ca petrolul de pe punte să nu ajungă peste bord."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "the",
+     "cargo",
+     "I am",
+     "now",
+     "stopping"
+    ],
+    "answer": "I am stopping the cargo now",
+    "hint": {
+     "en": "I am stopping the cargo now.",
+     "ru": "Я останавливаю погрузку.",
+     "ua": "Я зупиняю навантаження.",
+     "pl": "Zatrzymuję teraz załadunek.",
+     "ro": "Opresc încărcarea acum."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "a leak",
+     "there",
+     "at the",
+     "manifold"
+    ],
+    "answer": "there is a leak at the manifold",
+    "hint": {
+     "en": "There is a leak at the manifold.",
+     "ru": "На манифолде течь.",
+     "ua": "На маніфолді течія.",
+     "pl": "Na manifoldzie jest wyciek.",
+     "ro": "E o scurgere la manifold."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "your",
+     "wear",
+     "gas detector",
+     "on deck"
+    ],
+    "answer": "wear your gas detector on deck",
+    "hint": {
+     "en": "Wear your gas detector on deck.",
+     "ru": "Носите газоанализатор на палубе.",
+     "ua": "Носіть газоаналізатор на палубі.",
+     "pl": "Noś detektor gazu na pokładzie.",
+     "ro": "Poartă detectorul de gaze pe punte."
+    }
+   }
+  ],
+  "test": [
+   {
+    "q": "What is the ullage of a tank?",
+    "options": [
+     "The depth of liquid from the bottom",
+     "The weight of the cargo",
+     "The empty space from the top to the liquid",
+     "The tank's temperature"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Ullage is measured from the top; a sounding from the bottom.",
+     "ru": "Улляж меряют сверху, замер (sounding) — снизу.",
+     "ua": "Улляж міряють згори, замір (sounding) — знизу.",
+     "pl": "Ullage mierzy się od góry, sondowanie od dołu.",
+     "ro": "Ulajul se măsoară de sus; sondajul de jos."
+    }
+   },
+   {
+    "q": "Which guide do tankers and terminals follow for safety?",
+    "options": [
+     "SOLAS chapter V",
+     "COLREG",
+     "The IMDG Code",
+     "ISGOTT"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "ISGOTT — the International Safety Guide for Oil Tankers and Terminals.",
+     "ru": "ISGOTT — International Safety Guide for Oil Tankers and Terminals.",
+     "ua": "ISGOTT — International Safety Guide for Oil Tankers and Terminals.",
+     "pl": "ISGOTT — International Safety Guide for Oil Tankers and Terminals.",
+     "ro": "ISGOTT — International Safety Guide for Oil Tankers and Terminals."
+    }
+   },
+   {
+    "q": "Under the FSS Code, the oxygen in an inerted cargo tank must be kept at…",
+    "options": [
+     "0 %",
+     "8 % or less",
+     "21 % or less",
+     "12 % or less"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "8 % or less by volume, with a positive pressure.",
+     "ru": "Не более 8 % по объёму, при избыточном давлении.",
+     "ua": "Не більше 8 % за об'ємом, при надлишковому тиску.",
+     "pl": "Nie więcej niż 8 % objętości, przy nadciśnieniu.",
+     "ro": "Cel mult 8 % din volum, cu presiune pozitivă."
+    }
+   },
+   {
+    "q": "Why does loading start at a low rate?",
+    "options": [
+     "To heat the cargo",
+     "To save fuel",
+     "To check the cargo goes to the right tank and nothing leaks, and to limit static",
+     "Because the terminal is slow"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "The first minutes are for checks; a low speed also limits static until the inlet is covered.",
+     "ru": "Первые минуты — для проверки; малая скорость также ограничивает статику, пока не покрыт патрубок.",
+     "ua": "Перші хвилини — для перевірки; мала швидкість також обмежує статику, доки не покрито патрубок.",
+     "pl": "Pierwsze minuty służą kontroli; mała prędkość ogranicza też elektryczność statyczną.",
+     "ro": "Primele minute sunt pentru verificări; viteza mică limitează și electricitatea statică."
+    }
+   },
+   {
+    "q": "Why are cargo tanks never filled to the very top?",
+    "options": [
+     "The ullage tape is too short",
+     "Oil expands when it warms",
+     "The pumps are too weak",
+     "It is cheaper"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "A warming cargo expands; the final level is set in the loading plan.",
+     "ru": "Груз при нагреве расширяется; конечный уровень задан в грузовом плане.",
+     "ua": "Вантаж при нагріванні розширюється; кінцевий рівень задано у вантажному плані.",
+     "pl": "Ładunek rozszerza się przy ogrzaniu; poziom końcowy jest w planie.",
+     "ro": "Marfa se dilată la încălzire; nivelul final e în planul de încărcare."
+    }
+   },
+   {
+    "q": "Which MARPOL rule requires a SOPEP on board?",
+    "options": [
+     "Annex VI, regulation 14",
+     "Annex IV, regulation 11",
+     "Annex I, regulation 37",
+     "Annex V, regulation 10"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "MARPOL Annex I, regulation 37: the Shipboard Oil Pollution Emergency Plan.",
+     "ru": "MARPOL, Приложение I, правило 37: судовой план SOPEP.",
+     "ua": "MARPOL, Додаток I, правило 37: судновий план SOPEP.",
+     "pl": "MARPOL, Załącznik I, prawidło 37: plan SOPEP.",
+     "ro": "MARPOL Anexa I, regula 37: planul SOPEP."
+    }
+   },
+   {
+    "q": "H2S at a high level…",
+    "options": [
+     "smells stronger and stronger",
+     "is safe for a short time",
+     "can stop your sense of smell",
+     "is visible as smoke"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "That is why you trust your gas detector, not your nose.",
+     "ru": "Поэтому доверяют газоанализатору, а не носу.",
+     "ua": "Тому довіряють газоаналізатору, а не носу.",
+     "pl": "Dlatego ufasz detektorowi, nie nosowi.",
+     "ro": "De aceea te bazezi pe detector, nu pe nas."
+    }
+   },
+   {
+    "q": "Before loading, the scuppers are…",
+    "options": [
+     "plugged",
+     "painted",
+     "removed",
+     "open to drain the deck"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Plugged, so oil on deck stays on board.",
+     "ru": "Закрыты пробками, чтобы нефть осталась на борту.",
+     "ua": "Закриті пробками, щоб нафта лишилася на борту.",
+     "pl": "Zaślepione, by ropa została na pokładzie.",
+     "ro": "Astupate, ca petrolul să rămână la bord."
+    }
+   },
+   {
+    "q": "You see a sheen on the water next to the ship. What do you do first?",
+    "options": [
+     "Wait until it is bigger",
+     "Take a photo",
+     "Finish your round",
+     "Call the officer on watch at once"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Report at once — the officer will stop the cargo if needed.",
+     "ru": "Сразу доложить — помощник остановит погрузку, если нужно.",
+     "ua": "Одразу доповісти — помічник зупинить навантаження, якщо треба.",
+     "pl": "Zgłoś natychmiast — oficer zatrzyma przeładunek, jeśli trzeba.",
+     "ro": "Raportezi imediat — ofițerul oprește operațiunea dacă e nevoie."
+    }
+   },
+   {
+    "q": "If the pressure ___ above seven bar, we will stop.",
+    "options": [
+     "goes",
+     "going",
+     "will go",
+     "went"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "If + Present Simple.",
+     "ru": "If + Present Simple.",
+     "ua": "If + Present Simple.",
+     "pl": "If + Present Simple.",
+     "ro": "If + Present Simple."
+    }
+   },
+   {
+    "q": "Report as soon as the tank ___ ready.",
+    "options": [
+     "will be",
+     "was",
+     "is",
+     "be"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "As soon as + present.",
+     "ru": "As soon as + настоящее время.",
+     "ua": "As soon as + теперішній час.",
+     "pl": "As soon as + czas teraźniejszy.",
+     "ro": "As soon as + prezent."
+    }
+   },
+   {
+    "q": "How do you say 2.10 m when you read an ullage?",
+    "options": [
+     "Twenty-one metres",
+     "Two metres ten",
+     "Two hundred ten metres",
+     "Two point one hundred"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Two metres ten (or two point one nought metres).",
+     "ru": "Two metres ten (или two point one nought metres).",
+     "ua": "Two metres ten (або two point one nought metres).",
+     "pl": "Two metres ten (albo two point one nought metres).",
+     "ro": "Two metres ten (sau two point one nought metres)."
+    }
+   },
+   {
+    "q": "An inerted cargo tank is…",
+    "options": [
+     "safe to enter with a torch",
+     "safe if the hatch is open",
+     "safe after one hour",
+     "not safe to enter: not enough oxygen"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Inert gas has too little oxygen to breathe. Entry needs a gas-free tank and a permit.",
+     "ru": "В инертном газе слишком мало кислорода. Для входа нужен дегазированный танк и допуск.",
+     "ua": "В інертному газі замало кисню. Для входу потрібен дегазований танк і допуск.",
+     "pl": "W gazie obojętnym jest za mało tlenu. Wejście wymaga odgazowania i zezwolenia.",
+     "ro": "Gazul inert are prea puțin oxigen. Intrarea cere tanc degazat și permis."
+    }
+   },
+   {
+    "q": "Where do you stand when you deal with a leak?",
+    "options": [
+     "In the pump room",
+     "Upwind",
+     "Downwind",
+     "Under the hose"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "Upwind — the vapour blows away from you.",
+     "ru": "С наветренной стороны — пары уносит от вас.",
+     "ua": "З навітряного боку — пари відносить від вас.",
+     "pl": "Od nawietrznej — opary odlatują od ciebie.",
+     "ro": "În vânt — vaporii pleacă de lângă tine."
+    }
+   },
+   {
+    "q": "Who may call an emergency stop during cargo?",
+    "options": [
+     "Anyone who sees danger",
+     "Only the Chief Officer",
+     "Only the Master",
+     "Only the terminal"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "Anyone who sees oil escaping, a hose failing or a fire. Better a false stop than a late one.",
+     "ru": "Любой, кто видит выход нефти, повреждение шланга или огонь. Лучше ложная остановка, чем запоздалая.",
+     "ua": "Будь-хто, хто бачить вихід нафти, пошкодження шланга чи вогонь. Краще хибна зупинка, ніж запізніла.",
+     "pl": "Każdy, kto widzi wyciek, uszkodzony wąż lub ogień. Lepiej fałszywe zatrzymanie niż spóźnione.",
+     "ro": "Oricine vede petrol scăpat, un furtun cedând sau foc. Mai bine o oprire falsă decât una întârziată."
+    }
+   }
+  ]
+ }
+}

@@ -29,6 +29,9 @@ import cargoTerminal from "@/content/course/cargo-terminal.json";
 import weatherWarnings from "@/content/course/weather-warnings.json";
 import hotWork from "@/content/course/hot-work.json";
 import maintenanceSpares from "@/content/course/maintenance-spares.json";
+import tankerCargoWatch from "@/content/course/tanker-cargo-watch.json";
+import offshore500mZone from "@/content/course/offshore-500m-zone.json";
+import galleyMenuDiets from "@/content/course/galley-menu-diets.json";
 
 // Lessons kept in the repository (content/course/<slug>.json), written in a
 // Claude Code session. "Загрузить уроки из репозитория" on /admin/english-course
@@ -39,7 +42,7 @@ import maintenanceSpares from "@/content/course/maintenance-spares.json";
 
 export type SeedLesson = {
   slug: string; module: number; position: number; free: boolean;
-  track: "common" | "deck" | "engine" | "galley"; audience: "all" | "ratings" | "officers";
+  track: "common" | "deck" | "engine" | "tanker" | "offshore" | "galley"; audience: "all" | "ratings" | "officers";
   title: L5; summary: L5; content: LessonContent;
 };
 
@@ -73,6 +76,9 @@ export const COURSE_SEED: SeedLesson[] = [
   weatherWarnings as unknown as SeedLesson,
   hotWork as unknown as SeedLesson,
   maintenanceSpares as unknown as SeedLesson,
+  tankerCargoWatch as unknown as SeedLesson,
+  offshore500mZone as unknown as SeedLesson,
+  galleyMenuDiets as unknown as SeedLesson,
 ];
 
 /**

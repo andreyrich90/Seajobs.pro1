@@ -3,12 +3,12 @@ import type { L5 } from "@/lib/course";
 
 // The maritime English course's plan, split by track (the owner's wish, 14
 // December 2026): lessons for everyone (joining, the crewing call, numbers,
-// safety), deck and engine — each for ratings, officers or both — and the
-// galley. A lesson row carries track + audience (course_lessons); the plan
+// safety), deck and engine — each for ratings, officers or both — tankers and
+// offshore (18 December 2026), and the galley. A lesson row carries track + audience (course_lessons); the plan
 // lists every lesson by slug, live or still to be written, so /english-courses-for-seafarers
 // shows the whole course with "in preparation" where a slug has no live row.
 
-export type Track = "common" | "deck" | "engine" | "galley";
+export type Track = "common" | "deck" | "engine" | "tanker" | "offshore" | "galley";
 export type Audience = "all" | "ratings" | "officers";
 
 export const TRACKS: { key: Track; label: L5; desc: L5 }[] = [
@@ -18,6 +18,10 @@ export const TRACKS: { key: Track; label: L5; desc: L5 }[] = [
     desc: { en: "From the helm and mooring to the bridge watch", ru: "От руля и швартовки до ходовой вахты", ua: "Від стерна й швартування до ходової вахти", pl: "Od steru i cumowania po wachtę na mostku", ro: "De la cârmă și legare la cartul de navigație" } },
   { key: "engine", label: { en: "Engine", ru: "Машина", ua: "Машина", pl: "Maszynownia", ro: "Mașini" },
     desc: { en: "From rounds and tools to watch handovers and breakdowns", ru: "От обходов и инструмента до сдачи вахты и неисправностей", ua: "Від обходів та інструменту до здачі вахти й несправностей", pl: "Od obchodów i narzędzi po przekazanie wachty i awarie", ro: "De la ronduri și scule la predarea cartului și avarii" } },
+  { key: "tanker", label: { en: "Tankers", ru: "Танкеры", ua: "Танкери", pl: "Tankowce", ro: "Tancuri petroliere" },
+    desc: { en: "The cargo watch: the checklist, ullages, inert gas, the emergency stop", ru: "Грузовая вахта: чек-лист, улляжи, инертный газ, аварийная остановка", ua: "Вантажна вахта: чек-лист, улляжі, інертний газ, аварійна зупинка", pl: "Wachta ładunkowa: lista kontrolna, ullage, gaz obojętny, zatrzymanie awaryjne", ro: "Cartul de marfă: lista de verificare, ulajele, gazul inert, oprirea de urgență" } },
+  { key: "offshore", label: { en: "Offshore", ru: "Офшор", ua: "Офшор", pl: "Offshore", ro: "Offshore" },
+    desc: { en: "Supply vessels and installations: the 500-metre zone, DP, crane work", ru: "Суда снабжения и установки: зона 500 метров, DP, работа с краном", ua: "Судна постачання та установки: зона 500 метрів, DP, робота з краном", pl: "Statki zaopatrzeniowe i instalacje: strefa 500 m, DP, praca z dźwigiem", ro: "Nave de aprovizionare și instalații: zona de 500 m, DP, lucrul cu macaraua" } },
   { key: "galley", label: { en: "Galley", ru: "Камбуз", ua: "Камбуз", pl: "Kambuz", ro: "Bucătărie" },
     desc: { en: "For Cook and Messman", ru: "Для Cook и Messman", ua: "Для Cook і Messman", pl: "Dla Cooka i Messmana", ro: "Pentru Cook și Messman" } },
 ];
@@ -45,6 +49,7 @@ export const groupRanks = (t: string, a: string) => RANKS[`${t}:${a}` as `${Trac
 export function trackLine(track: string, audience: string, lang: Lang): string {
   if (track === "common") return trackLabel("common", lang);
   if (track === "galley") return `${trackLabel(track, lang)} · ${groupRanks(track, "all")}`;
+  if (track === "tanker" || track === "offshore") return trackLabel(track, lang);
   return `${trackLabel(track, lang)} · ${audienceLabel(audience, lang)}`;
 }
 
@@ -91,9 +96,16 @@ export const COURSE_PLAN: PlanGroup[] = [
     { slug: "maintenance-spares", title: { en: "Planned maintenance and ordering spares", ru: "Плановое обслуживание и заказ запчастей", ua: "Планове обслуговування й замовлення запчастин", pl: "Planowa konserwacja i zamawianie części", ro: "Întreținere planificată și comanda de piese" } },
     { slug: "blackout", title: { en: "Blackout and the emergency generator", ru: "Блэкаут и аварийный генератор", ua: "Блекаут і аварійний генератор", pl: "Blackout i generator awaryjny", ro: "Blackout și generatorul de avarie" } },
   ] },
+  { track: "tanker", audience: "all", lessons: [
+    { slug: "tanker-cargo-watch", title: { en: "Tanker cargo watch: the checklist, ullages and the emergency stop", ru: "Грузовая вахта на танкере: чек-лист, улляжи и аварийная остановка", ua: "Вантажна вахта на танкері: чек-лист, улляжі й аварійна зупинка", pl: "Wachta ładunkowa na tankowcu: lista kontrolna, ullage i zatrzymanie awaryjne", ro: "Cartul de marfă pe tanc: lista de verificare, ulajele și oprirea de urgență" } },
+  ] },
+  { track: "offshore", audience: "all", lessons: [
+    { slug: "offshore-500m-zone", title: { en: "Offshore: the 500-metre zone, DP and crane work", ru: "Офшор: зона 500 метров, DP и работа с краном", ua: "Офшор: зона 500 метрів, DP і робота з краном", pl: "Offshore: strefa 500 metrów, DP i praca z dźwigiem", ro: "Offshore: zona de 500 de metri, DP și lucrul cu macaraua" } },
+  ] },
   { track: "galley", audience: "all", lessons: [
     { slug: "galley-provisions", title: { en: "Provisions and stores: ordering and checking", ru: "Провизия и запасы: заказ и приёмка", ua: "Провізія та запаси: замовлення й приймання", pl: "Prowiant i zapasy: zamawianie i odbiór", ro: "Provizii: comandă și recepție" } },
     { slug: "galley-hygiene", title: { en: "Galley hygiene and the inspector's questions", ru: "Гигиена на камбузе и вопросы инспектора", ua: "Гігієна на камбузі та питання інспектора", pl: "Higiena w kambuzie i pytania inspektora", ro: "Igiena în bucătărie și întrebările inspectorului" } },
+    { slug: "galley-menu-diets", title: { en: "Menu for a mixed crew: diets, religion and allergies", ru: "Меню для смешанного экипажа: диеты, вера и аллергии", ua: "Меню для змішаного екіпажу: дієти, віра й алергії", pl: "Jadłospis dla mieszanej załogi: diety, religia i alergie", ro: "Meniul pentru un echipaj mixt: regimuri, religie și alergii" } },
   ] },
 ];
 
