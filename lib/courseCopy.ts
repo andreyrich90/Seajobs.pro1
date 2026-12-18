@@ -67,6 +67,12 @@ export type CourseCopy = {
   subLine: string;
   subBtn: string;
   marlinsBtn: string;
+  report: string;
+  reportPlaceholder: string;
+  reportSend: string;
+  reportThanks: string;
+  reportRate: string;
+  reportFailed: string;
   again: string;
   noAudio: string;
   browserVoice: string;
@@ -155,6 +161,12 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     subLine: "The full course will be part of the SeaJobs.pro subscription.",
     subBtn: "About the subscription",
     marlinsBtn: "Try a Marlins-style test",
+    report: "Report a mistake",
+    reportPlaceholder: "What is wrong in this step: a word, a translation, the audio, an answer?",
+    reportSend: "Send",
+    reportThanks: "Thank you — we will check it.",
+    reportRate: "Too many reports from you this hour. Please try later.",
+    reportFailed: "Could not send. Please try again.",
     again: "Repeat the lesson",
     noAudio: "The sound for this lesson is being recorded; your browser's voice reads it meanwhile.",
     browserVoice: "browser voice",
@@ -240,6 +252,12 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     subLine: "Полный курс будет входить в подписку SeaJobs.pro.",
     subBtn: "О подписке",
     marlinsBtn: "Пройти тест в формате Marlins",
+    report: "Сообщить об ошибке",
+    reportPlaceholder: "Что не так в этом шаге: слово, перевод, аудио, ответ?",
+    reportSend: "Отправить",
+    reportThanks: "Спасибо — мы проверим.",
+    reportRate: "Слишком много сообщений за час. Попробуйте позже.",
+    reportFailed: "Не удалось отправить. Попробуйте ещё раз.",
     again: "Пройти урок ещё раз",
     noAudio: "Звук для этого урока ещё записывается; пока читает голос вашего браузера.",
     browserVoice: "голос браузера",
@@ -325,6 +343,12 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     subLine: "Повний курс входитиме в підписку SeaJobs.pro.",
     subBtn: "Про підписку",
     marlinsBtn: "Пройти тест у форматі Marlins",
+    report: "Повідомити про помилку",
+    reportPlaceholder: "Що не так у цьому кроці: слово, переклад, аудіо, відповідь?",
+    reportSend: "Надіслати",
+    reportThanks: "Дякуємо — ми перевіримо.",
+    reportRate: "Забагато повідомлень за годину. Спробуйте пізніше.",
+    reportFailed: "Не вдалося надіслати. Спробуйте ще раз.",
     again: "Пройти урок ще раз",
     noAudio: "Звук для цього уроку ще записується; поки читає голос вашого браузера.",
     browserVoice: "голос браузера",
@@ -410,6 +434,12 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     subLine: "Pełny kurs będzie częścią subskrypcji SeaJobs.pro.",
     subBtn: "O subskrypcji",
     marlinsBtn: "Test w formacie Marlins",
+    report: "Zgłoś błąd",
+    reportPlaceholder: "Co jest nie tak w tym kroku: słowo, tłumaczenie, nagranie, odpowiedź?",
+    reportSend: "Wyślij",
+    reportThanks: "Dziękujemy — sprawdzimy to.",
+    reportRate: "Za dużo zgłoszeń w tej godzinie. Spróbuj później.",
+    reportFailed: "Nie udało się wysłać. Spróbuj ponownie.",
     again: "Powtórz lekcję",
     noAudio: "Dźwięk do tej lekcji jest nagrywany; na razie czyta głos przeglądarki.",
     browserVoice: "głos przeglądarki",
@@ -495,6 +525,12 @@ export const COURSE_COPY: Record<Lang, CourseCopy> = {
     subLine: "Cursul complet va face parte din abonamentul SeaJobs.pro.",
     subBtn: "Despre abonament",
     marlinsBtn: "Test în formatul Marlins",
+    report: "Raportează o greșeală",
+    reportPlaceholder: "Ce nu este în regulă în acest pas: un cuvânt, o traducere, sunetul, un răspuns?",
+    reportSend: "Trimite",
+    reportThanks: "Mulțumim — vom verifica.",
+    reportRate: "Prea multe raportări în această oră. Încercați mai târziu.",
+    reportFailed: "Nu s-a putut trimite. Încercați din nou.",
     again: "Reluați lecția",
     noAudio: "Sunetul pentru această lecție se înregistrează; până atunci citește vocea browserului.",
     browserVoice: "vocea browserului",

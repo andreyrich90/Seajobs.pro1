@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { BookOpen, Headphones, RefreshCw, BarChart3, ExternalLink } from "lucide-react";
+import { BookOpen, Headphones, RefreshCw, BarChart3, ExternalLink, Flag } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
 import { trackLine } from "@/lib/coursePlan";
 
@@ -13,6 +13,7 @@ type Lesson = {
   id: string; slug: string; module: number; position: number; free: boolean; track: string; audience: string; status: "live" | "draft";
   title: string; audioDone: number; audioTotal: number; dialogue: string | null; voiceError: string | null;
 };
+type Report = { id: string; lesson_slug: string; step: string | null; lang: string | null; message: string; status: "open" | "closed"; created_at: string };
 type Agg = { started: number; signedIn: number; finished: number; avgPct: number | null; more: number; byLang: [string, number][]; bySource: [string, number][] };
 
 async function call(method: "GET" | "POST", body?: unknown) {
@@ -49,6 +50,7 @@ export default function AdminEnglishCourse() {
   const [week, setWeek] = useState<Agg | null>(null);
   const [month, setMonth] = useState<Agg | null>(null);
   const [hasKey, setHasKey] = useState(true);
+  const [reports, setReports] = useState<Report[]>([]);
   const [busy, setBusy] = useState<string | null>(null);
   const [msg, setMsg] = useState<string | null>(null);
   const [err, setErr] = useState<string | null>(null);
@@ -57,7 +59,7 @@ export default function AdminEnglishCourse() {
     const j = await call("GET");
     if (!j.ok) { setErr(j.unavailable ? "Таблицы курса нет: нужна миграция 20261214000000_english_course.sql" : j.error); return; }
     setErr(null);
-    setLessons(j.lessons); setWeek(j.week); setMonth(j.month); setHasKey(j.hasKey);
+    setLessons(j.lessons); setReports(j.reports ?? []); setWeek(j.week); setMonth(j.month); setHasKey(j.hasKey);
   }, []);
   useEffect(() => { void load(); }, [load]);
 
@@ -78,6 +80,13 @@ export default function AdminEnglishCourse() {
     if (!j.ok) { setMsg(`Ошибка: ${j.error}`); return; }
     const ru: Record<string, string> = { created: "добавлен", updated: "обновлён", unchanged: "без изменений" };
     setMsg(`Уроки из репозитория: ${j.results.map((r: { slug: string; result: string }) => `${r.slug} — ${ru[r.result] ?? r.result}`).join("; ")}. Новые и изменённые фразы нужно озвучить.`);
+    void load();
+  }
+
+  async function setReport(r: Report, status: "open" | "closed") {
+    setBusy(r.id);
+    await call("POST", { action: "report", id: r.id, status });
+    setBusy(null);
     void load();
   }
 
@@ -116,7 +125,7 @@ export default function AdminEnglishCourse() {
                 {l.dialogue && <audio controls preload="none" src={l.dialogue} className="mt-2 w-full max-w-sm" />}
               </div>
               <div className="flex flex-wrap gap-2">
-                <a href={`/ru/english-course/${l.slug}`} target="_blank" rel="noreferrer" className="flex items-center gap-1 rounded-lg border border-white/15 px-3 py-1.5 text-xs text-foam"><ExternalLink size={13} /> Открыть</a>
+                <a href={`/ru/english-courses-for-seafarers/${l.slug}`} target="_blank" rel="noreferrer" className="flex items-center gap-1 rounded-lg border border-white/15 px-3 py-1.5 text-xs text-foam"><ExternalLink size={13} /> Открыть</a>
                 <button disabled={busy === l.id || !hasKey || l.audioDone === l.audioTotal} onClick={() => voice(l, false)} className="rounded-lg bg-gradient-to-br from-brass to-brass2 px-3 py-1.5 text-xs font-bold text-[#061523] disabled:opacity-40">
                   {busy === l.id ? "Озвучиваем… (до 3 мин)" : "Озвучить"}
                 </button>
@@ -128,6 +137,25 @@ export default function AdminEnglishCourse() {
                 </button>
               </div>
             </div>
+          </div>
+        ))}
+      </div>
+
+      <div id="reports" className="space-y-3">
+        <h2 className="flex items-center gap-2 font-display text-lg font-bold text-white">
+          <Flag size={18} className="text-brassInk" /> Сообщения об ошибках
+          <span className="text-sm font-normal text-mist">({reports.filter((r) => r.status === "open").length} открытых)</span>
+        </h2>
+        {reports.length === 0 && <p className="text-sm text-mist">Пока никто не сообщал об ошибках в уроках.</p>}
+        {reports.map((r) => (
+          <div key={r.id} className={`rounded-xl border p-3 ${r.status === "open" ? "border-coral/40 bg-card" : "border-white/10 bg-card opacity-60"}`}>
+            <p className="text-xs text-mist">
+              {new Date(r.created_at).toLocaleString("ru-RU")} · <a href={`/ru/english-courses-for-seafarers/${r.lesson_slug}`} target="_blank" rel="noreferrer" className="text-brassInk underline">{r.lesson_slug}</a> · шаг {r.step ?? "?"} · {r.lang ?? "?"}
+            </p>
+            <p className="mt-1 whitespace-pre-line text-sm text-foam">{r.message}</p>
+            <button disabled={busy === r.id} onClick={() => setReport(r, r.status === "open" ? "closed" : "open")} className="mt-2 rounded-lg border border-white/15 px-3 py-1 text-xs text-foam disabled:opacity-40">
+              {r.status === "open" ? "Закрыть" : "Открыть снова"}
+            </button>
           </div>
         ))}
       </div>

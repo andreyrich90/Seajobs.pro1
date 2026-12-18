@@ -176,7 +176,7 @@ export async function GET(req: Request) {
     type MRow = { id: string; test: TestKind; topic: string; question: string; options: string[]; correct: number; clip_id: string | null };
     const wrong = ((rows ?? []) as MRow[]).filter((r) => latest.get(r.id) !== r.correct && (!r.clip_id || clips.has(r.clip_id)));
     if (!wrong.length) return NextResponse.json({ ok: false, error: "NO_MISTAKES" }, { status: 404, headers: NO_STORE });
-    const picked = shuffle(wrong).slice(0, FULL_SIZE).sort((a, b) => (a.clip_id ?? a.id).localeCompare(b.clip_id ?? b.id));
+    const picked = shuffle(wrong).slice(0, FULL_SIZE).sort((a, b) => Number(!!a.clip_id) - Number(!!b.clip_id) || (a.clip_id ?? a.id).localeCompare(b.clip_id ?? b.id));
     const kind: TestKind = picked.filter((r) => r.test === "ces").length > picked.length / 2 ? "ces" : "marlins";
     const { data: run } = await sb.from("test_runs")
       .insert({ test: kind, full_test: true, signed_in: true, total: picked.length, locale: LOCALES.has(q.get("locale") ?? "") ? q.get("locale") : null, source: "mistakes" })
@@ -226,16 +226,34 @@ export async function GET(req: Request) {
     const k = r.clip_id ?? r.id;
     (groups.get(k) ?? groups.set(k, []).get(k)!).push(r);
   }
-  const picked: PublicQuestion[] = [];
-  for (const g of shuffle([...groups.values()])) {
-    if (picked.length >= size) break;
-    for (const r of g) {
-      picked.push({
-        id: r.id, topic: r.topic, question: r.question, options: r.options,
-        clip: r.clip_id ? { id: r.clip_id, audio: clips.get(r.clip_id)! } : null,
-      });
+  // Topics take turns (18 December 2026): drawing from all groups at once let
+  // the 70 listening clips, two or three questions each, fill a mixed Marlins
+  // sample — 9 of 11 questions on the day a reader reported it. A group that
+  // would overshoot the size is skipped, so a clip never pushes a test past it.
+  const byTopic = new Map<string, Row[][]>();
+  for (const g of groups.values()) {
+    const t = g[0].topic;
+    (byTopic.get(t) ?? byTopic.set(t, []).get(t)!).push(g);
+  }
+  const queues = shuffle([...byTopic.values()]).map((gs) => shuffle(gs));
+  const chosen: Row[][] = [];
+  let count = 0;
+  while (count < size && queues.some((qq) => qq.length)) {
+    for (const qq of queues) {
+      if (count >= size) break;
+      while (qq.length) {
+        const g = qq.shift()!;
+        if (count + g.length <= size || count === 0) { chosen.push(g); count += g.length; break; }
+      }
     }
   }
+  // Like the real test, the listening comes as its own part, after the rest:
+  // a question without a recording no longer sits between two clips.
+  chosen.sort((a, b) => Number(!!a[0].clip_id) - Number(!!b[0].clip_id));
+  const picked: PublicQuestion[] = chosen.flat().map((r) => ({
+    id: r.id, topic: r.topic, question: r.question, options: r.options,
+    clip: r.clip_id ? { id: r.clip_id, audio: clips.get(r.clip_id)! } : null,
+  }));
   if (!picked.length) return NextResponse.json({ ok: false, error: "EMPTY" }, { status: 404, headers: NO_STORE });
 
   // Measured for everyone, signed in or not; a failed write never stops the test.
