@@ -171,6 +171,7 @@ const CTX: Record<string, Record<string, string>> = {
     lPartner: "SeaJobs Partner — documents checked",
     mailPrimary: "Send from my email",
     mailOnlyNote: "This crewing agency takes applications by e-mail. Your mail app opens with the letter ready — their address, the subject and your cover letter. Attach your CV file and press Send.",
+    mailAlso: "Or write to the company from your own mail: the letter opens ready, attach your CV file.",
     mailAttach: "Don't forget to attach your CV file (PDF or Word) in your mail app before you press Send.",
     mailNeedsSub: "Writing to the agency from your mailbox needs a subscription, or this vacancy opened as your free vacancy of the week.",
     contactsTitle: "Crewing agency contacts",
@@ -241,6 +242,7 @@ const CTX: Record<string, Record<string, string>> = {
     lPartner: "Партнёр SeaJobs — документы проверены",
     mailPrimary: "Отправить со своей почты",
     mailOnlyNote: "Этот крюинг принимает анкеты по e-mail. Откроется ваша почта с готовым письмом — адрес крюинга, тема и ваше сопроводительное письмо. Прикрепите файл своего CV и нажмите «Отправить».",
+    mailAlso: "Или напишите компании со своей почты: письмо откроется готовым, прикрепите файл CV.",
     mailAttach: "Не забудьте прикрепить файл CV (PDF или Word) в почте перед отправкой.",
     mailNeedsSub: "Отклик со своей почты доступен с подпиской или после того, как вы откроете эту вакансию как бесплатную вакансию недели.",
     contactsTitle: "Контакты крюинга",
@@ -311,6 +313,7 @@ const CTX: Record<string, Record<string, string>> = {
     lPartner: "Партнер SeaJobs — документи перевірено",
     mailPrimary: "Надіслати зі своєї пошти",
     mailOnlyNote: "Цей крюїнг приймає анкети по e-mail. Відкриється ваша пошта з готовим листом — адреса крюїнгу, тема і ваш супровідний лист. Прикріпіть файл свого CV і натисніть «Надіслати».",
+    mailAlso: "Або напишіть компанії зі своєї пошти: лист відкриється готовим, прикріпіть файл CV.",
     mailAttach: "Не забудьте прикріпити файл CV (PDF або Word) у пошті перед надсиланням.",
     mailNeedsSub: "Відгук зі своєї пошти доступний із підпискою або після того, як ви відкриєте цю вакансію як безкоштовну вакансію тижня.",
     contactsTitle: "Контакти крюїнгу",
@@ -381,6 +384,7 @@ const CTX: Record<string, Record<string, string>> = {
     lPartner: "Partner SeaJobs — dokumenty sprawdzone",
     mailPrimary: "Wyślij ze swojej poczty",
     mailOnlyNote: "Ta agencja przyjmuje zgłoszenia e-mailem. Otworzy się Twoja poczta z gotowym listem — adres agencji, temat i Twój list motywacyjny. Załącz plik ze swoim CV i kliknij „Wyślij”.",
+    mailAlso: "Lub napisz do firmy ze swojej poczty: list otworzy się gotowy, załącz plik CV.",
     mailAttach: "Nie zapomnij załączyć pliku CV (PDF lub Word) w poczcie przed wysłaniem.",
     mailNeedsSub: "Aplikacja z własnej poczty jest dostępna z subskrypcją albo po otwarciu tej oferty jako darmowej oferty tygodnia.",
     contactsTitle: "Kontakt do agencji",
@@ -451,6 +455,7 @@ const CTX: Record<string, Record<string, string>> = {
     lPartner: "Partener SeaJobs — documente verificate",
     mailPrimary: "Trimite de pe e-mailul meu",
     mailOnlyNote: "Această agenție primește aplicațiile pe e-mail. Se deschide e-mailul tău cu scrisoarea gata scrisă — adresa agenției, subiectul și scrisoarea ta de intenție. Atașează fișierul CV-ului tău și apasă „Trimite”.",
+    mailAlso: "Sau scrie companiei de pe e-mailul tău: scrisoarea se deschide gata, atașează fișierul CV.",
     mailAttach: "Nu uita să atașezi fișierul CV (PDF sau Word) în e-mail înainte de trimitere.",
     mailNeedsSub: "Aplicarea de pe e-mailul tău e disponibilă cu abonament sau după ce deschizi acest anunț ca postul gratuit al săptămânii.",
     contactsTitle: "Contactele agenției",
@@ -1620,6 +1625,23 @@ export default function VacancyDetailClient({
                       <Send size={15} />
                       {applying ? "Submitting..." : "Send from SeaJobs.pro"}
                     </button>
+                  )}
+
+                  {/* A company's own vacancy can also be answered from the
+                      seafarer's mailbox: api/vacancy-contact hands over the
+                      address from the company's profile. */}
+                  {!mailboxOnly && contacts?.email && (
+                    <>
+                      <p className="mt-1 text-xs leading-relaxed text-mist">{(CTX[lang] ?? CTX.en).mailAlso}</p>
+                      <button
+                        onClick={handleApplyByMail}
+                        disabled={applying || mailing}
+                        className="flex w-full items-center justify-center gap-2 rounded-xl border border-brass/40 px-5 py-3 text-sm font-bold text-brassInk transition hover:bg-brass/10 disabled:opacity-50"
+                      >
+                        <Mail size={15} />
+                        {mailing ? "Preparing..." : (CTX[lang] ?? CTX.en).mailPrimary}
+                      </button>
+                    </>
                   )}
 
                   {/* The mailbox route, for imported vacancies. The letter

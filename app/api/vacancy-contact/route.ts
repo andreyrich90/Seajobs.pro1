@@ -115,7 +115,7 @@ async function answer(req: Request, id: string, unlock: boolean) {
   }
 
   const { data: v, error } = await admin
-    .from("vacancies").select("contact_email, contact_phone, description").eq("id", id).maybeSingle();
+    .from("vacancies").select("contact_email, contact_phone, description, is_imported, company_id").eq("id", id).maybeSingle();
   if (error) return NextResponse.json({ ok: false, error: error.message }, { status: 500, headers: NO_STORE });
   if (!v) return NextResponse.json({ ok: false, error: "Not found" }, { status: 404, headers: NO_STORE });
 
@@ -125,9 +125,19 @@ async function answer(req: Request, id: string, unlock: boolean) {
   // whole rather than the cached page's 🔒 placeholders.
   // A vacancy may list several addresses; `emails` is all of them, `email`
   // the first (lib/emailList.ts).
-  const emails = emailList(v.contact_email);
+  let emails = emailList(v.contact_email);
+  let companyPhone: string | null = null;
+  // A vacancy a company posted from its own account keeps no e-mail of its
+  // own: the address is on the company's profile. Handing it over lets the
+  // seafarer also write from their own mailbox, beside the portal route
+  // (18 December 2026, the owner's wish).
+  if (!emails.length && !v.is_imported && v.company_id) {
+    const { data: co } = await admin.from("companies").select("emails, phones").eq("id", v.company_id).maybeSingle();
+    emails = emailList((co?.emails ?? []).join(", "));
+    companyPhone = (co?.phones ?? []).map((p: string) => p?.trim()).find(Boolean) ?? null;
+  }
   const email = emails[0] ?? null;
-  const phone = v.contact_phone?.trim() || null;
+  const phone = v.contact_phone?.trim() || companyPhone;
   const inText = contactsInText(v.description);
   const digits = (p: string) => p.replace(/\D/g, "");
   return NextResponse.json(
