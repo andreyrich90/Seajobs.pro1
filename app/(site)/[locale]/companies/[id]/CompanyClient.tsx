@@ -16,6 +16,7 @@ import { slugId } from "@/lib/slug";
 import VacancyCard from "@/components/VacancyCard";
 import { useLang } from "@/components/LangProvider";
 import { subLock } from "@/lib/subscription";
+import type { FreeState } from "@/lib/freeUnlocks";
 
 import { money } from "@/lib/format";
 
@@ -39,7 +40,11 @@ type CompanyContacts = {
   phones?: string[];
   emails?: string[];
   crew_managers?: CrewManager[];
+  /** The free tier's week for companies (lib/freeUnlocks.ts): one a week. */
+  free?: FreeState | null;
 };
+
+const DATE_LOCALE: Record<string, string> = { en: "en-GB", ru: "ru-RU", ua: "uk-UA", pl: "pl-PL", ro: "ro-RO" };
 
 function formatDate(d: string | null): string {
   if (!d) return "—";
@@ -64,7 +69,30 @@ export default function CompanyClient() {
   const [loading, setLoading] = useState(true);
   const [notFound, setNotFound] = useState(false);
   const [contacts, setContacts] = useState<CompanyContacts | null>(null);
+  const [unlocking, setUnlocking] = useState(false);
   const sub = subLock(lang);
+
+  /** Contacts per reader; `unlock` spends the week's free company first. */
+  async function loadContacts(unlock = false) {
+    const { data: { session } } = await supabase.auth.getSession();
+    const auth: Record<string, string> = session ? { Authorization: `Bearer ${session.access_token}` } : {};
+    try {
+      const r = unlock
+        ? await fetch("/api/company-contacts", {
+            method: "POST",
+            headers: { ...auth, "Content-Type": "application/json" },
+            body: JSON.stringify({ id }),
+          })
+        : await fetch(`/api/company-contacts?id=${id}`, { headers: auth, cache: "no-store" });
+      setContacts((await r.json()) as CompanyContacts);
+    } catch { /* stays without contacts */ }
+  }
+
+  async function openFree() {
+    setUnlocking(true);
+    await loadContacts(true);
+    setUnlocking(false);
+  }
 
   useEffect(() => {
     if (!id) return;
@@ -80,14 +108,7 @@ export default function CompanyClient() {
         setCompany(companyData as CompanyDetail);
 
         // Contacts per reader, after the page: the route decides who sees them.
-        const { data: { session } } = await supabase.auth.getSession();
-        fetch(`/api/company-contacts?id=${id}`, {
-          headers: session ? { Authorization: `Bearer ${session.access_token}` } : {},
-          cache: "no-store",
-        })
-          .then((r) => r.json())
-          .then((j: CompanyContacts) => setContacts(j))
-          .catch(() => { /* stays without contacts */ });
+        void loadContacts();
 
         // Keep vacancies for 2 weeks after the joining date (grace period).
         const cutoff = new Date(Date.now() - 14 * 864e5).toISOString().slice(0, 10);
@@ -210,15 +231,63 @@ export default function CompanyClient() {
                     >
                       {sub.cta}
                     </a>
-                  ) : contacts.error === "SUBSCRIPTION_REQUIRED" ? (
-                    <Link
-                      href="/seafarer/subscription"
-                      className="mt-3 inline-flex items-center gap-2 rounded-xl bg-gradient-to-br from-brass to-brass2 px-4 py-2 text-xs font-bold text-[#061523] transition hover:-translate-y-0.5"
-                    >
-                      {sub.cta}
-                    </Link>
+                  ) : contacts.error === "SUBSCRIPTION_REQUIRED" || contacts.error === "FREE_LIMIT" || contacts.error === "PROFILE_INCOMPLETE" ? (
+                    <>
+                      {/* The free tier: one company's contacts a week. */}
+                      {contacts.free && (
+                        <div className="mt-3 border-t border-brass/20 pt-3">
+                          <p className="text-xs font-semibold text-foam">{sub.compTitle}</p>
+                          <p className="mt-1 text-xs leading-relaxed text-mist">
+                            {contacts.error === "PROFILE_INCOMPLETE"
+                              ? sub.freeNeedProfile
+                              : contacts.free.left > 0
+                                ? sub.compBody
+                                : sub.compUsed.replace(
+                                    "{date}",
+                                    new Date(contacts.free.resetsAt).toLocaleDateString(DATE_LOCALE[lang] ?? "en-GB", {
+                                      timeZone: "Europe/Kyiv", weekday: "long", day: "numeric", month: "long",
+                                    }),
+                                  )}
+                          </p>
+                        </div>
+                      )}
+                      <div className="mt-3 flex flex-wrap gap-2">
+                        {contacts.error === "PROFILE_INCOMPLETE" ? (
+                          <Link
+                            href={`/seafarer/cv/edit?back=${encodeURIComponent(`/companies/${id}`)}`}
+                            className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-br from-brass to-brass2 px-4 py-2 text-xs font-bold text-[#061523] transition hover:-translate-y-0.5"
+                          >
+                            {sub.freeProfileBtn}
+                          </Link>
+                        ) : contacts.free && contacts.free.left > 0 ? (
+                          <button
+                            type="button"
+                            onClick={() => void openFree()}
+                            disabled={unlocking}
+                            className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-br from-brass to-brass2 px-4 py-2 text-xs font-bold text-[#061523] transition hover:-translate-y-0.5 disabled:translate-y-0 disabled:opacity-50"
+                          >
+                            {unlocking ? "…" : sub.compBtn}
+                          </button>
+                        ) : null}
+                        <Link
+                          href={`/seafarer/subscription?back=${encodeURIComponent(`/companies/${id}`)}`}
+                          className={
+                            contacts.free && (contacts.free.left > 0 || contacts.error === "PROFILE_INCOMPLETE")
+                              ? "inline-flex items-center gap-2 rounded-xl border border-brass/40 px-4 py-2 text-xs font-bold text-brassInk transition hover:bg-brass/10"
+                              : "inline-flex items-center gap-2 rounded-xl bg-gradient-to-br from-brass to-brass2 px-4 py-2 text-xs font-bold text-[#061523] transition hover:-translate-y-0.5"
+                          }
+                        >
+                          {sub.cta}
+                        </Link>
+                      </div>
+                    </>
                   ) : null}
                 </div>
+              )}
+
+              {/* Opened with the week's free company: it stays open. */}
+              {contacts?.ok && contacts.free && (
+                <p className="mt-3 text-xs text-teal">{sub.compOpen}</p>
               )}
 
               {company.description && (

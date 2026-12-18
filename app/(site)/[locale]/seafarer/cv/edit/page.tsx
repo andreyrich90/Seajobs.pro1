@@ -103,7 +103,7 @@ export default function CvEditPage() {
     const q = new URLSearchParams(window.location.search);
     setFromMaker(q.get("from") === "maker");
     const back = q.get("back");
-    if (back && /^\/jobs\/[A-Za-z0-9-]+$/.test(back)) setBackTo(back);
+    if (back && /^\/(jobs|companies)\/[A-Za-z0-9-]+$/.test(back)) setBackTo(back);
     const f = q.get("fleet");
     if (isFleetId(f)) setFleetQuery(`?fleet=${f}`);
     (async () => {

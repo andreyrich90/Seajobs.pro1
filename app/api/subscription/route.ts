@@ -5,7 +5,7 @@ import {
 } from "@/lib/subscription";
 import { currentEurUah } from "@/lib/fxRate";
 import { hasCvAccess, subscriptionUntil } from "@/lib/subscriptionAccess";
-import { freeState } from "@/lib/freeUnlocks";
+import { companyFreeState, freeState } from "@/lib/freeUnlocks";
 import { createInvoice, monoConfigured } from "@/lib/monobank";
 import { MONO_PROVIDER, settleMonoInvoice } from "@/lib/monoSettle";
 import { SITE } from "@/lib/telegramBot";
@@ -108,6 +108,7 @@ export async function GET(req: Request) {
       cvAccess,
       email: user.email ?? null,
       free: active ? null : await freeState(db, user.id),
+      companyFree: active ? null : await companyFreeState(db, user.id),
       offer: offer ? { expiresAt: offer } : null,
       payable: monoConfigured(),
       // monobank's EUR/UAH, which the hryvnia prices are computed from.

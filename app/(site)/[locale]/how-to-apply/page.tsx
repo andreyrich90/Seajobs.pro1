@@ -114,7 +114,7 @@ const C: Record<Lang, Copy> = {
       { t: "Open it and read the terms", d: "Vessel, contract length, joining date, salary and requirements are all on the page, together with our own comparison of that salary against the rest of the portal." },
       { t: "Press Apply", d: "The button sits directly under the job description. If anything is still missing from your profile, the form tells you exactly what — and lets you upload a CV right there." },
       { t: "Add a cover letter (optional)", d: "A few lines about why you fit this vessel. It is not required, but it is what separates you from an identical CV." },
-      { t: "Send — to a company with an account", d: "With a subscription, or one of your 3 free contact views a week: if the crewing company posted the vacancy from its own SeaJobs.pro account, your full CV lands in its dashboard and is e-mailed to it." },
+      { t: "Send — to a company with an account", d: "With a subscription, or with your free vacancy of the week: if the crewing company posted the vacancy from its own SeaJobs.pro account, your full CV lands in its dashboard and is e-mailed to it." },
       { t: "Or from your own mailbox — vacancies from agencies' announcements", d: "If the vacancy comes from a crewing agency's own announcement (its Telegram channel or website), your mail app opens with the letter ready — the agency's address, the subject and your cover letter. Attach your CV file and press Send: it arrives as a personal letter from you and the reply comes straight to your inbox. If the agency takes applications only on its own site, the button takes you there." },
     ],
 
@@ -185,7 +185,7 @@ const C: Record<Lang, Copy> = {
       { t: "Откройте и прочитайте условия", d: "Судно, длительность контракта, дата посадки, зарплата и требования — всё на странице, вместе с нашим сравнением этой зарплаты с остальными вакансиями портала." },
       { t: "Нажмите «Подать анкету»", d: "Кнопка стоит прямо под описанием вакансии. Если в профиле чего-то не хватает, форма скажет, чего именно, и позволит загрузить CV прямо там." },
       { t: "Добавьте сопроводительное письмо (по желанию)", d: "Несколько строк о том, почему вы подходите этому судну. Не обязательно, но именно это отличает вас от такого же CV." },
-      { t: "Отправьте — компании с кабинетом", d: "С подпиской или с одним из 3 бесплатных просмотров контактов в неделю: если крюинг разместил вакансию сам из своего кабинета на SeaJobs.pro, ваше полное CV попадает к нему в кабинет и приходит ему на e-mail." },
+      { t: "Отправьте — компании с кабинетом", d: "С подпиской или с бесплатной вакансией недели: если крюинг разместил вакансию сам из своего кабинета на SeaJobs.pro, ваше полное CV попадает к нему в кабинет и приходит ему на e-mail." },
       { t: "Или со своей почты — вакансии из объявлений крюингов", d: "Если вакансия взята из объявления самого крюинга (его Telegram-канала или сайта), откроется ваша почта с готовым письмом — адрес крюинга, тема и ваше сопроводительное письмо. Прикрепите файл CV и нажмите «Отправить»: письмо придёт менеджеру лично от вас, а ответ — прямо вам. Если крюинг принимает анкеты только на своём сайте, кнопка ведёт туда." },
     ],
 
@@ -256,7 +256,7 @@ const C: Record<Lang, Copy> = {
       { t: "Відкрийте й прочитайте умови", d: "Судно, тривалість контракту, дата посадки, зарплата та вимоги — усе на сторінці, разом із нашим порівнянням цієї зарплати з рештою вакансій порталу." },
       { t: "Натисніть «Подати анкету»", d: "Кнопка стоїть просто під описом вакансії. Якщо в профілі чогось бракує, форма скаже, чого саме, і дозволить завантажити CV прямо там." },
       { t: "Додайте супровідний лист (за бажанням)", d: "Кілька рядків про те, чому ви підходите цьому судну. Не обов'язково, але саме це відрізняє вас від такого самого CV." },
-      { t: "Надішліть — компанії з кабінетом", d: "З підпискою або з одним із 3 безкоштовних переглядів контактів на тиждень: якщо крюїнг розмістив вакансію сам зі свого кабінету на SeaJobs.pro, ваше повне CV потрапляє до нього в кабінет і надходить йому на e-mail." },
+      { t: "Надішліть — компанії з кабінетом", d: "З підпискою або з безкоштовною вакансією тижня: якщо крюїнг розмістив вакансію сам зі свого кабінету на SeaJobs.pro, ваше повне CV потрапляє до нього в кабінет і надходить йому на e-mail." },
       { t: "Або зі своєї пошти — вакансії з оголошень крюїнгів", d: "Якщо вакансію взято з оголошення самого крюїнгу (його Telegram-каналу чи сайту), відкриється ваша пошта з готовим листом — адреса крюїнгу, тема і ваш супровідний лист. Прикріпіть файл CV і натисніть «Надіслати»: лист прийде менеджеру особисто від вас, а відповідь — прямо вам. Якщо крюїнг приймає анкети лише на своєму сайті, кнопка веде туди." },
     ],
 
@@ -327,7 +327,7 @@ const C: Record<Lang, Copy> = {
       { t: "Otwórz ją i przeczytaj warunki", d: "Statek, długość kontraktu, data zaokrętowania, stawka i wymagania są na stronie, razem z naszym porównaniem tej stawki z resztą ofert w serwisie." },
       { t: "Kliknij „Aplikuj”", d: "Przycisk znajduje się bezpośrednio pod opisem oferty. Jeśli w profilu czegoś brakuje, formularz powie dokładnie czego — i pozwoli wgrać CV od razu." },
       { t: "Dodaj list motywacyjny (opcjonalnie)", d: "Kilka zdań o tym, dlaczego pasujesz do tego statku. Nieobowiązkowe, ale to właśnie odróżnia Cię od identycznego CV." },
-      { t: "Wyślij — do firmy z kontem", d: "Z subskrypcją lub z jednym z 3 darmowych podglądów kontaktów w tygodniu: jeśli agencja opublikowała ofertę sama ze swojego konta na SeaJobs.pro, Twoje pełne CV trafia do jej panelu i na jej e-mail." },
+      { t: "Wyślij — do firmy z kontem", d: "Z subskrypcją lub z darmową ofertą tygodnia: jeśli agencja opublikowała ofertę sama ze swojego konta na SeaJobs.pro, Twoje pełne CV trafia do jej panelu i na jej e-mail." },
       { t: "Albo ze swojej poczty — oferty z ogłoszeń agencji", d: "Jeśli oferta pochodzi z ogłoszenia samej agencji (jej kanału na Telegramie lub strony), otworzy się Twoja poczta z gotowym listem — adres agencji, temat i Twój list motywacyjny. Załącz plik CV i kliknij „Wyślij”: list dotrze do menedżera osobiście od Ciebie, a odpowiedź — prosto do Ciebie. Jeśli agencja przyjmuje zgłoszenia tylko na swojej stronie, przycisk prowadzi tam." },
     ],
 
@@ -398,7 +398,7 @@ const C: Record<Lang, Copy> = {
       { t: "Deschide-l și citește condițiile", d: "Nava, durata contractului, data îmbarcării, salariul și cerințele sunt toate pe pagină, împreună cu comparația noastră a acelui salariu cu restul portalului." },
       { t: "Apasă „Aplică”", d: "Butonul se află direct sub descrierea postului. Dacă lipsește ceva din profil, formularul îți spune exact ce — și îți permite să încarci un CV chiar acolo." },
       { t: "Adaugă o scrisoare de intenție (opțional)", d: "Câteva rânduri despre de ce te potrivești acestei nave. Nu e obligatorie, dar exact asta te desparte de un CV identic." },
-      { t: "Trimite — către o companie cu cont", d: "Cu abonament sau cu una dintre cele 3 vizualizări gratuite de contacte pe săptămână: dacă agenția a publicat anunțul din propriul cont pe SeaJobs.pro, CV-ul tău complet ajunge în panoul ei și pe e-mailul ei." },
+      { t: "Trimite — către o companie cu cont", d: "Cu abonament sau cu postul gratuit al săptămânii: dacă agenția a publicat anunțul din propriul cont pe SeaJobs.pro, CV-ul tău complet ajunge în panoul ei și pe e-mailul ei." },
       { t: "Sau de pe e-mailul tău — anunțuri preluate de la agenții", d: "Dacă anunțul provine din anunțul agenției (canalul ei de Telegram sau site-ul ei), se deschide e-mailul tău cu scrisoarea gata scrisă — adresa agenției, subiectul și scrisoarea ta de intenție. Atașează fișierul CV și apasă „Trimite”: scrisoarea ajunge la manager personal, de la tine, iar răspunsul — direct la tine. Dacă agenția primește aplicări doar pe site-ul ei, butonul te duce acolo." },
     ],
 

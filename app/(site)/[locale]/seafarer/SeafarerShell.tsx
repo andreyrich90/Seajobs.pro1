@@ -12,6 +12,16 @@ import { useT } from "@/components/DictProvider";
 import { LANGS } from "@/lib/langs";
 import NotificationBell from "@/components/NotificationBell";
 import ConsentBanner from "@/components/ConsentBanner";
+import SeafarerGate, { GATE_FIELDS, gateMissing, type GateDraft } from "./SeafarerGate";
+
+// Pages the short profile form never covers: leaving the account, paying,
+// and the full CV editor (where an uploaded CV lands and fills these fields).
+const GATE_FREE = ["/seafarer/privacy", "/seafarer/subscription", "/seafarer/cv/edit"];
+
+type Gate =
+  | { state: "unknown" }
+  | { state: "open" }
+  | { state: "need"; userId: string; draft: GateDraft; exists: boolean };
 
 const NAV_KEYS = [
   { key: "cab_dashboard", href: "/seafarer/dashboard", icon: LayoutDashboard },
@@ -33,6 +43,7 @@ export default function SeafarerShell({ children }: { children: React.ReactNode 
   const [checking, setChecking] = useState(true);
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
+  const [gate, setGate] = useState<Gate>({ state: "unknown" });
 
   const currentLang = LANGS.find((l) => l.code === lang)!;
 
@@ -42,15 +53,34 @@ export default function SeafarerShell({ children }: { children: React.ReactNode 
         const { data: { session } } = await supabase.auth.getSession();
         if (!session) { nextRouter.replace("/auth/login"); return; }
         setChecking(false);
-        // Check blocked status in background — doesn't delay render
-        supabase.from("profiles").select("is_blocked").eq("id", session.user.id).single()
-          .then(({ data }) => {
-            if (data?.is_blocked) {
-              supabase.auth.signOut().then(() => nextRouter.replace("/auth/login?blocked=1"));
-            }
-          });
+        await checkProfile(session.user);
       } catch {
         nextRouter.replace("/auth/login");
+      }
+    }
+    async function checkProfile(user: { id: string; user_metadata?: Record<string, unknown> }) {
+      try {
+        // Blocked status and the short profile, in one round of reads.
+        const [{ data: prof }, { data: sf, error: sfErr }] = await Promise.all([
+          supabase.from("profiles").select("is_blocked, is_admin").eq("id", user.id).maybeSingle(),
+          supabase.from("seafarers").select(GATE_FIELDS.join(", ")).eq("id", user.id).maybeSingle(),
+        ]);
+        if (prof?.is_blocked) {
+          supabase.auth.signOut().then(() => nextRouter.replace("/auth/login?blocked=1"));
+          return;
+        }
+        const row = sf as unknown as Partial<GateDraft> | null;
+        // An admin, or a read that failed, never locks the cabinet.
+        if (prof?.is_admin || sfErr || !gateMissing(row)) { setGate({ state: "open" }); return; }
+        const meta = (user.user_metadata ?? {}) as Record<string, unknown>;
+        const str = (v: unknown) => (typeof v === "string" ? v.trim() : "");
+        const full = str(meta.full_name) || str(meta.name);
+        const draft = Object.fromEntries(GATE_FIELDS.map((k) => [k, (row?.[k] ?? "").trim()])) as GateDraft;
+        if (!draft.first_name) draft.first_name = str(meta.given_name) || full.split(" ")[0] || "";
+        if (!draft.last_name) draft.last_name = str(meta.family_name) || full.split(" ").slice(1).join(" ");
+        setGate({ state: "need", userId: user.id, draft, exists: !!row });
+      } catch {
+        setGate({ state: "open" });
       }
     }
     checkAuth();
@@ -216,7 +246,15 @@ export default function SeafarerShell({ children }: { children: React.ReactNode 
         </div>
 
         <ConsentBanner />
-        {children}
+        {gate.state === "need" && !GATE_FREE.some((p) => pathname.startsWith(p)) ? (
+          <SeafarerGate
+            lang={lang}
+            userId={gate.userId}
+            draft={gate.draft}
+            exists={gate.exists}
+            onDone={() => setGate({ state: "open" })}
+          />
+        ) : gate.state === "unknown" ? null : children}
       </main>
     </div>
   );

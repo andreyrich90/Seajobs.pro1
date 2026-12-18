@@ -1,12 +1,13 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { FREE_UNLOCKS_PER_WEEK } from "@/lib/subscription";
+import { FREE_COMPANY_UNLOCKS_PER_WEEK, FREE_UNLOCKS_PER_WEEK } from "@/lib/subscription";
 import { hasToolAccess } from "@/lib/subscriptionAccess";
 import { kyivToInstant, kyivWall } from "@/lib/publishQueue";
 
-// The free tier under the seafarer subscription: three vacancies a week.
+// The free tier under the seafarer subscription: one vacancy and one company
+// page a week (three vacancies until 14 December 2026).
 //
-// A seafarer without a subscription presses "open this vacancy" and spends one
-// of the week's three; the vacancy then shows the agency's e-mail and phone
+// A seafarer without a subscription presses "open this vacancy" and spends the
+// week's free vacancy; the vacancy then shows the agency's e-mail and phone
 // and may be applied to, through the portal or from their own mailbox. It
 // stays open for that seafarer for good — coming back to it, or applying a
 // day later, costs nothing. Opening is a button, never a page view: browsing
@@ -17,6 +18,16 @@ import { kyivToInstant, kyivWall } from "@/lib/publishQueue";
 // (20261027000000_contact_unlocks.sql), written only here, with the service
 // role. A missing table reads as "nothing opened, nothing can be" — the free
 // tier is then closed and the subscription still works.
+//
+// The company half works the same way over `company_contact_unlocks`
+// (20261214020000_company_contact_unlocks.sql): pressing "open contacts" on a
+// crewing company's page spends the week's free company and shows its phones,
+// e-mails and contact people for good.
+//
+// Both kinds of free open need a profile that names a person — first name,
+// last name, phone and rank (lib/profileGate.ts). The routes check it before
+// spending one: an account that is only an e-mail address gets the contacts
+// only after saying who it is.
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Db = SupabaseClient<any, any, any>;
@@ -25,7 +36,7 @@ export type FreeState = {
   limit: number;
   used: number;
   left: number;
-  /** When the next week's three arrive: Monday 00:00 Kyiv, as ISO. */
+  /** When the next week's free opens arrive: Monday 00:00 Kyiv, as ISO. */
   resetsAt: string;
 };
 
@@ -74,7 +85,7 @@ export async function isUnlocked(db: Db, seafarerId: string, vacancyId: string):
 /**
  * Spend one of the week's free unlocks on a vacancy. Opening one already open
  * succeeds and spends nothing. Two presses landing together could both pass
- * the count and open a fourth; that is cheaper than a lock, and the unique
+ * the count and open a second; that is cheaper than a lock, and the unique
  * key still stops the same vacancy being counted twice.
  */
 export async function unlockVacancy(
@@ -105,4 +116,53 @@ export async function mayUseVacancy(db: Db, seafarerId: string, vacancyId: strin
   if (await isUnlocked(db, seafarerId, vacancyId)) return true;
   const { data: profile } = await db.from("profiles").select("is_admin").eq("id", seafarerId).maybeSingle();
   return !!profile?.is_admin;
+}
+
+// ── Company pages ──────────────────────────────────────────────────────────
+
+export async function companyFreeState(db: Db, seafarerId: string, now = new Date()): Promise<FreeState> {
+  const { start, next } = kyivWeek(now);
+  const { count, error } = await db
+    .from("company_contact_unlocks")
+    .select("id", { count: "exact", head: true })
+    .eq("seafarer_id", seafarerId)
+    .gte("created_at", start.toISOString());
+  if (error) console.error("[free-unlocks] company count", error.message);
+  const used = error ? FREE_COMPANY_UNLOCKS_PER_WEEK : count ?? 0;
+  return {
+    limit: FREE_COMPANY_UNLOCKS_PER_WEEK,
+    used,
+    left: Math.max(0, FREE_COMPANY_UNLOCKS_PER_WEEK - used),
+    resetsAt: next.toISOString(),
+  };
+}
+
+export async function isCompanyUnlocked(db: Db, seafarerId: string, companyId: string): Promise<boolean> {
+  const { data, error } = await db
+    .from("company_contact_unlocks")
+    .select("id")
+    .eq("seafarer_id", seafarerId)
+    .eq("company_id", companyId)
+    .limit(1);
+  if (error) return false;
+  return (data?.length ?? 0) > 0;
+}
+
+/** Spend the week's free company on this company's contacts; as unlockVacancy. */
+export async function unlockCompany(
+  db: Db,
+  seafarerId: string,
+  companyId: string,
+): Promise<{ ok: boolean; state: FreeState }> {
+  if (await isCompanyUnlocked(db, seafarerId, companyId)) {
+    return { ok: true, state: await companyFreeState(db, seafarerId) };
+  }
+  const before = await companyFreeState(db, seafarerId);
+  if (before.left <= 0) return { ok: false, state: before };
+  const { error } = await db.from("company_contact_unlocks").insert({ seafarer_id: seafarerId, company_id: companyId });
+  if (error && error.code !== "23505") {
+    console.error("[free-unlocks] company insert", error.message);
+    return { ok: false, state: before };
+  }
+  return { ok: true, state: await companyFreeState(db, seafarerId) };
 }

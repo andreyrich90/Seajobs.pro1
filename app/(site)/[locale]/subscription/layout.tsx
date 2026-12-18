@@ -1,7 +1,6 @@
 import { hasLocale } from "next-intl";
 import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
-import { FREE_UNLOCKS_PER_WEEK as F } from "@/lib/subscription";
 import { OG_LOCALE, alternateOgLocales, hreflangAlternates, canonicalUrl, DEFAULT_OG_IMAGE } from "@/lib/seo";
 
 // The public plans page (page.tsx). Prices are not written here: they move
@@ -11,27 +10,27 @@ const SITE_META: Record<string, { title: string; description: string }> = {
   en: {
     title: "SeaJobs subscription — plans and prices | SeaJobs.pro",
     description:
-      `What the SeaJobs subscription opens: crewing contacts, applying to every vacancy and your CV in PDF and Word. Plans for 1, 3 and 12 months; ${F} free contact views a week without one. We never charge for a job.`,
+      `What the SeaJobs subscription opens: crewing contacts, applying to every vacancy and your CV in PDF and Word. Plans for 1, 3 and 12 months; without one, a vacancy and a company's contacts a week are free. We never charge for a job.`,
   },
   ru: {
     title: "Подписка SeaJobs — тарифы и цены | SeaJobs.pro",
     description:
-      `Что открывает подписка SeaJobs: контакты крюингов, отклики на все вакансии и CV в PDF и Word. Тарифы на 1, 3 и 12 месяцев; без подписки — ${F} бесплатных просмотра контактов в неделю. Мы никогда не берём денег за работу.`,
+      `Что открывает подписка SeaJobs: контакты крюингов, отклики на все вакансии и CV в PDF и Word. Тарифы на 1, 3 и 12 месяцев; без подписки бесплатно одна вакансия и контакты одной компании в неделю. Мы никогда не берём денег за работу.`,
   },
   ua: {
     title: "Підписка SeaJobs — тарифи та ціни | SeaJobs.pro",
     description:
-      `Що відкриває підписка SeaJobs: контакти крюїнгів, відгуки на всі вакансії та CV у PDF і Word. Тарифи на 1, 3 і 12 місяців; без підписки — ${F} безкоштовні перегляди контактів на тиждень. Ми ніколи не беремо грошей за роботу.`,
+      `Що відкриває підписка SeaJobs: контакти крюїнгів, відгуки на всі вакансії та CV у PDF і Word. Тарифи на 1, 3 і 12 місяців; без підписки безкоштовно одна вакансія й контакти однієї компанії на тиждень. Ми ніколи не беремо грошей за роботу.`,
   },
   pl: {
     title: "Subskrypcja SeaJobs — plany i ceny | SeaJobs.pro",
     description:
-      `Co daje subskrypcja SeaJobs: kontakty do crewingów, aplikowanie na każdą ofertę i CV w PDF i Word. Plany na 1, 3 i 12 miesięcy; bez niej ${F} darmowe wglądy w kontakty tygodniowo. Nigdy nie pobieramy opłat za pracę.`,
+      `Co daje subskrypcja SeaJobs: kontakty do crewingów, aplikowanie na każdą ofertę i CV w PDF i Word. Plany na 1, 3 i 12 miesięcy; bez niej za darmo jedna oferta i kontakty jednej firmy tygodniowo. Nigdy nie pobieramy opłat za pracę.`,
   },
   ro: {
     title: "Abonament SeaJobs — planuri și prețuri | SeaJobs.pro",
     description:
-      `Ce deschide abonamentul SeaJobs: contactele agențiilor, aplicarea la orice post și CV-ul în PDF și Word. Planuri pe 1, 3 și 12 luni; fără abonament, ${F} vizualizări gratuite de contacte pe săptămână. Nu luăm niciodată bani pentru un loc de muncă.`,
+      `Ce deschide abonamentul SeaJobs: contactele agențiilor, aplicarea la orice post și CV-ul în PDF și Word. Planuri pe 1, 3 și 12 luni; fără abonament, gratuit un post și contactele unei companii pe săptămână. Nu luăm niciodată bani pentru un loc de muncă.`,
   },
 };
 

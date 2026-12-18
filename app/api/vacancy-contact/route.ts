@@ -13,7 +13,8 @@ export const dynamic = "force-dynamic";
 // A vacancy's crewing e-mail and phone, for a seafarer with a subscription or
 // one who has opened this vacancy with a free unlock (lib/subscription.ts,
 // lib/freeUnlocks.ts). Before anything is on sale, for a seafarer whose
-// profile says who they are (lib/profileGate.ts).
+// profile says who they are (lib/profileGate.ts). Spending the week's free
+// vacancy needs that profile too.
 //
 //   GET  — the contacts, if this reader may have them; otherwise why not, and
 //          for a seafarer on the free tier how many opens the week has left.
@@ -79,6 +80,16 @@ async function answer(req: Request, id: string, unlock: boolean) {
       } else {
         const { data: exists } = await admin.from("vacancies").select("id").eq("id", id).maybeSingle();
         if (!exists) return NextResponse.json({ ok: false, error: "Not found" }, { status: 404, headers: NO_STORE });
+        // A free open needs a profile that names a person (14 December 2026,
+        // the owner's rule): an account that is only an e-mail address used to
+        // take the agency's contacts and leave without ever saying who it was.
+        const missing = profileGaps(sf as unknown as Record<string, string | null>);
+        if (missing.length) {
+          return NextResponse.json(
+            { ok: false, error: "PROFILE_INCOMPLETE", missing, free: await freeState(admin, caller.id) },
+            { status: 403, headers: NO_STORE },
+          );
+        }
         const r = await unlockVacancy(admin, caller.id, id);
         if (!r.ok) {
           return NextResponse.json({ ok: false, error: "FREE_LIMIT", free: r.state }, { status: 403, headers: NO_STORE });

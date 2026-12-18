@@ -144,6 +144,9 @@ const COUNTRIES: Record<string, Country> = {
 // the adjective form people actually type, the ISO code, and the Cyrillic
 // forms — a Ukrainian seafarer filling a Russian-language form writes
 // "Украина", the same man on the Ukrainian form writes "Україна".
+/** Every country this file knows, for suggestion lists (e.g. the cabinet's profile form). */
+export const COUNTRY_LIST: Country[] = Object.values(COUNTRIES);
+
 const ALIASES: Record<string, string[]> = {
   UA: ["ukraine", "ukrainian", "ukrainia", "ukr", "ua", "україна", "украина", "українець", "українка", "украинец", "украинка", "ukraina", "ukrainskaya", "ukrainian citizen", "ukranian", "ukrain", "ucraina", "ucrainean"],
   PL: ["poland", "polish", "pol", "pl", "polska", "polak", "польша", "польща", "поляк", "polonia", "polsk"],
