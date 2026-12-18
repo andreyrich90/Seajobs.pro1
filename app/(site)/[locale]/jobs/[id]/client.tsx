@@ -30,6 +30,7 @@ import { articleSlug } from "@/lib/articleSlug";
 import { PROFILE_FIELDS, PROFILE_SELECT, profileGaps, type ProfileField } from "@/lib/profileGate";
 
 import { money } from "@/lib/format";
+import { freeOpenHeaders } from "@/lib/deviceId";
 import { CREW_UI, crewPreferenceText } from "@/lib/crewPreference";
 
 export type VacancyDetail = {
@@ -175,7 +176,7 @@ const CTX: Record<string, Record<string, string>> = {
     contactsTitle: "Crewing agency contacts",
     emailLabel: "E-mail",
     phoneLabel: "Phone",
-    lockAnon: "Sign in to apply. Each week one vacancy is free — the agency's e-mail and phone, and applying — and so are one crewing company's contacts; a subscription removes the limit. A free vacancy and sending your CV through the portal need a profile with a first name, last name, phone and rank.",
+    lockAnon: "Sign in to apply. Each week one vacancy is free — the agency's e-mail and phone, and applying; a subscription removes the limit. A free vacancy and sending your CV through the portal need a profile with a first name, last name, phone and rank.",
     limitNoSub: "Today's portal sending limit is used up — your application can go out tomorrow. Or subscribe and write to the agency from your own mailbox now.",
     sendFailedNoSub: "The portal could not deliver your CV today. Your application is saved; with a subscription you can send it from your own mailbox right away.",
     lockIncomplete: "The apply button opens as soon as your profile says who you are:",
@@ -245,7 +246,7 @@ const CTX: Record<string, Record<string, string>> = {
     contactsTitle: "Контакты крюинга",
     emailLabel: "E-mail",
     phoneLabel: "Телефон",
-    lockAnon: "Войдите, чтобы откликнуться. Каждую неделю бесплатно одна вакансия — e-mail и телефон крюинга и отклик — и контакты одной крюинговой компании; подписка снимает лимит. Для бесплатной вакансии и отправки CV через портал в профиле нужны имя, фамилия, телефон и должность.",
+    lockAnon: "Войдите, чтобы откликнуться. Каждую неделю бесплатно одна вакансия — e-mail и телефон крюинга и отклик; подписка снимает лимит. Для бесплатной вакансии и отправки CV через портал в профиле нужны имя, фамилия, телефон и должность.",
     limitNoSub: "Дневной лимит отправки через портал исчерпан — отклик можно будет отправить завтра. Или оформите подписку и напишите крюингу со своей почты прямо сейчас.",
     sendFailedNoSub: "Портал не смог сегодня доставить ваше CV. Отклик сохранён; с подпиской его можно сразу отправить со своей почты.",
     lockIncomplete: "Кнопка отклика откроется, как только в профиле будет видно, кто вы:",
@@ -315,7 +316,7 @@ const CTX: Record<string, Record<string, string>> = {
     contactsTitle: "Контакти крюїнгу",
     emailLabel: "E-mail",
     phoneLabel: "Телефон",
-    lockAnon: "Увійдіть, щоб відгукнутися. Щотижня безкоштовно одна вакансія — e-mail і телефон крюїнгу та відгук — і контакти однієї крюїнгової компанії; підписка знімає ліміт. Для безкоштовної вакансії та надсилання CV через портал у профілі потрібні ім'я, прізвище, телефон і посада.",
+    lockAnon: "Увійдіть, щоб відгукнутися. Щотижня безкоштовно одна вакансія — e-mail і телефон крюїнгу та відгук; підписка знімає ліміт. Для безкоштовної вакансії та надсилання CV через портал у профілі потрібні ім'я, прізвище, телефон і посада.",
     limitNoSub: "Денний ліміт надсилання через портал вичерпано — відгук можна буде надіслати завтра. Або оформіть підписку й напишіть крюїнгу зі своєї пошти просто зараз.",
     sendFailedNoSub: "Портал не зміг сьогодні доставити ваше CV. Відгук збережено; з підпискою його можна одразу надіслати зі своєї пошти.",
     lockIncomplete: "Кнопка відгуку відкриється, щойно в профілі буде видно, хто ви:",
@@ -385,7 +386,7 @@ const CTX: Record<string, Record<string, string>> = {
     contactsTitle: "Kontakt do agencji",
     emailLabel: "E-mail",
     phoneLabel: "Telefon",
-    lockAnon: "Zaloguj się, aby aplikować. Co tydzień za darmo jedna oferta — e-mail i telefon agencji oraz aplikowanie — i kontakty jednej agencji crewingowej; subskrypcja znosi limit. Darmowa oferta i wysłanie CV przez portal wymagają profilu z imieniem, nazwiskiem, telefonem i stanowiskiem.",
+    lockAnon: "Zaloguj się, aby aplikować. Co tydzień za darmo jedna oferta — e-mail i telefon agencji oraz aplikowanie; subskrypcja znosi limit. Darmowa oferta i wysłanie CV przez portal wymagają profilu z imieniem, nazwiskiem, telefonem i stanowiskiem.",
     limitNoSub: "Dzienny limit wysyłki przez portal się wyczerpał — zgłoszenie wyślesz jutro. Albo wykup subskrypcję i napisz do agencji ze swojej poczty od razu.",
     sendFailedNoSub: "Portal nie zdołał dziś dostarczyć Twojego CV. Zgłoszenie jest zapisane; z subskrypcją wyślesz je od razu ze swojej poczty.",
     lockIncomplete: "Przycisk aplikowania pojawi się, gdy profil pokaże, kim jesteś:",
@@ -455,7 +456,7 @@ const CTX: Record<string, Record<string, string>> = {
     contactsTitle: "Contactele agenției",
     emailLabel: "E-mail",
     phoneLabel: "Telefon",
-    lockAnon: "Autentifică-te pentru a aplica. În fiecare săptămână sunt gratuite un post — e-mailul și telefonul agenției și aplicarea — și contactele unei agenții de crewing; abonamentul ridică limita. Postul gratuit și trimiterea CV-ului prin portal cer un profil cu prenume, nume, telefon și funcție.",
+    lockAnon: "Autentifică-te pentru a aplica. În fiecare săptămână este gratuit un post — e-mailul și telefonul agenției și aplicarea; abonamentul ridică limita. Postul gratuit și trimiterea CV-ului prin portal cer un profil cu prenume, nume, telefon și funcție.",
     limitNoSub: "Limita zilnică de trimitere prin portal s-a epuizat — aplicația poate pleca mâine. Sau abonează-te și scrie agenției de pe e-mailul tău chiar acum.",
     sendFailedNoSub: "Portalul nu a putut livra azi CV-ul tău. Aplicația este salvată; cu abonament o poți trimite imediat de pe e-mailul tău.",
     lockIncomplete: "Butonul de aplicare apare imediat ce profilul arată cine ești:",
@@ -761,6 +762,9 @@ export default function VacancyDetailClient({
   // subscription: how many vacancies are left to open, and when more arrive.
   const [free, setFree] = useState<FreeState | null>(null);
   const [unlocking, setUnlocking] = useState(false);
+  // The free open was refused: another account used one this week from this
+  // device or network (lib/freeUnlocks.ts).
+  const freeShared = contactsError === "FREE_SHARED";
   const [views, setViews] = useState(vacancy.views_count ?? 0);
   // One-shot CV import inside the apply modal: parse a PDF/DOCX with
   // /api/cv-parse and write straight into the profile (same as the cabinet).
@@ -836,7 +840,7 @@ export default function VacancyDetailClient({
         unlock
           ? {
               method: "POST",
-              headers: { "Content-Type": "application/json", Authorization: `Bearer ${session.access_token}` },
+              headers: freeOpenHeaders(session.access_token),
               body: JSON.stringify({ id: vacancy.id }),
             }
           : { headers: { Authorization: `Bearer ${session.access_token}` }, cache: "no-store" },
@@ -846,7 +850,7 @@ export default function VacancyDetailClient({
       setFree(j.free ?? null);
       setAccess(
         j.ok ? "open"
-          : j.error === "SUBSCRIPTION_REQUIRED" || j.error === "FREE_LIMIT" || (SUB_SELLING && j.error === "PROFILE_INCOMPLETE") ? "locked"
+          : j.error === "SUBSCRIPTION_REQUIRED" || j.error === "FREE_LIMIT" || j.error === "FREE_SHARED" || (SUB_SELLING && j.error === "PROFILE_INCOMPLETE") ? "locked"
           : "unknown",
       );
       if (j.ok) {
@@ -1323,12 +1327,12 @@ export default function VacancyDetailClient({
                     <Lock size={15} className="shrink-0 text-brassInk" /> {fill(sub.freeTitle)}
                   </p>
                   <p className="mt-2 text-sm leading-relaxed text-mist">
-                    {free && free.left > 0 ? (profileReady ? fill(sub.freeBody) : sub.freeNeedProfile) : fill(sub.freeUsed)}
+                    {contactsError === "FREE_SHARED" ? sub.freeShared : free && free.left > 0 ? (profileReady ? fill(sub.freeBody) : sub.freeNeedProfile) : fill(sub.freeUsed)}
                   </p>
                   <div className="mt-4 flex flex-wrap gap-3">
                     {/* The free open needs a profile that names a person; the
                         server refuses it otherwise (api/vacancy-contact). */}
-                    {free && free.left > 0 && !profileReady && (
+                    {free && free.left > 0 && !freeShared && !profileReady && (
                       <Link
                         href={editHref}
                         className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-br from-brass to-brass2 px-5 py-2.5 text-sm font-bold text-[#061523] transition hover:-translate-y-0.5"
@@ -1336,7 +1340,7 @@ export default function VacancyDetailClient({
                         {sub.freeProfileBtn} <ArrowRight size={15} />
                       </Link>
                     )}
-                    {free && free.left > 0 && profileReady && (
+                    {free && free.left > 0 && !freeShared && profileReady && (
                       <button
                         type="button"
                         onClick={() => void openFree()}
@@ -1349,7 +1353,7 @@ export default function VacancyDetailClient({
                     <Link
                       href={`/seafarer/subscription?back=${encodeURIComponent(vacancyPath)}`}
                       className={
-                        free && free.left > 0
+                        free && free.left > 0 && !freeShared
                           ? "inline-flex items-center gap-2 rounded-xl border border-brass/40 px-5 py-2.5 text-sm font-bold text-brassInk transition hover:bg-brass/10"
                           : "inline-flex items-center gap-2 rounded-xl bg-gradient-to-br from-brass to-brass2 px-5 py-2.5 text-sm font-bold text-[#061523] transition hover:-translate-y-0.5"
                       }

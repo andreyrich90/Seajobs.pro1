@@ -10,6 +10,7 @@ import { parseSubSource } from "@/lib/subscriptionSource";
 import { countryOf, normalizeNationality } from "@/lib/nationality";
 import { Link } from "@/i18n/navigation";
 import MonoStatement from "./MonoStatement";
+import FreeAbuse from "./FreeAbuse";
 
 // Seafarer subscriptions, and the one lever a person has over them.
 //
@@ -232,6 +233,9 @@ export default function AdminSubscriptionsPage() {
 
       {/* monobank's acquiring statement: what the bank credits after its fee. */}
       <MonoStatement />
+
+      {/* Several accounts taking the free vacancy from one device or network. */}
+      <FreeAbuse />
 
       {/* The old-price week for those who left a Buy Me a Coffee checkout unpaid. */}
       <div className="mb-5 flex flex-wrap items-center gap-3 rounded-2xl border border-brass/30 bg-brass/5 p-4">

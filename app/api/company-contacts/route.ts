@@ -4,6 +4,7 @@ import { SUB_SELLING } from "@/lib/subscription";
 import { hasToolAccess } from "@/lib/subscriptionAccess";
 import { companyFreeState, isCompanyUnlocked, unlockCompany, type FreeState } from "@/lib/freeUnlocks";
 import { PROFILE_SELECT, profileGaps } from "@/lib/profileGate";
+import { freeGuard } from "@/lib/freeGuard";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -90,8 +91,8 @@ async function answer(req: Request, id: string, unlock: boolean) {
           if (missing.length) {
             return refuse("PROFILE_INCOMPLETE", 403, { missing, free: await companyFreeState(admin, user.id) });
           }
-          const r = await unlockCompany(admin, user.id, id);
-          if (!r.ok) return refuse("FREE_LIMIT", 403, { free: r.state });
+          const r = await unlockCompany(admin, user.id, id, freeGuard(req));
+          if (!r.ok) return refuse(r.shared ? "FREE_SHARED" : "FREE_LIMIT", 403, { free: r.state, reason: r.shared ?? null });
           free = r.state;
         }
       }

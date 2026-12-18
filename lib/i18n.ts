@@ -2526,27 +2526,27 @@ Object.assign(T.pl, CAB7_PL);
 // for placement. `{price}` is filled by the page from the cheapest plan.
 const TIP_EN: Record<string, string> = {
   subpromo_title: "Subscription from {price} a month",
-  subpromo_body: "Searching vacancies, your profile and building your CV are free, and so are one vacancy a week, with its contacts and applying, and one crewing company's contacts a week. The subscription removes the limit: every vacancy, writing from your own mailbox, and your CV as PDF, image and Word. We never take money for a job, a contract or a place on board.",
+  subpromo_body: "Searching vacancies, your profile and building your CV are free, and so are one vacancy a week, with its contacts and applying. The subscription removes the limit: every vacancy, writing from your own mailbox, and your CV as PDF, image and Word. We never take money for a job, a contract or a place on board.",
   subpromo_cta: "See the plans",
 };
 const TIP_RU: Record<string, string> = {
   subpromo_title: "Подписка от {price} в месяц",
-  subpromo_body: "Поиск вакансий, профиль и сборка CV — бесплатно, как и одна вакансия в неделю — с контактами и откликом — и контакты одной крюинговой компании в неделю. Подписка снимает лимит: все вакансии, письмо со своей почты и ваше CV в PDF, картинкой и Word. Денег за работу, контракт или место на судне мы не берём никогда.",
+  subpromo_body: "Поиск вакансий, профиль и сборка CV — бесплатно, как и одна вакансия в неделю — с контактами и откликом. Подписка снимает лимит: все вакансии, письмо со своей почты и ваше CV в PDF, картинкой и Word. Денег за работу, контракт или место на судне мы не берём никогда.",
   subpromo_cta: "Смотреть тарифы",
 };
 const TIP_UA: Record<string, string> = {
   subpromo_title: "Підписка від {price} на місяць",
-  subpromo_body: "Пошук вакансій, профіль і збірка CV — безкоштовно, як і одна вакансія на тиждень — з контактами й відгуком — і контакти однієї крюїнгової компанії на тиждень. Підписка знімає ліміт: усі вакансії, лист зі своєї пошти та ваше CV у PDF, зображенням і Word. Грошей за роботу, контракт чи місце на судні ми не беремо ніколи.",
+  subpromo_body: "Пошук вакансій, профіль і збірка CV — безкоштовно, як і одна вакансія на тиждень — з контактами й відгуком. Підписка знімає ліміт: усі вакансії, лист зі своєї пошти та ваше CV у PDF, зображенням і Word. Грошей за роботу, контракт чи місце на судні ми не беремо ніколи.",
   subpromo_cta: "Переглянути тарифи",
 };
 const TIP_PL: Record<string, string> = {
   subpromo_title: "Subskrypcja od {price} miesięcznie",
-  subpromo_body: "Szukanie ofert, profil i tworzenie CV są darmowe, podobnie jak jedna oferta tygodniowo — z kontaktami i aplikowaniem — i kontakty jednej agencji crewingowej tygodniowo. Subskrypcja znosi limit: wszystkie oferty, list z własnej skrzynki oraz Twoje CV jako PDF, obraz i Word. Nigdy nie bierzemy pieniędzy za pracę, kontrakt ani miejsce na statku.",
+  subpromo_body: "Szukanie ofert, profil i tworzenie CV są darmowe, podobnie jak jedna oferta tygodniowo — z kontaktami i aplikowaniem. Subskrypcja znosi limit: wszystkie oferty, list z własnej skrzynki oraz Twoje CV jako PDF, obraz i Word. Nigdy nie bierzemy pieniędzy za pracę, kontrakt ani miejsce na statku.",
   subpromo_cta: "Zobacz plany",
 };
 const TIP_RO: Record<string, string> = {
   subpromo_title: "Abonament de la {price} pe lună",
-  subpromo_body: "Căutarea posturilor, profilul și crearea CV-ului sunt gratuite, la fel și un post pe săptămână — cu contacte și aplicare — și contactele unei agenții de crewing pe săptămână. Abonamentul ridică limita: toate posturile, scrisoarea din propriul e-mail și CV-ul tău ca PDF, imagine și Word. Nu luăm niciodată bani pentru un post, un contract sau un loc la bord.",
+  subpromo_body: "Căutarea posturilor, profilul și crearea CV-ului sunt gratuite, la fel și un post pe săptămână — cu contacte și aplicare. Abonamentul ridică limita: toate posturile, scrisoarea din propriul e-mail și CV-ul tău ca PDF, imagine și Word. Nu luăm niciodată bani pentru un post, un contract sau un loc la bord.",
   subpromo_cta: "Vezi planurile",
 };
 Object.assign(T.en, TIP_EN);

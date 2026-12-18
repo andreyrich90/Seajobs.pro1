@@ -6,6 +6,7 @@ import { contactsInText } from "@/lib/vacancyContacts";
 import { hasToolAccess } from "@/lib/subscriptionAccess";
 import { freeState, isUnlocked, unlockVacancy, type FreeState } from "@/lib/freeUnlocks";
 import { SUB_SELLING } from "@/lib/subscription";
+import { freeGuard } from "@/lib/freeGuard";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -90,9 +91,14 @@ async function answer(req: Request, id: string, unlock: boolean) {
             { status: 403, headers: NO_STORE },
           );
         }
-        const r = await unlockVacancy(admin, caller.id, id);
+        const r = await unlockVacancy(admin, caller.id, id, freeGuard(req));
         if (!r.ok) {
-          return NextResponse.json({ ok: false, error: "FREE_LIMIT", free: r.state }, { status: 403, headers: NO_STORE });
+          // FREE_SHARED: another account already used a free open this week
+          // from this device or network (lib/freeUnlocks.ts).
+          return NextResponse.json(
+            { ok: false, error: r.shared ? "FREE_SHARED" : "FREE_LIMIT", reason: r.shared ?? null, free: r.state },
+            { status: 403, headers: NO_STORE },
+          );
         }
         free = r.state;
       }

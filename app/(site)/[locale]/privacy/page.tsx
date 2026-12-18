@@ -55,7 +55,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "9. Cookies and analytics",
-        body: "We use cookies and browser storage needed for sign-in and your settings (language, theme), and Google Analytics to count visits and see which pages are used. Google Analytics sets its own cookies and receives your IP address and device data. You can block cookies in your browser settings; signing in will not work without them.",
+        body: "We use cookies and browser storage needed for sign-in and your settings (language, theme), and Google Analytics to count visits and see which pages are used. Google Analytics sets its own cookies and receives your IP address and device data. You can block cookies in your browser settings; signing in will not work without them. To keep the weekly free vacancy view to one per person, your browser also keeps a random device id, and each free view stores it with a one-way hash of your network address (never the address itself).",
       },
       {
         title: "10. Security",
@@ -114,7 +114,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "9. Cookies и аналитика",
-        body: "Мы используем cookies и хранилище браузера, нужные для входа и ваших настроек (язык, тема), и Google Analytics, чтобы считать посещения и видеть, какие страницы используются. Google Analytics ставит свои cookies и получает ваш IP-адрес и данные устройства. Cookies можно заблокировать в настройках браузера; без них вход работать не будет.",
+        body: "Мы используем cookies и хранилище браузера, нужные для входа и ваших настроек (язык, тема), и Google Analytics, чтобы считать посещения и видеть, какие страницы используются. Google Analytics ставит свои cookies и получает ваш IP-адрес и данные устройства. Cookies можно заблокировать в настройках браузера; без них вход работать не будет. Чтобы бесплатный просмотр вакансии в неделю был один на человека, браузер хранит случайный идентификатор устройства, а при каждом бесплатном просмотре мы сохраняем его вместе с необратимым хешем вашего сетевого адреса (не сам адрес).",
       },
       {
         title: "10. Безопасность",
@@ -173,7 +173,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "9. Cookies та аналітика",
-        body: "Ми використовуємо cookies і сховище браузера, потрібні для входу та ваших налаштувань (мова, тема), і Google Analytics, щоб рахувати відвідування та бачити, які сторінки використовуються. Google Analytics встановлює власні cookies і отримує вашу IP-адресу та дані пристрою. Cookies можна заблокувати в налаштуваннях браузера; без них вхід не працюватиме.",
+        body: "Ми використовуємо cookies і сховище браузера, потрібні для входу та ваших налаштувань (мова, тема), і Google Analytics, щоб рахувати відвідування та бачити, які сторінки використовуються. Google Analytics встановлює власні cookies і отримує вашу IP-адресу та дані пристрою. Cookies можна заблокувати в налаштуваннях браузера; без них вхід не працюватиме. Щоб безкоштовний перегляд вакансії на тиждень був один на людину, браузер зберігає випадковий ідентифікатор пристрою, а під час кожного безкоштовного перегляду ми зберігаємо його разом із незворотним хешем вашої мережевої адреси (не саму адресу).",
       },
       {
         title: "10. Безпека",
@@ -232,7 +232,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "9. Cookies i analityka",
-        body: "Używamy cookies i pamięci przeglądarki potrzebnych do logowania i Twoich ustawień (język, motyw) oraz Google Analytics, aby liczyć odwiedziny i widzieć, które strony są używane. Google Analytics zapisuje własne cookies i otrzymuje Twój adres IP oraz dane urządzenia. Cookies możesz zablokować w ustawieniach przeglądarki; bez nich logowanie nie będzie działać.",
+        body: "Używamy cookies i pamięci przeglądarki potrzebnych do logowania i Twoich ustawień (język, motyw) oraz Google Analytics, aby liczyć odwiedziny i widzieć, które strony są używane. Google Analytics zapisuje własne cookies i otrzymuje Twój adres IP oraz dane urządzenia. Cookies możesz zablokować w ustawieniach przeglądarki; bez nich logowanie nie będzie działać. Aby darmowy podgląd oferty w tygodniu przysługiwał jednej osobie, przeglądarka przechowuje losowy identyfikator urządzenia, a przy każdym darmowym podglądzie zapisujemy go wraz z nieodwracalnym hashem Twojego adresu sieciowego (nie samym adresem).",
       },
       {
         title: "10. Bezpieczeństwo",
@@ -291,7 +291,7 @@ const TRANSLATIONS: Record<Lang, Policy> = {
       },
       {
         title: "9. Cookie-uri și analiză",
-        body: "Folosim cookie-uri și stocarea browserului necesare pentru autentificare și setările tale (limbă, temă), precum și Google Analytics pentru a număra vizitele și a vedea ce pagini sunt folosite. Google Analytics setează propriile cookie-uri și primește adresa ta IP și datele dispozitivului. Poți bloca cookie-urile din setările browserului; fără ele autentificarea nu va funcționa.",
+        body: "Folosim cookie-uri și stocarea browserului necesare pentru autentificare și setările tale (limbă, temă), precum și Google Analytics pentru a număra vizitele și a vedea ce pagini sunt folosite. Google Analytics setează propriile cookie-uri și primește adresa ta IP și datele dispozitivului. Poți bloca cookie-urile din setările browserului; fără ele autentificarea nu va funcționa. Pentru ca vizualizarea gratuită a unui post pe săptămână să fie una de persoană, browserul păstrează un identificator aleatoriu al dispozitivului, iar la fiecare vizualizare gratuită îl salvăm împreună cu un hash ireversibil al adresei tale de rețea (nu adresa însăși).",
       },
       {
         title: "10. Securitate",

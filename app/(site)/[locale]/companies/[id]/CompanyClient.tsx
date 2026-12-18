@@ -19,6 +19,7 @@ import { subLock } from "@/lib/subscription";
 import type { FreeState } from "@/lib/freeUnlocks";
 
 import { money } from "@/lib/format";
+import { freeOpenHeaders } from "@/lib/deviceId";
 
 type CompanyDetail = {
   id: string;
@@ -80,7 +81,7 @@ export default function CompanyClient() {
       const r = unlock
         ? await fetch("/api/company-contacts", {
             method: "POST",
-            headers: { ...auth, "Content-Type": "application/json" },
+            headers: session ? freeOpenHeaders(session.access_token) : { "Content-Type": "application/json" },
             body: JSON.stringify({ id }),
           })
         : await fetch(`/api/company-contacts?id=${id}`, { headers: auth, cache: "no-store" });
@@ -231,14 +232,16 @@ export default function CompanyClient() {
                     >
                       {sub.cta}
                     </a>
-                  ) : contacts.error === "SUBSCRIPTION_REQUIRED" || contacts.error === "FREE_LIMIT" || contacts.error === "PROFILE_INCOMPLETE" ? (
+                  ) : contacts.error === "SUBSCRIPTION_REQUIRED" || contacts.error === "FREE_LIMIT" || contacts.error === "FREE_SHARED" || contacts.error === "PROFILE_INCOMPLETE" ? (
                     <>
                       {/* The free tier: one company's contacts a week. */}
                       {contacts.free && (
                         <div className="mt-3 border-t border-brass/20 pt-3">
                           <p className="text-xs font-semibold text-foam">{sub.compTitle}</p>
                           <p className="mt-1 text-xs leading-relaxed text-mist">
-                            {contacts.error === "PROFILE_INCOMPLETE"
+                            {contacts.error === "FREE_SHARED"
+                              ? sub.freeShared
+                              : contacts.error === "PROFILE_INCOMPLETE"
                               ? sub.freeNeedProfile
                               : contacts.free.left > 0
                                 ? sub.compBody
@@ -259,7 +262,7 @@ export default function CompanyClient() {
                           >
                             {sub.freeProfileBtn}
                           </Link>
-                        ) : contacts.free && contacts.free.left > 0 ? (
+                        ) : contacts.free && contacts.free.left > 0 && contacts.error !== "FREE_SHARED" ? (
                           <button
                             type="button"
                             onClick={() => void openFree()}
@@ -272,7 +275,7 @@ export default function CompanyClient() {
                         <Link
                           href={`/seafarer/subscription?back=${encodeURIComponent(`/companies/${id}`)}`}
                           className={
-                            contacts.free && (contacts.free.left > 0 || contacts.error === "PROFILE_INCOMPLETE")
+                            contacts.free && contacts.error !== "FREE_SHARED" && (contacts.free.left > 0 || contacts.error === "PROFILE_INCOMPLETE")
                               ? "inline-flex items-center gap-2 rounded-xl border border-brass/40 px-4 py-2 text-xs font-bold text-brassInk transition hover:bg-brass/10"
                               : "inline-flex items-center gap-2 rounded-xl bg-gradient-to-br from-brass to-brass2 px-4 py-2 text-xs font-bold text-[#061523] transition hover:-translate-y-0.5"
                           }

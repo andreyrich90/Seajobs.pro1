@@ -2,6 +2,7 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { FREE_COMPANY_UNLOCKS_PER_WEEK, FREE_UNLOCKS_PER_WEEK } from "@/lib/subscription";
 import { hasToolAccess } from "@/lib/subscriptionAccess";
 import { kyivToInstant, kyivWall } from "@/lib/publishQueue";
+import type { FreeGuard } from "@/lib/freeGuard";
 
 // The free tier under the seafarer subscription: one vacancy and one company
 // page a week (three vacancies until 14 December 2026).
@@ -23,6 +24,15 @@ import { kyivToInstant, kyivWall } from "@/lib/publishQueue";
 // (20261214020000_company_contact_unlocks.sql): pressing "open contacts" on a
 // crewing company's page spends the week's free company and shows its phones,
 // e-mails and contact people for good.
+//
+// One person, one free open — not one per e-mail address (18 December 2026).
+// Every free open stores a salted hash of the network address and the
+// browser's random device id (lib/freeGuard.ts, lib/deviceId.ts). A free open
+// is refused (`shared`) when another account already used a free open of
+// either kind this week from the same device, or from the same network — the
+// network rule allows FREE_ACCOUNTS_PER_NETWORK accounts, so two seafarers on
+// one ship's Wi-Fi are told to subscribe rather than silently counted as one.
+// Refusals land in `free_unlock_refusals` for /admin/subscriptions.
 //
 // Both kinds of free open need a profile that names a person — first name,
 // last name, phone and rank (lib/profileGate.ts). The routes check it before
@@ -71,6 +81,52 @@ export async function freeState(db: Db, seafarerId: string, now = new Date()): P
   };
 }
 
+/** Accounts that may use free opens from one network in one week. */
+export const FREE_ACCOUNTS_PER_NETWORK = 1;
+
+export type SharedUse = { reason: "device" | "network"; other: string };
+
+/**
+ * Has another account used a free open this week from this device or this
+ * network? Reads both tables, so the company half cannot be used to dodge the
+ * vacancy one. A read that fails lets the open through — the profile and the
+ * weekly count still hold.
+ */
+export async function sharedFreeUse(db: Db, seafarerId: string, guard: FreeGuard, now = new Date()): Promise<SharedUse | null> {
+  if (!guard.ipHash && !guard.deviceId) return null;
+  const since = kyivWeek(now).start.toISOString();
+  const or = [guard.deviceId && `device_id.eq.${guard.deviceId}`, guard.ipHash && `ip_hash.eq.${guard.ipHash}`].filter(Boolean).join(",");
+  const rows: { seafarer_id: string; device_id: string | null; ip_hash: string | null }[] = [];
+  for (const table of ["contact_unlocks", "company_contact_unlocks"]) {
+    const { data, error } = await db
+      .from(table)
+      .select("seafarer_id, device_id, ip_hash")
+      .neq("seafarer_id", seafarerId)
+      .gte("created_at", since)
+      .or(or)
+      .limit(50);
+    if (error) { console.error("[free-unlocks] shared", table, error.message); continue; }
+    rows.push(...(data ?? []));
+  }
+  const byDevice = guard.deviceId ? rows.find((r) => r.device_id === guard.deviceId) : undefined;
+  if (byDevice) return { reason: "device", other: byDevice.seafarer_id };
+  if (guard.ipHash) {
+    const others = [...new Set(rows.filter((r) => r.ip_hash === guard.ipHash).map((r) => r.seafarer_id))];
+    if (others.length >= FREE_ACCOUNTS_PER_NETWORK) return { reason: "network", other: others[0] };
+  }
+  return null;
+}
+
+async function logRefusal(db: Db, seafarerId: string, kind: "vacancy" | "company", targetId: string, guard: FreeGuard, shared: SharedUse) {
+  const { error } = await db.from("free_unlock_refusals").insert({
+    seafarer_id: seafarerId, other_seafarer_id: shared.other, kind, target_id: targetId,
+    reason: shared.reason, ip_hash: guard.ipHash, device_id: guard.deviceId,
+  });
+  if (error) console.error("[free-unlocks] refusal log", error.message);
+}
+
+export type UnlockResult = { ok: boolean; state: FreeState; shared?: SharedUse["reason"] };
+
 export async function isUnlocked(db: Db, seafarerId: string, vacancyId: string): Promise<boolean> {
   const { data, error } = await db
     .from("contact_unlocks")
@@ -92,11 +148,19 @@ export async function unlockVacancy(
   db: Db,
   seafarerId: string,
   vacancyId: string,
-): Promise<{ ok: boolean; state: FreeState }> {
+  guard: FreeGuard,
+): Promise<UnlockResult> {
   if (await isUnlocked(db, seafarerId, vacancyId)) return { ok: true, state: await freeState(db, seafarerId) };
   const before = await freeState(db, seafarerId);
   if (before.left <= 0) return { ok: false, state: before };
-  const { error } = await db.from("contact_unlocks").insert({ seafarer_id: seafarerId, vacancy_id: vacancyId });
+  const shared = await sharedFreeUse(db, seafarerId, guard);
+  if (shared) {
+    await logRefusal(db, seafarerId, "vacancy", vacancyId, guard, shared);
+    return { ok: false, state: before, shared: shared.reason };
+  }
+  const { error } = await db.from("contact_unlocks").insert({
+    seafarer_id: seafarerId, vacancy_id: vacancyId, ip_hash: guard.ipHash, device_id: guard.deviceId,
+  });
   if (error && error.code !== "23505") {
     console.error("[free-unlocks] insert", error.message);
     return { ok: false, state: before };
@@ -153,13 +217,21 @@ export async function unlockCompany(
   db: Db,
   seafarerId: string,
   companyId: string,
-): Promise<{ ok: boolean; state: FreeState }> {
+  guard: FreeGuard,
+): Promise<UnlockResult> {
   if (await isCompanyUnlocked(db, seafarerId, companyId)) {
     return { ok: true, state: await companyFreeState(db, seafarerId) };
   }
   const before = await companyFreeState(db, seafarerId);
   if (before.left <= 0) return { ok: false, state: before };
-  const { error } = await db.from("company_contact_unlocks").insert({ seafarer_id: seafarerId, company_id: companyId });
+  const shared = await sharedFreeUse(db, seafarerId, guard);
+  if (shared) {
+    await logRefusal(db, seafarerId, "company", companyId, guard, shared);
+    return { ok: false, state: before, shared: shared.reason };
+  }
+  const { error } = await db.from("company_contact_unlocks").insert({
+    seafarer_id: seafarerId, company_id: companyId, ip_hash: guard.ipHash, device_id: guard.deviceId,
+  });
   if (error && error.code !== "23505") {
     console.error("[free-unlocks] company insert", error.message);
     return { ok: false, state: before };

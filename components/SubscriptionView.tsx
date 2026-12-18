@@ -232,8 +232,7 @@ export default function SubscriptionView({ guest = false }: { guest?: boolean })
         {SUB_SELLING && status && !status.active && !waiting && status.free && (
           <p className="mt-2 text-xs text-mist">
             {subLock(lang)
-              .weekStatus.replace("{vac}", String(status.free.left)).replace("{vacLimit}", String(status.free.limit))
-              .replace("{comp}", String(status.companyFree?.left ?? 0)).replace("{compLimit}", String(status.companyFree?.limit ?? 1))}
+              .weekStatus.replace("{vac}", String(status.free.left)).replace("{vacLimit}", String(status.free.limit))}
           </p>
         )}
         {stale && <p className="mt-2 text-xs text-mist">{c.trouble}</p>}
