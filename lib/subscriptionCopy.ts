@@ -4,7 +4,7 @@
 // vacancy, company and CV pages for their lock lines, and this map — about 10 KB
 // — would otherwise ride along on every vacancy anybody opens.
 
-import { FREE_UNLOCKS_PER_WEEK, type AnyPlanId } from "@/lib/subscription";
+import type { AnyPlanId } from "@/lib/subscription";
 
 export type SubCopy = {
   title: string;
@@ -49,7 +49,7 @@ export type SubCopy = {
 export const SUB_COPY: Record<string, SubCopy> = {
   en: {
     title: "SeaJobs subscription",
-    lede: "Without a subscription you can open contacts {free} times a week, with applying. A subscription removes the limit:",
+    lede: "Without a subscription, one vacancy a week is free — its contacts and applying. A subscription removes the limit:",
     perks: [
       "Applying through the portal — you send your CV to the agency yourself, in one click",
       "Crewing agencies' e-mails and phones on every vacancy",
@@ -59,7 +59,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
       "Marlins and CES practice tests: full 30-question tests, the right answers and explanations",
       "The maritime English course: lessons with audio, listening and tests (the first lesson is free)",
     ],
-    free: "Free without a subscription: vacancies, your profile, building and editing your CV, 10-question practice tests, the first lesson of the maritime English course, and {free} contact views a week, with applying.",
+    free: "Free without a subscription: vacancies, your profile, building and editing your CV, 10-question practice tests, the first lesson of the maritime English course, one vacancy a week with its contacts and applying.",
     plan: { "1m": "1 month", "3m": "3 months", "6m": "6 months", "12m": "12 months" },
     currency: "Currency",
     uahHint: "for Ukrainian cards",
@@ -89,7 +89,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
   },
   ru: {
     title: "Подписка SeaJobs",
-    lede: "Без подписки можно открыть контакты {free} раза в неделю — с откликом. Подписка снимает лимит:",
+    lede: "Без подписки бесплатно одна вакансия в неделю — контакты и отклик. Подписка снимает лимит:",
     perks: [
       "Отклик через портал — вы сами отправляете своё CV в крюинг в один клик",
       "E-mail и телефоны крюингов в каждой вакансии",
@@ -99,7 +99,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
       "Подготовка к тестам Marlins и CES: полные тесты на 30 вопросов, правильные ответы и объяснения",
       "Курс морского английского: уроки со звуком, аудирование и тесты (первый урок бесплатно)",
     ],
-    free: "Бесплатно и без подписки: вакансии, профиль, сборка и редактирование CV, тренировочные тесты на 10 вопросов, первый урок курса морского английского и {free} просмотра контактов в неделю с откликом.",
+    free: "Бесплатно и без подписки: вакансии, профиль, сборка и редактирование CV, тренировочные тесты на 10 вопросов, первый урок курса морского английского, одна вакансия в неделю с контактами и откликом.",
     plan: { "1m": "1 месяц", "3m": "3 месяца", "6m": "6 месяцев", "12m": "12 месяцев" },
     currency: "Валюта",
     uahHint: "для украинских карт",
@@ -129,7 +129,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
   },
   ua: {
     title: "Підписка SeaJobs",
-    lede: "Без підписки можна відкрити контакти {free} рази на тиждень — з відгуком. Підписка знімає ліміт:",
+    lede: "Без підписки безкоштовно одна вакансія на тиждень — контакти й відгук. Підписка знімає ліміт:",
     perks: [
       "Відгук через портал — ви самі надсилаєте своє CV у крюїнг в один клік",
       "E-mail і телефони крюїнгів у кожній вакансії",
@@ -139,7 +139,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
       "Підготовка до тестів Marlins і CES: повні тести на 30 питань, правильні відповіді та пояснення",
       "Курс морської англійської: уроки зі звуком, аудіювання й тести (перший урок безкоштовно)",
     ],
-    free: "Безкоштовно і без підписки: вакансії, профіль, збірка й редагування CV, тренувальні тести на 10 питань, перший урок курсу морської англійської та {free} перегляди контактів на тиждень з відгуком.",
+    free: "Безкоштовно і без підписки: вакансії, профіль, збірка й редагування CV, тренувальні тести на 10 питань, перший урок курсу морської англійської, одна вакансія на тиждень із контактами й відгуком.",
     plan: { "1m": "1 місяць", "3m": "3 місяці", "6m": "6 місяців", "12m": "12 місяців" },
     currency: "Валюта",
     uahHint: "для українських карток",
@@ -169,7 +169,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
   },
   pl: {
     title: "Subskrypcja SeaJobs",
-    lede: "Bez subskrypcji możesz odkryć kontakty {free} razy w tygodniu — z aplikowaniem. Subskrypcja znosi limit:",
+    lede: "Bez subskrypcji darmowa jest jedna oferta tygodniowo — kontakty i aplikowanie. Subskrypcja znosi limit:",
     perks: [
       "Aplikowanie przez portal — sam wysyłasz swoje CV do agencji jednym kliknięciem",
       "E-maile i telefony agencji crewingowych w każdej ofercie",
@@ -179,7 +179,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
       "Przygotowanie do testów Marlins i CES: pełne testy z 30 pytaniami, poprawne odpowiedzi i wyjaśnienia",
       "Kurs angielskiego morskiego: lekcje z dźwiękiem, słuchanie i testy (pierwsza lekcja za darmo)",
     ],
-    free: "Za darmo, bez subskrypcji: oferty, profil, tworzenie i edycja CV, testy treningowe z 10 pytaniami, pierwsza lekcja kursu angielskiego morskiego oraz {free} odsłony kontaktów tygodniowo z aplikowaniem.",
+    free: "Za darmo, bez subskrypcji: oferty, profil, tworzenie i edycja CV, testy treningowe z 10 pytaniami, pierwsza lekcja kursu angielskiego morskiego, jedna oferta tygodniowo z kontaktami i aplikowaniem.",
     plan: { "1m": "1 miesiąc", "3m": "3 miesiące", "6m": "6 miesięcy", "12m": "12 miesięcy" },
     currency: "Waluta",
     uahHint: "dla kart ukraińskich",
@@ -209,7 +209,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
   },
   ro: {
     title: "Abonament SeaJobs",
-    lede: "Fără abonament poți deschide contactele de {free} ori pe săptămână — cu aplicare. Abonamentul ridică limita:",
+    lede: "Fără abonament este gratuit un post pe săptămână — contacte și aplicare. Abonamentul ridică limita:",
     perks: [
       "Aplicarea prin portal — îți trimiți singur CV-ul agenției, cu un clic",
       "E-mailurile și telefoanele agențiilor de crewing la fiecare post",
@@ -219,7 +219,7 @@ export const SUB_COPY: Record<string, SubCopy> = {
       "Pregătire pentru testele Marlins și CES: teste complete de 30 de întrebări, răspunsurile corecte și explicații",
       "Cursul de engleză maritimă: lecții cu sunet, ascultare și teste (prima lecție gratuit)",
     ],
-    free: "Gratuit, fără abonament: posturile, profilul, crearea și editarea CV-ului, teste de antrenament de 10 întrebări, prima lecție a cursului de engleză maritimă și {free} vizualizări de contacte pe săptămână, cu aplicare.",
+    free: "Gratuit, fără abonament: posturile, profilul, crearea și editarea CV-ului, teste de antrenament de 10 întrebări, prima lecție a cursului de engleză maritimă, un post pe săptămână cu contacte și aplicare.",
     plan: { "1m": "1 lună", "3m": "3 luni", "6m": "6 luni", "12m": "12 luni" },
     currency: "Moneda",
     uahHint: "pentru carduri ucrainene",
@@ -249,9 +249,8 @@ export const SUB_COPY: Record<string, SubCopy> = {
   },
 };
 
-/** `SUB_COPY[lang]`, English when the language is missing, with `{free}` filled. `perMonth` is filled per plan by the page. */
+/** `SUB_COPY[lang]`, English when the language is missing. `perMonth` is filled per plan by the page. */
 export function subCopy(lang: string): SubCopy {
   const c = SUB_COPY[lang] ?? SUB_COPY.en;
-  const n = String(FREE_UNLOCKS_PER_WEEK);
-  return { ...c, lede: c.lede.replace("{free}", n), free: c.free.replace("{free}", n) };
+  return c;
 }

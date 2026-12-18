@@ -37,7 +37,7 @@ const DATE_LOCALE: Record<string, string> = { en: "en-GB", ru: "ru-RU", ua: "uk-
 const WAIT_MS = 15 * 60_000;
 
 type Status = {
-  active: boolean; activeUntil: string | null; email: string | null; free: FreeState | null;
+  active: boolean; activeUntil: string | null; email: string | null; free: FreeState | null; companyFree?: FreeState | null;
   offer: { expiresAt: string } | null; payable: boolean;
   /** monobank's EUR/UAH; the hryvnia prices follow it. */
   eurUah: { rate: number; at: string } | null;
@@ -78,7 +78,7 @@ export default function SubscriptionView({ guest = false }: { guest?: boolean })
       const j = (await res.json()) as Partial<Status> & { ok?: boolean };
       if (!j.ok) return null;
       const s: Status = {
-        active: !!j.active, activeUntil: j.activeUntil ?? null, email: j.email ?? null, free: j.free ?? null,
+        active: !!j.active, activeUntil: j.activeUntil ?? null, email: j.email ?? null, free: j.free ?? null, companyFree: j.companyFree ?? null,
         offer: j.offer ?? null, payable: j.payable !== false, eurUah: j.eurUah ?? null,
       };
       setStatus(s);
@@ -231,7 +231,8 @@ export default function SubscriptionView({ guest = false }: { guest?: boolean })
         {/* No subscription: how much of the week's free tier is left. */}
         {SUB_SELLING && status && !status.active && !waiting && status.free && (
           <p className="mt-2 text-xs text-mist">
-            {subLock(lang).freeLeft.replace("{left}", String(status.free.left)).replace("{limit}", String(status.free.limit))}
+            {subLock(lang)
+              .weekStatus.replace("{vac}", String(status.free.left)).replace("{vacLimit}", String(status.free.limit))}
           </p>
         )}
         {stale && <p className="mt-2 text-xs text-mist">{c.trouble}</p>}

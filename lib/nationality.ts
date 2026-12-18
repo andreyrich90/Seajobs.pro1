@@ -135,16 +135,22 @@ const COUNTRIES: Record<string, Country> = {
   SG: { code: "SG", name: "Singapore", flag: "🇸🇬" },
   CA: { code: "CA", name: "Canada", flag: "🇨🇦" },
   JP: { code: "JP", name: "Japan", flag: "🇯🇵" },
+  LR: { code: "LR", name: "Liberia", flag: "🇱🇷" },
+  CV: { code: "CV", name: "Cabo Verde", flag: "🇨🇻" },
+  BS: { code: "BS", name: "Bahamas", flag: "🇧🇸" },
 };
 
 // Every spelling that resolves to a country: the English name, the local name,
 // the adjective form people actually type, the ISO code, and the Cyrillic
 // forms — a Ukrainian seafarer filling a Russian-language form writes
 // "Украина", the same man on the Ukrainian form writes "Україна".
+/** Every country this file knows, for suggestion lists (e.g. the cabinet's profile form). */
+export const COUNTRY_LIST: Country[] = Object.values(COUNTRIES);
+
 const ALIASES: Record<string, string[]> = {
   UA: ["ukraine", "ukrainian", "ukrainia", "ukr", "ua", "україна", "украина", "українець", "українка", "украинец", "украинка", "ukraina", "ukrainskaya", "ukrainian citizen", "ukranian", "ukrain", "ucraina", "ucrainean"],
   PL: ["poland", "polish", "pol", "pl", "polska", "polak", "польша", "польща", "поляк", "polonia", "polsk"],
-  RO: ["romania", "romanian", "rou", "ro", "românia", "roman", "румыния", "румунія", "roumania", "rumania", "rumanian"],
+  RO: ["romania", "romanian", "rou", "ro", "românia", "roman", "румыния", "румунія", "roumania", "rumania", "rumanian", "rumänien", "rumänisch", "rumäne", "rumänin"],
   RU: ["russia", "russian", "rus", "ru", "россия", "росія", "русский", "российская федерация", "russian federation"],
   BG: ["bulgaria", "bulgarian", "bgr", "bg", "българия", "болгария"],
   HR: ["croatia", "croatian", "hrv", "hr", "hrvatska", "хорватия"],
@@ -181,11 +187,11 @@ const ALIASES: Record<string, string[]> = {
   SK: ["slovakia", "slovak", "svk", "sk", "slovensko", "словакия"],
   CZ: ["czechia", "czech", "cze", "cz", "czech republic", "чехия"],
   HU: ["hungary", "hungarian", "hun", "hu", "magyarország", "венгрия"],
-  GH: ["ghana", "ghanaian", "gha", "gh", "гана"],
+  GH: ["ghana", "ghanaian", "ghanian", "gha", "gh", "гана"],
   NG: ["nigeria", "nigerian", "nga", "ng", "нигерия"],
   ZA: ["south africa", "south african", "zaf", "za", "южная африка", "юар"],
   BR: ["brazil", "brazilian", "bra", "br", "brasil", "бразилия"],
-  AR: ["argentina", "argentinian", "arg", "ar", "аргентина"],
+  AR: ["argentina", "argentinian", "argentine", "arg", "ar", "аргентина"],
   US: ["united states", "usa", "american", "us", "u.s.a.", "united states of america", "america", "сша", "америка"],
   // Names and adjectives only for these: their ISO codes ("sa", "me", "co"…)
   // are ordinary words or other countries' initials far more often.
@@ -257,6 +263,9 @@ const ALIASES: Record<string, string[]> = {
   SG: ["singapore", "singaporean", "сингапур"],
   CA: ["canada", "canadian", "канада"],
   JP: ["japan", "japanese", "япония"],
+  LR: ["liberia", "liberian", "либерия"],
+  CV: ["cape verde", "cabo verde", "cape verdean", "cabo verdean", "кабо-верде"],
+  BS: ["bahamas", "the bahamas", "bahamian", "багамы"],
 };
 
 const LOOKUP = new Map<string, string>();

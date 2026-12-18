@@ -1,12 +1,14 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { FREE_UNLOCKS_PER_WEEK } from "@/lib/subscription";
+import { FREE_COMPANY_UNLOCKS_PER_WEEK, FREE_UNLOCKS_PER_WEEK } from "@/lib/subscription";
 import { hasToolAccess } from "@/lib/subscriptionAccess";
 import { kyivToInstant, kyivWall } from "@/lib/publishQueue";
+import type { FreeGuard } from "@/lib/freeGuard";
 
-// The free tier under the seafarer subscription: three vacancies a week.
+// The free tier under the seafarer subscription: one vacancy and one company
+// page a week (three vacancies until 14 December 2026).
 //
-// A seafarer without a subscription presses "open this vacancy" and spends one
-// of the week's three; the vacancy then shows the agency's e-mail and phone
+// A seafarer without a subscription presses "open this vacancy" and spends the
+// week's free vacancy; the vacancy then shows the agency's e-mail and phone
 // and may be applied to, through the portal or from their own mailbox. It
 // stays open for that seafarer for good — coming back to it, or applying a
 // day later, costs nothing. Opening is a button, never a page view: browsing
@@ -17,6 +19,25 @@ import { kyivToInstant, kyivWall } from "@/lib/publishQueue";
 // (20261027000000_contact_unlocks.sql), written only here, with the service
 // role. A missing table reads as "nothing opened, nothing can be" — the free
 // tier is then closed and the subscription still works.
+//
+// The company half works the same way over `company_contact_unlocks`
+// (20261214020000_company_contact_unlocks.sql): pressing "open contacts" on a
+// crewing company's page spends the week's free company and shows its phones,
+// e-mails and contact people for good.
+//
+// One person, one free open — not one per e-mail address (18 December 2026).
+// Every free open stores a salted hash of the network address and the
+// browser's random device id (lib/freeGuard.ts, lib/deviceId.ts). A free open
+// is refused (`shared`) when another account already used a free open of
+// either kind this week from the same device. The network is NOT a reason to
+// refuse (the owner's decision, 18 December 2026): a whole crew shares one
+// ship's Wi-Fi. The hash is kept only so /admin/subscriptions can show
+// accounts sharing a network. Refusals land in `free_unlock_refusals` for /admin/subscriptions.
+//
+// Both kinds of free open need a profile that names a person — first name,
+// last name, phone and rank (lib/profileGate.ts). The routes check it before
+// spending one: an account that is only an e-mail address gets the contacts
+// only after saying who it is.
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Db = SupabaseClient<any, any, any>;
@@ -25,7 +46,7 @@ export type FreeState = {
   limit: number;
   used: number;
   left: number;
-  /** When the next week's three arrive: Monday 00:00 Kyiv, as ISO. */
+  /** When the next week's free opens arrive: Monday 00:00 Kyiv, as ISO. */
   resetsAt: string;
 };
 
@@ -60,6 +81,41 @@ export async function freeState(db: Db, seafarerId: string, now = new Date()): P
   };
 }
 
+export type SharedUse = { reason: "device"; other: string };
+
+/**
+ * Has another account used a free open this week from this device? Reads both tables, so the company half cannot be used to dodge the
+ * vacancy one. A read that fails lets the open through — the profile and the
+ * weekly count still hold.
+ */
+export async function sharedFreeUse(db: Db, seafarerId: string, guard: FreeGuard, now = new Date()): Promise<SharedUse | null> {
+  if (!guard.deviceId) return null;
+  const since = kyivWeek(now).start.toISOString();
+  const rows: { seafarer_id: string; device_id: string | null }[] = [];
+  for (const table of ["contact_unlocks", "company_contact_unlocks"]) {
+    const { data, error } = await db
+      .from(table)
+      .select("seafarer_id, device_id")
+      .neq("seafarer_id", seafarerId)
+      .gte("created_at", since)
+      .eq("device_id", guard.deviceId)
+      .limit(50);
+    if (error) { console.error("[free-unlocks] shared", table, error.message); continue; }
+    rows.push(...(data ?? []));
+  }
+  return rows[0] ? { reason: "device", other: rows[0].seafarer_id } : null;
+}
+
+async function logRefusal(db: Db, seafarerId: string, kind: "vacancy" | "company", targetId: string, guard: FreeGuard, shared: SharedUse) {
+  const { error } = await db.from("free_unlock_refusals").insert({
+    seafarer_id: seafarerId, other_seafarer_id: shared.other, kind, target_id: targetId,
+    reason: shared.reason, ip_hash: guard.ipHash, device_id: guard.deviceId,
+  });
+  if (error) console.error("[free-unlocks] refusal log", error.message);
+}
+
+export type UnlockResult = { ok: boolean; state: FreeState; shared?: SharedUse["reason"] };
+
 export async function isUnlocked(db: Db, seafarerId: string, vacancyId: string): Promise<boolean> {
   const { data, error } = await db
     .from("contact_unlocks")
@@ -74,18 +130,26 @@ export async function isUnlocked(db: Db, seafarerId: string, vacancyId: string):
 /**
  * Spend one of the week's free unlocks on a vacancy. Opening one already open
  * succeeds and spends nothing. Two presses landing together could both pass
- * the count and open a fourth; that is cheaper than a lock, and the unique
+ * the count and open a second; that is cheaper than a lock, and the unique
  * key still stops the same vacancy being counted twice.
  */
 export async function unlockVacancy(
   db: Db,
   seafarerId: string,
   vacancyId: string,
-): Promise<{ ok: boolean; state: FreeState }> {
+  guard: FreeGuard,
+): Promise<UnlockResult> {
   if (await isUnlocked(db, seafarerId, vacancyId)) return { ok: true, state: await freeState(db, seafarerId) };
   const before = await freeState(db, seafarerId);
   if (before.left <= 0) return { ok: false, state: before };
-  const { error } = await db.from("contact_unlocks").insert({ seafarer_id: seafarerId, vacancy_id: vacancyId });
+  const shared = await sharedFreeUse(db, seafarerId, guard);
+  if (shared) {
+    await logRefusal(db, seafarerId, "vacancy", vacancyId, guard, shared);
+    return { ok: false, state: before, shared: shared.reason };
+  }
+  const { error } = await db.from("contact_unlocks").insert({
+    seafarer_id: seafarerId, vacancy_id: vacancyId, ip_hash: guard.ipHash, device_id: guard.deviceId,
+  });
   if (error && error.code !== "23505") {
     console.error("[free-unlocks] insert", error.message);
     return { ok: false, state: before };
@@ -105,4 +169,61 @@ export async function mayUseVacancy(db: Db, seafarerId: string, vacancyId: strin
   if (await isUnlocked(db, seafarerId, vacancyId)) return true;
   const { data: profile } = await db.from("profiles").select("is_admin").eq("id", seafarerId).maybeSingle();
   return !!profile?.is_admin;
+}
+
+// ── Company pages ──────────────────────────────────────────────────────────
+
+export async function companyFreeState(db: Db, seafarerId: string, now = new Date()): Promise<FreeState> {
+  const { start, next } = kyivWeek(now);
+  const { count, error } = await db
+    .from("company_contact_unlocks")
+    .select("id", { count: "exact", head: true })
+    .eq("seafarer_id", seafarerId)
+    .gte("created_at", start.toISOString());
+  if (error) console.error("[free-unlocks] company count", error.message);
+  const used = error ? FREE_COMPANY_UNLOCKS_PER_WEEK : count ?? 0;
+  return {
+    limit: FREE_COMPANY_UNLOCKS_PER_WEEK,
+    used,
+    left: Math.max(0, FREE_COMPANY_UNLOCKS_PER_WEEK - used),
+    resetsAt: next.toISOString(),
+  };
+}
+
+export async function isCompanyUnlocked(db: Db, seafarerId: string, companyId: string): Promise<boolean> {
+  const { data, error } = await db
+    .from("company_contact_unlocks")
+    .select("id")
+    .eq("seafarer_id", seafarerId)
+    .eq("company_id", companyId)
+    .limit(1);
+  if (error) return false;
+  return (data?.length ?? 0) > 0;
+}
+
+/** Spend the week's free company on this company's contacts; as unlockVacancy. */
+export async function unlockCompany(
+  db: Db,
+  seafarerId: string,
+  companyId: string,
+  guard: FreeGuard,
+): Promise<UnlockResult> {
+  if (await isCompanyUnlocked(db, seafarerId, companyId)) {
+    return { ok: true, state: await companyFreeState(db, seafarerId) };
+  }
+  const before = await companyFreeState(db, seafarerId);
+  if (before.left <= 0) return { ok: false, state: before };
+  const shared = await sharedFreeUse(db, seafarerId, guard);
+  if (shared) {
+    await logRefusal(db, seafarerId, "company", companyId, guard, shared);
+    return { ok: false, state: before, shared: shared.reason };
+  }
+  const { error } = await db.from("company_contact_unlocks").insert({
+    seafarer_id: seafarerId, company_id: companyId, ip_hash: guard.ipHash, device_id: guard.deviceId,
+  });
+  if (error && error.code !== "23505") {
+    console.error("[free-unlocks] company insert", error.message);
+    return { ok: false, state: before };
+  }
+  return { ok: true, state: await companyFreeState(db, seafarerId) };
 }

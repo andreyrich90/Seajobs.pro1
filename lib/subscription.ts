@@ -106,8 +106,15 @@ const LEGACY_IDS = Object.keys(LEGACY_BMC_PLANS) as LegacyPlanId[];
  * The free tier: vacancies a seafarer without a subscription may open each
  * week (Monday 00:00 Kyiv), each showing its contacts and taking an
  * application. Server side in lib/freeUnlocks.ts; here so pages can say it.
+ * Three until 14 December 2026, then one (the owner's decision).
  */
-export const FREE_UNLOCKS_PER_WEEK = 3;
+export const FREE_UNLOCKS_PER_WEEK = 1;
+
+/**
+ * The other half of the free tier since 14 December 2026: the contacts on one
+ * crewing company's page a week (lib/freeUnlocks.ts, api/company-contacts).
+ */
+export const FREE_COMPANY_UNLOCKS_PER_WEEK = 1;
 
 /**
  * The subscription is on sale, so the locks are on (lib/subscriptionAccess.ts
@@ -212,12 +219,30 @@ export type SubLock = {
   lockCompany: string;
   lockCv: string;
   cta: string;
-  /** The free tier. `{limit}` and `{left}` are counts, `{date}` the next Monday — filled by the page. */
+  /** The free tier: one vacancy and one company a week (written for one —
+   *  reword these if FREE_UNLOCKS_PER_WEEK or FREE_COMPANY_UNLOCKS_PER_WEEK
+   *  change). `{date}` is the next Monday, filled by the page. */
   freeTitle: string;
   freeBody: string;
   freeBtn: string;
+  /** Under an opened vacancy, while this week's free one is still unspent. */
   freeLeft: string;
+  /** Under an opened vacancy once this week's free one is spent. */
+  freeLeftNone: string;
   freeUsed: string;
+  /** A free open needs a profile that names a person (lib/profileGate.ts). */
+  freeNeedProfile: string;
+  /** A free open refused: another account used one this week on this device. */
+  freeShared: string;
+  freeProfileBtn: string;
+  /** The same for a crewing company's contacts on its page. */
+  compTitle: string;
+  compBody: string;
+  compBtn: string;
+  compOpen: string;
+  compUsed: string;
+  /** On the subscription page: what is left of the week's free tier. */
+  weekStatus: string;
 };
 
 const SUB_LOCK: Record<string, SubLock> = {
@@ -227,11 +252,21 @@ const SUB_LOCK: Record<string, SubLock> = {
     lockCompany: "The company's contacts open with a subscription.",
     lockCv: "Downloading your CV (PDF, image, Word) comes with a subscription. Building and editing it stay free.",
     cta: "Subscribe — from {price}",
-    freeTitle: "{limit} free contact views a week",
-    freeBody: "Open this vacancy's contacts — the agency's e-mail and phone — and apply to it. Left this week: {left} of {limit}.",
+    freeTitle: "One vacancy a week — free",
+    freeBody: "Open this vacancy's contacts — the agency's e-mail and phone — and apply to it. This week's free vacancy is still yours.",
     freeBtn: "Open contacts — free",
-    freeLeft: "Free contact views left this week: {left} of {limit}.",
-    freeUsed: "This week's {limit} free contact views are used. New ones on {date}.",
+    freeLeft: "This vacancy stays open for you. This week's free vacancy is still unused.",
+    freeLeftNone: "This vacancy stays open for you. Your next free vacancy comes on {date}.",
+    freeUsed: "This week's free vacancy is used. The next one comes on {date}.",
+    freeNeedProfile: "Before the free vacancy, tell us who you are: first name, last name, phone and rank. It takes a minute — the agency should know who is writing.",
+    freeShared: "This week's free view has already been used by another account on this device. The free view is one per person; beyond it — the subscription.",
+    freeProfileBtn: "Fill in the profile",
+    compTitle: "One company's contacts a week — free",
+    compBody: "Open this company's phones, e-mails and contact people. This week's free company is still yours.",
+    compBtn: "Open the contacts — free",
+    compOpen: "This company's contacts stay open for you.",
+    compUsed: "This week's free company is used. The next one comes on {date}.",
+    weekStatus: "Free vacancies left this week: {vac} of {vacLimit}.",
   },
   ru: {
     lockContacts: "E-mail и телефон крюинга открываются с подпиской.",
@@ -239,11 +274,21 @@ const SUB_LOCK: Record<string, SubLock> = {
     lockCompany: "Контакты компании открываются с подпиской.",
     lockCv: "Скачать CV (PDF, картинка, Word) можно с подпиской. Собирать и редактировать его — бесплатно.",
     cta: "Оформить подписку — от {price}",
-    freeTitle: "{limit} просмотра контактов в неделю — бесплатно",
-    freeBody: "Откройте контакты этой вакансии — e-mail и телефон крюинга — и откликнитесь. Осталось на этой неделе: {left} из {limit}.",
+    freeTitle: "Одна вакансия в неделю — бесплатно",
+    freeBody: "Откройте контакты этой вакансии — e-mail и телефон крюинга — и откликнитесь. Бесплатная вакансия этой недели ещё ваша.",
     freeBtn: "Открыть контакты — бесплатно",
-    freeLeft: "Бесплатных просмотров контактов на этой неделе осталось: {left} из {limit}.",
-    freeUsed: "{limit} бесплатных просмотра контактов этой недели использованы. Новые — {date}.",
+    freeLeft: "Эта вакансия остаётся открытой для вас. Бесплатная вакансия этой недели ещё не использована.",
+    freeLeftNone: "Эта вакансия остаётся открытой для вас. Следующая бесплатная — {date}.",
+    freeUsed: "Бесплатная вакансия этой недели использована. Следующая — {date}.",
+    freeNeedProfile: "Перед бесплатной вакансией расскажите, кто вы: имя, фамилия, телефон и должность. Это минута — крюинг должен знать, кто ему пишет.",
+    freeShared: "Бесплатный просмотр этой недели уже использован другим аккаунтом на этом устройстве. Бесплатный просмотр — один на человека; дальше — по подписке.",
+    freeProfileBtn: "Заполнить профиль",
+    compTitle: "Контакты одной компании в неделю — бесплатно",
+    compBody: "Откройте телефоны, e-mail и контактных лиц этой компании. Бесплатная компания этой недели ещё ваша.",
+    compBtn: "Открыть контакты — бесплатно",
+    compOpen: "Контакты этой компании остаются открытыми для вас.",
+    compUsed: "Бесплатная компания этой недели использована. Следующая — {date}.",
+    weekStatus: "Бесплатных вакансий на этой неделе осталось: {vac} из {vacLimit}.",
   },
   ua: {
     lockContacts: "E-mail і телефон крюїнгу відкриваються з підпискою.",
@@ -251,11 +296,21 @@ const SUB_LOCK: Record<string, SubLock> = {
     lockCompany: "Контакти компанії відкриваються з підпискою.",
     lockCv: "Завантажити CV (PDF, картинка, Word) можна з підпискою. Збирати й редагувати його — безкоштовно.",
     cta: "Оформити підписку — від {price}",
-    freeTitle: "{limit} перегляди контактів на тиждень — безкоштовно",
-    freeBody: "Відкрийте контакти цієї вакансії — e-mail і телефон крюїнгу — і відгукніться. Залишилось цього тижня: {left} з {limit}.",
+    freeTitle: "Одна вакансія на тиждень — безкоштовно",
+    freeBody: "Відкрийте контакти цієї вакансії — e-mail і телефон крюїнгу — і відгукніться. Безкоштовна вакансія цього тижня ще ваша.",
     freeBtn: "Відкрити контакти — безкоштовно",
-    freeLeft: "Безкоштовних переглядів контактів цього тижня залишилось: {left} з {limit}.",
-    freeUsed: "{limit} безкоштовні перегляди контактів цього тижня використано. Нові — {date}.",
+    freeLeft: "Ця вакансія лишається відкритою для вас. Безкоштовна вакансія цього тижня ще не використана.",
+    freeLeftNone: "Ця вакансія лишається відкритою для вас. Наступна безкоштовна — {date}.",
+    freeUsed: "Безкоштовну вакансію цього тижня використано. Наступна — {date}.",
+    freeNeedProfile: "Перед безкоштовною вакансією розкажіть, хто ви: ім'я, прізвище, телефон і посада. Це хвилина — крюїнг має знати, хто йому пише.",
+    freeShared: "Безкоштовний перегляд цього тижня вже використав інший акаунт на цьому пристрої. Безкоштовний перегляд — один на людину; далі — за підпискою.",
+    freeProfileBtn: "Заповнити профіль",
+    compTitle: "Контакти однієї компанії на тиждень — безкоштовно",
+    compBody: "Відкрийте телефони, e-mail і контактних осіб цієї компанії. Безкоштовна компанія цього тижня ще ваша.",
+    compBtn: "Відкрити контакти — безкоштовно",
+    compOpen: "Контакти цієї компанії лишаються відкритими для вас.",
+    compUsed: "Безкоштовну компанію цього тижня використано. Наступна — {date}.",
+    weekStatus: "Безкоштовних вакансій цього тижня залишилось: {vac} з {vacLimit}.",
   },
   pl: {
     lockContacts: "E-mail i telefon agencji otwiera subskrypcja.",
@@ -263,11 +318,21 @@ const SUB_LOCK: Record<string, SubLock> = {
     lockCompany: "Kontakty firmy otwiera subskrypcja.",
     lockCv: "Pobranie CV (PDF, obraz, Word) jest w subskrypcji. Tworzenie i edycja pozostają darmowe.",
     cta: "Wykup subskrypcję — od {price}",
-    freeTitle: "{limit} darmowe odsłony kontaktów tygodniowo",
-    freeBody: "Odkryj kontakty tej oferty — e-mail i telefon agencji — i aplikuj. W tym tygodniu zostało: {left} z {limit}.",
+    freeTitle: "Jedna oferta tygodniowo — za darmo",
+    freeBody: "Odkryj kontakty tej oferty — e-mail i telefon agencji — i aplikuj. Darmowa oferta tego tygodnia wciąż na ciebie czeka.",
     freeBtn: "Pokaż kontakty — za darmo",
-    freeLeft: "Darmowych odsłon kontaktów w tym tygodniu zostało: {left} z {limit}.",
-    freeUsed: "Wykorzystano {limit} darmowe odsłony kontaktów w tym tygodniu. Kolejne — {date}.",
+    freeLeft: "Ta oferta pozostaje dla ciebie otwarta. Darmowa oferta tego tygodnia nie została jeszcze wykorzystana.",
+    freeLeftNone: "Ta oferta pozostaje dla ciebie otwarta. Kolejna darmowa — {date}.",
+    freeUsed: "Darmowa oferta tego tygodnia została wykorzystana. Kolejna — {date}.",
+    freeNeedProfile: "Przed darmową ofertą powiedz, kim jesteś: imię, nazwisko, telefon i stanowisko. To minuta — agencja powinna wiedzieć, kto pisze.",
+    freeShared: "Darmowy podgląd w tym tygodniu został już wykorzystany przez inne konto na tym urządzeniu. Darmowy podgląd przysługuje jednej osobie; dalej — w subskrypcji.",
+    freeProfileBtn: "Uzupełnij profil",
+    compTitle: "Kontakty jednej firmy tygodniowo — za darmo",
+    compBody: "Odkryj telefony, e-maile i osoby kontaktowe tej firmy. Darmowa firma tego tygodnia wciąż na ciebie czeka.",
+    compBtn: "Pokaż kontakty — za darmo",
+    compOpen: "Kontakty tej firmy pozostają dla ciebie otwarte.",
+    compUsed: "Darmowa firma tego tygodnia została wykorzystana. Kolejna — {date}.",
+    weekStatus: "Darmowych ofert w tym tygodniu zostało: {vac} z {vacLimit}.",
   },
   ro: {
     lockContacts: "E-mailul și telefonul agenției se deschid cu abonament.",
@@ -275,11 +340,21 @@ const SUB_LOCK: Record<string, SubLock> = {
     lockCompany: "Contactele companiei se deschid cu abonament.",
     lockCv: "Descărcarea CV-ului (PDF, imagine, Word) vine cu abonamentul. Construirea și editarea rămân gratuite.",
     cta: "Abonează-te — de la {price}",
-    freeTitle: "{limit} vizualizări gratuite de contacte pe săptămână",
-    freeBody: "Deschide contactele acestui post — e-mailul și telefonul agenției — și aplică. Rămase săptămâna aceasta: {left} din {limit}.",
+    freeTitle: "Un post pe săptămână — gratuit",
+    freeBody: "Deschide contactele acestui post — e-mailul și telefonul agenției — și aplică. Postul gratuit al acestei săptămâni este încă al tău.",
     freeBtn: "Deschide contactele — gratuit",
-    freeLeft: "Vizualizări gratuite de contacte rămase săptămâna aceasta: {left} din {limit}.",
-    freeUsed: "Cele {limit} vizualizări gratuite de contacte din această săptămână au fost folosite. Următoarele — {date}.",
+    freeLeft: "Acest post rămâne deschis pentru tine. Postul gratuit al acestei săptămâni nu a fost încă folosit.",
+    freeLeftNone: "Acest post rămâne deschis pentru tine. Următorul gratuit — {date}.",
+    freeUsed: "Postul gratuit al acestei săptămâni a fost folosit. Următorul — {date}.",
+    freeNeedProfile: "Înainte de postul gratuit, spune-ne cine ești: prenume, nume, telefon și funcție. Durează un minut — agenția trebuie să știe cine îi scrie.",
+    freeShared: "Vizualizarea gratuită a acestei săptămâni a fost deja folosită de alt cont de pe acest dispozitiv. Vizualizarea gratuită este una de persoană; mai departe — cu abonament.",
+    freeProfileBtn: "Completează profilul",
+    compTitle: "Contactele unei companii pe săptămână — gratuit",
+    compBody: "Deschide telefoanele, e-mailurile și persoanele de contact ale acestei companii. Compania gratuită a acestei săptămâni este încă a ta.",
+    compBtn: "Deschide contactele — gratuit",
+    compOpen: "Contactele acestei companii rămân deschise pentru tine.",
+    compUsed: "Compania gratuită a acestei săptămâni a fost folosită. Următoarea — {date}.",
+    weekStatus: "Posturi gratuite rămase săptămâna aceasta: {vac} din {vacLimit}.",
   },
 };
 

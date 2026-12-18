@@ -6,6 +6,7 @@ import { contactsInText } from "@/lib/vacancyContacts";
 import { hasToolAccess } from "@/lib/subscriptionAccess";
 import { freeState, isUnlocked, unlockVacancy, type FreeState } from "@/lib/freeUnlocks";
 import { SUB_SELLING } from "@/lib/subscription";
+import { freeGuard } from "@/lib/freeGuard";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -13,7 +14,8 @@ export const dynamic = "force-dynamic";
 // A vacancy's crewing e-mail and phone, for a seafarer with a subscription or
 // one who has opened this vacancy with a free unlock (lib/subscription.ts,
 // lib/freeUnlocks.ts). Before anything is on sale, for a seafarer whose
-// profile says who they are (lib/profileGate.ts).
+// profile says who they are (lib/profileGate.ts). Spending the week's free
+// vacancy needs that profile too.
 //
 //   GET  — the contacts, if this reader may have them; otherwise why not, and
 //          for a seafarer on the free tier how many opens the week has left.
@@ -79,9 +81,24 @@ async function answer(req: Request, id: string, unlock: boolean) {
       } else {
         const { data: exists } = await admin.from("vacancies").select("id").eq("id", id).maybeSingle();
         if (!exists) return NextResponse.json({ ok: false, error: "Not found" }, { status: 404, headers: NO_STORE });
-        const r = await unlockVacancy(admin, caller.id, id);
+        // A free open needs a profile that names a person (14 December 2026,
+        // the owner's rule): an account that is only an e-mail address used to
+        // take the agency's contacts and leave without ever saying who it was.
+        const missing = profileGaps(sf as unknown as Record<string, string | null>);
+        if (missing.length) {
+          return NextResponse.json(
+            { ok: false, error: "PROFILE_INCOMPLETE", missing, free: await freeState(admin, caller.id) },
+            { status: 403, headers: NO_STORE },
+          );
+        }
+        const r = await unlockVacancy(admin, caller.id, id, freeGuard(req));
         if (!r.ok) {
-          return NextResponse.json({ ok: false, error: "FREE_LIMIT", free: r.state }, { status: 403, headers: NO_STORE });
+          // FREE_SHARED: another account already used a free open this week
+          // on this device (lib/freeUnlocks.ts).
+          return NextResponse.json(
+            { ok: false, error: r.shared ? "FREE_SHARED" : "FREE_LIMIT", reason: r.shared ?? null, free: r.state },
+            { status: 403, headers: NO_STORE },
+          );
         }
         free = r.state;
       }
@@ -98,7 +115,7 @@ async function answer(req: Request, id: string, unlock: boolean) {
   }
 
   const { data: v, error } = await admin
-    .from("vacancies").select("contact_email, contact_phone, description").eq("id", id).maybeSingle();
+    .from("vacancies").select("contact_email, contact_phone, description, is_imported, company_id").eq("id", id).maybeSingle();
   if (error) return NextResponse.json({ ok: false, error: error.message }, { status: 500, headers: NO_STORE });
   if (!v) return NextResponse.json({ ok: false, error: "Not found" }, { status: 404, headers: NO_STORE });
 
@@ -108,9 +125,19 @@ async function answer(req: Request, id: string, unlock: boolean) {
   // whole rather than the cached page's 🔒 placeholders.
   // A vacancy may list several addresses; `emails` is all of them, `email`
   // the first (lib/emailList.ts).
-  const emails = emailList(v.contact_email);
+  let emails = emailList(v.contact_email);
+  let companyPhone: string | null = null;
+  // A vacancy a company posted from its own account keeps no e-mail of its
+  // own: the address is on the company's profile. Handing it over lets the
+  // seafarer also write from their own mailbox, beside the portal route
+  // (18 December 2026, the owner's wish).
+  if (!emails.length && !v.is_imported && v.company_id) {
+    const { data: co } = await admin.from("companies").select("emails, phones").eq("id", v.company_id).maybeSingle();
+    emails = emailList((co?.emails ?? []).join(", "));
+    companyPhone = (co?.phones ?? []).map((p: string) => p?.trim()).find(Boolean) ?? null;
+  }
   const email = emails[0] ?? null;
-  const phone = v.contact_phone?.trim() || null;
+  const phone = v.contact_phone?.trim() || companyPhone;
   const inText = contactsInText(v.description);
   const digits = (p: string) => p.replace(/\D/g, "");
   return NextResponse.json(
