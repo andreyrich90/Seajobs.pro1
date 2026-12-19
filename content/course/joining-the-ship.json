@@ -2,7 +2,7 @@
  "slug": "joining-the-ship",
  "module": 1,
  "position": 1,
- "free": true,
+ "free": false,
  "track": "common",
  "audience": "all",
  "title": {

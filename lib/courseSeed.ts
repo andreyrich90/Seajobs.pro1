@@ -1,5 +1,6 @@
 import type { L5, LessonContent } from "@/lib/course";
 import { audioItems } from "@/lib/course";
+import trialLesson from "@/content/course/trial-lesson.json";
 import joiningTheShip from "@/content/course/joining-the-ship.json";
 import crewingInterview from "@/content/course/crewing-interview.json";
 import numbersByEar from "@/content/course/numbers-by-ear.json";
@@ -35,8 +36,9 @@ import galleyMenuDiets from "@/content/course/galley-menu-diets.json";
 
 // Lessons kept in the repository (content/course/<slug>.json), written in a
 // Claude Code session. "Загрузить уроки из репозитория" on /admin/english-course
-// upserts them into course_lessons (syncCourseSeed). The trial lesson,
-// joining-the-ship, first went in by SQL and has been kept here since it grew;
+// upserts them into course_lessons (syncCourseSeed). The free trial is
+// trial-lesson (19 December 2026: a short taste of every step); joining-the-ship,
+// the trial before it, first went in by SQL, grew, and is now a paid lesson;
 // a lesson not listed here is left alone.
 // A new lesson: add its JSON file and one line to SEED.
 
@@ -47,6 +49,7 @@ export type SeedLesson = {
 };
 
 export const COURSE_SEED: SeedLesson[] = [
+  trialLesson as unknown as SeedLesson,
   joiningTheShip as unknown as SeedLesson,
   crewingInterview as unknown as SeedLesson,
   numbersByEar as unknown as SeedLesson,

@@ -117,7 +117,7 @@ export default async function EnglishCoursePage({ params }: { params: Promise<{ 
           {trial && (
             <div className="mt-8 rounded-2xl border border-brass/40 bg-gradient-to-br from-brass/15 to-transparent p-5 sm:p-6">
               <p className="text-xs font-semibold uppercase tracking-wide text-brassInk">
-                {trackLabel(trial.track, lang)} · {c.free} · <Clock size={12} className="inline" /> {c.minutes}
+                {trackLabel(trial.track, lang)} · {c.free} · <Clock size={12} className="inline" /> {c.trialMinutes}
               </p>
               <h2 className="mt-1 font-display text-2xl font-bold text-white">{pick(trial.title, lang)}</h2>
               <p className="mt-2 text-mist">{pick(trial.summary ?? undefined, lang)}</p>

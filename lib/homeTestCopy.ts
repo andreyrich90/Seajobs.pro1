@@ -29,7 +29,7 @@ export const HOME_TEST_COPY: Record<string, HomeTestCopy> = {
     ],
     marlins: { sub: "English for seafarers", topics: "Grammar · vocabulary · SMCP · listening", cta: "Try Marlins" },
     ces: { sub: "Knowledge for your rank", topics: "COLREG · MARPOL · safety · stability · engines", cta: "Try CES" },
-    course: { title: "English courses for seafarers", sub: "Lessons about life on board with recordings and real accents. The first lesson is free.", cta: "Start the free lesson", all: "All lessons" },
+    course: { title: "English courses for seafarers", sub: "Lessons about life on board with recordings and real accents. A short trial lesson is free.", cta: "Start the free lesson", all: "All lessons" },
     note: "No sign-up needed. A practice test written for SeaJobs.pro, not the official one.",
   },
   ru: {
@@ -43,7 +43,7 @@ export const HOME_TEST_COPY: Record<string, HomeTestCopy> = {
     ],
     marlins: { sub: "Английский для моряков", topics: "Грамматика · лексика · SMCP · аудирование", cta: "Пройти Marlins" },
     ces: { sub: "Знания по должности", topics: "МППСС · MARPOL · безопасность · остойчивость · двигатели", cta: "Пройти CES" },
-    course: { title: "Курсы английского для моряков", sub: "Уроки о жизни на борту с озвучкой и живыми акцентами. Первый урок бесплатно.", cta: "Начать бесплатный урок", all: "Все уроки" },
+    course: { title: "Курсы английского для моряков", sub: "Уроки о жизни на борту с озвучкой и живыми акцентами. Пробный урок бесплатно.", cta: "Начать бесплатный урок", all: "Все уроки" },
     note: "Без регистрации. Тренировочный тест SeaJobs.pro, не официальный.",
   },
   ua: {
@@ -57,7 +57,7 @@ export const HOME_TEST_COPY: Record<string, HomeTestCopy> = {
     ],
     marlins: { sub: "Англійська для моряків", topics: "Граматика · лексика · SMCP · аудіювання", cta: "Пройти Marlins" },
     ces: { sub: "Знання за посадою", topics: "МППЗС · MARPOL · безпека · остійність · двигуни", cta: "Пройти CES" },
-    course: { title: "Курси англійської для моряків", sub: "Уроки про життя на борту з озвученням і живими акцентами. Перший урок безкоштовно.", cta: "Почати безкоштовний урок", all: "Усі уроки" },
+    course: { title: "Курси англійської для моряків", sub: "Уроки про життя на борту з озвученням і живими акцентами. Пробний урок безкоштовно.", cta: "Почати безкоштовний урок", all: "Усі уроки" },
     note: "Без реєстрації. Тренувальний тест SeaJobs.pro, не офіційний.",
   },
   pl: {
@@ -71,7 +71,7 @@ export const HOME_TEST_COPY: Record<string, HomeTestCopy> = {
     ],
     marlins: { sub: "Angielski dla marynarzy", topics: "Gramatyka · słownictwo · SMCP · słuchanie", cta: "Zrób Marlins" },
     ces: { sub: "Wiedza dla stanowiska", topics: "COLREG · MARPOL · bezpieczeństwo · stateczność · silniki", cta: "Zrób CES" },
-    course: { title: "Kursy angielskiego dla marynarzy", sub: "Lekcje o życiu na statku z nagraniami i prawdziwymi akcentami. Pierwsza lekcja za darmo.", cta: "Zacznij darmową lekcję", all: "Wszystkie lekcje" },
+    course: { title: "Kursy angielskiego dla marynarzy", sub: "Lekcje o życiu na statku z nagraniami i prawdziwymi akcentami. Lekcja próbna za darmo.", cta: "Zacznij darmową lekcję", all: "Wszystkie lekcje" },
     note: "Bez rejestracji. Test próbny SeaJobs.pro, nie oficjalny.",
   },
   ro: {
@@ -85,7 +85,7 @@ export const HOME_TEST_COPY: Record<string, HomeTestCopy> = {
     ],
     marlins: { sub: "Engleză pentru marinari", topics: "Gramatică · vocabular · SMCP · ascultare", cta: "Fă Marlins" },
     ces: { sub: "Cunoștințe pentru funcție", topics: "COLREG · MARPOL · siguranță · stabilitate · motoare", cta: "Fă CES" },
-    course: { title: "Cursuri de engleză pentru marinari", sub: "Lecții despre viața la bord, cu înregistrări și accente reale. Prima lecție e gratuită.", cta: "Începe lecția gratuită", all: "Toate lecțiile" },
+    course: { title: "Cursuri de engleză pentru marinari", sub: "Lecții despre viața la bord, cu înregistrări și accente reale. Lecția de probă e gratuită.", cta: "Începe lecția gratuită", all: "Toate lecțiile" },
     note: "Fără înregistrare. Test de exersare SeaJobs.pro, nu cel oficial.",
   },
 };

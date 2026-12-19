@@ -10,6 +10,8 @@ import { lessonBySlug } from "@/lib/courseData";
 import LessonClient from "./LessonClient";
 import LessonGate from "./LessonGate";
 import { liveLessons } from "@/lib/courseData";
+import { courseSales } from "@/lib/courseSales";
+import { subPrice, SUB_FROM } from "@/lib/subscription";
 
 // /english-courses-for-seafarers/<slug> — one lesson, in the reader's language. A free lesson
 // (the trial) is rendered whole. A lesson that comes with the subscription is
@@ -59,8 +61,12 @@ export default async function LessonPage({ params }: { params: Promise<{ locale:
   if (!row) notFound();
   const lang = locale as Lang;
   const copy = COURSE_COPY[lang] ?? COURSE_COPY.en;
-  if (row.free) return <LessonClient lesson={localizeLesson(row, lang)} copy={copy} locale={lang} />;
-  const trial = (await liveLessons()).find((l) => l.free)?.slug ?? null;
+  const all = await liveLessons();
+  if (row.free) {
+    const pitch = { s: courseSales(lang), price: subPrice(SUB_FROM, lang), lessons: all.filter((l) => !l.free).length };
+    return <LessonClient lesson={localizeLesson(row, lang)} copy={copy} locale={lang} pitch={pitch} />;
+  }
+  const trial = all.find((l) => l.free)?.slug ?? null;
   const c = row.content;
   return (
     <LessonGate

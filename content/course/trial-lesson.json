@@ -1,0 +1,658 @@
+{
+ "slug": "trial-lesson",
+ "module": 0,
+ "position": 0,
+ "free": true,
+ "track": "common",
+ "audience": "all",
+ "title": {
+  "en": "Trial lesson: maritime English in 10 minutes",
+  "ru": "Пробный урок: морской английский за 10 минут",
+  "ua": "Пробний урок: морська англійська за 10 хвилин",
+  "pl": "Lekcja próbna: angielski morski w 10 minut",
+  "ro": "Lecție de probă: engleză maritimă în 10 minute"
+ },
+ "summary": {
+  "en": "A short taste of every part of the course: six words with audio, three phrases, a little theory, a dialogue at the gangway with real accents, one grammar point, six exercises and a five-question test.",
+  "ru": "Коротко обо всём, что есть в курсе: шесть слов с озвучкой, три фразы, немного теории, диалог у трапа с настоящими акцентами, одно правило, шесть упражнений и тест из пяти вопросов.",
+  "ua": "Коротко про все, що є в курсі: шість слів з озвученням, три фрази, трохи теорії, діалог біля трапа зі справжніми акцентами, одне правило, шість вправ і тест із п'яти питань.",
+  "pl": "Krótki przedsmak każdej części kursu: sześć słów z nagraniem, trzy zwroty, trochę teorii, dialog przy trapie z prawdziwymi akcentami, jedna reguła, sześć ćwiczeń i test z pięciu pytań.",
+  "ro": "O scurtă degustare din fiecare parte a cursului: șase cuvinte cu înregistrare, trei expresii, puțină teorie, un dialog la pasarelă cu accente reale, o regulă, șase exerciții și un test de cinci întrebări."
+ },
+ "content": {
+  "goals": {
+   "en": [
+    "learn 6 words of the ship and hear how they sound",
+    "say 3 phrases you need on your first day",
+    "understand a short gangway dialogue by ear",
+    "ask politely with Can I…? and Could you…?"
+   ],
+   "ru": [
+    "выучите 6 слов о судне и услышите, как они звучат",
+    "скажете 3 фразы, нужные в первый день",
+    "поймёте на слух короткий диалог у трапа",
+    "научитесь вежливо спрашивать: Can I…? и Could you…?"
+   ],
+   "ua": [
+    "вивчите 6 слів про судно й почуєте, як вони звучать",
+    "скажете 3 фрази, потрібні першого дня",
+    "зрозумієте на слух короткий діалог біля трапа",
+    "навчитеся ввічливо питати: Can I…? і Could you…?"
+   ],
+   "pl": [
+    "poznasz 6 słów o statku i usłyszysz, jak brzmią",
+    "powiesz 3 zwroty potrzebne pierwszego dnia",
+    "zrozumiesz ze słuchu krótki dialog przy trapie",
+    "nauczysz się grzecznie pytać: Can I…? i Could you…?"
+   ],
+   "ro": [
+    "învățați 6 cuvinte despre navă și auziți cum sună",
+    "spuneți 3 expresii necesare în prima zi",
+    "înțelegeți după ureche un scurt dialog la pasarelă",
+    "întrebați politicos cu Can I…? și Could you…?"
+   ]
+  },
+  "words": [
+   {
+    "w": "gangway",
+    "ipa": "/ˈɡæŋweɪ/",
+    "cyr": "гэ́нгуэй",
+    "tr": {
+     "en": "the walkway between the ship and the shore",
+     "ru": "трап (сходня)",
+     "ua": "трап (сходня)",
+     "pl": "trap",
+     "ro": "pasarelă (schelă)"
+    },
+    "ex": "Show your passport at the gangway.",
+    "exTr": {
+     "ru": "Покажите паспорт у трапа.",
+     "ua": "Покажіть паспорт біля трапа.",
+     "pl": "Pokaż paszport przy trapie.",
+     "ro": "Arătați pașaportul la pasarelă."
+    },
+    "forms": [
+     "gangway"
+    ]
+   },
+   {
+    "w": "bridge",
+    "ipa": "/brɪdʒ/",
+    "cyr": "бридж",
+    "tr": {
+     "en": "the place from which the ship is navigated",
+     "ru": "мостик (ходовой мостик)",
+     "ua": "місток (ходовий місток)",
+     "pl": "mostek",
+     "ro": "punte de comandă"
+    },
+    "ex": "The Chief Officer is on the bridge.",
+    "exTr": {
+     "ru": "Старпом на мостике.",
+     "ua": "Старпом на містку.",
+     "pl": "Chief Officer jest na mostku.",
+     "ro": "Ofițerul secund e pe puntea de comandă."
+    },
+    "forms": [
+     "bridge"
+    ]
+   },
+   {
+    "w": "engine room",
+    "ipa": "/ˈendʒɪn ruːm/",
+    "cyr": "э́нджин ру:м",
+    "tr": {
+     "en": "the space with the main engine and machinery",
+     "ru": "машинное отделение",
+     "ua": "машинне відділення",
+     "pl": "maszynownia",
+     "ro": "compartimentul mașini"
+    },
+    "ex": "Wear ear protection in the engine room.",
+    "exTr": {
+     "ru": "В машинном отделении надевайте средства защиты слуха.",
+     "ua": "У машинному відділенні вдягайте засоби захисту слуху.",
+     "pl": "W maszynowni noś ochronniki słuchu.",
+     "ro": "Purtați antifoane în compartimentul mașini."
+    },
+    "forms": [
+     "engine"
+    ]
+   },
+   {
+    "w": "galley",
+    "ipa": "/ˈɡæli/",
+    "cyr": "гэ́ли",
+    "tr": {
+     "en": "the ship's kitchen",
+     "ru": "камбуз",
+     "ua": "камбуз",
+     "pl": "kambuz",
+     "ro": "bucătăria navei"
+    },
+    "ex": "Lunch is ready in the galley at twelve.",
+    "exTr": {
+     "ru": "Обед на камбузе готов в двенадцать.",
+     "ua": "Обід на камбузі готовий о дванадцятій.",
+     "pl": "Obiad w kambuzie jest gotowy o dwunastej.",
+     "ro": "Prânzul e gata în bucătărie la douăsprezece."
+    },
+    "forms": [
+     "galley"
+    ]
+   },
+   {
+    "w": "muster station",
+    "ipa": "/ˈmʌstə ˈsteɪʃn/",
+    "cyr": "ма́стэ стэ́йшн",
+    "tr": {
+     "en": "the place where you go when the alarm sounds",
+     "ru": "место сбора",
+     "ua": "місце збору",
+     "pl": "miejsce zbiórki",
+     "ro": "punct de adunare"
+    },
+    "ex": "Your muster station is on the boat deck.",
+    "exTr": {
+     "ru": "Ваше место сбора — на шлюпочной палубе.",
+     "ua": "Ваше місце збору — на шлюпковій палубі.",
+     "pl": "Twoje miejsce zbiórki jest na pokładzie szalupowym.",
+     "ro": "Punctul dumneavoastră de adunare e pe puntea bărcilor."
+    },
+    "forms": [
+     "muster"
+    ]
+   },
+   {
+    "w": "lifejacket",
+    "ipa": "/ˈlaɪfdʒækɪt/",
+    "cyr": "ла́йфджэкит",
+    "tr": {
+     "en": "a jacket that keeps you floating in the water",
+     "ru": "спасательный жилет",
+     "ua": "рятувальний жилет",
+     "pl": "kamizelka ratunkowa",
+     "ro": "vestă de salvare"
+    },
+    "ex": "Your lifejacket is in your cabin.",
+    "exTr": {
+     "ru": "Ваш спасательный жилет — в каюте.",
+     "ua": "Ваш рятувальний жилет — у каюті.",
+     "pl": "Twoja kamizelka ratunkowa jest w kabinie.",
+     "ro": "Vesta dumneavoastră de salvare e în cabină."
+    },
+    "forms": [
+     "lifejacket",
+     "lifejackets"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Permission to come on board?",
+    "tr": {
+     "ru": "Разрешите подняться на борт?",
+     "ua": "Дозвольте піднятися на борт?",
+     "pl": "Pozwolenie na wejście na pokład?",
+     "ro": "Permiteți să urc la bord?"
+    },
+    "note": {
+     "en": "At the gangway, before you step on board.",
+     "ru": "У трапа, прежде чем ступить на борт.",
+     "ua": "Біля трапа, перш ніж ступити на борт.",
+     "pl": "Przy trapie, zanim wejdziesz na pokład.",
+     "ro": "La pasarelă, înainte să urcați la bord."
+    }
+   },
+   {
+    "en": "Say again, please.",
+    "tr": {
+     "ru": "Повторите, пожалуйста.",
+     "ua": "Повторіть, будь ласка.",
+     "pl": "Proszę powtórzyć.",
+     "ro": "Repetați, vă rog."
+    },
+    "note": {
+     "en": "When you did not hear or understand. On the radio, too.",
+     "ru": "Когда не расслышали или не поняли. И по радио тоже.",
+     "ua": "Коли не розчули або не зрозуміли. І по радіо теж.",
+     "pl": "Gdy nie usłyszałeś lub nie zrozumiałeś. Także przez radio.",
+     "ro": "Când nu ați auzit sau nu ați înțeles. Și la radio."
+    }
+   },
+   {
+    "en": "Where is my muster station?",
+    "tr": {
+     "ru": "Где моё место сбора?",
+     "ua": "Де моє місце збору?",
+     "pl": "Gdzie jest moje miejsce zbiórki?",
+     "ro": "Unde e punctul meu de adunare?"
+    },
+    "note": {
+     "en": "One of the first questions on a new ship.",
+     "ru": "Один из первых вопросов на новом судне.",
+     "ua": "Одне з перших питань на новому судні.",
+     "pl": "Jedno z pierwszych pytań na nowym statku.",
+     "ro": "Una dintre primele întrebări pe o navă nouă."
+    }
+   }
+  ],
+  "theory": {
+   "title": {
+    "en": "Your first day: why safety comes first",
+    "ru": "Первый день: почему сначала безопасность",
+    "ua": "Перший день: чому спершу безпека",
+    "pl": "Pierwszy dzień: dlaczego najpierw bezpieczeństwo",
+    "ro": "Prima zi: de ce siguranța vine întâi"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Familiarization and the alarm",
+      "ru": "Ознакомление и сигнал тревоги",
+      "ua": "Ознайомлення та сигнал тривоги",
+      "pl": "Zapoznanie i sygnał alarmowy",
+      "ro": "Familiarizarea și alarma"
+     },
+     "body": {
+      "en": "**STCW** (Regulation VI/1) says a new seafarer gets **safety familiarization** before being given duties on board: where to go, what to wear, who to report to.\n\n• The **general emergency alarm** is **seven or more short blasts followed by one long blast** (LSA Code, 7.2.1.1).\n• When you hear it, take your **lifejacket** and go to your **muster station**.\n• Your name, station and duty are on the **muster list**.",
+      "ru": "**STCW** (Правило VI/1) требует, чтобы новый моряк прошёл **ознакомление по безопасности** до того, как получит обязанности на борту: куда идти, что надеть, кому докладывать.\n\n• **Общесудовая тревога** — **семь или более коротких сигналов и один длинный** (Кодекс LSA, 7.2.1.1).\n• Услышав её, возьмите **спасательный жилет** и идите на **место сбора**.\n• Ваше имя, место и обязанность указаны в **расписании по тревогам** (muster list).",
+      "ua": "**STCW** (Правило VI/1) вимагає, щоб новий моряк пройшов **ознайомлення з безпеки** до того, як отримає обов'язки на борту: куди йти, що вдягти, кому доповідати.\n\n• **Загальносуднова тривога** — **сім або більше коротких сигналів і один довгий** (Кодекс LSA, 7.2.1.1).\n• Почувши її, візьміть **рятувальний жилет** і йдіть на **місце збору**.\n• Ваше ім'я, місце й обов'язок указані в **розкладі за тривогами** (muster list).",
+      "pl": "**STCW** (prawidło VI/1) wymaga, by nowy marynarz przeszedł **zapoznanie z bezpieczeństwem**, zanim dostanie obowiązki na statku: dokąd iść, co założyć, komu się meldować.\n\n• **Ogólny alarm awaryjny** to **siedem lub więcej krótkich sygnałów i jeden długi** (Kodeks LSA, 7.2.1.1).\n• Gdy go usłyszysz, weź **kamizelkę ratunkową** i idź na **miejsce zbiórki**.\n• Twoje nazwisko, miejsce i zadanie są na **liście alarmowej** (muster list).",
+      "ro": "**STCW** (Regula VI/1) cere ca un navigator nou să facă **familiarizarea de siguranță** înainte de a primi sarcini la bord: unde să meargă, ce să poarte, cui să raporteze.\n\n• **Alarma generală de urgență** înseamnă **șapte sau mai multe sunete scurte urmate de unul lung** (Codul LSA, 7.2.1.1).\n• Când o auziți, luați **vesta de salvare** și mergeți la **punctul de adunare**.\n• Numele, punctul și sarcina dumneavoastră sunt pe **rolul de alarmă** (muster list)."
+     },
+     "tip": {
+      "en": "If you did not understand an order, say \"Say again, please\". Nobody on board expects you to guess.",
+      "ru": "Если не поняли команду, скажите «Say again, please». На борту никто не ждёт, что вы будете угадывать.",
+      "ua": "Якщо не зрозуміли команду, скажіть «Say again, please». На борту ніхто не чекає, що ви вгадуватимете.",
+      "pl": "Jeśli nie zrozumiałeś polecenia, powiedz „Say again, please”. Nikt na statku nie oczekuje, że będziesz zgadywać.",
+      "ro": "Dacă nu ați înțeles un ordin, spuneți „Say again, please”. Nimeni la bord nu se așteaptă să ghiciți."
+     }
+    }
+   ]
+  },
+  "dialogue": {
+   "title": {
+    "en": "At the gangway",
+    "ru": "У трапа",
+    "ua": "Біля трапа",
+    "pl": "Przy trapie",
+    "ro": "La pasarelă"
+   },
+   "scene": {
+    "en": "A new AB arrives at the ship. The Third Officer is on watch at the gangway.",
+    "ru": "Новый матрос (AB) прибывает на судно. У трапа несёт вахту третий помощник.",
+    "ua": "Новий матрос (AB) прибуває на судно. Біля трапа несе вахту третій помічник.",
+    "pl": "Nowy AB przybywa na statek. Przy trapie wachtę pełni Third Officer.",
+    "ro": "Un AB nou ajunge la navă. La pasarelă e de cart ofițerul trei."
+   },
+   "lines": [
+    {
+     "speaker": "AB",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Good morning. Permission to come on board? I'm the new AB, Ramon Cruz."
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Good morning, Ramon. Welcome on board. Can I see your passport and seaman's book, please?"
+    },
+    {
+     "speaker": "AB",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Here you are. Sorry, where do I go now?"
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Go to the ship's office first. The Chief Officer will do your safety familiarization at ten o'clock."
+    },
+    {
+     "speaker": "AB",
+     "accent": "filipino",
+     "gender": "male",
+     "text": "Ten o'clock. Thank you. And where is my muster station?"
+    },
+    {
+     "speaker": "Third Officer",
+     "accent": "british",
+     "gender": "female",
+     "text": "Muster station two, on the boat deck. It's on the muster list in your cabin."
+    }
+   ],
+   "lineTr": [
+    {
+     "ru": "Доброе утро. Разрешите подняться на борт? Я новый AB, Рамон Крус.",
+     "ua": "Доброго ранку. Дозвольте піднятися на борт? Я новий AB, Рамон Крус.",
+     "pl": "Dzień dobry. Pozwolenie na wejście na pokład? Jestem nowym AB, Ramon Cruz.",
+     "ro": "Bună dimineața. Permiteți să urc la bord? Sunt noul AB, Ramon Cruz."
+    },
+    {
+     "ru": "Доброе утро, Рамон. Добро пожаловать на борт. Можно ваш паспорт и мореходную книжку?",
+     "ua": "Доброго ранку, Рамоне. Ласкаво просимо на борт. Можна ваш паспорт і посвідчення моряка?",
+     "pl": "Dzień dobry, Ramon. Witamy na pokładzie. Poproszę paszport i książeczkę żeglarską.",
+     "ro": "Bună dimineața, Ramon. Bine ați venit la bord. Pot să văd pașaportul și carnetul de marinar, vă rog?"
+    },
+    {
+     "ru": "Пожалуйста. Простите, куда мне теперь идти?",
+     "ua": "Прошу. Вибачте, куди мені тепер іти?",
+     "pl": "Proszę. Przepraszam, dokąd mam teraz iść?",
+     "ro": "Poftiți. Scuzați-mă, unde merg acum?"
+    },
+    {
+     "ru": "Сначала в судовую канцелярию. Старпом проведёт ваше ознакомление по безопасности в десять часов.",
+     "ua": "Спершу до суднової канцелярії. Старпом проведе ваше ознайомлення з безпеки о десятій.",
+     "pl": "Najpierw do biura statku. Chief Officer przeprowadzi twoje zapoznanie z bezpieczeństwem o dziesiątej.",
+     "ro": "Mai întâi la biroul navei. Ofițerul secund vă face familiarizarea de siguranță la ora zece."
+    },
+    {
+     "ru": "В десять. Спасибо. А где моё место сбора?",
+     "ua": "О десятій. Дякую. А де моє місце збору?",
+     "pl": "O dziesiątej. Dziękuję. A gdzie jest moje miejsce zbiórki?",
+     "ro": "La zece. Mulțumesc. Și unde e punctul meu de adunare?"
+    },
+    {
+     "ru": "Место сбора номер два, на шлюпочной палубе. Оно указано в расписании по тревогам у вас в каюте.",
+     "ua": "Місце збору номер два, на шлюпковій палубі. Воно вказане в розкладі за тривогами у вашій каюті.",
+     "pl": "Miejsce zbiórki numer dwa, na pokładzie szalupowym. Jest na liście alarmowej w twojej kabinie.",
+     "ro": "Punctul de adunare doi, pe puntea bărcilor. E pe rolul de alarmă din cabina dumneavoastră."
+    }
+   ],
+   "questions": [
+    {
+     "q": "When is the safety familiarization?",
+     "options": [
+      "At ten o'clock",
+      "After lunch",
+      "Tomorrow",
+      "At nine o'clock"
+     ],
+     "correct": 0,
+     "why": {
+      "en": "\"The Chief Officer will do your safety familiarization at ten o'clock.\"",
+      "ru": "«…at ten o'clock» — в десять часов.",
+      "ua": "«…at ten o'clock» — о десятій.",
+      "pl": "„…at ten o'clock” — o dziesiątej.",
+      "ro": "„…at ten o'clock” — la ora zece."
+     }
+    },
+    {
+     "q": "Where is Ramon's muster station?",
+     "options": [
+      "In the galley",
+      "In the engine room",
+      "On the bridge",
+      "On the boat deck"
+     ],
+     "correct": 3,
+     "why": {
+      "en": "\"Muster station two, on the boat deck.\"",
+      "ru": "«…on the boat deck» — на шлюпочной палубе.",
+      "ua": "«…on the boat deck» — на шлюпковій палубі.",
+      "pl": "„…on the boat deck” — na pokładzie szalupowym.",
+      "ro": "„…on the boat deck” — pe puntea bărcilor."
+     }
+    }
+   ]
+  },
+  "rule": {
+   "title": {
+    "en": "Polite questions: Can I…? / Could you…?",
+    "ru": "Вежливые вопросы: Can I…? / Could you…?",
+    "ua": "Ввічливі питання: Can I…? / Could you…?",
+    "pl": "Uprzejme pytania: Can I…? / Could you…?",
+    "ro": "Întrebări politicoase: Can I…? / Could you…?"
+   },
+   "body": {
+    "en": "• To ask for permission — **Can I** see your passport? **Can I** come on board?\n• To ask someone to do something — **Could you** say that again, **please**? **Could you** show me the way?\n• **Could** is a little more polite than **can**. Add **please** and you are safe with anyone on board, from the Master to the cook.",
+    "ru": "• Чтобы спросить разрешения — **Can I** see your passport? **Can I** come on board?\n• Чтобы попросить что-то сделать — **Could you** say that again, **please**? **Could you** show me the way?\n• **Could** звучит чуть вежливее, чем **can**. Добавьте **please** — и так можно говорить с кем угодно на борту, от капитана до повара.",
+    "ua": "• Щоб попросити дозволу — **Can I** see your passport? **Can I** come on board?\n• Щоб попросити щось зробити — **Could you** say that again, **please**? **Could you** show me the way?\n• **Could** звучить трохи ввічливіше, ніж **can**. Додайте **please** — і так можна говорити з будь-ким на борту, від капітана до кухаря.",
+    "pl": "• Prośba o pozwolenie — **Can I** see your passport? **Can I** come on board?\n• Prośba, by ktoś coś zrobił — **Could you** say that again, **please**? **Could you** show me the way?\n• **Could** jest trochę grzeczniejsze niż **can**. Dodaj **please** i możesz tak mówić do każdego na statku, od kapitana po kucharza.",
+    "ro": "• Ca să cereți voie — **Can I** see your passport? **Can I** come on board?\n• Ca să rugați pe cineva să facă ceva — **Could you** say that again, **please**? **Could you** show me the way?\n• **Could** e puțin mai politicos decât **can**. Adăugați **please** și puteți vorbi așa cu oricine la bord, de la comandant la bucătar."
+   },
+   "examples": [
+    "Can I see your seaman's book, please?",
+    "Could you say that again, please?"
+   ],
+   "exampleTr": [
+    {
+     "ru": "Можно вашу мореходную книжку?",
+     "ua": "Можна ваше посвідчення моряка?",
+     "pl": "Poproszę książeczkę żeglarską.",
+     "ro": "Pot să văd carnetul de marinar, vă rog?"
+    },
+    {
+     "ru": "Не могли бы вы повторить?",
+     "ua": "Чи не могли б ви повторити?",
+     "pl": "Czy mógłby pan powtórzyć?",
+     "ro": "Ați putea repeta, vă rog?"
+    }
+   ]
+  },
+  "exercises": [
+   {
+    "type": "match",
+    "pairs": [
+     {
+      "en": "bridge",
+      "tr": {
+       "en": "where the ship is navigated",
+       "ru": "мостик",
+       "ua": "місток",
+       "pl": "mostek",
+       "ro": "punte de comandă"
+      }
+     },
+     {
+      "en": "galley",
+      "tr": {
+       "en": "the ship's kitchen",
+       "ru": "камбуз",
+       "ua": "камбуз",
+       "pl": "kambuz",
+       "ro": "bucătăria navei"
+      }
+     },
+     {
+      "en": "gangway",
+      "tr": {
+       "en": "walkway to the shore",
+       "ru": "трап",
+       "ua": "трап",
+       "pl": "trap",
+       "ro": "pasarelă"
+      }
+     },
+     {
+      "en": "lifejacket",
+      "tr": {
+       "en": "keeps you floating",
+       "ru": "спасательный жилет",
+       "ua": "рятувальний жилет",
+       "pl": "kamizelka ratunkowa",
+       "ro": "vestă de salvare"
+      }
+     }
+    ]
+   },
+   {
+    "type": "listen",
+    "say": "Go to your muster station.",
+    "options": [
+     "Go to your muster station.",
+     "Go to the engine room.",
+     "Go to the gangway.",
+     "Go to the galley."
+    ],
+    "correct": 0,
+    "prompt": {
+     "en": "Listen and choose what you heard",
+     "ru": "Послушайте и выберите, что прозвучало",
+     "ua": "Послухайте й виберіть, що прозвучало",
+     "pl": "Posłuchaj i wybierz, co usłyszałeś",
+     "ro": "Ascultați și alegeți ce ați auzit"
+    }
+   },
+   {
+    "type": "gap",
+    "q": "___ you say that again, please?",
+    "options": [
+     "Is",
+     "Do",
+     "Could",
+     "Are"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Could you… please? — a polite request.",
+     "ru": "Could you… please? — вежливая просьба.",
+     "ua": "Could you… please? — ввічливе прохання.",
+     "pl": "Could you… please? — grzeczna prośba.",
+     "ro": "Could you… please? — o rugăminte politicoasă."
+    }
+   },
+   {
+    "type": "pick",
+    "q": {
+     "en": "Ask: \"Where is my muster station?\"",
+     "ru": "Спросите: «Где моё место сбора?»",
+     "ua": "Запитайте: «Де моє місце збору?»",
+     "pl": "Zapytaj: „Gdzie jest moje miejsce zbiórki?”",
+     "ro": "Întrebați: „Unde e punctul meu de adunare?”"
+    },
+    "options": [
+     "Where is my muster station?",
+     "Where my muster station is?",
+     "Where is my muster list?",
+     "What is my muster station?"
+    ],
+    "correct": 0,
+    "why": {
+     "en": "A question: Where is + the thing.",
+     "ru": "Вопрос: Where is + предмет.",
+     "ua": "Питання: Where is + предмет.",
+     "pl": "Pytanie: Where is + rzecz.",
+     "ro": "Întrebare: Where is + lucrul."
+    }
+   },
+   {
+    "type": "order",
+    "words": [
+     "come",
+     "on",
+     "board?",
+     "Permission",
+     "to"
+    ],
+    "answer": "Permission to come on board?",
+    "hint": {
+     "en": "What you say at the gangway",
+     "ru": "Что говорят у трапа",
+     "ua": "Що кажуть біля трапа",
+     "pl": "Co mówisz przy trapie",
+     "ro": "Ce spuneți la pasarelă"
+    }
+   },
+   {
+    "type": "type",
+    "say": "Say again, please.",
+    "answer": "Say again, please.",
+    "alts": [
+     "say again please",
+     "Say again please"
+    ]
+   }
+  ],
+  "test": [
+   {
+    "q": "The general emergency alarm is…",
+    "options": [
+     "three long blasts",
+     "seven or more short blasts and one long blast",
+     "one long blast",
+     "a bell in the mess"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "LSA Code 7.2.1.1: seven or more short blasts followed by one long blast.",
+     "ru": "Кодекс LSA 7.2.1.1: семь или более коротких и один длинный.",
+     "ua": "Кодекс LSA 7.2.1.1: сім або більше коротких і один довгий.",
+     "pl": "Kodeks LSA 7.2.1.1: siedem lub więcej krótkich i jeden długi.",
+     "ro": "Codul LSA 7.2.1.1: șapte sau mai multe scurte și unul lung."
+    }
+   },
+   {
+    "q": "You did not hear an order. You say:",
+    "options": [
+     "No.",
+     "Say again, please.",
+     "Repeat yourself.",
+     "What?"
+    ],
+    "correct": 1,
+    "why": {
+     "en": "\"Say again, please\" is the standard, polite way.",
+     "ru": "«Say again, please» — стандартно и вежливо.",
+     "ua": "«Say again, please» — стандартно й ввічливо.",
+     "pl": "„Say again, please” — standardowo i grzecznie.",
+     "ro": "„Say again, please” — standard și politicos."
+    }
+   },
+   {
+    "q": "The ship's kitchen is the…",
+    "options": [
+     "gangway",
+     "bridge",
+     "engine room",
+     "galley"
+    ],
+    "correct": 3,
+    "why": {
+     "en": "Galley: the ship's kitchen.",
+     "ru": "Galley — камбуз.",
+     "ua": "Galley — камбуз.",
+     "pl": "Galley — kambuz.",
+     "ro": "Galley — bucătăria navei."
+    }
+   },
+   {
+    "q": "___ I see your passport, please?",
+    "options": [
+     "Am",
+     "Do",
+     "Can",
+     "Have"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Can I…? — asking for permission.",
+     "ru": "Can I…? — просьба о разрешении.",
+     "ua": "Can I…? — прохання про дозвіл.",
+     "pl": "Can I…? — prośba o pozwolenie.",
+     "ro": "Can I…? — cererea permisiunii."
+    }
+   },
+   {
+    "q": "When the alarm sounds, you take your lifejacket and go to…",
+    "options": [
+     "the gangway",
+     "the galley",
+     "your muster station",
+     "your cabin"
+    ],
+    "correct": 2,
+    "why": {
+     "en": "Lifejacket, then the muster station on the muster list.",
+     "ru": "Жилет — и на место сбора по расписанию.",
+     "ua": "Жилет — і на місце збору за розкладом.",
+     "pl": "Kamizelka, potem miejsce zbiórki z listy alarmowej.",
+     "ro": "Vesta, apoi punctul de adunare de pe rol."
+    }
+   }
+  ]
+ }
+}
