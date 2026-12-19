@@ -51,12 +51,12 @@ const COPY: Record<string, CourseSales> = {
   },
   ru: {
     eyebrow: "Это был пробный урок",
-    title: "Понравилось? В полном курсе {lessons} таких уроков — только больше",
+    title: "Понравилось? В полном курсе таких уроков — {lessons}, и каждый больше",
     hookLow: "У вас {pct}%. Полные уроки идут спокойнее и глубже: каждое слово с озвучкой, больше аудирования и объяснение под каждым ответом.",
     hookHigh: "{pct}% — отлично. Полные уроки ведут дальше: реальные ситуации вашей службы и должности, шаг за шагом.",
     courseTitle: "Что в полном курсе",
     course: [
-      { t: "{lessons} уроков примерно по 45 минут", d: "Приход на судно, собеседование в крюинге, VTS и лоцман, учения, PSC, швартовка, бункеровка, блэкаут и другое." },
+      { t: "Уроков: {lessons}, примерно по 45 минут", d: "Приход на судно, собеседование в крюинге, VTS и лоцман, учения, PSC, швартовка, бункеровка, блэкаут и другое." },
       { t: "Шесть треков", d: "Для всех, палуба, машина, танкеры, офшор и камбуз — для рядовых и для офицеров." },
       { t: "Каждый урок целиком", d: "24 слова с озвучкой, 12 фраз, теория: что говорят SOLAS, STCW или MARPOL, два диалога с живыми акцентами, две темы грамматики, 20 упражнений и тест из 15 вопросов." },
       { t: "На вашем языке", d: "Перевод под каждым английским предложением и объяснение под каждым ответом: русский, украинский, польский, румынский." },
@@ -75,12 +75,12 @@ const COPY: Record<string, CourseSales> = {
   },
   ua: {
     eyebrow: "Це був пробний урок",
-    title: "Сподобалося? У повному курсі {lessons} таких уроків — тільки більших",
+    title: "Сподобалося? У повному курсі таких уроків — {lessons}, і кожен більший",
     hookLow: "У вас {pct}%. Повні уроки йдуть спокійніше й глибше: кожне слово з озвученням, більше аудіювання й пояснення під кожною відповіддю.",
     hookHigh: "{pct}% — чудово. Повні уроки ведуть далі: реальні ситуації вашої служби й посади, крок за кроком.",
     courseTitle: "Що в повному курсі",
     course: [
-      { t: "{lessons} уроків приблизно по 45 хвилин", d: "Прихід на судно, співбесіда в крюїнгу, VTS і лоцман, навчання, PSC, швартування, бункерування, блекаут та інше." },
+      { t: "Уроків: {lessons}, приблизно по 45 хвилин", d: "Прихід на судно, співбесіда в крюїнгу, VTS і лоцман, навчання, PSC, швартування, бункерування, блекаут та інше." },
       { t: "Шість треків", d: "Для всіх, палуба, машина, танкери, офшор і камбуз — для рядових і для офіцерів." },
       { t: "Кожен урок повністю", d: "24 слова з озвученням, 12 фраз, теорія: що кажуть SOLAS, STCW чи MARPOL, два діалоги зі справжніми акцентами, дві теми граматики, 20 вправ і тест із 15 питань." },
       { t: "Вашою мовою", d: "Переклад під кожним англійським реченням і пояснення під кожною відповіддю: російська, українська, польська, румунська." },
@@ -99,12 +99,12 @@ const COPY: Record<string, CourseSales> = {
   },
   pl: {
     eyebrow: "To była lekcja próbna",
-    title: "Podobało się? Pełny kurs to {lessons} takich lekcji — tylko większych",
+    title: "Podobało się? Takich lekcji w pełnym kursie jest: {lessons}, a każda większa",
     hookLow: "Masz {pct}%. Pełne lekcje idą spokojniej i głębiej: każde słowo z nagraniem, więcej słuchania i wyjaśnienie pod każdą odpowiedzią.",
     hookHigh: "{pct}% — świetnie. Pełne lekcje prowadzą dalej: prawdziwe sytuacje twojego działu i stanowiska, krok po kroku.",
     courseTitle: "Co jest w pełnym kursie",
     course: [
-      { t: "{lessons} lekcji po około 45 minut", d: "Wejście na statek, rozmowa w agencji, VTS i pilot, ćwiczenia, PSC, cumowanie, bunkrowanie, blackout i więcej." },
+      { t: "Lekcje: {lessons}, po około 45 minut", d: "Wejście na statek, rozmowa w agencji, VTS i pilot, ćwiczenia, PSC, cumowanie, bunkrowanie, blackout i więcej." },
       { t: "Sześć ścieżek", d: "Dla wszystkich, pokład, maszynownia, tankowce, offshore i kambuz — dla załogi szeregowej i oficerów." },
       { t: "Każda lekcja w całości", d: "24 słowa z nagraniem, 12 zwrotów, teoria: co mówią SOLAS, STCW lub MARPOL, dwa dialogi z prawdziwymi akcentami, dwa tematy gramatyki, 20 ćwiczeń i test z 15 pytań." },
       { t: "W twoim języku", d: "Tłumaczenie pod każdym angielskim zdaniem i wyjaśnienie pod każdą odpowiedzią: rosyjski, ukraiński, polski, rumuński." },
@@ -123,12 +123,12 @@ const COPY: Record<string, CourseSales> = {
   },
   ro: {
     eyebrow: "Aceasta a fost lecția de probă",
-    title: "V-a plăcut? Cursul complet are {lessons} lecții ca aceasta — doar mai mari",
+    title: "V-a plăcut? Lecții ca aceasta în cursul complet: {lessons}, fiecare mai mare",
     hookLow: "Ați obținut {pct}%. Lecțiile complete merg mai încet și mai în profunzime: fiecare cuvânt cu înregistrare, mai mult ascultare și o explicație sub fiecare răspuns.",
     hookHigh: "{pct}% — bravo. Lecțiile complete vă duc mai departe: situații reale din departamentul și funcția dumneavoastră, pas cu pas.",
     courseTitle: "Ce conține cursul complet",
     course: [
-      { t: "{lessons} lecții de circa 45 de minute", d: "Îmbarcarea, interviul la agenție, VTS și pilotul, exercițiile, PSC, legarea navei, buncherarea, blackout-ul și altele." },
+      { t: "Lecții: {lessons}, de circa 45 de minute", d: "Îmbarcarea, interviul la agenție, VTS și pilotul, exercițiile, PSC, legarea navei, buncherarea, blackout-ul și altele." },
       { t: "Șase trasee", d: "Pentru toți, punte, mașini, tancuri, offshore și bucătărie — pentru personal nebrevetat și ofițeri." },
       { t: "Fiecare lecție întreagă", d: "24 de cuvinte cu înregistrare, 12 expresii, teorie: ce spun SOLAS, STCW sau MARPOL, două dialoguri cu accente reale, două teme de gramatică, 20 de exerciții și un test de 15 întrebări." },
       { t: "În limba dumneavoastră", d: "Traducere sub fiecare propoziție în engleză și explicație sub fiecare răspuns: rusă, ucraineană, poloneză, română." },

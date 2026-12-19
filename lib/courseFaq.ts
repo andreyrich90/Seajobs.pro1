@@ -32,7 +32,7 @@ const FAQ: Record<Lang, CourseFaq> = {
       { q: "Для каких должностей курс?", a: "Для всех — от OS, Wiper и Cook до офицеров. Общие уроки (приход на судно, собеседование в крюинге, цифры, безопасность, учения, медицинская помощь, жизнь на борту, Port State Control) — для всех; затем уроки палубы и машины, каждый с пометкой: для рядовых или для офицеров, уроки для экипажей танкеров и офшора и уроки камбуза для поваров и стюардов." },
       { q: "Что входит в один урок?", a: "24 слова с британским произношением и озвучкой, 12 готовых фраз, короткая теория о том, что говорят СОЛАС, ПДНВ, МАРПОЛ или МКУБ, два диалога с настоящими акцентами, две темы грамматики, 20 упражнений и тест из 15 вопросов с объяснениями. Урок разбит на шаги: можно остановиться после любого и вернуться позже." },
       { q: "Можно ли заниматься на судне, с телефона?", a: "Да. Курс работает в браузере телефона, ничего устанавливать не нужно. Нажмите любое английское слово — услышите его и увидите перевод; диалог можно перематывать и замедлять до 0,8×. Записи — короткие файлы, которые проигрываются и на медленном судовом интернете." },
-      { q: "Сколько всего уроков?", a: "{n} уроков в шести треках: для всех, палуба, машина, танкеры, офшор и камбуз. Полный список — на этой странице, бесплатный урок отмечен." },
+      { q: "Сколько всего уроков?", a: "Всего уроков — {n}, в шести треках: для всех, палуба, машина, танкеры, офшор и камбуз. Полный список — на этой странице, бесплатный урок отмечен." },
     ],
   },
   ua: {
@@ -44,7 +44,7 @@ const FAQ: Record<Lang, CourseFaq> = {
       { q: "Для яких посад курс?", a: "Для всіх — від OS, Wiper і Cook до офіцерів. Спільні уроки (прихід на судно, співбесіда в крюїнгу, цифри, безпека, навчання, медична допомога, життя на борту, Port State Control) — для всіх; далі уроки палуби й машини, кожен із позначкою: для рядових чи для офіцерів, уроки для екіпажів танкерів і офшору і уроки камбуза для кухарів і стюардів." },
       { q: "Що входить в один урок?", a: "24 слова з британською вимовою й озвученням, 12 готових фраз, коротка теорія про те, що кажуть СОЛАС, ПДНВ, МАРПОЛ чи МКУБ, два діалоги зі справжніми акцентами, дві теми граматики, 20 вправ і тест із 15 питань із поясненнями. Урок розбитий на кроки: можна зупинитися після будь-якого й повернутися пізніше." },
       { q: "Чи можна займатися на судні, з телефона?", a: "Так. Курс працює в браузері телефона, нічого встановлювати не треба. Натисніть будь-яке англійське слово — почуєте його й побачите переклад; діалог можна перемотувати й сповільнювати до 0,8×. Записи — короткі файли, які програються й на повільному судновому інтернеті." },
-      { q: "Скільки всього уроків?", a: "{n} уроків у шести треках: для всіх, палуба, машина, танкери, офшор і камбуз. Повний список — на цій сторінці, безкоштовний урок позначено." },
+      { q: "Скільки всього уроків?", a: "Усього уроків — {n}, у шести треках: для всіх, палуба, машина, танкери, офшор і камбуз. Повний список — на цій сторінці, безкоштовний урок позначено." },
     ],
   },
   pl: {
@@ -56,7 +56,7 @@ const FAQ: Record<Lang, CourseFaq> = {
       { q: "Dla jakich stanowisk jest kurs?", a: "Dla wszystkich — od OS, Wiper i Cook po oficerów. Lekcje wspólne (wejście na statek, rozmowa w agencji, liczby, bezpieczeństwo, ćwiczenia, pomoc medyczna, życie na statku, Port State Control) są dla wszystkich; dalej lekcje pokładu i maszynowni, każda oznaczona: dla załogi szeregowej lub dla oficerów, lekcje dla załóg tankowców i offshore oraz lekcje kambuza dla kucharzy i stewardów." },
       { q: "Co jest w jednej lekcji?", a: "24 słowa z brytyjską wymową i nagraniem, 12 gotowych zwrotów, krótka teoria o tym, co mówią SOLAS, STCW, MARPOL lub Kodeks ISM, dwa dialogi z prawdziwymi akcentami, dwa tematy gramatyczne, 20 ćwiczeń i test z 15 pytań z objaśnieniami. Lekcja jest podzielona na kroki: możesz przerwać po dowolnym i wrócić później." },
       { q: "Czy mogę uczyć się na statku, na telefonie?", a: "Tak. Kurs działa w przeglądarce telefonu, bez instalowania aplikacji. Dotknij dowolnego angielskiego słowa, by je usłyszeć i zobaczyć znaczenie; dialog można przewijać i zwalniać do 0,8×. Nagrania to krótkie pliki, które grają nawet przy wolnym internecie na statku." },
-      { q: "Ile jest lekcji?", a: "{n} lekcji w sześciu ścieżkach: dla wszystkich, pokład, maszynownia, tankowce, offshore i kambuz. Pełna lista jest na tej stronie, z zaznaczoną darmową lekcją." },
+      { q: "Ile jest lekcji?", a: "Lekcji jest {n}, w sześciu ścieżkach: dla wszystkich, pokład, maszynownia, tankowce, offshore i kambuz. Pełna lista jest na tej stronie, z zaznaczoną darmową lekcją." },
     ],
   },
   ro: {
@@ -68,7 +68,7 @@ const FAQ: Record<Lang, CourseFaq> = {
       { q: "Pentru ce funcții este cursul?", a: "Pentru toți — de la OS, Wiper și Cook până la ofițeri. Lecțiile comune (îmbarcarea, interviul la agenție, cifrele, siguranța, exercițiile, ajutorul medical, viața la bord, Port State Control) sunt pentru toți; apoi lecțiile de punte și mașini, fiecare marcată pentru personal nebrevetat sau ofițeri, lecții pentru echipajele de tancuri și offshore și lecțiile de bucătărie pentru bucătari și stewarzi." },
       { q: "Ce conține o lecție?", a: "24 de cuvinte cu pronunție britanică și înregistrare, 12 expresii întregi, o scurtă teorie despre ce spun SOLAS, STCW, MARPOL sau Codul ISM, două dialoguri cu accente reale, două teme de gramatică, 20 de exerciții și un test de 15 întrebări cu explicații. Lecția e împărțită în pași: te poți opri după oricare și reveni mai târziu." },
       { q: "Pot învăța la bord, pe telefon?", a: "Da. Cursul merge în browserul telefonului, fără aplicație de instalat. Atinge orice cuvânt englezesc ca să-l auzi și să-i vezi sensul; dialogul se poate derula și încetini la 0,8×. Înregistrările sunt fișiere scurte care merg și pe internetul lent de la bord." },
-      { q: "Câte lecții sunt?", a: "{n} lecții în șase trasee: pentru toți, punte, mașini, tancuri, offshore și bucătărie. Lista completă e pe această pagină, cu lecția gratuită marcată." },
+      { q: "Câte lecții sunt?", a: "Numărul de lecții: {n}, în șase trasee: pentru toți, punte, mașini, tancuri, offshore și bucătărie. Lista completă e pe această pagină, cu lecția gratuită marcată." },
     ],
   },
 };
