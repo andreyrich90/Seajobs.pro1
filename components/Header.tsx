@@ -7,7 +7,7 @@ import { usePathname } from "next/navigation";
 import {
   Anchor, Globe, ChevronDown, ChevronRight, LogIn, Briefcase, MessageSquare,
   Newspaper, LayoutDashboard, Menu, X, ShieldCheck, UserPlus, Sun, Moon,
-  Ship, Wind, Sailboat, Waves, Fish, BookOpen, TrendingUp, FileText, Library, GraduationCap } from "lucide-react";
+  Ship, Wind, Sailboat, Waves, Fish, BookOpen, TrendingUp, FileText, Library, GraduationCap, Languages } from "lucide-react";
 import { LANGS } from "@/lib/langs";
 import { GUIDES_UI, HANDBOOK_UI } from "@/lib/guidesUi";
 import { useLang } from "@/components/LangProvider";
@@ -18,12 +18,12 @@ import { supabase } from "@/lib/supabase/client";
 import NotificationBell from "@/components/NotificationBell";
 
 // Header-only copy that isn't part of the main T map (tagline + fleet menu).
-const HDR: Record<string, { tagline: string; fleetTitle: string; allJobs: string; tests: string }> = {
-  en: { tagline: "Maritime jobs from crewing agencies across Europe", fleetTitle: "By fleet type", allJobs: "All vacancies", tests: "Tests" },
-  ru: { tagline: "Морская работа от крюингов по всей Европе", fleetTitle: "По типу флота", allJobs: "Все вакансии", tests: "Тесты" },
-  ua: { tagline: "Морська робота від крюїнгів по всій Європі", fleetTitle: "За типом флоту", allJobs: "Усі вакансії", tests: "Тести" },
-  pl: { tagline: "Praca na morzu od agencji crewingowych w całej Europie", fleetTitle: "Według typu floty", allJobs: "Wszystkie oferty", tests: "Testy" },
-  ro: { tagline: "Joburi maritime de la agenții de crewing din toată Europa", fleetTitle: "După tipul flotei", allJobs: "Toate posturile", tests: "Teste" },
+const HDR: Record<string, { tagline: string; fleetTitle: string; allJobs: string; tests: string; english: string }> = {
+  en: { tagline: "Maritime jobs from crewing agencies across Europe", fleetTitle: "By fleet type", allJobs: "All vacancies", tests: "Tests", english: "English" },
+  ru: { tagline: "Морская работа от крюингов по всей Европе", fleetTitle: "По типу флота", allJobs: "Все вакансии", tests: "Тесты", english: "Английский" },
+  ua: { tagline: "Морська робота від крюїнгів по всій Європі", fleetTitle: "За типом флоту", allJobs: "Усі вакансії", tests: "Тести", english: "Англійська" },
+  pl: { tagline: "Praca na morzu od agencji crewingowych w całej Europie", fleetTitle: "Według typu floty", allJobs: "Wszystkie oferty", tests: "Testy", english: "Angielski" },
+  ro: { tagline: "Joburi maritime de la agenții de crewing din toată Europa", fleetTitle: "După tipul flotei", allJobs: "Toate posturile", tests: "Teste", english: "Engleză" },
 };
 
 const FLEET_ICON: Record<FleetKey, typeof Ship> = {
@@ -59,6 +59,8 @@ export default function Header() {
     // The Marlins / CES trainer (/test-prep): a short word, since the desktop
     // row is at its width limit (see the note at "For companies").
     { label: hdr.tests, icon: GraduationCap, href: "/test-prep" },
+    // The maritime English course (19 December 2026, the owner's wish).
+    { label: hdr.english, icon: Languages, href: "/english-courses-for-seafarers" },
     { label: t.nav_salaries, icon: TrendingUp, href: "/salaries" },
     { label: t.nav_forum, icon: MessageSquare, href: "/forum" },
     { label: t.nav_news,  icon: Newspaper,     href: "/news" },
@@ -222,8 +224,13 @@ export default function Header() {
 
             {nav.map((n) => (
               <Link key={n.href} href={n.href}
-                className="flex items-center gap-1.5 rounded-lg px-2.5 py-2 text-sm font-semibold text-foam transition hover:bg-white/5 hover:text-brassInk">
-                <n.icon size={16} className="text-mist" /> {n.label}
+                className="whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-semibold text-foam transition hover:bg-white/5 hover:text-brassInk">
+                {/* No icons in the desktop row since the English course joined
+                    it (19 December 2026): with them "Английский" pushed the row
+                    past its width at 1280 in Russian and Ukrainian. Measured on
+                    the live site without icons, signed out: 88 px to spare in
+                    Russian, the narrowest. The phone menu keeps them. */}
+                {n.label}
               </Link>
             ))}
 

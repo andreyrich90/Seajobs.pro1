@@ -8,6 +8,8 @@ import {
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Link } from "@/i18n/navigation";
+import CoursePitch from "@/components/CoursePitch";
+import type { CourseSales } from "@/lib/courseSales";
 import { supabase } from "@/lib/supabase/client";
 import type { Lang } from "@/lib/langs";
 import type { CourseCopy } from "@/lib/courseCopy";
@@ -498,7 +500,11 @@ function ReportMistake({ slug, step, locale, c }: { slug: string; step: string; 
 
 type Picked = { tok: string; w?: WordView } | null;
 
-export default function LessonClient({ lesson, copy: c, locale }: { lesson: LessonView; copy: CourseCopy; locale: Lang }) {
+export default function LessonClient({ lesson, copy: c, locale, pitch }: {
+  lesson: LessonView; copy: CourseCopy; locale: Lang;
+  /** the trial's subscription pitch: copy, the price and the paid lesson count */
+  pitch?: { s: CourseSales; price: string; lessons: number };
+}) {
   const [step, setStep] = useState(0);
   const [picked, setPicked] = useState<Picked>(null);
   const [showText, setShowText] = useState(false);
@@ -813,20 +819,26 @@ export default function LessonClient({ lesson, copy: c, locale }: { lesson: Less
                       </div>
                     </div>
                     <div className="mt-5 border-t border-white/10 pt-4">
-                      {!lesson.free ? null : more ? (
-                        <p className="flex items-center gap-1.5 text-sm text-teal"><CheckCircle2 size={16} /> {c.thanks}</p>
-                      ) : (
-                        <button
-                          type="button" onClick={() => { setMore(true); beacon("more"); }}
-                          className="rounded-xl bg-gradient-to-br from-brass to-brass2 px-5 py-2.5 text-sm font-bold text-[#061523]"
-                        >
-                          {c.wantMore}
-                        </button>
-                      )}
-                      {lesson.free && <p className="mt-3 text-sm text-mist">{c.subLine}</p>}
+                      {lesson.free && pitch ? (
+                        <CoursePitch s={pitch.s} price={pitch.price} lessons={pitch.lessons} pct={pct} onCta={() => { if (!more) { setMore(true); beacon("more"); } }} />
+                      ) : lesson.free ? (
+                        <>
+                          {more ? (
+                            <p className="flex items-center gap-1.5 text-sm text-teal"><CheckCircle2 size={16} /> {c.thanks}</p>
+                          ) : (
+                            <button
+                              type="button" onClick={() => { setMore(true); beacon("more"); }}
+                              className="rounded-xl bg-gradient-to-br from-brass to-brass2 px-5 py-2.5 text-sm font-bold text-[#061523]"
+                            >
+                              {c.wantMore}
+                            </button>
+                          )}
+                          <p className="mt-3 text-sm text-mist">{c.subLine}</p>
+                        </>
+                      ) : null}
                       <div className="mt-3 flex flex-wrap gap-2">
                         <Link href="/english-courses-for-seafarers" className="rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">{c.back}</Link>
-                        {lesson.free && <Link href="/subscription" className="rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">{c.subBtn}</Link>}
+                        {lesson.free && !pitch && <Link href="/subscription" className="rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">{c.subBtn}</Link>}
                         <Link href="/test-prep?test=marlins&from=course" className="rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">{c.marlinsBtn}</Link>
                         <button type="button" onClick={again} className="flex items-center gap-1 rounded-lg border border-white/15 px-4 py-2 text-sm text-foam hover:border-white/30">
                           <RotateCcw size={14} /> {c.again}

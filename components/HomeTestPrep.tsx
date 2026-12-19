@@ -70,7 +70,7 @@ export default function HomeTestPrep({ copy }: { copy: HomeTestCopy }) {
           </div>
           <div className="flex items-center gap-3">
             <Link
-              href="/english-courses-for-seafarers/joining-the-ship?from=home"
+              href="/english-courses-for-seafarers/trial-lesson?from=home"
               className="group inline-flex items-center gap-1.5 text-sm font-bold text-teal"
             >
               {copy.course.cta} <ArrowRight size={15} className="transition group-hover:translate-x-0.5" />

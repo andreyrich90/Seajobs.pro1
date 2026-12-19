@@ -58,6 +58,7 @@ export type PlanGroup = { track: Track; audience: Audience; lessons: PlanItem[] 
 
 export const COURSE_PLAN: PlanGroup[] = [
   { track: "common", audience: "all", lessons: [
+    { slug: "trial-lesson", title: { en: "Trial lesson: maritime English in 10 minutes" } },
     { slug: "joining-the-ship", title: { en: "Joining the ship: your first hour on board" } },
     { slug: "crewing-interview", title: { en: "The crewing interview" } },
     { slug: "numbers-by-ear", title: { en: "Numbers by ear" } },
